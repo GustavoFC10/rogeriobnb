@@ -29,6 +29,13 @@ export default function Dashboard() {
       {heroListing && <Link className="hero-photo-link" to={`/imoveis/${heroListing.id}`} title={heroListing.title}><MapPin size={15} aria-hidden="true" />{heroListing.city}<ArrowRight size={15} aria-hidden="true" /></Link>}
     </section>
 
+    {highlights.length > 0 && <section className="page-section">
+      <SectionTitle title="Imóveis em destaque" description="Imóveis elegíveis na captura, ordenados pela fórmula do grupo.">
+        <Link className="text-link" to={catalogLink({ ordem: 'classificacao', elegibilidade: 'elegivel_na_captura' })}>Ver mais imóveis <ArrowRight size={16} aria-hidden="true" /></Link>
+      </SectionTitle>
+      <div className="listing-grid">{highlights.map((listing) => <ListingCard key={listing.id} listing={listing} />)}</div>
+    </section>}
+
     <section className="page-section">
       <SectionTitle title="Panorama da busca" description="Acomodações para o período e orçamento pesquisados." />
       <div className="stats-grid">
@@ -46,11 +53,5 @@ export default function Dashboard() {
       <div className="chart-grid overview-charts"><PriceChart items={listings} /><CityChart items={listings} /></div>
     </section>
 
-    {highlights.length > 0 && <section className="page-section">
-      <SectionTitle title="Destaques da classificação" description="Imóveis elegíveis na captura, ordenados pela fórmula do grupo.">
-        <Link className="text-link" to={catalogLink({ ordem: 'classificacao', elegibilidade: 'elegivel_na_captura' })}>Ver opções <ArrowRight size={16} aria-hidden="true" /></Link>
-      </SectionTitle>
-      <div className="listing-grid">{highlights.map((listing) => <ListingCard key={listing.id} listing={listing} />)}</div>
-    </section>}
   </>;
 }

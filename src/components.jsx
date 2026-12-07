@@ -1,12 +1,12 @@
-import { ArrowLeft, ArrowRight, BedDouble, CalendarDays, ChartNoAxesColumn, ChevronRight, House, ImageOff, LayoutDashboard, MapPin, Star, Users, Waves } from 'lucide-react';
+import { ArrowLeft, ArrowRight, BedDouble, CalendarDays, ChartNoAxesColumn, ChevronRight, House, ImageOff, List, MapPin, Star, Users, Waves } from 'lucide-react';
 import { Link, NavLink, Outlet, useLocation } from 'react-router';
 import { useEffect } from 'react';
 import { brl, brlExact, classificationOf, coverOf, metadata, number, tierOf, tiers, tripDates, tripNights, tripYear } from './data/catalogo';
 
 const navigation = [
-  { to: '/', label: 'Visão geral', icon: LayoutDashboard },
+  { to: '/', label: 'Visão geral', icon: House },
+  { to: '/imoveis', label: 'Imóveis', icon: List },
   { to: '/dados', label: 'Análise de dados', icon: ChartNoAxesColumn },
-  { to: '/imoveis', label: 'Imóveis', icon: House },
 ];
 
 export function Layout() {
