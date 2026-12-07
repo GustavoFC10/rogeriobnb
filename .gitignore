@@ -1,0 +1,18 @@
+# React e Vercel
+/node_modules/
+/dist/
+/.vercel/
+
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Dados brutos da coleta
+/capturas_airbnb/
+/pacotes_gpt/
+/avaliacoes_gpt/
+
+# Cache do Python
+__pycache__/
+*.py[cod]

@@ -1,0 +1,214 @@
+{
+  "airbnb_id": "1363046654979990750",
+  "titulo": "Sobrado duas quadras do mar",
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta de reserva para 8 hóspedes de 06/02/2027 a 09/02/2027, com parâmetros confirmados na página.",
+      "Total capturado de R$ 1504.00, dentro do teto de R$ 2.400.",
+      "Capacidade declarada no cabeçalho do anúncio comporta oito pessoas; nenhuma restrição incompatível foi identificada no material."
+    ],
+    "pendencias": [
+      "Reconfirmar disponibilidade e preço final para as datas; detalhamento de taxas não capturado.",
+      "Conferir regras integrais da casa.",
+      "Confirmar oitavo lugar adulto para dormir."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1504,
+    "por_pessoa_brl": 188,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "estrutura_conforto": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O sobrado tem cozinha funcional, três banheiros e sala com sofás, mas a cozinha compacta, a escada e a ausência anunciada de água quente e itens básicos reduzem o conforto. Ventiladores são visíveis em quartos, sem confirmação de cobertura térmica geral.",
+      "pontos_positivos": [
+        "Três banheiros",
+        "Cozinha com fogão e geladeira visíveis",
+        "Dois sofás e ventiladores em quartos",
+        "Garagem para dois carros"
+      ],
+      "pontos_negativos": [
+        "Água quente e itens básicos explicitamente indisponíveis",
+        "Cozinha compacta",
+        "Escada interna"
+      ],
+      "evidencias": [
+        "Galeria: cozinha pequena, sala, três banheiros e escada",
+        "Texto complementar: água quente e itens básicos indisponíveis",
+        "Descrição: garagem para dois carros"
+      ]
+    },
+    "localizacao": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Duas quadras do mar, corroboradas por hóspede, favorecem idas a pé e retornos frequentes. O acesso aos demais serviços não foi detalhado, portanto não há base para classificar a localização como excelente.",
+      "pontos_positivos": [
+        "Praia a duas quadras segundo descrição",
+        "Hóspede confirma proximidade do mar"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: Balneário Betaras, duas quadras do mar",
+        "Comentário de março de 2025: bem pertinho da praia"
+      ]
+    },
+    "lazer_convivencia": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A churrasqueira instalada no corredor coberto permite preparar refeições, mas o espaço aparenta ser estreito e pouco mobiliado para permanência coletiva. Sala e mesa de jantar sustentam convivência básica sem grande diferencial.",
+      "pontos_positivos": [
+        "Churrasqueira de alvenaria",
+        "Sala com sofás",
+        "Mesa de jantar"
+      ],
+      "pontos_negativos": [
+        "Corredor da churrasqueira estreito, sem área de estar ampla visível",
+        "Mesa com assentos aparentemente limitados para oito"
+      ],
+      "evidencias": [
+        "Galeria: churrasqueira em corredor, mesa de jantar e dois sofás",
+        "Descrição: churrasqueira e Wi-Fi"
+      ]
+    },
+    "capacidade_distribuicao": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os três quartos e três banheiros, incluindo suíte, oferecem boa separação funcional. Entretanto a distribuição explícita soma sete lugares em camas; o oitavo adulto não tem acomodação identificada. A circulação vertical também exige organização.",
+      "pontos_positivos": [
+        "Três quartos e três banheiros, um deles suíte",
+        "Beliche economiza espaço"
+      ],
+      "pontos_negativos": [
+        "Oitavo lugar para dormir não identificado",
+        "Quartos compactos",
+        "Escada interna"
+      ],
+      "evidencias": [
+        "Distribuição declarada: casal, solteiro e beliche, casal (2+3+2)",
+        "Galeria: quartos e banheiros separados",
+        "Cabeçalho: oito hóspedes"
+      ]
+    },
+    "conservacao_estetica": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O imóvel apresenta revestimentos e móveis tradicionais e simples, sem sinais claros de deterioração grave nas fotos. Os relatos de limpeza e organização reforçam a impressão de manutenção básica, apesar de acabamento antigo.",
+      "pontos_positivos": [
+        "Comentários sobre limpeza e organização",
+        "Ambientes visivelmente funcionais"
+      ],
+      "pontos_negativos": [
+        "Acabamentos e mobiliário antigos ou simples"
+      ],
+      "evidencias": [
+        "Galeria: azulejos quadriculados, móveis básicos, sofás e pisos",
+        "Comentários de janeiro de 2026 e março de 2025 elogiam limpeza"
+      ]
+    },
+    "confiabilidade_anuncio": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três avaliações positivas, distribuídas em mais de uma temporada, incluem confirmação de exatidão, limpeza e atendimento. O anúncio é coerente em seus ambientes principais, mas não esclarece o oitavo leito e as regras completas não foram capturadas.",
+      "pontos_positivos": [
+        "Três avaliações de cinco estrelas",
+        "Confirmação de exatidão das fotos",
+        "Taxa de resposta de 100%"
+      ],
+      "pontos_negativos": [
+        "Histórico ainda pequeno",
+        "Oitavo leito não esclarecido"
+      ],
+      "evidencias": [
+        "Comentários de março de 2025, janeiro e setembro de 2026",
+        "Anfitrião: dois anos e resposta em poucas horas",
+        "Cabeçalho e distribuição de camas"
+      ]
+    },
+    "custo_beneficio": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "R$ 1.504 (R$ 188 por pessoa) oferece uma base econômica relativamente ao orçamento, com praia próxima e três banheiros. A falta anunciada de água quente e itens básicos e o oitavo leito incerto impedem uma avaliação de oportunidade excepcional.",
+      "pontos_positivos": [
+        "Boa margem financeira de R$ 896",
+        "Localização próxima ao mar",
+        "Três banheiros"
+      ],
+      "pontos_negativos": [
+        "Possível necessidade de levar itens básicos e solução de cama",
+        "Água quente indisponível"
+      ],
+      "evidencias": [
+        "Quadro de reserva: R$ 1.504",
+        "Descrição: duas quadras do mar",
+        "Texto complementar: itens básicos e água quente indisponíveis"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha",
+      "Área de jantar",
+      "Três quartos",
+      "Três banheiros",
+      "Fachada e garagem",
+      "Corredor com churrasqueira",
+      "Escada"
+    ],
+    "observacoes": [
+      "Dois sofás favorecem a reunião em pequenos grupos, mas a circulação passa junto à escada.",
+      "Cozinha pequena tem fogão, geladeira e bancada.",
+      "Quartos com camas e ventiladores visíveis; espaço lateral restrito.",
+      "Banheiros simples, com divisórias ou áreas de banho visíveis em parte das imagens.",
+      "Churrasqueira ao fundo de corredor coberto, com pouco espaço visível para uma mesa grande."
+    ],
+    "limitacoes": [
+      "Mosaico reduzido, sem condições de verificar funcionamento dos chuveiros, equipamentos ou estado dos colchões.",
+      "Nem todos os leitos declarados podem ser confirmados visualmente."
+    ]
+  },
+  "parecer": {
+    "resumo": "Sobrado simples a duas quadras do mar, com três banheiros e preço atraente; requer confirmar cama para a oitava pessoa e condições de banho.",
+    "experiencia_esperada": "Adequado como base de praia, com refeições e churrasco simples, sem expectativa de lazer sofisticado.",
+    "principais_pontos_positivos": [
+      "Praia próxima",
+      "Três banheiros",
+      "Preço de R$ 188 por pessoa",
+      "Relatos positivos"
+    ],
+    "principais_pontos_negativos": [
+      "Água quente e itens básicos indisponíveis no anúncio",
+      "Oitavo leito não esclarecido",
+      "Área de churrasco estreita"
+    ],
+    "diferenciais": [
+      "Três banheiros e uma suíte em acomodação de preço intermediário inferior"
+    ],
+    "riscos": [
+      "Oitavo hóspede pode precisar de colchão adicional",
+      "Detectores de fumaça e CO não informados",
+      "Escada interna"
+    ],
+    "divergencias": [
+      "Cabeçalho indica 8 hóspedes; capacidade normalizada indica 10.",
+      "Distribuição explícita soma sete lugares em camas, apesar de oferta para oito."
+    ],
+    "pendencias": [
+      "Confirmar oitavo leito e fornecimento de colchões, roupas de cama e banho.",
+      "Verificar se a ausência anunciada de água quente se aplica a todos os chuveiros.",
+      "Confirmar regras integrais, taxas, segurança e climatização."
+    ]
+  }
+}

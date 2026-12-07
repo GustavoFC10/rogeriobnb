@@ -1,0 +1,219 @@
+{
+  "airbnb_id": "1063051330126221825",
+  "titulo": "promoção casa guaratuba datas normais com jacuzzi",
+  "elegibilidade": {
+    "status": "inelegivel",
+    "motivos": [
+      "Descrição estabelece pacote de cinco dias para datas especiais, incluindo Carnaval, incompatível com a viagem de três noites nas condições anunciadas.",
+      "Quadro de reserva exibe três noites e R$ 1.450, mas a própria descrição exige consulta de disponibilidade e valores para Carnaval."
+    ],
+    "pendencias": [
+      "Confirmar eventual exceção formal de três noites e preço específico de Carnaval; reclassificar se compatível."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1450,
+    "por_pessoa_brl": 181.25,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "estrutura_conforto": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A integração de sala e cozinha parece funcional para tarefas básicas, mas a bancada compacta e o sofá não demonstram conforto simultâneo para oito. A climatização tem uso diurno proibido salvo cobrança extra, e há relato antigo de geladeira insuficiente.",
+      "pontos_positivos": [
+        "Cozinha, Wi-Fi e TV anunciados",
+        "Sala e cozinha integradas",
+        "Ar-condicionado disponível à noite"
+      ],
+      "pontos_negativos": [
+        "Climatização diurna restrita",
+        "Água quente e itens básicos listados como indisponíveis",
+        "Uso de eletrodomésticos externos proibido",
+        "Relato de geladeira que não gelava"
+      ],
+      "evidencias": [
+        "Galeria: bancada com três banquetas, sofá comprido e cozinha compacta.",
+        "Descrição: ar-condicionado somente noturno e restrições elétricas.",
+        "Avaliação de janeiro de 2025 relata problema de refrigeração."
+      ]
+    },
+    "localizacao": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Acesso à praia e proximidade relatada favorecem o uso balneário. A referência do perfil a 60 m da avenida da orla não é distância até a praia nem garante proximidade de serviços; faltam dados do trajeto e comércio.",
+      "pontos_positivos": [
+        "Praia próxima segundo hóspede",
+        "Acesso à praia anunciado",
+        "Perfil descreve região sossegada"
+      ],
+      "pontos_negativos": [
+        "Distância real até a areia não confirmada",
+        "Comércio e atividades próximos não detalhados"
+      ],
+      "evidencias": [
+        "Destaque cita Praia da Barra do Saí-Mirim como mais próxima.",
+        "Avaliação de janeiro de 2025: próximo à praia, não de frente.",
+        "Perfil do residencial cita Balneário Nereidas e 60 m da Avenida Visconde do Rio Branco."
+      ]
+    },
+    "lazer_convivencia": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A hidromassagem de alvenaria é um diferencial recreativo, mas pequena, compartilhada e preparada sob solicitação. A churrasqueira anunciada acrescenta utilidade, porém as fotos não demonstram área de convivência confortável para todos ao mesmo tempo.",
+      "pontos_positivos": [
+        "Jacuzzi",
+        "Churrasqueira e pátio anunciados",
+        "TV na sala"
+      ],
+      "pontos_negativos": [
+        "Jacuzzi compartilhada e sob solicitação",
+        "Área externa estreita e poucos assentos coletivos visíveis"
+      ],
+      "evidencias": [
+        "Galeria: tanque de hidromassagem pequeno em recinto estreito; pátio lateral e sala integrada.",
+        "Descrição explicita compartilhamento e preparo a pedido.",
+        "Destaque menciona churrasqueira."
+      ]
+    },
+    "capacidade_distribuicao": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três quartos ajudam a separar o grupo e há múltiplos leitos aparentes, mas não há distribuição declarada completa que permita confirmar oito lugares confortáveis. Um banheiro e quartos com camas próximas criam concessões.",
+      "pontos_positivos": [
+        "Três quartos declarados e fotografados",
+        "Entrada individual declarada"
+      ],
+      "pontos_negativos": [
+        "Apenas um banheiro",
+        "Distribuição e tipos de camas não plenamente confirmados",
+        "Circulação entre camas aparentemente limitada"
+      ],
+      "evidencias": [
+        "Cabeçalho: dez hóspedes, três quartos e um banheiro.",
+        "Galeria: dois leitos aparentes nos quartos 1 e 2, cama no quarto 3.",
+        "Campo distribuição_camas vazio."
+      ]
+    },
+    "conservacao_estetica": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Sala com painel de TV e piso uniforme tem aparência cuidada; quartos e banheiro apresentam acabamento simples e pouco espaço, sem evidência fotográfica suficiente de desgaste grave. Avaliações elogiam limpeza e organização.",
+      "pontos_positivos": [
+        "Sala organizada e acabamento recente aparente",
+        "Relatos de limpeza"
+      ],
+      "pontos_negativos": [
+        "Acabamentos e mobiliário simples nos quartos",
+        "Fotos externas não isolam perfeitamente a unidade"
+      ],
+      "evidencias": [
+        "Galeria: painel ripado, piso claro, quartos básicos e banheiro revestido.",
+        "Avaliações de janeiro de 2025 e 2026 elogiam limpeza e organização."
+      ]
+    },
+    "confiabilidade_anuncio": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "As três avaliações são positivas e o anfitrião é experiente, mas há conflito material entre o quadro de reserva para três noites e a exigência de cinco dias no Carnaval. As condições de uso da jacuzzi e do ar-condicionado dependem de consulta ou regras adicionais.",
+      "pontos_positivos": [
+        "Superhost, quatro anos, 100% de resposta",
+        "Três avaliações de cinco estrelas",
+        "Descrição explicita várias restrições"
+      ],
+      "pontos_negativos": [
+        "Condições de Carnaval não refletidas no quadro de reserva",
+        "Pouco histórico da unidade",
+        "Fotos incluem outras vistas do residencial; descrição indica segunda foto como casa"
+      ],
+      "evidencias": [
+        "Texto complementar: nota 5,0, três avaliações; exatidão 4,7/5.",
+        "Descrição: pacote cinco dias, consulta de valores e disponibilidade.",
+        "Quadro de reserva: três noites."
+      ]
+    },
+    "custo_beneficio": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Se os R$ 1.450 exibidos fossem aceitos para as datas, o acesso à praia e a jacuzzi compartilhada dariam valor razoável à casa básica. Entretanto o pacote especial, possíveis cobranças de climatização e aluguel de kits tornam esse cenário incerto. A nota é exclusivamente condicional ao valor exibido, não uma estimativa do pacote real.",
+      "pontos_positivos": [
+        "Valor exibido de faixa intermediária inferior",
+        "Jacuzzi e praia próxima em potencial"
+      ],
+      "pontos_negativos": [
+        "Preço real do Carnaval não confirmado",
+        "Possíveis cobranças extras e multas",
+        "Pacote anunciado incompatível com duração planejada"
+      ],
+      "evidencias": [
+        "Quadro: R$ 1.450 para oito hóspedes, três noites.",
+        "Descrição: pacote cinco dias para Carnaval, consulta de valores, kits locáveis e cobrança por ar-condicionado diurno."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha integrada",
+      "Três quartos",
+      "Banheiro",
+      "Pátio lateral",
+      "Fachada do residencial",
+      "Jacuzzi"
+    ],
+    "observacoes": [
+      "Sala e cozinha são integradas, com balcão estreito e três banquetas visíveis.",
+      "Quartos têm camas próximas e mobiliário básico.",
+      "Jacuzzi de alvenaria ocupa boa parte do pequeno recinto, sem área coletiva ampla visível."
+    ],
+    "limitacoes": [
+      "Não há vista suficiente para confirmar a distribuição exata das camas ou a capacidade do mobiliário.",
+      "A fachada e fotos adicionais podem abranger outras unidades; não confirmam quais áreas são exclusivas.",
+      "Churrasqueira não demonstrada com clareza na galeria."
+    ]
+  },
+  "parecer": {
+    "resumo": "Acomodação básica com jacuzzi compartilhada, mas o pacote declarado de Carnaval impede considerar a oferta de três noites válida sem exceção confirmada.",
+    "experiencia_esperada": "Em condições normais seria uma base de praia com lazer limitado no residencial e restrições térmicas e de horários que exigem planejamento.",
+    "principais_pontos_positivos": [
+      "Jacuzzi",
+      "Três quartos",
+      "Avaliações positivas",
+      "Praia próxima segundo hóspede"
+    ],
+    "principais_pontos_negativos": [
+      "Pacote de cinco dias",
+      "Ar-condicionado diurno restrito",
+      "Banheiro único",
+      "Jacuzzi compartilhada"
+    ],
+    "diferenciais": [
+      "Hidromassagem externa compartilhada preparada a pedido"
+    ],
+    "riscos": [
+      "Preço especial desconhecido",
+      "Multa de R$ 100 por quebra de horário de check-in e R$ 50 por determinadas infrações",
+      "Geladeira com problema relatado em 2025",
+      "Detector de fumaça não informado"
+    ],
+    "divergencias": [
+      "Quadro de reserva de três noites contrasta com pacote de cinco dias na descrição.",
+      "Campo hóspedes_max indica oito, cabeçalho indica dez.",
+      "A referência a 60 m da avenida não equivale a distância da praia."
+    ],
+    "pendencias": [
+      "Obter exceção formal ao pacote e preço final de Carnaval.",
+      "Confirmar leitos, geladeira, custo e regras da jacuzzi, climatização e enxoval.",
+      "Confirmar unidade efetivamente locada e áreas compartilhadas."
+    ]
+  }
+}

@@ -1,0 +1,2188 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Dados normalizados de imovel Airbnb",
+  "description": "Um documento por imovel. Todos os campos do modelo sao obrigatorios. null significa desconhecido; listas vazias significam nenhum item capturado, interpretadas junto com cobertura. Nao inclui notas proprias da IA.",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "default": "1.0.0"
+    },
+    "airbnb_id": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "default": null,
+      "description": "ID como string para preservar precisao."
+    },
+    "url": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "default": null,
+      "description": "URL do anuncio com parametros da viagem, se disponivel."
+    },
+    "titulo": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "default": null
+    },
+    "captura": {
+      "type": "object",
+      "properties": {
+        "capturado_em_utc": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null,
+          "format": "date-time"
+        },
+        "url_final": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null
+        },
+        "status_http": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "default": null,
+          "minimum": 100,
+          "maximum": 599
+        },
+        "status": {
+          "type": "string",
+          "default": "nao_verificado",
+          "enum": [
+            "nao_verificado",
+            "completo",
+            "parcial",
+            "sem_acesso",
+            "erro"
+          ]
+        },
+        "idioma": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null
+        },
+        "fontes": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "referencia": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null,
+                "description": "Chave local unica usada em evidencias."
+              },
+              "tipo": {
+                "type": "string",
+                "default": "nao_verificado",
+                "enum": [
+                  "pagina_anuncio",
+                  "texto_renderizado",
+                  "dados_estruturados",
+                  "registro_original",
+                  "galeria",
+                  "outro",
+                  "nao_verificado"
+                ]
+              },
+              "url": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null
+              },
+              "capturado_em_utc": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null,
+                "format": "date-time"
+              }
+            },
+            "required": [
+              "referencia",
+              "tipo",
+              "url",
+              "capturado_em_utc"
+            ],
+            "additionalProperties": false
+          },
+          "default": []
+        },
+        "limitacoes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "default": ""
+          },
+          "default": []
+        },
+        "divergencias": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "campo": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null
+              },
+              "valor_original": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null,
+                "description": "Representacao textual do valor observado."
+              },
+              "valor_capturado": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null
+              },
+              "observacao": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null
+              }
+            },
+            "required": [
+              "campo",
+              "valor_original",
+              "valor_capturado",
+              "observacao"
+            ],
+            "additionalProperties": false
+          },
+          "default": []
+        },
+        "campos_nao_capturados": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "default": ""
+          },
+          "default": []
+        },
+        "evidencias": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "campo": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null,
+                "description": "Caminho do campo no JSON."
+              },
+              "fonte_ref": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null
+              },
+              "trecho": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null,
+                "description": "Trecho factual curto quando necessario."
+              }
+            },
+            "required": [
+              "campo",
+              "fonte_ref",
+              "trecho"
+            ],
+            "additionalProperties": false
+          },
+          "default": []
+        }
+      },
+      "required": [
+        "capturado_em_utc",
+        "url_final",
+        "status_http",
+        "status",
+        "idioma",
+        "fontes",
+        "limitacoes",
+        "divergencias",
+        "campos_nao_capturados",
+        "evidencias"
+      ],
+      "additionalProperties": false
+    },
+    "coleta_original": {
+      "type": "object",
+      "properties": {
+        "coletado_em_utc": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null,
+          "format": "date-time"
+        },
+        "titulo": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null
+        },
+        "localidade": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null
+        },
+        "tipo": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null
+        },
+        "preco_total_brl": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "default": null,
+          "minimum": 0
+        },
+        "preco_por_pessoa_brl": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "default": null,
+          "minimum": 0
+        },
+        "nota": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "default": null,
+          "minimum": 0,
+          "maximum": 5
+        },
+        "numero_avaliacoes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "default": null,
+          "minimum": 0
+        },
+        "quartos": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "default": null,
+          "minimum": 0
+        },
+        "camas": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "default": null,
+          "minimum": 0
+        },
+        "banheiros_texto": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null
+        },
+        "datas_exatas": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "default": null
+        },
+        "disponibilidade_texto": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null
+        },
+        "hospedes_consulta": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "default": null,
+          "minimum": 0
+        },
+        "dentro_teto": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "coletado_em_utc",
+        "titulo",
+        "localidade",
+        "tipo",
+        "preco_total_brl",
+        "preco_por_pessoa_brl",
+        "nota",
+        "numero_avaliacoes",
+        "quartos",
+        "camas",
+        "banheiros_texto",
+        "datas_exatas",
+        "disponibilidade_texto",
+        "hospedes_consulta",
+        "dentro_teto"
+      ],
+      "additionalProperties": false
+    },
+    "anuncio": {
+      "type": "object",
+      "properties": {
+        "cobertura": {
+          "type": "string",
+          "default": "nao_verificado",
+          "description": "Completude desta secao, nao veracidade da declaracao do anfitriao.",
+          "enum": [
+            "nao_verificado",
+            "nao_capturado",
+            "parcial",
+            "completo",
+            "nao_aplicavel"
+          ]
+        },
+        "tipo_propriedade": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null
+        },
+        "tipo_acomodacao": {
+          "type": "string",
+          "default": "nao_verificado",
+          "enum": [
+            "inteira",
+            "quarto_privativo",
+            "compartilhada",
+            "outro",
+            "nao_verificado"
+          ]
+        },
+        "descricao_integral": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null
+        },
+        "outras_observacoes_integral": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null
+        },
+        "destaques": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "default": ""
+          },
+          "default": []
+        },
+        "preferido_dos_hospedes": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "default": null
+        },
+        "superhost": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "cobertura",
+        "tipo_propriedade",
+        "tipo_acomodacao",
+        "descricao_integral",
+        "outras_observacoes_integral",
+        "destaques",
+        "preferido_dos_hospedes",
+        "superhost"
+      ],
+      "additionalProperties": false
+    },
+    "reserva": {
+      "type": "object",
+      "properties": {
+        "cobertura": {
+          "type": "string",
+          "default": "nao_verificado",
+          "description": "Completude desta secao, nao veracidade da declaracao do anfitriao.",
+          "enum": [
+            "nao_verificado",
+            "nao_capturado",
+            "parcial",
+            "completo",
+            "nao_aplicavel"
+          ]
+        },
+        "checkin": {
+          "type": "string",
+          "default": "2027-02-06",
+          "format": "date"
+        },
+        "checkout": {
+          "type": "string",
+          "default": "2027-02-09",
+          "format": "date"
+        },
+        "hospedes_consulta": {
+          "type": "integer",
+          "default": 8,
+          "minimum": 1
+        },
+        "noites": {
+          "type": "integer",
+          "default": 3,
+          "minimum": 1
+        },
+        "teto_total_brl": {
+          "type": "number",
+          "default": 2400,
+          "minimum": 0
+        },
+        "moeda": {
+          "type": "string",
+          "default": "BRL"
+        },
+        "parametros_confirmados_na_pagina": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "default": null
+        },
+        "preco_total_brl": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "default": null,
+          "minimum": 0,
+          "description": "Valor exibido para o periodo; nao usar preco de outras datas."
+        },
+        "preco_por_pessoa_brl": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "default": null,
+          "minimum": 0,
+          "description": "Preco total dividido pela quantidade de hospedes."
+        },
+        "preco_por_noite_brl": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "default": null,
+          "minimum": 0
+        },
+        "preco_antes_desconto_brl": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "default": null,
+          "minimum": 0
+        },
+        "desconto_brl": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "default": null,
+          "minimum": 0
+        },
+        "taxa_limpeza_brl": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "default": null,
+          "minimum": 0
+        },
+        "taxa_servico_brl": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "default": null,
+          "minimum": 0
+        },
+        "impostos_brl": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "default": null,
+          "minimum": 0
+        },
+        "outras_taxas_brl": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "default": null,
+          "minimum": 0
+        },
+        "taxas_inclusas_no_total": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "default": null
+        },
+        "detalhamento_preco_texto": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null
+        },
+        "disponibilidade": {
+          "type": "string",
+          "default": "nao_verificado",
+          "enum": [
+            "nao_verificado",
+            "oferta_exibida",
+            "indisponivel",
+            "restricao_reserva"
+          ]
+        },
+        "botao_reservar_habilitado": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "default": null
+        },
+        "politica_cancelamento_texto": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null
+        },
+        "cancelamento_gratuito_ate": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null,
+          "format": "date"
+        },
+        "observacoes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "default": ""
+          },
+          "default": []
+        }
+      },
+      "required": [
+        "cobertura",
+        "checkin",
+        "checkout",
+        "hospedes_consulta",
+        "noites",
+        "teto_total_brl",
+        "moeda",
+        "parametros_confirmados_na_pagina",
+        "preco_total_brl",
+        "preco_por_pessoa_brl",
+        "preco_por_noite_brl",
+        "preco_antes_desconto_brl",
+        "desconto_brl",
+        "taxa_limpeza_brl",
+        "taxa_servico_brl",
+        "impostos_brl",
+        "outras_taxas_brl",
+        "taxas_inclusas_no_total",
+        "detalhamento_preco_texto",
+        "disponibilidade",
+        "botao_reservar_habilitado",
+        "politica_cancelamento_texto",
+        "cancelamento_gratuito_ate",
+        "observacoes"
+      ],
+      "additionalProperties": false
+    },
+    "localizacao": {
+      "type": "object",
+      "properties": {
+        "cobertura": {
+          "type": "string",
+          "default": "nao_verificado",
+          "description": "Completude desta secao, nao veracidade da declaracao do anfitriao.",
+          "enum": [
+            "nao_verificado",
+            "nao_capturado",
+            "parcial",
+            "completo",
+            "nao_aplicavel"
+          ]
+        },
+        "pais": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null
+        },
+        "estado": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null
+        },
+        "cidade": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null
+        },
+        "bairro_balneario": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null
+        },
+        "latitude": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "default": null,
+          "minimum": -90,
+          "maximum": 90
+        },
+        "longitude": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "default": null,
+          "minimum": -180,
+          "maximum": 180
+        },
+        "precisao_coordenadas": {
+          "type": "string",
+          "default": "nao_verificado",
+          "enum": [
+            "nao_verificado",
+            "aproximada",
+            "exata_publicada"
+          ]
+        },
+        "localizacao_verificada_pelo_airbnb": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "default": null
+        },
+        "descricao_localizacao": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null
+        },
+        "distancia_praia_m_declarada": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "default": null,
+          "minimum": 0
+        },
+        "distancia_praia_texto": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null
+        },
+        "praia_nome_declarado": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null
+        },
+        "pontos_proximos_declarados": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "nome": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null
+              },
+              "distancia_m": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "default": null,
+                "minimum": 0
+              },
+              "tempo_min": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "default": null,
+                "minimum": 0
+              },
+              "modo_deslocamento": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null
+              },
+              "texto_original": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null
+              }
+            },
+            "required": [
+              "nome",
+              "distancia_m",
+              "tempo_min",
+              "modo_deslocamento",
+              "texto_original"
+            ],
+            "additionalProperties": false
+          },
+          "default": []
+        },
+        "acesso_transporte_texto": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null
+        },
+        "observacoes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "default": ""
+          },
+          "default": []
+        }
+      },
+      "required": [
+        "cobertura",
+        "pais",
+        "estado",
+        "cidade",
+        "bairro_balneario",
+        "latitude",
+        "longitude",
+        "precisao_coordenadas",
+        "localizacao_verificada_pelo_airbnb",
+        "descricao_localizacao",
+        "distancia_praia_m_declarada",
+        "distancia_praia_texto",
+        "praia_nome_declarado",
+        "pontos_proximos_declarados",
+        "acesso_transporte_texto",
+        "observacoes"
+      ],
+      "additionalProperties": false
+    },
+    "capacidade": {
+      "type": "object",
+      "properties": {
+        "cobertura": {
+          "type": "string",
+          "default": "nao_verificado",
+          "description": "Completude desta secao, nao veracidade da declaracao do anfitriao.",
+          "enum": [
+            "nao_verificado",
+            "nao_capturado",
+            "parcial",
+            "completo",
+            "nao_aplicavel"
+          ]
+        },
+        "hospedes_max": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "default": null,
+          "minimum": 0
+        },
+        "quartos": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "default": null,
+          "minimum": 0
+        },
+        "camas_total": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "default": null,
+          "minimum": 0
+        },
+        "banheiros_total": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "default": null,
+          "minimum": 0
+        },
+        "suites": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "default": null,
+          "minimum": 0
+        },
+        "banheiros_texto": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null
+        },
+        "distribuicao_camas": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "ambiente": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null
+              },
+              "camas": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "tipo": {
+                      "type": [
+                        "string",
+                        "null"
+                      ],
+                      "default": null
+                    },
+                    "quantidade": {
+                      "type": [
+                        "integer",
+                        "null"
+                      ],
+                      "default": null,
+                      "minimum": 0
+                    },
+                    "capacidade_pessoas_por_unidade": {
+                      "type": [
+                        "integer",
+                        "null"
+                      ],
+                      "default": null,
+                      "minimum": 0
+                    }
+                  },
+                  "required": [
+                    "tipo",
+                    "quantidade",
+                    "capacidade_pessoas_por_unidade"
+                  ],
+                  "additionalProperties": false
+                },
+                "default": []
+              },
+              "texto_original": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null
+              }
+            },
+            "required": [
+              "ambiente",
+              "camas",
+              "texto_original"
+            ],
+            "additionalProperties": false
+          },
+          "default": []
+        },
+        "ambientes_declarados": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "default": ""
+          },
+          "default": []
+        },
+        "descricao_distribuicao": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "cobertura",
+        "hospedes_max",
+        "quartos",
+        "camas_total",
+        "banheiros_total",
+        "suites",
+        "banheiros_texto",
+        "distribuicao_camas",
+        "ambientes_declarados",
+        "descricao_distribuicao"
+      ],
+      "additionalProperties": false
+    },
+    "comodidades": {
+      "type": "object",
+      "properties": {
+        "cobertura": {
+          "type": "string",
+          "default": "nao_verificado",
+          "description": "Completude desta secao, nao veracidade da declaracao do anfitriao.",
+          "enum": [
+            "nao_verificado",
+            "nao_capturado",
+            "parcial",
+            "completo",
+            "nao_aplicavel"
+          ]
+        },
+        "total_disponiveis_anunciado": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "default": null,
+          "minimum": 0
+        },
+        "disponiveis": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "nome": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null
+              },
+              "categoria": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null
+              },
+              "detalhes": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null
+              }
+            },
+            "required": [
+              "nome",
+              "categoria",
+              "detalhes"
+            ],
+            "additionalProperties": false
+          },
+          "default": []
+        },
+        "indisponiveis": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "nome": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null
+              },
+              "categoria": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null
+              },
+              "detalhes": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null
+              }
+            },
+            "required": [
+              "nome",
+              "categoria",
+              "detalhes"
+            ],
+            "additionalProperties": false
+          },
+          "default": []
+        },
+        "destaques_normalizados": {
+          "type": "object",
+          "properties": {
+            "piscina": {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "default": null,
+              "description": "true = explicitamente disponivel; false = explicitamente indisponivel; null = desconhecido."
+            },
+            "piscina_privativa": {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "default": null,
+              "description": "true = explicitamente disponivel; false = explicitamente indisponivel; null = desconhecido."
+            },
+            "churrasqueira": {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "default": null,
+              "description": "true = explicitamente disponivel; false = explicitamente indisponivel; null = desconhecido."
+            },
+            "jacuzzi": {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "default": null,
+              "description": "true = explicitamente disponivel; false = explicitamente indisponivel; null = desconhecido."
+            },
+            "ar_condicionado": {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "default": null,
+              "description": "true = explicitamente disponivel; false = explicitamente indisponivel; null = desconhecido."
+            },
+            "ventilador": {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "default": null,
+              "description": "true = explicitamente disponivel; false = explicitamente indisponivel; null = desconhecido."
+            },
+            "wifi": {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "default": null,
+              "description": "true = explicitamente disponivel; false = explicitamente indisponivel; null = desconhecido."
+            },
+            "tv": {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "default": null,
+              "description": "true = explicitamente disponivel; false = explicitamente indisponivel; null = desconhecido."
+            },
+            "cozinha": {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "default": null,
+              "description": "true = explicitamente disponivel; false = explicitamente indisponivel; null = desconhecido."
+            },
+            "geladeira": {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "default": null,
+              "description": "true = explicitamente disponivel; false = explicitamente indisponivel; null = desconhecido."
+            },
+            "freezer": {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "default": null,
+              "description": "true = explicitamente disponivel; false = explicitamente indisponivel; null = desconhecido."
+            },
+            "micro_ondas": {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "default": null,
+              "description": "true = explicitamente disponivel; false = explicitamente indisponivel; null = desconhecido."
+            },
+            "fogao": {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "default": null,
+              "description": "true = explicitamente disponivel; false = explicitamente indisponivel; null = desconhecido."
+            },
+            "forno": {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "default": null,
+              "description": "true = explicitamente disponivel; false = explicitamente indisponivel; null = desconhecido."
+            },
+            "utensilios_cozinha": {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "default": null,
+              "description": "true = explicitamente disponivel; false = explicitamente indisponivel; null = desconhecido."
+            },
+            "mesa_jantar": {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "default": null,
+              "description": "true = explicitamente disponivel; false = explicitamente indisponivel; null = desconhecido."
+            },
+            "garagem": {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "default": null,
+              "description": "true = explicitamente disponivel; false = explicitamente indisponivel; null = desconhecido."
+            },
+            "estacionamento_gratuito": {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "default": null,
+              "description": "true = explicitamente disponivel; false = explicitamente indisponivel; null = desconhecido."
+            },
+            "maquina_lavar": {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "default": null,
+              "description": "true = explicitamente disponivel; false = explicitamente indisponivel; null = desconhecido."
+            },
+            "roupas_cama": {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "default": null,
+              "description": "true = explicitamente disponivel; false = explicitamente indisponivel; null = desconhecido."
+            },
+            "roupas_banho": {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "default": null,
+              "description": "true = explicitamente disponivel; false = explicitamente indisponivel; null = desconhecido."
+            },
+            "agua_quente": {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "default": null,
+              "description": "true = explicitamente disponivel; false = explicitamente indisponivel; null = desconhecido."
+            },
+            "quintal": {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "default": null,
+              "description": "true = explicitamente disponivel; false = explicitamente indisponivel; null = desconhecido."
+            },
+            "varanda": {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "default": null,
+              "description": "true = explicitamente disponivel; false = explicitamente indisponivel; null = desconhecido."
+            },
+            "area_gourmet": {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "default": null,
+              "description": "true = explicitamente disponivel; false = explicitamente indisponivel; null = desconhecido."
+            },
+            "vista_mar": {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "default": null,
+              "description": "true = explicitamente disponivel; false = explicitamente indisponivel; null = desconhecido."
+            },
+            "jogos": {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "default": null,
+              "description": "true = explicitamente disponivel; false = explicitamente indisponivel; null = desconhecido."
+            },
+            "alarme": {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "default": null,
+              "description": "true = explicitamente disponivel; false = explicitamente indisponivel; null = desconhecido."
+            },
+            "detector_fumaca": {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "default": null,
+              "description": "true = explicitamente disponivel; false = explicitamente indisponivel; null = desconhecido."
+            },
+            "detector_monoxido_carbono": {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "default": null,
+              "description": "true = explicitamente disponivel; false = explicitamente indisponivel; null = desconhecido."
+            },
+            "cameras_externas": {
+              "type": [
+                "boolean",
+                "null"
+              ],
+              "default": null,
+              "description": "true = explicitamente disponivel; false = explicitamente indisponivel; null = desconhecido."
+            }
+          },
+          "required": [
+            "piscina",
+            "piscina_privativa",
+            "churrasqueira",
+            "jacuzzi",
+            "ar_condicionado",
+            "ventilador",
+            "wifi",
+            "tv",
+            "cozinha",
+            "geladeira",
+            "freezer",
+            "micro_ondas",
+            "fogao",
+            "forno",
+            "utensilios_cozinha",
+            "mesa_jantar",
+            "garagem",
+            "estacionamento_gratuito",
+            "maquina_lavar",
+            "roupas_cama",
+            "roupas_banho",
+            "agua_quente",
+            "quintal",
+            "varanda",
+            "area_gourmet",
+            "vista_mar",
+            "jogos",
+            "alarme",
+            "detector_fumaca",
+            "detector_monoxido_carbono",
+            "cameras_externas"
+          ],
+          "additionalProperties": false
+        },
+        "detalhes": {
+          "type": "object",
+          "properties": {
+            "ambientes_climatizados": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "default": ""
+              },
+              "default": []
+            },
+            "vagas_estacionamento": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "default": null,
+              "minimum": 0
+            },
+            "vagas_cobertas": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "default": null,
+              "minimum": 0
+            },
+            "capacidade_mesa_jantar": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "default": null,
+              "minimum": 0
+            },
+            "piscina_tipo": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "default": null
+            },
+            "observacoes": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "default": ""
+              },
+              "default": []
+            }
+          },
+          "required": [
+            "ambientes_climatizados",
+            "vagas_estacionamento",
+            "vagas_cobertas",
+            "capacidade_mesa_jantar",
+            "piscina_tipo",
+            "observacoes"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "cobertura",
+        "total_disponiveis_anunciado",
+        "disponiveis",
+        "indisponiveis",
+        "destaques_normalizados",
+        "detalhes"
+      ],
+      "additionalProperties": false
+    },
+    "avaliacoes": {
+      "type": "object",
+      "properties": {
+        "cobertura": {
+          "type": "string",
+          "default": "nao_verificado",
+          "description": "Completude desta secao, nao veracidade da declaracao do anfitriao.",
+          "enum": [
+            "nao_verificado",
+            "nao_capturado",
+            "parcial",
+            "completo",
+            "nao_aplicavel"
+          ]
+        },
+        "nota_geral": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "default": null,
+          "minimum": 0,
+          "maximum": 5
+        },
+        "total_anunciado": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "default": null,
+          "minimum": 0
+        },
+        "total_capturado": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "default": null,
+          "minimum": 0
+        },
+        "notas_categorias": {
+          "type": "object",
+          "properties": {
+            "limpeza": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "default": null,
+              "minimum": 0,
+              "maximum": 5
+            },
+            "exatidao": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "default": null,
+              "minimum": 0,
+              "maximum": 5
+            },
+            "checkin": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "default": null,
+              "minimum": 0,
+              "maximum": 5
+            },
+            "comunicacao": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "default": null,
+              "minimum": 0,
+              "maximum": 5
+            },
+            "localizacao": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "default": null,
+              "minimum": 0,
+              "maximum": 5
+            },
+            "custo_beneficio": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "default": null,
+              "minimum": 0,
+              "maximum": 5
+            }
+          },
+          "required": [
+            "limpeza",
+            "exatidao",
+            "checkin",
+            "comunicacao",
+            "localizacao",
+            "custo_beneficio"
+          ],
+          "additionalProperties": false
+        },
+        "distribuicao_estrelas_pct": {
+          "type": "object",
+          "properties": {
+            "1": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "default": null,
+              "minimum": 0,
+              "maximum": 100
+            },
+            "2": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "default": null,
+              "minimum": 0,
+              "maximum": 100
+            },
+            "3": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "default": null,
+              "minimum": 0,
+              "maximum": 100
+            },
+            "4": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "default": null,
+              "minimum": 0,
+              "maximum": 100
+            },
+            "5": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "default": null,
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          "required": [
+            "1",
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "additionalProperties": false
+        },
+        "resumo_airbnb": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null
+        },
+        "temas_airbnb": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "tema": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null
+              },
+              "mencoes": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "default": null,
+                "minimum": 0
+              }
+            },
+            "required": [
+              "tema",
+              "mencoes"
+            ],
+            "additionalProperties": false
+          },
+          "default": []
+        },
+        "comentarios": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "referencia": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null,
+                "description": "ID local ou identificador da avaliacao, sem dados pessoais desnecessarios."
+              },
+              "data": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null,
+                "description": "ISO 8601 ou ano-mes quando so essa precisao estiver disponivel."
+              },
+              "nota": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "default": null,
+                "minimum": 0,
+                "maximum": 5
+              },
+              "texto": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null,
+                "description": "Texto integral acessivel, sem duplicar trechos truncados."
+              },
+              "duracao_estadia_texto": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null
+              },
+              "resposta_anfitriao": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null
+              }
+            },
+            "required": [
+              "referencia",
+              "data",
+              "nota",
+              "texto",
+              "duracao_estadia_texto",
+              "resposta_anfitriao"
+            ],
+            "additionalProperties": false
+          },
+          "default": []
+        },
+        "observacoes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "default": ""
+          },
+          "default": []
+        }
+      },
+      "required": [
+        "cobertura",
+        "nota_geral",
+        "total_anunciado",
+        "total_capturado",
+        "notas_categorias",
+        "distribuicao_estrelas_pct",
+        "resumo_airbnb",
+        "temas_airbnb",
+        "comentarios",
+        "observacoes"
+      ],
+      "additionalProperties": false
+    },
+    "anfitriao": {
+      "type": "object",
+      "properties": {
+        "cobertura": {
+          "type": "string",
+          "default": "nao_verificado",
+          "description": "Completude desta secao, nao veracidade da declaracao do anfitriao.",
+          "enum": [
+            "nao_verificado",
+            "nao_capturado",
+            "parcial",
+            "completo",
+            "nao_aplicavel"
+          ]
+        },
+        "superhost": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "default": null
+        },
+        "tempo_hospedando_texto": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null
+        },
+        "nota_media": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "default": null,
+          "minimum": 0,
+          "maximum": 5
+        },
+        "total_avaliacoes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "default": null,
+          "minimum": 0
+        },
+        "taxa_resposta_pct": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "default": null,
+          "minimum": 0,
+          "maximum": 100
+        },
+        "tempo_resposta_texto": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null
+        },
+        "idiomas": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "default": ""
+          },
+          "default": []
+        },
+        "informacoes_relevantes": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null
+        }
+      },
+      "required": [
+        "cobertura",
+        "superhost",
+        "tempo_hospedando_texto",
+        "nota_media",
+        "total_avaliacoes",
+        "taxa_resposta_pct",
+        "tempo_resposta_texto",
+        "idiomas",
+        "informacoes_relevantes"
+      ],
+      "additionalProperties": false
+    },
+    "regras": {
+      "type": "object",
+      "properties": {
+        "cobertura": {
+          "type": "string",
+          "default": "nao_verificado",
+          "description": "Completude desta secao, nao veracidade da declaracao do anfitriao.",
+          "enum": [
+            "nao_verificado",
+            "nao_capturado",
+            "parcial",
+            "completo",
+            "nao_aplicavel"
+          ]
+        },
+        "checkin_a_partir": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null
+        },
+        "checkin_ate": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null
+        },
+        "checkout_ate": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null
+        },
+        "limite_hospedes": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "default": null,
+          "minimum": 0
+        },
+        "festas_eventos_permitidos": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "default": null
+        },
+        "visitantes_permitidos": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "default": null
+        },
+        "animais_permitidos": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "default": null
+        },
+        "fumar_permitido": {
+          "type": [
+            "boolean",
+            "null"
+          ],
+          "default": null
+        },
+        "horario_silencio_texto": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null
+        },
+        "regras_integral": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null
+        },
+        "seguranca_propriedade_texto": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null
+        },
+        "outras_restricoes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "default": ""
+          },
+          "default": []
+        }
+      },
+      "required": [
+        "cobertura",
+        "checkin_a_partir",
+        "checkin_ate",
+        "checkout_ate",
+        "limite_hospedes",
+        "festas_eventos_permitidos",
+        "visitantes_permitidos",
+        "animais_permitidos",
+        "fumar_permitido",
+        "horario_silencio_texto",
+        "regras_integral",
+        "seguranca_propriedade_texto",
+        "outras_restricoes"
+      ],
+      "additionalProperties": false
+    },
+    "galeria": {
+      "type": "object",
+      "properties": {
+        "cobertura": {
+          "type": "string",
+          "default": "nao_verificado",
+          "description": "Completude desta secao, nao veracidade da declaracao do anfitriao.",
+          "enum": [
+            "nao_verificado",
+            "nao_capturado",
+            "parcial",
+            "completo",
+            "nao_aplicavel"
+          ]
+        },
+        "total_fotos_anunciado": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "default": null,
+          "minimum": 0
+        },
+        "total_fotos_capturado": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "default": null,
+          "minimum": 0
+        },
+        "total_fotos_nos_mosaicos": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "default": null,
+          "minimum": 0
+        },
+        "foto_capa_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "default": null
+        },
+        "mosaicos": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "arquivo": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null
+              },
+              "largura_px": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "default": null,
+                "minimum": 0
+              },
+              "altura_px": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "default": null,
+                "minimum": 0
+              },
+              "numeros_fotos": {
+                "type": "array",
+                "items": {
+                  "type": "integer",
+                  "default": 1,
+                  "minimum": 1
+                },
+                "default": []
+              }
+            },
+            "required": [
+              "arquivo",
+              "largura_px",
+              "altura_px",
+              "numeros_fotos"
+            ],
+            "additionalProperties": false
+          },
+          "default": []
+        },
+        "fotos": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "numero": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "default": null,
+                "minimum": 1
+              },
+              "url_original": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null
+              },
+              "legenda_original": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null
+              },
+              "ambiente_declarado": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null,
+                "description": "Somente rotulo do anuncio, sem classificacao visual inferida."
+              },
+              "mosaico_arquivo": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "default": null,
+                "description": "Nome exato da imagem enviada ao chat."
+              },
+              "posicao_no_mosaico": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "default": null,
+                "minimum": 1
+              }
+            },
+            "required": [
+              "numero",
+              "url_original",
+              "legenda_original",
+              "ambiente_declarado",
+              "mosaico_arquivo",
+              "posicao_no_mosaico"
+            ],
+            "additionalProperties": false
+          },
+          "default": []
+        },
+        "observacoes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "default": ""
+          },
+          "default": []
+        }
+      },
+      "required": [
+        "cobertura",
+        "total_fotos_anunciado",
+        "total_fotos_capturado",
+        "total_fotos_nos_mosaicos",
+        "foto_capa_url",
+        "mosaicos",
+        "fotos",
+        "observacoes"
+      ],
+      "additionalProperties": false
+    },
+    "texto_complementar": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "default": null,
+      "description": "Texto relevante nao mapeado, sem menu, rodape, repeticoes, scripts ou dados pessoais desnecessarios."
+    }
+  },
+  "required": [
+    "schema_version",
+    "airbnb_id",
+    "url",
+    "titulo",
+    "captura",
+    "coleta_original",
+    "anuncio",
+    "reserva",
+    "localizacao",
+    "capacidade",
+    "comodidades",
+    "avaliacoes",
+    "anfitriao",
+    "regras",
+    "galeria",
+    "texto_complementar"
+  ],
+  "additionalProperties": false
+}

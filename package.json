@@ -1,0 +1,24 @@
+{
+  "name": "rogeriobnb",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.12.0" },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "dados:atualizar": "node scripts/importar-dados.mjs"
+  },
+  "dependencies": {
+    "@vercel/analytics": "2.0.1",
+    "lucide-react": "1.67.0",
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "react-router": "8.3.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "6.2.1",
+    "vite": "8.3.5"
+  }
+}

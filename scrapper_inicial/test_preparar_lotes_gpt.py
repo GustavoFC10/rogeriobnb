@@ -1,0 +1,146 @@
+import base64
+import json
+import tempfile
+import unittest
+from html import escape
+from pathlib import Path
+
+from scrapper_inicial.preparar_lotes_gpt import MODELO_PADRAO, ler_json, montar_dados
+
+
+class NormalizacaoAnuncioTest(unittest.TestCase):
+    def normalizar(
+        self, descricao, *, titulo="Casa no Balneário Ipanema", camas="Quarto 1\n1 cama de casal",
+        quadro="Reservar\nVocê ainda não será cobrado",
+        politica="Cancelamento gratuito antes de 7 de janeiro",
+        politica_quadro="Cancelamento gratuito antes de 7 de janeiro",
+        regras="Check-in: 15:00 - 19:00\nCheckout antes das 10:00",
+        perfil="3 anos de hospedagem\nTaxa de resposta: 100%\nResponde em até 1 hora",
+        animais=True, elegibilidade=None,
+    ):
+        identificador = base64.b64encode(b"DemandStayListing:101").decode()
+        consulta = {
+            "variables": {
+                "demandStayListingId": identificador,
+                "dateRange": {"startDate": "2027-02-06", "endDate": "2027-02-09"},
+                "guestCounts": {"numberOfAdults": 8},
+            },
+            "data": {"node": {
+                "petPolicy": {"isAllowed": animais},
+                "pdpPresentation": {"bookIt": {"availability": {"eligibility": elegibilidade}}},
+            }},
+        }
+        estado = json.dumps({"niobeClientData": [["StaysPdpSections:{}", consulta]]})
+        html = (
+            f"<h1>{escape(titulo)}</h1><script id='data-deferred-state-0' type='application/json'>{estado}</script>"
+            '<button data-testid="homes-pdp-cta-btn">Reservar</button>'
+        )
+        texto = "\n".join([
+            titulo, "Anfitriã(o): Anfitrião de exemplo", "3 anos hospedando",
+            "Sobre este espaço", descricao, "Onde você vai dormir", camas,
+            "O que esse lugar oferece", "Cozinha", "Mostrar todas as 15 comodidades",
+            "Total: R$ 1.996", "CHECK-IN", "06/02/2027", "CHECKOUT", "09/02/2027", "HÓSPEDES", "8 hóspedes",
+            politica_quadro, quadro, "Denunciar este anúncio",
+            "Onde você estará", "Pontal do Paraná, Paraná, Brasil", "Conheça seu anfitrião", perfil,
+            "O que você deve saber", regras, politica, "Mais acomodações nas proximidades",
+            "Outra casa a 700 m da praia no Balneário Canoas",
+        ])
+        captura = {"airbnb_id": "101", "capturado_em_utc": "2026-12-07T00:00:00Z", "pagina": {"texto": texto}}
+        with tempfile.TemporaryDirectory() as pasta:
+            caminho = Path(pasta)
+            pagina = caminho / "pagina.html"
+            pagina.write_text(html, encoding="utf-8")
+            return montar_dados(captura, {}, ler_json(MODELO_PADRAO), caminho, pagina, caminho / "galeria.html", None)
+
+    def test_normaliza_declaracoes_e_ignora_imoveis_sugeridos(self):
+        dados = self.normalizar(
+            "A 450 metros do mar. Casa com 2 suítes. Garagem para 1 carro médio.",
+            camas="Quarto 1\n1 cama de casal\n1 colchão extra\nSala de estar\n1 sofá-cama",
+        )
+        self.assertEqual(dados["localizacao"]["distancia_praia_m_declarada"], 450)
+        self.assertEqual(dados["localizacao"]["bairro_balneario"], "Ipanema")
+        self.assertEqual(dados["capacidade"]["suites"], 2)
+        camas = dados["capacidade"]["distribuicao_camas"]
+        self.assertEqual([ambiente["ambiente"] for ambiente in camas], ["Quarto 1", "Sala de estar"])
+        self.assertEqual([cama["tipo"] for cama in camas[0]["camas"]], ["cama de casal", "colchão extra"])
+        self.assertEqual(dados["comodidades"]["detalhes"]["vagas_estacionamento"], 1)
+        self.assertTrue(dados["comodidades"]["destaques_normalizados"]["garagem"])
+        self.assertEqual(dados["reserva"]["disponibilidade"], "oferta_exibida")
+        self.assertTrue(dados["reserva"]["botao_reservar_habilitado"])
+        self.assertEqual(dados["reserva"]["cancelamento_gratuito_ate"], "2027-01-07")
+        self.assertEqual(dados["regras"]["checkin_a_partir"], "15:00")
+        self.assertEqual(dados["regras"]["checkin_ate"], "19:00")
+        self.assertEqual(dados["regras"]["checkout_ate"], "10:00")
+        self.assertTrue(dados["regras"]["animais_permitidos"])
+        self.assertEqual(dados["anfitriao"]["tempo_hospedando_texto"], "3 anos")
+        self.assertEqual(dados["anfitriao"]["taxa_resposta_pct"], 100)
+        self.assertEqual(dados["anfitriao"]["tempo_resposta_texto"], "Responde em até 1 hora")
+        self.assertNotIn("Outra casa", dados["texto_complementar"])
+
+    def test_suprime_valores_concorrentes(self):
+        dados = self.normalizar(
+            "No Balneário Canoas: a 0,5 km da praia. Garagem para 2 carros. Casa com 1 suíte.\n"
+            "Garagem para 3 carros. São 2 suítes. Não aceita animais de estimação.",
+            titulo="Casa no Balneário Ipanema a 300 m do mar",
+            camas="Quarto 1\n1 cama de casal\nQuarto 1\n2 camas de solteiro",
+            quadro="Reservar\nVocê ainda não será cobrado\nEssas datas não estão disponíveis",
+            politica="Cancelamento gratuito antes de 9 de janeiro",
+            regras="Check-in: 15:00 - 19:00\nCheck-in depois das 16:00\nCheckout antes das 10:00\nCheckout antes das 12:00",
+            perfil="5 anos de hospedagem\nTaxa de resposta: 100%\nTaxa de resposta: 90%\nResponde em até 1 hora\nResponde em até um dia",
+        )
+        self.assertIsNone(dados["localizacao"]["distancia_praia_m_declarada"])
+        self.assertIsNone(dados["localizacao"]["distancia_praia_texto"])
+        self.assertIsNone(dados["localizacao"]["bairro_balneario"])
+        self.assertIsNone(dados["capacidade"]["suites"])
+        self.assertEqual(dados["capacidade"]["distribuicao_camas"], [])
+        self.assertIsNone(dados["comodidades"]["detalhes"]["vagas_estacionamento"])
+        self.assertEqual(dados["reserva"]["disponibilidade"], "nao_verificado")
+        self.assertIsNone(dados["reserva"]["politica_cancelamento_texto"])
+        self.assertIsNone(dados["reserva"]["cancelamento_gratuito_ate"])
+        self.assertIsNone(dados["regras"]["checkin_a_partir"])
+        self.assertIsNone(dados["regras"]["checkin_ate"])
+        self.assertIsNone(dados["regras"]["checkout_ate"])
+        self.assertIsNone(dados["regras"]["animais_permitidos"])
+        self.assertIsNone(dados["anfitriao"]["tempo_hospedando_texto"])
+        self.assertIsNone(dados["anfitriao"]["taxa_resposta_pct"])
+        self.assertIsNone(dados["anfitriao"]["tempo_resposta_texto"])
+        self.assertTrue(all(item["valor_original"] is None and item["valor_capturado"] is None
+                            for item in dados["captura"]["divergencias"]))
+
+    def test_unidades_equivalentes_e_politicas_explicitas(self):
+        dados = self.normalizar(
+            "A 0,45 km da praia. Casa com suíte. Bairro tranquilo.",
+            titulo="Casa a 450 m do mar", quadro="Essas datas não estão disponíveis\nAlterar datas",
+            regras="Check-in flexível\nCheckout rápido", animais=False,
+        )
+        self.assertEqual(dados["localizacao"]["distancia_praia_m_declarada"], 450)
+        self.assertIsNone(dados["localizacao"]["bairro_balneario"])
+        self.assertIsNone(dados["capacidade"]["suites"])
+        self.assertEqual(dados["reserva"]["disponibilidade"], "indisponivel")
+        self.assertIsNone(dados["regras"]["checkin_a_partir"])
+        self.assertIsNone(dados["regras"]["checkout_ate"])
+        self.assertFalse(dados["regras"]["animais_permitidos"])
+
+    def test_faixa_de_distancia_e_restricao_de_reserva(self):
+        dados = self.normalizar(
+            "Entre 200 e 400 metros da praia.", quadro="Reserva mediante análise",
+            animais=None, elegibilidade="EXPERIENCED_GUESTS_ONLY",
+        )
+        self.assertIsNone(dados["localizacao"]["distancia_praia_m_declarada"])
+        self.assertIn("200 e 400", dados["localizacao"]["distancia_praia_texto"])
+        self.assertEqual(dados["reserva"]["disponibilidade"], "restricao_reserva")
+        self.assertIsNone(dados["regras"]["animais_permitidos"])
+
+    def test_varias_praias_e_prazo_relativo(self):
+        dados = self.normalizar(
+            "A 300 metros da Praia de Ipanema e a 300 metros da Praia de Leste.",
+            politica="Cancelamento gratuito por 24 horas.", politica_quadro="Cancelamento gratuito por 24 horas.",
+        )
+        self.assertIsNone(dados["localizacao"]["distancia_praia_m_declarada"])
+        self.assertIsNone(dados["localizacao"]["praia_nome_declarado"])
+        self.assertIsNone(dados["reserva"]["cancelamento_gratuito_ate"])
+        self.assertIn("por 24 horas", dados["reserva"]["politica_cancelamento_texto"])
+
+
+if __name__ == "__main__":
+    unittest.main()

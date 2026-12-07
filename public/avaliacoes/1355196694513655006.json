@@ -1,0 +1,220 @@
+{
+  "airbnb_id": "1355196694513655006",
+  "titulo": "Apartamento em Matinhos andar térreo",
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta de reserva exibida para 8 hóspedes entre 06/02 e 09/02/2027.",
+      "Total capturado dentro do teto de R$ 2.400.",
+      "Capacidade anunciada no texto complementar comporta pelo menos oito hóspedes."
+    ],
+    "pendencias": [
+      "Reconfirmar disponibilidade, total final e regras integrais antes de reservar.",
+      "Confirmar camas e colchões para oito.",
+      "Confirmar chuveiro e água quente, ventilação e horários.",
+      "Confirmar uso privativo do pátio, churrasqueira e estacionamento.",
+      "Confirmar contratação pela plataforma e condições finais."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1500,
+    "por_pessoa_brl": 187.5,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "estrutura_conforto": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A sala integrada e a cozinha com bancada em L fornecem base funcional, mas a infraestrutura é simples. Um único banheiro, água quente marcada indisponível e necessidade de levar todo o enxoval tornam o uso coletivo menos confortável.",
+      "pontos_positivos": [
+        "Cozinha com geladeira, bancada e utensílios declarados",
+        "Wi-Fi e máquina de lavar",
+        "Sala com sofás e mesa/balcão"
+      ],
+      "pontos_negativos": [
+        "Água quente e itens básicos marcados indisponíveis",
+        "Não fornece roupas de cama, travesseiros e toalhas",
+        "Um banheiro"
+      ],
+      "evidencias": [
+        "Galeria: sala, cozinha e quartos",
+        "Descrição e lista de comodidades no texto complementar"
+      ]
+    },
+    "localizacao": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O acesso à praia a poucos passos é sustentado pela descrição e por relatos de hóspedes; o bairro tranquilo também é mencionado. A falta de informações sobre comércio impede afirmar conveniência completa.",
+      "pontos_positivos": [
+        "60 metros da praia declarados",
+        "Relatos de proximidade e tranquilidade",
+        "Localização 4,9/5"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral, destaque de proximidade",
+        "Avaliações 1, 3 e 4",
+        "Texto complementar: localização 4,9/5"
+      ]
+    },
+    "lazer_convivencia": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A sala com sofás e mesa e o pátio térreo com churrasqueira aparente e mobiliário plástico oferecem possibilidades reais de convívio. A área externa é modesta e sua exclusividade não é comprovada, restringindo a avaliação.",
+      "pontos_positivos": [
+        "Pátio com mesa e cadeiras visíveis",
+        "Churrasqueira aparente na parede externa",
+        "Sala integrada e Wi-Fi"
+      ],
+      "pontos_negativos": [
+        "Acabamento externo bruto e área parcialmente pavimentada",
+        "Poucos assentos demonstrados",
+        "Privacidade do pátio não esclarecida"
+      ],
+      "evidencias": [
+        "Galeria: sala, pátio com mesa e abertura de churrasqueira",
+        "Descrição: sala ampla"
+      ]
+    },
+    "capacidade_distribuicao": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três quartos ajudam a separar o grupo, mas quatro camas anunciadas não demonstram oito lugares confortáveis. Fotos mostram camas e colchões sobrepostos, sem confirmar a distribuição. O banheiro único é uma concessão clara.",
+      "pontos_positivos": [
+        "Três quartos",
+        "Capacidade anunciada para nove",
+        "Acesso térreo"
+      ],
+      "pontos_negativos": [
+        "Inventário de lugares para dormir incompleto",
+        "Possível uso de colchões adicionais",
+        "Banheiro único"
+      ],
+      "evidencias": [
+        "Cabeçalho: 9 hóspedes, 3 quartos, 4 camas e 1 banheiro",
+        "Galeria: camas e colchões sobrepostos",
+        "Descrição: até 9 acomodados"
+      ]
+    },
+    "conservacao_estetica": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Interiores neutros, pisos uniformes e sofás compõem ambientes simples e utilizáveis. A fachada e o pátio apresentam acabamentos rudimentares, mas os comentários específicos de limpeza e organização sustentam conservação interna razoável.",
+      "pontos_positivos": [
+        "Relatos de limpeza e organização",
+        "Móveis de armazenamento nos quartos",
+        "Sala visualmente organizada"
+      ],
+      "pontos_negativos": [
+        "Exterior com acabamento bruto",
+        "Mobiliário e colchões simples"
+      ],
+      "evidencias": [
+        "Galeria: sala, armários, cozinha e área externa",
+        "Avaliações 3 e 4; limpeza 4,7/5"
+      ]
+    },
+    "confiabilidade_anuncio": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Os comentários geralmente corroboram localização, limpeza e atendimento, embora a exatidão tenha nota moderada e o inventário das camas permaneça incompleto. A taxa de resposta de 50% e a divulgação de contratação direta exigem cautela.",
+      "pontos_positivos": [
+        "Sete avaliações, média 4,57",
+        "Relatos de atendimento e limpeza",
+        "Check-in avaliado em 5/5"
+      ],
+      "pontos_negativos": [
+        "Exatidão do anúncio 4,3/5",
+        "Taxa de resposta 50%",
+        "Descrição e foto divulgam contato e preço direto"
+      ],
+      "evidencias": [
+        "Texto complementar: notas por categoria e anfitriã",
+        "Avaliações 1 a 6",
+        "Descrição integral e galeria externa"
+      ]
+    },
+    "custo_beneficio": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "R$ 187,50 por pessoa é defensável pela localização muito próxima ao mar, três quartos e possibilidade de convivência térrea. A falta de enxoval, água quente não oferecida e incerteza de camas e área externa reduzem o benefício.",
+      "pontos_positivos": [
+        "Total de R$ 1.500",
+        "Acesso imediato à praia segundo anúncio",
+        "Pátio e sala para convivência simples"
+      ],
+      "pontos_negativos": [
+        "Possível necessidade de levar colchões e enxoval",
+        "Água quente marcada indisponível",
+        "Exclusividade do pátio incerta"
+      ],
+      "evidencias": [
+        "Quadro de reserva: R$ 1.500",
+        "Descrição, comodidades e galeria"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala e área de jantar",
+      "Cozinha",
+      "Três quartos",
+      "Pátio térreo com mesa",
+      "Fachada e acesso gradeado"
+    ],
+    "observacoes": [
+      "Sala tem sofás e bancada/mesa, mas não demonstra oito assentos simultâneos.",
+      "Cozinha em L tem superfície de preparo e geladeira, parte inferior da bancada aberta.",
+      "Quartos com armários grandes e camas/colchões de aparência básica.",
+      "Pátio externo tem mesa plástica e abertura compatível com churrasqueira, junto ao edifício de vários pavimentos."
+    ],
+    "limitacoes": [
+      "Banheiro não fotografado.",
+      "Não se verifica funcionamento de chuveiro, climatização ou número de lugares em camas.",
+      "Área externa pode ser compartilhada; churrasqueira não declarada na lista capturada."
+    ]
+  },
+  "parecer": {
+    "resumo": "Unidade térrea simples e muito próxima ao mar, com algum espaço externo para conviver, mas infraestrutura limitada para oito.",
+    "experiencia_esperada": "Base prática para praia e refeições informais, com necessidade de levar itens pessoais e confirmar camas e condições do banheiro.",
+    "principais_pontos_positivos": [
+      "Praia a poucos passos",
+      "Três quartos e acesso térreo",
+      "Relatos de limpeza e localização"
+    ],
+    "principais_pontos_negativos": [
+      "Banheiro único e água quente indisponível segundo anúncio",
+      "Enxoval não fornecido",
+      "Lugares de dormir e privacidade externa não esclarecidos"
+    ],
+    "diferenciais": [
+      "Pátio térreo com mesa e churrasqueira aparente"
+    ],
+    "riscos": [
+      "Possível improvisação no alojamento de oito",
+      "Contato direto divulgado; confirmar contratação protegida pela plataforma",
+      "Detectores não disponibilizados/informados"
+    ],
+    "divergencias": [
+      "Capacidade estruturada 8, cabeçalho 9 e descrição permite até 12; não impede oito.",
+      "Quatro camas anunciadas sem distribuição, não permitem confirmar oito lugares.",
+      "Churrasqueira aparente nas fotos, não confirmada textualmente.",
+      "Diária direta divulgada difere do preço da plataforma; utilizado o total capturado."
+    ],
+    "pendencias": [
+      "Confirmar camas e colchões para oito.",
+      "Confirmar chuveiro e água quente, ventilação e horários.",
+      "Confirmar uso privativo do pátio, churrasqueira e estacionamento.",
+      "Confirmar contratação pela plataforma e condições finais."
+    ]
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "airbnb_id": "1292687895176537802",
+  "titulo": "Casa com 3 Quartos a 400m do Mar",
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta de reserva exibida para 8 hóspedes, de 06/02/2027 a 09/02/2027.",
+      "Total capturado de R$ 1640.00, dentro do teto de R$ 2.400.",
+      "Capacidade anunciada no texto do anúncio comporta oito hóspedes; nenhuma restrição incompatível foi comprovada."
+    ],
+    "pendencias": [
+      "Reconfirmar disponibilidade, preço final e taxas antes de reservar.",
+      "Consultar regras integrais da casa, não capturadas.",
+      "Confirmar capacidade real (9 no cabeçalho, 8 no campo normalizado)."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1640,
+    "por_pessoa_brl": 205,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "estrutura_conforto": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Os três quartos, dois banheiros declarados e cozinha com área de preparo externa favorecem uma rotina coletiva organizada. Os ventiladores de parede visíveis oferecem suporte térmico, mas a sala é pouco mobiliada e a mesa interna não demonstra lugares para todos. A cobertura da garagem ajuda no apoio diário.",
+      "pontos_positivos": [
+        "Ventiladores visíveis nos quartos",
+        "Cozinha interna e bancada de apoio externa",
+        "Dois banheiros declarados e garagem para até três carros"
+      ],
+      "pontos_negativos": [
+        "Poucos assentos na sala e na mesa interna",
+        "Equipagem detalhada da cozinha e ventilação de todos os quartos não confirmadas"
+      ],
+      "evidencias": [
+        "Galeria: sofá, TV, cozinha com fogão, geladeira e bancada, ventiladores de parede",
+        "Descrição: garagem para até três carros e três quartos",
+        "Avaliações 1, 2 e 6: casa organizada e bem cuidada"
+      ]
+    },
+    "localizacao": {
+      "nota": 8.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "A distância declarada de 400 metros do mar e o acesso a mercados, padarias e restaurantes permitem uma estadia com menor dependência de carro. Relatos independentes corroboram a conveniência da localização. Não há evidência de acesso excepcionalmente imediato ou de todas as atividades desejadas para justificar nota máxima.",
+      "pontos_positivos": [
+        "Praia acessível a pé",
+        "Comércio alimentar e restaurantes próximos",
+        "Localização corroborada por hóspedes"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Título: 400 m do mar; descrição: cinco minutos a pé da praia, dez do centro",
+        "Destaque: cerca de dez minutos a pé da Praia do Leste",
+        "Avaliações 2 e 6: localização excelente, mercados e padaria próximos",
+        "Texto complementar: localização 5,0/5"
+      ]
+    },
+    "lazer_convivencia": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A churrasqueira coberta com bancada, o quintal e a garagem aberta permitem reunir o grupo para refeições e conversas, inclusive em chuva. O espaço externo é um recurso efetivo, mas parte da cobertura serve ao estacionamento e a mobília interna é limitada para lazer coletivo.",
+      "pontos_positivos": [
+        "Churrasqueira coberta e bancada de apoio",
+        "Quintal aberto com vegetação",
+        "Possibilidade de refeições ao ar livre"
+      ],
+      "pontos_negativos": [
+        "Área de estar interna com poucos assentos",
+        "Garagem compartilha a área coberta; mobiliário para oito não demonstrado"
+      ],
+      "evidencias": [
+        "Galeria: bancada verde, churrasqueira, quintal e garagem com mesa ao fundo",
+        "Descrição e destaque: área de jantar ao ar livre e churrasco"
+      ]
+    },
+    "capacidade_distribuicao": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três quartos visualizados com camas de casal e de solteiro sugerem capacidade de oito sem improviso importante, e dois banheiros anunciados reduzem gargalos. Há, porém, inconsistência entre o total de quatro camas cadastrado e as fotos de três quartos, além de repetição de imagem de banheiro.",
+      "pontos_positivos": [
+        "Três dormitórios separados com camas de casal e solteiro visíveis",
+        "Dois banheiros declarados"
+      ],
+      "pontos_negativos": [
+        "Inventário exato de camas ainda não confirmado",
+        "Segundo banheiro não demonstrado de maneira independente"
+      ],
+      "evidencias": [
+        "Cabeçalho: 9 hóspedes, 3 quartos, 4 camas, 2 banheiros",
+        "Seção de dormir: dois quartos com cama de casal e de solteiro",
+        "Galeria: terceiro quarto também parece ter cama de casal e individual; rótulos de banheiro repetem a mesma imagem"
+      ]
+    },
+    "conservacao_estetica": {
+      "nota": 6.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "O interior é simples, porém os pisos brilhantes, paredes claras e banheiro com divisória de box dão aparência de manutenção adequada. A decoração é mínima e parte do quintal é pouco elaborada, sem sinal evidente de precariedade. Os relatos de limpeza reforçam a impressão visual.",
+      "pontos_positivos": [
+        "Ambientes claros, desobstruídos e revestimentos de fácil limpeza",
+        "Banheiro com box/divisória",
+        "Relatos reiterados de limpeza e organização"
+      ],
+      "pontos_negativos": [
+        "Decoração e mobiliário pouco elaborados",
+        "Quintal de acabamento simples"
+      ],
+      "evidencias": [
+        "Galeria: paredes brancas, pisos cerâmicos, banheiro com divisória, fachada verde e terreno aberto",
+        "Avaliações 1, 2 e 6: limpeza e conservação",
+        "Texto complementar: limpeza 5,0/5"
+      ]
+    },
+    "confiabilidade_anuncio": {
+      "nota": 8.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "As 13 avaliações de cinco estrelas e os relatos específicos de limpeza, exatidão, comércio próximo e atenção dos anfitriões sustentam confiança elevada. A condição de Superhost reforça o conjunto. A taxa de resposta de 70% e a apresentação parcial de camas e banheiros impedem considerar a documentação excepcionalmente completa.",
+      "pontos_positivos": [
+        "Histórico de 13 avaliações, todas cinco estrelas",
+        "Superhost e preferido dos hóspedes",
+        "Relatos concretos de correspondência com o anúncio"
+      ],
+      "pontos_negativos": [
+        "Taxa de resposta anunciada de 70%",
+        "Inventário de camas e segundo banheiro merecem confirmação"
+      ],
+      "evidencias": [
+        "Avaliações 1 a 6; avaliação 5 confirma correspondência à descrição",
+        "Texto complementar: exatidão e comunicação 5,0/5, check-in 4,9/5",
+        "Perfil do anfitrião: Superhost, dois anos, taxa de resposta 70%"
+      ]
+    },
+    "custo_beneficio": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A R$ 205 por pessoa, a casa oferece localização muito conveniente, três quartos, churrasqueira e dois banheiros anunciados, com forte histórico favorável. O valor é coerente com uma estadia de boa qualidade sem exigir o teto, embora o mobiliário básico e a necessidade de esclarecer as camas limitem a vantagem.",
+      "pontos_positivos": [
+        "Preço intermediário com margem de R$ 760 até o teto",
+        "Localização e confiabilidade bem sustentadas",
+        "Estrutura de churrasco e divisão em quartos"
+      ],
+      "pontos_negativos": [
+        "Lazer e mobiliário simples",
+        "Distribuição completa ainda precisa ser confirmada"
+      ],
+      "evidencias": [
+        "Reserva: total R$ 1.640 para oito pessoas",
+        "Galeria e descrição: três quartos, churrasqueira e quintal",
+        "Comentários sobre limpeza, exatidão e proximidade do comércio"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha",
+      "Área de churrasco coberta",
+      "Quartos 1 a 3",
+      "Banheiros rotulados 1 e 2",
+      "Fachada",
+      "Quintal",
+      "Garagem"
+    ],
+    "observacoes": [
+      "Os três quartos parecem ter arranjo de camas que permite separar pequenos grupos; ventiladores de parede aparecem em alguns ambientes.",
+      "A sala oferece sofá e TV, porém pouco mobiliário para oito pessoas permanecerem sentadas.",
+      "A área de churrasco tem cobertura e bancada útil para preparar alimentos, e o quintal oferece espaço aberto adicional.",
+      "As duas imagens rotuladas como banheiros mostram praticamente a mesma composição; não é possível confirmar visualmente dois banheiros distintos."
+    ],
+    "limitacoes": [
+      "Sobreposições de botões em algumas fotos ocultam detalhes.",
+      "Não é possível confirmar a contagem total das camas e a quantidade de assentos na área externa.",
+      "A segunda instalação sanitária não está demonstrada independentemente."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa simples, bem avaliada e com localização muito conveniente, oferecendo boa funcionalidade para uma viagem de praia sem esgotar o orçamento.",
+    "experiencia_esperada": "Favorece idas à praia e ao comércio a pé, refeições coletivas e churrasco coberto; a convivência interna é mais básica do que a externa.",
+    "principais_pontos_positivos": [
+      "Praia e serviços próximos corroborados",
+      "Histórico consistente de satisfação",
+      "Três quartos e churrasqueira"
+    ],
+    "principais_pontos_negativos": [
+      "Sala com poucos assentos",
+      "Configuração de camas e segundo banheiro não plenamente demonstrados"
+    ],
+    "diferenciais": [
+      "Localização com menor necessidade de carro",
+      "Garagem declarada para até três carros",
+      "Superhost com histórico de avaliações integralmente cinco estrelas"
+    ],
+    "riscos": [
+      "Detectores de fumaça e monóxido de carbono explicitamente não disponíveis.",
+      "Taxa de resposta de 70% apesar dos elogios à comunicação."
+    ],
+    "divergencias": [
+      "Campo normalizado indica oito hóspedes e cabeçalho nove.",
+      "Quatro camas no cabeçalho e seção de dormir parcial; a galeria sugere camas adicionais no terceiro quarto.",
+      "Fotos de banheiros 1 e 2 repetem a mesma imagem ou composição."
+    ],
+    "pendencias": [
+      "Confirmar número e distribuição das camas montadas e segundo banheiro.",
+      "Confirmar ventiladores em todos os quartos, roupas de cama, utensílios e assentos externos.",
+      "Consultar regras de convivência e taxas finais."
+    ]
+  }
+}

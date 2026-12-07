@@ -1,0 +1,214 @@
+{
+  "airbnb_id": "1282766369477131709",
+  "titulo": "lar abençoado por Deus",
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta de reserva exibida para 8 hóspedes, de 06/02/2027 a 09/02/2027.",
+      "Total capturado de R$ 1400.00, dentro do teto de R$ 2.400.",
+      "Capacidade anunciada no texto do anúncio comporta oito hóspedes; nenhuma restrição incompatível foi comprovada."
+    ],
+    "pendencias": [
+      "Reconfirmar disponibilidade, preço final e taxas antes de reservar.",
+      "Consultar regras integrais da casa, não capturadas.",
+      "Confirmar capacidade real (9 no cabeçalho, 10 no campo normalizado).",
+      "Esclarecer divergência reportada por hóspede e regras de monitoramento."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1400,
+    "por_pessoa_brl": 175,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "estrutura_conforto": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha com balcão amplo e as áreas de jantar envidraçadas sugerem uma rotina coletiva razoavelmente funcional. A sala tem poucos assentos confortáveis e um único banheiro declarado cria um gargalo. Equipamentos térmicos e qualidade do banheiro não estão documentados.",
+      "pontos_positivos": [
+        "Balcão de cozinha espaçoso",
+        "Áreas de jantar e luz natural",
+        "Máquina de lavar declarada"
+      ],
+      "pontos_negativos": [
+        "Um banheiro para oito",
+        "Sala com sofá e poltrona, insuficientes para acomodar todos confortavelmente",
+        "Conforto térmico não demonstrado"
+      ],
+      "evidencias": [
+        "Galeria: cozinha com bancada e bancos, sala de estar e duas vistas de jantar",
+        "Texto complementar: máquina de lavar, cozinha e um banheiro",
+        "Avaliação 2 descreve residência simples e organizada"
+      ]
+    },
+    "localizacao": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Cinco quadras do mar e a proximidade declarada de praça e ciclovia tornam a localização promissora. A nota de localização dos hóspedes é baixa, porém sem relato específico que permita identificar a dificuldade; é prudente considerar a conveniência ainda não plenamente corroborada.",
+      "pontos_positivos": [
+        "Praia anunciada a cinco quadras",
+        "Praça Magaly Costa e ciclovia próximas segundo destaque"
+      ],
+      "pontos_negativos": [
+        "Localização recebeu 3,3/5 em apenas três avaliações",
+        "Acesso ao comércio e trajeto efetivo não confirmados"
+      ],
+      "evidencias": [
+        "Descrição: cinco quadras do mar",
+        "Destaques: cinco minutos a pé da praça e ciclovia",
+        "Texto complementar: localização 3,3/5"
+      ]
+    },
+    "lazer_convivencia": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "As áreas de jantar com grandes janelas e o balcão da cozinha dão potencial para refeições em grupo. A churrasqueira coberta anunciada agregaria lazer, mas não aparece na galeria; sua dimensão, mobiliário e integração com o restante da casa permanecem incertos.",
+      "pontos_positivos": [
+        "Cozinha integrada a balcão com bancos",
+        "Área de jantar iluminada",
+        "Churrasqueira coberta declarada"
+      ],
+      "pontos_negativos": [
+        "Sala de estar com poucos lugares confortáveis",
+        "Área de churrasco não documentada visualmente"
+      ],
+      "evidencias": [
+        "Galeria: sofá, poltrona, balcão, mesa e janelas amplas",
+        "Destaque do anúncio: churrasqueira coberta"
+      ]
+    },
+    "capacidade_distribuicao": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cinco quartos anunciados favorecem a privacidade, e quatro aparecem separados na galeria. Há camas de casal e solteiro em espaços relativamente compactos. O único banheiro e a falta de visualização do quinto quarto limitam a segurança de uma distribuição confortável para oito.",
+      "pontos_positivos": [
+        "Cinco quartos declarados",
+        "Quatro dormitórios distintos apresentados",
+        "Seis camas declaradas"
+      ],
+      "pontos_negativos": [
+        "Um banheiro para todos",
+        "Quinto quarto e arranjo completo das camas não visualizados",
+        "Circulação apertada em alguns quartos"
+      ],
+      "evidencias": [
+        "Cabeçalho: 9 hóspedes, 5 quartos, 6 camas, 1 banheiro",
+        "Galeria: quartos 1 a 4, camas individuais e de casal"
+      ]
+    },
+    "conservacao_estetica": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O interior tem aparência de residência habitual, com mobiliário simples e superfícies de acabamento heterogêneo. As janelas valorizam a área de refeições, enquanto quartos e sala têm apresentação bastante básica. Os relatos não comprovam falta de limpeza.",
+      "pontos_positivos": [
+        "Área de jantar com luz natural",
+        "Relato de organização da casa"
+      ],
+      "pontos_negativos": [
+        "Acabamento e apresentação visual irregulares",
+        "Mobiliário simples e pouco uniforme"
+      ],
+      "evidencias": [
+        "Galeria: paredes com acabamento heterogêneo na sala, sofá com capa, quartos simples",
+        "Avaliação 2: tudo organizado; limpeza 4,0/5 no texto complementar"
+      ]
+    },
+    "confiabilidade_anuncio": {
+      "nota": 4,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A reclamação explícita de que a descrição não corresponde à realidade é relevante, especialmente em um universo de três avaliações. Dois hóspedes tiveram experiências favoráveis e elogiaram a anfitriã, mas não eliminam a incerteza sobre os itens efetivamente entregues.",
+      "pontos_positivos": [
+        "Dois relatos de cinco estrelas",
+        "Anfitriã elogiada inclusive pelo hóspede insatisfeito",
+        "Resposta anunciada de 100% em até uma hora"
+      ],
+      "pontos_negativos": [
+        "Uma avaliação de duas estrelas por divergência da descrição",
+        "Exatidão 3,7/5 e histórico pequeno",
+        "Descrição curta e galeria sem parte dos ambientes anunciados"
+      ],
+      "evidencias": [
+        "Avaliação 3, novembro de 2024: descrição não corresponde à realidade",
+        "Avaliações 1 e 2: experiências positivas",
+        "Texto complementar: nota geral 4,0/5 em 3 avaliações, exatidão 3,7/5"
+      ]
+    },
+    "custo_beneficio": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "R$ 175 por pessoa deixa margem significativa para a viagem e remunera uma casa com vários quartos e áreas de refeições. A relação é potencialmente boa, mas o banheiro único, a localização pouco corroborada e o relato de inexatidão impedem tratar a oferta como oportunidade segura.",
+      "pontos_positivos": [
+        "Preço na faixa intermediária inferior",
+        "Privacidade potencial e áreas de refeição úteis"
+      ],
+      "pontos_negativos": [
+        "Um banheiro e risco de divergência do anúncio",
+        "Conforto térmico e churrasqueira não comprovados"
+      ],
+      "evidencias": [
+        "Reserva: R$ 1.400 para o grupo",
+        "Galeria e cabeçalho: quatro dormitórios visíveis, cinco declarados",
+        "Avaliação 3 e notas de exatidão/localização"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha",
+      "Área de jantar",
+      "Quartos 1 a 4"
+    ],
+    "observacoes": [
+      "Balcão amplo com bancos permite apoio ao preparo e serviço de refeições.",
+      "Janelas grandes na área de jantar dão luz natural e tornam o ambiente mais agradável.",
+      "Sala de estar tem um sofá e uma poltrona visíveis, não demonstrando capacidade confortável para oito.",
+      "Quartos mostram camas simples e alguma limitação de circulação."
+    ],
+    "limitacoes": [
+      "O quinto quarto, banheiro, exterior, estacionamento e churrasqueira não são mostrados.",
+      "Não é possível confirmar ventilação, equipamentos completos ou posição das câmeras."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa residencial simples com preço moderado e potencial de boa divisão dos quartos, mas evidência limitada e reclamação relevante de inexatidão.",
+    "experiencia_esperada": "Pode funcionar como base econômica com privacidade razoável para dormir e refeições em grupo; convém esclarecer o que será efetivamente disponibilizado.",
+    "principais_pontos_positivos": [
+      "Preço de R$ 175 por pessoa",
+      "Cinco quartos declarados",
+      "Cozinha com balcão e áreas de jantar"
+    ],
+    "principais_pontos_negativos": [
+      "Um banheiro",
+      "Reclamação de descrição divergente",
+      "Galeria incompleta em ambientes importantes"
+    ],
+    "diferenciais": [
+      "Distribuição potencial em cinco dormitórios",
+      "Área de jantar envidraçada"
+    ],
+    "riscos": [
+      "Uma avaliação negativa sem detalhes suficientes para saber o problema.",
+      "Descrição menciona monitoramento por câmeras sem informar posições; verificar privacidade.",
+      "Detectores não informados na seção de segurança."
+    ],
+    "divergencias": [
+      "Campo normalizado indica 10 hóspedes; cabeçalho informa 9. Ambos comportam oito.",
+      "Cinco quartos anunciados, quatro apresentados na galeria; não prova ausência do quinto."
+    ],
+    "pendencias": [
+      "Pedir fotos atuais do banheiro, quinto quarto, churrasqueira e exterior.",
+      "Confirmar distância ao mar, mercados, climatização e distribuição das seis camas.",
+      "Esclarecer câmeras, discrepância relatada e taxas."
+    ]
+  }
+}

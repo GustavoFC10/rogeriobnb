@@ -1,0 +1,773 @@
+"""Avalia lotes na interface web do ChatGPT e valida o arquivo gerado.
+
+Prévia: python scraper_chatgpt_avaliacao.py
+Execução: python scraper_chatgpt_avaliacao.py --executar --lote lote_01
+No Windows, abra o ChatGPT no Edge, deixe a janela em primeiro plano e pressione Shift+J.
+Modo alternativo: use --playwright para iniciar um navegador com perfil separado.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import math
+import os
+import re
+import shutil
+import subprocess
+import time
+from dataclasses import dataclass
+from pathlib import Path
+from tempfile import TemporaryDirectory
+from typing import TYPE_CHECKING
+from uuid import uuid4
+
+from rpa_base import PararExecucao, aguardar
+from rpa_base.cache import carregar_checkpoint, marcar_como_processado, salvar_checkpoint
+
+if TYPE_CHECKING:
+    from playwright.sync_api import Locator, Page
+    from rpa_base.edge_gui import Controle, EdgeAberto
+
+
+RAIZ = Path(__file__).resolve().parent
+PASTA_LOTES_PADRAO = RAIZ / "pacotes_gpt"
+PASTA_SAIDA_PADRAO = RAIZ / "avaliacoes_gpt"
+PROMPT_PADRAO = RAIZ / "Prompt original 2.txt"
+PASTA_PERFIS = Path(os.environ.get("LOCALAPPDATA") or Path.home()) / "rogeriobnb"
+NAVEGADOR_PADRAO = "msedge" if os.name == "nt" else "chromium"
+URL_CHATGPT = "https://chatgpt.com/"
+
+SELETOR_COMPOSITOR = '#prompt-textarea[contenteditable="true"], textarea#prompt-textarea'
+SELETOR_TURNO_USUARIO = '[data-message-author-role="user"]'
+SELETOR_TURNO_ASSISTENTE = '[data-message-author-role="assistant"]'
+SELETOR_PARAR = (
+    '[data-testid="stop-button"], button[aria-label*="Stop generating" i], '
+    'button[aria-label*="Parar de gerar" i], button[aria-label*="Interromper" i]'
+)
+SELETOR_COPIAR_TURNO = (
+    '[data-testid="copy-turn-action-button"], button[aria-label="Copy" i]:not(.markdown *), '
+    'button[aria-label="Copy response" i], button[aria-label="Copiar" i]:not(.markdown *), '
+    'button[aria-label="Copiar resposta" i]'
+)
+SELETOR_REMOVER_ANEXO = (
+    '[data-testid="remove-attachment"], button[aria-label*="Remove file" i], '
+    'button[aria-label*="Remove attachment" i], button[aria-label*="Remove image" i], '
+    'button[aria-label*="Remover arquivo" i], button[aria-label*="Remover anexo" i], '
+    'button[aria-label*="Remover imagem" i]'
+)
+
+
+@dataclass(frozen=True)
+class ParAvaliacao:
+    airbnb_id: str
+    lote: str
+    dados_json: Path
+    imagem_galeria: Path
+
+
+def argumentos() -> argparse.Namespace:
+    parser = argparse.ArgumentParser(description="Envia lotes para avaliação na interface web do ChatGPT.")
+    parser.add_argument("--lotes", type=Path, default=PASTA_LOTES_PADRAO)
+    parser.add_argument("--saida", type=Path, default=PASTA_SAIDA_PADRAO)
+    parser.add_argument("--prompt", type=Path, default=PROMPT_PADRAO)
+    parser.add_argument("--checkpoint", type=Path, help="Padrão: checkpoint.json na pasta de saída.")
+    parser.add_argument("--navegador", choices=("msedge", "chrome", "chromium"), default=NAVEGADOR_PADRAO,
+                        help=f"Navegador usado para o ChatGPT (padrão: {NAVEGADOR_PADRAO}).")
+    parser.add_argument("--perfil", type=Path, help="Diretório do perfil dedicado ao ChatGPT.")
+    parser.add_argument("--lote", help="Processa somente este lote, por exemplo lote_02.")
+    parser.add_argument("--airbnb-id", help="Avalia um único imóvel e grava uma saída individual.")
+    parser.add_argument("--downloads", type=Path, default=Path.home() / "Downloads",
+                        help="Pasta de downloads configurada no Edge, usada no modo GUI.")
+    parser.add_argument("--playwright", action="store_true", help="Usa o navegador com perfil separado.")
+    modo = parser.add_mutually_exclusive_group()
+    modo.add_argument("--login", action="store_true", help="Abre o navegador em modo normal para login manual no ChatGPT.")
+    modo.add_argument("--executar", action="store_true", help="Envia os lotes pendentes ao ChatGPT.")
+    parser.add_argument("--timeout-resposta", type=int, default=900)
+    parser.add_argument("--timeout-download", "--timeout-copia", type=int, default=60)
+    args = parser.parse_args()
+    if args.perfil is None:
+        sufixo = {"msedge": "-edge", "chrome": "-chrome", "chromium": ""}[args.navegador]
+        args.perfil = PASTA_PERFIS / f"chatgpt{sufixo}"
+    args.perfil = args.perfil.expanduser().resolve()
+    if min(args.timeout_resposta, args.timeout_download) < 1:
+        parser.error("Os limites de tempo devem ser positivos.")
+    return args
+
+
+def abrir_login_manual(navegador: str, perfil: Path) -> None:
+    if navegador == "chromium":
+        from playwright.sync_api import sync_playwright
+
+        with sync_playwright() as playwright:
+            executavel = Path(playwright.chromium.executable_path)
+    else:
+        fabricante, pasta, comando = {
+            "msedge": ("Microsoft", "Edge", "microsoft-edge"),
+            "chrome": ("Google", "Chrome", "google-chrome"),
+        }[navegador]
+        encontrado = shutil.which(f"{navegador}.exe" if os.name == "nt" else comando)
+        candidatos = [Path(encontrado)] if encontrado else []
+        candidatos.extend(
+            Path(os.environ[raiz]) / fabricante / pasta / "Application" / f"{navegador}.exe"
+            for raiz in ("ProgramFiles", "ProgramFiles(x86)", "LOCALAPPDATA") if os.environ.get(raiz)
+        )
+        executavel = next((caminho for caminho in candidatos if caminho.is_file()), None)
+
+    if executavel is None or not executavel.is_file():
+        raise FileNotFoundError(f"Navegador {navegador} ausente. Escolha um navegador instalado com --navegador.")
+    subprocess.Popen(
+        [str(executavel), f"--user-data-dir={perfil}", "--new-window", URL_CHATGPT],
+        stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+    )
+    print("Faça login no ChatGPT na janela aberta. Depois feche as janelas desse perfil e execute o lote.")
+
+
+def aguardar_sessao_chatgpt(pagina: Page) -> None:
+    from playwright.sync_api import TimeoutError as TimeoutPlaywright
+
+    rotulo = re.compile(r"^(?:log\s*in|sign in|entrar|fazer login|iniciar sessão)$", re.I)
+    login = (pagina.get_by_test_id("login-button").or_(pagina.get_by_role("button", name=rotulo))
+             .or_(pagina.get_by_role("link", name=rotulo))).filter(visible=True)
+    compositor = pagina.locator(SELETOR_COMPOSITOR).filter(visible=True)
+    try:
+        login.or_(compositor).first.wait_for(timeout=30_000)
+    except TimeoutPlaywright as exc:
+        raise RuntimeError("O ChatGPT não exibiu o compositor. Confira a página e use --login se a sessão tiver expirado.") from exc
+    if login.count():
+        raise RuntimeError("O perfil está sem sessão do ChatGPT. Rode o script com --login e entre pelo navegador normal.")
+
+
+def descobrir_pares(pasta_lotes: Path, lote: str | None, airbnb_id: str | None) -> list[ParAvaliacao]:
+    pares = []
+    ids_vistos = set()
+    for caminho_dados in sorted(pasta_lotes.glob("lote_*/*/dados.json")):
+        pasta = caminho_dados.parent
+        nome_lote = pasta.parent.name
+        if (lote and lote != nome_lote) or (airbnb_id and airbnb_id != pasta.name):
+            continue
+        dados = json.loads(caminho_dados.read_text(encoding="utf-8-sig"))
+        if pasta.name != str(dados.get("airbnb_id")) or not re.fullmatch(r"[A-Za-z0-9_-]+", pasta.name):
+            raise ValueError(f"ID inválido ou divergente em {caminho_dados}.")
+        if pasta.name in ids_vistos:
+            raise ValueError(f"O imóvel {pasta.name} aparece em mais de um lote selecionado.")
+        ids_vistos.add(pasta.name)
+
+        mosaicos = (dados.get("galeria") or {}).get("mosaicos") or []
+        nomes = [mosaico.get("arquivo") for mosaico in mosaicos] if mosaicos else [
+            nome for nome in ("galeria_completa.png", "galeria_completa.webp") if (pasta / nome).is_file()
+        ]
+        if len(nomes) != 1 or nomes[0] not in {"galeria_completa.png", "galeria_completa.webp"}:
+            raise ValueError(f"A galeria de {pasta.name} não identifica um único PNG ou WebP.")
+        imagem = pasta / nomes[0]
+        if not imagem.is_file():
+            raise FileNotFoundError(f"Galeria indicada no JSON ausente: {imagem}")
+        pares.append(ParAvaliacao(pasta.name, nome_lote, caminho_dados, imagem))
+    return pares
+
+
+def carregar_prompt(caminho: Path) -> tuple[str, dict]:
+    texto = caminho.read_text(encoding="utf-8-sig")
+    for bloco in re.findall(r"```json\s*\n(.*?)\n```", texto, re.DOTALL | re.IGNORECASE):
+        modelo = json.loads(bloco)
+        if isinstance(modelo, dict) and modelo.get("avaliacoes"):
+            return texto, modelo
+    raise ValueError(f"O prompt {caminho} deve conter o exemplo JSON da avaliação do lote.")
+
+
+def preparar_anexos(pares: list[ParAvaliacao], pasta: Path, prompt: str, nome_saida: str) -> tuple[list[Path], str]:
+    arquivos = []
+    vinculos = []
+    for par in pares:
+        dados = pasta / f"dados_{par.airbnb_id}.json"
+        galeria = pasta / f"galeria_{par.airbnb_id}{par.imagem_galeria.suffix}"
+        shutil.copyfile(par.dados_json, dados)
+        shutil.copyfile(par.imagem_galeria, galeria)
+        arquivos.extend((dados, galeria))
+        vinculos.append(f"- {par.airbnb_id} — {dados.name} e {galeria.name}")
+
+    mensagem = (
+        "Use os pares de anexos a seguir para identificar os imóveis.\n\n"
+        + "\n".join(vinculos)
+        + "\n\n"
+        + prompt.rstrip()
+        + f"\n\nNesta execução, use o nome {nome_saida} para o arquivo solicitado. "
+        f"O link de download deve exibir o nome {nome_saida}."
+    )
+    return arquivos, mensagem
+
+
+def iniciar_chat(pagina: Page) -> None:
+    pagina.keyboard.press("Control+Shift+O")
+    pagina.locator(SELETOR_COMPOSITOR).wait_for()
+    pagina.locator(SELETOR_TURNO_USUARIO).first.wait_for(state="detached")
+    pagina.locator(SELETOR_TURNO_ASSISTENTE).first.wait_for(state="detached")
+    if pagina.locator(SELETOR_REMOVER_ANEXO).count():
+        raise RuntimeError("O novo chat ainda contém anexos de um rascunho anterior.")
+
+
+def anexar_arquivos(pagina: Page, arquivos: list[Path]) -> None:
+    from playwright.sync_api import expect
+
+    anexos = pagina.locator(SELETOR_REMOVER_ANEXO)
+    for quantidade, arquivo in enumerate(arquivos, start=1):
+        with pagina.expect_file_chooser(timeout=10_000) as evento:
+            pagina.keyboard.press("Control+u")
+        evento.value.set_files(arquivo)
+        expect(anexos).to_have_count(quantidade, timeout=60_000)
+
+
+def turnos_assistente(pagina: Page) -> Locator:
+    return pagina.locator("article").filter(has=pagina.locator(SELETOR_TURNO_ASSISTENTE))
+
+
+def enviar_prompt(pagina: Page, mensagem: str) -> int:
+    turnos_usuario = pagina.locator(SELETOR_TURNO_USUARIO)
+    contagem_usuario = turnos_usuario.count()
+    contagem_assistente = turnos_assistente(pagina).count()
+    pagina.locator(SELETOR_COMPOSITOR).fill(mensagem)
+    pagina.get_by_test_id("send-button").click(timeout=120_000)
+    turnos_usuario.nth(contagem_usuario).wait_for(state="attached")
+    return contagem_assistente
+
+
+def formato_reserva(marcadores: tuple[str, str]) -> str:
+    inicio, fim = marcadores
+    return (
+        "Coloque o JSON completo em um único bloco de código. Na primeira linha do bloco escreva "
+        f"apenas {inicio}. Na última linha escreva apenas {fim}. Escreva o código final somente "
+        "depois de fechar o objeto JSON. Entre as duas linhas, escreva somente o objeto JSON da avaliação."
+    )
+
+
+def json_entre_marcadores(textos: list[str], marcadores: tuple[str, str]) -> str:
+    inicio, fim = map(re.escape, marcadores)
+    partes = [trecho for texto in textos for trecho in re.findall(
+        rf"^[ \t]*{inicio}[ \t]*\r?\n(.*?)\r?\n[ \t]*{fim}[ \t]*\r?$", texto, re.MULTILINE | re.DOTALL,
+    )]
+    if len(partes) != 1:
+        raise ValueError("A resposta em texto precisa conter um único JSON entre os dois códigos desta execução.")
+    return partes[0].strip()
+
+
+def extrair_json_marcado(turno: Locator, marcadores: tuple[str, str]) -> str:
+    return json_entre_marcadores(turno.locator(SELETOR_TURNO_ASSISTENTE).all_inner_texts(), marcadores)
+
+
+def aguardar_resposta(
+    pagina: Page, timeout: int, apos: int = 0, marcadores: tuple[str, str] | None = None,
+    somente_marcadores: bool = False,
+) -> tuple[Locator, bool]:
+    from playwright.sync_api import TimeoutError as TimeoutPlaywright
+
+    try:
+        sinal = pagina.wait_for_function(
+            """({assistente, parar, copiar, apos, marcadores, somenteMarcadores}) => {
+                const artigos = Array.from(document.querySelectorAll('article'));
+                const turnos = artigos.filter(artigo => artigo.querySelector(assistente));
+                if (turnos.length <= apos) return false;
+                const turno = turnos.at(-1);
+                if (marcadores && Array.from(turno.querySelectorAll(assistente)).some(elemento => {
+                    const linhas = elemento.innerText.split('\\n').map(linha => linha.trim());
+                    const inicio = linhas.indexOf(marcadores[0]);
+                    return inicio >= 0 && linhas.indexOf(marcadores[1], inicio + 2) > inicio;
+                })) return 'marcado';
+                const gerando = Array.from(document.querySelectorAll(parar)).some(elemento =>
+                    elemento.getClientRects().length && getComputedStyle(elemento).visibility === 'visible');
+                return !somenteMarcadores && !gerando && turno.querySelector(copiar) && 'arquivo';
+            }""",
+            arg={
+                "assistente": SELETOR_TURNO_ASSISTENTE, "parar": SELETOR_PARAR, "copiar": SELETOR_COPIAR_TURNO,
+                "apos": apos, "marcadores": list(marcadores) if marcadores else None,
+                "somenteMarcadores": somente_marcadores,
+            },
+            polling=350,
+            timeout=timeout * 1_000,
+        ).json_value()
+    except TimeoutPlaywright as exc:
+        raise TimeoutError(f"O ChatGPT não indicou o fim da resposta dentro de {timeout} s.") from exc
+    return turnos_assistente(pagina).last, sinal == "marcado"
+
+
+def baixar_avaliacao(pagina: Page, turno: Locator, nome: str, destino: Path, timeout: int) -> None:
+    padrao_nome = re.compile(re.escape(nome), re.I)
+    link = turno.get_by_role("link", name=padrao_nome).or_(turno.get_by_role("button", name=padrao_nome))
+    if not link.filter(visible=True).count():
+        link = turno.locator('a[download$=".json" i], a[href^="sandbox:" i][href*=".json" i]').or_(
+            turno.get_by_role("link", name=re.compile(r"^(download|baixar)(?: (?:file|arquivo))?$", re.I)),
+        ).or_(turno.get_by_role("button", name=re.compile(r"^(download|baixar)(?: (?:file|arquivo))?$", re.I)))
+    link = link.filter(visible=True)
+    if link.count() != 1:
+        raise ValueError(f"A resposta terminou, mas não apresentou um único download para {nome}.")
+    with pagina.expect_download(timeout=timeout * 1_000) as evento:
+        link.click()
+    evento.value.save_as(destino)
+
+
+def validar_estrutura(valor: object, modelo: object, campo: str) -> None:
+    if isinstance(modelo, dict) and isinstance(valor, dict) and valor.keys() == modelo.keys():
+        for chave, exemplo in modelo.items():
+            validar_estrutura(valor[chave], exemplo, f"{campo}.{chave}")
+    elif isinstance(modelo, list) and isinstance(valor, list):
+        if modelo:
+            for indice, item in enumerate(valor):
+                validar_estrutura(item, modelo[0], f"{campo}[{indice}]")
+    elif modelo is None and (valor is None or type(valor) is int or (type(valor) is float and math.isfinite(valor))):
+        if campo.endswith(".nota") and valor is not None and (not 0 <= valor <= 10 or valor * 2 % 1):
+            raise ValueError(f"Nota fora da escala especificada em {campo}.")
+    elif type(modelo) in (str, bool) and type(valor) is type(modelo):
+        if campo.endswith(".confianca") and valor not in {"alto", "medio", "baixo", "insuficiente"}:
+            raise ValueError(f"Confiança inválida em {campo}.")
+    else:
+        raise ValueError(f"Estrutura incompatível com o prompt em {campo}.")
+
+
+def validar_avaliacao(caminho: Path, modelo: dict, ids_esperados: set[str]) -> None:
+    def chaves_unicas(itens: list[tuple[str, object]]) -> dict:
+        dados = dict(itens)
+        if len(dados) != len(itens):
+            raise ValueError("O JSON contém campos duplicados.")
+        return dados
+
+    def rejeitar_constante(constante: str) -> None:
+        raise ValueError(f"Valor inválido em JSON: {constante}.")
+
+    dados = json.loads(
+        caminho.read_text(encoding="utf-8-sig"), object_pairs_hook=chaves_unicas, parse_constant=rejeitar_constante,
+    )
+    validar_estrutura(dados, modelo, "$")
+    for campo in ("schema_version", "metodologia_version"):
+        if dados[campo] != modelo[campo]:
+            raise ValueError(f"Versão divergente em {campo}.")
+    recebidos = [item["airbnb_id"] for item in dados["avaliacoes"]]
+    if len(recebidos) != len(ids_esperados) or set(recebidos) != ids_esperados:
+        raise ValueError(f"IDs divergentes. Esperados: {sorted(ids_esperados)}. Recebidos: {recebidos}.")
+
+
+class SaidaIndisponivel(PermissionError):
+    """O arquivo de saída não pôde ser lido ou publicado nesta execução."""
+
+
+def validar_saida(saida: Path, modelo: dict, ids: set[str]) -> None:
+    for tentativa in range(3):
+        try:
+            validar_avaliacao(saida, modelo, ids)
+            return
+        except PermissionError as exc:
+            if tentativa == 2:
+                raise SaidaIndisponivel(str(exc)) from exc
+            time.sleep(0.4)
+
+
+def avaliacao_ja_validada(saida: Path, modelo: dict, ids: set[str]) -> bool:
+    try:
+        validar_saida(saida, modelo, ids)
+    except (FileNotFoundError, ValueError):
+        return False
+    return True
+
+
+def gravar_avaliacao(recebido: Path, saida: Path, modelo: dict, ids: set[str]) -> bool:
+    """Publica o resultado recebido ou reutiliza uma avaliação válida que já esteja em disco."""
+    for tentativa in range(4):
+        try:
+            if avaliacao_ja_validada(saida, modelo, ids):
+                return False
+            if os.name == "nt" and not saida.exists():
+                # No Windows, rename falha se outra execução publicar o arquivo primeiro.
+                recebido.rename(saida)
+            else:
+                recebido.replace(saida)
+            return True
+        except (PermissionError, FileExistsError) as exc:
+            if tentativa == 3:
+                if avaliacao_ja_validada(saida, modelo, ids):
+                    return False
+                if isinstance(exc, PermissionError):
+                    raise SaidaIndisponivel(str(exc)) from exc
+                raise
+            time.sleep(0.5)
+
+
+def processar_lote(
+    pagina: Page, pares: list[ParAvaliacao], prompt: str, modelo: dict, saida: Path, args: argparse.Namespace,
+) -> bool:
+    from playwright.sync_api import Error as ErroPlaywright
+
+    codigo = uuid4().hex
+    marcadores = (f"INICIO_JSON_{codigo}", f"FIM_JSON_{codigo}")
+    ids = {par.airbnb_id for par in pares}
+    saida.parent.mkdir(parents=True, exist_ok=True)
+    with TemporaryDirectory(dir=saida.parent) as pasta:
+        temporario = Path(pasta)
+        arquivos, mensagem = preparar_anexos(pares, temporario, prompt, saida.name)
+        reserva = formato_reserva(marcadores)
+        mensagem += "\n\nSe não conseguir oferecer o arquivo para download, use esta saída de reserva. " + reserva
+        iniciar_chat(pagina)
+        anexar_arquivos(pagina, arquivos)
+        if avaliacao_ja_validada(saida, modelo, ids):
+            return False
+        apos = enviar_prompt(pagina, mensagem)
+        print(f"{saida.name} enviado. Aguardando a resposta do ChatGPT.", flush=True)
+        recebido = temporario / saida.name
+        try:
+            turno, marcado = aguardar_resposta(pagina, args.timeout_resposta, apos, marcadores)
+        except TimeoutError:
+            if turnos_assistente(pagina).count() <= apos or pagina.locator(SELETOR_PARAR).filter(visible=True).count():
+                raise
+            # Um arquivo completo e válido também confirma a conclusão quando a barra final não aparece.
+            turno, marcado = turnos_assistente(pagina).last, False
+
+        try:
+            if marcado:
+                recebido.write_text(extrair_json_marcado(turno, marcadores) + "\n", encoding="utf-8")
+            else:
+                baixar_avaliacao(pagina, turno, saida.name, recebido, args.timeout_download)
+            validar_avaliacao(recebido, modelo, ids)
+        except (OSError, ValueError, ErroPlaywright) as exc:
+            print(f"{saida.name} ainda não foi validado ({exc}). Solicitando o JSON em texto.", flush=True)
+            pagina.locator(SELETOR_PARAR).filter(visible=True).first.wait_for(state="hidden", timeout=30_000)
+            apos = enviar_prompt(pagina, "Reenvie a avaliação completa deste mesmo lote em texto. " + reserva)
+            turno, _ = aguardar_resposta(pagina, args.timeout_resposta, apos, marcadores, somente_marcadores=True)
+            recebido.write_text(extrair_json_marcado(turno, marcadores) + "\n", encoding="utf-8")
+            validar_avaliacao(recebido, modelo, ids)
+        return gravar_avaliacao(recebido, saida, modelo, ids)
+
+
+def arquivos_de_download(pasta: Path, nome: str) -> dict[Path, tuple[int, int]]:
+    arquivo = Path(nome)
+    padrao = re.compile(rf"^{re.escape(arquivo.stem)}(?:\s*\(\d+\))?{re.escape(arquivo.suffix)}$", re.I)
+    candidatos = {}
+    if pasta.is_dir():
+        for caminho in pasta.glob(f"{arquivo.stem}*{arquivo.suffix}"):
+            if not padrao.fullmatch(caminho.name) or not caminho.is_file():
+                continue
+            try:
+                info = caminho.stat()
+            except OSError:
+                continue
+            candidatos[caminho] = (info.st_size, info.st_mtime_ns)
+    return candidatos
+
+
+BAIXAR_ARQUIVO = re.compile(r"^(?:baixar|download|fazer download)(?:\b|$)", re.I)
+ROTULO_CARTAO = re.compile(r"^(?:código|code|abrir arquivo|open file)$", re.I)
+
+
+def localizar_arquivo_gui(controles: list[Controle], nome: str) -> Controle | None:
+    padrao_nome = re.compile(rf"(?<![\w.-]){re.escape(nome)}(?![\w.-])", re.I)
+    nomeados = [c for c in controles if c.visivel and c.habilitado and padrao_nome.search(c.nome or "")
+                and not BAIXAR_ARQUIVO.match(c.nome or "")]
+    cartoes = [c for c in nomeados if c.tipo in {"Button", "Group"}]
+    if cartoes:
+        return max(cartoes, key=lambda c: c.y)
+    textos = [c for c in nomeados if c.tipo == "Text" and padrao_nome.fullmatch(c.nome or "")]
+    links = [c for c in nomeados if c.tipo == "Hyperlink"]
+    if textos and (not links or max(c.y for c in textos) > max(c.y for c in links)):
+        return max(textos, key=lambda c: c.y)
+    if links:
+        link = max(links, key=lambda c: c.y)
+        subtitulos = [c for c in controles if c.visivel and ROTULO_CARTAO.fullmatch(c.nome or "")
+                      and link.y < c.y <= link.y + max(125, link.altura * 6)
+                      and abs(c.x - link.x) <= max(140, link.largura)]
+        return min(subtitulos, key=lambda c: c.y) if subtitulos else link
+    return None
+
+
+def tem_limites_do_cartao(arquivo: Controle) -> bool:
+    return (
+        arquivo.tipo in {"Button", "Group"} and arquivo.largura > 0 and arquivo.altura > 0
+        or arquivo.tipo == "Hyperlink" and arquivo.largura >= 180 and arquivo.altura >= 40
+    )
+
+
+def localizar_botao_baixar(arquivo: Controle, controles: list[Controle], anteriores: list[Controle]) -> Controle | None:
+    botoes = [c for c in controles if c.visivel and c.habilitado and c.tipo in {"Button", "Hyperlink", "SplitButton"}
+              and c.x > arquivo.x and abs(c.y - arquivo.y) <= max(26, arquivo.altura // 2)]
+    tem_limites = tem_limites_do_cartao(arquivo)
+    if tem_limites:
+        botoes = [c for c in botoes if c.x <= arquivo.x + arquivo.largura // 2]
+    nomeados = [c for c in botoes if BAIXAR_ARQUIVO.match(c.nome or "")]
+    if len(nomeados) == 1:
+        return nomeados[0]
+    if not nomeados and tem_limites:
+        revelados = [c for c in botoes if c.tipo == "Button" and not c.nome and c not in anteriores]
+        if len(revelados) == 1:
+            return revelados[0]
+    return None
+
+
+def controle_download_gui(edge: EdgeAberto, arquivo: Controle, nome: str) -> Controle:
+    from rpa_base.edge_gui import PARAR, escolher_controle
+
+    viu_cartao = arquivo.tipo != "Hyperlink" or tem_limites_do_cartao(arquivo)
+    prazo = time.monotonic() + 20
+    while time.monotonic() < prazo:
+        edge.rolar_para_baixo()
+        aguardar(0.6)
+        antes = edge.controles()
+        atual = localizar_arquivo_gui(antes, nome)
+        if not atual or escolher_controle(antes, PARAR, "Button"):
+            continue
+        viu_cartao = viu_cartao or atual.tipo != "Hyperlink" or tem_limites_do_cartao(atual)
+        edge.passar_mouse(atual)
+        aguardar(0.5)
+        depois = edge.controles()
+        cartao = localizar_arquivo_gui(depois, nome)
+        if not cartao or escolher_controle(depois, PARAR, "Button"):
+            continue
+        botao = localizar_botao_baixar(cartao, depois, antes)
+        if not botao:
+            continue
+
+        # A expansão dos trechos de raciocínio pode mover o cartão depois do hover.
+        time.sleep(1)
+        finais = edge.controles()
+        cartao_final = localizar_arquivo_gui(finais, nome)
+        if cartao_final and not escolher_controle(finais, PARAR, "Button"):
+            confirmado = localizar_botao_baixar(cartao_final, finais, antes)
+            if confirmado and abs(confirmado.x - botao.x) <= 5 and abs(confirmado.y - botao.y) <= 5:
+                return confirmado
+
+    if not viu_cartao:
+        finais = edge.controles()
+        link = localizar_arquivo_gui(finais, nome)
+        if link and link.tipo == "Hyperlink" and not tem_limites_do_cartao(link) and not escolher_controle(finais, PARAR, "Button"):
+            return link
+    raise ValueError(f"O botão Baixar não ficou disponível e estável no cartão de {nome}.")
+
+
+def aguardar_resposta_gui(
+    edge: EdgeAberto, nome: str, marcadores: tuple[str, str], timeout: int, *, somente_marcadores: bool = False,
+) -> tuple[Controle | None, str | None]:
+    from rpa_base.edge_gui import ACOES_RESPOSTA, PARAR, escolher_controle
+
+    prazo = time.monotonic() + timeout
+    resposta_sem_arquivo_desde = None
+    while time.monotonic() < prazo:
+        if not somente_marcadores:
+            edge.rolar_para_baixo()
+            aguardar(0.5)
+        controles = edge.controles()
+        gerando = escolher_controle(controles, PARAR, "Button") is not None
+        if not somente_marcadores and not gerando:
+            if arquivo := localizar_arquivo_gui(controles, nome):
+                return arquivo, None
+        texto = edge.copiar_pagina()
+        try:
+            return None, json_entre_marcadores([texto], marcadores)
+        except ValueError:
+            pass
+        if not somente_marcadores and not gerando and escolher_controle(controles, ACOES_RESPOSTA, "Button"):
+            if resposta_sem_arquivo_desde is None:
+                resposta_sem_arquivo_desde = time.monotonic()
+            elif time.monotonic() - resposta_sem_arquivo_desde >= 8:
+                return None, None
+        else:
+            resposta_sem_arquivo_desde = None
+        aguardar(1.8)
+    raise TimeoutError("O Edge não mostrou um download da avaliação nem o código final do JSON dentro do prazo.")
+
+
+def baixar_avaliacao_gui(
+    edge: EdgeAberto, arquivo: Controle, pasta: Path, destino: Path, modelo: dict, ids: set[str], timeout: int,
+) -> None:
+    anteriores = arquivos_de_download(pasta, destino.name)
+    acao = controle_download_gui(edge, arquivo, destino.name)
+    edge.clicar(acao)
+    print(f"Download de {destino.name} solicitado. Aguardando o arquivo.", flush=True)
+    prazo = time.monotonic() + timeout
+    estava_estavel: dict[Path, tuple[int, int]] = {}
+    erro_validacao = None
+    salvando_em_destino = False
+    while time.monotonic() < prazo:
+        if not salvando_em_destino and (janela := edge.dialogo_arquivo()):
+            edge.preencher_dialogo(janela, str(destino))
+            salvando_em_destino = True
+        if salvando_em_destino:
+            atuais = arquivos_de_download(destino.parent, destino.name)
+        else:
+            atuais = {p: info for p, info in arquivos_de_download(pasta, destino.name).items() if anteriores.get(p) != info}
+        for caminho, info in atuais.items():
+            if estava_estavel.get(caminho) != info:
+                continue
+            try:
+                if caminho != destino:
+                    shutil.copyfile(caminho, destino)
+                validar_avaliacao(destino, modelo, ids)
+            except (OSError, ValueError) as exc:
+                erro_validacao = exc
+                continue
+            return
+        estava_estavel = atuais
+        aguardar(0.8)
+    if erro_validacao:
+        raise ValueError(f"O JSON baixado está incompleto ou inválido. {erro_validacao}") from erro_validacao
+    raise TimeoutError(f"O download da avaliação não apareceu em {pasta}.")
+
+
+def processar_lote_gui(
+    edge: EdgeAberto, pares: list[ParAvaliacao], prompt: str, modelo: dict, saida: Path, args: argparse.Namespace,
+) -> bool:
+    from rpa_base.edge_gui import PARAR, escolher_controle
+
+    ids = {par.airbnb_id for par in pares}
+    codigo = uuid4().hex
+    marcadores = (f"INICIO_JSON_{codigo}", f"FIM_JSON_{codigo}")
+    reserva = formato_reserva(marcadores)
+    saida.parent.mkdir(parents=True, exist_ok=True)
+    with TemporaryDirectory(dir=saida.parent) as pasta:
+        temporario = Path(pasta).resolve()
+        arquivos, mensagem = preparar_anexos(pares, temporario, prompt, saida.name)
+        recebido = temporario / saida.name
+        edge.iniciar_chat()
+        edge.anexar(arquivos)
+        if avaliacao_ja_validada(saida, modelo, ids):
+            return False
+        print(f"{saida.name} com {len(arquivos)} arquivos selecionados. Colando o prompt.", flush=True)
+        edge.enviar(mensagem + "\n\nSe não conseguir oferecer o arquivo para download, use esta saída de reserva. " + reserva, novo=True)
+        print(f"{saida.name} enviado. Aguardando a resposta do ChatGPT.", flush=True)
+
+        arquivo, texto = aguardar_resposta_gui(edge, saida.name, marcadores, args.timeout_resposta)
+        try:
+            if arquivo:
+                baixar_avaliacao_gui(edge, arquivo, args.downloads, recebido, modelo, ids, args.timeout_download)
+            elif texto:
+                recebido.write_text(texto + "\n", encoding="utf-8")
+                validar_avaliacao(recebido, modelo, ids)
+            else:
+                raise ValueError("A resposta terminou sem um arquivo disponível.")
+        except (OSError, ValueError) as exc:
+            print(f"{saida.name} ainda não foi validado ({exc}). Solicitando o JSON em texto.", flush=True)
+            limite = time.monotonic() + 30
+            while escolher_controle(edge.controles(), PARAR, "Button"):
+                if time.monotonic() >= limite:
+                    raise TimeoutError("O ChatGPT ainda está gerando a resposta.")
+                aguardar(1)
+            codigo = uuid4().hex
+            marcadores = (f"INICIO_JSON_{codigo}", f"FIM_JSON_{codigo}")
+            reserva = formato_reserva(marcadores)
+            edge.enviar("Reenvie a avaliação completa deste mesmo lote em texto. " + reserva)
+            _, texto = aguardar_resposta_gui(edge, saida.name, marcadores, args.timeout_resposta, somente_marcadores=True)
+            recebido.write_text(texto + "\n", encoding="utf-8")
+            validar_avaliacao(recebido, modelo, ids)
+        return gravar_avaliacao(recebido, saida, modelo, ids)
+
+
+def registrar_saida_indisponivel(
+    chave: str, saida: Path, checkpoint: Path, erro: SaidaIndisponivel, *, executar: bool,
+) -> None:
+    estado = carregar_checkpoint(str(checkpoint))
+    falhas = estado.setdefault("falhas", {})
+    if chave in estado.get("processados", []) and saida.is_file():
+        print(f"{saida.name}: lote já concluído no checkpoint. Arquivo temporariamente inacessível.")
+        if executar and chave in falhas:
+            del falhas[chave]
+            salvar_checkpoint(str(checkpoint), estado)
+        return
+
+    print(f"{saida.name}: saída inacessível. Lote adiado nesta execução.")
+    if executar:
+        falhas[chave] = str(erro)
+        salvar_checkpoint(str(checkpoint), estado)
+
+
+def executar_pendentes(pendentes, checkpoint: Path, modelo: dict, processar, endereco) -> None:
+    for chave, itens, saida in pendentes:
+        try:
+            ids = {item.airbnb_id for item in itens}
+            salvo = False
+            if not avaliacao_ja_validada(saida, modelo, ids):
+                salvo = processar(itens, saida)
+        except PararExecucao:
+            raise
+        except SaidaIndisponivel as exc:
+            registrar_saida_indisponivel(chave, saida, checkpoint, exc, executar=True)
+            continue
+        except Exception as exc:
+            estado = carregar_checkpoint(str(checkpoint))
+            estado.setdefault("falhas", {})[chave] = f"{exc}\nConversa: {endereco()}"
+            salvar_checkpoint(str(checkpoint), estado)
+            raise
+        marcar_como_processado(str(checkpoint), chave)
+        print(f"Salvo e validado: {saida}" if salvo else f"{saida.name}: avaliação já validada.")
+
+
+def main() -> None:
+    args = argumentos()
+    if args.login:
+        abrir_login_manual(args.navegador, args.perfil)
+        return
+    pares = descobrir_pares(args.lotes, args.lote, args.airbnb_id)
+    if not pares:
+        raise ValueError(f"Nenhum par de dados e galeria corresponde à seleção em {args.lotes}.")
+    prompt, modelo = carregar_prompt(args.prompt)
+    checkpoint = args.checkpoint or args.saida / "checkpoint.json"
+    grupos: dict[str, list[ParAvaliacao]] = {}
+    for par in pares:
+        chave = f"{par.lote}_{par.airbnb_id}" if args.airbnb_id else par.lote
+        grupos.setdefault(chave, []).append(par)
+
+    pendentes = []
+    for chave, itens in grupos.items():
+        saida = args.saida / f"avaliacao_{chave}.json"
+        if saida.is_file():
+            try:
+                validar_saida(saida, modelo, {item.airbnb_id for item in itens})
+            except SaidaIndisponivel as exc:
+                registrar_saida_indisponivel(chave, saida, checkpoint, exc, executar=args.executar)
+                continue
+            except (ValueError, OSError) as exc:
+                print(f"{saida.name}: resultado anterior inválido ({exc}).")
+            else:
+                print(f"{saida.name}: avaliação já validada.")
+                if args.executar:
+                    marcar_como_processado(str(checkpoint), chave)
+                continue
+        print(f"{saida.name}: {len(itens)} imóveis e {2 * len(itens)} anexos.")
+        pendentes.append((chave, itens, saida))
+
+    if not args.executar:
+        print("Prévia concluída. Use --executar para iniciar as avaliações.")
+        return
+    if not pendentes:
+        return
+    if os.name == "nt" and not args.playwright:
+        from rpa_base.edge_gui import EdgeAberto
+
+        try:
+            edge = EdgeAberto()
+            executar_pendentes(
+                pendentes, checkpoint, modelo, lambda itens, saida: processar_lote_gui(edge, itens, prompt, modelo, saida, args),
+                lambda: URL_CHATGPT,
+            )
+        except PararExecucao:
+            print("Execução encerrada pelo usuário.")
+        return
+
+    from playwright.sync_api import Error as ErroPlaywright, sync_playwright
+
+    with sync_playwright() as playwright:
+        try:
+            navegador = playwright.chromium.launch_persistent_context(
+                str(args.perfil), channel=None if args.navegador == "chromium" else args.navegador,
+                headless=False, accept_downloads=True,
+            )
+        except ErroPlaywright as exc:
+            raise RuntimeError(
+                f"Falha ao abrir {args.navegador}. Confira se o navegador está instalado e feche as janelas abertas com esse perfil."
+            ) from exc
+        try:
+            pagina = navegador.pages[0] if navegador.pages else navegador.new_page()
+            pagina.goto(URL_CHATGPT, wait_until="domcontentloaded")
+            aguardar_sessao_chatgpt(pagina)
+            executar_pendentes(
+                pendentes, checkpoint, modelo, lambda itens, saida: processar_lote(pagina, itens, prompt, modelo, saida, args),
+                lambda: pagina.url,
+            )
+        finally:
+            navegador.close()
+
+
+if __name__ == "__main__":
+    main()
