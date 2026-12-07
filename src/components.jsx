@@ -78,18 +78,21 @@ export function Price({ value }) {
   return Number.isInteger(value) ? brl(value) : brlExact(value);
 }
 
-export function ListingCard({ listing, from }) {
+export function ListingCard({ listing, criterion, from }) {
   const tier = tierOf(listing);
   const classification = classificationOf(listing);
+  const tierLabel = tiers.find(({ id }) => id === tier)?.label;
+  const score = listing.evaluation?.scores[criterion?.id];
   return (
     <Link className={`listing-card tier-${tier}`} to={`/imoveis/${listing.id}`} state={from ? { from } : undefined}>
       <div className="listing-image">
         {listing.hasPhoto ? <img src={coverOf(listing)} alt="" width="556" height="530" loading="lazy" /> : <div className="missing-photo"><ImageOff size={25} aria-hidden="true" /> Foto indisponível</div>}
-        {tier !== 'sem-classificacao' && <div className="listing-badge"><TierBadge tier={tier} provisional={classification?.provisorio} /></div>}
       </div>
       <div className="listing-body">
         <div className="listing-location"><MapPin size={14} aria-hidden="true" />{listing.city} · {listing.type}</div>
         <h3>{listing.title}</h3>
+        <span className="visually-hidden">{tierLabel}{classification?.provisorio && ' · classificação provisória'}</span>
+        {criterion && <p className="listing-criterion"><span>{criterion.label}</span><strong>{Number.isFinite(score) ? `${number(score)}/10` : 'Sem nota'}</strong></p>}
         <div className="listing-features">
           {listing.bedrooms != null && <span><House size={14} aria-hidden="true" />{listing.bedrooms} {listing.bedrooms === 1 ? 'quarto' : 'quartos'}</span>}
           {listing.beds != null && <span><BedDouble size={15} aria-hidden="true" />{listing.beds} {listing.beds === 1 ? 'cama' : 'camas'}</span>}
