@@ -16,7 +16,7 @@ class NormalizacaoAnuncioTest(unittest.TestCase):
         politica_quadro="Cancelamento gratuito antes de 7 de janeiro",
         regras="Check-in: 15:00 - 19:00\nCheckout antes das 10:00",
         perfil="3 anos de hospedagem\nTaxa de resposta: 100%\nResponde em até 1 hora",
-        animais=True, elegibilidade=None,
+        animais=True, elegibilidade=None, comodidades=None, extras=None,
     ):
         identificador = base64.b64encode(b"DemandStayListing:101").decode()
         consulta = {
@@ -27,7 +27,10 @@ class NormalizacaoAnuncioTest(unittest.TestCase):
             },
             "data": {"node": {
                 "petPolicy": {"isAllowed": animais},
-                "pdpPresentation": {"bookIt": {"availability": {"eligibility": elegibilidade}}},
+                "pdpPresentation": {
+                    "bookIt": {"availability": {"eligibility": elegibilidade}},
+                    "amenities": comodidades,
+                },
             }},
         }
         estado = json.dumps({"niobeClientData": [["StaysPdpSections:{}", consulta]]})
@@ -50,6 +53,8 @@ class NormalizacaoAnuncioTest(unittest.TestCase):
             caminho = Path(pasta)
             pagina = caminho / "pagina.html"
             pagina.write_text(html, encoding="utf-8")
+            for nome, dados in (extras or {}).items():
+                (caminho / nome).write_text(json.dumps(dados), encoding="utf-8")
             modelo = ler_json(MODELO_PADRAO)
             aplicar_contexto_coleta(modelo, {"checkin": "2027-02-06", "checkout": "2027-02-09", "hospedes": 8, "teto_total_brl": 2400})
             return montar_dados(captura, {}, modelo, caminho, pagina, caminho / "galeria.html", None)
@@ -108,6 +113,53 @@ class NormalizacaoAnuncioTest(unittest.TestCase):
         self.assertIsNone(dados["anfitriao"]["tempo_resposta_texto"])
         self.assertTrue(all(item["valor_original"] is None and item["valor_capturado"] is None
                             for item in dados["captura"]["divergencias"]))
+
+    def test_le_lista_completa_e_distingue_ausencia_de_dado_faltante(self):
+        dados = self.normalizar("Casa perto da praia.", comodidades={"seeAllAmenitiesGroups": [
+            {"title": "Aquecimento e refrigeração", "amenities": [
+                {"title": "Ar-condicionado split", "available": True},
+                {"title": "Ventilador de teto", "available": None},
+            ]},
+            {"title": "Não incluso", "amenities": [
+                {"title": "Wi-Fi", "available": False},
+            ]},
+            {"title": "Cozinha e sala de jantar", "amenities": [
+                {"title": "Itens básicos de cozinha", "available": True},
+                {"title": "Utensílios para churrasco", "available": True},
+            ]},
+        ]})
+        amenidades = dados["comodidades"]
+        destaques = amenidades["destaques_normalizados"]
+        self.assertEqual(amenidades["cobertura"], "completo")
+        self.assertIs(destaques["ar_condicionado"], True)
+        self.assertIs(destaques["wifi"], False)
+        self.assertIsNone(destaques["ventilador"])
+        self.assertIsNone(destaques["churrasqueira"])
+        self.assertIsNone(destaques["cozinha"])
+
+    def test_incorpora_descricao_expandida_e_amostra_ordenada(self):
+        dados = self.normalizar("Resumo de um imóvel.", extras={
+            "descricao-completa.json": {"airbnb_id": "101", "texto": "Sobre este espaço\nA 250 metros da praia."},
+            "comentarios-anuncio.json": {"airbnb_id": "101", "ordem": "recentes", "comentarios": [
+                {"referencia": "avaliacao_1", "data": "2026-11", "nota": 5, "texto": "O Wi-Fi funcionou bem.",
+                 "duracao_estadia_texto": None, "resposta_anfitriao": None},
+            ]},
+        })
+        self.assertEqual(dados["anuncio"]["descricao_integral"], "A 250 metros da praia.")
+        self.assertEqual(dados["localizacao"]["distancia_praia_m_declarada"], 250)
+        self.assertEqual(dados["avaliacoes"]["total_capturado"], 1)
+        self.assertEqual(dados["avaliacoes"]["comentarios"][0]["data"], "2026-11")
+        self.assertIn("Amostra de 1 comentário mais recente.", dados["captura"]["limitacoes"])
+
+    def test_usa_a_lista_de_comodidades_mais_recente(self):
+        comodidades = {"seeAllAmenitiesGroups": [{"amenities": [{"title": "Wi-Fi", "available": True}]}]}
+        extra = {"airbnb_id": "101", "itens": [{"nome": "Wi-Fi", "disponivel": False, "categoria": None, "detalhes": None}]}
+        for data, esperado in (("2026-12-08T00:00:00Z", False), ("2026-12-06T00:00:00Z", True)):
+            with self.subTest(data=data):
+                dados = self.normalizar("Casa perto da praia.", comodidades=comodidades, extras={
+                    "comodidades-anuncio.json": {**extra, "capturado_em_utc": data},
+                })
+                self.assertIs(dados["comodidades"]["destaques_normalizados"]["wifi"], esperado)
 
     def test_unidades_equivalentes_e_politicas_explicitas(self):
         dados = self.normalizar(

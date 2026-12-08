@@ -1,13 +1,14 @@
-import { ArrowDown, ArrowDownWideNarrow, ArrowUp, ChevronLeft, ChevronRight, Search, Tag } from 'lucide-react';
+import { ArrowDown, ArrowDownWideNarrow, ArrowUp, ChevronLeft, ChevronRight, Search } from 'lucide-react';
 import { useLocation, useSearchParams } from 'react-router';
-import AmenityFilters, { amenitiesFromParams, matchingAmenities } from './AmenityFilters';
+import AmenityFilters, { amenitiesFromParams, matchingFilters } from './AmenityFilters';
 import { ListingCard, PageTitle } from './components';
 import { amenityLabels } from './data/amenities.mjs';
 import { classificationOf, criteria, sortByClassification } from './data/catalogo';
 import { useTrip } from './data/viagens';
 
 const PAGE_SIZE = 12;
-const catalogKeys = ['ordem', 'direcao', 'pagina', 'caso-especial', ...Object.keys(amenityLabels)];
+const catalogKeys = ['ordem', 'direcao', 'pagina', 'busca', 'cidade', 'caso-especial', ...Object.keys(amenityLabels)];
+const normalize = (text) => text.toLocaleLowerCase('pt-BR').normalize('NFD').replace(/\p{Diacritic}/gu, '');
 
 const overallOrder = { id: 'nota-geral', label: 'Nota geral', value: (item) => classificationOf(item)?.pontuacao_geral };
 const criterionOrders = [
@@ -27,18 +28,18 @@ function compareValues(a, b, ascending) {
   return ascending ? a - b : b - a;
 }
 
-function listingsForCase(listings, caseId) {
-  return listings.filter((listing) => listing.specialCases?.some(({ id }) => id === caseId));
-}
-
 export default function Catalog() {
-  const { listings, hasClassification, specialCaseLabels } = useTrip();
+  const { cities, listings, hasClassification, specialCaseLabels } = useTrip();
   const [params, setParams] = useSearchParams();
   const location = useLocation();
   const filters = amenitiesFromParams(params);
   const caseOptions = Object.entries(specialCaseLabels);
   const activeCase = caseOptions.find(([id]) => id === params.get('caso-especial'))?.[0];
-  const available = activeCase ? listingsForCase(listings, activeCase) : listings;
+  const search = params.get('busca') ?? '';
+  const term = normalize(search).trim();
+  const city = cities.includes(params.get('cidade')) ? params.get('cidade') : '';
+  const available = listings.filter((item) => (!city || item.city === city)
+    && (!term || normalize(`${item.title} ${item.city ?? ''} ${item.type ?? ''} ${item.id}`).includes(term)));
   const requestedOrder = params.get('ordem');
   const legacyPrice = requestedOrder === 'barato' || requestedOrder === 'caro';
   const orderId = legacyPrice ? 'preco' : requestedOrder;
@@ -53,24 +54,25 @@ export default function Catalog() {
   const compare = activeOrder
     ? (a, b) => compareValues(activeOrder.value(a), activeOrder.value(b), ascending) || compareValues(a.price, b.price, true)
     : otherSorting[order];
-  const filtered = matchingAmenities(available, filters).sort(compare);
+  const filtered = matchingFilters(available, filters, activeCase).sort(compare);
   const pages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
   const requestedPage = Number.parseInt(params.get('pagina'), 10) || 1;
   const page = Math.max(1, Math.min(pages, requestedPage));
   const visible = filtered.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
 
-  function update(changes) {
+  function update(changes, options) {
     const next = new URLSearchParams([...params].filter(([key]) => catalogKeys.includes(key)));
     next.delete('pagina');
     for (const [key, value] of Object.entries(changes)) {
       if (value == null) next.delete(key);
       else next.set(key, value);
     }
-    setParams(next);
+    setParams(next, options);
   }
 
-  function applyAmenities(selection) {
-    update(Object.fromEntries(Object.keys(amenityLabels).map((id) => [id, selection[id]])));
+  function applyFilters(selection, caseId) {
+    const amenities = Object.fromEntries(Object.keys(amenityLabels).map((id) => [id, selection[id]]));
+    update({ ...amenities, 'caso-especial': caseId });
   }
 
   function gotoPage(next) {
@@ -82,17 +84,6 @@ export default function Catalog() {
 
   return <>
     <PageTitle title="Imóveis" />
-
-    <AmenityFilters listings={available} filters={filters} onApply={applyAmenities} />
-
-    {caseOptions.length > 0 && <section className="catalog-cases" aria-labelledby="catalog-cases-title">
-      <h2 id="catalog-cases-title"><Tag size={16} aria-hidden="true" /> Casos especiais</h2>
-      <div className="catalog-case-options">
-        {caseOptions.map(([id, label]) => <button type="button" key={id} aria-pressed={id === activeCase} onClick={() => update({ 'caso-especial': id === activeCase ? null : id })}>
-          {label} <span>{matchingAmenities(listingsForCase(listings, id), filters).length}</span>
-        </button>)}
-      </div>
-    </section>}
 
     <section className="surface catalog-priority" aria-labelledby="catalog-order-title">
       <div className="catalog-order-heading">
@@ -106,6 +97,15 @@ export default function Catalog() {
       <span className="visually-hidden" id="catalog-order-direction" role="status">{activeOrder && (ascending ? 'Do menor para o maior' : 'Do maior para o menor')}</span>
     </section>
 
+    <div className="catalog-toolbar">
+      <label className="search-box"><Search size={18} aria-hidden="true" /><input type="search" aria-label="Buscar imóveis" placeholder="Buscar imóveis" value={search} onChange={(event) => update({ busca: event.target.value || null }, { replace: true })} /></label>
+      <select aria-label="Cidade" value={city} onChange={(event) => update({ cidade: event.target.value || null })}>
+        <option value="">Todas as cidades</option>
+        {cities.map((name) => <option key={name}>{name}</option>)}
+      </select>
+      <AmenityFilters listings={available} filters={filters} caseOptions={caseOptions} activeCase={activeCase} onApply={applyFilters} />
+    </div>
+
     <div className="results-heading" id="resultados">
       <p aria-live="polite"><strong>{filtered.length}</strong> {filtered.length === 1 ? 'imóvel encontrado' : 'imóveis encontrados'}</p>
       <label className="sort-select"><ArrowDownWideNarrow size={17} aria-hidden="true" /><select aria-label="Outras ordenações" value={activeOrder ? '' : order} onChange={(event) => update({ ordem: event.target.value, direcao: null })}>
@@ -113,7 +113,7 @@ export default function Catalog() {
       </select></label>
     </div>
 
-    {visible.length ? <div className="listing-grid">{visible.map((item) => <ListingCard key={item.id} listing={item} rating={rating} from={`${location.pathname}${location.search}`} />)}</div> : <div className="surface empty-state"><Search size={26} aria-hidden="true" /><h2>Nenhum imóvel neste recorte</h2><p>Ajuste as comodidades ou o caso especial para ampliar a busca.</p></div>}
+    {visible.length ? <div className="listing-grid">{visible.map((item) => <ListingCard key={item.id} listing={item} rating={rating} from={`${location.pathname}${location.search}`} />)}</div> : <div className="surface empty-state"><Search size={26} aria-hidden="true" /><h2>Nenhum imóvel neste recorte</h2><p>Ajuste a busca, a cidade ou os filtros.</p></div>}
     {pages > 1 && <nav className="pagination" aria-label="Paginação dos imóveis">
       <button type="button" className="button button-outline" disabled={page <= 1} onClick={() => gotoPage(page - 1)}><ChevronLeft size={17} aria-hidden="true" /> Anterior</button>
       <span>Página {page} de {pages}</span>

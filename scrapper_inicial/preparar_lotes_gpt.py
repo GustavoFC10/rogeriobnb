@@ -42,6 +42,11 @@ from PIL import Image
 RAIZ = Path(__file__).resolve().parent
 MODELO_PADRAO = RAIZ / "modelo_dados.json"
 SCHEMA_PADRAO = RAIZ / "dados.schema.json"
+ARQUIVOS_EXTRAS = {
+    "descricao": "descricao-completa.json",
+    "avaliacoes": "comentarios-anuncio.json",
+    "comodidades": "comodidades-anuncio.json",
+}
 
 STATUS_MAP = {
     "acesso_completo": "completo",
@@ -228,6 +233,14 @@ def ler_json(caminho: Path) -> Any:
         return json.load(arquivo)
 
 
+def ler_extra(pasta: Path, tipo: str, airbnb_id: str) -> dict[str, Any]:
+    caminho = pasta / ARQUIVOS_EXTRAS[tipo]
+    if not caminho.is_file():
+        return {}
+    extra = ler_json(caminho)
+    return extra if isinstance(extra, dict) and extra.get("airbnb_id") == airbnb_id else {}
+
+
 def ler_html(caminho: Path | None) -> LeitorHTML:
     leitor = LeitorHTML()
     if caminho and caminho.exists():
@@ -341,6 +354,26 @@ def consultas_do_imovel(html: LeitorHTML, airbnb_id: str) -> list[tuple[dict, di
     return consultas
 
 
+def comodidades_estruturadas(consultas: list[tuple[dict, dict]]) -> list[dict[str, Any]]:
+    for _, no in consultas:
+        secao = (no.get("pdpPresentation") or {}).get("amenities") or {}
+        itens = []
+        for grupo in secao.get("seeAllAmenitiesGroups") or []:
+            for item in grupo.get("amenities") or []:
+                nome, disponivel = item.get("title"), item.get("available")
+                if not isinstance(nome, str) or not nome.strip() or not isinstance(disponivel, bool):
+                    continue
+                itens.append({
+                    "nome": nome.strip(),
+                    "disponivel": disponivel,
+                    "categoria": grupo.get("title"),
+                    "detalhes": (item.get("subtitle") or {}).get("text") or None,
+                })
+        if itens:
+            return itens
+    return []
+
+
 UNIDADE_DISTANCIA = r"quil[oô]metros?|kms?|metros?|mts?|m"
 MEDIDA_PRAIA = (
     r"(?P<limite>menos de|mais de|até|no máximo|no mínimo|cerca de|aproximadamente)?\s*"
@@ -443,6 +476,7 @@ def parse_balneario(dados: dict[str, Any], titulo: str, trechos: list[tuple[str,
 
 def parse_comodidades(
     linhas: list[str], comodidades: dict[str, Any], texto_descricao: list[str],
+    itens_estruturados: list[dict[str, Any]] | None = None,
 ) -> dict[str, str]:
     grupos: dict[str, dict[str, dict[str, Any]]] = {"disponiveis": {}, "indisponiveis": {}}
     grupo = None
@@ -471,15 +505,22 @@ def parse_comodidades(
             grupos[destino].setdefault(item.casefold(), {"nome": item, "categoria": None, "detalhes": None})
         ultimo_indisponivel = item.casefold() if prefixo else None
 
+    if itens_estruturados:
+        grupos = {"disponiveis": {}, "indisponiveis": {}}
+        for item in itens_estruturados:
+            destino = "disponiveis" if item["disponivel"] else "indisponiveis"
+            grupos[destino][item["nome"].casefold()] = {chave: item[chave] for chave in ("nome", "categoria", "detalhes")}
+        comodidades["cobertura"] = "completo"
+
     disponiveis = grupos["disponiveis"]
     indisponiveis = grupos["indisponiveis"]
     comodidades["disponiveis"] = [item for chave, item in disponiveis.items() if chave not in indisponiveis]
     comodidades["indisponiveis"] = list(indisponiveis.values())
 
     termos = {
-        "piscina": r"piscinas?", "churrasqueira": r"churrasqueiras?|churrasco",
-        "ar_condicionado": r"ar[- ]condicionado", "ventilador": r"ventilador(?:es)?",
-        "wifi": r"wi-?fi", "tv": r"tv|televisão", "cozinha": r"cozinha",
+        "piscina": r"^piscinas?|acesso [aà] piscina", "churrasqueira": r"churrasqueiras?",
+        "ar_condicionado": r"ar[\s‐‑–-]+condicionado|air conditioning", "ventilador": r"ventilador(?:es)?",
+        "wifi": r"wi[-\s]?fi", "tv": r"tv|televisão", "cozinha": r"^(?:mini)?cozinha",
         "geladeira": r"refrigerador|geladeira", "micro_ondas": r"micro-?ondas",
         "garagem": r"garagem", "estacionamento_gratuito": r"estacionamento gratuito",
         "maquina_lavar": r"máquina (?:de )?lavar", "detector_fumaca": r"detector de fumaça",
@@ -488,9 +529,13 @@ def parse_comodidades(
     evidencias = {}
     for campo, termo in termos.items():
         padrao = re.compile(rf"\b(?:{termo})\b", re.IGNORECASE)
-        if any(padrao.search(nome) for nome in indisponiveis):
+        oferecido = any(padrao.search(nome) for nome in disponiveis)
+        negado = any(padrao.search(nome) for nome in indisponiveis)
+        if oferecido and negado and itens_estruturados:
+            comodidades["destaques_normalizados"][campo] = None
+        elif negado:
             comodidades["destaques_normalizados"][campo] = False
-        elif any(padrao.search(nome) for nome in disponiveis):
+        elif oferecido:
             comodidades["destaques_normalizados"][campo] = True
         elif campo in {"churrasqueira", "ventilador"}:
             for linha in texto_descricao:
@@ -1057,7 +1102,8 @@ def coberturas(dados: dict[str, Any], pagina_presente: bool, galeria_presente: b
     dados["reserva"]["cobertura"] = "parcial"
     dados["localizacao"]["cobertura"] = "parcial"
     dados["capacidade"]["cobertura"] = "parcial" if pagina_presente else "nao_capturado"
-    dados["comodidades"]["cobertura"] = "parcial" if pagina_presente else "nao_capturado"
+    if dados["comodidades"]["cobertura"] != "completo":
+        dados["comodidades"]["cobertura"] = "parcial" if pagina_presente else "nao_capturado"
     dados["avaliacoes"]["cobertura"] = "parcial" if pagina_presente else "nao_capturado"
     dados["anfitriao"]["cobertura"] = "parcial" if pagina_presente else "nao_capturado"
     dados["regras"]["cobertura"] = "parcial" if pagina_presente else "nao_capturado"
@@ -1079,6 +1125,8 @@ def montar_dados(
 ) -> dict[str, Any]:
     dados = copy.deepcopy(modelo)
     airbnb_id = str(captura.get("airbnb_id") or original.get("airbnb_id") or "")
+    extra_descricao = ler_extra(pasta_captura, "descricao", airbnb_id)
+    extra_avaliacoes = ler_extra(pasta_captura, "avaliacoes", airbnb_id)
     pagina = captura.get("pagina") or {}
     galeria = captura.get("galeria") or {}
     texto = pagina.get("texto") or ""
@@ -1160,7 +1208,12 @@ def montar_dados(
         {"saiba mais sobre os resumos", "sobre este espaço", "o espaço"},
         SECOES_FIM_DESCRICAO,
     )
-    descricao = "\n".join(resumo_desc).strip() or desc_ld
+    descricao_extra = (extra_descricao.get("texto") or "").strip()
+    linhas_desc = descricao_extra.splitlines()
+    if linhas_desc and linhas_desc[0].strip().casefold() in {"sobre este espaço", "about this space"}:
+        linhas_desc = linhas_desc[1:]
+    descricao_extra = "\n".join(linhas_desc).strip()
+    descricao = descricao_extra or "\n".join(resumo_desc).strip() or desc_ld
     dados["anuncio"].update({
         "tipo_propriedade": original.get("tipo"),
         "tipo_acomodacao": valor_enum_acomodacao(texto),
@@ -1198,7 +1251,10 @@ def montar_dados(
     if re.search(r"\bBrasil\b", texto, re.IGNORECASE):
         dados["localizacao"]["pais"] = "Brasil"
     trechos = [(titulo, fonte_titulo)] if titulo else []
-    trechos.extend((linha, FONTE_TEXTO) for linha in resumo_desc + destaques)
+    trecho_desc = descricao_extra.splitlines() if descricao_extra else resumo_desc
+    fonte_desc = "descricao_completa" if descricao_extra else FONTE_TEXTO
+    trechos.extend((linha, fonte_desc) for linha in trecho_desc)
+    trechos.extend((linha, FONTE_TEXTO) for linha in destaques)
     trechos.extend((linha.strip(), "dados_estruturados") for linha in (desc_ld or "").splitlines() if linha.strip())
     bairro = trecho_entre(
         linhas, {"onde você estará", "onde voce estara"}, {"conheça seu anfitrião", "conheça sua anfitriã", "o que você deve saber"},
@@ -1224,10 +1280,38 @@ def montar_dados(
     parse_distribuicao_camas(dados, secao_dormir)
     parse_suites(dados, trechos)
 
-    evidencias_comodidades = parse_comodidades(linhas, dados["comodidades"], resumo_desc + destaques + (desc_ld or "").splitlines())
+    comodidades_capturadas = captura.get("comodidades") or {}
+    itens_comodidades = comodidades_capturadas.get("itens") or comodidades_estruturadas(consultas)
+    extra_comodidades = ler_extra(pasta_captura, "comodidades", airbnb_id)
+    data_comodidades = comodidades_capturadas.get("capturado_em_utc") or capturado_em or ""
+    if extra_comodidades.get("itens") and (
+        not itens_comodidades or (extra_comodidades.get("capturado_em_utc") or "") >= data_comodidades
+    ):
+        itens_comodidades = extra_comodidades["itens"]
+        dados["captura"]["fontes"].append({
+            "referencia": "comodidades_anuncio", "tipo": "dados_estruturados", "url": ARQUIVOS_EXTRAS["comodidades"],
+            "capturado_em_utc": extra_comodidades.get("capturado_em_utc"),
+        })
+    evidencias_comodidades = parse_comodidades(
+        linhas, dados["comodidades"], trecho_desc + destaques + (desc_ld or "").splitlines(), itens_comodidades,
+    )
     legendas = [(foto["alt"], "galeria_html") for foto in fotos if foto.get("alt")]
     parse_garagem(dados, trechos + legendas)
     parse_avaliacoes(linhas, dados["avaliacoes"])
+    comentarios_extras = extra_avaliacoes.get("comentarios") or []
+    if comentarios_extras:
+        dados["avaliacoes"].update(comentarios=comentarios_extras, total_capturado=len(comentarios_extras))
+    elif extra_avaliacoes.get("status") == "sem_avaliacoes":
+        dados["avaliacoes"].update(nota_geral=None, comentarios=[], total_capturado=0, total_anunciado=0)
+    for referencia, tipo, extra in (
+        ("descricao_completa", "descricao", extra_descricao),
+        ("comentarios_anuncio", "avaliacoes", extra_avaliacoes),
+    ):
+        if extra:
+            dados["captura"]["fontes"].append({
+                "referencia": referencia, "tipo": "texto_renderizado", "url": ARQUIVOS_EXTRAS[tipo],
+                "capturado_em_utc": extra.get("capturado_em_utc"),
+            })
     perfil_anfitriao = trecho_entre(
         linhas, {"conheça seu anfitrião", "conheça sua anfitriã"}, {"o que você deve saber", "airbnb"},
     )
@@ -1276,6 +1360,10 @@ def montar_dados(
 
     dados["texto_complementar"] = texto_limpo(texto, titulo)
     coberturas(dados, bool(texto), bool(imagem_info))
+    if descricao_extra:
+        dados["anuncio"]["cobertura"] = "parcial"
+    if comentarios_extras:
+        dados["avaliacoes"]["cobertura"] = "parcial"
     # Preserva o zero capturado para anúncios novos sem avaliações.
     if dados["avaliacoes"]["total_anunciado"] == 0:
         dados["avaliacoes"]["cobertura"] = "completo"
@@ -1289,6 +1377,12 @@ def montar_dados(
         limitacoes.append("Não há captura completa validada da galeria; o imóvel não entra nos lotes visuais.")
     if evidencia_preco is None:
         limitacoes.append("Preço e disponibilidade atuais não são confirmados pela coleta original.")
+    if comentarios_extras:
+        total = len(comentarios_extras)
+        unidade = "comentário" if total == 1 else "comentários"
+        recente = "mais recente" if total == 1 else "mais recentes"
+        ordem_comentarios = recente if extra_avaliacoes.get("ordem") == "recentes" else "na ordem exibida pelo Airbnb"
+        limitacoes.append(f"Amostra de {total} {unidade} {ordem_comentarios}.")
     dados["captura"]["limitacoes"] = list(dict.fromkeys(limitacoes))
 
     campos_nao_capturados = []

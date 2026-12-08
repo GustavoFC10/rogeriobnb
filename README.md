@@ -45,6 +45,28 @@ npm run viagem -- atualizar aniversario-mateus
 
 `capturar` sem `--limite` processa a coleta toda. Use `capturar <viagem> --sem-galeria` para repetir só as capturas cuja galeria ainda não foi validada. Acrescente `--listar` para conferir a seleção. `planejar` lista a fila local. `avaliar` abre o fluxo de avaliação no ChatGPT. Use `ROGERIO_PYTHON` se precisar apontar para outro executável Python.
 
+O scraper 2 processa até oito lotes por ciclo, aguarda 3h15 e retoma enquanto houver pendências. A contagem e o horário de retomada são preservados ao fechar o script. `--limite-lotes` continua sendo o máximo total daquela execução. No modo GUI, mantenha a janela do Edge ativa na hora da retomada. Use `Ctrl+C` para encerrar durante a pausa.
+
+```powershell
+npm run viagem -- avaliar aniversario-mateus
+npm run viagem -- avaliar aniversario-mateus --rodada dados-atualizados
+```
+
+O primeiro comando retoma os lotes pendentes. O segundo cria uma rodada de comparação em `avaliacoes/rodadas/dados-atualizados/`, com checkpoint próprio. Repita com o mesmo nome para continuar a rodada. Acrescente `--lote lote_01` para restringir a um lote. Os dois comandos compartilham o intervalo da viagem.
+
+O scraper abre **Mostrar todas as comodidades** quando o botão está disponível. `preparar` também lê a lista completa quando ela já está nos dados da página salva. O catálogo diferencia os itens anunciados, os que o Airbnb marca como indisponíveis e os que ficam sem confirmação.
+
+Na captura padrão, o scraper também expande a descrição e lê até 10 comentários. Ele seleciona **Mais recentes** quando essa ordenação está disponível e registra a ordem usada. Para atualizar essas partes separadamente, os comandos abaixo gravam apenas os JSONs extras e o manifesto da execução. `preparar` incorpora os dados à próxima geração dos lotes.
+
+```powershell
+npm run viagem -- capturar aniversario-mateus --so-descricao --limite 1
+npm run viagem -- capturar aniversario-mateus --so-avaliacoes --limite 1
+npm run viagem -- capturar aniversario-mateus --so-comodidades --limite 1
+npm run viagem -- capturar aniversario-mateus --so-descricao --so-avaliacoes --so-comodidades --limite 1
+```
+
+Troque `--limite 1` por `--airbnb-id <id>` para escolher um imóvel. Use `--limite-avaliacoes <n>` para ajustar a amostra por anúncio, entre 1 e 25.
+
 No Windows, `atualizar` gera as fotos e capturas novas ou alteradas antes de montar o catálogo, usando PowerShell. A primeira atualização também funciona antes da coleta. Use `npm run viagem -- fotos <viagem>` para refazer as imagens manualmente.
 
 ## Site e Vercel

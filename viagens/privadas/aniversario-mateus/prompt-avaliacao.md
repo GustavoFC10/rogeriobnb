@@ -19,7 +19,7 @@ Metodologia: mateus-1.0.0.
 ## Casos especiais
 
 - `ilha-do-mel-economico` — Base econômica para a Ilha do Mel. O grupo dorme no imóvel na sexta, passa o sábado inteiro na Ilha do Mel e dorme no imóvel no sábado. No domingo, vai à praia, volta para banho e para arrumar as coisas, almoça fora e segue para casa.
-- **Preço:** busque algo em torno de R$ 500 no total pelas duas noites para cinco pessoas. Essa referência é flexível e ajuda a reservar parte do orçamento para as refeições fora. Avalie o valor junto com o acesso e a logística do roteiro, respeitando o teto da viagem. Cite o preço e marque como provisório se vier só da busca.
+- **Preço:** busque algo em torno de R$ 600 no total pelas duas noites para cinco pessoas. Essa referência é flexível e ajuda a reservar parte do orçamento para as refeições fora. Avalie o valor junto com o acesso e a logística do roteiro, respeitando o teto da viagem. Cite o preço e marque como provisório se vier só da busca.
 - **Embarque:** use cerca de 20 minutos a pé ou 15 minutos de carro como referências de acesso prático. Cite o embarque, o tempo ou a distância informada e a fonte. Se depender de carro, considere a facilidade de estacionar.
 - **Estadia e domingo:** considere o descanso dos cinco e a viabilidade de voltar da praia para banho e arrumação antes do checkout. Registre horários e alternativas comprovadas. Se o horário estiver indefinido, indique a pendência.
 - Julgue o conjunto com base nas evidências. Um preço um pouco acima da referência pode valer a pena se o embarque estiver muito perto e o restante do roteiro funcionar bem. Aplique a etiqueta quando a hospedagem ainda fizer sentido como base econômica para esse roteiro. Explique as vantagens e concessões em uma ou duas frases.

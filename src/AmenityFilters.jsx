@@ -1,5 +1,5 @@
 import { useRef, useState } from 'react';
-import { AirVent, Check, CircleHelp, CookingPot, Fan, Flame, LayoutGrid, Microwave, Minus, Refrigerator, ShieldAlert, SquareParking, Tv, Warehouse, WashingMachine, Waves, Wifi, Wind, X } from 'lucide-react';
+import { AirVent, Check, CircleHelp, CookingPot, Fan, Flame, Microwave, Minus, Refrigerator, ShieldAlert, SlidersHorizontal, SquareParking, Tag, Tv, Warehouse, WashingMachine, Waves, Wifi, Wind, X } from 'lucide-react';
 import { amenityLabels } from './data/amenities.mjs';
 
 const icons = {
@@ -20,9 +20,10 @@ function statusOf(listing, id) {
   return value === true ? 'sim' : value === false ? 'nao' : 'sem-dados';
 }
 
-export function matchingAmenities(listings, filters) {
+export function matchingFilters(listings, filters, caseId) {
   const selections = Object.entries(filters);
-  return listings.filter((listing) => selections.every(([id, state]) => statusOf(listing, id) === state));
+  return listings.filter((listing) => (!caseId || listing.specialCases?.some(({ id }) => id === caseId))
+    && selections.every(([id, state]) => statusOf(listing, id) === state));
 }
 
 export function amenitiesFromParams(params) {
@@ -32,15 +33,20 @@ export function amenitiesFromParams(params) {
   }));
 }
 
-export default function AmenityFilters({ listings, filters, onApply }) {
+export default function AmenityFilters({ listings, filters, caseOptions, activeCase, onApply }) {
   const dialog = useRef(null);
+  const content = useRef(null);
   const [draft, setDraft] = useState({});
-  const selections = Object.entries(filters);
-  const resultCount = matchingAmenities(listings, draft).length;
+  const [draftCase, setDraftCase] = useState(undefined);
+  const activeCount = Object.keys(filters).length + Number(Boolean(activeCase));
+  const listingsInCase = draftCase ? matchingFilters(listings, {}, draftCase) : listings;
+  const resultCount = matchingFilters(listingsInCase, draft).length;
 
   function open() {
     setDraft(filters);
+    setDraftCase(activeCase);
     dialog.current.showModal();
+    content.current.scrollTop = 0;
   }
 
   function toggle(id, state) {
@@ -52,52 +58,52 @@ export default function AmenityFilters({ listings, filters, onApply }) {
     });
   }
 
-  return <section className="surface amenities-filter" aria-label="Filtrar imóveis por comodidades">
-    <div className="amenities-filter-heading">
-      <span className="amenities-filter-icon"><LayoutGrid size={21} aria-hidden="true" /></span>
-      <div><h2>Comodidades</h2><p>Ar-condicionado, Wi-Fi, piscina e mais</p></div>
-      <button type="button" className="button button-primary amenities-open" aria-haspopup="dialog" onClick={open}>
-        Escolher comodidades{selections.length > 0 && <span className="amenities-count">{selections.length}</span>}
-      </button>
-    </div>
-    {selections.length > 0 && <div className="amenities-applied" aria-label="Comodidades selecionadas">
-      {selections.map(([id, state]) => {
-        const Icon = icons[id];
-        return <button type="button" key={id} aria-label={`Remover filtro de ${amenityLabels[id]}`} onClick={() => onApply(Object.fromEntries(selections.filter(([key]) => key !== id)))}>
-          <Icon size={15} aria-hidden="true" /><span>{amenityLabels[id]} <small>{states[state].label}</small></span><X size={14} aria-hidden="true" />
-        </button>;
-      })}
-    </div>}
+  return <>
+    <button type="button" className="button button-outline catalog-filters-open" aria-haspopup="dialog" onClick={open}>
+      <SlidersHorizontal size={16} aria-hidden="true" /> Filtros{activeCount > 0 && <span className="amenities-count">{activeCount}</span>}
+    </button>
 
     <dialog ref={dialog} className="amenities-dialog" aria-labelledby="amenities-title" onClick={(event) => { if (event.target === event.currentTarget) dialog.current.close(); }}>
       <div className="amenities-sheet">
         <header className="amenities-sheet-header">
-          <div><h2 id="amenities-title">Escolher comodidades</h2><p>Combine os itens. Use “Incerto” para ver anúncios sem confirmação da comodidade.</p></div>
-          <button type="button" className="icon-button" autoFocus aria-label="Fechar filtros de comodidades" onClick={() => dialog.current.close()}><X size={21} aria-hidden="true" /></button>
+          <h2 id="amenities-title">Filtros</h2>
+          <button type="button" className="icon-button" autoFocus aria-label="Fechar filtros" onClick={() => dialog.current.close()}><X size={21} aria-hidden="true" /></button>
         </header>
-        <div className="amenities-grid">
-          {Object.entries(amenityLabels).map(([id, name]) => {
-            const Icon = icons[id];
-            const counts = { sim: 0, nao: 0, 'sem-dados': 0 };
-            for (const listing of listings) counts[statusOf(listing, id)]++;
-            return <div key={id} className="amenity-card" data-active={Boolean(draft[id])}>
-              <div className="amenity-card-label"><Icon size={20} aria-hidden="true" /><h3 id={`amenity-${id}`}>{name}</h3></div>
-              <div className="amenity-states" role="group" aria-labelledby={`amenity-${id}`}>
-                {Object.entries(states).map(([state, { label, short, icon: StateIcon }]) => <button key={state} type="button" data-status={state} aria-pressed={draft[id] === state} aria-label={`${label}, ${counts[state]} imóveis`} onClick={() => toggle(id, state)}>
-                  <span><StateIcon size={13} aria-hidden="true" />{short}</span><strong>{counts[state]}</strong>
-                </button>)}
-              </div>
-            </div>;
-          })}
+        <div className="amenities-sheet-content" ref={content}>
+          {caseOptions.length > 0 && <section className="catalog-cases" aria-labelledby="catalog-cases-title">
+            <h3 id="catalog-cases-title"><Tag size={16} aria-hidden="true" /> Casos especiais</h3>
+            <div className="catalog-case-options">
+              {caseOptions.map(([id, label]) => <button type="button" key={id} aria-pressed={id === draftCase} onClick={() => setDraftCase(id === draftCase ? undefined : id)}>
+                {label} <span>{matchingFilters(listings, draft, id).length}</span>
+              </button>)}
+            </div>
+          </section>}
+          <h3 className="amenities-heading">Comodidades</h3>
+          <p className="amenities-help">“Incerto” indica que o anúncio capturado não confirma a comodidade.</p>
+          <div className="amenities-grid">
+            {Object.entries(amenityLabels).map(([id, name]) => {
+              const Icon = icons[id];
+              const counts = { sim: 0, nao: 0, 'sem-dados': 0 };
+              for (const listing of listingsInCase) counts[statusOf(listing, id)]++;
+              return <div key={id} className="amenity-card" data-active={Boolean(draft[id])}>
+                <div className="amenity-card-label"><Icon size={20} aria-hidden="true" /><h4 id={`amenity-${id}`}>{name}</h4></div>
+                <div className="amenity-states" role="group" aria-labelledby={`amenity-${id}`}>
+                  {Object.entries(states).map(([state, { label, short, icon: StateIcon }]) => <button key={state} type="button" data-status={state} aria-pressed={draft[id] === state} aria-label={`${label}, ${counts[state]} imóveis`} onClick={() => toggle(id, state)}>
+                    <span><StateIcon size={13} aria-hidden="true" />{short}</span><strong>{counts[state]}</strong>
+                  </button>)}
+                </div>
+              </div>;
+            })}
+          </div>
         </div>
         <footer className="amenities-sheet-footer">
-          <button type="button" className="button button-outline" disabled={Object.keys(draft).length === 0} onClick={() => setDraft({})}>Limpar</button>
+          <button type="button" className="button button-outline" disabled={!draftCase && Object.keys(draft).length === 0} onClick={() => { setDraft({}); setDraftCase(undefined); }}>Limpar</button>
           <span className="visually-hidden" role="status">{resultCount} {resultCount === 1 ? 'imóvel encontrado' : 'imóveis encontrados'}</span>
-          <button type="button" className="button button-primary" onClick={() => { onApply(draft); dialog.current.close(); }}>
+          <button type="button" className="button button-primary" onClick={() => { onApply(draft, draftCase); dialog.current.close(); }}>
             {`Ver ${resultCount} ${resultCount === 1 ? 'imóvel' : 'imóveis'}`}
           </button>
         </footer>
       </div>
     </dialog>
-  </section>;
+  </>;
 }

@@ -25,6 +25,7 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 from typing import Any
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
+from uuid import uuid4
 
 from PIL import Image
 from playwright.sync_api import (
@@ -35,11 +36,13 @@ from playwright.sync_api import (
 
 if __package__:
     from .preparar_lotes_gpt import (
-        MARCADOR_GALERIA, SELETOR_DIALOGO_GALERIA, galeria_completa, localizar_imagem_galeria, metadados_galeria,
+        ARQUIVOS_EXTRAS, LeitorHTML, MARCADOR_GALERIA, SELETOR_DIALOGO_GALERIA, comodidades_estruturadas,
+        consultas_do_imovel, galeria_completa, localizar_imagem_galeria, metadados_galeria, parse_avaliacoes,
     )
 else:
     from preparar_lotes_gpt import (
-        MARCADOR_GALERIA, SELETOR_DIALOGO_GALERIA, galeria_completa, localizar_imagem_galeria, metadados_galeria,
+        ARQUIVOS_EXTRAS, LeitorHTML, MARCADOR_GALERIA, SELETOR_DIALOGO_GALERIA, comodidades_estruturadas,
+        consultas_do_imovel, galeria_completa, localizar_imagem_galeria, metadados_galeria, parse_avaliacoes,
     )
 
 
@@ -53,6 +56,8 @@ SINAIS_DE_BLOQUEIO = (
     "verifique se você é humano",
     "robot or human",
 )
+LIMITE_AVALIACOES = 10
+EXTRAS_PADRAO = ("descricao", "avaliacoes")
 
 
 def argumentos() -> argparse.Namespace:
@@ -91,6 +96,10 @@ def argumentos() -> argparse.Namespace:
     parser.add_argument("--sem-galeria", action="store_true", help="Refaz só capturas existentes sem galeria validada.")
     parser.add_argument("--listar", action="store_true", help="Lista os anúncios selecionados sem abrir o navegador.")
     parser.add_argument("--debug-galeria", action="store_true", help="Grava diagnóstico e screenshots das tentativas de abrir o tour.")
+    parser.add_argument("--so-descricao", action="store_true", help="Coleta somente a descrição do anúncio.")
+    parser.add_argument("--so-avaliacoes", action="store_true", help="Coleta somente uma amostra das avaliações dos hóspedes.")
+    parser.add_argument("--so-comodidades", action="store_true", help="Coleta somente a lista de comodidades do anúncio.")
+    parser.add_argument("--limite-avaliacoes", type=int, default=LIMITE_AVALIACOES, help="Limite de comentários por anúncio (padrão: 10).")
     parser.add_argument(
         "--intervalo",
         type=float,
@@ -103,7 +112,13 @@ def argumentos() -> argparse.Namespace:
         default=60000,
         help="Tempo limite de navegação em milissegundos (padrão: 60000).",
     )
-    return parser.parse_args()
+    args = parser.parse_args()
+    if not 1 <= args.limite_avaliacoes <= 25:
+        parser.error("--limite-avaliacoes precisa estar entre 1 e 25.")
+    args.extras = tuple(tipo for tipo in ARQUIVOS_EXTRAS if getattr(args, f"so_{tipo}"))
+    if args.extras and (args.sem_galeria or args.debug_galeria):
+        parser.error("As opções de conteúdo extra são independentes da coleta de galeria.")
+    return args
 
 
 def carregar_anuncios(caminho: Path) -> list[dict[str, Any]]:
@@ -193,6 +208,182 @@ def clicar_por_nome(page: Any, padrao: str, timeout_ms: int = 5000, debug: dict 
         if debug is not None:
             debug["erro"] = str(exc)
     return False
+
+
+def capturar_comodidades(pagina: Any, airbnb_id: str) -> dict[str, Any]:
+    rotulo = re.compile(r"^(?:mostrar todas as (?:[\d.]+ )?comodidades|show all (?:[\d,]+ )?amenities)$", re.I)
+    titulo = re.compile(r"o que (?:esse|este) lugar oferece|what this place offers", re.I)
+    try:
+        botao = pagina.get_by_role("button", name=rotulo).filter(visible=True).first
+        texto = None
+        try:
+            botao.wait_for(timeout=3500)
+        except PlaywrightTimeoutError:
+            pass
+        else:
+            botao.click(timeout=5000)
+            dialogo = pagina.locator('[role="dialog"], dialog, [aria-modal="true"]').filter(has_text=titulo).filter(visible=True).first
+            texto = dialogo.inner_text(timeout=5000)
+        leitor = LeitorHTML()
+        leitor.feed(pagina.content())
+        itens = comodidades_estruturadas(consultas_do_imovel(leitor, airbnb_id))
+        status = "aberto" if texto else "dados_da_pagina" if itens else "botao_ausente"
+        return {"status": status, "texto": texto, "itens": itens, "capturado_em_utc": datetime.now(timezone.utc).isoformat()}
+    except PlaywrightError as exc:
+        return {"status": "abertura_nao_confirmada", "erro": str(exc)}
+
+
+def fechar_dialogo(pagina: Any, dialogo: Any) -> None:
+    fechar = dialogo.get_by_role("button", name=re.compile(r"^(?:fechar|close)$", re.I)).first
+    if fechar.is_visible():
+        fechar.click(timeout=2500)
+    else:
+        pagina.keyboard.press("Escape")
+    dialogo.wait_for(state="hidden", timeout=2500)
+
+
+def capturar_descricao(pagina: Any) -> dict[str, Any]:
+    secao = pagina.locator('[data-section-id^="DESCRIPTION_"]').filter(visible=True).first
+    if not secao.is_visible():
+        return {"status": "secao_ausente"}
+    expandir = secao.get_by_text(re.compile(r"^(?:mostrar mais|show more)$", re.I)).filter(visible=True).first
+    if not expandir.is_visible():
+        texto = secao.inner_text(timeout=5000).strip()
+        return {"status": "texto_visivel" if texto else "sem_texto", "texto": texto}
+
+    expandir.click(timeout=5000)
+    titulo = pagina.get_by_role("heading", name=re.compile(r"^(?:sobre este espaço|about this space)$", re.I))
+    dialogo = pagina.get_by_role("dialog").filter(has=titulo).filter(visible=True).first
+    dialogo.wait_for(timeout=5000)
+    try:
+        texto = dialogo.inner_text(timeout=5000).strip()
+        return {"status": "aberto" if texto else "sem_texto", "texto": texto}
+    finally:
+        fechar_dialogo(pagina, dialogo)
+
+
+def amostra_avaliacoes(texto: str, limite: int, ordem: str, origem: str) -> dict[str, Any]:
+    dados: dict[str, Any] = {"comentarios": []}
+    linhas = [" ".join(linha.split()) for linha in texto.splitlines() if linha.strip()]
+    parse_avaliacoes(linhas, dados)
+    comentarios = dados["comentarios"][:limite]
+    status = "sem_comentarios_capturados"
+    if comentarios:
+        status = "capturado"
+    elif dados.get("total_anunciado") == 0:
+        status = "sem_avaliacoes"
+    return {"status": status, "origem": origem, "ordem": ordem, "comentarios": comentarios}
+
+
+def aguardar_nova_ordem(pagina: Any, texto_anterior: str, limite: int) -> bool:
+    try:
+        pagina.wait_for_function("""({ antes, limite }) => {
+            const painel = document.querySelector('[data-testid="pdp-reviews-modal-scrollable-panel"]');
+            const amostra = texto => {
+                const linhas = texto.split('\\n');
+                const notas = linhas.flatMap((linha, i) => /^avaliação,\\s*[1-5]\\s+estrelas?$/i.test(linha.trim()) ? [i] : []);
+                return { quantidade: notas.length, inicio: linhas.slice(notas[0], notas[limite] ?? linhas.length).join('\\n') };
+            };
+            const anterior = amostra(antes);
+            const atual = amostra(painel?.innerText ?? '');
+            return atual.quantidade >= Math.max(1, Math.min(limite, anterior.quantidade)) && atual.inicio !== anterior.inicio;
+        }""", arg={"antes": texto_anterior, "limite": limite}, timeout=5500)
+        return True
+    except PlaywrightTimeoutError:
+        return False
+
+
+def capturar_avaliacoes(pagina: Any, limite: int) -> dict[str, Any]:
+    rotulo = re.compile(r"^(?:mostrar todas as [\d.]+ avaliações|mostrar [\d.]+ avaliações|show (?:all )?[\d,]+ reviews)", re.I)
+    botao = pagina.get_by_test_id("pdp-show-all-reviews-button").or_(pagina.get_by_role("button", name=rotulo))
+    botao = botao.filter(visible=True).first
+    if not botao.is_visible():
+        secao = pagina.locator('[data-section-id^="REVIEWS_"]').filter(visible=True).first
+        try:
+            botao.wait_for(timeout=4500)
+        except PlaywrightTimeoutError:
+            if not secao.is_visible():
+                return {"status": "secao_ausente"}
+            return amostra_avaliacoes(secao.inner_text(timeout=5000), limite, "exibida", "resumo")
+
+    botao.click(timeout=5000)
+    painel = pagina.get_by_test_id("pdp-reviews-modal-scrollable-panel")
+    dialogo = pagina.get_by_role("dialog").filter(has=painel).filter(visible=True).first
+    dialogo.wait_for(timeout=5000)
+    try:
+        painel.get_by_role("heading").first.wait_for(timeout=6000)
+        recentes = re.compile(r"mais recentes|most recent|newest", re.I)
+        ordenacao = dialogo.get_by_role("button", name=re.compile(r"mais relevantes|most relevant|ordem de classificação das avaliações|sort order", re.I)).first
+        selecionada = dialogo.get_by_role("button", name=recentes).first
+        ordem = "exibida"
+        try:
+            ordenacao.or_(selecionada).first.wait_for(timeout=2500)
+        except PlaywrightTimeoutError:
+            pass
+        if selecionada.is_visible():
+            ordem = "recentes"
+        elif ordenacao.is_visible():
+            texto_anterior = painel.inner_text(timeout=5000)
+            ordenacao.click(timeout=3000)
+            opcao = pagina.get_by_text(re.compile(r"^(?:mais recentes|most recent|newest)$", re.I)).filter(visible=True).last
+            try:
+                opcao.wait_for(timeout=2000)
+            except PlaywrightTimeoutError:
+                ordenacao.click(timeout=3000)
+            else:
+                opcao.click(timeout=3000)
+                try:
+                    selecionada.wait_for(timeout=3500)
+                except PlaywrightTimeoutError:
+                    pass
+                else:
+                    if aguardar_nova_ordem(pagina, texto_anterior, limite):
+                        ordem = "recentes"
+
+        painel.get_by_role("heading").first.wait_for(timeout=6000)
+        return amostra_avaliacoes(painel.inner_text(timeout=5000), limite, ordem, "modal")
+    finally:
+        fechar_dialogo(pagina, dialogo)
+
+
+def salvar_extra(pasta: Path, tipo: str, airbnb_id: str, dados: dict[str, Any]) -> None:
+    destino = pasta / ARQUIVOS_EXTRAS[tipo]
+    temporario = destino.with_name(f"{destino.name}.{uuid4().hex}.tmp")
+    registro = {"airbnb_id": airbnb_id, "capturado_em_utc": datetime.now(timezone.utc).isoformat(), **dados}
+    try:
+        temporario.write_text(json.dumps(registro, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        temporario.replace(destino)
+    finally:
+        temporario.unlink(missing_ok=True)
+
+
+def capturar_extras(
+    pagina: Any, pasta: Path, airbnb_id: str, tipos: tuple[str, ...], limite_avaliacoes: int,
+) -> dict[str, Any]:
+    resultados = {}
+    for tipo in tipos:
+        try:
+            if tipo == "comodidades":
+                dados = capturar_comodidades(pagina, airbnb_id)
+                gravar = bool(dados.get("itens"))
+            elif tipo == "avaliacoes":
+                dados = capturar_avaliacoes(pagina, limite_avaliacoes)
+                gravar = bool(dados.get("comentarios")) or dados["status"] == "sem_avaliacoes"
+            else:
+                dados = capturar_descricao(pagina)
+                gravar = bool(dados.get("texto"))
+            if gravar:
+                salvar_extra(pasta, tipo, airbnb_id, dados)
+        except (PlaywrightError, OSError) as exc:
+            dados = {"status": "falha", "erro": str(exc)}
+            gravar = False
+        resultados[tipo] = {"status": dados["status"], "gravado": gravar, **({"erro": dados["erro"]} if "erro" in dados else {})}
+        if tipo == "avaliacoes":
+            resultados[tipo]["total_capturado"] = len(dados.get("comentarios", []))
+        elif tipo == "comodidades":
+            resultados[tipo]["total_capturado"] = len(dados.get("itens", []))
+        print(f"    {tipo.capitalize()}: {dados['status']}", flush=True)
+    return resultados
 
 
 def registrar_debug_galeria(pagina: Any, pasta: Path, etapas: list, nome: str, **dados: Any) -> None:
@@ -460,6 +651,15 @@ def capturar_galeria(
     }
 
 
+def pagina_do_anuncio(browser: Any, timeout_ms: int) -> Any:
+    pagina = browser.new_page(
+        locale="pt-BR", timezone_id="America/Sao_Paulo", viewport={"width": 1440, "height": 1000},
+    )
+    pagina.set_default_navigation_timeout(timeout_ms)
+    pagina.set_default_timeout(15000)
+    return pagina
+
+
 def capturar_anuncio(
     browser: Any,
     anuncio: dict[str, Any],
@@ -468,23 +668,21 @@ def capturar_anuncio(
     pasta_saida: Path,
     timeout_ms: int,
     pasta_debug: Path | None = None,
+    tipos_extras: tuple[str, ...] = EXTRAS_PADRAO,
+    limite_avaliacoes: int = LIMITE_AVALIACOES,
 ) -> dict[str, Any]:
     airbnb_id = obter_id(anuncio, indice)
     pasta_anuncio = pasta_saida / airbnb_id
     pasta_anuncio.mkdir(parents=True, exist_ok=True)
 
-    pagina = browser.new_page(
-        locale="pt-BR",
-        timezone_id="America/Sao_Paulo",
-        viewport={"width": 1440, "height": 1000},
-    )
-    pagina.set_default_navigation_timeout(timeout_ms)
-    pagina.set_default_timeout(15000)
+    pagina = pagina_do_anuncio(browser, timeout_ms)
 
     resposta = None
     erro = None
     html = ""
     captura_pagina: dict[str, Any] = {}
+    comodidades: dict[str, Any] = {"status": "nao_verificado"}
+    extras = {}
 
     print(f"[{indice}/{total}] {airbnb_id} - {anuncio.get('titulo', '')}")
     try:
@@ -518,6 +716,8 @@ def capturar_anuncio(
             full_page=True,
             timeout=timeout_ms,
         )
+        extras = capturar_extras(pagina, pasta_anuncio, airbnb_id, tipos_extras, limite_avaliacoes)
+        comodidades = capturar_comodidades(pagina, airbnb_id)
     except PlaywrightTimeoutError as exc:
         erro = f"Tempo limite: {exc}"
         try:
@@ -559,6 +759,7 @@ def capturar_anuncio(
         "erro": erro,
         "registro_original": anuncio,
         "pagina": captura_pagina,
+        "comodidades": comodidades,
         "galeria": galeria,
         "arquivos": {
             "html": "pagina.html",
@@ -573,18 +774,51 @@ def capturar_anuncio(
     )
 
     print(f"    {status} (HTTP {http_status if http_status is not None else 'sem resposta'})")
+    print(f"    Comodidades: {comodidades['status']} ({len(comodidades.get('itens', []))} itens estruturados)")
     return {
         "airbnb_id": airbnb_id,
         "url": anuncio.get("url"),
         "status_captura": status,
         "status_galeria": galeria["status_captura"],
         "erro_galeria": galeria["erro"],
+        "status_comodidades": comodidades["status"],
+        "extras": extras,
         **({"debug_galeria": str(pasta_debug / "diagnostico.json")} if pasta_debug else {}),
         "rolagens_para_carregar_galeria": galeria["rolagens_para_carregar_imagens"],
         "dimensoes_galeria": galeria["dimensoes_documento"],
         "status_http": http_status,
         "erro": erro,
         "pasta": str(pasta_anuncio),
+    }
+
+
+def capturar_so_extras(
+    browser: Any, anuncio: dict[str, Any], indice: int, total: int, pasta_saida: Path,
+    timeout_ms: int, tipos_extras: tuple[str, ...], limite_avaliacoes: int,
+) -> dict[str, Any]:
+    airbnb_id = obter_id(anuncio, indice)
+    pasta = pasta_saida / airbnb_id
+    pasta.mkdir(parents=True, exist_ok=True)
+    pagina = pagina_do_anuncio(browser, timeout_ms)
+    resposta = None
+    extras = {}
+    erro = None
+    print(f"[{indice}/{total}] {airbnb_id} - {anuncio.get('titulo', '')}", flush=True)
+    try:
+        resposta = pagina.goto(str(anuncio["url"]), wait_until="domcontentloaded")
+        if resposta and resposta.ok:
+            pagina.locator('[data-section-id^="DESCRIPTION_"], [data-section-id^="REVIEWS_"], [data-section-id^="AMENITIES_"]').first.wait_for(timeout=8000)
+            extras = capturar_extras(pagina, pasta, airbnb_id, tipos_extras, limite_avaliacoes)
+    except PlaywrightError as exc:
+        erro = str(exc)
+    finally:
+        pagina.close()
+
+    obtidos = any(item["gravado"] for item in extras.values())
+    return {
+        "airbnb_id": airbnb_id, "url": anuncio.get("url"), "pasta": str(pasta), "extras": extras,
+        "status_captura": "extras_capturados" if obtidos else "extras_pendentes",
+        "status_http": resposta.status if resposta else None, "erro": erro,
     }
 
 
@@ -649,7 +883,9 @@ def main() -> None:
         print("Nenhum anúncio selecionado.")
         return
     pasta_saida.mkdir(parents=True, exist_ok=True)
-    capturar = recapturar_galeria if args.sem_galeria else capturar_anuncio
+    tipos_extras = args.extras
+    somente_extras = bool(tipos_extras)
+    capturar = capturar_so_extras if somente_extras else recapturar_galeria if args.sem_galeria else capturar_anuncio
     sessao_debug = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
 
     resultados: list[dict[str, Any]] = []
@@ -657,7 +893,9 @@ def main() -> None:
         browser = playwright.chromium.launch(headless=True)
         try:
             for indice, anuncio in enumerate(anuncios, start=indice_inicial):
-                pasta_debug = pasta_saida / "debug-galeria" / obter_id(anuncio, indice) / sessao_debug if args.debug_galeria else None
+                debug = {}
+                if args.debug_galeria:
+                    debug["pasta_debug"] = pasta_saida / "debug-galeria" / obter_id(anuncio, indice) / sessao_debug
                 resultado = capturar(
                     browser=browser,
                     anuncio=anuncio,
@@ -665,7 +903,9 @@ def main() -> None:
                     total=total_anuncios,
                     pasta_saida=pasta_saida,
                     timeout_ms=args.timeout,
-                    pasta_debug=pasta_debug,
+                    tipos_extras=tipos_extras or EXTRAS_PADRAO,
+                    limite_avaliacoes=args.limite_avaliacoes,
+                    **debug,
                 )
                 resultados.append(resultado)
                 if indice < len(anuncios) and args.intervalo > 0:
@@ -685,7 +925,12 @@ def main() -> None:
         },
         "resultados": resultados,
     }
-    caminho_manifesto = pasta_saida / ("manifesto-recaptura.json" if args.sem_galeria else "manifesto.json")
+    nome_manifesto = "manifesto.json"
+    if somente_extras:
+        nome_manifesto = f"manifesto-{'-'.join(tipos_extras)}.json"
+    elif args.sem_galeria:
+        nome_manifesto = "manifesto-recaptura.json"
+    caminho_manifesto = pasta_saida / nome_manifesto
     caminho_manifesto.write_text(
         json.dumps(manifesto, ensure_ascii=False, indent=2), encoding="utf-8"
     )

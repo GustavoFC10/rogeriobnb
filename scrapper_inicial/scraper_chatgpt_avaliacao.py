@@ -16,14 +16,16 @@ import re
 import shutil
 import subprocess
 import time
+from contextlib import contextmanager, nullcontext
 from dataclasses import dataclass
+from datetime import datetime
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from typing import TYPE_CHECKING
 from uuid import uuid4
 
 from rpa_base import PararExecucao, aguardar
-from rpa_base.cache import carregar_checkpoint, marcar_como_processado, salvar_checkpoint
+from rpa_base.cache import carregar_cache, carregar_checkpoint, marcar_como_processado, salvar_checkpoint
 
 if TYPE_CHECKING:
     from playwright.sync_api import Locator, Page
@@ -33,6 +35,8 @@ if TYPE_CHECKING:
 PASTA_PERFIS = Path(os.environ.get("LOCALAPPDATA") or Path.home()) / "rogeriobnb"
 NAVEGADOR_PADRAO = "msedge" if os.name == "nt" else "chromium"
 URL_CHATGPT = "https://chatgpt.com/"
+LOTES_POR_CICLO = 8
+PAUSA_ENTRE_CICLOS = 3 * 3600 + 15 * 60
 
 SELETOR_COMPOSITOR = '#prompt-textarea[contenteditable="true"], textarea#prompt-textarea'
 SELETOR_TURNO_USUARIO = '[data-message-author-role="user"]'
@@ -73,6 +77,7 @@ def argumentos() -> argparse.Namespace:
     parser.add_argument("--perfil", type=Path, help="Diretório do perfil dedicado ao ChatGPT.")
     parser.add_argument("--lote", help="Processa somente este lote, por exemplo lote_02.")
     parser.add_argument("--limite-lotes", type=int, help="Número máximo de lotes pendentes por execução.")
+    parser.add_argument("--rodada", help="Salva uma nova rodada em uma pasta separada, por exemplo dados-atualizados.")
     parser.add_argument("--airbnb-id", help="Avalia um único imóvel e grava uma saída individual.")
     parser.add_argument("--downloads", type=Path, default=Path.home() / "Downloads",
                         help="Pasta de downloads configurada no Edge, usada no modo GUI.")
@@ -85,6 +90,8 @@ def argumentos() -> argparse.Namespace:
     args = parser.parse_args()
     if args.limite_lotes is not None and args.limite_lotes < 1:
         parser.error("--limite-lotes deve ser pelo menos 1.")
+    if args.rodada is not None and not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", args.rodada):
+        parser.error("Use letras minúsculas, números e hífens no nome da rodada.")
     if args.perfil is None:
         sufixo = {"msedge": "-edge", "chrome": "-chrome", "chromium": ""}[args.navegador]
         args.perfil = PASTA_PERFIS / f"chatgpt{sufixo}"
@@ -677,13 +684,64 @@ def registrar_saida_indisponivel(
         salvar_checkpoint(str(checkpoint), estado)
 
 
-def executar_pendentes(pendentes, checkpoint: Path, modelo: dict, processar, endereco) -> None:
+@contextmanager
+def bloquear_execucao(ritmo: Path):
+    ritmo.parent.mkdir(parents=True, exist_ok=True)
+    with ritmo.with_suffix(".lock").open("a+b") as arquivo:
+        arquivo.seek(0)
+        try:
+            if os.name == "nt":
+                import msvcrt
+
+                msvcrt.locking(arquivo.fileno(), msvcrt.LK_NBLCK, 1)
+            else:
+                import fcntl
+
+                fcntl.flock(arquivo.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except OSError as exc:
+            raise RuntimeError("Já existe uma execução do scraper 2 para esta pasta de avaliações.") from exc
+        yield
+
+
+def registrar_ritmo(ritmo: Path, usados: int) -> None:
+    temporario = ritmo.with_name(f"{ritmo.name}.{uuid4().hex}.tmp")
+    try:
+        temporario.write_text(json.dumps({"usados": usados, "ultima_tentativa": time.time()}) + "\n", encoding="utf-8")
+        temporario.replace(ritmo)
+    finally:
+        temporario.unlink(missing_ok=True)
+
+
+@contextmanager
+def reservar_lote(ritmo: Path):
+    estado = carregar_cache(str(ritmo))
+    usados = estado.get("usados", 0)
+    prazo = estado.get("ultima_tentativa", 0) + PAUSA_ENTRE_CICLOS
+    if time.time() >= prazo:
+        usados = 0
+    if usados >= LOTES_POR_CICLO:
+        retomada = datetime.fromtimestamp(prazo).astimezone().strftime("%d/%m às %H:%M:%S %Z")
+        print(f"{LOTES_POR_CICLO} lotes neste ciclo. Retomada automática em {retomada}.", flush=True)
+        while (restante := prazo - time.time()) > 0:
+            time.sleep(min(restante, 60))
+        usados = 0
+
+    # Reserva antes dos anexos para contar tentativas interrompidas ou sem resposta.
+    registrar_ritmo(ritmo, usados + 1)
+    try:
+        yield
+    finally:
+        registrar_ritmo(ritmo, usados + 1)
+
+
+def executar_pendentes(pendentes, checkpoint: Path, ritmo: Path, modelo: dict, processar, endereco) -> None:
     for chave, itens, saida in pendentes:
         try:
             ids = {item.airbnb_id for item in itens}
             salvo = False
             if not avaliacao_ja_validada(saida, modelo, ids):
-                salvo = processar(itens, saida)
+                with reservar_lote(ritmo):
+                    salvo = processar(itens, saida)
         except PararExecucao:
             raise
         except SaidaIndisponivel as exc:
@@ -698,24 +756,10 @@ def executar_pendentes(pendentes, checkpoint: Path, modelo: dict, processar, end
         print(f"Salvo e validado: {saida}" if salvo else f"{saida.name}: avaliação já validada.")
 
 
-def main() -> None:
-    args = argumentos()
-    if args.login:
-        abrir_login_manual(args.navegador, args.perfil)
-        return
-    pares = descobrir_pares(args.lotes, args.lote, args.airbnb_id)
-    if not pares:
-        raise ValueError(f"Nenhum par de dados e galeria corresponde à seleção em {args.lotes}.")
-    prompt, modelo = carregar_prompt(args.prompt)
-    checkpoint = args.checkpoint or args.saida / "checkpoint.json"
-    grupos: dict[str, list[ParAvaliacao]] = {}
-    for par in pares:
-        chave = f"{par.lote}_{par.airbnb_id}" if args.airbnb_id else par.lote
-        grupos.setdefault(chave, []).append(par)
-
+def selecionar_pendentes(grupos, pasta_resultados: Path, checkpoint: Path, modelo: dict, args):
     pendentes = []
     for chave, itens in grupos.items():
-        saida = args.saida / f"avaliacao_{chave}.json"
+        saida = pasta_resultados / f"avaliacao_{chave}.json"
         if saida.is_file():
             try:
                 validar_saida(saida, modelo, {item.airbnb_id for item in itens})
@@ -733,19 +777,43 @@ def main() -> None:
         pendentes.append((chave, itens, saida))
         if len(pendentes) == args.limite_lotes:
             break
+    return pendentes
 
-    if not args.executar:
-        print("Prévia concluída. Use --executar para iniciar as avaliações.")
+
+def main() -> None:
+    args = argumentos()
+    if args.login:
+        abrir_login_manual(args.navegador, args.perfil)
         return
-    if not pendentes:
-        return
+    pares = descobrir_pares(args.lotes, args.lote, args.airbnb_id)
+    if not pares:
+        raise ValueError(f"Nenhum par de dados e galeria corresponde à seleção em {args.lotes}.")
+    prompt, modelo = carregar_prompt(args.prompt)
+    ritmo = args.saida / "ritmo-lotes.json"
+    pasta_resultados = args.saida / "rodadas" / args.rodada if args.rodada else args.saida
+    checkpoint = args.checkpoint or pasta_resultados / "checkpoint.json"
+    grupos: dict[str, list[ParAvaliacao]] = {}
+    for par in pares:
+        chave = f"{par.lote}_{par.airbnb_id}" if args.airbnb_id else par.lote
+        grupos.setdefault(chave, []).append(par)
+
+    with bloquear_execucao(ritmo) if args.executar else nullcontext():
+        pendentes = selecionar_pendentes(grupos, pasta_resultados, checkpoint, modelo, args)
+        if not args.executar:
+            print(f"{len(pendentes)} lotes pendentes. Saída em {pasta_resultados}.")
+            print("Prévia concluída. Use --executar para iniciar as avaliações.")
+        elif pendentes:
+            executar_com_navegador(args, pendentes, checkpoint, ritmo, prompt, modelo)
+
+
+def executar_com_navegador(args, pendentes, checkpoint: Path, ritmo: Path, prompt: str, modelo: dict) -> None:
     if os.name == "nt" and not args.playwright:
         from rpa_base.edge_gui import EdgeAberto
 
         try:
             edge = EdgeAberto()
             executar_pendentes(
-                pendentes, checkpoint, modelo, lambda itens, saida: processar_lote_gui(edge, itens, prompt, modelo, saida, args),
+                pendentes, checkpoint, ritmo, modelo, lambda itens, saida: processar_lote_gui(edge, itens, prompt, modelo, saida, args),
                 lambda: URL_CHATGPT,
             )
         except PararExecucao:
@@ -769,7 +837,7 @@ def main() -> None:
             pagina.goto(URL_CHATGPT, wait_until="domcontentloaded")
             aguardar_sessao_chatgpt(pagina)
             executar_pendentes(
-                pendentes, checkpoint, modelo, lambda itens, saida: processar_lote(pagina, itens, prompt, modelo, saida, args),
+                pendentes, checkpoint, ritmo, modelo, lambda itens, saida: processar_lote(pagina, itens, prompt, modelo, saida, args),
                 lambda: pagina.url,
             )
         finally:
@@ -777,4 +845,8 @@ def main() -> None:
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except KeyboardInterrupt:
+        print("Execução encerrada pelo usuário.")
+        raise SystemExit(130)
