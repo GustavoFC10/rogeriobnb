@@ -1,0 +1,16 @@
+export const amenityLabels = {
+  ar_condicionado: 'Ar-condicionado',
+  wifi: 'Wi-Fi',
+  piscina: 'Piscina',
+  churrasqueira: 'Churrasqueira',
+  cozinha: 'Cozinha',
+  estacionamento_gratuito: 'Estacionamento gratuito',
+  garagem: 'Garagem',
+  ventilador: 'Ventilador',
+  tv: 'TV',
+  maquina_lavar: 'Máquina de lavar',
+  geladeira: 'Geladeira',
+  micro_ondas: 'Micro-ondas',
+  detector_fumaca: 'Detector de fumaça',
+  detector_monoxido_carbono: 'Detector de monóxido de carbono',
+};

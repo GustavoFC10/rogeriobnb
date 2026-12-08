@@ -4,30 +4,29 @@ import { Link } from 'react-router';
 import { brl, classificationOf, mean, number, priceBuckets } from './data/catalogo';
 import { useTrip } from './data/viagens';
 
-export function Histogram({ buckets, query = {}, label }) {
-  const { catalogLink } = useTrip();
+export function Histogram({ buckets, label }) {
   const peak = Math.max(1, ...buckets.map(({ count }) => count));
   const step = Math.ceil(peak / 4);
   const ceiling = step * 4;
-  return <div className="histogram" aria-label={label}>
+  return <div className="histogram" role="group" aria-label={label}>
     <div className="histogram-axis" aria-hidden="true">{[4, 3, 2, 1, 0].map((tick) => <span key={tick}>{tick * step}</span>)}</div>
     <div className="histogram-grid" style={{ '--columns': buckets.length }}>
-      {buckets.map(({ label: name, description, count, query: bucketQuery }) => {
+      {buckets.map(({ label: name, description, count }) => {
         const descriptionText = `${description ?? name}: ${count} ${count === 1 ? 'imóvel' : 'imóveis'}`;
-        return <Link className="histogram-column" key={name} to={catalogLink({ ...query, ...bucketQuery })} aria-label={descriptionText} title={descriptionText}>
+        return <div className="histogram-column" key={name} role="img" aria-label={descriptionText} title={descriptionText}>
           <span className="histogram-bar-area">
             <span className="histogram-bar" style={{ '--ratio': `${count / ceiling * 100}%` }}>
               <span className="histogram-count">{count}</span>
             </span>
           </span>
           <span className="histogram-label">{name}</span>
-        </Link>;
+        </div>;
       })}
     </div>
   </div>;
 }
 
-export function PriceChart({ items, query }) {
+export function PriceChart({ items }) {
   const { metadata } = useTrip();
   return <section className="surface chart-panel">
     <div className="chart-heading">
@@ -35,13 +34,13 @@ export function PriceChart({ items, query }) {
       <span className="chart-icon"><BarChart3 size={17} aria-hidden="true" /></span>
     </div>
     {items.some(({ price }) => Number.isFinite(price))
-      ? <Histogram buckets={priceBuckets(items, metadata.teto_total_brl)} query={query} label="Distribuição de preços da busca" />
+      ? <Histogram buckets={priceBuckets(items, metadata.teto_total_brl)} label="Distribuição de preços da busca" />
       : <p className="muted">Nenhum preço registrado neste recorte.</p>}
   </section>;
 }
 
 export function CityChart({ items }) {
-  const { catalogLink, cities } = useTrip();
+  const { path, cities } = useTrip();
   const [metric, setMetric] = useState('count');
   const stats = cities.map((city) => {
     const matches = items.filter((item) => item.city === city);
@@ -58,7 +57,7 @@ export function CityChart({ items }) {
       <button type="button" aria-pressed={metric === 'average'} onClick={() => setMetric('average')}>Preço médio</button>
     </div>
     <div className="city-bars">
-      {stats.map(({ city, count, average }) => <Link to={catalogLink({ cidade: city })} className="city-row" key={city}>
+      {stats.map(({ city, count, average }) => <Link to={`${path('/dados')}?${new URLSearchParams({ cidade: city })}`} className="city-row" key={city}>
         <div><span>{city}</span><strong>{metric === 'count' ? count : brl(average)}</strong></div>
         <div className="city-track" aria-hidden="true"><span style={{ width: `${(metric === 'count' ? count : average ?? 0) / peak * 100}%` }} /></div>
       </Link>)}

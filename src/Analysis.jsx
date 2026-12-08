@@ -11,7 +11,6 @@ export default function Analysis() {
   const [params, setParams] = useSearchParams();
   const [selectedCriterion, setSelectedCriterion] = useState(criteria[0].id);
   const city = cities.includes(params.get('cidade')) ? params.get('cidade') : '';
-  const query = city ? { cidade: city } : {};
   const items = city ? listings.filter((listing) => listing.city === city) : listings;
   const evaluated = items.filter(({ evaluation }) => evaluation);
   const prices = items.map(({ price }) => price);
@@ -44,7 +43,7 @@ export default function Analysis() {
 
     <section className="page-section">
       <SectionTitle title="Preços e localidades" description="Os valores são os totais exibidos na busca para o período pesquisado." />
-      <div className="chart-grid overview-charts"><PriceChart items={items} query={query} /><CityChart items={items} /></div>
+      <div className="chart-grid overview-charts"><PriceChart items={items} /><CityChart items={items} /></div>
     </section>
 
     <section className="page-section">
@@ -56,14 +55,14 @@ export default function Analysis() {
               {criteria.map(({ id, label }) => <option key={id} value={id}>{label}</option>)}
             </select>
           </div>
-          <Histogram buckets={scoreBuckets(evaluated, selectedCriterion)} query={query} label="Distribuição da nota do critério selecionado" />
+          <Histogram buckets={scoreBuckets(evaluated, selectedCriterion)} label="Distribuição da nota do critério selecionado" />
         </section>
         {hasClassification && <section className="surface chart-panel">
           <div className="chart-heading"><div><h3>Classes da fórmula</h3><p>{provisional} avaliações com pendências</p></div></div>
           <div className="tier-bars">
-            {tiers.map(({ id }) => <Link key={id} className={`tier-row tier-${id}`} to={catalogLink({ ...query, classe: id })}>
+            {tiers.map(({ id }) => <div key={id} className={`tier-row tier-${id}`}>
               <TierBadge tier={id} /><span className="tier-track" aria-hidden="true"><span style={{ width: `${items.length ? tierCounts.get(id) / items.length * 100 : 0}%` }} /></span><strong>{tierCounts.get(id)}</strong>
-            </Link>)}
+            </div>)}
           </div>
         </section>}
       </div>
@@ -87,7 +86,7 @@ export default function Analysis() {
       {metadata.cobertura && <p>{metadata.cobertura}</p>}
       <p>{metadata.disponibilidade ?? 'A análise usa os imóveis vinculados a esta viagem.'} {metadata.precos}</p>
       {hasClassification && <p>A classificação pondera os sete critérios e aplica limites de elegibilidade, qualidade e preço. Comodidades e riscos sem dados estruturados aparecem como pendências.</p>}
-      <Link className="text-link" to={catalogLink(query)}>Explorar este recorte <ArrowRight size={16} aria-hidden="true" /></Link>
+      <Link className="text-link" to={catalogLink()}>Ver imóveis <ArrowRight size={16} aria-hidden="true" /></Link>
     </section>
   </>;
 }

@@ -38,13 +38,14 @@ Rode os comandos na raiz. Substitua `aniversario-mateus` pelo identificador da v
 npm run viagem -- atualizar aniversario-mateus
 npm run viagem -- capturar aniversario-mateus --limite 5
 npm run viagem -- preparar aniversario-mateus
-npm run viagem -- fotos aniversario-mateus
 npm run viagem -- planejar aniversario-mateus
 npm run viagem -- avaliar aniversario-mateus --lote lote_01
 npm run viagem -- atualizar aniversario-mateus
 ```
 
-`capturar` sem `--limite` processa a coleta toda. Use `capturar <viagem> --sem-galeria` para repetir só as capturas cuja galeria ainda não foi validada. Acrescente `--listar` para conferir a seleção. `planejar` lista a fila local. `avaliar` abre o fluxo de avaliação no ChatGPT. Use `ROGERIO_PYTHON` se precisar apontar para outro executável Python. `fotos` usa PowerShell no Windows.
+`capturar` sem `--limite` processa a coleta toda. Use `capturar <viagem> --sem-galeria` para repetir só as capturas cuja galeria ainda não foi validada. Acrescente `--listar` para conferir a seleção. `planejar` lista a fila local. `avaliar` abre o fluxo de avaliação no ChatGPT. Use `ROGERIO_PYTHON` se precisar apontar para outro executável Python.
+
+No Windows, `atualizar` gera as fotos e capturas novas ou alteradas antes de montar o catálogo, usando PowerShell. A primeira atualização também funciona antes da coleta. Use `npm run viagem -- fotos <viagem>` para refazer as imagens manualmente.
 
 ## Site e Vercel
 

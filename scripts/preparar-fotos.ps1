@@ -1,4 +1,7 @@
-param([Parameter(Mandatory = $true)][string]$Viagem)
+param(
+    [Parameter(Mandatory = $true)][string]$Viagem,
+    [switch]$Incremental
+)
 
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.Drawing
@@ -20,12 +23,21 @@ $encoding = [Drawing.Imaging.EncoderParameters]::new(1)
 
 function Save-Jpeg($bitmap, [string]$path, [long]$quality) {
     $setting = [Drawing.Imaging.EncoderParameter]::new([Drawing.Imaging.Encoder]::Quality, $quality)
+    $temporary = "$path.$([Guid]::NewGuid().ToString('N')).tmp"
     try {
         $encoding.Param[0] = $setting
-        $bitmap.Save($path, $jpeg, $encoding)
+        $bitmap.Save($temporary, $jpeg, $encoding)
+        Move-Item -LiteralPath $temporary -Destination $path -Force
     } finally {
         $setting.Dispose()
+        if (Test-Path -LiteralPath $temporary) { Remove-Item -LiteralPath $temporary }
     }
+}
+
+function Needs-Update([string]$path, [datetime]$sourceTime) {
+    if (-not $Incremental) { return $true }
+    if (-not (Test-Path -LiteralPath $path -PathType Leaf)) { return $true }
+    return (Get-Item -LiteralPath $path).LastWriteTimeUtc -lt $sourceTime
 }
 
 function Find-PhotoEdge($bitmap, [int]$start, [int]$end, [int]$background, [bool]$isPhoto) {
@@ -51,15 +63,29 @@ $files = @(Get-ChildItem -LiteralPath $source -Directory | Where-Object Name -Ma
     $path = Join-Path $_.FullName 'tela_inicial.png'
     if (Test-Path -LiteralPath $path -PathType Leaf) { Get-Item -LiteralPath $path }
 })
+$processed = 0
 foreach ($file in $files) {
     $id = $file.Directory.Name
+    $capturePath = Join-Path $file.DirectoryName 'captura.json'
+    if ($Incremental -and -not (Test-Path -LiteralPath $capturePath -PathType Leaf)) { continue }
+    $metadata = Get-Item -LiteralPath $capturePath
+    $screenshotPath = Join-Path $screenshots "$id.jpg"
+    $photoPath = Join-Path $photos "$id.jpg"
+    $updateScreenshot = Needs-Update $screenshotPath $file.LastWriteTimeUtc
+    $photoSourceTime = $file.LastWriteTimeUtc
+    if ($metadata.LastWriteTimeUtc -gt $photoSourceTime) { $photoSourceTime = $metadata.LastWriteTimeUtc }
+    $updatePhoto = (Needs-Update $photoPath $photoSourceTime) -and -not (Test-Path -LiteralPath (Join-Path $sharedPhotos "$id.jpg") -PathType Leaf)
+    if ($updatePhoto) {
+        $capture = Get-Content -LiteralPath $capturePath -Raw -Encoding UTF8 | ConvertFrom-Json
+        $updatePhoto = $capture.status_http -ge 200 -and $capture.status_http -lt 300
+    }
+    if (-not ($updateScreenshot -or $updatePhoto)) { continue }
+
     $bitmap = [Drawing.Bitmap]::new($file.FullName)
     try {
-        Save-Jpeg $bitmap (Join-Path $screenshots "$id.jpg") 77
-        $photoPath = Join-Path $photos "$id.jpg"
-        $capture = Get-Content -LiteralPath (Join-Path $file.DirectoryName 'captura.json') -Raw -Encoding UTF8 | ConvertFrom-Json
-        if ($capture.status_http -lt 200 -or $capture.status_http -ge 300) { continue }
-        if (Test-Path -LiteralPath (Join-Path $sharedPhotos "$id.jpg") -PathType Leaf) { continue }
+        if ($updateScreenshot) { Save-Jpeg $bitmap $screenshotPath 77 }
+        $processed++
+        if (-not $updatePhoto) { continue }
         if ($bitmap.Width -ne 1440 -or $bitmap.Height -ne 1000) {
             throw "Dimensoes inesperadas na captura $id."
         }
@@ -101,4 +127,4 @@ foreach ($file in $files) {
 }
 
 $encoding.Dispose()
-Write-Output "$($files.Count) capturas processadas."
+Write-Output "$processed capturas processadas."

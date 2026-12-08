@@ -23,6 +23,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:47:09.398Z",
       "evaluation": null
@@ -42,6 +51,14 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:00.584Z",
       "evaluation": {
@@ -100,6 +117,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "ventilador": true,
+        "tv": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:47:20.121Z",
       "evaluation": {
@@ -156,6 +183,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "ar_condicionado": true,
+        "wifi": false,
+        "piscina": true,
+        "cozinha": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:41.534Z",
       "evaluation": {
@@ -214,6 +250,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": false,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:38.625Z",
       "evaluation": null
@@ -233,6 +279,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": false,
+        "cozinha": true,
+        "garagem": true,
+        "geladeira": true,
+        "micro_ondas": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:41.534Z",
       "evaluation": {
@@ -291,6 +346,18 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "ar_condicionado": true,
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "garagem": true,
+        "ventilador": true,
+        "tv": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:41.534Z",
       "evaluation": null
@@ -310,6 +377,14 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:55.005Z",
       "evaluation": {
@@ -368,6 +443,11 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "cozinha": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:45:12.222Z",
       "evaluation": {
@@ -424,6 +504,13 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "tv": false,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:45:14.396Z",
       "evaluation": null
@@ -443,6 +530,13 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "tv": false,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:45:14.396Z",
       "evaluation": null
@@ -461,6 +555,20 @@
       "bathrooms": "1 banheiro",
       "hasPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "ar_condicionado": true,
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "garagem": true,
+        "ventilador": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:35.861Z",
       "evaluation": {
@@ -519,6 +627,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "garagem": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:55.005Z",
       "evaluation": null
@@ -537,6 +655,16 @@
       "bathrooms": "4 banheiros",
       "hasPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": false,
+        "maquina_lavar": true,
+        "micro_ondas": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:35.861Z",
       "evaluation": {
@@ -595,6 +723,14 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:47:09.398Z",
       "evaluation": {
@@ -652,6 +788,16 @@
       "bathrooms": "2 banheiros",
       "hasPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "ar_condicionado": true,
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "garagem": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:35.861Z",
       "evaluation": {
@@ -709,6 +855,16 @@
       "bathrooms": "1 banheiro",
       "hasPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "ar_condicionado": true,
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:35.861Z",
       "evaluation": {
@@ -764,6 +920,14 @@
       "bathrooms": "1 banheiro",
       "hasPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "churrasqueira": true,
+        "cozinha": true,
+        "ventilador": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:52.386Z",
       "evaluation": {
@@ -822,6 +986,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "ar_condicionado": true,
+        "wifi": true,
+        "cozinha": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:35.861Z",
       "evaluation": null
@@ -841,6 +1015,17 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "ar_condicionado": true,
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:18.676Z",
       "evaluation": {
@@ -899,6 +1084,14 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:57.823Z",
       "evaluation": null
@@ -918,6 +1111,17 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "ar_condicionado": true,
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:44:01.149Z",
       "evaluation": null
@@ -936,6 +1140,16 @@
       "bathrooms": "1 banheiro",
       "hasPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "piscina": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:38.625Z",
       "evaluation": null
@@ -955,6 +1169,18 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "garagem": true,
+        "ventilador": true,
+        "tv": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:18.676Z",
       "evaluation": {
@@ -1013,6 +1239,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "ventilador": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:38.625Z",
       "evaluation": {
@@ -1071,6 +1306,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "piscina": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:57.823Z",
       "evaluation": null
@@ -1090,6 +1335,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "garagem": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:35.861Z",
       "evaluation": {
@@ -1147,6 +1402,17 @@
       "bathrooms": "2 banheiros",
       "hasPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:35.861Z",
       "evaluation": null
@@ -1166,6 +1432,20 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "ar_condicionado": true,
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "garagem": true,
+        "ventilador": true,
+        "tv": true,
+        "geladeira": true,
+        "micro_ondas": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:38.733Z",
       "evaluation": null
@@ -1185,6 +1465,13 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:55.005Z",
       "evaluation": {
@@ -1241,6 +1528,14 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:55.005Z",
       "evaluation": null
@@ -1260,6 +1555,13 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:55.005Z",
       "evaluation": null
@@ -1279,6 +1581,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "ar_condicionado": true,
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:52.386Z",
       "evaluation": null
@@ -1298,6 +1610,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:56.067Z",
       "evaluation": {
@@ -1354,6 +1676,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "piscina": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:38.625Z",
       "evaluation": {
@@ -1412,6 +1744,14 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "piscina": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:57.823Z",
       "evaluation": null
@@ -1431,6 +1771,19 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "garagem": false,
+        "tv": true,
+        "maquina_lavar": true,
+        "geladeira": true,
+        "micro_ondas": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:52.386Z",
       "evaluation": {
@@ -1487,6 +1840,14 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:52.386Z",
       "evaluation": {
@@ -1543,6 +1904,17 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "piscina": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:47:09.398Z",
       "evaluation": {
@@ -1599,6 +1971,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:06.992Z",
       "evaluation": null
@@ -1618,6 +2000,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:57.823Z",
       "evaluation": {
@@ -1676,6 +2067,14 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "tv": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:35.861Z",
       "evaluation": null
@@ -1694,6 +2093,15 @@
       "bathrooms": "1 banheiro",
       "hasPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:52.386Z",
       "evaluation": null
@@ -1713,6 +2121,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:35.861Z",
       "evaluation": {
@@ -1769,6 +2187,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "maquina_lavar": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:06.992Z",
       "evaluation": {
@@ -1825,6 +2252,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "ar_condicionado": true,
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:35.865Z",
       "evaluation": {
@@ -1881,6 +2318,13 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "churrasqueira": true,
+        "cozinha": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:55.005Z",
       "evaluation": {
@@ -1939,6 +2383,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:06.992Z",
       "evaluation": {
@@ -1994,6 +2447,15 @@
       "bathrooms": "1 banheiro",
       "hasPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:41.534Z",
       "evaluation": null
@@ -2013,6 +2475,14 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:00.584Z",
       "evaluation": null
@@ -2032,6 +2502,17 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "garagem": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:00.584Z",
       "evaluation": null
@@ -2051,6 +2532,14 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:03.007Z",
       "evaluation": null
@@ -2070,6 +2559,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "garagem": true,
+        "ventilador": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:06.992Z",
       "evaluation": {
@@ -2126,6 +2624,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "maquina_lavar": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:06.992Z",
       "evaluation": null
@@ -2145,6 +2652,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "ventilador": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:57.823Z",
       "evaluation": {
@@ -2204,6 +2720,13 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:57.823Z",
       "evaluation": {
@@ -2262,6 +2785,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:35.861Z",
       "evaluation": null
@@ -2281,6 +2813,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "maquina_lavar": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:52.386Z",
       "evaluation": {
@@ -2337,6 +2878,14 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:18.676Z",
       "evaluation": null
@@ -2356,6 +2905,17 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "garagem": true,
+        "ventilador": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:38.625Z",
       "evaluation": {
@@ -2412,6 +2972,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "ar_condicionado": true,
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:35.865Z",
       "evaluation": {
@@ -2468,6 +3038,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:47:09.398Z",
       "evaluation": null
@@ -2487,6 +3067,17 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "garagem": true,
+        "tv": false,
+        "maquina_lavar": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:47:20.121Z",
       "evaluation": null
@@ -2506,6 +3097,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:55.005Z",
       "evaluation": {
@@ -2564,6 +3164,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:47:09.398Z",
       "evaluation": null
@@ -2583,6 +3192,18 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "ar_condicionado": true,
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "geladeira": true,
+        "micro_ondas": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:47:09.398Z",
       "evaluation": {
@@ -2639,6 +3260,18 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "ar_condicionado": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "garagem": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:18.676Z",
       "evaluation": null
@@ -2658,6 +3291,19 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "ar_condicionado": true,
+        "wifi": true,
+        "piscina": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "geladeira": true,
+        "micro_ondas": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:18.676Z",
       "evaluation": {
@@ -2716,6 +3362,14 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:38.625Z",
       "evaluation": {
@@ -2772,6 +3426,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:47:09.398Z",
       "evaluation": null
@@ -2791,6 +3454,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "ar_condicionado": true,
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:33.867Z",
       "evaluation": {
@@ -2847,6 +3519,17 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "ventilador": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:41.534Z",
       "evaluation": null
@@ -2866,6 +3549,14 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:00.584Z",
       "evaluation": {
@@ -2924,6 +3615,18 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "garagem": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "geladeira": true,
+        "micro_ondas": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:41.534Z",
       "evaluation": null
@@ -2943,6 +3646,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "garagem": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:38.625Z",
       "evaluation": null
@@ -2962,6 +3674,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "garagem": true,
+        "tv": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:41.534Z",
       "evaluation": {
@@ -3018,6 +3739,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "tv": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:38.625Z",
       "evaluation": null
@@ -3037,6 +3767,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:35.861Z",
       "evaluation": null
@@ -3056,6 +3795,14 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:38.625Z",
       "evaluation": {
@@ -3114,6 +3861,14 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:35.861Z",
       "evaluation": null
@@ -3132,6 +3887,13 @@
       "bathrooms": "2 banheiros",
       "hasPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:41.534Z",
       "evaluation": {
@@ -3190,6 +3952,14 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "piscina": true,
+        "cozinha": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:55.005Z",
       "evaluation": null
@@ -3208,6 +3978,16 @@
       "bathrooms": "1 banheiro",
       "hasPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:41.534Z",
       "evaluation": {
@@ -3263,6 +4043,11 @@
       "bathrooms": "1 banheiro",
       "hasPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "churrasqueira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:18.676Z",
       "evaluation": {
@@ -3321,6 +4106,13 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:55.005Z",
       "evaluation": null
@@ -3340,6 +4132,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "ar_condicionado": true,
+        "wifi": true,
+        "piscina": true,
+        "cozinha": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:52.386Z",
       "evaluation": {
@@ -3397,6 +4198,16 @@
       "bathrooms": "1 banheiro",
       "hasPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:52.386Z",
       "evaluation": {
@@ -3453,6 +4264,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "maquina_lavar": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:47:20.121Z",
       "evaluation": {
@@ -3509,6 +4329,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:47:20.121Z",
       "evaluation": {
@@ -3565,6 +4394,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:47:09.398Z",
       "evaluation": {
@@ -3621,6 +4459,17 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "ventilador": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:52.386Z",
       "evaluation": null
@@ -3640,6 +4489,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "ar_condicionado": true,
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "tv": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:47:09.398Z",
       "evaluation": null
@@ -3659,6 +4518,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "garagem": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:55.005Z",
       "evaluation": null
@@ -3678,6 +4547,13 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:55.005Z",
       "evaluation": null
@@ -3697,6 +4573,12 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "estacionamento_gratuito": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:38.625Z",
       "evaluation": {
@@ -3753,6 +4635,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "garagem": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:00.584Z",
       "evaluation": null
@@ -3772,6 +4663,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:57.823Z",
       "evaluation": null
@@ -3791,6 +4692,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "ar_condicionado": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:45:50.165Z",
       "evaluation": {
@@ -3847,6 +4758,18 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "ar_condicionado": true,
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "garagem": true,
+        "ventilador": true,
+        "tv": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:38.733Z",
       "evaluation": {
@@ -3903,6 +4826,14 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "piscina": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:00.584Z",
       "evaluation": null
@@ -3922,6 +4853,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:47:20.121Z",
       "evaluation": {
@@ -3978,6 +4918,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:06.992Z",
       "evaluation": null
@@ -3997,6 +4946,13 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:35.861Z",
       "evaluation": {
@@ -4053,6 +5009,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "maquina_lavar": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:00.584Z",
       "evaluation": {
@@ -4109,6 +5074,17 @@
       "bathrooms": "1 banheiro",
       "hasPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": false,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "micro_ondas": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:35.861Z",
       "evaluation": null
@@ -4128,6 +5104,14 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:18.676Z",
       "evaluation": {
@@ -4184,6 +5168,18 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": false,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "garagem": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "geladeira": true,
+        "micro_ondas": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:55.005Z",
       "evaluation": null
@@ -4203,6 +5199,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "garagem": true,
+        "tv": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:18.676Z",
       "evaluation": null
@@ -4221,6 +5227,15 @@
       "bathrooms": "1 banheiro",
       "hasPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "piscina": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:52.386Z",
       "evaluation": null
@@ -4240,6 +5255,9 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "churrasqueira": true
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:38.625Z",
       "evaluation": null
@@ -4259,6 +5277,18 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "ventilador": true,
+        "tv": true,
+        "geladeira": true,
+        "micro_ondas": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:18.676Z",
       "evaluation": null
@@ -4278,6 +5308,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "garagem": true,
+        "tv": false,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:38.625Z",
       "evaluation": null
@@ -4297,6 +5337,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "piscina": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:18.676Z",
       "evaluation": null
@@ -4316,6 +5365,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:18.676Z",
       "evaluation": null
@@ -4335,6 +5394,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "ar_condicionado": true,
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:00.584Z",
       "evaluation": {
@@ -4393,6 +5462,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:35.861Z",
       "evaluation": {
@@ -4451,6 +5529,13 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "cozinha": true,
+        "tv": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:45:19.899Z",
       "evaluation": null
@@ -4470,6 +5555,18 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "ventilador": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:41.534Z",
       "evaluation": {
@@ -4530,6 +5627,14 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "piscina": true,
+        "cozinha": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:35.865Z",
       "evaluation": null
@@ -4549,6 +5654,19 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "garagem": true,
+        "ventilador": true,
+        "tv": true,
+        "geladeira": true,
+        "micro_ondas": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:35.861Z",
       "evaluation": null
@@ -4568,6 +5686,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "piscina": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:41.534Z",
       "evaluation": null
@@ -4587,6 +5714,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "garagem": true,
+        "ventilador": true,
+        "maquina_lavar": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:47:09.398Z",
       "evaluation": {
@@ -4643,6 +5780,13 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:45:22.560Z",
       "evaluation": null
@@ -4662,6 +5806,14 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "maquina_lavar": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:35.861Z",
       "evaluation": null
@@ -4681,6 +5833,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:18.676Z",
       "evaluation": null
@@ -4700,6 +5861,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:55.005Z",
       "evaluation": null
@@ -4719,6 +5890,10 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:52.386Z",
       "evaluation": null
@@ -4738,6 +5913,14 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:47:20.121Z",
       "evaluation": null
@@ -4757,6 +5940,14 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:57.823Z",
       "evaluation": {
@@ -4813,6 +6004,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "garagem": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:35.861Z",
       "evaluation": {
@@ -4873,6 +6074,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "piscina": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:00.584Z",
       "evaluation": null
@@ -4892,6 +6103,17 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "garagem": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:18.676Z",
       "evaluation": null
@@ -4911,6 +6133,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": false,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:47:09.398Z",
       "evaluation": {
@@ -4967,6 +6198,14 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:00.584Z",
       "evaluation": null
@@ -4986,6 +6225,14 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:57.823Z",
       "evaluation": {
@@ -5044,6 +6291,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:00.584Z",
       "evaluation": null
@@ -5062,6 +6319,18 @@
       "bathrooms": "2 banheiros",
       "hasPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "ar_condicionado": true,
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "garagem": true,
+        "ventilador": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:41.534Z",
       "evaluation": {
@@ -5118,6 +6387,17 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "geladeira": true,
+        "micro_ondas": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:33.867Z",
       "evaluation": {
@@ -5174,6 +6454,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:38.625Z",
       "evaluation": null
@@ -5193,6 +6482,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "ar_condicionado": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:45:50.165Z",
       "evaluation": null
@@ -5212,6 +6511,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "piscina": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:47:09.398Z",
       "evaluation": null
@@ -5231,6 +6540,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "geladeira": true,
+        "micro_ondas": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:56.067Z",
       "evaluation": {
@@ -5289,6 +6608,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "ar_condicionado": true,
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:47:09.398Z",
       "evaluation": null
@@ -5308,6 +6637,17 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "garagem": true,
+        "tv": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:41.534Z",
       "evaluation": null
@@ -5327,6 +6667,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "garagem": true,
+        "tv": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:18.676Z",
       "evaluation": null
@@ -5346,6 +6696,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:52.386Z",
       "evaluation": {
@@ -5402,6 +6761,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:38.625Z",
       "evaluation": {
@@ -5458,6 +6826,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "garagem": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:18.676Z",
       "evaluation": null
@@ -5477,6 +6854,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:57.823Z",
       "evaluation": {
@@ -5535,6 +6922,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:06.992Z",
       "evaluation": {
@@ -5593,6 +6990,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:00.584Z",
       "evaluation": null
@@ -5612,6 +7018,17 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "piscina": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:47:09.398Z",
       "evaluation": null
@@ -5631,6 +7048,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:00.584Z",
       "evaluation": null
@@ -5650,6 +7077,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "ar_condicionado": true,
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:47:20.121Z",
       "evaluation": {
@@ -5711,6 +7148,18 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "garagem": true,
+        "ventilador": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:57.823Z",
       "evaluation": null
@@ -5730,6 +7179,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "piscina": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:47:20.121Z",
       "evaluation": null
@@ -5749,6 +7208,14 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:55.005Z",
       "evaluation": null
@@ -5768,6 +7235,17 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "garagem": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:57.823Z",
       "evaluation": null
@@ -5787,6 +7265,12 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:06.992Z",
       "evaluation": {
@@ -5846,6 +7330,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "ar_condicionado": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "ventilador": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:45:50.165Z",
       "evaluation": null
@@ -5865,6 +7358,17 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "geladeira": true,
+        "micro_ondas": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:47:09.398Z",
       "evaluation": null
@@ -5884,6 +7388,14 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:00.584Z",
       "evaluation": null
@@ -5903,6 +7415,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "piscina": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:57.823Z",
       "evaluation": {
@@ -5962,6 +7484,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:52.386Z",
       "evaluation": null
@@ -5981,6 +7512,14 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "ar_condicionado": true,
+        "wifi": true,
+        "cozinha": true,
+        "garagem": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:41.338Z",
       "evaluation": null
@@ -6000,6 +7539,18 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "piscina": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:00.584Z",
       "evaluation": null
@@ -6019,6 +7570,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "churrasqueira": true,
+        "cozinha": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:41.534Z",
       "evaluation": {
@@ -6077,6 +7637,17 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": false,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "garagem": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:41.338Z",
       "evaluation": {
@@ -6133,6 +7704,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:52.386Z",
       "evaluation": null
@@ -6151,6 +7731,17 @@
       "bathrooms": "1 banheiro",
       "hasPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:52.386Z",
       "evaluation": null
@@ -6170,6 +7761,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:47:09.398Z",
       "evaluation": null
@@ -6189,6 +7789,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "piscina": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:57.823Z",
       "evaluation": null
@@ -6208,6 +7818,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "piscina": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:06.992Z",
       "evaluation": {
@@ -6267,6 +7887,17 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "ar_condicionado": true,
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "geladeira": true,
+        "micro_ondas": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:35.865Z",
       "evaluation": null
@@ -6286,6 +7917,16 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "garagem": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:38.733Z",
       "evaluation": {
@@ -6342,6 +7983,14 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:06.992Z",
       "evaluation": null
@@ -6361,6 +8010,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "tv": false,
+        "maquina_lavar": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:47:09.398Z",
       "evaluation": null
@@ -6380,6 +8038,13 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:38.625Z",
       "evaluation": null
@@ -6399,6 +8064,15 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:47:09.398Z",
       "evaluation": {
@@ -6457,6 +8131,17 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "wifi": true,
+        "churrasqueira": true,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "garagem": true,
+        "tv": true,
+        "maquina_lavar": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:00.584Z",
       "evaluation": null
@@ -6476,6 +8161,17 @@
       "hasPhoto": true,
       "hasTripPhoto": true,
       "hasScreenshot": true,
+      "amenities": {
+        "ar_condicionado": true,
+        "wifi": false,
+        "cozinha": true,
+        "estacionamento_gratuito": true,
+        "garagem": true,
+        "tv": false,
+        "geladeira": true,
+        "detector_fumaca": false,
+        "detector_monoxido_carbono": false
+      },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:47:09.398Z",
       "evaluation": null

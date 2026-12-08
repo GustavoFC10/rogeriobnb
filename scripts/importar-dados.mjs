@@ -1,6 +1,8 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, renameSync, unlinkSync, writeFileSync } from 'node:fs';
+import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { classificarImovel } from '../src/data/classificacao.mjs';
+import { amenityLabels } from '../src/data/amenities.mjs';
 import { packageData, readJson, refreshProperties, roomUrl } from './banco-imoveis.mjs';
 import { discoverTrips } from './viagens.mjs';
 import { join, relative } from 'node:path';
@@ -137,11 +139,22 @@ const source = hasLinks ? linkCollection() : readJson(sourceFile);
 for (const { airbnb_id: id } of source.imoveis) {
   if (typeof id !== 'string' || !/^\d+$/.test(id)) throw new Error(`Identificador de anúncio inválido: ${id}`);
 }
+if (process.platform === 'win32' && existsSync(join(selected.folder, 'capturas'))) {
+  const photos = spawnSync('powershell.exe', [
+    '-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', fileURLToPath(new URL('preparar-fotos.ps1', import.meta.url)),
+    '-Viagem', tripId, '-Incremental',
+  ], { stdio: 'inherit' });
+  if (photos.error) throw photos.error;
+  if (photos.status !== 0) throw new Error(`A geração de fotos falhou para ${trip.nome}.`);
+}
 const batches = readReviews();
 const packages = packageData(relative(fileURLToPath(root), join(selected.folder, 'pacotes')).replaceAll('\\', '/'));
 const { properties, count, detailed } = refreshProperties(source.imoveis, packages);
 if (hasLinks) writeJson(sourceFile, source);
 
+const output = new URL('catalogo.json', site);
+const previousListings = existsSync(output) ? readJson(output).listings : [];
+const previousAmenities = new Map(previousListings.map(({ id, amenities }) => [id, amenities]));
 const reviews = new Map();
 const { hospedes, teto_total_brl: tetoTotal } = source.metadados;
 const listings = source.imoveis.map((record) => {
@@ -149,6 +162,10 @@ const listings = source.imoveis.map((record) => {
   const property = properties.get(id);
   const review = batches.get(id);
   const capturedPrice = confirmedPrice(record, packages.get(id)?.reserva);
+  const reportedAmenities = packages.get(id)?.comodidades?.destaques_normalizados ?? previousAmenities.get(id);
+  const amenities = Object.fromEntries(Object.keys(amenityLabels)
+    .filter((key) => typeof reportedAmenities?.[key] === 'boolean')
+    .map((key) => [key, reportedAmenities[key]]));
   const price = record.preco_total_brl ?? capturedPrice;
   const hasTripPhoto = existsSync(new URL(`fotos/${id}.jpg`, site));
   const perPerson = record.preco_por_pessoa_brl ?? (price != null && record.hospedes_consulta ? Math.round(price / record.hospedes_consulta * 100) / 100 : null);
@@ -168,6 +185,7 @@ const listings = source.imoveis.map((record) => {
     hasPhoto: hasTripPhoto || existsSync(new URL(`public/fotos/${id}.jpg`, root)),
     ...(hasTripPhoto ? { hasTripPhoto } : {}),
     hasScreenshot: existsSync(new URL(`capturas/${id}.jpg`, site)),
+    ...(Object.keys(amenities).length ? { amenities } : {}),
     specialCases: specialCasesOf(review),
     collectedAt: record.coletado_em ?? null,
     evaluation: review ? {
@@ -187,7 +205,6 @@ for (const [id, review] of reviews) writeJson(new URL(`${id}.json`, reviewOutput
 for (const file of readdirSync(reviewOutput)) {
   if (/^\d+\.json$/.test(file) && !reviews.has(file.slice(0, -5))) unlinkSync(new URL(file, reviewOutput));
 }
-const output = new URL('catalogo.json', site);
 writeJson(output, { metadata: source.metadados, listings });
 console.log(`${trip.nome}: ${listings.length} imóveis e ${reviews.size} avaliações em ${fileURLToPath(output)}.`);
 console.log(`Banco compartilhado: ${count} imóveis, ${detailed} com dados estruturados.`);

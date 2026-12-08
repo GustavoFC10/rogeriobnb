@@ -36,7 +36,7 @@ export default function Dashboard() {
 
     {highlights.length > 0 && <section className="page-section">
       <SectionTitle title={trip.hasClassification ? 'Imóveis em destaque' : 'Imóveis da viagem'} description={trip.hasClassification ? 'Imóveis elegíveis na captura, ordenados pela fórmula do grupo.' : undefined}>
-        <Link className="text-link" to={trip.catalogLink(trip.hasClassification ? { ordem: 'classificacao', elegibilidade: 'elegivel_na_captura' } : {})}>Ver mais imóveis <ArrowRight size={16} aria-hidden="true" /></Link>
+        <Link className="text-link" to={trip.catalogLink(trip.hasClassification ? { ordem: 'classificacao' } : {})}>Ver mais imóveis <ArrowRight size={16} aria-hidden="true" /></Link>
       </SectionTitle>
       <div className="listing-grid">{highlights.map((listing) => <ListingCard key={listing.id} listing={listing} />)}</div>
     </section>}

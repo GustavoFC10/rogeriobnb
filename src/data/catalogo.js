@@ -66,11 +66,10 @@ export function priceBuckets(items, budget) {
   const buckets = boundaries.map((min, index) => {
     const max = boundaries[index + 1];
     const count = items.filter(({ price }) => Number.isFinite(price) && (index === 0 || price > min) && (max == null || price <= max)).length;
-    const query = { ...(index === 0 ? {} : { 'preco-acima': min }), ...(max == null ? {} : { 'preco-max': max }) };
     const description = index === 0 ? `Até ${brl(max)}` : `Acima de ${brl(min)}${max == null ? '' : ` até ${brl(max)}`}`;
     const start = min >= 1000 && max >= 1000 ? number(min / 1000) : labelAmount(min);
     const label = index === 0 ? `Até ${labelAmount(max)}` : max == null ? `Acima de ${labelAmount(min)}` : `${start}–${labelAmount(max)}`;
-    return { label, count, query, description };
+    return { label, count, description };
   });
   return buckets.at(-1).count ? buckets : buckets.slice(0, -1);
 }
@@ -83,8 +82,7 @@ export function scoreBuckets(items, criterion) {
       const score = evaluation?.scores[criterion];
       return Number.isFinite(score) && score >= min && (max === 10 ? score <= max : score < max);
     }).length;
-    const query = { [`nota-${criterion}`]: min, ...(max === 10 ? {} : { [`abaixo-${criterion}`]: max }) };
-    return { label: `${min}–${max}`, count, query };
+    return { label: `${min}–${max}`, count };
   });
 }
 
