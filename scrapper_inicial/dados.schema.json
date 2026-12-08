@@ -477,28 +477,23 @@
           ]
         },
         "checkin": {
-          "type": "string",
-          "default": "2027-02-06",
+          "type": ["string", "null"],
           "format": "date"
         },
         "checkout": {
-          "type": "string",
-          "default": "2027-02-09",
+          "type": ["string", "null"],
           "format": "date"
         },
         "hospedes_consulta": {
-          "type": "integer",
-          "default": 8,
+          "type": ["integer", "null"],
           "minimum": 1
         },
         "noites": {
-          "type": "integer",
-          "default": 3,
+          "type": ["integer", "null"],
           "minimum": 1
         },
         "teto_total_brl": {
-          "type": "number",
-          "default": 2400,
+          "type": ["number", "null"],
           "minimum": 0
         },
         "moeda": {

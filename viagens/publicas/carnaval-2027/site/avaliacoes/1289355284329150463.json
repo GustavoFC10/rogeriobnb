@@ -1,0 +1,221 @@
+{
+  "airbnb_id": "1289355284329150463",
+  "titulo": "Casa praia - Balneário Itatiaia",
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta de reserva exibida para 8 hóspedes, de 06/02/2027 a 09/02/2027.",
+      "Total capturado de R$ 2275.00, dentro do teto de R$ 2.400.",
+      "Capacidade anunciada no texto do anúncio comporta oito hóspedes; nenhuma restrição incompatível foi comprovada."
+    ],
+    "pendencias": [
+      "Reconfirmar disponibilidade, preço final e taxas antes de reservar.",
+      "Consultar regras integrais da casa, não capturadas.",
+      "Confirmar capacidade real (12 no cabeçalho, 8 no campo normalizado)."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2275,
+    "por_pessoa_brl": 284.38,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "estrutura_conforto": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A cozinha comprida com freezer, geladeira e utensílios declarados é adequada para preparar refeições coletivas, e os ventiladores em todos os cômodos são corroborados por um hóspede. A casa parece espaçosa, porém os móveis são simples, há apenas um banheiro e é preciso levar roupas de cama.",
+      "pontos_positivos": [
+        "Cozinha equipada para compras e refeições coletivas",
+        "Ventiladores em todos os cômodos declarados e corroborados",
+        "Espaço interno elogiado por grupos"
+      ],
+      "pontos_negativos": [
+        "Um banheiro limita o uso simultâneo",
+        "Roupas de cama não fornecidas",
+        "Mobiliário de descanso simples"
+      ],
+      "evidencias": [
+        "Descrição integral: cooktop, micro-ondas, geladeira, freezer horizontal, utensílios e ventiladores; sem roupas de cama",
+        "Galeria: cozinha longitudinal e quartos com mobília básica",
+        "Avaliações 2 e 6: sete hóspedes confortáveis e ventiladores de teto"
+      ]
+    },
+    "localizacao": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A praia anunciada a 600 metros oferece acesso a pé plausível. Dois relatos confirmam facilidade de acesso, um deles mencionando mercados e lazer nos arredores. A divergência de nomes de praia no anúncio reduz a precisão da localização, sem invalidar a conveniência relatada.",
+      "pontos_positivos": [
+        "Acesso à praia corroborado por hóspedes",
+        "Mercados e lazer próximos segundo relato"
+      ],
+      "pontos_negativos": [
+        "Trajeto exato e praia de acesso precisam de confirmação"
+      ],
+      "evidencias": [
+        "Descrição: 600 m da Praia de Atami, Balneário Itatiaia",
+        "Destaque: 15 minutos a pé da Praia de Barrancos",
+        "Avaliações 2 e 5: acesso fácil, mercados e opções de lazer"
+      ]
+    },
+    "lazer_convivencia": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A piscina longitudinal, a área de churrasco visível junto à cozinha e a circulação pavimentada permitem aproveitar parte importante do dia na própria casa. A área coberta ajuda na chuva, embora a faixa junto à piscina não mostre assentos suficientes para oito e a sala não evidencie grande conforto coletivo.",
+      "pontos_positivos": [
+        "Piscina visível e elogiada em comentários",
+        "Churrasqueira junto à área de preparo",
+        "Pátio e cobertura parcial"
+      ],
+      "pontos_negativos": [
+        "Espaço de estar junto à piscina aparentemente estreito",
+        "Poucos assentos coletivos demonstrados"
+      ],
+      "evidencias": [
+        "Galeria: piscina azul ao lado de corredor coberto; churrasqueira de alvenaria e cozinha",
+        "Avaliações 3 e 6: elogios à piscina",
+        "Destaques do anúncio: pátio e churrasqueira"
+      ]
+    },
+    "capacidade_distribuicao": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os três quartos e as camas declaradas na descrição oferecem capacidade plausível sem depender necessariamente de colchões no chão. A configuração exata é divergente entre as seções, e a galeria mostra camas empilhadas e beliches em ambientes simples. Um único banheiro continua sendo o principal gargalo.",
+      "pontos_positivos": [
+        "Três quartos e variedade de camas",
+        "Relato de sete pessoas acomodadas confortavelmente"
+      ],
+      "pontos_negativos": [
+        "Um banheiro para oito",
+        "Inventário de camas não consistente entre as seções",
+        "Roupas de cama não fornecidas"
+      ],
+      "evidencias": [
+        "Descrição: 3 camas de casal, 2 de solteiro, 1 beliche, colchão extra e sofá-cama",
+        "Cabeçalho: 12 hóspedes, 3 quartos, 5 camas, 1 banheiro",
+        "Galeria: três quartos identificados, colchões empilhados e beliche",
+        "Avaliação 2: sete hóspedes confortáveis"
+      ]
+    },
+    "conservacao_estetica": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O piso cerâmico e a cozinha parecem adequados à rotina de praia, mas a apresentação é utilitária, com colchões e prateleiras simples e pouca decoração. A piscina acrescenta cor e atratividade, sem modificar o padrão básico dos ambientes internos. Não há evidência de defeitos graves.",
+      "pontos_positivos": [
+        "Revestimentos laváveis",
+        "Piscina de aparência utilizável"
+      ],
+      "pontos_negativos": [
+        "Mobiliário e acabamentos básicos",
+        "Limpeza avaliada em 4,5/5, sem queixa concreta capturada"
+      ],
+      "evidencias": [
+        "Galeria: quartos brancos com colchões e estantes abertas, banheiro simples e piscina revestida",
+        "Texto complementar: limpeza 4,5/5"
+      ]
+    },
+    "confiabilidade_anuncio": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os relatos convergem sobre espaço, piscina, ventilação e agilidade da anfitriã; há confirmação explícita de correspondência com fotos e descrição. O histórico da anfitriã é relevante, mas o inventário de camas e as referências de praia merecem esclarecimento.",
+      "pontos_positivos": [
+        "Oito avaliações, média 4,75/5",
+        "Comentários específicos corroboram características importantes",
+        "Anfitriã com oito anos de hospedagem e resposta anunciada de 100%"
+      ],
+      "pontos_negativos": [
+        "Distribuição de camas não esclarecida integralmente",
+        "Referências diferentes de praia no texto e destaques"
+      ],
+      "evidencias": [
+        "Avaliações 2, 3, 5 e 6",
+        "Texto complementar: exatidão 4,9/5 e comunicação 5,0/5",
+        "Perfil da anfitriã: 20 avaliações, média 4,6/5"
+      ]
+    },
+    "custo_beneficio": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A piscina, a churrasqueira, a cozinha equipada e a praia acessível justificam parte importante dos R$ 284,38 por pessoa. Contudo, o orçamento quase integral compra uma casa de acabamento básico com um banheiro e necessidade de levar roupas de cama. É uma relação interessante para quem valoriza a piscina, não uma oportunidade excepcional.",
+      "pontos_positivos": [
+        "Piscina e churrasqueira aumentam a experiência da viagem",
+        "Cozinha permite preparar refeições e localização facilita passeios"
+      ],
+      "pontos_negativos": [
+        "Preço apenas R$ 125 abaixo do teto",
+        "Um banheiro e roupas de cama por conta do grupo",
+        "Cancelamento gratuito termina em 07/01/2027"
+      ],
+      "evidencias": [
+        "Reserva: R$ 2.275 para três noites e oito hóspedes",
+        "Descrição e galeria: piscina, churrasqueira e cozinha equipada; sem roupas de cama",
+        "Política de cancelamento capturada"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Cozinha",
+      "Churrasqueira",
+      "Quartos 1 a 3",
+      "Banheiro",
+      "Piscina",
+      "Pátio coberto",
+      "Sala em foto adicional",
+      "Praia e mapas em fotos adicionais"
+    ],
+    "observacoes": [
+      "Cozinha longitudinal tem superfícies de apoio e equipamentos úteis; a churrasqueira aparece junto à área coberta.",
+      "A piscina ocupa boa parte da largura externa, deixando corredor pavimentado ao lado. A cobertura favorece o uso do entorno em chuva, sem demonstrar área de estar ampla.",
+      "Há colchões empilhados e beliche, sugerindo flexibilidade de ocupação, mas não a configuração completa das camas montadas.",
+      "Banheiro único mostrado é funcional em aparência, de acabamento simples."
+    ],
+    "limitacoes": [
+      "Algumas imagens da galeria aparecem em branco ou cinza; outras são escuras e pequenas.",
+      "Fotos e mapas de praia não permitem medir a distância real nem confirmar acesso direto.",
+      "Não se determina profundidade, exclusividade, dimensões da piscina ou arranjo completo dos quartos."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa de praia funcional e simples, cujo principal diferencial é a piscina combinada com churrasqueira e proximidade declarada do mar.",
+    "experiencia_esperada": "Permite alternar praia, refeições e banhos de piscina, com boa flexibilidade de lazer, mas a rotina de oito pessoas exigirá coordenação do banheiro e preparação de roupas de cama.",
+    "principais_pontos_positivos": [
+      "Piscina elogiada",
+      "Cozinha equipada e ventiladores",
+      "Praia e mercados mencionados por hóspedes"
+    ],
+    "principais_pontos_negativos": [
+      "Um banheiro",
+      "Preço elevado",
+      "Roupas de cama não fornecidas"
+    ],
+    "diferenciais": [
+      "Piscina e churrasqueira no mesmo conjunto de lazer",
+      "Relato concreto de grupo de sete pessoas confortável"
+    ],
+    "riscos": [
+      "Cancelamento gratuito termina um mês antes da estadia.",
+      "Câmeras externas declaradas e detectores não informados.",
+      "Confirmar segurança, manutenção e exclusividade da piscina."
+    ],
+    "divergencias": [
+      "Campo normalizado: 8 hóspedes; cabeçalho: 12.",
+      "Cabeçalho informa cinco camas; descrição apresenta inventário mais amplo, e seção de dormir descreve apenas dois dos três quartos.",
+      "Praia de Atami a 600 m na descrição versus Praia de Barrancos a quinze minutos nos destaques."
+    ],
+    "pendencias": [
+      "Confirmar disposição das camas e se oito dormem em camas montadas.",
+      "Confirmar acesso efetivo à praia, privacidade da piscina, roupa de cama e taxas.",
+      "Conferir horários, regras de uso da piscina e churrasqueira."
+    ]
+  },
+  "casos_especiais": []
+}

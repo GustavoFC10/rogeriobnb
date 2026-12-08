@@ -1,7 +1,7 @@
 """Avalia lotes na interface web do ChatGPT e valida o arquivo gerado.
 
-Prévia: python scraper_chatgpt_avaliacao.py
-Execução: python scraper_chatgpt_avaliacao.py --executar --lote lote_01
+Prévia: npm run viagem -- planejar <viagem>
+Execução: npm run viagem -- avaliar <viagem> --lote lote_01
 No Windows, abra o ChatGPT no Edge, deixe a janela em primeiro plano e pressione Shift+J.
 Modo alternativo: use --playwright para iniciar um navegador com perfil separado.
 """
@@ -30,10 +30,6 @@ if TYPE_CHECKING:
     from rpa_base.edge_gui import Controle, EdgeAberto
 
 
-RAIZ = Path(__file__).resolve().parent
-PASTA_LOTES_PADRAO = RAIZ / "pacotes_gpt"
-PASTA_SAIDA_PADRAO = RAIZ / "avaliacoes_gpt"
-PROMPT_PADRAO = RAIZ / "Prompt original 2.txt"
 PASTA_PERFIS = Path(os.environ.get("LOCALAPPDATA") or Path.home()) / "rogeriobnb"
 NAVEGADOR_PADRAO = "msedge" if os.name == "nt" else "chromium"
 URL_CHATGPT = "https://chatgpt.com/"
@@ -68,14 +64,15 @@ class ParAvaliacao:
 
 def argumentos() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Envia lotes para avaliação na interface web do ChatGPT.")
-    parser.add_argument("--lotes", type=Path, default=PASTA_LOTES_PADRAO)
-    parser.add_argument("--saida", type=Path, default=PASTA_SAIDA_PADRAO)
-    parser.add_argument("--prompt", type=Path, default=PROMPT_PADRAO)
+    parser.add_argument("--lotes", type=Path, required=True)
+    parser.add_argument("--saida", type=Path, required=True)
+    parser.add_argument("--prompt", type=Path, required=True)
     parser.add_argument("--checkpoint", type=Path, help="Padrão: checkpoint.json na pasta de saída.")
     parser.add_argument("--navegador", choices=("msedge", "chrome", "chromium"), default=NAVEGADOR_PADRAO,
                         help=f"Navegador usado para o ChatGPT (padrão: {NAVEGADOR_PADRAO}).")
     parser.add_argument("--perfil", type=Path, help="Diretório do perfil dedicado ao ChatGPT.")
     parser.add_argument("--lote", help="Processa somente este lote, por exemplo lote_02.")
+    parser.add_argument("--limite-lotes", type=int, help="Número máximo de lotes pendentes por execução.")
     parser.add_argument("--airbnb-id", help="Avalia um único imóvel e grava uma saída individual.")
     parser.add_argument("--downloads", type=Path, default=Path.home() / "Downloads",
                         help="Pasta de downloads configurada no Edge, usada no modo GUI.")
@@ -86,6 +83,8 @@ def argumentos() -> argparse.Namespace:
     parser.add_argument("--timeout-resposta", type=int, default=900)
     parser.add_argument("--timeout-download", "--timeout-copia", type=int, default=60)
     args = parser.parse_args()
+    if args.limite_lotes is not None and args.limite_lotes < 1:
+        parser.error("--limite-lotes deve ser pelo menos 1.")
     if args.perfil is None:
         sufixo = {"msedge": "-edge", "chrome": "-chrome", "chromium": ""}[args.navegador]
         args.perfil = PASTA_PERFIS / f"chatgpt{sufixo}"
@@ -335,6 +334,12 @@ def validar_avaliacao(caminho: Path, modelo: dict, ids_esperados: set[str]) -> N
     dados = json.loads(
         caminho.read_text(encoding="utf-8-sig"), object_pairs_hook=chaves_unicas, parse_constant=rejeitar_constante,
     )
+    exemplo = {**modelo["avaliacoes"][0], "casos_especiais": [{"id": "", "justificativa": ""}]}
+    modelo = {**modelo, "avaliacoes": [exemplo]}
+    if isinstance(dados, dict) and isinstance(dados.get("avaliacoes"), list):
+        for avaliacao in dados["avaliacoes"]:
+            if isinstance(avaliacao, dict):
+                avaliacao.setdefault("casos_especiais", [])
     validar_estrutura(dados, modelo, "$")
     for campo in ("schema_version", "metodologia_version"):
         if dados[campo] != modelo[campo]:
@@ -726,6 +731,8 @@ def main() -> None:
                 continue
         print(f"{saida.name}: {len(itens)} imóveis e {2 * len(itens)} anexos.")
         pendentes.append((chave, itens, saida))
+        if len(pendentes) == args.limite_lotes:
+            break
 
     if not args.executar:
         print("Prévia concluída. Use --executar para iniciar as avaliações.")

@@ -9,9 +9,12 @@
 !.env.example
 
 # Dados brutos da coleta
-/capturas_airbnb/
-/pacotes_gpt/
-/avaliacoes_gpt/
+/viagens/*/*/capturas/
+/viagens/*/*/pacotes/
+/viagens/*/*/avaliacoes/
+/viagens/privadas/*/coleta.json
+/viagens/*/*/referencias/
+/banco/*.sqlite-*
 
 # Cache do Python
 __pycache__/

@@ -1,0 +1,46 @@
+import { copyFileSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { spawnSync } from 'node:child_process';
+import { discoverTrips, validTripId } from './viagens.mjs';
+
+const [action, id, ...args] = process.argv.slice(2);
+const trips = discoverTrips();
+
+function createTrip() {
+  const [visibility, ...nameParts] = args;
+  const name = nameParts.join(' ').trim();
+  if (!validTripId(id) || !['publica', 'privada'].includes(visibility) || !name) {
+    throw new Error('Uso: npm run viagem -- nova <id> <publica|privada> "Nome da viagem"');
+  }
+  const folder = join('viagens', `${visibility}s`, id);
+  if (trips.has(id) || existsSync(folder)) throw new Error(`Viagem já existe: ${id}`);
+  mkdirSync(folder, { recursive: true });
+  const config = { nome: name, local: null, checkin: null, checkout: null, hospedes: null, teto_total_brl: null, metodologia: '1.0.0', classificador: false, casosEspeciais: {} };
+  writeFileSync(join(folder, 'viagem.json'), JSON.stringify(config, null, 2) + '\n');
+  writeFileSync(join(folder, 'links.txt'), '# Cole um link direto de anúncio do Airbnb por linha.\n');
+  copyFileSync('scrapper_inicial/prompt-avaliacao-modelo.md', join(folder, 'prompt-avaliacao.md'));
+  console.log(`Viagem criada em ${folder}.`);
+}
+
+if (action === 'nova') {
+  createTrip();
+} else {
+  const trip = trips.get(id);
+  if (!trip) throw new Error(`Selecione uma viagem pelo ID: ${[...trips.keys()].join(', ')}.`);
+  const file = (name) => join(trip.folder, name);
+  const python = process.env.ROGERIO_PYTHON || 'python';
+  const evaluate = ['scrapper_inicial/scraper_chatgpt_avaliacao.py', '--lotes', file('pacotes'), '--saida', file('avaliacoes'), '--prompt', file('prompt-avaliacao.md')];
+  const actions = {
+    capturar: [python, 'scrapper_inicial/scraper_airbnb.py', '--entrada', file('coleta.json'), '--saida', file('capturas')],
+    preparar: [python, 'scrapper_inicial/preparar_lotes_gpt.py', '--entrada', file('coleta.json'), '--capturas', file('capturas'), '--saida', file('pacotes')],
+    avaliar: [python, ...evaluate, '--executar'],
+    planejar: [python, ...evaluate],
+    fotos: ['powershell.exe', '-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', 'scripts/preparar-fotos.ps1', '-Viagem', id],
+    atualizar: [process.execPath, 'scripts/importar-dados.mjs', id],
+  };
+  if (!Object.hasOwn(actions, action)) throw new Error(`Etapas disponíveis: ${Object.keys(actions).join(', ')}.`);
+  const [program, ...parameters] = actions[action];
+  const result = spawnSync(program, [...parameters, ...args], { stdio: 'inherit' });
+  if (result.error) throw result.error;
+  process.exitCode = result.status ?? 1;
+}

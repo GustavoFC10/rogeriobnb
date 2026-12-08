@@ -1,9 +1,11 @@
 import { useState } from 'react';
 import { BarChart3, MapPin } from 'lucide-react';
 import { Link } from 'react-router';
-import { brl, catalogLink, cities, classificationOf, mean, number, priceBuckets } from './data/catalogo';
+import { brl, classificationOf, mean, number, priceBuckets } from './data/catalogo';
+import { useTrip } from './data/viagens';
 
 export function Histogram({ buckets, query = {}, label }) {
+  const { catalogLink } = useTrip();
   const peak = Math.max(1, ...buckets.map(({ count }) => count));
   const step = Math.ceil(peak / 4);
   const ceiling = step * 4;
@@ -26,16 +28,20 @@ export function Histogram({ buckets, query = {}, label }) {
 }
 
 export function PriceChart({ items, query }) {
+  const { metadata } = useTrip();
   return <section className="surface chart-panel">
     <div className="chart-heading">
       <div><h3>Distribuição de preços</h3><p>Imóveis por faixa de valor total em reais</p></div>
       <span className="chart-icon"><BarChart3 size={17} aria-hidden="true" /></span>
     </div>
-    <Histogram buckets={priceBuckets(items)} query={query} label="Distribuição de preços da busca" />
+    {items.some(({ price }) => Number.isFinite(price))
+      ? <Histogram buckets={priceBuckets(items, metadata.teto_total_brl)} query={query} label="Distribuição de preços da busca" />
+      : <p className="muted">Nenhum preço registrado neste recorte.</p>}
   </section>;
 }
 
 export function CityChart({ items }) {
+  const { catalogLink, cities } = useTrip();
   const [metric, setMetric] = useState('count');
   const stats = cities.map((city) => {
     const matches = items.filter((item) => item.city === city);
@@ -47,7 +53,7 @@ export function CityChart({ items }) {
       <div><h3>Imóveis por cidade</h3><p>Compare volume e preço médio da busca</p></div>
       <span className="chart-icon"><MapPin size={17} aria-hidden="true" /></span>
     </div>
-    <div className="segmented" role="group" aria-label="Métrica por cidade">
+    {stats.length ? <><div className="segmented" role="group" aria-label="Métrica por cidade">
       <button type="button" aria-pressed={metric === 'count'} onClick={() => setMetric('count')}>Quantidade</button>
       <button type="button" aria-pressed={metric === 'average'} onClick={() => setMetric('average')}>Preço médio</button>
     </div>
@@ -56,14 +62,15 @@ export function CityChart({ items }) {
         <div><span>{city}</span><strong>{metric === 'count' ? count : brl(average)}</strong></div>
         <div className="city-track" aria-hidden="true"><span style={{ width: `${(metric === 'count' ? count : average ?? 0) / peak * 100}%` }} /></div>
       </Link>)}
-    </div>
+    </div></> : <p className="muted">Nenhuma cidade identificada neste recorte.</p>}
   </section>;
 }
 
 export function PriceScoreChart({ items }) {
+  const trip = useTrip();
   const [selected, setSelected] = useState(null);
   const points = items.filter((listing) => Number.isFinite(listing.price) && Number.isFinite(classificationOf(listing)?.pontuacao_geral));
-  const maxPrice = Math.max(2400, ...points.map(({ price }) => price));
+  const maxPrice = Math.max(trip.metadata.teto_total_brl ?? 1, ...points.map(({ price }) => price));
   const active = points.find(({ id }) => id === selected);
   return <section className="surface chart-panel scatter-panel">
     <div className="chart-heading"><div><h3>Preço e pontuação geral</h3><p>{points.length} imóveis com preço da busca e pontuação da fórmula</p></div></div>
@@ -77,7 +84,7 @@ export function PriceScoreChart({ items }) {
             return <Link
               key={listing.id}
               className="scatter-point"
-              to={`/imoveis/${listing.id}`}
+              to={trip.path(`/imoveis/${listing.id}`)}
               title={detail}
               aria-label={detail}
               onMouseEnter={() => setSelected(listing.id)}

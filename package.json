@@ -3,11 +3,12 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=22.12.0" },
+  "engines": { "node": ">=22.13.0" },
   "scripts": {
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
+    "viagem": "node scripts/viagem.mjs",
     "dados:atualizar": "node scripts/importar-dados.mjs"
   },
   "dependencies": {

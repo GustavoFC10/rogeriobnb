@@ -1,0 +1,23 @@
+{
+  "nome": "Aniversário do Mateus",
+  "codigoEnv": "CODIGO_VIAGEM_PRIVADA",
+  "classificador": true,
+  "metodologia": "mateus-1.0.0",
+  "casosEspeciais": {
+    "ilha-do-mel-economico": "Base econômica para a Ilha do Mel"
+  },
+  "pesos": {
+    "localizacao": 30,
+    "lazer_convivencia": 27,
+    "custo_beneficio": 15,
+    "estrutura_conforto": 10,
+    "capacidade_distribuicao": 9,
+    "confiabilidade_anuncio": 6,
+    "conservacao_estetica": 3
+  },
+  "local": "Litoral do Paraná",
+  "checkin": "2027-01-08",
+  "checkout": "2027-01-10",
+  "hospedes": 5,
+  "teto_total_brl": 1000
+}

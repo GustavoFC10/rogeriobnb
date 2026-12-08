@@ -1,0 +1,216 @@
+{
+  "airbnb_id": "1542286072882929245",
+  "titulo": "Casa em Canoas - Pontal do Paraná",
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta de reserva habilitada para oito hóspedes de 06 a 09/02/2027.",
+      "Total exibido de R$ 2020 dentro do teto.",
+      "Cabeçalho do anúncio admite pelo menos oito hóspedes."
+    ],
+    "pendencias": [
+      "Confirmar planta, quartos, tipos de cama e oito lugares de dormir",
+      "Solicitar fotos da churrasqueira e de toda área coletiva",
+      "Confirmar dois banheiros completos, ventilação, enxoval e regras",
+      "Revalidar disponibilidade, total final e regras integrais antes de reservar."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2020,
+    "por_pessoa_brl": 252.5,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "estrutura_conforto": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A casa apresenta acabamento recente, cozinha compacta, dois banheiros e lavanderia, mas pouco mobiliário de sala e mesa de quatro lugares visíveis. Não há evidência suficiente de conforto térmico para oito.",
+      "pontos_positivos": [
+        "Dois banheiros anunciados",
+        "Lavadora e cozinha",
+        "Piso e acabamentos recentes"
+      ],
+      "pontos_negativos": [
+        "Mesa com quatro cadeiras visíveis",
+        "Sala pouco mobiliada",
+        "Cozinha compacta"
+      ],
+      "evidencias": [
+        "Galeria: sala, cozinha, mesa, banheiros e lavanderia",
+        "Texto complementar: TV, Wi-Fi e cozinha"
+      ]
+    },
+    "localizacao": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Os 800 m declarados até a praia representam caminhada razoável, reforçada pelo destaque de 15 minutos a pé. Comércio próximo facilita pequenas compras, embora não haja confirmação de distâncias aos serviços.",
+      "pontos_positivos": [
+        "Praia acessível a pé segundo anúncio",
+        "Mercado, farmácia, sorveteria e frutaria próximos declarados"
+      ],
+      "pontos_negativos": [
+        "Caminhada com pertences de praia menos imediata"
+      ],
+      "evidencias": [
+        "Descrição integral: Canoas, 800 m da praia",
+        "Destaque: 15 minutos a pé da Praia do Leste"
+      ]
+    },
+    "lazer_convivencia": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O quintal e a churrasqueira declarada oferecem alguma convivência, mas a galeria não demonstra uma área coberta equipada para refeições coletivas. Sala e mesa são insuficientes visualmente para acomodar oito com conforto ao mesmo tempo.",
+      "pontos_positivos": [
+        "Quintal gramado visível",
+        "Churrasqueira a carvão privativa anunciada"
+      ],
+      "pontos_negativos": [
+        "Poucos assentos visíveis",
+        "Mesa para quatro",
+        "Estrutura da churrasqueira não demonstrada"
+      ],
+      "evidencias": [
+        "Galeria: fachada, gramado, sofá e mesa",
+        "Destaque de churrasqueira privativa"
+      ]
+    },
+    "capacidade_distribuicao": {
+      "nota": 4,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O anúncio admite oito, mas é apresentado como estúdio com três camas e não detalha a distribuição. As fotos mostram apenas parte das camas e um ambiente quase vazio, deixando sem sustentação uma acomodação confortável para o grupo. Dois banheiros são um ponto favorável.",
+      "pontos_positivos": [
+        "Dois banheiros anunciados",
+        "Capacidade formal de oito no cabeçalho"
+      ],
+      "pontos_negativos": [
+        "Três camas anunciadas sem tipos ou lugares definidos",
+        "Privacidade e lugares para dormir não demonstrados"
+      ],
+      "evidencias": [
+        "Texto complementar: oito hóspedes, estúdio, três camas, dois banheiros",
+        "Galeria: duas camas em foto adicional, ambiente pouco mobiliado",
+        "Campo distribuição de camas vazio"
+      ]
+    },
+    "conservacao_estetica": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A fachada contemporânea, painel ripado e revestimentos claros indicam aparência agradável e conservação razoável. O mobiliário é esparso, com alguns ambientes pouco finalizados visualmente, sem prova de defeitos.",
+      "pontos_positivos": [
+        "Fachada e sala com acabamento contemporâneo",
+        "Pisos e banheiros de aspecto recente"
+      ],
+      "pontos_negativos": [
+        "Ambientes pouco mobiliados e organização visual irregular"
+      ],
+      "evidencias": [
+        "Galeria: painel ripado, fachada, banheiros e quarto em fotos adicionais"
+      ]
+    },
+    "confiabilidade_anuncio": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O único comentário é positivo, mas genérico; não corrobora a capacidade real. As fotos confirmam parte da infraestrutura, porém a descrição é curta e a distribuição de camas e regras não foi detalhada.",
+      "pontos_positivos": [
+        "Um relato de cinco estrelas",
+        "Descrição de localização objetiva",
+        "Fotos de ambientes essenciais"
+      ],
+      "pontos_negativos": [
+        "Histórico de uma avaliação",
+        "Distribuição de camas não explicada",
+        "Capacidade normalizada diverge do cabeçalho"
+      ],
+      "evidencias": [
+        "Texto complementar: uma avaliação, média exibida somente após três",
+        "Comentário: ótima acomodação",
+        "Cabeçalho e campo capacidade"
+      ]
+    },
+    "custo_beneficio": {
+      "nota": 4.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "R$ 2.020 é faixa elevada para uma casa com aparência recente, acesso razoável à praia e dois banheiros, mas cuja acomodação para oito e convivência ainda não estão demonstradas. O valor pode ser reavaliado se houver camas e espaços adequados não fotografados.",
+      "pontos_positivos": [
+        "Localização razoavelmente prática",
+        "Dois banheiros e aparência recente"
+      ],
+      "pontos_negativos": [
+        "R$ 252,50 por pessoa",
+        "Incerteza importante sobre camas e lazer coletivo"
+      ],
+      "evidencias": [
+        "Reserva: total R$ 2.020",
+        "Cabeçalho: estúdio e três camas",
+        "Galeria de sala e mesa compactas"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala",
+      "Cozinha",
+      "Área de jantar",
+      "Dois banheiros identificados na galeria",
+      "Lavanderia",
+      "Quintal e fachada",
+      "Ambientes de dormir em fotos adicionais"
+    ],
+    "observacoes": [
+      "Sala com painel decorativo e poucos assentos.",
+      "Mesa de quatro cadeiras e cozinha compacta.",
+      "Frente gramada sem mobiliário coletivo visível.",
+      "Fotos adicionais mostram camas e ambiente quase vazio; não esclarecem a planta."
+    ],
+    "limitacoes": [
+      "Galeria não identifica quartos como seções específicas.",
+      "Fotos de banheiros são parciais e não permitem verificar se instalações são distintas ou completas.",
+      "Churrasqueira não aparece de forma inequívoca.",
+      "Resolução limita detalhes."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa de aspecto recente, perto de serviços, mas com capacidade confortável para oito pouco demonstrada e convivência limitada.",
+    "experiencia_esperada": "Pode funcionar como base simples de praia, desde que a distribuição real das camas e os espaços compartilhados sejam confirmados previamente.",
+    "principais_pontos_positivos": [
+      "Dois banheiros anunciados",
+      "Praia a 800 m",
+      "Fachada moderna"
+    ],
+    "principais_pontos_negativos": [
+      "Apenas três camas anunciadas",
+      "Poucos assentos",
+      "Histórico escasso"
+    ],
+    "diferenciais": [
+      "Acabamentos de aparência recente",
+      "Quintal gramado"
+    ],
+    "riscos": [
+      "Lugares de dormir insuficientes ou improvisados",
+      "Pouca privacidade",
+      "Detectores não informados",
+      "Falta de confirmação de ventilação"
+    ],
+    "divergencias": [
+      "Campo normalizado indica dez hóspedes, cabeçalho indica oito.",
+      "Estúdio no cabeçalho e fotos adicionais não esclarecem se há quartos separados.",
+      "Nota 5,0 aparece junto a aviso de que média pública só aparece após três avaliações."
+    ],
+    "pendencias": [
+      "Confirmar planta, quartos, tipos de cama e oito lugares de dormir",
+      "Solicitar fotos da churrasqueira e de toda área coletiva",
+      "Confirmar dois banheiros completos, ventilação, enxoval e regras"
+    ]
+  },
+  "casos_especiais": []
+}

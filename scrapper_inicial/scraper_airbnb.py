@@ -1,6 +1,6 @@
 """Captura automatizada de páginas de anúncios do Airbnb.
 
-Lê os anúncios de Airbnb_Parana_Carnaval_2027.json e salva, por imóvel,
+Lê os anúncios do arquivo de coleta selecionado e salva, por imóvel,
 o texto renderizado, HTML, metadados, imagens encontradas e screenshots.
 O navegador roda em modo headless e não requer interação manual.
 
@@ -9,8 +9,7 @@ Instalação:
     python -m playwright install chromium
 
 Uso:
-    python scraper_airbnb.py
-    python scraper_airbnb.py --limite 10
+    npm run viagem -- capturar <viagem> --limite 10
 """
 
 from __future__ import annotations
@@ -19,9 +18,11 @@ import argparse
 from io import BytesIO
 import json
 import re
+import sys
 import time
 from datetime import datetime, timezone
 from pathlib import Path
+from tempfile import TemporaryDirectory
 from typing import Any
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 
@@ -32,10 +33,15 @@ from playwright.sync_api import (
     sync_playwright,
 )
 
+if __package__:
+    from .preparar_lotes_gpt import (
+        MARCADOR_GALERIA, SELETOR_DIALOGO_GALERIA, galeria_completa, localizar_imagem_galeria, metadados_galeria,
+    )
+else:
+    from preparar_lotes_gpt import (
+        MARCADOR_GALERIA, SELETOR_DIALOGO_GALERIA, galeria_completa, localizar_imagem_galeria, metadados_galeria,
+    )
 
-RAIZ = Path(__file__).resolve().parent
-ENTRADA_PADRAO = RAIZ / "Airbnb_Parana_Carnaval_2027.json"
-SAIDA_PADRAO = RAIZ / "capturas_airbnb"
 
 SINAIS_DE_BLOQUEIO = (
     "captcha",
@@ -56,14 +62,14 @@ def argumentos() -> argparse.Namespace:
     parser.add_argument(
         "--entrada",
         type=Path,
-        default=ENTRADA_PADRAO,
-        help=f"JSON com os anúncios (padrão: {ENTRADA_PADRAO.name}).",
+        required=True,
+        help="JSON da coleta da viagem.",
     )
     parser.add_argument(
         "--saida",
         type=Path,
-        default=SAIDA_PADRAO,
-        help=f"Pasta de saída (padrão: {SAIDA_PADRAO.name}).",
+        required=True,
+        help="Pasta de capturas da viagem.",
     )
     parser.add_argument(
         "--limite",
@@ -82,6 +88,9 @@ def argumentos() -> argparse.Namespace:
         type=str,
         help="Processa somente o anúncio com este ID.",
     )
+    parser.add_argument("--sem-galeria", action="store_true", help="Refaz só capturas existentes sem galeria validada.")
+    parser.add_argument("--listar", action="store_true", help="Lista os anúncios selecionados sem abrir o navegador.")
+    parser.add_argument("--debug-galeria", action="store_true", help="Grava diagnóstico e screenshots das tentativas de abrir o tour.")
     parser.add_argument(
         "--intervalo",
         type=float,
@@ -169,16 +178,51 @@ def url_da_galeria(url_anuncio: str) -> str:
     )
 
 
-def clicar_por_nome(page: Any, padrao: str, timeout_ms: int = 5000) -> bool:
+def clicar_por_nome(page: Any, padrao: str, timeout_ms: int = 5000, debug: dict | None = None) -> bool:
     """Clica no primeiro botão cujo nome acessível corresponda ao padrão informado."""
     botao = page.get_by_role("button", name=re.compile(padrao, re.IGNORECASE))
     try:
-        if botao.count() and botao.first.is_visible():
+        quantidade = botao.count()
+        visivel = quantidade > 0 and botao.first.is_visible()
+        if debug is not None:
+            debug.update(encontrados=quantidade, primeiro_visivel=visivel)
+        if visivel:
             botao.first.click(timeout=timeout_ms)
             return True
-    except PlaywrightError:
-        pass
+    except PlaywrightError as exc:
+        if debug is not None:
+            debug["erro"] = str(exc)
     return False
+
+
+def registrar_debug_galeria(pagina: Any, pasta: Path, etapas: list, nome: str, **dados: Any) -> None:
+    partes = urlsplit(pagina.url)
+    etapa = {"etapa": nome, "url": urlunsplit((partes.scheme, partes.netloc, partes.path, "", "")),
+             "modal_na_url": dict(parse_qsl(partes.query)).get("modal"), **dados}
+    etapas.append(etapa)
+    try:
+        etapa["dom"] = pagina.evaluate("""() => {
+            const visivel = el => Boolean(el.getClientRects().length && getComputedStyle(el).visibility === 'visible');
+            const rotulo = el => (el.getAttribute('aria-label') || el.innerText || '').trim().replace(/\\s+/g, ' ').slice(0, 160);
+            return {
+                titulo: document.title,
+                dialogos: Array.from(document.querySelectorAll('[role="dialog"], dialog, [aria-modal="true"]'),
+                    el => ({ rotulo: rotulo(el), visivel: visivel(el) })).slice(0, 15),
+                controles: Array.from(document.querySelectorAll('button, a, [role="button"]'),
+                    el => ({ rotulo: rotulo(el), visivel: visivel(el), test_id: el.getAttribute('data-testid') }))
+                    .filter(el => /foto|photo|galeria|gallery|necess.rio|necessary|tradu|translat/i.test(el.rotulo + ' ' + el.test_id))
+                    .slice(0, 25),
+                imagens: document.images.length,
+            };
+        }""")
+    except PlaywrightError as exc:
+        etapa["erro_dom"] = str(exc)
+    try:
+        imagem = f"{len(etapas):02d}-{nome}.png"
+        pagina.screenshot(path=str(pasta / imagem), timeout=5000)
+        etapa["screenshot"] = imagem
+    except PlaywrightError as exc:
+        etapa["erro_screenshot"] = str(exc)
 
 
 def capturar_galeria(
@@ -186,6 +230,7 @@ def capturar_galeria(
     url_anuncio: str,
     pasta_anuncio: Path,
     timeout_ms: int,
+    pasta_debug: Path | None = None,
 ) -> dict[str, Any]:
     """Abre o diálogo do tour, rola o seu contêiner e une capturas da tela real."""
     pagina = browser.new_page(
@@ -205,43 +250,54 @@ def capturar_galeria(
     imagem_salva = False
     galeria_aberta = False
     botao_fotos_clicado = False
+    etapas: list[dict[str, Any]] = []
+    motivo_rolagem = None
+    if pasta_debug:
+        pasta_debug.mkdir(parents=True, exist_ok=True)
 
     try:
         # O parâmetro modal sozinho não abre o tour em todas as sessões. Primeiro
         # carrega o anúncio, resolve o consentimento e aciona o botão da própria página.
         resposta = pagina.goto(url_anuncio, wait_until="domcontentloaded")
         pagina.wait_for_timeout(5000)
+        if pasta_debug:
+            registrar_debug_galeria(pagina, pasta_debug, etapas, "pagina-anuncio", http=resposta.status if resposta else None)
 
-        clicou_cookie = clicar_por_nome(pagina, r"somente o necessário|only necessary")
+        debug_cookie = {} if pasta_debug else None
+        clicou_cookie = clicar_por_nome(pagina, r"somente o necessário|only necessary", debug=debug_cookie)
         if clicou_cookie:
             pagina.wait_for_timeout(1200)
 
-        botao_fotos_clicado = clicar_por_nome(
-            pagina, r"mostrar.*fotos|show.*photos", timeout_ms=8000
-        )
+        debug_botao = {} if pasta_debug else None
+        botao_fotos_clicado = clicar_por_nome(pagina, r"mostrar.*fotos|show.*photos", timeout_ms=8000, debug=debug_botao)
         if botao_fotos_clicado:
             pagina.wait_for_timeout(4000)
 
-        seletor_dialogo = '[role="dialog"][aria-label="Tour por fotos"]'
-        dialogo = pagina.locator(seletor_dialogo)
-        dialogo_aberto = dialogo.count() > 0 and dialogo.first.is_visible()
+        dialogo = pagina.locator(SELETOR_DIALOGO_GALERIA).filter(visible=True).first
+        dialogo_aberto = dialogo.count() > 0
+        if pasta_debug:
+            registrar_debug_galeria(pagina, pasta_debug, etapas, "apos-botao", consentimento=debug_cookie,
+                                    cookie_clicado=clicou_cookie, botao_fotos=debug_botao,
+                                    fotos_clicado=botao_fotos_clicado, seletor=SELETOR_DIALOGO_GALERIA, dialogo_visivel=dialogo_aberto)
         if not dialogo_aberto:
             # O clique pode atualizar a URL sem abrir o modal. Navega explicitamente
             # para a URL com modal=PHOTO_TOUR_SCROLLABLE e confirma o diálogo real.
             resposta = pagina.goto(url_galeria, wait_until="domcontentloaded")
             pagina.wait_for_timeout(5000)
-            if clicar_por_nome(pagina, r"somente o necessário|only necessary"):
+            debug_cookie = {} if pasta_debug else None
+            clicou_cookie = clicar_por_nome(pagina, r"somente o necessário|only necessary", debug=debug_cookie)
+            if clicou_cookie:
                 pagina.wait_for_timeout(1200)
-            dialogo = pagina.locator(seletor_dialogo)
-            dialogo_aberto = dialogo.count() > 0 and dialogo.first.is_visible()
+            dialogo_aberto = dialogo.count() > 0
+            if pasta_debug:
+                registrar_debug_galeria(pagina, pasta_debug, etapas, "apos-url-do-tour", http=resposta.status if resposta else None,
+                                        consentimento=debug_cookie, cookie_clicado=clicou_cookie, dialogo_visivel=dialogo_aberto)
 
         # O body do Airbnb fica travado quando o tour abre como diálogo. A rolagem
-        # correta fica no conteúdo dentro de [role=dialog][aria-label="Tour por fotos"].
+        # correta fica no conteúdo dentro do diálogo visível do tour.
         galeria_aberta = dialogo_aberto
         pagina.wait_for_timeout(1200)
-        dimensoes = pagina.evaluate("""() => {
-            const dialogo = document.querySelector('[role="dialog"][aria-label="Tour por fotos"]');
-            if (!dialogo) return {dialogo_encontrado: false};
+        dimensoes = dialogo.evaluate("""(dialogo, marcador) => {
             const candidatos = [dialogo, ...dialogo.querySelectorAll('*')].filter(el => {
                 const estilo = getComputedStyle(el);
                 const caixa = el.getBoundingClientRect();
@@ -256,6 +312,8 @@ def capturar_galeria(
             const caixa = scroller.getBoundingClientRect();
             return {
                 dialogo_encontrado: true,
+                marcador_galeria: dialogo.querySelector(`[data-testid="${marcador}"]`) ? marcador : null,
+                rotulo_dialogo: dialogo.getAttribute('aria-label'),
                 quantidade_imagens: dialogo.querySelectorAll('img').length,
                 scroller_tag: scroller.tagName,
                 scroller_classe: String(scroller.className || '').slice(0, 200),
@@ -270,7 +328,7 @@ def capturar_galeria(
                     height: Math.min(innerHeight, caixa.bottom) - Math.max(0, caixa.top)
                 }
             };
-        }""")
+        }""", MARCADOR_GALERIA) if galeria_aberta else {"dialogo_encontrado": False}
 
         dados_pagina = extrair_pagina(pagina)
         (pasta_anuncio / "galeria.html").write_text(pagina.content(), encoding="utf-8")
@@ -278,6 +336,7 @@ def capturar_galeria(
         if galeria_aberta and dimensoes.get("max_scroll", 0) > 0:
             telas: list[tuple[bytes, int]] = []
             sem_avanco = 0
+            motivo_rolagem = "limite-de-telas"
             for _ in range(80):
                 estado = pagina.evaluate("""() => {
                     const el = window.__airbnbGalleryScroller;
@@ -292,6 +351,7 @@ def capturar_galeria(
                         return {topo: el.scrollTop, altura: el.scrollHeight};
                     }""")
                     if novo_estado["altura"] <= estado["altura"] + 5:
+                        motivo_rolagem = "fim-do-tour"
                         break
                     continue
 
@@ -301,7 +361,7 @@ def capturar_galeria(
                 passos_rolagem += 1
                 topo_novo = pagina.evaluate("() => window.__airbnbGalleryScroller.scrollTop")
                 if topo_novo <= estado["topo"] + 2:
-                    caixa = dialogo.first.bounding_box()
+                    caixa = dialogo.bounding_box()
                     if caixa:
                         pagina.mouse.move(caixa["x"] + caixa["width"] / 2, caixa["y"] + caixa["height"] / 2)
                         pagina.mouse.wheel(0, max(400, int(estado["janela"] * 0.75)))
@@ -309,6 +369,7 @@ def capturar_galeria(
                         topo_novo = pagina.evaluate("() => window.__airbnbGalleryScroller.scrollTop")
                 sem_avanco = sem_avanco + 1 if topo_novo <= estado["topo"] + 2 else 0
                 if sem_avanco >= 2:
+                    motivo_rolagem = "sem-avanco"
                     break
 
             dimensoes["telas_capturadas"] = len(telas)
@@ -335,6 +396,7 @@ def capturar_galeria(
                 composta.save(pasta_anuncio / nome_imagem, optimize=True)
                 imagem_salva = True
         elif galeria_aberta:
+            motivo_rolagem = "tour-sem-rolagem"
             # Sem área interna rolável, a própria página completa é a captura adequada.
             pagina.screenshot(
                 path=str(pasta_anuncio / nome_imagem), full_page=True, timeout=timeout_ms
@@ -355,7 +417,17 @@ def capturar_galeria(
         except PlaywrightError:
             pass
     finally:
-        pagina.close()
+        try:
+            if pasta_debug:
+                registrar_debug_galeria(pagina, pasta_debug, etapas, "resultado", galeria_aberta=galeria_aberta,
+                                        imagem_salva=imagem_salva, motivo_rolagem=motivo_rolagem,
+                                        passos_rolagem=passos_rolagem, dimensoes=dimensoes, erro=erro)
+                try:
+                    (pasta_debug / "pagina-final.html").write_text(pagina.content(), encoding="utf-8")
+                except PlaywrightError as exc:
+                    etapas[-1]["erro_html"] = str(exc)
+        finally:
+            pagina.close()
 
     status_galeria = determinar_status(
         resposta.status if resposta else None,
@@ -366,6 +438,11 @@ def capturar_galeria(
         status_galeria = "acesso_parcial"
     if not imagem_salva and status_galeria == "acesso_completo":
         status_galeria = "acesso_parcial"
+    if pasta_debug:
+        etapas[-1]["status_galeria"] = status_galeria
+        caminho_debug = pasta_debug / "diagnostico.json"
+        caminho_debug.write_text(json.dumps(etapas, ensure_ascii=False, indent=2), encoding="utf-8")
+        print(f"    Debug da galeria: {caminho_debug}")
 
     return {
         "url_solicitada": url_galeria,
@@ -390,6 +467,7 @@ def capturar_anuncio(
     total: int,
     pasta_saida: Path,
     timeout_ms: int,
+    pasta_debug: Path | None = None,
 ) -> dict[str, Any]:
     airbnb_id = obter_id(anuncio, indice)
     pasta_anuncio = pasta_saida / airbnb_id
@@ -468,6 +546,7 @@ def capturar_anuncio(
         url_anuncio=str(anuncio["url"]),
         pasta_anuncio=pasta_anuncio,
         timeout_ms=timeout_ms,
+        pasta_debug=pasta_debug,
     )
 
     (pasta_anuncio / "pagina.html").write_text(html, encoding="utf-8")
@@ -499,12 +578,36 @@ def capturar_anuncio(
         "url": anuncio.get("url"),
         "status_captura": status,
         "status_galeria": galeria["status_captura"],
+        "erro_galeria": galeria["erro"],
+        **({"debug_galeria": str(pasta_debug / "diagnostico.json")} if pasta_debug else {}),
         "rolagens_para_carregar_galeria": galeria["rolagens_para_carregar_imagens"],
         "dimensoes_galeria": galeria["dimensoes_documento"],
         "status_http": http_status,
         "erro": erro,
         "pasta": str(pasta_anuncio),
     }
+
+
+def tem_galeria_validada(pasta: Path) -> bool:
+    captura = json.loads((pasta / "captura.json").read_text(encoding="utf-8-sig"))
+    imagem = localizar_imagem_galeria(captura, pasta)
+    return galeria_completa(captura, imagem, pasta / "galeria.html") and metadados_galeria(imagem) is not None
+
+
+def recapturar_galeria(pasta_saida: Path, **kwargs) -> dict[str, Any]:
+    with TemporaryDirectory(dir=pasta_saida) as temporario:
+        resultado = capturar_anuncio(pasta_saida=Path(temporario), **kwargs)
+        nova = Path(resultado["pasta"])
+        destino = pasta_saida / resultado["airbnb_id"]
+        recuperada = tem_galeria_validada(nova)
+        if recuperada:
+            for arquivo in nova.iterdir():
+                if arquivo.is_file() and arquivo.name != "captura.json":
+                    arquivo.replace(destino / arquivo.name)
+            (nova / "captura.json").replace(destino / "captura.json")
+        else:
+            print("    Galeria ainda pendente. Captura anterior preservada.")
+        return {**resultado, "pasta": str(destino), "galeria_recuperada": recuperada}
 
 
 def main() -> None:
@@ -526,22 +629,43 @@ def main() -> None:
         if args.inicio < 1:
             raise ValueError("--inicio precisa ser 1 ou maior.")
         anuncios = anuncios[args.inicio - 1 :]
+    if args.sem_galeria:
+        pendentes = []
+        for indice, anuncio in enumerate(anuncios, start=indice_inicial):
+            pasta = pasta_saida / obter_id(anuncio, indice)
+            if (pasta / "captura.json").is_file() and not tem_galeria_validada(pasta):
+                pendentes.append({**anuncio, "airbnb_id": pasta.name})
+        anuncios = pendentes
+        indice_inicial = 1
+        total_anuncios = len(anuncios)
     if args.limite > 0:
         anuncios = anuncios[: args.limite]
+    if args.listar:
+        for indice, anuncio in enumerate(anuncios, start=indice_inicial):
+            print(f"{obter_id(anuncio, indice)} - {anuncio.get('titulo', '')}")
+        print(f"Selecionados: {len(anuncios)} anúncios.")
+        return
+    if not anuncios:
+        print("Nenhum anúncio selecionado.")
+        return
     pasta_saida.mkdir(parents=True, exist_ok=True)
+    capturar = recapturar_galeria if args.sem_galeria else capturar_anuncio
+    sessao_debug = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
 
     resultados: list[dict[str, Any]] = []
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch(headless=True)
         try:
             for indice, anuncio in enumerate(anuncios, start=indice_inicial):
-                resultado = capturar_anuncio(
+                pasta_debug = pasta_saida / "debug-galeria" / obter_id(anuncio, indice) / sessao_debug if args.debug_galeria else None
+                resultado = capturar(
                     browser=browser,
                     anuncio=anuncio,
                     indice=indice,
                     total=total_anuncios,
                     pasta_saida=pasta_saida,
                     timeout_ms=args.timeout,
+                    pasta_debug=pasta_debug,
                 )
                 resultados.append(resultado)
                 if indice < len(anuncios) and args.intervalo > 0:
@@ -561,11 +685,13 @@ def main() -> None:
         },
         "resultados": resultados,
     }
-    (pasta_saida / "manifesto.json").write_text(
+    caminho_manifesto = pasta_saida / ("manifesto-recaptura.json" if args.sem_galeria else "manifesto.json")
+    caminho_manifesto.write_text(
         json.dumps(manifesto, ensure_ascii=False, indent=2), encoding="utf-8"
     )
-    print(f"Concluído: {len(resultados)} anúncios. Manifesto: {pasta_saida / 'manifesto.json'}")
+    print(f"Concluído: {len(resultados)} anúncios. Manifesto: {caminho_manifesto}")
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(errors="replace")
     main()

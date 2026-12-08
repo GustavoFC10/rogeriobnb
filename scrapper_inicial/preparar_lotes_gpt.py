@@ -1,16 +1,16 @@
 """Normaliza capturas do scraper e prepara pares dados.json + galeria para o ChatGPT.
 
 Estrutura gerada:
-    pacotes_gpt/
+    pacotes/
       lote_01/<airbnb_id>/dados.json
       lote_01/<airbnb_id>/galeria_completa.png (ou .webp)
       pendentes_sem_galeria/<airbnb_id>/dados.json
       manifesto.json
 
 Uso:
-    python preparar_lotes_gpt.py
-    python preparar_lotes_gpt.py --por-lote 5
-    python preparar_lotes_gpt.py --airbnb-id 1819037701526189535
+    npm run viagem -- preparar <viagem>
+    npm run viagem -- preparar <viagem> --por-lote 5
+    npm run viagem -- preparar <viagem> --airbnb-id 1819037701526189535
 
 Dependências:
     python -m pip install Pillow jsonschema
@@ -40,11 +40,8 @@ from PIL import Image
 
 
 RAIZ = Path(__file__).resolve().parent
-CAPTURAS_PADRAO = RAIZ / "capturas_airbnb"
-ENTRADA_PADRAO = RAIZ / "Airbnb_Parana_Carnaval_2027.json"
 MODELO_PADRAO = RAIZ / "modelo_dados.json"
 SCHEMA_PADRAO = RAIZ / "dados.schema.json"
-SAIDA_PADRAO = RAIZ / "pacotes_gpt"
 
 STATUS_MAP = {
     "acesso_completo": "completo",
@@ -119,6 +116,11 @@ FIM_AVALIACOES = re.compile(
     re.IGNORECASE,
 )
 FORMATOS_GALERIA = {"PNG": "galeria_completa.png", "WEBP": "galeria_completa.webp"}
+MARCADOR_GALERIA = "photo-viewer-section"
+SELETOR_DIALOGO_GALERIA = (
+    '[role="dialog"][aria-label="Tour por fotos"], '
+    f'[role="dialog"][aria-modal="true"]:has([data-testid="{MARCADOR_GALERIA}"])'
+)
 FONTE_TEXTO = "texto_renderizado"
 NUMEROS_EXTENSO = {
     "zero": 0, "um": 1, "uma": 1, "dois": 2, "duas": 2, "três": 3, "tres": 3,
@@ -132,11 +134,11 @@ def argumentos() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description="Prepara dados normalizados e pares de arquivos para avaliação visual."
     )
-    parser.add_argument("--capturas", type=Path, default=CAPTURAS_PADRAO)
-    parser.add_argument("--entrada", type=Path, default=ENTRADA_PADRAO)
+    parser.add_argument("--capturas", type=Path, required=True)
+    parser.add_argument("--entrada", type=Path, required=True)
     parser.add_argument("--modelo", type=Path, default=MODELO_PADRAO)
     parser.add_argument("--schema", type=Path, default=SCHEMA_PADRAO)
-    parser.add_argument("--saida", type=Path, default=SAIDA_PADRAO)
+    parser.add_argument("--saida", type=Path, required=True)
     parser.add_argument(
         "--por-lote", type=int, default=5,
         help="Quantidade máxima de imóveis por lote (padrão: 5).",
@@ -549,7 +551,7 @@ def parse_preco_reserva(linhas: list[str], reserva: dict[str, Any]) -> str | Non
     reserva["preco_total_brl"] = float(valor)
     if hospedes > 0:
         reserva["preco_por_pessoa_brl"] = float(round(valor / hospedes, 2))
-    if reserva["noites"] > 0:
+    if reserva["noites"]:
         reserva["preco_por_noite_brl"] = float(round(valor / reserva["noites"], 2))
     if antes is not None and antes >= valor:
         reserva["preco_antes_desconto_brl"] = float(antes)
@@ -1006,6 +1008,12 @@ def imagens_unicas(captura: dict[str, Any], airbnb_id: str) -> list[dict[str, An
     return list(por_caminho.values())
 
 
+def localizar_imagem_galeria(captura: dict[str, Any], pasta: Path) -> Path | None:
+    nome = (captura.get("galeria") or {}).get("imagem_completa") or captura.get("arquivos", {}).get("imagem_galeria_completa")
+    nomes = dict.fromkeys([nome, *FORMATOS_GALERIA.values()])
+    return next((pasta / item for item in nomes if item and (pasta / item).is_file()), None)
+
+
 def galeria_completa(captura: dict[str, Any], imagem: Path | None, galeria_html: Path) -> bool:
     if not imagem or not imagem.is_file():
         return False
@@ -1017,7 +1025,11 @@ def galeria_completa(captura: dict[str, Any], imagem: Path | None, galeria_html:
     if not galeria_html.exists():
         return False
     html = galeria_html.read_text(encoding="utf-8", errors="replace")
-    if not re.search(r'role="dialog"[^>]*aria-label="Tour por fotos"', html, re.IGNORECASE):
+    tour_com_rotulo = re.search(r'role="dialog"[^>]*aria-label="Tour por fotos"', html, re.IGNORECASE)
+    tour_com_marcador = dimensoes.get("marcador_galeria") == MARCADOR_GALERIA and re.search(
+        rf'<[^>]+\bdata-testid="{MARCADOR_GALERIA}"', html
+    )
+    if not (tour_com_rotulo or tour_com_marcador):
         return False
     max_scroll = dimensoes.get("max_scroll")
     if max_scroll is None:
@@ -1331,9 +1343,14 @@ def validar_schema(dados: dict[str, Any], schema: dict[str, Any], habilitado: bo
     return [f"{'.'.join(map(str, e.path)) or '$'}: {e.message}" for e in erros]
 
 
-def original_por_id(caminho: Path) -> dict[str, dict[str, Any]]:
-    bruto = ler_json(caminho)
-    return {str(item.get("airbnb_id")): item for item in bruto.get("imoveis", [])}
+def aplicar_contexto_coleta(modelo: dict[str, Any], contexto: dict[str, Any]) -> None:
+    reserva = modelo["reserva"]
+    chaves = {"checkin": "checkin", "checkout": "checkout", "hospedes": "hospedes_consulta", "teto_total_brl": "teto_total_brl"}
+    for origem, destino in chaves.items():
+        if origem in contexto:
+            reserva[destino] = contexto[origem]
+    if "checkin" in contexto or "checkout" in contexto:
+        reserva["noites"] = None
 
 
 def main() -> None:
@@ -1343,7 +1360,9 @@ def main() -> None:
 
     modelos = ler_json(args.modelo)
     schema = ler_json(args.schema)
-    originais = original_por_id(args.entrada)
+    coleta = ler_json(args.entrada)
+    originais = {str(item.get("airbnb_id")): item for item in coleta.get("imoveis", [])}
+    aplicar_contexto_coleta(modelos, coleta.get("metadados") or {})
     arquivos_captura = sorted(args.capturas.glob("*/captura.json"))
     if args.airbnb_id:
         arquivos_captura = [
@@ -1362,14 +1381,7 @@ def main() -> None:
         captura = ler_json(caminho)
         airbnb_id = str(captura.get("airbnb_id") or caminho.parent.name)
         original = captura.get("registro_original") or originais.get(airbnb_id, {})
-        imagem_nome = ((captura.get("galeria") or {}).get("imagem_completa"))
-        if not imagem_nome:
-            imagem_nome = captura.get("arquivos", {}).get("imagem_galeria_completa")
-        nomes_imagem = dict.fromkeys([imagem_nome, *FORMATOS_GALERIA.values()])
-        imagem_origem = next(
-            (caminho.parent / nome for nome in nomes_imagem if nome and (caminho.parent / nome).is_file()),
-            None,
-        )
+        imagem_origem = localizar_imagem_galeria(captura, caminho.parent)
         pagina_html = caminho.parent / "pagina.html"
         galeria_html = caminho.parent / "galeria.html"
 

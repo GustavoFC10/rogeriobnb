@@ -1,39 +1,55 @@
 # Rogério BNB
 
-Dashboard de hospedagens para o Carnaval de 2027 no litoral do Paraná. A busca cobre Guaratuba, Matinhos e Pontal do Paraná para oito pessoas, de 6 a 9 de fevereiro, com teto de R$ 2.400.
+Catálogo de hospedagens por viagem. A página inicial lista as viagens públicas e libera viagens privadas pelo código, sem login.
 
-## Desenvolvimento
+## Estrutura
 
-Use Node.js 22.12 ou posterior.
-
-```sh
-npm ci
-npm run dev
+```text
+viagens/
+  publicas/<id>/
+  privadas/<id>/
+    viagem.json
+    links.txt ou coleta.json
+    prompt-avaliacao.md
+    capturas/
+    pacotes/
+    avaliacoes/
+    site/
 ```
 
-`npm run build` gera a versão estática em `dist`. As rotas são `/`, `/dados`, `/imoveis` e `/imoveis/:id`. Os filtros do catálogo ficam na URL e podem ser compartilhados.
+Cada viagem usa os mesmos arquivos. `viagem.json` define nome, local, datas, hóspedes, teto e, quando houver, pesos da classificação. `site/` contém o catálogo e os arquivos que o site usa. `banco/imoveis.sqlite` e `public/fotos/` guardam dados e fotos compartilháveis dos anúncios. Preços, capturas completas e pareceres de cada viagem ficam na sua própria pasta.
 
-## Atualização dos dados
-
-O catálogo usa o JSON da coleta em `scrapper_inicial/` e os lotes de `avaliacoes_gpt/`, vinculados pelo identificador do anúncio. O preço exibido nos gráficos e cards é o valor da busca. A classificação usa o preço considerado no parecer GPT. A versão atual tem 149 imóveis e 65 avaliações.
-
-Para atualizar os dados depois de adicionar lotes:
-
-```sh
-npm run dados:atualizar
-```
-
-O comando recalcula `src/data/imoveis.json` e os pareceres servidos em `public/avaliacoes/`. Se um lote estiver bloqueado por permissões de leitura, o comando lista os arquivos afetados e preserva os pareceres já importados. A fórmula está em `src/data/classificacao.mjs` e aceita um objeto opcional `extras` em cada avaliação. Quando esses campos não estão preenchidos, a interface mostra as pendências e o caráter provisório da classe.
-
-Para atualizar as imagens após novas capturas, rode no Windows:
+## Adicionar uma viagem
 
 ```powershell
-powershell.exe -NoProfile -ExecutionPolicy Bypass -File scripts/preparar-fotos.ps1
-npm run dados:atualizar
+npm run viagem -- nova fim-de-semana publica "Fim de semana"
+npm run viagem -- nova feriado-grupo privada "Feriado do grupo"
 ```
 
-O processamento usa `capturas_airbnb/<id>/tela_inicial.png`. As fotos recortadas vão para `public/fotos/` e as telas completas para `public/capturas/`, ambas em JPEG. Inclua essas pastas e o catálogo gerado nas atualizações do repositório para que a Vercel tenha os arquivos.
+Preencha `viagem.json` e cole os links em `links.txt`, um por linha. Se você já tem um JSON com os anúncios e preços da busca, use-o como `coleta.json` e deixe o arquivo de links em branco. Ajuste o prompt ao perfil do grupo antes de pedir avaliações. A classificação pode ser ativada em `viagem.json` com `classificador: true`, hóspedes e teto preenchidos e pesos próprios, como nos exemplos existentes.
 
-## Vercel
+Use a seção **Casos especiais** do prompt para descrever roteiros alternativos. Cadastre o mesmo ID e o texto da etiqueta em `casosEspeciais` no `viagem.json`. Cada avaliação pode retornar `casos_especiais` com pares de `id` e `justificativa`. O catálogo exibe essas etiquetas nos cards, com a justificativa na página do imóvel. A nota geral usa os critérios da rotina principal.
 
-Importe o repositório com a raiz do projeto na pasta base. `vercel.json` define o build Vite e as reescritas de rota para acesso direto às páginas. Depois de conectar o projeto, habilite **Analytics** no painel da Vercel. O componente de acompanhamento já está integrado ao React. [Documentação do Vercel Web Analytics](https://vercel.com/docs/analytics/quickstart)
+## Coleta e avaliação
+
+Rode os comandos na raiz. Substitua `aniversario-mateus` pelo identificador da viagem que deseja processar.
+
+```powershell
+npm run viagem -- atualizar aniversario-mateus
+npm run viagem -- capturar aniversario-mateus --limite 5
+npm run viagem -- preparar aniversario-mateus
+npm run viagem -- fotos aniversario-mateus
+npm run viagem -- planejar aniversario-mateus
+npm run viagem -- avaliar aniversario-mateus --lote lote_01
+npm run viagem -- atualizar aniversario-mateus
+```
+
+`capturar` sem `--limite` processa a coleta toda. Use `capturar <viagem> --sem-galeria` para repetir só as capturas cuja galeria ainda não foi validada. Acrescente `--listar` para conferir a seleção. `planejar` lista a fila local. `avaliar` abre o fluxo de avaliação no ChatGPT. Use `ROGERIO_PYTHON` se precisar apontar para outro executável Python. `fotos` usa PowerShell no Windows.
+
+## Site e Vercel
+
+Com Node.js 22.13 ou posterior, rode `npm ci` e `npm run dev`. Cada viagem tem URL própria sob `/viagens/<id>`. Após adicionar ou atualizar uma viagem pública, reinicie o servidor de desenvolvimento ou rode `npm run build` para atualizar a seleção pública.
+
+O build copia apenas os arquivos de `site/` das viagens públicas para `dist`. A função `api/viagem-privada.js` serve os arquivos de `site/` das viagens privadas para as sessões que desbloquearam cada uma delas. Inclua os arquivos gerados de `site/` na publicação.
+
+Para cada viagem privada, configure `CODIGO_VIAGEM_<ID>` com o identificador em maiúsculas e hífens trocados por `_`, por exemplo `CODIGO_VIAGEM_FERIADO_GRUPO`. Use códigos distintos. Mateus continua usando `CODIGO_VIAGEM_PRIVADA`, indicado em seu `viagem.json`. `SEGREDO_SESSAO_VIAGEM` é compartilhado e deve ter pelo menos 32 caracteres. Use `.env.local` localmente e as variáveis do projeto na Vercel. [Variáveis de ambiente da Vercel](https://vercel.com/docs/environment-variables)

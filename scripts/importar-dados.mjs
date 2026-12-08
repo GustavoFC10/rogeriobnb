@@ -1,77 +1,193 @@
-import { existsSync, mkdirSync, readdirSync, readFileSync, unlinkSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, renameSync, unlinkSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { classificarImovel } from '../src/data/classificacao.mjs';
+import { packageData, readJson, refreshProperties, roomUrl } from './banco-imoveis.mjs';
+import { discoverTrips } from './viagens.mjs';
+import { join, relative } from 'node:path';
+import { pathToFileURL } from 'node:url';
 
 const root = new URL('../', import.meta.url);
-const read = (file) => JSON.parse(readFileSync(file, 'utf8').replace(/^\uFEFF/, ''));
-const batchesDir = new URL('avaliacoes_gpt/', root);
-const reviewOutput = new URL('public/avaliacoes/', root);
-const batches = new Map();
-const unreadable = [];
+const trips = discoverTrips(fileURLToPath(root));
+const tripId = process.argv[2];
+const selected = trips.get(tripId);
+if (!selected) throw new Error(`Use npm run dados:atualizar -- <viagem>. Disponíveis: ${[...trips.keys()].join(', ')}.`);
+const trip = selected.config;
+const sourceFile = pathToFileURL(join(selected.folder, 'coleta.json'));
+const linkFile = join(selected.folder, 'links.txt');
+const linkLines = existsSync(linkFile) ? readFileSync(linkFile, 'utf8').split(/\r?\n/) : null;
+const hasLinks = linkLines && (!existsSync(sourceFile) || linkLines.some((line) => line.trim() && !line.trim().startsWith('#')));
+const site = pathToFileURL(`${selected.site}/`);
+const reviewOutput = new URL('avaliacoes/', site);
 
-for (const file of readdirSync(batchesDir).sort()) {
-  if (!/^avaliacao_lote_\d+\.json$/.test(file)) continue;
-  try {
-    const batch = read(new URL(file, batchesDir));
-    for (const review of batch.avaliacoes) batches.set(review.airbnb_id, review);
-  } catch (error) {
-    if (!['EACCES', 'EPERM'].includes(error.code)) throw error;
-    unreadable.push(file);
-  }
+function writeJson(file, value) {
+  const content = JSON.stringify(value, null, 2) + '\n';
+  if (existsSync(file) && readFileSync(file, 'utf8') === content) return;
+  mkdirSync(new URL('./', file), { recursive: true });
+  const temporary = new URL(`${file.href}.${process.pid}.tmp`);
+  writeFileSync(temporary, content);
+  renameSync(temporary, file);
 }
 
-if (unreadable.length) {
-  if (!existsSync(reviewOutput)) throw new Error(`Sem acesso aos lotes: ${unreadable.join(', ')}.`);
+function roomId(text, line) {
+  if (/^\d+$/.test(text)) return text;
+  try {
+    const parsed = new URL(/^https?:\/\//i.test(text) ? text : `https://${text}`);
+    const id = /^\/rooms\/(\d+)\/?$/.exec(parsed.pathname)?.[1];
+    if (id && /^(www\.)?airbnb\.(com|com\.br)$/i.test(parsed.hostname)) return id;
+  } catch {
+    // O erro abaixo informa a linha a corrigir.
+  }
+  throw new Error(`Linha ${line} de ${linkFile}: informe um link direto do Airbnb com /rooms/ID.`);
+}
+
+function linkCollection() {
+  const settings = trip;
+  for (const key of ['checkin', 'checkout']) {
+    const value = settings[key];
+    if (value != null && (!/^\d{4}-\d{2}-\d{2}$/.test(value) || !Number.isFinite(Date.parse(value)) || new Date(value).toISOString().slice(0, 10) !== value)) {
+      throw new Error(`Em viagem.json, ${key} deve ser uma data AAAA-MM-DD ou null.`);
+    }
+  }
+  if (settings.checkin && settings.checkout && settings.checkout <= settings.checkin) throw new Error('O checkout deve ocorrer após o check-in.');
+  if (settings.hospedes != null && (!Number.isInteger(settings.hospedes) || settings.hospedes < 1)) throw new Error('Informe um número inteiro positivo para hospedes.');
+  if (settings.teto_total_brl != null && (!Number.isFinite(settings.teto_total_brl) || settings.teto_total_brl <= 0)) throw new Error('Informe um número positivo para teto_total_brl.');
+
+  const ids = new Set();
+  for (const [index, line] of linkLines.entries()) {
+    const text = line.trim();
+    if (text && !text.startsWith('#')) ids.add(roomId(text, index + 1));
+  }
+  const existing = existsSync(sourceFile) ? readJson(sourceFile) : { imoveis: [] };
+  const byId = new Map(existing.imoveis.map((record) => [record.airbnb_id, record]));
+  const { checkin = null, checkout = null, hospedes = null, teto_total_brl = null, local = null } = settings;
+  const stay = new URLSearchParams();
+  if (checkin) stay.set('check_in', checkin);
+  if (checkout) stay.set('check_out', checkout);
+  if (hospedes) stay.set('adults', hospedes);
+
+  const records = [...ids].map((id) => {
+    const previous = byId.get(id);
+    const sameStay = previous && previous.checkin === checkin && previous.checkout === checkout && previous.hospedes_consulta === hospedes;
+    const price = sameStay ? previous.preco_total_brl ?? null : null;
+    return {
+      ...previous,
+      airbnb_id: id,
+      url: `${roomUrl(id)}${stay.size ? `?${stay}` : ''}`,
+      checkin,
+      checkout,
+      hospedes_consulta: hospedes,
+      preco_total_brl: price,
+      preco_por_pessoa_brl: price != null && hospedes ? Math.round(price / hospedes * 100) / 100 : null,
+      dentro_teto: price != null && teto_total_brl != null ? price <= teto_total_brl : null,
+      coletado_em: previous?.coletado_em ?? new Date().toISOString(),
+    };
+  });
+  return { metadados: { local, checkin, checkout, hospedes, teto_total_brl, total_registros_unicos: records.length }, imoveis: records };
+}
+
+function readReviews() {
+  const directory = pathToFileURL(`${join(selected.folder, 'avaliacoes')}/`);
+  const results = new Map();
+  const unreadable = [];
+  if (existsSync(directory)) {
+    for (const file of readdirSync(directory).sort()) {
+      if (!/^avaliacao_lote_\d+(?:_\d+)?\.json$/.test(file)) continue;
+      try {
+        const batch = readJson(new URL(file, directory));
+        if (trip.metodologia && batch.metodologia_version !== trip.metodologia) continue;
+        for (const review of batch.avaliacoes) results.set(review.airbnb_id, review);
+      } catch (error) {
+        if (!['EACCES', 'EPERM'].includes(error.code)) throw error;
+        unreadable.push(file);
+      }
+    }
+  }
+
+  // Os lotes locais ficam fora do Git. O catálogo publicado também serve para reconstruir o índice.
+  if (unreadable.length && !existsSync(reviewOutput)) throw new Error(`Sem acesso aos lotes: ${unreadable.join(', ')}.`);
+  const files = existsSync(reviewOutput) ? readdirSync(reviewOutput) : [];
   let retained = 0;
-  for (const file of readdirSync(reviewOutput)) {
+  for (const file of files) {
     if (!/^\d+\.json$/.test(file)) continue;
     const id = file.slice(0, -5);
-    if (batches.has(id)) continue;
-    batches.set(id, read(new URL(file, reviewOutput)));
+    if (results.has(id)) continue;
+    const review = readJson(new URL(file, reviewOutput));
+    if (trip.metodologia && review.metodologia_version !== trip.metodologia) continue;
+    results.set(id, review);
     retained++;
   }
-  console.warn(`Sem acesso a ${unreadable.length} lotes. ${retained} pareceres foram preservados da versão anterior. Lotes: ${unreadable.join(', ')}.`);
+  if (unreadable.length) console.warn(`Sem acesso a ${unreadable.length} lotes de ${trip.nome}. ${retained} pareceres foram preservados. Lotes: ${unreadable.join(', ')}.`);
+  return results;
 }
 
-const source = read(new URL('scrapper_inicial/Airbnb_Parana_Carnaval_2027.json', root));
-const reviews = {};
+function confirmedPrice(record, booking) {
+  if (booking?.parametros_confirmados_na_pagina !== true || !Number.isFinite(booking.preco_total_brl)) return null;
+  if (booking.checkin !== record.checkin || booking.checkout !== record.checkout || booking.hospedes_consulta !== record.hospedes_consulta) return null;
+  return booking.preco_total_brl;
+}
+
+function specialCasesOf(review) {
+  const labels = trip.casosEspeciais ?? {};
+  const entries = Array.isArray(review?.casos_especiais) ? review.casos_especiais : [];
+  const valid = entries.filter((entry) => entry && typeof entry.id === 'string' && Object.hasOwn(labels, entry.id) && typeof entry.justificativa === 'string' && entry.justificativa.trim());
+  return [...new Map(valid.map(({ id, justificativa }) => [id, { id, reason: justificativa.trim() }])).values()];
+}
+
+const source = hasLinks ? linkCollection() : readJson(sourceFile);
+for (const { airbnb_id: id } of source.imoveis) {
+  if (typeof id !== 'string' || !/^\d+$/.test(id)) throw new Error(`Identificador de anúncio inválido: ${id}`);
+}
+const batches = readReviews();
+const packages = packageData(relative(fileURLToPath(root), join(selected.folder, 'pacotes')).replaceAll('\\', '/'));
+const { properties, count, detailed } = refreshProperties(source.imoveis, packages);
+if (hasLinks) writeJson(sourceFile, source);
+
+const reviews = new Map();
+const { hospedes, teto_total_brl: tetoTotal } = source.metadados;
 const listings = source.imoveis.map((record) => {
   const id = record.airbnb_id;
+  const property = properties.get(id);
   const review = batches.get(id);
-  if (review) reviews[id] = review;
-
+  const capturedPrice = confirmedPrice(record, packages.get(id)?.reserva);
+  const price = record.preco_total_brl ?? capturedPrice;
+  const hasTripPhoto = existsSync(new URL(`fotos/${id}.jpg`, site));
+  const perPerson = record.preco_por_pessoa_brl ?? (price != null && record.hospedes_consulta ? Math.round(price / record.hospedes_consulta * 100) / 100 : null);
+  if (review) reviews.set(id, { ...review, casos_especiais: review.casos_especiais ?? [] });
   return {
     id,
-    title: record.titulo || review?.titulo || `Imóvel ${id}`,
-    city: record.localidade,
-    type: record.tipo,
-    price: record.preco_total_brl,
-    perPerson: record.preco_por_pessoa_brl,
-    airbnbRating: record.nota,
-    reviewCount: record.numero_avaliacoes,
-    bedrooms: record.quartos,
-    beds: record.camas,
-    bathrooms: record.banheiros_texto || null,
-    hasPhoto: existsSync(new URL(`public/fotos/${id}.jpg`, root)),
-    hasScreenshot: existsSync(new URL(`public/capturas/${id}.jpg`, root)),
-    collectedAt: record.coletado_em,
+    title: record.titulo || property.titulo || review?.titulo || `Imóvel ${id}`,
+    city: record.localidade || record.municipio || property.localidade || null,
+    type: record.tipo || property.tipo || null,
+    price,
+    perPerson,
+    airbnbRating: record.nota ?? property.nota ?? null,
+    reviewCount: record.numero_avaliacoes ?? property.numero_avaliacoes ?? null,
+    bedrooms: record.quartos ?? property.quartos ?? null,
+    beds: record.camas ?? property.camas ?? null,
+    bathrooms: record.banheiros_texto || property.banheiros_texto || null,
+    hasPhoto: hasTripPhoto || existsSync(new URL(`public/fotos/${id}.jpg`, root)),
+    ...(hasTripPhoto ? { hasTripPhoto } : {}),
+    hasScreenshot: existsSync(new URL(`capturas/${id}.jpg`, site)),
+    specialCases: specialCasesOf(review),
+    collectedAt: record.coletado_em ?? null,
     evaluation: review ? {
       eligibility: review.elegibilidade?.status ?? null,
       scores: Object.fromEntries(Object.entries(review.criterios ?? {}).map(([key, value]) => [key, value?.nota ?? null])),
-      classification: classificarImovel(review, review.extras ?? {}),
+      classification: trip.classificador && hospedes > 0 && tetoTotal > 0 ? classificarImovel(review, review.extras ?? {}, {
+        pesos: trip.pesos,
+        hospedes,
+        tetoTotal,
+      }) : null,
     } : null,
   };
 });
 
-const output = new URL('src/data/', root);
-mkdirSync(output, { recursive: true });
 mkdirSync(reviewOutput, { recursive: true });
-for (const [id, review] of Object.entries(reviews)) {
-  if (!/^\d+$/.test(id)) throw new Error(`Identificador de anúncio inválido: ${id}`);
-  writeFileSync(new URL(`${id}.json`, reviewOutput), JSON.stringify(review, null, 2) + '\n');
-}
+for (const [id, review] of reviews) writeJson(new URL(`${id}.json`, reviewOutput), trip.metodologia ? { ...review, metodologia_version: trip.metodologia } : review);
 for (const file of readdirSync(reviewOutput)) {
-  if (/^\d+\.json$/.test(file) && !Object.hasOwn(reviews, file.slice(0, -5))) unlinkSync(new URL(file, reviewOutput));
+  if (/^\d+\.json$/.test(file) && !reviews.has(file.slice(0, -5))) unlinkSync(new URL(file, reviewOutput));
 }
-writeFileSync(new URL('imoveis.json', output), JSON.stringify({ metadata: source.metadados, listings }, null, 2) + '\n');
-console.log(`${listings.length} imóveis e ${Object.keys(reviews).length} avaliações em ${fileURLToPath(output)}.`);
+const output = new URL('catalogo.json', site);
+writeJson(output, { metadata: source.metadados, listings });
+console.log(`${trip.nome}: ${listings.length} imóveis e ${reviews.size} avaliações em ${fileURLToPath(output)}.`);
+console.log(`Banco compartilhado: ${count} imóveis, ${detailed} com dados estruturados.`);

@@ -1,9 +1,18 @@
+param([Parameter(Mandatory = $true)][string]$Viagem)
+
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.Drawing
 
 $root = Split-Path -Parent $PSScriptRoot
-$photos = Join-Path $root 'public/fotos'
-$screenshots = Join-Path $root 'public/capturas'
+if ($Viagem -notmatch '^[a-z0-9]+(?:-[a-z0-9]+)*$') { throw "Identificador invalido: $Viagem." }
+$folders = @('publicas', 'privadas' | ForEach-Object { Join-Path $root "viagens/$_/$Viagem" } | Where-Object { Test-Path -LiteralPath (Join-Path $_ 'viagem.json') -PathType Leaf })
+if ($folders.Count -ne 1) { throw "Viagem inexistente ou duplicada: $Viagem." }
+$folder = $folders[0]
+$source = Join-Path $folder 'capturas'
+if (-not (Test-Path -LiteralPath $source -PathType Container)) { throw "Pasta de capturas ainda vazia: $source." }
+$sharedPhotos = Join-Path $root 'public/fotos'
+$photos = Join-Path $folder 'site/fotos'
+$screenshots = Join-Path $folder 'site/capturas'
 New-Item -ItemType Directory -Force -Path $photos, $screenshots | Out-Null
 
 $jpeg = [Drawing.Imaging.ImageCodecInfo]::GetImageEncoders() | Where-Object MimeType -eq 'image/jpeg'
@@ -38,7 +47,7 @@ function Find-PhotoEdge($bitmap, [int]$start, [int]$end, [int]$background, [bool
     return $null
 }
 
-$files = @(Get-ChildItem (Join-Path $root 'capturas_airbnb') -Recurse -File -Filter 'tela_inicial.png')
+$files = @(Get-ChildItem -LiteralPath $source -Recurse -File -Filter 'tela_inicial.png')
 foreach ($file in $files) {
     $id = $file.Directory.Name
     if ($id -notmatch '^\d+$') { continue }
@@ -47,10 +56,8 @@ foreach ($file in $files) {
         Save-Jpeg $bitmap (Join-Path $screenshots "$id.jpg") 77
         $photoPath = Join-Path $photos "$id.jpg"
         $capture = Get-Content -LiteralPath (Join-Path $file.DirectoryName 'captura.json') -Raw -Encoding UTF8 | ConvertFrom-Json
-        if ($capture.status_http -lt 200 -or $capture.status_http -ge 300) {
-            if (Test-Path -LiteralPath $photoPath) { Remove-Item -LiteralPath $photoPath }
-            continue
-        }
+        if ($capture.status_http -lt 200 -or $capture.status_http -ge 300) { continue }
+        if (Test-Path -LiteralPath (Join-Path $sharedPhotos "$id.jpg") -PathType Leaf) { continue }
         if ($bitmap.Width -ne 1440 -or $bitmap.Height -ne 1000) {
             throw "Dimensoes inesperadas na captura $id."
         }

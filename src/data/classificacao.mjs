@@ -68,14 +68,14 @@ function mediaPonderada(notas, pesos) {
     evidências relevantes de problemas.
 */
 
-export function classificarImovel(avaliacao, extras = {}) {
+export function classificarImovel(avaliacao, extras = {}, { pesos = PESOS, hospedes, tetoTotal }) {
   const motivos = [];
   const pendencias = [];
   const alertas = [];
 
   const notas = {};
 
-  for (const criterio of Object.keys(PESOS)) {
+  for (const criterio of Object.keys(pesos)) {
     const nota = avaliacao.criterios?.[criterio]?.nota;
 
     notas[criterio] =
@@ -99,12 +99,12 @@ export function classificarImovel(avaliacao, extras = {}) {
     capacidade,
   ];
 
-  const geral = mediaPonderada(notas, PESOS);
+  const geral = mediaPonderada(notas, pesos);
 
   const {
     custo_beneficio: _,
     ...pesosQualidade
-  } = PESOS;
+  } = pesos;
 
   const qualidade = mediaPonderada(
     notas,
@@ -123,7 +123,8 @@ export function classificarImovel(avaliacao, extras = {}) {
       ? preco.total_brl
       : null;
 
-  const P = total == null ? null : total / 8;
+  const P = total == null ? null : total / hospedes;
+  const tetoIndividual = tetoTotal / hospedes;
 
   const precoProvisorio =
     preco.provisorio !== false ||
@@ -141,7 +142,7 @@ export function classificarImovel(avaliacao, extras = {}) {
 
   const t = P == null
     ? 0
-    : Math.max(0, Math.min(1, (P - 225) / 75));
+    : Math.max(0, Math.min(1, (P / tetoIndividual - 0.75) / 0.25));
 
   const minQualidadePrata = 6.5 + 1.5 * t;
   const minQualidadeOuro = 7.6 + 1.4 * t;
@@ -152,7 +153,7 @@ export function classificarImovel(avaliacao, extras = {}) {
     motivos.push("Imóvel inelegível para a viagem.");
   }
 
-  if (P != null && P > 300 && !precoProvisorio) {
+  if (total != null && total > tetoTotal && !precoProvisorio) {
     motivos.push("Preço confirmado acima do orçamento.");
   }
 
@@ -285,7 +286,7 @@ export function classificarImovel(avaliacao, extras = {}) {
     limitarRank(1, "Preço desconhecido.");
   }
 
-  if (P != null && P > 300 && precoProvisorio) {
+  if (total != null && total > tetoTotal && precoProvisorio) {
     limitarRank(1, "Possível preço acima do orçamento.");
   }
 
@@ -347,8 +348,8 @@ export function classificarImovel(avaliacao, extras = {}) {
     P != null &&
     custoBeneficio >= 9.5 &&
     (
-      (P <= 100 && Q >= 9) ||
-      (P <= 150 && Q >= 9.5)
+      (P <= tetoIndividual / 3 && Q >= 9) ||
+      (P <= tetoIndividual / 2 && Q >= 9.5)
     );
 
   if (ofertaAnomala) {

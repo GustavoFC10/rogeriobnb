@@ -5,7 +5,7 @@ import unittest
 from html import escape
 from pathlib import Path
 
-from scrapper_inicial.preparar_lotes_gpt import MODELO_PADRAO, ler_json, montar_dados
+from preparar_lotes_gpt import MODELO_PADRAO, aplicar_contexto_coleta, galeria_completa, ler_json, montar_dados
 
 
 class NormalizacaoAnuncioTest(unittest.TestCase):
@@ -50,7 +50,9 @@ class NormalizacaoAnuncioTest(unittest.TestCase):
             caminho = Path(pasta)
             pagina = caminho / "pagina.html"
             pagina.write_text(html, encoding="utf-8")
-            return montar_dados(captura, {}, ler_json(MODELO_PADRAO), caminho, pagina, caminho / "galeria.html", None)
+            modelo = ler_json(MODELO_PADRAO)
+            aplicar_contexto_coleta(modelo, {"checkin": "2027-02-06", "checkout": "2027-02-09", "hospedes": 8, "teto_total_brl": 2400})
+            return montar_dados(captura, {}, modelo, caminho, pagina, caminho / "galeria.html", None)
 
     def test_normaliza_declaracoes_e_ignora_imoveis_sugeridos(self):
         dados = self.normalizar(
@@ -140,6 +142,24 @@ class NormalizacaoAnuncioTest(unittest.TestCase):
         self.assertIsNone(dados["localizacao"]["praia_nome_declarado"])
         self.assertIsNone(dados["reserva"]["cancelamento_gratuito_ate"])
         self.assertIn("por 24 horas", dados["reserva"]["politica_cancelamento_texto"])
+
+
+class GaleriaTest(unittest.TestCase):
+    def test_valida_tour_sem_rotulo_com_marcador_e_rolagem_completa(self):
+        dimensoes = {"dialogo_encontrado": True, "marcador_galeria": "photo-viewer-section",
+                     "max_scroll": 900, "scroll_final": 900, "telas_capturadas": 2}
+        captura = {"galeria": {"galeria_aberta": True, "dimensoes_documento": dimensoes}}
+        with tempfile.TemporaryDirectory() as pasta:
+            imagem = Path(pasta) / "galeria_completa.png"
+            imagem.touch()
+            html = Path(pasta) / "galeria.html"
+            html.write_text('<div role="dialog" aria-label="" aria-modal="true"><div data-testid="photo-viewer-section"></div></div>', encoding="utf-8")
+            self.assertTrue(galeria_completa(captura, imagem, html))
+            dimensoes["scroll_final"] = 250
+            self.assertFalse(galeria_completa(captura, imagem, html))
+            dimensoes["scroll_final"] = 900
+            html.write_text('<div role="dialog" aria-label="Compartilhar"></div>', encoding="utf-8")
+            self.assertFalse(galeria_completa(captura, imagem, html))
 
 
 if __name__ == "__main__":

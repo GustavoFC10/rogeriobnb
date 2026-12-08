@@ -3,9 +3,16 @@
   "framework": "vite",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
+  "functions": {
+    "api/viagem-privada.js": { "includeFiles": "viagens/privadas/*/{viagem.json,site/**}" }
+  },
   "rewrites": [
     { "source": "/dados", "destination": "/index.html" },
     { "source": "/imoveis", "destination": "/index.html" },
-    { "source": "/imoveis/:id", "destination": "/index.html" }
+    { "source": "/imoveis/:id", "destination": "/index.html" },
+    { "source": "/viagens/:tripId", "destination": "/index.html" },
+    { "source": "/viagens/:tripId/dados", "destination": "/index.html" },
+    { "source": "/viagens/:tripId/imoveis", "destination": "/index.html" },
+    { "source": "/viagens/:tripId/imoveis/:id", "destination": "/index.html" }
   ]
 }
