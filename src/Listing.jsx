@@ -35,8 +35,10 @@ function BookingSummary({ listing, summary }) {
     <div className="booking-facts">{metrics.filter(({ value }) => value != null).map(({ icon: Icon, value }) => <span key={value}><Icon size={17} aria-hidden="true" /> {value}</span>)}</div>
     {listing.airbnbRating != null && <div className="booking-rating"><Star size={17} aria-hidden="true" /> <strong>{number(listing.airbnbRating)}</strong><span>no Airbnb{listing.reviewCount != null ? ` · ${listing.reviewCount} ${listing.reviewCount === 1 ? 'avaliação' : 'avaliações'}` : ''}</span></div>}
     {summary && <p className="booking-summary">{summary}</p>}
-    <a className="button button-primary" href={airbnbLink(listing.id, metadata)} target="_blank" rel="noreferrer">Abrir no Airbnb <ExternalLink size={16} aria-hidden="true" /></a>
-    <p className="booking-note">Confira preço e disponibilidade atuais no anúncio.</p>
+    <div className="booking-actions">
+      <a className="button button-primary" href={airbnbLink(listing.id, metadata)} target="_blank" rel="noreferrer">Abrir no Airbnb <ExternalLink size={16} aria-hidden="true" /></a>
+      <p className="booking-note">Confira preço e disponibilidade atuais no anúncio.</p>
+    </div>
   </aside>;
 }
 
@@ -90,7 +92,7 @@ function CriterionDetails({ review, scores }) {
         <ChevronDown size={15} aria-hidden="true" />
       </button>;
     })}</div>
-    <div className="criterion-body" id="criterion-reasons" hidden={!criterion}>
+    <div className={`criterion-body tier-${scoreTier(entry?.nota ?? scores?.[selected])}`} id="criterion-reasons" hidden={!criterion}>
       {criterion && <>
         <h3>{criterion.label}</h3>
         <small>{[hasClassification && `Peso ${weights[selected] ?? criterion.weight}%`, entry?.confianca && `Confiança ${confidence[entry.confianca] ?? entry.confianca}`, entry?.provisorio && 'Nota provisória'].filter(Boolean).join(' · ')}</small>
@@ -125,13 +127,13 @@ function ListingDetail({ listing, from }) {
   const visual = review?.analise_visual;
   const location = [listing.city, listing.type].filter(Boolean).join(' · ');
   return <>
-    <Link className="text-link back-link" to={from ?? trip.path('/imoveis')} state={from ? { returnToListing: listing.id } : undefined}><ArrowLeft size={17} aria-hidden="true" /> Voltar aos imóveis</Link>
-    <PageTitle title={listing.title} description={location ? <span className="detail-location"><MapPin size={18} aria-hidden="true" />{location}</span> : undefined} />
+    <div className="listing-heading">
+      <Link className="text-link back-link" to={from ?? trip.path('/imoveis')} state={from ? { returnToListing: listing.id } : undefined}><ArrowLeft size={17} aria-hidden="true" /> Voltar aos imóveis</Link>
+      <PageTitle title={listing.title} description={location ? <span className="detail-location"><MapPin size={18} aria-hidden="true" />{location}</span> : undefined} />
+    </div>
     <div className="detail-grid">
-      <div className="detail-main">
-        <ListingPhoto listing={listing} />
-        {listing.evaluation && <CriterionDetails review={review} scores={listing.evaluation.scores} />}
-      </div>
+      <ListingPhoto listing={listing} />
+      {listing.evaluation && <CriterionDetails review={review} scores={listing.evaluation.scores} />}
       <BookingSummary listing={listing} summary={opinion?.resumo ?? listing.evaluation?.summary} />
     </div>
     {listing.specialCases?.length > 0 && <section className="surface detail-panel page-section special-case-panel">
