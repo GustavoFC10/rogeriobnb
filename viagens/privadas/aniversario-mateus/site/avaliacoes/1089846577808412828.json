@@ -5,12 +5,14 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Cabeçalho do texto complementar anuncia 8 hóspedes, comportando os cinco solicitados.",
-      "Total capturado de R$ 850.00 para 08–10/01/2027 e cinco hóspedes, dentro do teto.",
-      "Oferta exibida com botão Reservar habilitado; nenhuma restrição incompatível comprovada."
+      "Anúncio integral informa 8 hóspedes, comportando os cinco.",
+      "Total de R$ 850 para cinco hóspedes de 08/01 a 10/01/2027, dentro do teto.",
+      "Oferta e botão Reservar exibidos para os parâmetros confirmados; nenhuma restrição incompatível comprovada."
     ],
     "pendencias": [
-      "Revalidar disponibilidade, total final com taxas e regras integrais de ruído e ocupação antes de reservar."
+      "Reconfirmar disponibilidade e valor final, incluindo eventuais taxas.",
+      "Consultar regras integrais de ruído, horários e visitantes.",
+      "Check-in de 12h a 18h; confirmar se a chegada do grupo cabe nessa janela."
     ]
   },
   "preco_considerado": {
@@ -21,189 +23,197 @@
   },
   "criterios": {
     "estrutura_conforto": {
-      "nota": 6,
+      "nota": 5.5,
       "confianca": "alto",
       "provisorio": false,
-      "justificativa": "A casa dispõe de cozinha e sala adequadas a refeições básicas, mas relato específico de calor intenso no Carnaval e poucas louças em estado satisfatório reduz a confiança no conforto de verão e no preparo diário de almoço.",
+      "justificativa": "A sala com sofás e mesa grande ajuda no uso coletivo, e a cozinha possui equipamentos básicos. Entretanto, relato de verão aponta calor difícil de aliviar e louças insuficientes ou desgastadas, afetando diretamente o almoço dos cinco. O enxoval deve ser levado.",
       "pontos_positivos": [
-        "Cozinha com bancada e fogão a gás declarado",
-        "Sala e mesa de refeições",
-        "Estacionamento, Wi-Fi e área coberta"
+        "Sala com mesa e sofás",
+        "Cozinha com geladeira, fogão e utensílios declarados",
+        "Ventiladores portáteis"
       ],
       "pontos_negativos": [
-        "Calor relatado em período de verão",
-        "Louças limitadas segundo hóspede",
-        "Sem enxoval e toalhas"
+        "Calor relatado no carnaval",
+        "Louças insuficientes ou desgastadas em relato",
+        "Enxoval e toalhas não fornecidos"
       ],
       "evidencias": [
-        "Galeria: cozinha e sala com mesa, churrasqueira coberta",
-        "Avaliação de fevereiro/2026: dificuldade de refrescar e louças insuficientes ou desgastadas",
-        "Descrição: levar enxoval e toalhas"
+        "Avaliação de fevereiro de 2026: dificuldade de refrescar a casa e poucas louças",
+        "Descrição integral: levar roupa de cama, toalhas e acessórios de praia",
+        "Galeria: mesa grande e cozinha"
       ]
     },
     "localizacao": {
-      "nota": 7.5,
+      "nota": 7,
       "confianca": "alto",
       "provisorio": false,
-      "justificativa": "Os 900 m declarados até a praia permitem deslocamento a pé com alguma caminhada; comércio no percurso e condomínio tranquilo favorecem o almoço e a rotina sem depender constantemente do carro.",
+      "justificativa": "A praia a 900 m exige caminhada para cada retorno, mas hóspedes confirmam acesso tranquilo a pé ao calçadão e comércio no caminho. O condomínio tranquilo favorece descanso, embora não comprove liberdade de ruído.",
       "pontos_positivos": [
-        "Caminhada viável até a praia",
-        "Comércio e restaurantes no caminho",
-        "Condomínio tranquilo corroborado"
+        "Acesso a pé corroborado por hóspedes",
+        "Comércio, restaurantes e lanchonetes no caminho",
+        "Condomínio tranquilo segundo comentários"
       ],
       "pontos_negativos": [
-        "Idas e voltas exigem caminhada de cerca de 900 m por trecho declarado"
+        "900 m para idas e voltas frequentes"
       ],
       "evidencias": [
-        "Descrição: 900 m da praia; destaque: cerca de dez minutos a pé",
-        "Avaliações de janeiro/2025 e fevereiro/2026: acesso a pé, comércio e tranquilidade"
+        "Descrição: 900m da praia",
+        "Comentários de fevereiro de 2026 e janeiro de 2025: calçadão acessível a pé e comércio no trajeto",
+        "Destaque: cerca de 10 minutos a pé até Praia de Ipanema"
       ]
     },
     "lazer_convivencia": {
       "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Sala com sofás, mesa e churrasqueira de alvenaria em área coberta permitem reunir cinco e manter a convivência em dias de chuva. Quadra e parquinho do condomínio acrescentam opções, embora não sejam lazer privativo da casa.",
+      "justificativa": "A varanda coberta com churrasqueira, mesa de jantar e sala com vários sofás permitem refeições e conversa mesmo com chuva. A quadra de areia e áreas comuns do condomínio ampliam o lazer, mas não equivalem a área privada da casa e exigem respeito às regras locais.",
       "pontos_positivos": [
-        "Churrasqueira coberta com bancada",
-        "Sala e espaço de refeições",
-        "Pátio e equipamentos de lazer do condomínio"
+        "Churrasqueira e varanda coberta",
+        "Mesa de jantar grande e sofás",
+        "Quadra de areia e lazer do condomínio declarados"
       ],
       "pontos_negativos": [
-        "Áreas comuns sujeitas a regras do condomínio",
-        "Espaço externo privativo relativamente simples"
+        "Áreas comuns sujeitas às regras do condomínio",
+        "Quintal privativo aparentemente pequeno"
       ],
       "evidencias": [
-        "Galeria: churrasqueira de alvenaria, mesa, sala com sofás, quadra/parquinho e área comum",
-        "Descrição: condomínio fechado, quadra de areia e parquinho"
+        "Descrição: churrasqueira, parquinho e quadra de areia em condomínio",
+        "Galeria: sala com vários sofás, mesa coletiva, churrasqueira de tijolos e áreas comuns"
       ]
     },
     "capacidade_distribuicao": {
-      "nota": 7,
+      "nota": 7.5,
       "confianca": "alto",
       "provisorio": false,
-      "justificativa": "Dois quartos e três beliches além da cama de casal oferecem leitos suficientes sem improvisação, com colchões novos corroborados. Um banheiro e a concentração de beliches limitam a privacidade e o banho após a praia.",
+      "justificativa": "Dois quartos com uma cama de casal e três beliches permitem distribuir cinco pessoas sem recorrer à sala, inclusive usando camas separadas se desejado. Colchões novos foram relatados, mas o banheiro único é um gargalo e os beliches limitam privacidade.",
       "pontos_positivos": [
-        "Camas convencionais suficientes",
-        "Dois dormitórios",
-        "Colchões novos segundo descrição e hóspede"
+        "Oito lugares declarados no arranjo de camas",
+        "Colchões novos relatados",
+        "Não exige improvisação para cinco"
       ],
       "pontos_negativos": [
         "Um banheiro",
-        "Beliches e compartilhamento de quartos"
+        "Predominância de beliches",
+        "Enxoval por conta dos hóspedes"
       ],
       "evidencias": [
-        "Texto complementar: casal e beliche no quarto 1; dois beliches no quarto 2",
-        "Galeria: camas e beliches em dois quartos",
-        "Comentário de fevereiro/2026 confirma colchões novos"
+        "Distribuição: quarto 1 casal e beliche; quarto 2 dois beliches",
+        "Avaliação fevereiro de 2026: colchões novos",
+        "Descrição: máximo 8 hóspedes; levar enxoval"
       ]
     },
     "conservacao_estetica": {
-      "nota": 6.5,
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A casa tem mobiliário simples e aparência organizada, com churrasqueira bem integrada à área externa. A limpeza é elogiada por hóspede, mas o acabamento é básico e houve ressalva sobre louças.",
+      "justificativa": "A casa tem aparência organizada e mobiliário funcional, com churrasqueira em alvenaria e colchões aparentemente cuidados. Há relato de limpeza e organização, mas a nota de limpeza é 4,3/5 e louças desgastadas foram mencionadas. A baixa resolução limita a inspeção fina.",
       "pontos_positivos": [
-        "Ambientes organizados e colchões renovados",
-        "Churrasqueira integrada ao pátio"
+        "Organização e limpeza elogiadas",
+        "Colchões novos relatados"
       ],
       "pontos_negativos": [
-        "Acabamentos simples",
-        "Desgaste de parte da louça relatado"
+        "Louças com desgaste relatado",
+        "Acabamento simples"
       ],
       "evidencias": [
-        "Galeria: sala, dormitórios, banheiro e pátio",
-        "Texto complementar: limpeza 4,3; comentário de janeiro/2025 elogia limpeza; fevereiro/2026 relata louças"
+        "Texto complementar: limpeza 4,3/5; comentário janeiro de 2025 elogia limpeza",
+        "Avaliação fevereiro de 2026 menciona louças em estado não muito bom",
+        "Galeria de baixa resolução"
       ]
     },
     "confiabilidade_anuncio": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Três avaliações detalhadas são coerentes com a descrição e trazem ressalvas úteis sobre o verão. A resposta de 100% e a clareza sobre enxoval ajudam; o histórico ainda é curto para garantir consistência.",
+      "justificativa": "Os três comentários disponíveis entre campos estruturados e texto complementar corroboram espaço, acesso e tranquilidade; há ressalvas específicas de calor e louças. A comunicação é bem avaliada e o anfitrião informa resposta de 100%, mas a amostra ainda é pequena.",
       "pontos_positivos": [
-        "Avaliações com detalhes práticos",
-        "Taxa de resposta 100%",
-        "Descrição transparente sobre enxoval e capacidade"
+        "4,67/5 em três avaliações",
+        "Comentários detalhados e coerentes com a descrição",
+        "100% de resposta e comunicação 5/5"
       ],
       "pontos_negativos": [
-        "Somente três avaliações"
+        "Histórico pequeno",
+        "Regras integrais do condomínio não capturadas"
       ],
       "evidencias": [
-        "Texto complementar: 4,67 de 3 avaliações, comunicação 5,0",
-        "Avaliações de 2025 e 2026 confirmam localização, colchões e ambiente",
-        "Galeria corrobora churrasqueira e condomínio"
+        "Texto complementar: 3 avaliações, exatidão 4,7/5, comunicação 5/5",
+        "Comentários janeiro e março de 2025 e fevereiro de 2026",
+        "Anfitrião: 100%, poucas horas"
       ]
     },
     "custo_beneficio": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 850 (R$ 170 por pessoa) oferece churrasqueira, leitos suficientes e acesso caminhável à praia, combinação boa para a resenha. Os R$ 150 de margem e as concessões de calor e louças impedem uma avaliação mais alta.",
+      "justificativa": "R$ 170 por pessoa deixa R$ 150 de margem e oferece camas suficientes, áreas coletivas e localização corroborada. É uma boa relação para o roteiro, mas a necessidade de levar enxoval e as ressalvas de calor e utensílios reduzem o valor percebido.",
       "pontos_positivos": [
-        "Estrutura coletiva útil",
-        "Praia e comércio acessíveis a pé"
+        "Espaços coletivos e camas suficientes",
+        "Acesso à praia e comércio corroborados"
       ],
       "pontos_negativos": [
         "Margem de R$ 150",
-        "Necessidade de levar enxoval e possíveis utensílios"
+        "Enxoval e acessórios de praia por conta do grupo",
+        "Calor e utensílios relatados"
       ],
       "evidencias": [
-        "Reserva: R$ 850 para cinco e duas noites",
-        "Descrição, galeria e avaliações: churrasqueira, 900 m, calor e louças"
+        "Reserva: total R$ 850 para cinco, duas noites",
+        "Descrição e avaliações: levar enxoval, calor e poucas louças"
       ]
     }
   },
   "analise_visual": {
     "galeria_analisada": true,
     "ambientes_identificados": [
-      "Sala",
+      "Sala de estar e jantar",
       "Cozinha",
       "Dois quartos",
       "Banheiro",
-      "Área de churrasqueira",
-      "Pátio",
-      "Áreas comuns do condomínio"
+      "Varanda/churrasqueira",
+      "Fachada e pátio",
+      "Áreas comuns do condomínio",
+      "Praia e arredores fotografados"
     ],
     "observacoes": [
-      "Sala com assentos e mesa para convivência.",
-      "Churrasqueira de alvenaria coberta com apoio para refeições.",
-      "Beliches concentram a acomodação; fotos da área comum mostram parquinho e espaços externos."
+      "Sofás e mesa coletiva parecem permitir reunir o grupo.",
+      "Beliches ocupam parte dos dormitórios; há lugares de dormir suficientes segundo o anúncio.",
+      "Churrasqueira de alvenaria coberta e áreas comuns de recreação visíveis.",
+      "Imagens da praia e da praça não foram tratadas como espaços privados da casa."
     ],
     "limitacoes": [
-      "Mosaico longo com resolução reduzida: não permite aferir ventilação, estado detalhado dos utensílios ou dimensões.",
-      "Fotos da região não comprovam distância por si mesmas."
+      "Mosaico muito estreito e reduzido, dificultando inspeção de acabamentos, equipamentos e dimensão do quintal.",
+      "Metadados de galeria registram quatro fotos, mas o mosaico visual contém numerosas imagens; cobertura não mensurável com segurança."
     ]
   },
   "parecer": {
-    "resumo": "Casa funcional para praia e resenha, com churrasqueira e boa caminhada até o comércio, mas com ressalvas concretas de calor.",
-    "experiencia_esperada": "Permite almoço em casa, tardes na churrasqueira e idas a pé à praia; o grupo deve se preparar para calor e revezamento do banheiro.",
+    "resumo": "Casa em condomínio com boa convivência e capacidade confortável para cinco, com ressalvas concretas de calor e cozinha.",
+    "experiencia_esperada": "Viabiliza almoço, churrasqueira e resenha tranquila, além de caminhada até praia e comércio; exige levar enxoval e preparar-se para o calor.",
     "principais_pontos_positivos": [
-      "Churrasqueira coberta",
+      "Espaços coletivos e churrasqueira",
       "Camas suficientes",
-      "Comércio acessível a pé"
+      "Acesso a pé e comércio corroborados",
+      "Checkout até 14h"
     ],
     "principais_pontos_negativos": [
-      "Calor relatado",
-      "Um banheiro",
-      "Sem enxoval e louças limitadas"
+      "Calor e louças insuficientes relatados",
+      "Banheiro único",
+      "Enxoval não fornecido"
     ],
     "diferenciais": [
-      "Condomínio com quadra e lazer compartilhado"
+      "Condomínio com quadra de areia e áreas de lazer; checkout tardio em relação à manhã"
     ],
     "riscos": [
-      "Regras de silêncio e de uso das áreas comuns a confirmar",
-      "Possível desconforto térmico em janeiro"
+      "Conforto térmico no verão e utensílios insuficientes podem prejudicar almoço.",
+      "Verificar regras de silêncio e uso de áreas comuns; alarmes de fumaça e CO ausentes.",
+      "Cancelamento gratuito com prazo curto na captura."
     ],
     "divergencias": [
-      "Capacidade normalizada 5 versus limite declarado de 8; cinco estão contemplados.",
-      "Quantidade agregada de camas não é tão informativa quanto a distribuição em casal e três beliches."
+      "Capacidade normalizada de 5 é da consulta; descrição permite 8.",
+      "Comentários estruturados contêm 2 registros, mas o texto complementar inclui o terceiro.",
+      "Metadados de galeria não correspondem à quantidade de imagens exibidas."
     ],
     "pendencias": [
-      "Confirmar ventilação/ar-condicionado e quantidade/estado da louça",
-      "Levar enxoval e acessórios de praia",
-      "Confirmar regras do condomínio; checkout até 14h e check-in entre 12h e 18h.",
-      "Confirmar proteção contra fumaça e monóxido de carbono; detectores não oferecidos ou não informados na captura."
+      "Confirmar disponibilidade de ventiladores, quantidade de louças, regras do condomínio e necessidade de levar enxoval.",
+      "Check-in entre 12h e 18h; checkout antes das 14h. Confirmar possibilidade de chegada fora da janela se necessária."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

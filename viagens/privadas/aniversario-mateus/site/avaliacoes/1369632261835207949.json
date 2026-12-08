@@ -5,12 +5,12 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Oferta de R$ 614.00 para cinco hóspedes e duas noites, de 08 a 10/01/2027, com botão Reservar na captura.",
-      "Capacidade anunciada compatível com cinco pessoas; nenhuma restrição capturada inviabiliza a convivência casual."
+      "Oferta de reserva para cinco pessoas e datas solicitadas.",
+      "Total de R$ 614 confirmado na página.",
+      "Cabeçalho anuncia seis hóspedes, suficiente para cinco."
     ],
     "pendencias": [
-      "Confirmar cinco lugares adequados para dormir, acesso e horários do lazer, regras do condomínio e janela de entrada.",
-      "Reconfirmar disponibilidade, total e regras completas antes de reservar."
+      "Confirmar arranjo de sono para cinco, regras do condomínio e disponibilidade atual."
     ]
   },
   "preco_considerado": {
@@ -24,128 +24,126 @@
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A cozinha compacta dispõe de equipamentos para refeições, mas o apartamento tem poucos espaços de apoio e mobiliário escasso para cinco. O banheiro é funcional em aparência, porém o uso simultâneo tende a ser limitado.",
+      "justificativa": "Apartamento compacto, com cozinha pequena e mobiliário básico; cinco pessoas terão pouco espaço para preparar almoço e circular simultaneamente. Água quente ajuda, mas o conforto térmico não está demonstrado.",
       "pontos_positivos": [
-        "Fogão a gás e refrigeração",
-        "Wi-Fi e TV anunciados"
+        "Cozinha com fogão e freezer",
+        "Água quente e chuveiro externo"
       ],
       "pontos_negativos": [
-        "Cozinha compacta",
-        "Sala com poucos assentos e banheiro único"
+        "Cozinha e sala pequenas",
+        "Ar-condicionado e itens básicos não oferecidos"
       ],
       "evidencias": [
-        "Galeria: cozinha com bancada pequena, geladeira e fogão; sofá e bancos; banheiro com box",
-        "Descrição: freezer e torradeira"
+        "Galeria: bancada curta, fogão e geladeira, sala com sofá",
+        "Descrição: um quarto, sala, cozinha e banheiro"
       ]
     },
     "localizacao": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A caminhada declarada de 15 minutos até a Praia do Leste permite ir e voltar sem carro, embora o tempo acumulado seja relevante. Comércio e percurso exato não foram demonstrados.",
+      "justificativa": "Os quinze minutos a pé anunciados até a Praia do Leste permitem dispensar carro em parte dos passeios, mas tornam as idas e voltas menos imediatas. Serviços próximos não estão detalhados.",
       "pontos_positivos": [
         "Praia acessível a pé",
         "Estacionamento gratuito"
       ],
       "pontos_negativos": [
-        "15 minutos por trecho",
-        "Serviços próximos não confirmados"
+        "Caminhada de cerca de quinze minutos em cada sentido"
       ],
       "evidencias": [
-        "Destaques: 15 minutos a pé da Praia do Leste",
-        "Texto complementar: Matinhos, acesso à praia"
+        "Texto complementar e localização: 15 minutos a pé da Praia do Leste",
+        "Comodidades: estacionamento no local e na rua"
       ]
     },
     "lazer_convivencia": {
       "nota": 7.5,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Piscina, quadras e jogos oferecem opções concretas para ocupar as tardes; a sala privativa é pequena e o uso das instalações coletivas depende das regras do condomínio.",
+      "provisorio": false,
+      "justificativa": "Piscina, quadra de areia e salão de jogos ampliam significativamente as opções de tarde. São espaços aparentemente coletivos do condomínio, não lazer exclusivo, e a sala privativa é limitada.",
       "pontos_positivos": [
-        "Piscina e quadra de areia visíveis",
-        "Churrasqueira, bilhar, futebol e salão de jogos declarados"
+        "Piscina",
+        "Quadra e campo anunciados",
+        "Bilhar e churrasqueira anunciados"
       ],
       "pontos_negativos": [
-        "Convivência interna limitada",
-        "Horários e acesso às áreas comuns não esclarecidos"
+        "Pouco espaço privativo para reunir cinco",
+        "Lazer aparentemente compartilhado"
       ],
       "evidencias": [
-        "Galeria: piscina cercada, quadra de areia, playground",
-        "Descrição: salão de jogos, campo e quadra de vôlei",
-        "Destaques: churrasqueira e bilhar"
+        "Galeria: piscina entre edifícios, quadra de areia e playground",
+        "Descrição e comodidades: salão de jogos, bilhar, churrasqueira, futebol e vôlei"
       ]
     },
     "capacidade_distribuicao": {
-      "nota": 3.5,
+      "nota": 3,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Um quarto e apenas uma cama anunciada não demonstram como cinco dormirão com conforto. As fotos mostram armário e área livre, sem confirmar colchões suficientes; a privacidade tende a ser reduzida.",
+      "provisorio": false,
+      "justificativa": "Apenas um quarto e uma cama declarada, sem distribuição complementar demonstrada, representam um gargalo sério para cinco. As fotos do quarto não mostram camas montadas e a sala tem espaço reduzido.",
       "pontos_positivos": [
-        "Imóvel inteiro",
-        "Capacidade anunciada suficiente"
+        "Capacidade nominal suficiente"
       ],
       "pontos_negativos": [
-        "Apenas uma cama declarada",
-        "Arranjos de quatro lugares adicionais ou compartilhamento não esclarecidos",
-        "Um banheiro"
+        "Uma cama declarada para cinco",
+        "Um banheiro e um quarto",
+        "Arranjo adicional de sono não demonstrado"
       ],
       "evidencias": [
-        "Texto complementar: 6 hóspedes, 1 quarto, 1 cama, 1 banheiro",
-        "Galeria: quarto sem cama claramente identificável e sofá na sala"
+        "Cabeçalho: seis hóspedes, um quarto, uma cama, um banheiro",
+        "Galeria: quarto com armário e sem cama visível; sofá na sala"
       ]
     },
     "conservacao_estetica": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Os ambientes são simples e aparentam mobiliário antigo, paredes com decoração esparsa e acabamento básico. Não há prova de problema estrutural, mas o interior apresenta poucas qualidades visuais.",
+      "justificativa": "Os ambientes internos são simples e apresentam acabamentos antigos, especialmente armários, cozinha e banheiro. As áreas comuns parecem utilizáveis, mas o interior tem limitações visuais perceptíveis.",
       "pontos_positivos": [
-        "Pisos revestidos",
-        "Cozinha e banheiro identificáveis"
+        "Piscina e áreas externas aparentemente utilizáveis"
       ],
       "pontos_negativos": [
-        "Mobiliário e acabamentos modestos"
+        "Acabamentos e móveis antigos",
+        "Organização interna pouco demonstrada"
       ],
       "evidencias": [
-        "Galeria: armário de madeira, cozinha com armários azuis, sala pouco mobiliada e box antigo"
+        "Galeria: armário de madeira, cozinha azul antiga e box de banheiro datado"
       ]
     },
     "confiabilidade_anuncio": {
-      "nota": 3.5,
-      "confianca": "alto",
+      "nota": 4.5,
+      "confianca": "medio",
       "provisorio": false,
-      "justificativa": "O anúncio não possui avaliações e a taxa de resposta de 14%, com demora de dias ou mais, é uma dificuldade concreta para confirmar camas e regras de lazer. As fotos corroboram parte das áreas comuns.",
+      "justificativa": "O anúncio é claro quanto à dimensão pequena e oferece fotos do lazer, mas não explica como cinco dormem e não tem avaliações. A baixa resposta dificulta resolver essa dúvida.",
       "pontos_positivos": [
-        "Galeria confirma piscina e quadra",
-        "Horários de entrada e saída informados"
+        "Fotos de áreas comuns",
+        "Descrição reconhece apenas um quarto"
       ],
       "pontos_negativos": [
-        "Resposta excepcionalmente baixa",
-        "Sem avaliações",
-        "Arranjos de camas pouco transparentes"
+        "Ausência de avaliações",
+        "Taxa de resposta de 14%",
+        "Distribuição de camas não esclarecida"
       ],
       "evidencias": [
-        "Texto complementar: 14% de resposta; responde em alguns dias ou mais; sem avaliações",
-        "Check-in 12h–18h, checkout antes de 18h"
+        "Texto complementar: sem avaliações, resposta em alguns dias ou mais",
+        "Cabeçalho: uma cama para seis hóspedes"
       ]
     },
     "custo_beneficio": {
-      "nota": 6.5,
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 614 (R$ 122,80 por pessoa) deixam R$ 386 de margem e dão acesso anunciado a praia a pé e lazer condominial variado. O valor é atrativo, mas a incerteza sobre dormir cinco e a baixa responsividade reduzem a vantagem.",
+      "justificativa": "R$ 614 oferecem boa folga e acesso a lazer variado, mas a provável necessidade de improvisar o sono de cinco limita a vantagem para duas noites.",
       "pontos_positivos": [
-        "Preço folgado dentro do teto",
-        "Lazer e praia sem depender necessariamente de carro"
+        "R$ 122,80 por pessoa",
+        "Folga de R$ 386",
+        "Piscina e atividades esportivas"
       ],
       "pontos_negativos": [
-        "Concessões de dormitório",
-        "Risco de não esclarecer uso das áreas comuns"
+        "Acomodação de dormir pouco esclarecida",
+        "Espaço interno reduzido"
       ],
       "evidencias": [
-        "Reserva: total R$ 614 para cinco pessoas",
-        "Descrição e galeria de lazer",
-        "Anfitriã: 14% de resposta"
+        "Reserva: total de R$ 614 para cinco e duas noites",
+        "Galeria e cabeçalho: apartamento de um quarto e uma cama"
       ]
     }
   },
@@ -156,49 +154,48 @@
       "Cozinha",
       "Quarto",
       "Banheiro",
-      "Piscina coletiva",
+      "Piscina coletiva aparente",
       "Quadra de areia",
       "Playground",
       "Portaria",
-      "Praia em fotos adicionais"
+      "Praia fotografada"
     ],
     "observacoes": [
-      "Apartamento com poucos móveis e espaço coletivo interno reduzido.",
-      "Cozinha compacta equipada com fogão e refrigerador.",
-      "Piscina cercada e áreas esportivas parecem aproveitáveis para tardes de lazer.",
-      "Fotos de praia não comprovam o percurso até ela."
+      "Quarto aparece sem cama montada, com armário ocupando parte da área.",
+      "Cozinha pequena tem pouca bancada.",
+      "Piscina e quadra parecem integrar condomínio, e não a unidade."
     ],
     "limitacoes": [
-      "Camas e colchões não demonstrados de forma suficiente.",
-      "Bilhar, churrasqueira e regras de acesso não verificáveis visualmente."
+      "Fotos repetidas do quarto e banheiro.",
+      "Não é possível confirmar arranjo de sono, condições de uso da piscina e churrasqueira ou regras das áreas comuns."
     ]
   },
   "parecer": {
-    "resumo": "Apartamento econômico com lazer condominial relevante, mas acomodação interna incerta.",
-    "experiencia_esperada": "Pode favorecer alternância entre praia, almoço e piscina, com convivência principalmente nas áreas comuns; o descanso de cinco pessoas depende de esclarecimento prioritário.",
+    "resumo": "Apartamento econômico com lazer coletivo interessante, mas acomodação interna potencialmente insuficiente para cinco.",
+    "experiencia_esperada": "As tardes podem ser passadas na piscina ou quadra e a praia é alcançável a pé; refeições e sono exigem planejamento pela área interna reduzida.",
     "principais_pontos_positivos": [
-      "Preço acessível",
-      "Praia a pé",
-      "Piscina e esportes",
+      "Preço confirmado com ampla folga",
+      "Lazer diversificado",
       "Checkout até 18h"
     ],
     "principais_pontos_negativos": [
       "Um quarto e uma cama declarada",
-      "Resposta de 14%",
-      "Sala pequena"
+      "Comunicação lenta e sem avaliações"
     ],
     "diferenciais": [
-      "Conjunto de lazer condominial e saída tardia"
+      "Checkout tardio favorece praia e banho no domingo",
+      "Piscina e quadras"
     ],
     "riscos": [
-      "Dificuldade de comunicação e de confirmar camas e acesso à piscina.",
-      "Detectores não informados."
+      "Improvisação de camas",
+      "Restrições de condomínio e horários não capturados",
+      "Detectores não informados/oferecidos"
     ],
     "divergencias": [
-      "Texto complementar anuncia seis hóspedes, enquanto capacidade normalizada registra cinco; ambos permitem o grupo."
+      "Campo estruturado indica cinco hóspedes, cabeçalho indica seis; ambos permitem o grupo."
     ],
     "pendencias": [
-      "Confirmar arranjos de sono, enxoval, regras do condomínio, acesso às áreas comuns, horário e trajeto à praia."
+      "Confirmar camas e colchões, regras de piscina/churrasqueira, ruído, roupa de cama e disponibilidade."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

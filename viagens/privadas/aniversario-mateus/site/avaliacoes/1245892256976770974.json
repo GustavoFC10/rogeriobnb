@@ -5,14 +5,12 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "5 hóspedes no cabeçalho do anúncio",
-      "Oferta de reserva para 08–10/01/2027, cinco pessoas, total R$ 900.",
-      "Nenhuma restrição capturada impede a convivência casual dos cinco."
+      "Oferta de reserva para cinco pessoas de 08 a 10/01/2027, total de R$ 900.",
+      "Capacidade anunciada suficiente e nenhuma restrição comprovadamente incompatível com convivência casual dos cinco."
     ],
     "pendencias": [
-      "Reconfirmar disponibilidade e total final, inclusive taxas obrigatórias.",
-      "Consultar regras integrais, horários de silêncio e condições de uso dos espaços.",
-      "Horários de check-in e checkout não capturados; confirmar antes de reservar."
+      "Reconfirmar disponibilidade, total final e regras completas de ruído e utilização.",
+      "Confirmar preparo dos lugares de dormir para cinco."
     ]
   },
   "preco_considerado": {
@@ -23,134 +21,129 @@
   },
   "criterios": {
     "estrutura_conforto": {
-      "nota": 5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Casa com cozinha equipada visualmente, sofá, ventiladores declarados e dois banheiros. A cozinha parece carregada de objetos e a área útil de preparo e refeições é pouco clara, limitando o uso por cinco ao mesmo tempo.",
-      "pontos_positivos": [
-        "Cozinha com fogão e utensílios visíveis",
-        "Ventiladores declarados",
-        "Dois banheiros"
-      ],
-      "pontos_negativos": [
-        "Bancadas e circulação pouco claras",
-        "Conforto térmico não comprovado"
-      ],
-      "evidencias": [
-        "Galeria: cozinha com utensílios, eletrodomésticos e cadeiras sobre bancada; sala com sofá",
-        "Descrição: ventiladores, internet e dois banheiros"
-      ]
-    },
-    "localizacao": {
-      "nota": 7.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A distância declarada de 500 m da praia favorece os retornos para almoçar e tomar banho. Garagem e ducha externa são úteis na rotina, mas praia específica e comércio próximo não foram identificados.",
-      "pontos_positivos": [
-        "500 m declarados até a praia",
-        "Estacionamento",
-        "Região descrita como tranquila"
-      ],
-      "pontos_negativos": [
-        "Serviços e trajeto exato não confirmados"
-      ],
-      "evidencias": [
-        "Descrição integral: 500 metros da praia; garagem",
-        "Destaques: ducha externa; Matinhos"
-      ]
-    },
-    "lazer_convivencia": {
-      "nota": 5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Sala, varanda de quarto e pátio frontal dão opções de convivência simples. Não há evidência de área gourmet ou espaço coletivo amplo, e o pátio parece servir também à garagem.",
-      "pontos_positivos": [
-        "Casa inteira",
-        "Sala e varanda",
-        "Pátio frontal"
-      ],
-      "pontos_negativos": [
-        "Assentos e mesa coletiva pouco demonstrados",
-        "Varanda associada ao quarto"
-      ],
-      "evidencias": [
-        "Galeria: sofá, fachada com varanda e pátio pavimentado",
-        "Descrição: sala, varanda e garagem"
-      ]
-    },
-    "capacidade_distribuicao": {
-      "nota": 5.5,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "Dois quartos com camas de casal permitem separar parte do grupo e dois banheiros reduzem filas, mas o quinto precisa de colchão extra e a galeria mostra colchões empilhados sem arranjo montado.",
-      "pontos_positivos": [
-        "Dois quartos",
-        "Dois banheiros",
-        "Colchões extras declarados"
-      ],
-      "pontos_negativos": [
-        "Quinto hóspede depende de colchão adicional",
-        "Qualidade do colchão extra incerta"
-      ],
-      "evidencias": [
-        "Descrição de camas: duas de casal e colchões extras",
-        "Galeria: cama de casal e colchões empilhados"
-      ]
-    },
-    "conservacao_estetica": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A arquitetura de chalé tem personalidade, mas interior com muitos objetos, acabamentos heterogêneos e colchões aparentemente usados sugere conservação e organização medianas a inferiores. Não há relatos para corroborar limpeza.",
+      "justificativa": "Cozinha permite cozinhar, mas bancadas ocupadas, sala pequena e equipamentos modestos dificultam o uso por cinco. Dois banheiros ajudam após a praia; ventiladores são declarados, porém o conforto térmico não está demonstrado.",
       "pontos_positivos": [
-        "Fachada característica",
-        "Banheiros revestidos"
+        "Cozinha com fogão e utensílios visíveis",
+        "Dois banheiros e ducha externa",
+        "Ventiladores declarados"
       ],
       "pontos_negativos": [
-        "Colchões com aspecto usado",
-        "Cozinha visualmente congestionada"
+        "Pouca superfície livre e circulação na cozinha",
+        "Água quente e itens básicos marcados como não oferecidos",
+        "Internet contraditória"
       ],
       "evidencias": [
-        "Galeria: quartos, colchões, cozinha e dois banheiros",
-        "Anúncio sem avaliações"
+        "Galeria: cozinha com utensílios expostos e cadeiras junto à bancada; sala com sofá; dois banheiros",
+        "Descrição integral e lista de comodidades"
       ]
     },
-    "confiabilidade_anuncio": {
-      "nota": 5,
+    "localizacao": {
+      "nota": 7,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Descrição fornece camas, banheiros, distância e equipamentos e as imagens corroboram boa parte. A ausência de avaliações reduz a segurança sem provar má qualidade; comunicação lenta e horários não capturados são ressalvas.",
+      "provisorio": false,
+      "justificativa": "Os 500 m declarados tornam plausíveis idas e voltas a pé à praia. A conveniência comercial e o percurso real não estão demonstrados.",
       "pontos_positivos": [
-        "Fotos coerentes com dois quartos e banheiros",
-        "Descrição objetiva"
+        "Praia a 500 m declarados",
+        "Garagem",
+        "Local tranquilo segundo descrição"
       ],
-      "pontos_negativos": [
-        "Sem histórico de hóspedes",
-        "Resposta em alguns dias ou mais",
-        "Horários não informados"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Texto complementar: sem avaliações, anfitrião começou em 2026",
-        "Descrição integral e galeria"
+        "Descrição integral: 500 metros da praia",
+        "Localização: Matinhos; sem coordenadas ou comércio específico"
       ]
     },
-    "custo_beneficio": {
+    "lazer_convivencia": {
+      "nota": 4,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Sala pequena e varanda de quarto oferecem convivência limitada; o pátio frontal pavimentado parece prioritariamente de acesso e garagem, sem configuração demonstrada para cinco passarem tardes juntos.",
+      "pontos_positivos": [
+        "Sofá e TV",
+        "Varanda e pátio frontal"
+      ],
+      "pontos_negativos": [
+        "Poucos assentos coletivos demonstrados",
+        "Área externa sem espaço de refeições ou lazer claramente montado"
+      ],
+      "evidencias": [
+        "Galeria: sala, fachada com varanda e pátio",
+        "Descrição: quarto com varanda, televisão"
+      ]
+    },
+    "capacidade_distribuicao": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 900 (R$ 180 por pessoa) compram uma casa inteira próxima da praia com dois banheiros, mas a margem de R$ 100 é modesta diante do conforto simples e das incertezas de conservação e descanso.",
+      "justificativa": "Dois quartos e dois banheiros dão alguma separação, mas as duas camas de casal acomodam quatro; o quinto depende de colchão extra declarado, sem local de montagem confirmado.",
       "pontos_positivos": [
-        "Proximidade da praia",
+        "Dois quartos separados",
         "Dois banheiros"
       ],
       "pontos_negativos": [
-        "Margem pequena",
-        "Quinto lugar em colchão extra",
-        "Conservação incerta"
+        "Quinto hóspede depende de colchão extra",
+        "Qualidade e disposição do colchão não verificadas"
       ],
       "evidencias": [
-        "Reserva: R$ 900",
-        "Descrição e galeria: 500 m da praia, duas camas e colchões extras"
+        "Distribuição: uma cama de casal em cada quarto",
+        "Descrição menciona colchões extras",
+        "Galeria: colchões empilhados no quarto 2"
+      ]
+    },
+    "conservacao_estetica": {
+      "nota": 4,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O chalé tem arquitetura característica, mas interiores com muitos objetos, acabamentos simples e colchões com aspecto usado não transmitem cuidado visual consistente. Não é possível julgar higiene pelas fotos.",
+      "pontos_positivos": [
+        "Fachada de chalé com identidade visual"
+      ],
+      "pontos_negativos": [
+        "Colchões com aparência desgastada",
+        "Cozinha visualmente carregada"
+      ],
+      "evidencias": [
+        "Galeria: camas, cozinha, banheiros e fachada"
+      ]
+    },
+    "confiabilidade_anuncio": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "As fotos corroboram a configuração básica, mas não há avaliações, a resposta é lenta e existe divergência relevante sobre internet. A ausência de histórico não comprova problemas.",
+      "pontos_positivos": [
+        "Fotos dos principais ambientes",
+        "Descrição informa distância e camas"
+      ],
+      "pontos_negativos": [
+        "Sem avaliações",
+        "Resposta em alguns dias ou mais",
+        "Internet declarada mas Wi-Fi marcado indisponível"
+      ],
+      "evidencias": [
+        "Texto complementar: sem avaliações; anfitrião há 11 meses",
+        "Descrição integral e comodidades.indisponiveis"
+      ]
+    },
+    "custo_beneficio": {
+      "nota": 4,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 900 (R$ 180 por pessoa) deixa apenas R$ 100 de margem. A proximidade declarada da praia e os dois banheiros são úteis, mas não compensam plenamente as concessões de conforto, quinto leito e convivência.",
+      "pontos_positivos": [
+        "Acesso à praia declarado",
+        "Dois banheiros"
+      ],
+      "pontos_negativos": [
+        "Preço próximo do teto para estrutura modesta",
+        "Possível necessidade de levar itens básicos"
+      ],
+      "evidencias": [
+        "Reserva e texto complementar: Total R$ 900 para cinco e duas noites",
+        "Galeria e descrição"
       ]
     }
   },
@@ -159,49 +152,48 @@
     "ambientes_identificados": [
       "Sala",
       "Cozinha",
-      "Quarto 1",
-      "Quarto 2",
-      "Banheiro 1",
-      "Banheiro 2",
-      "Fachada e pátio"
+      "Dois quartos",
+      "Dois banheiros",
+      "Fachada, varanda e pátio"
     ],
     "observacoes": [
-      "Cozinha com muitos utensílios e cadeiras sobre superfície de apoio, dificultando avaliar circulação.",
-      "Colchões empilhados no segundo quarto; quinto leito não montado.",
-      "Fachada triangular com varanda e portão; pátio pavimentado."
+      "Cozinha com pouca bancada desocupada e muitos utensílios expostos",
+      "Quarto 2 mostra colchões empilhados; não permite confirmar a montagem de cinco lugares",
+      "Pátio frontal pavimentado com portão; varanda estreita no pavimento superior"
     ],
     "limitacoes": [
-      "Fotos não mostram toda a sala, chuveiros ou capacidade da mesa.",
-      "Não confirmam estado interno dos colchões, ventilação e limpeza efetiva."
+      "Sala e banheiros fotografados parcialmente",
+      "Não se vê a configuração dos colchões extras nem a varanda mobiliada"
     ]
   },
   "parecer": {
-    "resumo": "Chalé próximo da praia com distribuição razoável, porém simples e sem histórico de hóspedes.",
-    "experiencia_esperada": "A rotina de praia e banho tende a funcionar, com almoço e resenha em ambientes básicos; quinto leito requer planejamento.",
+    "resumo": "Chalé simples próximo à praia, com dois banheiros, mas pouca área coletiva demonstrada e hospedagem do quinto dependente de colchão.",
+    "experiencia_esperada": "Funciona melhor como base para sair à praia e preparar refeições simples do que para tardes prolongadas de resenha.",
     "principais_pontos_positivos": [
-      "500 m declarados da praia",
+      "Praia a 500 m declarados",
       "Dois banheiros",
-      "Casa inteira"
+      "Casa inteira e garagem"
     ],
     "principais_pontos_negativos": [
-      "Quinto hóspede em colchão extra",
-      "Convivência básica",
-      "Sem avaliações"
+      "Cozinha e sala limitadas",
+      "Quinto leito extra",
+      "Valor próximo do teto"
     ],
     "diferenciais": [
-      "Arquitetura de chalé e ducha externa declarada"
+      "Arquitetura de chalé",
+      "Ducha externa declarada"
     ],
     "riscos": [
-      "Manutenção e limpeza não corroboradas",
-      "Comunicação lenta",
-      "Horários indefinidos"
+      "Conforto térmico incerto",
+      "Resposta lenta",
+      "Detectores não informados no texto; água quente não oferecida"
     ],
     "divergencias": [
-      "Descrição declara internet e ventiladores, não detalhados na lista curta de comodidades."
+      "Descrição informa internet, mas lista de indisponíveis inclui Wi-Fi."
     ],
     "pendencias": [
-      "Confirmar horários de entrada e saída, colchão extra, ventilação, comércio e regras.",
-      "Confirmar funcionamento da ducha externa."
+      "Confirmar colchão extra, roupa de cama, água quente, internet, horários e regras de convivência.",
+      "Confirmar percurso até a praia e comércio."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

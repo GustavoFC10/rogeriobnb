@@ -5,12 +5,11 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Oferta de R$ 810.00 para cinco hóspedes e duas noites, de 08 a 10/01/2027, com botão Reservar na captura.",
-      "Capacidade anunciada compatível com cinco pessoas; nenhuma restrição capturada inviabiliza a convivência casual."
+      "Oferta exibida para cinco nas datas solicitadas por R$ 810.",
+      "Cabeçalho anuncia dez hóspedes."
     ],
     "pendencias": [
-      "Confirmar camas para cinco, banho e regras; checkout antes de 13h.",
-      "Reconfirmar disponibilidade, total e regras completas antes de reservar."
+      "Confirmar arranjo de camas, regras completas e disponibilidade atual."
     ]
   },
   "preco_considerado": {
@@ -21,132 +20,132 @@
   },
   "criterios": {
     "estrutura_conforto": {
-      "nota": 5.5,
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Cozinha essencial, sala, ar-condicionado declarado e varanda ampla permitem preparar refeições e distribuir o grupo. A falta declarada de água quente e itens básicos compromete a praticidade do banho e da estadia.",
+      "justificativa": "A cozinha com bancada comprida e equipamentos declarados permite preparar almoço; climatização anunciada e varanda ampliam o conforto. O banheiro único e a água quente não oferecida limitam a infraestrutura, e o interior é simples.",
       "pontos_positivos": [
-        "Cozinha com fogão e geladeira visíveis",
-        "Ar-condicionado declarado",
-        "Varanda coberta"
+        "Ar-condicionado e ventiladores declarados",
+        "Cozinha equipada",
+        "Sala e varanda espaçosas aparentes"
       ],
       "pontos_negativos": [
-        "Água quente e itens básicos indisponíveis",
-        "Banheiro único"
+        "Água quente e itens básicos não oferecidos",
+        "Banheiro único",
+        "Wi-Fi não oferecido"
       ],
       "evidencias": [
-        "Galeria: cozinha, sala e varanda",
-        "Texto complementar: ar-condicionado e refrigerador; indisponível água quente e itens básicos"
+        "Galeria: bancada comprida, fogão, geladeira, sala com sofá e TV",
+        "Lista de comodidades: ar-condicionado e ausência de água quente"
       ]
     },
     "localizacao": {
       "nota": 3.5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "O cenário à beira do Rio Tagaçaba favorece tranquilidade e natureza, mas não demonstra acesso conveniente ao mar ou comércio. A proposta comprovada é fluvial, não a rotina de idas e voltas à praia marítima.",
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A localização ribeirinha favorece natureza e banho de rio, mas não demonstra acesso conveniente a praia marítima ou serviços para a rotina proposta. A estrada fotografada é de terra, sem elementos para estimar tempo ou dificuldade de deslocamento.",
       "pontos_positivos": [
-        "Rio em frente e trilhas/cachoeira declaradas",
-        "Estacionamento"
+        "Rio em frente",
+        "Trilhas e cachoeira nas proximidades segundo descrição"
       ],
       "pontos_negativos": [
-        "Acesso à praia marítima e serviços não demonstrado"
+        "Foco geográfico em rio e mata, não praia marítima",
+        "Acesso rodoviário e comércio não esclarecidos"
       ],
       "evidencias": [
-        "Descrição: Rio Tagaçaba, Guaraqueçaba, Salto Morato nas proximidades",
-        "Galeria: rio, mata e estrada sem pavimentação aparente"
+        "Descrição integral: Rio Tagaçaba e Salto Morato",
+        "Galeria: rio, vegetação e trecho de estrada de terra"
       ]
     },
     "lazer_convivencia": {
       "nota": 8.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A varanda coberta com mesa longa e churrasqueira é especialmente adequada à resenha de cinco, mesmo com chuva moderada. Quintal privativo e paisagem fluvial ampliam o lazer; atividades aquáticas exigem condições e equipamentos adequados.",
+      "justificativa": "Varanda ampla coberta, churrasqueira, bancada e mesa longa favorecem refeições e resenha mesmo com chuva moderada. Quintal privativo e rio oferecem alternativas de lazer diretamente ligadas à casa, com segurança e equipamentos de banho ou navegação a confirmar.",
       "pontos_positivos": [
-        "Varanda ampla com churrasqueira",
-        "Mesa anunciada para 15",
-        "Quintal privativo e vista do rio",
-        "Rede e TV"
+        "Varanda coberta e mesa coletiva",
+        "Churrasqueira e pia externa",
+        "Quintal privativo, rede e vista do rio",
+        "Rampa para barcos declarada"
       ],
-      "pontos_negativos": [
-        "Equipamentos aquáticos não fornecidos de forma comprovada"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria: mesa longa, churrasqueira, rede, gramado e rio",
-        "Descrição: pesca, banho de rio, rampa de barcos e caiaque próprio"
+        "Galeria: varanda com mesa longa, churrasqueira e rede, gramado e rio",
+        "Descrição: mesa para 15 pessoas, banho de rio e pesca"
       ]
     },
     "capacidade_distribuicao": {
-      "nota": 4.5,
-      "confianca": "baixo",
+      "nota": 5,
+      "confianca": "medio",
       "provisorio": true,
-      "justificativa": "Os dois quartos dão alguma separação, mas a única cama anunciada não sustenta a capacidade divulgada. As fotos sugerem outras estruturas de cama ou beliche, sem comprovar cinco lugares completos; um banheiro concentra o uso.",
+      "justificativa": "Dois quartos dão possibilidade de separar o grupo; fotos sugerem beliche e outras superfícies de dormir, mas o cabeçalho informa apenas uma cama. A distribuição real não está esclarecida e um banheiro atende todos.",
       "pontos_positivos": [
         "Dois quartos",
-        "Estruturas de cama adicionais aparentes"
+        "Possibilidade de separar parte do grupo"
       ],
       "pontos_negativos": [
-        "Distribuição e colchões não confirmados",
-        "Um banheiro"
+        "Um banheiro",
+        "Quantidade de camas declarada insuficiente sem complementos"
       ],
       "evidencias": [
-        "Texto complementar: 10 hóspedes, 2 quartos, 1 cama",
-        "Galeria: cama e estrutura semelhante a beliche nos quartos"
+        "Cabeçalho: dez hóspedes, dois quartos, uma cama, um banheiro",
+        "Galeria: camas/estruturas de dormir e beliche aparente"
       ]
     },
     "conservacao_estetica": {
-      "nota": 5.5,
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "O interior é simples e pouco decorado, enquanto a varanda e a paisagem criam ambiente agradável. A resolução reduzida não permite julgar desgaste fino ou limpeza.",
+      "justificativa": "O imóvel tem caráter rural simples, com espaços relativamente desimpedidos e varanda integrada à vegetação. Cozinha e banheiro têm acabamentos básicos, sem evidência visual suficiente de problemas graves de manutenção.",
       "pontos_positivos": [
-        "Varanda agradável",
-        "Pisos e paredes revestidos em parte dos ambientes"
+        "Varanda e jardim visualmente agradáveis",
+        "Interior aparentemente desimpedido"
       ],
       "pontos_negativos": [
-        "Acabamentos simples",
-        "Detalhes de conservação pouco discerníveis"
+        "Acabamento interno básico"
       ],
       "evidencias": [
-        "Galeria: cozinha, banheiro com cortina, paredes claras e varanda rústica"
+        "Galeria: piso e paredes simples, varanda e quintal arborizado"
       ]
     },
     "confiabilidade_anuncio": {
       "nota": 5.5,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "A descrição detalhada e a galeria sustentam a proposta de natureza e convivência, e a anfitriã responde a 100%. Sem avaliações e com discrepância entre cama e capacidade, faltam confirmações importantes.",
+      "provisorio": false,
+      "justificativa": "Descrição detalhada e galeria corroboram a proposta ribeirinha e o espaço coletivo; a anfitriã informa boa resposta. Não há avaliações e a quantidade de camas não é suficientemente esclarecida.",
       "pontos_positivos": [
         "Descrição detalhada",
-        "100% de resposta",
-        "Horários informados"
+        "Fotos coerentes com rio e varanda",
+        "Taxa de resposta de 100%"
       ],
       "pontos_negativos": [
         "Sem avaliações",
-        "Configuração de camas pouco clara"
+        "Arranjo de sono não esclarecido"
       ],
       "evidencias": [
-        "Texto complementar: ainda não tem avaliações; responde em até um dia",
-        "Galeria de varanda e rio",
-        "10 hóspedes e 1 cama anunciada"
+        "Texto complementar: sem avaliações; resposta em até um dia",
+        "Descrição integral e galeria",
+        "Cabeçalho: uma cama para dez hóspedes"
       ]
     },
     "custo_beneficio": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 810 (R$ 162 por pessoa) oferecem varanda e lazer natural acima do básico, mas a falta de acesso marítimo demonstrado, as concessões de banho e sono e a margem de apenas R$ 190 limitam o valor para esta viagem.",
+      "justificativa": "R$ 810 remuneram uma área coletiva diferenciada, mas para a viagem focada em praia a conveniência do local é pouco demonstrada, e há concessões de banho e sono. O valor é razoável, não excepcional para esta rotina.",
       "pontos_positivos": [
-        "Espaço coletivo e paisagem relevantes",
-        "Dentro do teto"
+        "R$ 162 por pessoa",
+        "Varanda e quintal com lazer próprio"
       ],
       "pontos_negativos": [
-        "Adequação à rotina de praia pouco sustentada",
-        "Possíveis gastos com itens e deslocamentos"
+        "Folga de R$ 190",
+        "Acesso à praia não demonstrado",
+        "Água quente não oferecida"
       ],
       "evidencias": [
-        "Reserva: R$ 810",
-        "Descrição: varanda com churrasqueira e rio",
-        "Comodidades: água quente e itens básicos indisponíveis"
+        "Reserva: total de R$ 810",
+        "Descrição e galeria: propriedade ribeirinha",
+        "Comodidades: água quente não incluída"
       ]
     }
   },
@@ -157,51 +156,49 @@
       "Cozinha",
       "Dois quartos",
       "Banheiro",
-      "Varanda",
-      "Churrasqueira",
+      "Varanda coberta com churrasqueira",
       "Quintal",
-      "Margem do rio"
+      "Rio e entorno"
     ],
     "observacoes": [
-      "Varanda ampla e coberta com mesa comprida, rede e churrasqueira, propícia a refeições coletivas.",
-      "Sala e cozinha parecem funcionais, mas simples.",
-      "Quartos mostram estruturas de dormir sem permitir contagem confiável.",
-      "Terreno arborizado e proximidade visual com rio."
+      "A varanda parece oferecer espaço confortável para cinco à mesa.",
+      "A sala e cozinha são simples, com circulação aparentemente razoável.",
+      "A galeria mostra terreno verde e proximidade visual com o rio."
     ],
     "limitacoes": [
-      "Mosaico muito estreito: detalhes de camas, equipamentos e conservação não discerníveis com segurança.",
-      "Fotos não verificam segurança, profundidade ou condições para banho no rio."
+      "Imagem de 271 pixels de largura, limita leitura de detalhes dos móveis e camas.",
+      "Não é possível confirmar acesso seguro à água, estado dos colchões ou climatização por quarto."
     ]
   },
   "parecer": {
-    "resumo": "Excelente vocação para convivência em meio à natureza, com baixa comprovação de conveniência para praia marítima.",
-    "experiencia_esperada": "O grupo poderia aproveitar refeições na varanda, conversas e descanso junto ao rio; as idas frequentes ao mar permanecem sem logística demonstrada.",
+    "resumo": "Refúgio ribeirinho de boa convivência, mas pouco alinhado às idas frequentes à praia marítima.",
+    "experiencia_esperada": "A experiência tende a concentrar-se em almoços, conversa na varanda, natureza e atividades de rio, em vez da rotina de praia prevista.",
     "principais_pontos_positivos": [
-      "Varanda e mesa coletiva",
-      "Churrasqueira",
-      "Quintal privativo",
-      "Ar-condicionado declarado"
+      "Varanda coberta ampla e churrasqueira",
+      "Quintal e vista do rio",
+      "Cozinha equipada e ar-condicionado declarado"
     ],
     "principais_pontos_negativos": [
-      "Acesso ao mar desconhecido",
+      "Acesso à praia marítima não demonstrado",
       "Água quente não oferecida",
-      "Arranjos de sono incertos"
+      "Distribuição de camas incerta"
     ],
     "diferenciais": [
-      "Rio em frente e paisagem de mata",
-      "Varanda coberta voltada ao rio"
+      "Rio em frente e varanda com mesa longa",
+      "Rampa privativa para barcos declarada"
     ],
     "riscos": [
-      "Condições de banho no rio e segurança não verificadas.",
-      "Anfitriã recomenda repelente.",
-      "Detectores não informados.",
-      "Cancelamento gratuito somente até 09/12 às 14h conforme texto."
+      "Segurança no banho de rio e navegação a confirmar",
+      "Insetos: descrição recomenda repelente",
+      "Detectores não informados/oferecidos"
     ],
     "divergencias": [
-      "Texto complementar informa dez hóspedes; campo normalizado registra cinco. Uma cama anunciada não esclarece acomodação de cinco."
+      "Cabeçalho indica dez hóspedes, campo estruturado registra cinco; ambos atendem o grupo.",
+      "Uma cama declarada contrasta com diferentes estruturas de dormir visíveis, sem contagem segura."
     ],
     "pendencias": [
-      "Confirmar camas, itens básicos, chuveiro, localização e acesso ao mar e comércio; regras de ruído e condições de acesso ao rio."
+      "Confirmar trajeto até praia marítima e mercados, quantidade de camas, roupa de cama, água quente e condições de banho de rio.",
+      "Verificar regras e condições de cancelamento."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

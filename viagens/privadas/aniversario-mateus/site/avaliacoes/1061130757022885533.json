@@ -1,0 +1,185 @@
+{
+  "airbnb_id": "1061130757022885533",
+  "titulo": "Casa em Caiobá próxima a praia",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta de reserva exibida para 5 hóspedes de 08 a 10/01/2027, total de R$ 900.",
+      "Capacidade anunciada permite cinco pessoas; não há proibição comprovada de convivência casual entre os hóspedes."
+    ],
+    "pendencias": [
+      "Confirmar regras, horários, arranjo de camas e preço final"
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 900,
+    "por_pessoa_brl": 180,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "estrutura_conforto": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A descrição informa casa geminada mobiliada, cozinha e estacionamento, suficientes para uma hipótese de hospedagem básica. Não é possível verificar funcionalidade da cozinha ou mobiliário; água quente é listada como indisponível e não há climatização anunciada.",
+      "pontos_positivos": [
+        "Cozinha e estacionamento declarados",
+        "Casa mobiliada segundo descrição"
+      ],
+      "pontos_negativos": [
+        "Água quente listada como indisponível"
+      ],
+      "evidencias": [
+        "Descrição integral: geminada novinha e mobiliada",
+        "Lista de quatro comodidades: TV, cozinha, churrasqueira, estacionamento",
+        "Lista de indisponíveis"
+      ]
+    },
+    "localizacao": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Dez minutos a pé até a Praia Brava e comércio e atividades declarados próximos favorecem almoço no imóvel, compras e retornos sem carro. Estacionamento ajuda na chegada; distância específica aos serviços não foi fornecida.",
+      "pontos_positivos": [
+        "Praia a pé",
+        "Supermercado, shopping e boliche declarados próximos",
+        "Estacionamento"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Destaque: 10 minutos a pé até Praia Brava e praça mais próxima",
+        "Descrição menciona shopping MK, boliche e Bavaresco"
+      ]
+    },
+    "lazer_convivencia": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Churrasqueira e TV oferecem opções básicas de convivência. Como não há imagens utilizáveis nem descrição da área coletiva, não há base para afirmar espaço confortável para os cinco ou proteção contra chuva.",
+      "pontos_positivos": [
+        "Churrasqueira e TV declaradas"
+      ],
+      "pontos_negativos": [
+        "Wi-Fi listado como indisponível"
+      ],
+      "evidencias": [
+        "Comodidades: churrasqueira, TV",
+        "Destaque: churrasqueira ao ar livre",
+        "Galeria em branco"
+      ]
+    },
+    "capacidade_distribuicao": {
+      "nota": 4,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Cinco hóspedes são aceitos, mas apenas duas camas são declaradas em dois quartos. Mesmo que sejam de casal, seria necessário verificar um quinto lugar de dormir; não se sabe se há sofá-cama ou cama de maior capacidade. Um banheiro limita utilização simultânea.",
+      "pontos_positivos": [
+        "Dois quartos declarados"
+      ],
+      "pontos_negativos": [
+        "Duas camas para cinco hóspedes, arranjo não esclarecido",
+        "Um banheiro"
+      ],
+      "evidencias": [
+        "Texto complementar: 5 hóspedes, 2 quartos, 2 camas, 1 banheiro"
+      ]
+    },
+    "conservacao_estetica": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "Não há fotografias úteis nem avaliações para verificar conservação e estética. A descrição de casa novinha é genérica e não sustenta uma pontuação visual minimamente fundamentada.",
+      "pontos_positivos": [
+        "Casa descrita como nova"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral: casa geminada novinha",
+        "Galeria anexada sem fotografias visíveis",
+        "Sem avaliações"
+      ]
+    },
+    "confiabilidade_anuncio": {
+      "nota": 4,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O anúncio tem descrição muito breve e não possui avaliações. A taxa de resposta de 13% e demora de dias tornam a confirmação de camas e comodidades particularmente incerta, apesar do histórico de oito anos da anfitriã. A falha da galeria anexada não é tratada como defeito do anúncio.",
+      "pontos_positivos": [
+        "Oito anos de hospedagem declarados"
+      ],
+      "pontos_negativos": [
+        "Taxa de resposta muito baixa",
+        "Sem avaliações",
+        "Descrição genérica"
+      ],
+      "evidencias": [
+        "Texto complementar: 13% de resposta, alguns dias ou mais, sem avaliações",
+        "Descrição integral"
+      ]
+    },
+    "custo_beneficio": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "R$ 900 (R$ 180 por pessoa) deixa apenas R$ 100 de margem. A localização é favorável, mas o arranjo das duas camas, conforto e qualidade da área de convivência ainda não demonstrados impedem identificar vantagem relevante pelo valor.",
+      "pontos_positivos": [
+        "Localização conveniente",
+        "Churrasqueira declarada"
+      ],
+      "pontos_negativos": [
+        "Margem pequena",
+        "Conforto e arranjo de camas incertos"
+      ],
+      "evidencias": [
+        "Total confirmado R$ 900",
+        "Cabeçalho com duas camas",
+        "Descrição e destaque de localização"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": false,
+    "ambientes_identificados": [],
+    "observacoes": [
+      "Captura aberta e examinada; exibe interface quase vazia, sem fotografias utilizáveis."
+    ],
+    "limitacoes": [
+      "Falha de captura: JSON informa cinco fotos, mas anexo não mostra ambientes",
+      "Impossível verificar cozinha, camas, banheiro, área externa ou conservação visual"
+    ]
+  },
+  "parecer": {
+    "resumo": "Localização promissora e estrutura básica declarada, mas com evidências insuficientes de conforto para cinco.",
+    "experiencia_esperada": "A rotina de praia e almoço parece logisticamente conveniente; as tardes no imóvel e o descanso dependem de confirmação da estrutura e do quinto lugar de dormir.",
+    "principais_pontos_positivos": [
+      "Praia e comércio próximos declarados",
+      "Churrasqueira",
+      "Estacionamento"
+    ],
+    "principais_pontos_negativos": [
+      "Duas camas anunciadas para cinco",
+      "Sem Wi-Fi anunciado",
+      "Resposta muito baixa"
+    ],
+    "diferenciais": [
+      "Proximidade de boliche, shopping e supermercado declarada"
+    ],
+    "riscos": [
+      "Dificuldade de contato",
+      "Arranjo de dormir não esclarecido",
+      "Detectores não informados",
+      "Água quente listada como indisponível"
+    ],
+    "divergencias": [
+      "JSON registra cinco fotos capturadas, mas a galeria anexada está vazia; falha de extração não atribuída à anfitriã"
+    ],
+    "pendencias": [
+      "Solicitar galeria utilizável",
+      "Confirmar quinto lugar de dormir, cozinha, banho quente, ventilação e área coletiva",
+      "Confirmar regras e horários"
+    ]
+  },
+  "metodologia_version": "mateus-1.0.0"
+}

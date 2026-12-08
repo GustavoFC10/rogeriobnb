@@ -5,14 +5,12 @@
   "elegibilidade": {
     "status": "potencialmente_elegivel",
     "motivos": [
-      "Capacidade anunciada de oito pessoas",
-      "Preço preliminar de R$ 640 abaixo do teto",
-      "Captura apresenta reserva restrita, sem confirmar oferta ao usuário; não prova indisponibilidade universal"
+      "Cabeçalho admite oito hóspedes.",
+      "Busca indica R$ 640, não confirmado.",
+      "Reserva restrita a hóspedes experientes; não há evidência de que o grupo não cumpra a condição."
     ],
     "pendencias": [
-      "Confirmar se a conta que fará a reserva atende à exigência de experiência",
-      "Validar disponibilidade para cinco hóspedes e preço total",
-      "Confirmar aceitação de grupo de amigos, pois descrição diz casa para família"
+      "Verificar elegibilidade da conta, disponibilidade para as datas, total final e regras para grupo de amigos."
     ]
   },
   "preco_considerado": {
@@ -23,189 +21,172 @@
   },
   "criterios": {
     "estrutura_conforto": {
-      "nota": 5,
+      "nota": 4.5,
       "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "A casa anuncia cozinha, lavanderia e estacionamento, suficientes em princípio para refeições básicas e retorno da praia. A parte visível da cozinha tem fogão e bancada compacta; as fotos obstruídas impedem confirmar conforto térmico e estrutura completa.",
+      "justificativa": "Cozinha com fogão e pia e lavanderia declarada permitem o básico, mas a ausência de água quente e itens básicos na lista e o único banheiro limitam conforto. A descrição afirma que a casa é arejada, sem confirmação térmica independente.",
       "pontos_positivos": [
-        "Fogão e bancada visíveis",
-        "Máquina de lavar e estacionamento declarados",
-        "Casa descrita como arejada"
+        "Cozinha e lavadora",
+        "Chuveiro externo e TV"
       ],
       "pontos_negativos": [
-        "Cozinha aparentemente compacta",
-        "Banheiro único"
+        "Água quente e itens básicos listados como não oferecidos",
+        "Equipamentos e circulação pouco verificáveis"
       ],
       "evidencias": [
-        "Galeria parcialmente obstruída: fogão, pia e parte de banheiro",
-        "Descrição: casa bem arejada",
-        "Comodidades: cozinha, TV, Wi-Fi e máquina de lavar"
+        "Galeria parcialmente visível: fogão, pia e armário",
+        "Lista de comodidades e indisponíveis",
+        "Descrição: casa bem arejada"
       ]
     },
     "localizacao": {
       "nota": 7.5,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "A proximidade declarada da Praia de Ipanema favorece as idas e voltas a pé, e o estacionamento é útil na chegada. A falta de distância medida e de informação sobre comércio impede confirmar conveniência excepcional.",
+      "provisorio": false,
+      "justificativa": "A proximidade descrita à Praia de Ipanema é especialmente útil para alternar praia e almoço em casa. A região residencial é descrita como tranquila, porém não há metragem, acesso efetivo ou comércio comprovados.",
       "pontos_positivos": [
-        "A poucos passos da Praia de Ipanema segundo destaque",
-        "Estacionamento gratuito",
-        "Área residencial e de veranistas descrita como tranquila"
+        "Praia de Ipanema anunciada a poucos passos",
+        "Estacionamento gratuito"
       ],
       "pontos_negativos": [],
       "evidencias": [
-        "Destaque: a poucos passos da Praia de Ipanema, acesso à praia direto da propriedade",
-        "Descrição: próximo da praia e lugar tranquilo",
-        "Comodidades: estacionamento gratuito"
+        "Destaques do anúncio: poucos passos da praia",
+        "Descrição: área de moradores e veranistas"
       ]
     },
     "lazer_convivencia": {
       "nota": 5.5,
       "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "A churrasqueira externa e o espaço com mesa e cadeiras parecem permitir refeições e resenha simples, mas as imagens não confirmam uma área ampla ou integrada. TV e sala declaradas dão alternativa interna básica.",
+      "justificativa": "Há área externa com mesa e cadeiras e churrasqueira anunciada, permitindo uma resenha simples. A imagem obstruída não confirma espaço suficiente, cobertura ou qualidade da área coletiva para os cinco.",
       "pontos_positivos": [
-        "Churrasqueira externa declarada e estrutura semelhante visível",
-        "Mesa e cadeiras parcialmente visíveis",
-        "TV e Wi-Fi"
+        "Churrasqueira declarada",
+        "Mesa e cadeiras na área externa",
+        "TV declarada"
       ],
       "pontos_negativos": [
-        "Área de convivência pouco demonstrada",
-        "Não se verifica quantidade de assentos confortáveis nem cobertura do churrasco"
+        "Espaço coletivo aparentemente básico"
       ],
       "evidencias": [
-        "Destaques: churrasqueira ao ar livre",
-        "Galeria: área externa com mesa e cadeiras parcialmente encobertas e estrutura de alvenaria no quintal",
-        "Comodidades: TV e Wi-Fi"
+        "Galeria: cadeiras de madeira e trecho de pátio",
+        "Comodidades: churrasqueira e TV"
       ]
     },
     "capacidade_distribuicao": {
       "nota": 6,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "Dois quartos e quatro camas declarados permitem em princípio acomodar cinco com algum compartilhamento. Apenas uma parte de cada dormitório é visível; um banheiro único pode limitar o retorno simultâneo da praia.",
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Dois quartos e quatro camas para cinco são uma distribuição potencialmente adequada com compartilhamento de uma cama, mas os tipos não estão detalhados e o banheiro único pode causar fila na volta da praia.",
       "pontos_positivos": [
-        "Dois dormitórios separados",
-        "Quatro camas e capacidade para oito anunciadas"
+        "Quatro camas anunciadas",
+        "Dois quartos"
       ],
       "pontos_negativos": [
-        "Banheiro único",
-        "Tipos, arranjo e estado das quatro camas não verificáveis"
+        "Um banheiro",
+        "Arranjo das camas não verificado"
       ],
       "evidencias": [
-        "Texto complementar: oito hóspedes, dois quartos, quatro camas e um banheiro",
-        "Galeria: dois quartos parcialmente encobertos"
+        "Cabeçalho: 8 hóspedes, 2 quartos, 4 camas, 1 banheiro",
+        "Galeria: partes de duas camas em quartos distintos"
       ]
     },
     "conservacao_estetica": {
       "nota": 5,
       "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "Os trechos visíveis mostram piso cerâmico, mobiliário e banheiro de padrão básico, sem evidência suficiente de danos relevantes ou acabamento diferenciado. A obstrução das fotos e ausência de avaliações deixam o estado real pouco confirmado.",
+      "justificativa": "O que se vê indica acabamentos simples, cerâmica e mobiliário doméstico modesto. As sobreposições impedem avaliar conservação de maneira segura.",
       "pontos_positivos": [
-        "Pisos e áreas molhadas revestidos"
+        "Pisos e banheiro revestidos"
       ],
       "pontos_negativos": [
-        "Acabamentos e móveis simples"
+        "Apresentação básica"
       ],
       "evidencias": [
-        "Galeria: pia roxa, revestimentos, fogão, camas parcialmente visíveis",
-        "Texto complementar: ainda não há avaliações"
+        "Galeria: pia, banheiro com lavatório roxo e cerâmica, móveis simples"
       ]
     },
     "confiabilidade_anuncio": {
-      "nota": 4.5,
+      "nota": 5,
       "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "O anúncio oferece uma descrição muito breve e não possui avaliações, de modo que não há corroboração independente da estrutura ou localização. A galeria obstruída é um problema de captura, não uma falha atribuível ao anfitrião.",
+      "justificativa": "A descrição breve é compatível com os trechos visíveis, mas não há avaliações nem confirmação independente sobre condições e distâncias. A restrição de reserva é explícita; o pop-up da captura não constitui falha do anúncio.",
       "pontos_positivos": [
-        "Capacidade e horários explícitos",
-        "Anfitrião com tempo de hospedagem informado",
-        "Algumas comodidades corroboradas pelas partes visíveis das fotos"
+        "Informação clara sobre restrição",
+        "Anfitrião com três anos de hospedagem"
       ],
       "pontos_negativos": [
-        "Sem avaliações de hóspedes",
-        "Descrição sucinta e condições de uso pouco detalhadas"
+        "Ausência de histórico de hóspedes",
+        "Descrição pouco detalhada"
       ],
       "evidencias": [
-        "Texto complementar: sem avaliações, anfitrião começou a hospedar em 2024",
-        "Descrição: casa arejada, próxima da praia e para família",
-        "Galeria com pop-ups da interface"
+        "Texto complementar: sem avaliações; anúncio não disponível para todos os hóspedes",
+        "Descrição integral e galeria parcial"
       ]
     },
     "custo_beneficio": {
-      "nota": 7.5,
+      "nota": 7,
       "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "Caso o valor de R$ 640 (R$ 128 por pessoa) seja confirmado, a praia próxima, cozinha, churrasqueira e checkout tardio formam uma boa proposta para o fim de semana, com R$ 360 de margem. A qualidade básica e as incertezas de acesso à reserva e estrutura limitam a nota.",
+      "justificativa": "R$ 640 (R$ 128 por pessoa) deixa margem de R$ 360 e pode justificar conforto básico se a praia for tão próxima quanto declarado. Limitações de banho e incerteza do mobiliário impedem nota mais alta.",
       "pontos_positivos": [
-        "Margem hipotética de R$ 360",
-        "Cozinha, churrasqueira e praia próxima"
+        "Folga no orçamento",
+        "Proximidade à praia declarada"
       ],
       "pontos_negativos": [
         "Preço não confirmado",
-        "Conforto e condições reais pouco corroborados"
+        "Conforto básico"
       ],
       "evidencias": [
         "Coleta original: R$ 640",
-        "Página individual: restrição a hóspedes, sem total",
-        "Descrição, destaques e horários: praia próxima, churrasqueira e checkout antes de 20h"
+        "Reserva sem total e com restrição"
       ]
     }
   },
   "analise_visual": {
     "galeria_analisada": true,
     "ambientes_identificados": [
-      "Sala de estar (parcial)",
-      "Cozinha (parcial)",
-      "Quarto 1 (parcial)",
-      "Quarto 2 (parcial)",
-      "Banheiro (parcial)",
-      "Área externa e churrasqueira (parcial)"
+      "Sala",
+      "Cozinha",
+      "Dois quartos",
+      "Banheiro",
+      "Área externa"
     ],
     "observacoes": [
-      "Pop-ups de tradução encobrem o centro das imagens, mas permitem identificar partes dos ambientes.",
-      "Cozinha com pia e fogão próximos; espaço de preparo aparentemente simples.",
-      "Dois dormitórios mostram partes de camas e janelas.",
-      "Banheiro com lavatório e box/divisória visíveis.",
-      "Mesa e cadeiras de madeira e estrutura externa de alvenaria sugerem convivência básica."
+      "Pop-ups cobrem grande parte dos ambientes; análise restrita aos trechos visíveis.",
+      "Cozinha parece compacta, com fogão e pia lado a lado.",
+      "Área externa tem mesa/cadeiras e trecho de pátio; banheiro revestido."
     ],
     "limitacoes": [
-      "Pop-ups repetidos impedem avaliar a maior parte da sala, camas e cozinha.",
-      "Não é possível confirmar iluminação, conservação completa, ventilação, capacidade das áreas sociais ou equipamentos da churrasqueira.",
-      "Limitação decorre da captura, não da qualidade do imóvel."
+      "Sobreposição repetida de Tradução ativada e escurecimento da captura impedem inspeção completa."
     ]
   },
   "parecer": {
-    "resumo": "Casa de praia potencialmente econômica, com localização e checkout promissores, mas reserva condicionada e pouca corroboração do conforto.",
-    "experiencia_esperada": "O roteiro pode funcionar com idas frequentes à praia, refeições simples e tardes de convivência na área externa, caso sejam confirmadas a reserva, a estrutura e a aceitação do grupo.",
+    "resumo": "Base econômica potencial perto da praia, com reserva condicionada e conforto básico.",
+    "experiencia_esperada": "A proximidade favorece idas e voltas e o almoço no imóvel; as tardes em casa dependem da qualidade real da área externa e dos assentos.",
     "principais_pontos_positivos": [
-      "Praia próxima declarada",
-      "Checkout antes das 20h",
-      "Churrasqueira e estacionamento declarados",
-      "Preço preliminar com boa margem"
+      "Praia próxima segundo anúncio",
+      "Churrasqueira e estacionamento",
+      "Checkout até 20h anunciado"
     ],
     "principais_pontos_negativos": [
       "Sem avaliações",
-      "Acesso à reserva restrito",
-      "Galeria bastante encoberta",
-      "Banheiro único"
+      "Água quente e itens básicos não oferecidos segundo lista",
+      "Um banheiro"
     ],
     "diferenciais": [
-      "Horário de saída tardio favorece o aproveitamento do domingo"
+      "Horários de entrada e saída amplos"
     ],
     "riscos": [
-      "Conta pode não atender à restrição de reserva",
-      "Preço e disponibilidade não confirmados",
-      "Preferência por família precisa ser esclarecida",
-      "Detectores não informados"
+      "Restrição para hóspedes experientes",
+      "Condições térmicas e de banho pouco comprovadas"
     ],
     "divergencias": [
-      "Título capturado contém texto da interface Tradução ativada; utilizado título limpo da coleta original.",
-      "Busca exibia R$ 640, página individual não confirma preço e limita acesso à reserva."
+      "Título capturado contém o texto de interface Tradução ativada, removido conforme título original."
     ],
     "pendencias": [
-      "Confirmar elegibilidade da conta, disponibilidade, preço, aceitação dos cinco amigos, regras de ruído, acesso à praia, cozinha, ventilação, camas e área de churrasco."
+      "Confirmar preço, reserva e aceitação de grupo de amigos sem festa",
+      "Confirmar água quente, camas, assentos, distância real da praia e regras.",
+      "Sem distância ou logística de embarque para Ilha do Mel, insuficiente para a etiqueta."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

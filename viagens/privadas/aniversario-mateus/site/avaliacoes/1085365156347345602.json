@@ -5,12 +5,14 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Cabeçalho do texto complementar anuncia 7 hóspedes, comportando os cinco solicitados.",
-      "Total capturado de R$ 700.00 para 08–10/01/2027 e cinco hóspedes, dentro do teto.",
-      "Oferta exibida com botão Reservar habilitado; nenhuma restrição incompatível comprovada."
+      "Anúncio integral informa 7 hóspedes, comportando os cinco.",
+      "Total de R$ 700 para cinco hóspedes de 08/01 a 10/01/2027, dentro do teto.",
+      "Oferta e botão Reservar exibidos para os parâmetros confirmados; nenhuma restrição incompatível comprovada."
     ],
     "pendencias": [
-      "Revalidar disponibilidade, total final com taxas e regras integrais de ruído e ocupação antes de reservar."
+      "Reconfirmar disponibilidade e valor final, incluindo eventuais taxas.",
+      "Consultar regras integrais de ruído, horários e visitantes.",
+      "Confirmar arranjo de camas e tamanho do sofá-cama; check-in após 15h e checkout não capturado."
     ]
   },
   "preco_considerado": {
@@ -21,180 +23,181 @@
   },
   "criterios": {
     "estrutura_conforto": {
-      "nota": 4.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A cozinha tem equipamentos básicos visíveis e permite cozinhar, mas a mesa e o sofá parecem pequenos para cinco. A indisponibilidade declarada de água quente e itens básicos é uma concessão relevante para uma estadia de praia.",
-      "pontos_positivos": [
-        "Fogão, geladeira e micro-ondas aparentes",
-        "Wi-Fi e estacionamento declarados",
-        "Ducha externa indicada"
-      ],
-      "pontos_negativos": [
-        "Água quente e itens básicos indisponíveis",
-        "Espaços coletivos compactos",
-        "Conforto térmico não demonstrado"
-      ],
-      "evidencias": [
-        "Galeria: cozinha com armários, eletros, mesa pequena e sofá",
-        "Texto complementar: água quente e itens básicos indisponíveis; destaque de ducha externa"
-      ]
-    },
-    "localizacao": {
-      "nota": 8,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "A proximidade declarada de 80 metros do mar favorece muito as idas e voltas para almoço e descanso sem carro. A vantagem é forte, mas acesso exato e comércio próximo não estão suficientemente detalhados.",
-      "pontos_positivos": [
-        "Praia a 80 m segundo descrição",
-        "Destaque de praia a cerca de cinco minutos a pé",
-        "Estacionamento declarado"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Descrição integral: 80 metros da praia",
-        "Destaques: Praia de Matinhos a cerca de cinco minutos a pé",
-        "Localização: Costa Azul, Matinhos"
-      ]
-    },
-    "lazer_convivencia": {
-      "nota": 4,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Sala pequena, mesa compacta e acesso externo estreito oferecem convivência básica, mas pouco espaço confortável para cinco passarem tardes juntos. TV permite entretenimento simples.",
-      "pontos_positivos": [
-        "TV anunciada",
-        "Mesa para refeições",
-        "Pequena área externa"
-      ],
-      "pontos_negativos": [
-        "Poucos assentos confortáveis visíveis",
-        "Área externa fotografada parece passagem, não lazer coletivo"
-      ],
-      "evidencias": [
-        "Galeria: sofá pequeno, mesa de jantar, varanda com grades",
-        "Texto complementar: TV e Wi-Fi; não há detalhamento adicional de lazer"
-      ]
-    },
-    "capacidade_distribuicao": {
-      "nota": 4,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Um único quarto com cama de casal, solteiro e sofá-cama exige concentração dos cinco e provavelmente compartilhar o sofá-cama. O único banheiro limita o retorno coletivo da praia; a configuração permite a ocupação anunciada, mas com concessões importantes.",
-      "pontos_positivos": [
-        "Lugares para dormir declarados",
-        "Banheiro interno e ducha externa indicada"
-      ],
-      "pontos_negativos": [
-        "Apenas um quarto e um banheiro",
-        "Sofá-cama necessário para cinco se os demais leitos forem usados conforme a descrição",
-        "Privacidade limitada"
-      ],
-      "evidencias": [
-        "Texto complementar: quarto com cama de casal, solteiro e sofá-cama",
-        "Galeria: colchões empilhados, ambiente compacto, banheiro pequeno"
-      ]
-    },
-    "conservacao_estetica": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Acabamentos e mobiliário básicos, sem sinais inequívocos de deterioração grave nas fotos. A aparência é funcional, mas os colchões empilhados e a organização simples oferecem pouco apelo visual.",
+      "justificativa": "A cozinha parece organizada e equipada com fogão, geladeira e micro-ondas, suficiente para refeições simples. Mesa e sala são pequenas para cinco, e o banheiro único e o calor sem climatização comprovada limitam o conforto.",
       "pontos_positivos": [
-        "Revestimentos claros",
-        "Armários e louças aparentemente utilizáveis"
+        "Cozinha com armários e equipamentos visíveis",
+        "Wi-Fi e TV declarados",
+        "Ducha externa declarada"
       ],
       "pontos_negativos": [
-        "Mobiliário simples e apresentação pouco acolhedora"
+        "Mesa e sala compactas",
+        "Água quente e itens básicos não oferecidos",
+        "Conforto térmico não comprovado"
       ],
       "evidencias": [
-        "Galeria: pisos e paredes cerâmicos, sofá e camas, banheiro revestido"
+        "Galeria: fogão, geladeira, micro-ondas, pequena mesa e sofá",
+        "Comodidades: cozinha, Wi-Fi, TV, chuveiro externo; sem ar-condicionado e água quente"
+      ]
+    },
+    "localizacao": {
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Os 80 m declarados até a praia são particularmente úteis para idas e voltas, inclusive para almoçar em casa. A ducha externa e estacionamento facilitam a logística; comércio e serviços específicos não foram comprovados.",
+      "pontos_positivos": [
+        "80 m da praia declarados",
+        "Estacionamento gratuito",
+        "Ducha externa para retorno da praia"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral: 80 metros da Praia",
+        "Destaque: cerca de 5 minutos a pé até Praia de Matinhos",
+        "Localização: Balneário Costa Azul"
+      ]
+    },
+    "lazer_convivencia": {
+      "nota": 3.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A sala com sofá e a pequena mesa permitem conversar e comer, mas não demonstram assentos confortáveis para todos simultaneamente. A varanda parece estreita e voltada à circulação, sem uma área de lazer coletiva equipada demonstrada.",
+      "pontos_positivos": [
+        "Sofá e TV declarada",
+        "Pequena área externa coberta"
+      ],
+      "pontos_negativos": [
+        "Mesa pequena",
+        "Área coletiva limitada para cinco"
+      ],
+      "evidencias": [
+        "Galeria: sofá compacto, mesa pequena com cadeiras e varanda com grades",
+        "Comodidades: TV e Wi-Fi"
+      ]
+    },
+    "capacidade_distribuicao": {
+      "nota": 3.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Cinco pessoas concentradas em um quarto, com cama de casal, solteiro e sofá-cama, terão pouca privacidade. É necessário confirmar se o sofá-cama comporta dois, pois a disposição descrita só garante três lugares em camas convencionais.",
+      "pontos_positivos": [
+        "Camas convencionais de casal e solteiro",
+        "Sofá-cama declarado"
+      ],
+      "pontos_negativos": [
+        "Um quarto e um banheiro",
+        "Dependência de sofá-cama para completar os cinco",
+        "Colchões empilhados e circulação restrita aparentes"
+      ],
+      "evidencias": [
+        "Texto complementar: 7 hóspedes, 1 quarto, 3 camas e 1 banheiro",
+        "Distribuição: 1 casal, 1 solteiro, 1 sofá-cama",
+        "Galeria: dormitório com colchões empilhados"
+      ]
+    },
+    "conservacao_estetica": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A cozinha clara com armários e o banheiro revestido parecem razoavelmente organizados e funcionais. Móveis e colchões têm apresentação simples, sem diferenciais de acabamento.",
+      "pontos_positivos": [
+        "Cozinha clara e organizada",
+        "Pisos e banheiro revestidos"
+      ],
+      "pontos_negativos": [
+        "Mobiliário básico e colchões empilhados"
+      ],
+      "evidencias": [
+        "Galeria: cozinha com armários brancos, pisos cerâmicos, banheiro e dormitório com colchões"
       ]
     },
     "confiabilidade_anuncio": {
-      "nota": 4.5,
+      "nota": 4,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A oferta e as imagens sustentam o básico, mas não há histórico de hóspedes e a taxa de resposta de 9% com demora de dias cria risco concreto de comunicação. A descrição é muito breve; a falta de avaliações por si só não comprova má qualidade.",
+      "justificativa": "A galeria detalha vários ambientes e a descrição informa a distância da praia, mas não há avaliações e a taxa de resposta de 9% é preocupante para confirmar a capacidade real e as regras.",
       "pontos_positivos": [
-        "Fotos de ambientes principais",
-        "Oferta e distribuição explicitadas"
+        "Galeria por ambientes",
+        "Distribuição de camas declarada"
       ],
       "pontos_negativos": [
-        "Taxa de resposta de 9%",
-        "Descrição pouco informativa; nenhum comentário disponível"
+        "Taxa de resposta de 9% e demora de dias",
+        "Nenhuma avaliação",
+        "Capacidade e arranjo de camas precisam de esclarecimento"
       ],
       "evidencias": [
-        "Texto complementar: sem avaliações, anfitrião há oito meses, resposta em alguns dias ou mais",
-        "Galeria e descrição curta confirmam estrutura básica"
+        "Texto complementar: sem avaliações, anfitrião há 8 meses, 9% de resposta",
+        "Título 5 pessoas, cabeçalho 7 hóspedes e sofá-cama sem tamanho informado"
       ]
     },
     "custo_beneficio": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Por R$ 700 (R$ 140 por pessoa), sobra R$ 300 no orçamento e a localização reduz deslocamentos. O valor é satisfatório para uma base de praia, mas a acomodação compacta e o banho sem água quente declarada limitam a vantagem para cinco.",
+      "justificativa": "R$ 140 por pessoa e a proximidade excepcionalmente prática da praia oferecem valor, especialmente para retornar ao almoço. Porém, cinco pessoas em uma kitnet e a falta de uma área de convivência confortável tornam o preço apenas satisfatório para este roteiro.",
       "pontos_positivos": [
-        "Boa margem no orçamento",
-        "Proximidade do mar"
+        "R$ 300 de margem",
+        "Distância de praia muito favorável"
       ],
       "pontos_negativos": [
-        "Conforto coletivo e pernoite limitados",
-        "Possível necessidade de levar itens básicos"
+        "Concessões importantes de privacidade e lazer"
       ],
       "evidencias": [
-        "Reserva: total confirmado R$ 700",
-        "Descrição: 80 m do mar; texto complementar: água quente indisponível"
+        "Reserva: R$ 700 total",
+        "Descrição: 80 m da praia; galeria e distribuição mostram um quarto"
       ]
     }
   },
   "analise_visual": {
     "galeria_analisada": true,
     "ambientes_identificados": [
-      "Sala",
+      "Sala de estar",
       "Cozinha",
       "Área de jantar",
       "Quarto",
       "Banheiro",
-      "Área externa"
+      "Varanda e fachada",
+      "Imagem de arredores"
     ],
     "observacoes": [
-      "Cozinha compacta com eletrodomésticos e mesa próxima.",
-      "Sofá pequeno e poucos assentos para cinco.",
-      "Área externa gradeada aparenta circulação; colchões adicionais aparecem empilhados."
+      "Cozinha relativamente organizada, mas área de jantar pequena.",
+      "Colchões sobrepostos no quarto não demonstram cinco lugares prontos.",
+      "Varanda com grade parece estreita e sem mobiliário de lazer."
     ],
     "limitacoes": [
-      "Fotos não esclarecem montagem do sofá-cama, capacidade exata dos colchões, climatização ou uso privativo da área externa."
+      "Resolução reduzida e fotos parcialmente cobertas por botões de interface.",
+      "Sofá-cama aberto, ducha externa e trajeto à praia não demonstrados com clareza."
     ]
   },
   "parecer": {
-    "resumo": "Base muito próxima da praia, mas de conforto coletivo limitado e comunicação pouco confiável.",
-    "experiencia_esperada": "Excelente praticidade para sair e voltar da praia; refeições e tardes dentro da kitnet tendem a ser apertadas para cinco.",
+    "resumo": "Kitnet muito conveniente para praia, mas apertada para cinco pessoas passarem tardes e dormirem com privacidade.",
+    "experiencia_esperada": "As idas e voltas são o principal atrativo; almoço coletivo exigirá adaptação e a resenha interna tende a ser curta.",
     "principais_pontos_positivos": [
-      "Proximidade do mar",
-      "Cozinha e estacionamento",
-      "Margem de orçamento"
+      "80 m da praia declarados",
+      "Cozinha organizada",
+      "Preço dentro do teto"
     ],
     "principais_pontos_negativos": [
-      "Um quarto e um banheiro",
-      "Água quente e itens básicos indisponíveis",
-      "Resposta lenta do anfitrião"
+      "Um quarto e banheiro",
+      "Sofá-cama sem capacidade confirmada",
+      "Resposta de 9% e nenhuma avaliação"
     ],
     "diferenciais": [
-      "Praia a 80 m conforme descrição"
+      "Proximidade da praia e ducha externa declarada"
     ],
     "riscos": [
-      "Dificuldade para resolver dúvidas e imprevistos",
-      "Possível falta de conforto térmico e de roupa de cama"
+      "Cinco pessoas podem ter arranjo de sono desconfortável; comunicação difícil.",
+      "Detectores não informados."
     ],
     "divergencias": [
-      "Título diz cinco pessoas, cabeçalho anuncia sete e campo normalizado indica cinco; cinco são admitidos em todos.",
-      "Descrição aponta 80 m e destaque cerca de cinco minutos a pé; percurso exato não confirmado."
+      "Título informa 5 pessoas, cabeçalho informa 7; capacidade normalizada de 5 corresponde à consulta.",
+      "Distribuição descrita não esclarece número de lugares do sofá-cama."
     ],
     "pendencias": [
-      "Confirmar checkout, enxoval, banho, capacidade e montagem do sofá-cama, ar/ventiladores e regras de convivência",
-      "Verificar acesso à praia e total final.",
-      "Confirmar proteção contra fumaça e monóxido de carbono; detectores não oferecidos ou não informados na captura."
+      "Confirmar capacidade do sofá-cama e eventual cama adicional, ventilação, enxoval, banho quente e acesso à ducha.",
+      "Checkout não capturado; confirmar horário e regras."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

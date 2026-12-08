@@ -1,0 +1,201 @@
+{
+  "airbnb_id": "1083422918440568470",
+  "titulo": "casa em praia de leste",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Anúncio integral informa 7 hóspedes, comportando os cinco.",
+      "Total de R$ 800 para cinco hóspedes de 08/01 a 10/01/2027, dentro do teto.",
+      "Oferta e botão Reservar exibidos para os parâmetros confirmados; nenhuma restrição incompatível comprovada."
+    ],
+    "pendencias": [
+      "Reconfirmar disponibilidade e valor final, incluindo eventuais taxas.",
+      "Consultar regras integrais de ruído, horários e visitantes."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 800,
+    "por_pessoa_brl": 160,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "estrutura_conforto": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A cozinha coberta com mesa comprida facilita o almoço coletivo, mas quartos e sala são bastante básicos e o banheiro único limita o uso simultâneo. Não há climatização oferecida e o banho quente não é garantido.",
+      "pontos_positivos": [
+        "Mesa grande com bancos",
+        "Cozinha com fogão visível",
+        "Wi-Fi"
+      ],
+      "pontos_negativos": [
+        "Água quente e itens básicos listados como não oferecidos",
+        "Conforto térmico sem comprovação",
+        "Banheiro único"
+      ],
+      "evidencias": [
+        "Galeria: cozinha com bancada, fogão e mesa; sofá; banheiro com divisória de alvenaria",
+        "Comodidades: cozinha, Wi-Fi; ar-condicionado e água quente não oferecidos"
+      ]
+    },
+    "localizacao": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Os 800 m declarados permitem considerar a caminhada à praia, embora as idas e voltas frequentes exijam algum esforço. A UPA próxima é uma conveniência adicional; comércio e trajeto exato não foram demonstrados.",
+      "pontos_positivos": [
+        "Acesso à praia declarado",
+        "UPA próxima"
+      ],
+      "pontos_negativos": [
+        "Distância não é de frente para a praia"
+      ],
+      "evidencias": [
+        "Descrição integral: 800 metros da praia e 150 metros do UPA",
+        "Título Praia de Leste; cidade Pontal do Paraná"
+      ]
+    },
+    "lazer_convivencia": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A cozinha com churrasqueira e mesa comprida abre diretamente para o quintal com piscina, favorecendo almoço, conversa e lazer entre banhos de mar. A piscina é compacta e o espaço externo tem circulação limitada; a área coberta ajuda em caso de chuva.",
+      "pontos_positivos": [
+        "Piscina",
+        "Churrasqueira coberta",
+        "Mesa coletiva e integração com quintal"
+      ],
+      "pontos_negativos": [
+        "Piscina pequena e poucas espreguiçadeiras",
+        "TV não oferecida"
+      ],
+      "evidencias": [
+        "Galeria: piscina de fibra em área murada, duas cadeiras reclináveis e portas amplas para cozinha/churrasqueira",
+        "Comodidades: piscina e churrasqueira"
+      ]
+    },
+    "capacidade_distribuicao": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Três quartos e quatro camas aparentam permitir distribuir cinco pessoas sem depender da sala, mas há apenas um banheiro e parte das camas parece simples. A distribuição exata deve ser confirmada.",
+      "pontos_positivos": [
+        "Três quartos",
+        "Camas de casal e solteiro visíveis"
+      ],
+      "pontos_negativos": [
+        "Banheiro único",
+        "Distribuição formal das camas não capturada"
+      ],
+      "evidencias": [
+        "Texto complementar: 7 hóspedes, 3 quartos, 4 camas, 1 banheiro",
+        "Galeria: três ambientes de dormitório, um com duas camas"
+      ]
+    },
+    "conservacao_estetica": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A casa parece utilizável, porém há áreas com acabamento incompleto ou irregular, paredes externas marcadas e mobiliário básico. Não se pode concluir falta de limpeza apenas pela aparência.",
+      "pontos_positivos": [
+        "Piso e revestimentos funcionais",
+        "Área de convivência organizada"
+      ],
+      "pontos_negativos": [
+        "Acabamento irregular junto à abertura da sala",
+        "Muros e superfícies externas com marcas"
+      ],
+      "evidencias": [
+        "Galeria: sala com reboco aparente ao redor da abertura, cobertura exposta e muros marcados"
+      ]
+    },
+    "confiabilidade_anuncio": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Piscina, cozinha e churrasqueira são corroboradas pelas fotos, mas a descrição é curta, não há avaliações e a resposta em alguns dias ou mais dificulta esclarecer itens essenciais.",
+      "pontos_positivos": [
+        "Comodidades principais corroboradas visualmente",
+        "Três anos de hospedagem informados"
+      ],
+      "pontos_negativos": [
+        "Nenhuma avaliação",
+        "Resposta lenta",
+        "Regras integrais não capturadas"
+      ],
+      "evidencias": [
+        "Texto complementar: sem avaliações; responde em alguns dias ou mais",
+        "Galeria confirma piscina e churrasqueira"
+      ]
+    },
+    "custo_beneficio": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Por R$ 160 por pessoa, a piscina e a área de churrasco integrada acrescentam valor real às tardes, com R$ 200 de margem no orçamento. A estrutura básica, o banho quente não oferecido e a falta de avaliações impedem nota mais alta.",
+      "pontos_positivos": [
+        "R$ 200 abaixo do teto",
+        "Lazer integrado útil para o grupo"
+      ],
+      "pontos_negativos": [
+        "Concessões de conforto e confiabilidade"
+      ],
+      "evidencias": [
+        "Reserva: total R$ 800 para 5 hóspedes e 2 noites",
+        "Galeria: piscina e área coberta com churrasqueira"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Quintal murado",
+      "Piscina",
+      "Cozinha e churrasqueira cobertas",
+      "Sala",
+      "Três dormitórios aparentes",
+      "Banheiro"
+    ],
+    "observacoes": [
+      "Mesa comprida voltada ao quintal permite reunir o grupo.",
+      "Piscina de fibra ocupa parte significativa do quintal.",
+      "Acabamentos da sala e área externa são simples e irregulares."
+    ],
+    "limitacoes": [
+      "Não há medidas, inventário da cozinha nem confirmação visual de ventilação dos quartos.",
+      "Exclusividade da piscina não explicitada."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa simples com lazer integrado particularmente útil para as tardes do grupo.",
+    "experiencia_esperada": "Permite preparar almoço e permanecer conversando junto à piscina; o descanso e os banhos são mais básicos.",
+    "principais_pontos_positivos": [
+      "Piscina e churrasqueira próximas da mesa",
+      "Três quartos",
+      "Preço dentro do teto"
+    ],
+    "principais_pontos_negativos": [
+      "Banheiro único",
+      "Itens básicos e água quente não oferecidos",
+      "Sem avaliações"
+    ],
+    "diferenciais": [
+      "Integração direta entre cozinha, churrasqueira e piscina"
+    ],
+    "riscos": [
+      "Calor no verão, banho sem água quente garantida e demora para esclarecer dúvidas.",
+      "Detectores de fumaça e CO não informados."
+    ],
+    "divergencias": [
+      "Capacidade normalizada de 5 corresponde à consulta; texto integral anuncia 7."
+    ],
+    "pendencias": [
+      "Confirmar ventiladores, roupa de cama, banho quente, utensílios e uso exclusivo da piscina.",
+      "Confirmar trajeto à praia, horários e regras."
+    ]
+  },
+  "metodologia_version": "mateus-1.0.0"
+}

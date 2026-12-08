@@ -5,13 +5,12 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Oferta com botão Reservar para 08–10/01 e cinco hóspedes",
-      "Total capturado de R$ 960",
-      "Preferência por famílias não equivale a proibição de amigos"
+      "Oferta de reserva exibida para 5 hóspedes de 08 a 10/01/2027, total de R$ 960.",
+      "Capacidade anunciada permite cinco pessoas; não há proibição comprovada de convivência casual entre os hóspedes."
     ],
     "pendencias": [
-      "Confirmar aceitação do grupo de cinco amigos, silêncio e exclusividade das áreas",
-      "Verificar total final e disponibilidade atual"
+      "Preferência por famílias não equivale a proibição; confirmar aceitação dos cinco amigos e regras completas",
+      "Confirmar total final"
     ]
   },
   "preco_considerado": {
@@ -22,137 +21,131 @@
   },
   "criterios": {
     "estrutura_conforto": {
-      "nota": 7,
+      "nota": 7.5,
       "confianca": "alto",
       "provisorio": false,
-      "justificativa": "A cozinha equipada e a suíte climatizada favorecem refeições e recuperação após a praia. A área de jantar tem assentos úteis, mas a concentração do descanso em um ambiente e a cozinha na entrada reduzem a autonomia do grupo.",
+      "justificativa": "Cozinha com bancada contínua, armários e equipamentos variados favorece almoços coletivos; suíte climatizada e lavanderia tornam a estadia funcional. A cozinha na entrada e a concentração do descanso em um ambiente reduzem a independência dos usos.",
       "pontos_positivos": [
-        "Bancada com armários e fogão, geladeira e equipamentos de preparo",
-        "Climatização da suíte",
-        "Lavanderia e chuveiro externo declarados"
+        "Cozinha bem equipada",
+        "Split e ventilador de teto",
+        "Lavanderia e chuveiro externo"
       ],
       "pontos_negativos": [
-        "Cozinha separada do dormitório e junto à entrada",
-        "Itens básicos indicados como indisponíveis"
+        "Cozinha separada do quarto; circulação pela entrada"
       ],
       "evidencias": [
-        "Galeria: cozinha com bancada comprida, coifa, armários, geladeira e mesa",
-        "Descrição: suíte climatizada, cozinha equipada e segundo banheiro na entrada",
-        "Comentário de julho de 2026 elogia cozinha funcional"
+        "Galeria: cooktop, coifa, bancada, geladeira e mesa",
+        "Descrição: suíte climatizada e cozinha na entrada",
+        "Comentário de julho/2026 confirma cozinha funcional"
       ]
     },
     "localizacao": {
       "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Dez minutos a pé permitem idas e voltas razoavelmente fáceis, sem precisar mobilizar o carro a cada saída. O comércio próximo facilita preparar o almoço. Não há confirmação do trajeto exato.",
+      "justificativa": "Dez minutos a pé até a praia permitem retornos para almoço e banho sem depender do carro. Comércio próximo e estacionamento coberto declarado facilitam abastecimento.",
       "pontos_positivos": [
         "Praia acessível a pé",
-        "Supermercados e restaurantes declarados nas proximidades",
-        "Estacionamento coberto declarado"
+        "Supermercados e restaurantes próximos declarados",
+        "Estacionamento coberto"
       ],
-      "pontos_negativos": [],
+      "pontos_negativos": [
+        "Caminhada não é imediata à areia"
+      ],
       "evidencias": [
-        "Destaques: cerca de 10 minutos a pé até a Praia de Matinhos",
-        "Descrição menciona supermercado, restaurante e posto",
-        "Comentário de julho de 2026 relata proximidade do mar"
+        "Texto complementar: 10 minutos a pé à Praia de Matinhos",
+        "Descrição menciona supermercados, restaurantes e posto",
+        "Comentário de julho confirma proximidade"
       ]
     },
     "lazer_convivencia": {
-      "nota": 6,
+      "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "O jantar e o pátio permitem conversas e refeições em grupo, com churrasqueira e jardim declarados. As fotos não mostram uma área gourmet bem definida, e a mesa visível parece limitada para reunir todos com folga.",
+      "justificativa": "Mesa junto à cozinha e pátio coberto permitem conversar e preparar refeições mesmo com chuva. Churrasqueira, jardim e refeições externas declarados agregam utilidade, mas o espaço externo visto parece mais de circulação do que de lazer dedicado.",
       "pontos_positivos": [
-        "Pátio e jardim privativo declarados",
-        "Churrasqueira e refeições externas declaradas",
-        "Área coberta, TV e mesa de jantar"
+        "Churrasqueira e quintal declarados",
+        "Área de jantar coberta",
+        "TV e mobiliário externo declarados"
       ],
       "pontos_negativos": [
-        "Assentos coletivos modestos",
-        "Exclusividade de todas as áreas de entrada não esclarecida"
+        "Espaços externos pouco demonstrados como área de permanência"
       ],
       "evidencias": [
-        "Destaques: jardim privativo, pátio e área de churrasco",
-        "Galeria: mesa redonda com cadeiras, pátio de piso cerâmico e fechamentos de vidro",
-        "Descrição: acesso à cozinha e jardim"
+        "Galeria: mesa com cadeiras, pátio com fechamento em vidro",
+        "Comodidades: quintal privado, churrasqueira, jantar externo"
       ]
     },
     "capacidade_distribuicao": {
       "nota": 5.5,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Há camas suficientes sem exigir colchões extras, mas todos dividem uma única suíte. O segundo banheiro declarado aliviaria os banhos simultâneos, embora o cabeçalho contabilize apenas um.",
+      "provisorio": false,
+      "justificativa": "Há lugares de dormir suficientes sem necessidade evidente de colchões extras, mas todos dividem uma suíte, com pouca privacidade. O segundo banheiro descrito pode reduzir a fila de banho, se realmente disponível ao grupo.",
       "pontos_positivos": [
-        "Uma king, duas de casal e uma de solteiro declaradas",
-        "Quarto aparentemente amplo",
-        "Segundo banheiro e ducha externa descritos"
+        "King, duas camas de casal e uma de solteiro declaradas",
+        "Segundo banheiro descrito"
       ],
       "pontos_negativos": [
-        "Privacidade reduzida no dormitório único",
-        "Contagem de banheiros inconsistente"
+        "Um único quarto para cinco"
       ],
       "evidencias": [
-        "Texto complementar: 5 hóspedes, 1 quarto, 4 camas, 1 banheiro",
-        "Descrição: segundo banheiro na entrada",
-        "Galeria mostra camas próximas no mesmo ambiente"
+        "Galeria: várias camas no mesmo ambiente",
+        "Texto complementar: 1 quarto, 4 camas, 1 banheiro",
+        "Descrição: banheiro adicional na entrada"
       ]
     },
     "conservacao_estetica": {
       "nota": 6.5,
-      "confianca": "alto",
+      "confianca": "medio",
       "provisorio": false,
-      "justificativa": "O imóvel tem decoração doméstica simples, cozinha com marcenaria organizada e banheiro revestido. As fotos e os comentários recentes indicam bom cuidado, sem acabamento de destaque.",
+      "justificativa": "Móveis e acabamentos são simples, de estilos variados, mas a cozinha e o banheiro parecem funcionais e cuidados. Os relatos recentes de limpeza sustentam a impressão sem indicar acabamento superior.",
       "pontos_positivos": [
         "Cozinha organizada",
-        "Revestimentos e móveis aparentemente funcionais",
-        "Dois elogios recentes à limpeza"
+        "Banheiro revestido com box",
+        "Relatos de limpeza"
       ],
       "pontos_negativos": [
-        "Estética heterogênea e mobiliário simples"
+        "Estética heterogênea e mobiliário mais antigo"
       ],
       "evidencias": [
-        "Galeria: cozinha, suíte, banheiro com box e pátio",
-        "Avaliações de julho e setembro de 2026 elogiam limpeza e organização",
-        "Limpeza 4,8 no texto complementar"
+        "Galeria: armários amadeirados, banheiro revestido, camas simples",
+        "Comentários de julho e setembro de 2026 elogiam limpeza e cuidado"
       ]
     },
     "confiabilidade_anuncio": {
       "nota": 7.5,
       "confianca": "alto",
       "provisorio": false,
-      "justificativa": "O histórico de 19 avaliações e a anfitriã Superhost sustentam a oferta, com relatos recentes específicos. A exatidão 4,6 e a diferença na contagem dos banheiros justificam confirmar a configuração e privacidade.",
+      "justificativa": "Histórico de 19 avaliações e anfitriã responsiva corroboram funcionalidade e acolhimento. Exatidão de 4,6 e divergência na contagem de banheiros recomendam confirmação de acesso e privacidade.",
       "pontos_positivos": [
-        "4,74/19 avaliações",
-        "Superhost, resposta em até uma hora e taxa de 100%",
-        "Relatos recentes coerentes com cozinha e limpeza"
+        "Superhost, resposta 100% em até uma hora",
+        "Dois comentários recentes positivos"
       ],
       "pontos_negativos": [
-        "Detalhes da exclusividade e segundo banheiro ainda pouco claros"
+        "Contagem de banheiros ambígua"
       ],
       "evidencias": [
-        "Texto complementar: exatidão 4,6, comunicação 5,0, 79% cinco estrelas",
-        "Dois comentários de 2026",
-        "Cabeçalho e descrição divergem nos banheiros"
+        "Texto complementar: 4,74/19, exatidão 4,6, comunicação 5,0",
+        "Comentários de julho e setembro de 2026",
+        "Descrição versus cabeçalho de banheiros"
       ]
     },
     "custo_beneficio": {
-      "nota": 5.5,
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 960 (R$ 192 por pessoa) compra proximidade da praia, climatização e cozinha funcional, mas deixa apenas R$ 40 de margem. O dormitório único e o lazer pouco demonstrado tornam o preço razoável, sem grande vantagem.",
+      "justificativa": "R$ 960 (R$ 192 por pessoa) compra localização conveniente, climatização e boa cozinha, mas deixa só R$ 40 de folga e exige compartilhar um quarto. A convivência é útil, não excepcional.",
       "pontos_positivos": [
-        "Cozinha permite preparar refeições",
-        "Localização caminhável e climatização"
+        "Boa infraestrutura culinária",
+        "Praia a pé"
       ],
       "pontos_negativos": [
-        "Apenas R$ 40 abaixo do teto",
-        "Privacidade limitada para o valor"
+        "Preço quase no teto",
+        "Pouca privacidade"
       ],
       "evidencias": [
-        "Reserva: R$ 960 para cinco e duas noites",
-        "Galeria e descrição: suíte única e espaços comuns modestos",
-        "Detalhamento de taxas não capturado"
+        "Total confirmado no anúncio: R$ 960",
+        "Galeria e descrição da suíte única e cozinha"
       ]
     }
   },
@@ -161,51 +154,53 @@
     "ambientes_identificados": [
       "Cozinha",
       "Área de jantar",
-      "Dormitório compartilhado",
+      "Quarto coletivo",
       "Banheiro",
       "Pátio e entrada",
       "Fachada"
     ],
     "observacoes": [
-      "Cozinha com bancada extensa e armários favorece preparo coletivo, embora o espaço de circulação não seja totalmente visível.",
-      "Mesa redonda e assentos separados oferecem convivência básica.",
-      "Camas agrupadas no mesmo quarto; banheiro com box envidraçado.",
-      "Entrada pavimentada e fechamentos de vidro; cachorro visível na área externa."
+      "Cozinha equipada e com boa superfície de trabalho",
+      "Camas concentradas no mesmo cômodo",
+      "Pátio pavimentado e parcialmente protegido",
+      "Cão visível no pátio; comentário menciona cães"
     ],
     "limitacoes": [
-      "Foto de caminho para praia aparece na seção de quarto; outras fotos estão categorizadas incorretamente.",
-      "Churrasqueira e segundo banheiro não são identificáveis com segurança.",
-      "Não é possível confirmar áreas compartilhadas, ruído ou dimensões."
+      "Algumas fotos classificadas em ambientes incorretos",
+      "Churrasqueira e segundo banheiro não claramente demonstrados",
+      "Exclusividade efetiva das áreas de acesso não verificável"
     ]
   },
   "parecer": {
-    "resumo": "Hospedagem prática de praia, com boa cozinha e climatização, mas dormitório coletivo e preço próximo do limite.",
-    "experiencia_esperada": "Almoços preparados no imóvel e passeios a pé funcionam bem; a resenha tende a ocorrer na área de jantar ou pátio, com pouca separação no descanso.",
+    "resumo": "Hospedagem funcional, com boa cozinha e praia a pé, porém com dormitório coletivo.",
+    "experiencia_esperada": "Almoços e tardes são viáveis, com conforto térmico para descansar; a convivência deve respeitar a dinâmica da propriedade e a preferência familiar.",
     "principais_pontos_positivos": [
-      "Praia a 10 minutos a pé",
-      "Cozinha funcional e suíte climatizada",
+      "Cozinha equipada",
+      "Climatização",
+      "Proximidade da praia",
       "Histórico favorável"
     ],
     "principais_pontos_negativos": [
-      "Um único quarto",
-      "Preço quase no teto",
+      "Quarto único",
+      "Preço próximo ao teto",
       "Checkout antes das 10h"
     ],
     "diferenciais": [
-      "Chuveiro externo e segundo banheiro descritos",
-      "Jardim privativo declarado"
+      "Segundo banheiro e chuveiro externo descritos",
+      "Estacionamento coberto"
     ],
     "riscos": [
-      "Confirmar regras de convivência e eventual circulação da anfitriã ou animais nas áreas de acesso",
-      "Margem pequena para extras",
-      "Detectores não informados"
+      "Possível convivência com cães e circulação junto à anfitriã",
+      "Detectores de fumaça e CO não informados",
+      "Margem de orçamento pequena"
     ],
     "divergencias": [
-      "Cabeçalho indica um banheiro; descrição declara segundo banheiro externo.",
-      "Galeria agrupa imagens de fachada e quarto na seção de banheiro."
+      "Cabeçalho informa um banheiro, descrição informa segundo banheiro na entrada."
     ],
     "pendencias": [
-      "Confirmar segundo banheiro, exclusividade, roupa de cama e banho, regras integrais e total final."
+      "Confirmar exclusividade do pátio/cozinha e segundo banheiro",
+      "Confirmar aceitação do grupo de amigos e regras de silêncio",
+      "Confirmar taxas e disponibilidade"
     ]
   },
   "metodologia_version": "mateus-1.0.0"

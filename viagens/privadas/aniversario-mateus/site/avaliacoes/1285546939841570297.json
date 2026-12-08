@@ -5,12 +5,11 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Oferta de reserva exibida para cinco hóspedes, de 08 a 10/01/2027, por R$ 920.00.",
-      "Capacidade anunciada suficiente no texto complementar; nenhuma restrição capturada comprova incompatibilidade com a convivência casual dos cinco."
+      "Oferta de reserva para cinco pessoas de 08 a 10/01/2027, total de R$ 920.",
+      "Capacidade anunciada suficiente e nenhuma restrição comprovadamente incompatível com convivência casual dos cinco."
     ],
     "pendencias": [
-      "Confirmar disponibilidade e total final antes de reservar.",
-      "Consultar regras integrais, especialmente silêncio e utilização das áreas coletivas."
+      "Reconfirmar disponibilidade, total final e regras completas de ruído e utilização."
     ]
   },
   "preco_considerado": {
@@ -21,185 +20,182 @@
   },
   "criterios": {
     "estrutura_conforto": {
-      "nota": 4,
+      "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A cozinha apresenta equipamentos essenciais e mesa, mas o mobiliário e os acabamentos aparentam desgaste, e a sala acumula cama e sofá. A estrutura pode funcionar com concessões, sobretudo para cozinhar e descansar cinco pessoas.",
+      "justificativa": "Cozinha com fogão, geladeira, utensílios declarados e espaço de circulação parece funcional, mas a mesa é pequena e o mobiliário básico. Ventiladores e água quente são anunciados, sem comprovação do conforto no verão.",
       "pontos_positivos": [
-        "Fogão, refrigerador e armários visíveis",
-        "Mesa de jantar",
-        "Chuveiro externo declarado"
+        "Cozinha com utensílios declarados",
+        "Água quente e ventiladores portáteis",
+        "Ducha externa"
       ],
       "pontos_negativos": [
-        "Sala pouco funcional como ambiente coletivo",
-        "Sinais de desgaste em paredes",
-        "Um banheiro para cinco"
+        "Mesa pequena para cinco",
+        "Mobiliário simples e sinais de desgaste",
+        "Wi-Fi e itens básicos não oferecidos"
       ],
       "evidencias": [
-        "Galeria: cozinha com fogão e geladeira; sala com cama e sofá",
-        "Texto complementar: 1 banheiro e cozinha"
+        "Galeria: cozinha/jantar e sala",
+        "Lista de comodidades"
       ]
     },
     "localizacao": {
-      "nota": 6.5,
+      "nota": 7,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A localização no balneário Shangrilá e o acesso à praia anunciado são favoráveis. A praça a dez minutos a pé é referência útil, mas não permite inferir o tempo até a areia nem a facilidade de compras.",
+      "justificativa": "O acesso à praia anunciado e a Praça da Alvorada a cerca de 10 minutos a pé tornam a localização promissora para a rotina. A distância real da praia e proximidade de mercado não foram detalhadas; acesso direto no destaque não comprova pé na areia.",
       "pontos_positivos": [
         "Acesso à praia declarado",
-        "Praça da Alvorada a cerca de 10 minutos a pé",
-        "Estacionamento"
+        "Praça a 10 minutos a pé segundo destaque",
+        "Estacionamento declarado"
       ],
-      "pontos_negativos": [
-        "Percurso real à praia e comércio não demonstrado"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Destaques: acesso direto à praia e Praça da Alvorada a 10 min a pé",
-        "Descrição: perto de tudo",
-        "Galeria: entorno residencial"
+        "Título: balneário Shangrilá",
+        "Destaques e comodidade acesso à praia; sem metragem ou coordenadas"
       ]
     },
     "lazer_convivencia": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "O quintal gramado proporciona espaço para os cinco e há churrasqueira e área de jantar externa declaradas. A falta de documentação sobre assentos e cobertura, somada à sala ocupada por cama, limita a qualidade da resenha.",
+      "justificativa": "Quintal gramado amplo na aparência e churrasqueira declarada permitem convivência externa, mas a galeria não mostra área gourmet montada, assentos ou cobertura. A sala com cama reduz a qualidade da convivência interna.",
       "pontos_positivos": [
-        "Quintal aberto e amplo",
-        "Churrasqueira e pátio declarados",
-        "TV"
+        "Quintal gramado com árvores",
+        "Churrasqueira e jantar externo declarados",
+        "Sofá na sala"
       ],
       "pontos_negativos": [
-        "Sala com mobiliário e cama competindo pelo espaço",
-        "Área de churrasco e assentos externos não mostrados"
+        "Sem confirmação visual de churrasqueira ou mobiliário externo",
+        "Sala parcialmente ocupada por cama",
+        "Estrutura de chuva pouco demonstrada"
       ],
       "evidencias": [
-        "Galeria: gramado, sala com cama queen e sofá",
-        "Destaques: churrasqueira e área de jantar ao ar livre"
+        "Galeria: quintal e sala com cama queen",
+        "Destaques e lista de comodidades"
       ]
     },
     "capacidade_distribuicao": {
-      "nota": 6,
+      "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A configuração declarada permite acomodar cinco nos dois quartos sem necessariamente ocupar a cama da sala. Um único banheiro e a circulação junto aos móveis reduzem a comodidade, e o quarto com beliche não foi mostrado.",
+      "justificativa": "Dois quartos com duas camas de casal e beliche permitem acomodar cinco sem necessariamente usar a cama da sala, preservando convivência. Um banheiro e qualidade aparente modesta dos leitos limitam o conforto.",
       "pontos_positivos": [
-        "Dois quartos e beliche declarado",
-        "Cama queen adicional"
+        "Dois quartos e beliche declarados",
+        "Possibilidade de preservar a sala",
+        "Cama queen extra na sala"
       ],
       "pontos_negativos": [
         "Um banheiro",
-        "Quarto 1 não visível na galeria",
-        "Cama ocupa a sala mesmo sem uso"
+        "Quarto 1 e banheiro não mostrados"
       ],
       "evidencias": [
-        "Texto complementar: 8 hóspedes, casal e beliche no quarto 1, casal no quarto 2, queen na sala",
-        "Galeria: cama de casal e queen"
+        "Distribuição de camas no texto complementar",
+        "Galeria: quarto 2 e sala"
       ]
     },
     "conservacao_estetica": {
       "nota": 3.5,
-      "confianca": "alto",
+      "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Paredes com manchas, áreas de pintura incompleta e móveis com aparência desgastada indicam manutenção visual abaixo do aceitável. São sinais concretos, não apenas decoração simples; a origem das manchas não é determinável.",
+      "justificativa": "As fotos mostram paredes com manchas e reparos aparentes, acabamentos irregulares e mobiliário envelhecido. São sinais de conservação visual abaixo do básico esperado, sem permitir diagnosticar umidade ou condições de higiene.",
       "pontos_positivos": [
-        "Piso cerâmico e cozinha organizada em parte"
+        "Quintal com vegetação",
+        "Cozinha aparentemente funcional"
       ],
       "pontos_negativos": [
-        "Reparos aparentes e manchas em paredes",
-        "Mobiliário visualmente gasto"
+        "Paredes com manchas e áreas sem acabamento uniforme",
+        "Sofás e mobiliário com aspecto usado"
       ],
       "evidencias": [
-        "Galeria: parede da sala com grandes remendos e quarto com marcas na parede"
+        "Galeria: sala com áreas de reboco aparente e quarto com manchas nas paredes"
       ]
     },
     "confiabilidade_anuncio": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A anfitriã apresenta resposta rápida e o anúncio especifica camas, mas não há histórico de hóspedes e a descrição é curta. As fotos não permitem corroborar vários dos recursos coletivos.",
+      "justificativa": "A anfitriã tem resposta rápida e os horários são explícitos, mas não há avaliações e a descrição é genérica. Fotos parciais sustentam quintal e parte das camas, sem esclarecer o acesso direto à praia ou a estrutura externa.",
       "pontos_positivos": [
-        "Taxa de resposta de 100% em até 1h",
-        "Distribuição de camas clara"
+        "Resposta anunciada de 100% em até uma hora",
+        "Horários claros",
+        "Distribuição de camas descrita"
       ],
       "pontos_negativos": [
-        "Nenhuma avaliação",
-        "Descrição genérica",
-        "Banheiro e churrasqueira não fotografados"
+        "Sem avaliações",
+        "Descrição genérica e fotos incompletas"
       ],
       "evidencias": [
-        "Texto complementar: ainda não tem avaliações",
-        "Anfitriã desde 2024",
-        "Galeria: seis fotos"
+        "Texto complementar: sem avaliações, anfitriã há dois anos",
+        "Descrição e galeria"
       ]
     },
     "custo_beneficio": {
-      "nota": 4,
+      "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Por R$ 920 (R$ 184 por pessoa), a proximidade declarada da praia e o quintal são úteis, mas a condição aparente dos interiores e a pouca corroboração da infraestrutura tornam o valor pouco convincente próximo do teto.",
+      "justificativa": "R$ 920 (R$ 184 por pessoa) deixa apenas R$ 80 de margem. Quintal, localização promissora e checkout tardio ajudam, mas acabamento, estrutura coletiva pouco equipada e acesso à praia não quantificado limitam a vantagem pelo preço.",
       "pontos_positivos": [
-        "Acesso à praia e quintal",
-        "Checkout tardio"
+        "Checkout até 18h",
+        "Quintal e leitos suficientes declarados"
       ],
       "pontos_negativos": [
-        "Apenas R$ 80 de margem",
-        "Desgaste visual e pouca documentação"
+        "Pouca margem no orçamento",
+        "Conservação visual abaixo do esperado",
+        "Política pouco flexível após 24h"
       ],
       "evidencias": [
         "Reserva: R$ 920",
-        "Galeria: paredes e mobiliário desgastados",
-        "Destaques: churrasqueira e quintal"
+        "Galeria, regras e comodidades"
       ]
     }
   },
   "analise_visual": {
     "galeria_analisada": true,
     "ambientes_identificados": [
-      "Sala de estar com cama",
-      "Cozinha/área de jantar",
+      "Sala com cama queen",
+      "Cozinha e jantar",
       "Quarto 2",
-      "Quintal e exterior"
+      "Quintal e fachada"
     ],
     "observacoes": [
-      "Cozinha com circulação aparentemente suficiente e mesa plástica com poucas cadeiras visíveis.",
-      "Cama queen e sofá na sala restringem espaço livre de convivência.",
-      "Gramado amplo com árvores, sem estrutura coletiva claramente documentada.",
-      "Paredes com remendos e manchas, sem diagnóstico da causa."
+      "Sala combina sofá e cama, com paredes manchadas e reparos aparentes",
+      "Cozinha tem área de circulação razoável, armários e mesa plástica",
+      "Quintal gramado com árvores e cerca; sem área gourmet claramente configurada"
     ],
     "limitacoes": [
-      "Quarto 1, banheiro, churrasqueira e chuveiro externo não mostrados.",
-      "Fotos externas não estabelecem a distância à praia."
+      "Quarto 1, banheiro e churrasqueira não aparecem",
+      "Não se comprova privacidade do quintal, estado hidráulico ou causa das manchas"
     ]
   },
   "parecer": {
-    "resumo": "Casa de praia básica com quintal útil, mas conservação visual fraca e experiência interna limitada.",
-    "experiencia_esperada": "Pode atender a um grupo que fique bastante na praia e cozinhe refeições simples, com concessões em conforto e verificação prévia dos espaços externos.",
+    "resumo": "Casa de praia básica com quintal e capacidade suficiente, mas conservação aparente fraca e preço muito próximo do teto.",
+    "experiencia_esperada": "Permite preparar almoço e aproveitar o quintal, com checkout tardio favorável ao domingo; as tardes internas tendem a ser menos confortáveis.",
     "principais_pontos_positivos": [
-      "Quintal",
-      "Acesso à praia declarado",
-      "Checkout até 18h"
+      "Quintal e churrasqueira declarada",
+      "Checkout antes das 18h",
+      "Distribuição de camas suficiente"
     ],
     "principais_pontos_negativos": [
-      "Desgaste aparente",
-      "Um banheiro",
-      "Ausência de avaliações"
+      "Paredes com sinais de desgaste",
+      "Preço próximo do teto",
+      "Sem avaliações"
     ],
     "diferenciais": [
-      "Gramado e horário de saída tardio"
+      "Checkout tardio e possibilidade de deixar bagagem declarada"
     ],
     "riscos": [
-      "Monitores de ruído declarados; respeitar regras e confirmar horários",
-      "Cancelamento gratuito apenas por 24h, depois não reembolsável",
-      "Detectores não informados"
+      "Monitor de ruído anunciado; confirmar regras",
+      "Manchas e reparos nas paredes requerem esclarecimento",
+      "Cancelamento não reembolsável após 24h"
     ],
     "divergencias": [
-      "Campo hospedes_max=5; cabeçalho anuncia 8. A distribuição comporta os cinco."
+      "Capacidade estruturada de cinco versus oito no texto complementar; provável confusão com parâmetro da consulta.",
+      "Destaque diz acesso direto à praia; comodidade confirma apenas acesso a praia próxima, sem distância."
     ],
     "pendencias": [
-      "Confirmar estado das paredes e mobiliário, ventilação, banheiro e área de churrasco.",
-      "Confirmar distância real à praia, comércio e regras de uso do quintal.",
-      "Verificar preço final e condições de cancelamento."
+      "Confirmar percurso à praia e ao comércio, condição das paredes, banheiro, quarto 1 e estrutura de churrasqueira.",
+      "Confirmar regras de ruído, privacidade do quintal e itens de cama/banho."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

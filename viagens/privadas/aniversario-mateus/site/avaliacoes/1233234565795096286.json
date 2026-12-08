@@ -5,14 +5,13 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "5 hóspedes no cabeçalho do anúncio",
-      "Oferta de reserva para 08–10/01/2027, cinco pessoas, total R$ 546.",
-      "Nenhuma restrição capturada impede a convivência casual dos cinco."
+      "Oferta de reserva habilitada para cinco hóspedes de 08 a 10/01/2027, por R$ 546.00.",
+      "Cabeçalho do anúncio permite 5 hóspedes; não foi identificada restrição comprovadamente incompatível com a convivência casual."
     ],
     "pendencias": [
-      "Reconfirmar disponibilidade e total final, inclusive taxas obrigatórias.",
-      "Consultar regras integrais, horários de silêncio e condições de uso dos espaços.",
-      "Confirmar configuração de leitos e acesso à internet."
+      "Reconfirmar disponibilidade, total final e regras integrais de silêncio, horários e visitantes.",
+      "Confirmar reparos no fogão, chuveiro e air fryer, troca do colchão, ar, Wi-Fi e condições da vaga.",
+      "Checkout antes das 10h."
     ]
   },
   "preco_considerado": {
@@ -23,178 +22,185 @@
   },
   "criterios": {
     "estrutura_conforto": {
-      "nota": 5.5,
+      "nota": 3.5,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Estúdio compacto com cozinha e lavanderia organizadas, geladeira, ar-condicionado declarado e utensílios de café. A bancada curta e a configuração integrada limitam o preparo coletivo e o conforto durante tardes inteiras.",
+      "provisorio": false,
+      "justificativa": "A kitchenette e a lavadora seriam úteis, mas um relato detalhado aponta fogão enferrujado e lento, air fryer defeituosa, utensílios sujos e falha no chuveiro. A climatização é contraditória; o espaço compacto reduz a facilidade de cozinhar para cinco.",
       "pontos_positivos": [
-        "Ar-condicionado de 12000 BTU declarado",
-        "Lavanderia",
-        "Cozinha organizada"
+        "Geladeira grande e máquina de lavar visíveis",
+        "Lavadora elogiada por hóspede",
+        "Ventiladores portáteis anunciados"
       ],
       "pontos_negativos": [
-        "Bancada pequena",
-        "Espaço coletivo pouco demonstrado"
+        "Problemas relatados no preparo de refeições",
+        "Split não confirmado; lista indica indisponível",
+        "Espaço de preparo limitado"
       ],
       "evidencias": [
-        "Galeria: pia, fogão elétrico aparente, geladeira, máquina de lavar",
-        "Texto complementar: ar-condicionado e TV de 32 polegadas"
+        "Galeria: bancada pequena, geladeira, cafeteira e lavadora",
+        "avaliacao_1: fogão enferrujado, air fryer quebrada, utensílios sujos e chuveiro falhou",
+        "Descrição promete split 12000 BTU; lista o marca indisponível"
       ]
     },
     "localizacao": {
       "nota": 4,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A localização urbana próxima à região portuária e ao centro facilita serviços, mas os 25 minutos declarados até praias tornam idas e voltas frequentes pouco práticas. Meio de transporte e praia específica não foram esclarecidos.",
+      "justificativa": "A localização urbana perto da saída para Curitiba facilita chegada e retorno, mas 25 minutos até as praias dificultam a rotina de idas e voltas. Não há evidência específica de mercados próximos ou rota a pé.",
       "pontos_positivos": [
-        "Acesso ao centro e saída para Curitiba",
-        "Uma vaga em garagem"
+        "Acesso ao centro e saída para Curitiba declarados",
+        "Relatos de tranquilidade"
       ],
       "pontos_negativos": [
-        "Praias a 25 minutos declarados",
-        "Dependência provável de deslocamento motorizado"
+        "Praias a 25 min segundo descrição",
+        "Dependência provável de carro"
       ],
       "evidencias": [
-        "Texto complementar: região portuária, 25 min das praias, fácil acesso ao centro",
-        "Garagem de uma vaga"
+        "Descrição: região portuária, 25 min das praias",
+        "avaliacoes_1 e 3: local tranquilo",
+        "Texto complementar: localização 4,5/5"
       ]
     },
     "lazer_convivencia": {
       "nota": 3,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "O estúdio está orientado a dormir e preparar refeições rápidas. TV com streaming é uma alternativa de lazer, porém não há área coletiva confortável para cinco demonstrada nas fotos; a internet está contraditória.",
+      "provisorio": false,
+      "justificativa": "O estúdio é voltado ao descanso, com camas ocupando a área principal e cozinha compacta. TV com streaming é anunciada, mas não há área de sofá ou lazer coletivo demonstrada e Wi-Fi é contraditório.",
       "pontos_positivos": [
-        "TV com streaming declarada"
+        "TV com streaming anunciada",
+        "Mesa de jantar declarada"
       ],
       "pontos_negativos": [
-        "Ambiente dominado por camas",
-        "Convivência coletiva limitada"
+        "Pouca área livre para cinco",
+        "Sem espaço coletivo confortável demonstrado"
       ],
       "evidencias": [
-        "Galeria: quarto integrado à cozinha e lavanderia",
-        "Texto complementar: TV 32 polegadas; Wi-Fi indisponível apesar do título"
+        "Galeria: triliche e cama de casal no mesmo ambiente",
+        "Comodidades: TV, mesa de jantar e Wi-Fi indisponível"
       ]
     },
     "capacidade_distribuicao": {
-      "nota": 4.5,
+      "nota": 4,
       "confianca": "alto",
       "provisorio": false,
-      "justificativa": "Estúdio com cama de casal e estrutura de três níveis aparente pode comportar cinco, mas concentra todos no mesmo ambiente, com colchões extras declarados e um banheiro. É funcional para dormir, não confortável para privacidade.",
+      "justificativa": "A triliche e a cama de casal podem comportar cinco sem necessariamente usar o chão, mas concentram todo o grupo em um estúdio. Um relato concreto de colchão desconfortável e uso de colchões no chão compromete a qualidade do descanso.",
       "pontos_positivos": [
-        "Cama de casal e leitos em estrutura vertical",
-        "Cinco hóspedes anunciados"
+        "Três níveis de camas e cama de casal visíveis"
       ],
       "pontos_negativos": [
-        "Privacidade praticamente nula",
-        "Um banheiro",
-        "Arranjo dos cinco leitos a confirmar"
+        "Pouca privacidade",
+        "Colchão de casal criticado",
+        "Um banheiro"
       ],
       "evidencias": [
-        "Galeria: cama de casal e beliche/triliche aparente",
-        "Texto complementar: estúdio, 5 camas, colchões extras, 1 banheiro"
+        "Galeria: triliche e cama de casal",
+        "Texto complementar: estúdio, 5 hóspedes, 1 banheiro",
+        "avaliacao_1: colchão antigo e desconfortável e colchões usados no chão"
       ]
     },
     "conservacao_estetica": {
-      "nota": 6.5,
+      "nota": 4.5,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Pisos, paredes e cozinha parecem organizados, sem desgaste importante evidente nas imagens disponíveis. A cobertura restrita impede avaliar banheiro e áreas externas.",
+      "provisorio": false,
+      "justificativa": "O piso e a cozinha parecem visualmente organizados, mas a estrutura de madeira das camas e os colchões são básicos. O relato de ferrugem e utensílios sujos reduz a confiança na conservação funcional, sem provar que os problemas continuam.",
       "pontos_positivos": [
-        "Aparência limpa e organizada",
-        "Acabamentos simples coerentes"
+        "Piso e armários com aparência organizada"
       ],
       "pontos_negativos": [
-        "Cobertura visual restrita"
+        "Ferrugem e sujeira relatadas",
+        "Colchão e roupa de cama criticados"
       ],
       "evidencias": [
-        "Galeria: armários, revestimentos e área do quarto",
-        "Limpeza 4,6/5 no texto complementar"
+        "Galeria: móveis brancos e triliche de madeira simples",
+        "avaliacao_1: ferrugem, utensílios sujos e colchão antigo",
+        "Texto complementar: limpeza 4,6/5"
       ]
     },
     "confiabilidade_anuncio": {
-      "nota": 6,
-      "confianca": "medio",
+      "nota": 4.5,
+      "confianca": "alto",
       "provisorio": false,
-      "justificativa": "Histórico razoável, anfitrião experiente e responsivo, mas a internet anunciada no título aparece indisponível na lista e precisa ser esclarecida. Só dois comentários foram capturados, ambos favoráveis.",
+      "justificativa": "O anfitrião tem histórico amplo e comunicação elogiada, mas o anúncio promete ar e Wi-Fi que aparecem indisponíveis na lista. A avaliação de três estrelas descreve divergências diretamente relevantes entre a cama e a cozinha prometidas e a experiência real.",
       "pontos_positivos": [
-        "35 avaliações",
-        "Anfitrião com 421 avaliações e média 4,73",
-        "Responde em até 1 h"
+        "35 avaliações, nota 4,6",
+        "Taxa de resposta 100% e comunicação elogiada"
       ],
       "pontos_negativos": [
-        "Contradição sobre Wi-Fi",
-        "Amostra textual curta"
+        "Contradições em climatização, Wi-Fi e cama nova",
+        "Relato específico de falhas de cozinha e sono"
       ],
       "evidencias": [
-        "Texto complementar: 4,6/5; título WiFi versus indisponível; comentários maio e junho/2026"
+        "Título e descrição versus comodidades indisponíveis",
+        "avaliacao_1 e avaliacao_2",
+        "Texto complementar: anfitrião com 421 avaliações e média 4,73"
       ]
     },
     "custo_beneficio": {
-      "nota": 5.5,
+      "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 546 (R$ 109,20 por pessoa) oferecem margem de R$ 454 e estrutura básica climatizada, mas a localização e o estúdio sem convivência ampla reduzem o valor para o roteiro principal.",
+      "justificativa": "R$ 546 (R$ 109,20 por pessoa) deixam R$ 454 do teto, e estacionamento e lavanderia são úteis. Contudo, as deficiências relatadas de sono e cozinha e a distância da praia comprometem justamente as funções principais da viagem.",
       "pontos_positivos": [
-        "Preço baixo com margem ampla",
-        "Cozinha e climatização"
+        "Folga financeira",
+        "Garagem gratuita anunciada e lavadora"
       ],
       "pontos_negativos": [
-        "Deslocamentos recorrentes à praia",
-        "Pouco espaço coletivo"
+        "Risco de gastos com refeições fora se cozinha falhar",
+        "Conforto e lazer limitados"
       ],
       "evidencias": [
-        "Reserva: R$ 546",
-        "Descrição: 25 min das praias",
-        "Galeria: estúdio compacto"
+        "Reserva: total R$ 546",
+        "avaliacao_1: problemas de cozinha e cama",
+        "Descrição: 25 min das praias"
       ]
     }
   },
   "analise_visual": {
     "galeria_analisada": true,
     "ambientes_identificados": [
-      "Cozinha",
-      "Lavanderia",
-      "Área do quarto"
+      "Cozinha compacta",
+      "Lavanderia integrada",
+      "Área de dormir do estúdio"
     ],
     "observacoes": [
-      "Cozinha linear com bancada curta e máquina próxima.",
-      "Leitos verticais e cama de casal concentram a acomodação em ambiente único.",
-      "Piso e mobiliário aparentam organização."
+      "Triliche e cama de casal ocupam a maior parte do ambiente de dormir.",
+      "Geladeira de tamanho doméstico e lavadora são úteis, mas a bancada é estreita.",
+      "A galeria não mostra claramente uma sala coletiva separada."
     ],
     "limitacoes": [
-      "Sem fotos do banheiro, garagem ou exterior.",
-      "Não é possível confirmar número de leitos montados, utensílios ou área de refeições."
+      "Cinco fotos; banheiro, garagem e TV não demonstrados.",
+      "Split não identificável com segurança; funcionamento dos equipamentos não verificável."
     ]
   },
   "parecer": {
-    "resumo": "Estúdio econômico de passagem, com estrutura útil para repouso, mas pouco alinhado às tardes de convivência e retornos frequentes da praia.",
-    "experiencia_esperada": "Dormir e preparar almoço simples é viável; os deslocamentos e a concentração de cinco no estúdio são as maiores concessões.",
+    "resumo": "Estúdio econômico com lavanderia, mas sinais de desconforto e contradições que prejudicam o roteiro principal.",
+    "experiencia_esperada": "Funcionaria sobretudo como dormitório; a preparação do almoço e a permanência dos cinco poderiam ser frustrantes caso persistam os problemas relatados.",
     "principais_pontos_positivos": [
-      "Preço baixo",
-      "Ar-condicionado",
-      "Lavanderia e garagem"
+      "Lavadora",
+      "Garagem gratuita declarada",
+      "Anfitrião responsivo"
     ],
     "principais_pontos_negativos": [
-      "Estúdio compacto",
-      "Praias a 25 minutos declarados",
-      "Wi-Fi contraditório"
+      "Cozinha e colchão criticados",
+      "Praia distante",
+      "Convivência reduzida"
     ],
     "diferenciais": [
-      "Self check-in e vaga de garagem"
+      "Lavanderia na acomodação"
     ],
     "riscos": [
-      "Privacidade limitada",
-      "Checkout antes das 10h",
-      "Conectividade incerta"
+      "Falhas de equipamentos relatadas",
+      "Ar e Wi-Fi incertos",
+      "Detectores não oferecidos segundo lista"
     ],
     "divergencias": [
-      "Título anuncia Wi-Fi; lista de indisponíveis no texto complementar o nega.",
-      "Quartos nulo no campo estruturado; cabeçalho esclarece que é estúdio."
+      "Título anuncia Wi-Fi e ar; ambos listados como indisponíveis.",
+      "Cama de casal box nova declarada, mas foto mostra estrutura de madeira e hóspede critica colchão antigo.",
+      "Garagem gratuita e paga aparecem simultaneamente na lista."
     ],
     "pendencias": [
-      "Confirmar Wi-Fi, montagem dos leitos e itens da cozinha.",
-      "Confirmar regras integrais e acesso efetivo às praias."
+      "Confirmar reparos no fogão, chuveiro e air fryer, troca do colchão, ar, Wi-Fi e condições da vaga.",
+      "Checkout antes das 10h."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

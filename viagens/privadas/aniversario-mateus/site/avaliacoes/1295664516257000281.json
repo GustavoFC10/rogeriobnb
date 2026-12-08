@@ -5,12 +5,12 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Oferta de reserva exibida para cinco hóspedes, de 08 a 10/01/2027, por R$ 811.00.",
-      "Capacidade anunciada suficiente no texto complementar; nenhuma restrição capturada comprova incompatibilidade com a convivência casual dos cinco."
+      "Oferta de R$ 811 para cinco pessoas e duas noites, de 08 a 10/01/2027, com botão Reservar exibido.",
+      "Capacidade anunciada suficiente para cinco; nenhuma restrição comprovadamente incompatível com a rotina casual."
     ],
     "pendencias": [
-      "Confirmar disponibilidade e total final antes de reservar.",
-      "Consultar regras integrais, especialmente silêncio e utilização das áreas coletivas."
+      "Confirmar acesso efetivo à cozinha para preparar almoço; checkout antes das 11h.",
+      "Reconfirmar disponibilidade, preço final com taxas e regras integrais de ruído e uso das áreas."
     ]
   },
   "preco_considerado": {
@@ -22,141 +22,144 @@
   "criterios": {
     "estrutura_conforto": {
       "nota": 4.5,
-      "confianca": "alto",
+      "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Cozinha básica com fogão, refrigerador e utensílios visíveis permite preparar almoço, mas é também usada como dormitório. A mesa é pequena, há um banheiro e o anúncio informa que água quente e itens básicos não são oferecidos; isso reduz conforto coletivo.",
+      "justificativa": "Há fogão, geladeira, utensílios e ventiladores portáteis, mas a cozinha também funciona como dormitório, a mesa é pequena e o banheiro tem relato de demora no fornecimento de água. A funcionalidade para almoço de cinco depende de confirmar a autorização de uso da cozinha.",
       "pontos_positivos": [
-        "Fogão, geladeira e utensílios visíveis",
-        "Ventilador portátil visível",
-        "Estacionamento e Wi-Fi"
+        "Utensílios e móveis necessários relatados",
+        "Ventiladores portáteis",
+        "Ducha externa"
       ],
       "pontos_negativos": [
-        "Cozinha acumula função de dormitório",
-        "Mesa pequena para cinco",
-        "Água quente e itens básicos declarados indisponíveis"
+        "Cozinha ocupada por cama",
+        "Mesa pequena",
+        "Água quente não oferecida e chuveiro criticado"
       ],
       "evidencias": [
-        "Descrição: cozinha com utensílios básicos e cama de casal",
-        "Galeria: mesa pequena, cozinha, cama e ventilador",
-        "Texto complementar: indisponível água quente e itens básicos"
+        "Descrição integral",
+        "Galeria da cozinha/quarto e banheiro",
+        "Comentário de abril de 2026",
+        "Lista de comodidades contraditória"
       ]
     },
     "localizacao": {
       "nota": 7.5,
       "confianca": "alto",
       "provisorio": false,
-      "justificativa": "Os 600 m declarados e cerca de dez minutos a pé até a praia favorecem idas e voltas frequentes. Supermercado próximo e estacionamento no terreno ajudam a rotina, embora não haja comprovação de outros serviços específicos.",
+      "justificativa": "Os 600 metros declarados e a estimativa de dez minutos a pé tornam viável voltar da praia para refeições e descanso. O supermercado próximo e os relatos de comércio e tranquilidade reforçam a conveniência, embora não seja uma localização imediatamente à beira-mar.",
       "pontos_positivos": [
-        "Praia a 600 m/10 min a pé",
+        "Praia acessível a pé",
         "Supermercado próximo",
-        "Estacionamento no quintal"
+        "Quintal para estacionar"
       ],
       "pontos_negativos": [
-        "Retornos a pé exigem caminhada moderada"
+        "Caminhada de cerca de dez minutos em cada deslocamento"
       ],
       "evidencias": [
-        "Descrição: 600 m e supermercado",
-        "Destaques: 10 min a pé até Praia do Leste",
-        "avaliacoes_2 e 3: cinco quadras e proximidade de praia/comércio"
+        "Descrição: 600 m",
+        "Destaque: dez minutos até Praia do Leste",
+        "Comentários de agosto e outubro de 2026"
       ]
     },
     "lazer_convivencia": {
       "nota": 3.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A configuração privilegia dormir e refeições básicas. O quintal tem espaço, mas é descrito como estacionamento e fica em propriedade com a anfitriã e outra unidade; não há estrutura coletiva confortável demonstrada para passar tardes juntos.",
+      "justificativa": "O quintal é amplo, mas apresentado como estacionamento e compartilhamento não esclarecido. A cozinha com cama, mesa pequena e ausência declarada de TV deixam pouca estrutura comprovada para resenha de cinco pessoas em tardes ou dias chuvosos.",
       "pontos_positivos": [
         "Quintal amplo",
-        "Acesso exclusivo à unidade"
+        "Wi-Fi",
+        "Possibilidade de conversar no espaço externo, se autorizado"
       ],
       "pontos_negativos": [
-        "Mesa interna pequena",
-        "Área de dormir integrada à cozinha",
-        "Privacidade externa limitada pelo conjunto de unidades"
+        "Espaço coletivo interno limitado",
+        "TV não oferecida",
+        "Outras residências no terreno"
       ],
       "evidencias": [
-        "Descrição: quintal para estacionamento, casa da anfitriã na frente e outra locação ao lado",
-        "Galeria: pátio de estacionamento e cozinha/dormitório",
-        "Legenda: acesso exclusivo aos quartos e banheiro"
+        "Galeria de interior e quintal",
+        "Descrição integral",
+        "Lista de comodidades"
       ]
     },
     "capacidade_distribuicao": {
-      "nota": 4.5,
+      "nota": 5,
       "confianca": "alto",
       "provisorio": false,
-      "justificativa": "Há seis lugares de dormir declarados, suficientes para cinco, mas o segundo espaço chamado quarto é na prática uma cozinha com cama de casal. Isso reduz privacidade e obriga conciliar horários de sono e preparo de refeições. Um banheiro atende todo o grupo.",
+      "justificativa": "Quatro camas oferecem seis lugares nominais, suficientes para cinco, mas um dos quartos é também a cozinha. A concentração de quatro lugares no primeiro quarto e o único banheiro reduzem privacidade e dificultam uso simultâneo.",
       "pontos_positivos": [
-        "Camas suficientes sem colchões improvisados declarados",
-        "Entrada privativa"
+        "Duas camas de casal e duas de solteiro",
+        "Capacidade anunciada de seis"
       ],
       "pontos_negativos": [
-        "Um dormitório integra a cozinha",
-        "Um banheiro para cinco",
-        "Circulação e privacidade limitadas"
+        "Cozinha usada como dormitório",
+        "Um banheiro",
+        "Colchão de casal muito mole segundo hóspede"
       ],
       "evidencias": [
-        "Descrição: 1 quarto com casal e 2 solteiros, cozinha com casal",
-        "Texto complementar: 2 quartos, 4 camas, 1 banheiro",
-        "Galeria: camas próximas da área de cozinha"
+        "Texto complementar e distribuição de camas",
+        "Galeria dos quartos",
+        "Comentário de abril de 2026"
       ]
     },
     "conservacao_estetica": {
       "nota": 6,
       "confianca": "alto",
       "provisorio": false,
-      "justificativa": "O acabamento é simples e o mobiliário modesto, mas não se observam sinais claros de degradação grave. A limpeza e a organização são consistentemente elogiadas e compensam a estética básica.",
+      "justificativa": "Acabamentos e mobiliário são modestos, mas a aparência funcional e os elogios recorrentes à limpeza e organização sustentam conservação satisfatória. O relato de colchão muito mole e chuveiro lento impede nota mais alta.",
       "pontos_positivos": [
-        "Limpeza reiteradamente elogiada",
-        "Utensílios e ambientes aparentemente organizados"
+        "Limpeza 5,0",
+        "Organização elogiada",
+        "Pisos aparentemente íntegros"
       ],
       "pontos_negativos": [
-        "Mobiliário e acabamentos básicos",
-        "Ambientes pouco diferenciados esteticamente"
+        "Móveis simples e colchão criticado",
+        "Chuveiro com demora relatada"
       ],
       "evidencias": [
-        "Galeria: piso, móveis e banheiro simples",
-        "avaliacoes_1, 2 e 5: limpeza e organização",
-        "Texto complementar: limpeza 5,0"
+        "Galeria",
+        "Comentários de fevereiro a outubro de 2026",
+        "Texto complementar"
       ]
     },
     "confiabilidade_anuncio": {
-      "nota": 8.5,
+      "nota": 8,
       "confianca": "alto",
       "provisorio": false,
-      "justificativa": "O histórico robusto e os relatos recentes sustentam a confiabilidade, sobretudo limpeza, localização e atendimento. A descrição esclarece a cama na cozinha e as residências próximas, embora o rótulo de dois quartos possa induzir expectativa diferente e a água quente mereça confirmação.",
+      "justificativa": "Histórico de 50 avaliações, média 4,94, Superhost e comentários específicos sobre acolhimento, limpeza e fidelidade às fotos sustentam forte confiança. A contradição sobre a cozinha é material para esta viagem, devendo ser resolvida sem presumir que o erro seja do anfitrião.",
       "pontos_positivos": [
-        "4,94 em 50 avaliações",
-        "Superhost e preferido dos hóspedes",
-        "Comentários recentes consistentes"
+        "Histórico amplo e positivo",
+        "Exatidão 4,9",
+        "Coanfitriã muito elogiada"
       ],
       "pontos_negativos": [
-        "Rótulo de dois quartos exige leitura da descrição",
-        "Apenas seis comentários disponíveis na captura"
+        "Lista de comodidades marca cozinha como indisponível apesar da descrição e fotos",
+        "Taxa de resposta 83%"
       ],
       "evidencias": [
-        "Texto complementar: anfitrião 93 avaliações, média 4,96",
-        "Seis comentários de 2026 com cinco estrelas",
-        "Descrição explícita da cozinha com cama"
+        "Texto complementar e dez comentários estruturados",
+        "Lista de comodidades",
+        "Descrição integral e galeria"
       ]
     },
     "custo_beneficio": {
-      "nota": 5.5,
-      "confianca": "alto",
+      "nota": 6,
+      "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 811 (R$ 162,20 por pessoa) deixa R$ 189 de folga e oferece localização prática e limpeza bem corroborada. Entretanto, a cozinha-dormitório, um banheiro e lazer coletivo reduzido fazem a proposta mais adequada como base de descanso que como lugar para passar tardes.",
+      "justificativa": "R$ 811 (R$ 162,20 por pessoa) preserva R$ 189 de folga e oferece localização prática e histórico forte. Entretanto, a distribuição improvisada e o lazer modesto reduzem a vantagem para um grupo que passará tardes no imóvel; o uso da cozinha é condição importante.",
       "pontos_positivos": [
-        "Preço abaixo do teto com margem",
-        "Praia e supermercado próximos",
-        "Histórico favorável"
+        "Folga de R$ 189",
+        "Praia e mercado próximos",
+        "Histórico consistente"
       ],
       "pontos_negativos": [
-        "Concessões de privacidade e convivência",
-        "Itens básicos e água quente declarados indisponíveis"
+        "Pouca área coletiva",
+        "Cozinha e dormitório integrados",
+        "Confirmação de cozinha necessária"
       ],
       "evidencias": [
-        "Reserva: total R$ 811",
-        "Descrição e galeria: cama na cozinha",
-        "Texto complementar e comentários: limpeza e proximidade"
+        "Total capturado R$ 811",
+        "Descrição, fotos e comentários"
       ]
     }
   },
@@ -164,54 +167,54 @@
     "galeria_analisada": true,
     "ambientes_identificados": [
       "Quarto principal",
-      "Cozinha/dormitório",
+      "Cozinha com cama de casal",
       "Banheiro",
       "Corredor",
-      "Quintal e acesso lateral",
-      "Fotos e mapas da praia"
+      "Quintal e fachada"
     ],
     "observacoes": [
-      "Quarto principal reúne várias camas, reduzindo circulação livre.",
-      "Cama de casal ocupa parte do espaço que contém cozinha e mesa.",
-      "Cozinha compacta com fogão, geladeira e utensílios organizados em prateleiras.",
-      "Quintal predominantemente destinado à circulação e estacionamento; acesso lateral exclusivo informado."
+      "Quarto principal contém várias camas próximas, com circulação limitada.",
+      "Cama de casal aparece junto da cozinha equipada com fogão, geladeira, pia e utensílios.",
+      "Mesa pequena e pouca área de assentos coletivos demonstrada.",
+      "Banheiro compacto com chuveiro e pia; quintal amplo de piso simples, com outras construções próximas.",
+      "Fotos de praia e mapas não estabelecem vista do imóvel."
     ],
     "limitacoes": [
-      "Mosaico reduzido limita análise de detalhes e leitura dos mapas.",
-      "A imagem de chuveiro não comprova fornecimento de água quente.",
-      "Não se verifica exclusividade do quintal nem mobiliário externo adicional."
+      "Mosaicos pequenos e repetidos; não permitem verificar dimensões, aquecimento da água ou exclusividade do quintal.",
+      "Fotos agrupadas sob quarto 2 incluem banheiro e cozinha; classificação não representa dois dormitórios convencionais."
     ]
   },
   "parecer": {
-    "resumo": "Base de praia limpa e bem avaliada, porém com distribuição mais próxima de alojamento básico do que de casa voltada à convivência.",
-    "experiencia_esperada": "O grupo pode dormir, cozinhar e caminhar até a praia, mas passar tardes dentro do imóvel exigiria aceitar espaço coletivo restrito e pouca separação entre dormir e cozinhar.",
+    "resumo": "Hospedagem simples com localização prática e anfitriões bem avaliados, mas com espaços de convivência limitados e cozinha que também serve como dormitório.",
+    "experiencia_esperada": "Adequada para dormir e ir à praia; cozinhar e conversar com cinco pessoas é possível se o uso da cozinha estiver confirmado, mas exige concessões de espaço e privacidade.",
     "principais_pontos_positivos": [
-      "Acesso a pé à praia e mercado",
-      "Atendimento e limpeza elogiados",
-      "Estacionamento no quintal"
+      "Praia e supermercado próximos",
+      "Histórico de limpeza e acolhimento",
+      "Camas suficientes",
+      "Estacionamento amplo"
     ],
     "principais_pontos_negativos": [
-      "Cama dentro da cozinha",
-      "Um banheiro e água quente não oferecida segundo anúncio",
-      "Convivência externa pouco estruturada"
+      "Cozinha com cama",
+      "Um banheiro",
+      "Estrutura coletiva reduzida"
     ],
     "diferenciais": [
-      "Entrada exclusiva da unidade em terreno com outras moradias"
+      "Hospitalidade de Roseli corroborada por muitos hóspedes"
     ],
     "riscos": [
-      "Privacidade externa limitada",
-      "Necessidade de levar itens básicos e confirmar banho quente",
-      "Detectores não informados"
+      "Cozinha consta como não oferecida",
+      "Chuveiro com demora e água quente não anunciada",
+      "Proximidade da casa da anfitriã e outra locação"
     ],
     "divergencias": [
-      "Campo hospedes_max=5, cabeçalho anuncia 6.",
-      "Anúncio classifica 2 quartos, mas descrição e fotos mostram segundo dormitório integrado à cozinha.",
-      "Campo de comodidades não lista cozinha entre as disponíveis, mas descrição e fotos corroboram sua existência."
+      "Lista de comodidades indica cozinha indisponível, mas descrição, fotos e comentários indicam cozinha e utensílios.",
+      "Campo estruturado indica cinco hóspedes; cabeçalho do texto complementar informa seis, suficiente em ambos.",
+      "Segundo quarto anunciado é também a cozinha."
     ],
     "pendencias": [
-      "Confirmar fornecimento de água quente, roupa de cama, toalhas e ventilação.",
-      "Confirmar uso do quintal, regras de ruído e eventuais espaços de convivência.",
-      "Confirmar praia e percurso efetivo, checkout e total final."
+      "Confirmar autorização e equipamentos disponíveis na cozinha.",
+      "Confirmar uso do quintal e regras de convivência, água quente e enxoval.",
+      "Confirmar distribuição e estado dos colchões."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

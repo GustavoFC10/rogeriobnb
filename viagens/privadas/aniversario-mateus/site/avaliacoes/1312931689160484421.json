@@ -5,15 +5,12 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Oferta de reserva exibida para cinco hóspedes, 08–10/01/2027, por R$ 880 no total.",
-      "Capacidade anunciada de cinco; nenhuma restrição comprovadamente incompatível com refeições e convivência casual dos hóspedes."
+      "Anúncio de acomodação inteira para cinco hóspedes, com oferta de reserva habilitada para 08–10/01/2027 e total de R$ 880 na captura.",
+      "Não foi identificada restrição comprovadamente incompatível com a convivência casual dos cinco hóspedes."
     ],
     "pendencias": [
       "Reconfirmar disponibilidade e total final com taxas antes de reservar.",
-      "Consultar regras integrais, silêncio e condições de utilização dos espaços.",
-      "Confirmar distância e caminho até a praia, comércio, climatização dos quartos e tipos de cama.",
-      "Confirmar se há chuveiro aquecido apesar da indicação de água quente indisponível, itens básicos e horário de checkout.",
-      "Check-in depois das 15h; confirmar horário limite."
+      "Confirmar regras integrais de convivência, ruído e horários."
     ]
   },
   "preco_considerado": {
@@ -26,184 +23,186 @@
     "estrutura_conforto": {
       "nota": 6.5,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Cozinha tradicional com fogão, geladeira e micro-ondas permite preparar refeições, e ar-condicionado anunciado ajuda no verão. A sala é mobiliada, porém a mesa ocupa parte da circulação; um banheiro e água quente listada como indisponível reduzem conforto.",
+      "provisorio": false,
+      "justificativa": "Cozinha doméstica com geladeira, fogão e micro-ondas e bom apoio de utensílios corroborado por hóspedes. Ar-condicionado anunciado favorece o descanso, mas a sala é apertada para circulação coletiva e a água quente não é oferecida.",
       "pontos_positivos": [
-        "Cozinha com eletrodomésticos essenciais",
         "Ar-condicionado anunciado",
+        "Cozinha equipada e chuveiro externo",
         "Sofás e mesa de jantar"
       ],
       "pontos_negativos": [
-        "Um banheiro para cinco",
-        "Água quente e itens básicos listados como indisponíveis"
+        "Um banheiro; água quente não oferecida",
+        "Climatização por ambiente não especificada"
       ],
       "evidencias": [
-        "Galeria: cozinha com fogão, micro-ondas e geladeira; banheiro com box",
-        "Comodidades: ar-condicionado; água quente indisponível",
-        "Avaliação 1: casa equipada"
+        "Galeria: geladeira, fogão, micro-ondas, armários e sofás",
+        "Comodidades: ar-condicionado e chuveiro externo; água quente indisponível",
+        "Avaliações 1 e 4 confirmam utensílios"
       ]
     },
     "localizacao": {
-      "nota": 5.5,
-      "confianca": "baixo",
+      "nota": 6.5,
+      "confianca": "medio",
       "provisorio": true,
-      "justificativa": "O acesso à praia e a área residencial tranquila perto de Pontal do Sul são favoráveis, mas não há distância nem percurso verificáveis para as idas e voltas. A nota de localização dos hóspedes é positiva, sem esclarecer a logística.",
+      "justificativa": "Há evidência de praia próxima e acesso fácil em área residencial de Pontal do Paraná. A distância não é quantificada e não há confirmação de comércio caminhável, o que deixa a frequência de idas e voltas menos previsível.",
       "pontos_positivos": [
-        "Acesso à praia anunciado",
-        "Relato de fácil acesso",
-        "Área residencial tranquila descrita"
+        "Acesso à praia declarado",
+        "Proximidade da praia relatada por hóspedes",
+        "Estacionamento gratuito"
       ],
       "pontos_negativos": [],
       "evidencias": [
-        "Destaque: perto de Pontal do Sul e acesso à praia",
-        "Avaliação 2: fácil acesso",
-        "Texto complementar: localização 4,7"
+        "Destaque: área residencial tranquila perto de Pontal do Sul",
+        "Avaliações 2 e 3: fácil acesso e praia próxima",
+        "Texto complementar: localização 4,7/5"
       ]
     },
     "lazer_convivencia": {
       "nota": 7,
-      "confianca": "alto",
+      "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A varanda coberta com várias redes e churrasqueira fixa cria um espaço de convivência utilizável mesmo com sol forte ou chuva moderada. Sala com vários assentos e jardim complementam as tardes; a área de refeições externa não está demonstrada.",
+      "justificativa": "A varanda coberta com redes e churrasqueira oferece um espaço de convivência utilizável mesmo sem piscina. O jardim acrescenta ambiente agradável, enquanto a sala interna possui vários assentos, embora o espaço ao redor da mesa seja limitado.",
       "pontos_positivos": [
         "Varanda coberta com redes",
         "Churrasqueira de alvenaria",
-        "Sala com múltiplos assentos",
-        "Jardim arborizado"
+        "Sala com diversos assentos",
+        "Jardim"
       ],
       "pontos_negativos": [
-        "Não se vê mesa coletiva junto à churrasqueira"
+        "Mesa interna e passagem relativamente compactas",
+        "Apoio de mesa junto à churrasqueira não demonstrado"
       ],
       "evidencias": [
-        "Galeria: redes sob cobertura, churrasqueira, jardim e sala com sofás",
-        "Descrição: acomodação tranquila"
+        "Galeria: varanda com redes e churrasqueira, jardim e três peças de assento",
+        "Avaliação 4 confirma espaço para redes",
+        "TV e Wi-Fi anunciados"
       ]
     },
     "capacidade_distribuicao": {
       "nota": 6.5,
       "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Três camas em dois quartos parecem suficientes para cinco se a configuração de dois leitos duplos e um individual se confirmar. O quarto com duas camas tem circulação mais limitada e um banheiro concentra o banho de todos.",
+      "provisorio": true,
+      "justificativa": "A galeria sugere duas camas no primeiro quarto e uma de casal no segundo, arranjo possivelmente suficiente para cinco sem colchões improvisados. A circulação junto às camas é limitada e todos compartilham um banheiro.",
       "pontos_positivos": [
         "Dois quartos",
         "Três camas anunciadas",
-        "Banheiro com box"
+        "Camas convencionais aparentes"
       ],
       "pontos_negativos": [
-        "Um banheiro",
-        "Tipos exatos das camas do primeiro quarto não confirmados"
+        "Um banheiro para cinco",
+        "Largura das camas do primeiro quarto não confirmada"
       ],
       "evidencias": [
-        "Capacidade: cinco hóspedes, dois quartos, três camas",
-        "Galeria: duas camas no quarto 1 e cama de casal aparente no quarto 2"
+        "Capacidade: 5 hóspedes, 2 quartos, 3 camas, 1 banheiro",
+        "Galeria: duas superfícies de dormir no quarto 1, cama de casal no quarto 2"
       ]
     },
     "conservacao_estetica": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Casa com estética tradicional e mobiliário de madeira e tecidos estampados, visualmente coerente e aparentemente cuidada. Acabamentos antigos não constituem por si só desgaste relevante.",
+      "justificativa": "Casa de estilo tradicional com mobiliário de madeira e decoração doméstica coerente. A aparência é cuidada, ainda que acabamentos e móveis sejam antigos e simples; relatos confirmam limpeza.",
       "pontos_positivos": [
-        "Jardim decorado",
-        "Ambientes organizados e mobiliados",
-        "Limpeza elogiada"
+        "Organização e limpeza corroboradas",
+        "Jardim decorado e varanda acolhedora"
       ],
       "pontos_negativos": [
-        "Acabamentos e mobiliário de padrão antigo"
+        "Acabamentos e mobiliário sem diferenciação de qualidade"
       ],
       "evidencias": [
-        "Galeria: sala, cozinha, dormitórios, banheiro e jardim",
-        "Avaliação 2: tudo bem limpo; limpeza 5,0"
+        "Galeria: móveis de madeira, estofados, jardim e banheiro com box",
+        "Avaliações 2 e 4 elogiam limpeza",
+        "Texto complementar: limpeza 5,0"
       ]
     },
     "confiabilidade_anuncio": {
-      "nota": 7,
+      "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Sete avaliações máximas e os dois relatos disponíveis sustentam limpeza e equipamento; anfitrião responsivo. A descrição curta deixa informações importantes para a rotina sem detalhamento.",
+      "justificativa": "Os quatro comentários disponíveis são específicos e coerentes com a cozinha e os espaços de descanso visíveis. A nota máxima em sete avaliações é promissora, mas o histórico ainda é pequeno e a descrição pouco detalhada.",
       "pontos_positivos": [
-        "5/5 em sete avaliações",
-        "Resposta de 100% em poucas horas",
-        "Relatos positivos sobre equipamento e recepção"
+        "5,0/5 em sete avaliações",
+        "Comunicação e exatidão 5,0",
+        "Resposta de 100% e elogios ao acolhimento"
       ],
       "pontos_negativos": [
-        "Apenas dois comentários capturados",
-        "Descrição pouco detalhada"
+        "Histórico pequeno",
+        "Descrição curta e checkout não capturado"
       ],
       "evidencias": [
-        "Texto complementar: exatidão e comunicação 5,0",
-        "Avaliações 1 e 2",
-        "Anfitrião: dois anos"
+        "Avaliações 1–4",
+        "Anfitrião: dois anos, resposta em poucas horas",
+        "Texto complementar: exatidão 5,0"
       ]
     },
     "custo_beneficio": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 880 (R$ 176 por pessoa) deixa R$ 120 de margem e compra uma casa com varanda, redes e churrasqueira interessantes para o grupo. A logística de praia indefinida e a água quente indisponível impedem uma vantagem mais forte.",
+      "justificativa": "R$ 880 (R$ 176 por pessoa) compram uma casa com cozinha equipada e varanda agradável para reunir o grupo. A margem de R$ 120 é útil, mas o único banheiro, a falta de água quente e a distância não quantificada da praia limitam a vantagem.",
       "pontos_positivos": [
-        "Espaço coberto de convivência",
-        "Cozinha funcional e climatização anunciada"
+        "Cozinha funcional",
+        "Varanda, redes e churrasqueira",
+        "Ar-condicionado anunciado"
       ],
       "pontos_negativos": [
-        "Acesso prático à praia por confirmar",
-        "Água quente e itens básicos indisponíveis"
+        "Margem de orçamento moderada",
+        "Água quente não oferecida"
       ],
       "evidencias": [
-        "Reserva: R$ 880",
-        "Galeria: varanda, redes e churrasqueira",
-        "Comodidades e descrição"
+        "Reserva: total de R$ 880",
+        "Galeria e comentários sobre utensílios e redes",
+        "Lista de comodidades"
       ]
     }
   },
   "analise_visual": {
     "galeria_analisada": true,
     "ambientes_identificados": [
-      "Sala de estar/jantar",
+      "Sala de estar e jantar",
       "Cozinha",
-      "Quarto 1",
-      "Quarto 2",
+      "Dois quartos",
       "Banheiro",
-      "Varanda",
+      "Varanda coberta",
       "Churrasqueira",
       "Jardim"
     ],
     "observacoes": [
-      "Sofás e mesa de jantar compartilham espaço; cozinha tradicional equipada.",
-      "Varanda com múltiplas redes e churrasqueira integrada à cobertura favorece descanso coletivo.",
-      "Quartos simples; jardim com árvores e decoração."
+      "Sala com sofá e poltronas ao redor de mesa de madeira, com passagem estreita.",
+      "Cozinha doméstica com eletrodomésticos essenciais e armários.",
+      "Varanda sombreada com redes e churrasqueira, adequada a descanso e conversa.",
+      "Banheiro com box e quartos com camas convencionais."
     ],
     "limitacoes": [
-      "Ângulo do quarto 1 não permite determinar largura exata das camas.",
-      "Climatização, funcionamento do chuveiro e assentos externos não plenamente verificáveis."
+      "Sem confirmação visual da climatização ou da largura de todas as camas.",
+      "Fotos não mostram a rota até a praia nem apoio completo à churrasqueira."
     ]
   },
   "parecer": {
-    "resumo": "Casa tradicional e acolhedora, especialmente adequada para tardes de rede e churrasqueira, com logística de praia ainda indefinida.",
-    "experiencia_esperada": "Almoço preparado na cozinha e convivência na varanda são viáveis; confirmar o trajeto até a praia e o banho de cinco pessoas.",
+    "resumo": "Chalé residencial acolhedor com bons espaços de descanso e convivência; a logística de praia e o arranjo das camas merecem confirmação.",
+    "experiencia_esperada": "Permite almoço doméstico, tardes na varanda e conversas em redes; um único banheiro exige organização nos retornos da praia.",
     "principais_pontos_positivos": [
-      "Varanda coberta e churrasqueira",
-      "Cozinha equipada",
-      "Ar-condicionado anunciado"
+      "Varanda com churrasqueira e redes",
+      "Cozinha equipada e ar-condicionado declarado",
+      "Relatos positivos de limpeza e acolhimento"
     ],
     "principais_pontos_negativos": [
-      "Distância da praia não informada",
-      "Um banheiro e água quente indisponível",
-      "Descrição pouco detalhada"
+      "Apenas um banheiro e água quente não oferecida",
+      "Distância da praia sem medida",
+      "Checkout indefinido"
     ],
     "diferenciais": [
-      "Varanda com várias redes e jardim decorado"
+      "Varanda coberta e jardim com atmosfera de casa de praia"
     ],
     "riscos": [
-      "Detectores não informados na seção de segurança.",
-      "Não há confirmação de checkout, o que também impede planejar com precisão a manhã de domingo."
+      "Detectores não informados",
+      "Conforto dos cinco depende da largura das camas e da climatização disponível"
     ],
     "divergencias": [],
     "pendencias": [
-      "Confirmar distância e caminho até a praia, comércio, climatização dos quartos e tipos de cama.",
-      "Confirmar se há chuveiro aquecido apesar da indicação de água quente indisponível, itens básicos e horário de checkout.",
-      "Check-in depois das 15h; confirmar horário limite.",
-      "Conferir regras completas e total final, inclusive eventuais taxas; oferta válida apenas na captura."
+      "Confirmar distância e caminho à praia, comércio e regras de ruído",
+      "Confirmar checkout, camas, roupas de cama e água quente",
+      "Revalidar preço e disponibilidade"
     ]
   },
   "metodologia_version": "mateus-1.0.0"

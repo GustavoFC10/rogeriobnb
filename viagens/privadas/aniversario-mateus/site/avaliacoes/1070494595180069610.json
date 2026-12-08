@@ -5,12 +5,12 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Cabeçalho do texto complementar anuncia 6 hóspedes, comportando os cinco solicitados.",
-      "Total capturado de R$ 978.00 para 08–10/01/2027 e cinco hóspedes, dentro do teto.",
-      "Oferta exibida com botão Reservar habilitado; nenhuma restrição incompatível comprovada."
+      "Oferta confirmada de R$ 978 com desconto, para as datas e cinco hóspedes.",
+      "Cabeçalho admite seis hóspedes e botão Reservar está habilitado.",
+      "Não há restrição comprovadamente incompatível com resenha tranquila."
     ],
     "pendencias": [
-      "Revalidar disponibilidade, total final com taxas e regras integrais de ruído e ocupação antes de reservar."
+      "Confirmar total final, regras de ruído e visitantes e se o grupo aceita logística de praia não demonstrada."
     ]
   },
   "preco_considerado": {
@@ -21,133 +21,131 @@
   },
   "criterios": {
     "estrutura_conforto": {
-      "nota": 7.5,
-      "confianca": "medio",
+      "nota": 8,
+      "confianca": "alto",
       "provisorio": false,
-      "justificativa": "Cozinha aberta e varanda favorecem o preparo de refeições sem isolar quem cozinha; dois banheiros e quartos equipados dão boa autonomia. O caráter rústico não compromete a funcionalidade aparente, mas climatização interna não está demonstrada.",
+      "justificativa": "Cozinha amplamente equipada, refeições sob cobertura, dois banheiros e ventiladores permitem uso coletivo confortável. Avaliações confirmam organização e completude. A ausência de ar-condicionado não invalida a ventilação e sombra, embora o desempenho térmico no verão não esteja comprovado.",
       "pontos_positivos": [
-        "Cozinha com bancada e espaço de refeições",
-        "Dois banheiros",
-        "Estacionamento e Wi-Fi",
-        "Varanda coberta ventilada"
+        "Cozinha completa com forno, micro-ondas e utensílios",
+        "Dois banheiros com água quente",
+        "Ventiladores e roupa de cama"
       ],
       "pontos_negativos": [
-        "Conforto térmico dos quartos não confirmado",
-        "Toalhas devem ser levadas"
+        "Levar toalhas",
+        "Sem lavadora"
       ],
       "evidencias": [
-        "Galeria: cozinha com bancada e armários, dois banheiros, varanda aberta",
-        "Descrição: roupa de cama fornecida; levar toalhas e repelente",
-        "Comentário de novembro/2026: casa completa, confortável e organizada"
+        "Lista de 45 comodidades",
+        "Descrição e galeria: cozinha e varanda integradas, banheiros",
+        "Avaliação 5: casa completa, organizada e confortável"
       ]
     },
     "localizacao": {
       "nota": 3.5,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "A localização em meio à Mata Atlântica é atraente para descansar, mas não oferece acesso à praia demonstrado. Para a rotina de idas e voltas ao mar, a base rural é pouco conveniente; a mercearia próxima ajuda no almoço.",
+      "provisorio": false,
+      "justificativa": "A localização em meio à mata em Morretes oferece mercearia a pé e comércio a poucos minutos de carro, mas não demonstra acesso prático ao litoral para as repetidas idas e voltas da rotina principal. O contexto rural é uma concessão importante para uma viagem centrada na praia; o rio não substitui automaticamente o mar.",
       "pontos_positivos": [
         "Mercearia acessível a pé segundo descrição",
         "Acesso rodoviário descrito como fácil",
-        "Tranquilidade corroborada"
+        "Centro histórico a 15 km/17 min de carro"
       ],
       "pontos_negativos": [
-        "Nenhum acesso prático à praia marítima demonstrado",
-        "Centro de Morretes a 15 km"
+        "Localização de campo, sem acesso à praia comprovado",
+        "Deslocamento ao litoral não documentado"
       ],
       "evidencias": [
-        "Descrição integral: centro histórico a cerca de 17 minutos de carro, comércio próximo",
-        "Texto complementar: Morretes; localização exata após reserva",
-        "Comentários confirmam natureza e acesso ao rio, não ao mar"
+        "Descrição integral: Morretes, mercearia, centro a 15 km e 17 min",
+        "Texto complementar: localização exata após reserva"
       ]
     },
     "lazer_convivencia": {
       "nota": 9,
       "confianca": "alto",
       "provisorio": false,
-      "justificativa": "O rio de acesso exclusivo, redes, área coberta de refeições e vegetação transformam a casa em atração própria e permitem várias formas de convivência dos cinco, inclusive em chuva moderada. Não depende de piscina ou jogos para entregar lazer diferenciado.",
+      "justificativa": "O rio privativo acessível pelo quintal, as redes, a varanda ampla coberta, a mesa coletiva e a churrasqueira tornam a casa uma atração própria. O espaço permite longas tardes de conversa, refeições e jogos, inclusive com chuva moderada sob a cobertura.",
       "pontos_positivos": [
-        "Rio privativo acessível pelo quintal",
+        "Rio particular e acesso exclusivo à área externa",
         "Varanda ampla com redes e mesa",
-        "Área externa natural",
-        "Estrutura de fogo/churrasco aparente"
+        "Churrasqueira, jogos de tabuleiro e quintal"
       ],
       "pontos_negativos": [
-        "Lazer no rio depende de condições seguras e clima"
+        "Lazer no rio sujeito às condições da água e do tempo"
       ],
       "evidencias": [
-        "Descrição: acesso exclusivo à área externa e ao rio",
-        "Galeria: redes, mesa comprida, curso d’água e estrutura externa de preparo",
-        "Comentários de novembro/2026 destacam facilidade de acesso ao rio e experiência"
+        "Descrição: acesso exclusivo e caminho até o rio",
+        "Galeria: rio, redes, mesa sob varanda, churrasqueira e área externa",
+        "Comentários confirmam facilidade de acesso ao rio e qualidade da experiência"
       ]
     },
     "capacidade_distribuicao": {
       "nota": 8,
       "confianca": "alto",
       "provisorio": false,
-      "justificativa": "Duas camas de casal e duas de solteiro em dois quartos acomodam cinco sem colchões no chão, desde que um par compartilhe cama. Dois banheiros facilitam o retorno simultâneo dos passeios.",
+      "justificativa": "Dois quartos com duas camas cada acomodam cinco sem colchões improvisados, com compartilhamento de uma cama de casal ou queen. Dois banheiros tornam o uso simultâneo confortável; a privacidade é boa, embora não sejam quartos individuais.",
       "pontos_positivos": [
-        "Quatro camas convencionais",
-        "Dois quartos e dois banheiros",
+        "Uma queen, uma casal e duas de solteiro",
+        "Dois banheiros",
         "Roupa de cama fornecida"
       ],
       "pontos_negativos": [
-        "Dois quartos limitam privacidade individual"
+        "Compartilhamento de quartos"
       ],
       "evidencias": [
-        "Texto complementar: queen e solteiro no quarto 1; casal e solteiro no quarto 2",
-        "Galeria: dois dormitórios e dois banheiros"
+        "Texto complementar: distribuição explícita das quatro camas",
+        "Galeria: quartos e banheiros separados"
       ]
     },
     "conservacao_estetica": {
-      "nota": 8,
+      "nota": 8.5,
       "confianca": "alto",
       "provisorio": false,
-      "justificativa": "A madeira, o paisagismo natural e as áreas abertas dão identidade acolhedora. Interiores simples parecem cuidados, e os relatos reforçam conservação e limpeza.",
+      "justificativa": "Madeira, vegetação integrada, varanda aconchegante e banheiros claros criam estética rústica coerente e agradável. Relatos de cuidado e limpeza sustentam a impressão, sem depender apenas da apresentação fotográfica.",
       "pontos_positivos": [
-        "Identidade rústica coerente",
-        "Ambientes organizados",
-        "Limpeza fortemente corroborada"
+        "Ambientes claros e organizados",
+        "Varanda de madeira com integração à natureza",
+        "Limpeza muito bem corroborada"
       ],
       "pontos_negativos": [],
       "evidencias": [
-        "Galeria: estrutura de madeira, quartos claros e banheiros revestidos",
-        "Texto complementar: limpeza 5,0; hóspedes elogiam organização e cuidado"
+        "Galeria: madeira, redes, quartos e banheiros organizados",
+        "Texto complementar: limpeza 5/5",
+        "Comentário 4: lugar charmoso e bem cuidado"
       ]
     },
     "confiabilidade_anuncio": {
       "nota": 9,
       "confianca": "alto",
       "provisorio": false,
-      "justificativa": "Histórico amplo, avaliações recentes detalhadas e coerência entre fotos e descrição sustentam bem a promessa de refúgio natural. As regras integrais não foram capturadas, uma pendência da coleta.",
+      "justificativa": "As 56 avaliações, a nota 4,95 e os relatos recentes confirmam rio, conforto, organização e atendimento. A anfitriã responde prontamente inclusive a imprevistos, segundo comentário. A amostra de seis não é o histórico completo, mas há forte convergência.",
       "pontos_positivos": [
-        "56 avaliações, 4,95",
-        "Superhost e resposta em até uma hora",
-        "Relatos recentes coerentes com o rio e a hospitalidade"
+        "Superhost e preferido dos hóspedes",
+        "Comentários específicos e convergentes",
+        "Resposta em até uma hora e taxa de 100%"
       ],
       "pontos_negativos": [],
       "evidencias": [
-        "Texto complementar: 95% de cinco estrelas, exatidão 4,9, comunicação 5,0",
-        "Comentários de setembro a novembro/2026 e recentes",
-        "Galeria corrobora os principais diferenciais"
+        "Texto complementar: 56 avaliações, 95% cinco estrelas e 5% quatro",
+        "Exatidão 4,9; comunicação 5,0",
+        "Seis comentários capturados com nota 5"
       ]
     },
     "custo_beneficio": {
-      "nota": 5.5,
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 978 (R$ 195,60 por pessoa) compra uma experiência natural superior e boa estrutura, mas quase esgota o teto e não resolve a rotina de praia. É um valor justificável pelo refúgio, com vantagem limitada para este aniversário.",
+      "justificativa": "Por R$ 978 (R$ 195,60 por pessoa), a estrutura e o rio exclusivo são diferenciais reais, mas sobram apenas R$ 22 e a localização não atende bem à prioridade de praia. O valor é defensável para a experiência de natureza, com concessão relevante no roteiro pretendido.",
       "pontos_positivos": [
-        "Lazer privativo diferenciado",
-        "Boa acomodação para cinco"
+        "Lazer diferenciado e estrutura completa",
+        "Desconto confirmado de R$ 57"
       ],
       "pontos_negativos": [
-        "Apenas R$ 22 de margem no teto",
-        "Deslocamentos à praia não esclarecidos"
+        "Margem mínima no orçamento",
+        "Logística de praia não demonstrada"
       ],
       "evidencias": [
-        "Reserva: total de R$ 978, antes do desconto R$ 1.035, parâmetros confirmados",
-        "Descrição e galeria: rio e varanda; localização em Morretes"
+        "Quadro de reserva: R$ 978, antes R$ 1.035",
+        "Descrição e comentários sobre rio e localização"
       ]
     }
   },
@@ -155,49 +153,51 @@
     "galeria_analisada": true,
     "ambientes_identificados": [
       "Cozinha",
-      "Área de jantar coberta",
+      "Área de jantar e varanda",
       "Dois quartos",
       "Dois banheiros",
-      "Pátio/varanda",
-      "Quintal e rio"
+      "Pátio e redes",
+      "Quintal e área de rio"
     ],
     "observacoes": [
-      "Mesa coletiva e circulação aberta adequadas ao grupo.",
-      "Redes e área coberta integram a natureza ao convívio.",
-      "Quartos simples com camas convencionais e banheiros revestidos."
+      "Varanda larga e coberta integra preparo de refeições, mesa e descanso.",
+      "Quartos claros e banheiros funcionais; madeira e vegetação dão unidade estética.",
+      "Rio, trilhas e áreas de banho aparecem nas fotos e são corroborados pelos hóspedes.",
+      "Área coletiva permite permanência prolongada sem depender da praia."
     ],
     "limitacoes": [
-      "Galeria não permite aferir climatização, condições do rio em janeiro ou equipamento completo da cozinha."
+      "Fotos não permitem verificar segurança das correntezas, profundidade ou condições do rio em chuva."
     ]
   },
   "parecer": {
-    "resumo": "Refúgio de natureza muito agradável, porém com localização pouco alinhada à prioridade de praia marítima.",
-    "experiencia_esperada": "Almoços e tardes no imóvel seriam um ponto forte; idas frequentes à praia não têm logística comprovada.",
+    "resumo": "Casa de campo muito bem corroborada e excelente para convivência, mas com localização pouco alinhada à rotina de praia.",
+    "experiencia_esperada": "Almoços e tardes no imóvel seriam especialmente agradáveis; o grupo teria redes, jogos, churrasqueira e rio. Para manter o foco litorâneo, seria preciso verificar deslocamentos e aceitar a concessão logística.",
     "principais_pontos_positivos": [
-      "Rio de acesso exclusivo",
-      "Varanda coletiva",
-      "Dois banheiros e histórico forte"
+      "Rio particular e varanda de convivência",
+      "Cozinha bem equipada, dois banheiros e quatro camas",
+      "Histórico de hóspedes fortemente positivo"
     ],
     "principais_pontos_negativos": [
-      "Acesso ao mar não demonstrado",
+      "Sem logística de praia comprovada",
       "Preço quase no teto",
-      "Necessidade de levar toalhas"
+      "Necessidade de levar toalhas e repelente"
     ],
     "diferenciais": [
-      "Rio privativo e ambiente de Mata Atlântica"
+      "Acesso exclusivo ao rio e natureza",
+      "Checkout até 18h e check-in após 8h"
     ],
     "riscos": [
-      "Condições de banho no rio e insetos; seguir orientações locais",
-      "Eventuais taxas adicionais podem ultrapassar o teto"
+      "Condições do rio e chuva devem ser verificadas",
+      "Detectores não oferecidos segundo lista",
+      "Desconto pode mudar"
     ],
     "divergencias": [
-      "Campo normalizado de capacidade indica 5, mas o cabeçalho declara 6; ambos permitem cinco.",
-      "Busca registrava 55 avaliações, texto posterior registra 56; atualização compatível com capturas distintas."
+      "Capacidade estruturada 5 versus cabeçalho 6; provável confusão com consulta.",
+      "Coleta original tinha 55 avaliações, captura 56; atualização temporal compatível."
     ],
     "pendencias": [
-      "Confirmar trajeto até praia marítima e climatização dos quartos",
-      "Confirmar taxas e regras de silêncio; checkout até 18h informado.",
-      "Confirmar proteção contra fumaça e monóxido de carbono; detectores não oferecidos ou não informados na captura."
+      "Confirmar trajeto e tempo até praia de interesse",
+      "Confirmar regras de convivência, segurança do rio, condições do acesso e total final."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

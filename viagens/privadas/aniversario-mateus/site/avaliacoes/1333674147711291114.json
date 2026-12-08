@@ -5,12 +5,12 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Oferta de reserva habilitada na captura de 07/12/2026 para 08–10/01/2027, cinco hóspedes, total R$ 840.",
-      "Capacidade anunciada comporta cinco hóspedes.",
-      "Não há proibição comprovada de convivência casual entre os hóspedes."
+      "Oferta de reserva exibida para cinco hóspedes, de 08/01/2027 a 10/01/2027, por R$ 840.00.",
+      "Capacidade anunciada comporta cinco pessoas; nenhuma restrição comprovadamente incompatível com a convivência casual dos cinco."
     ],
     "pendencias": [
-      "Confirmar regras completas, checkout, taxas finais e disponibilidade atual."
+      "Reconfirmar preço final com taxas e disponibilidade.",
+      "Confirmar regras integrais de silêncio e utilização dos espaços."
     ]
   },
   "preco_considerado": {
@@ -24,183 +24,184 @@
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Cozinha separada e equipada segundo anúncio, com geladeira e fogão visíveis, facilita o almoço. Sala com poucos assentos confortáveis e um banheiro simples limitam o uso simultâneo; água quente consta como indisponível.",
+      "justificativa": "Cozinha separada com bancada, fogão e geladeira permite preparar almoço sem ocupar a sala. Ventiladores ajudam no verão, mas os assentos são simples e o banheiro único sem água quente anunciada limita o conforto após os passeios.",
       "pontos_positivos": [
-        "Cozinha funcional e jantar separado",
-        "Wi-Fi e máquina de lavar declarados",
-        "Ventilador visível no quarto"
+        "Cozinha funcional e mesa de jantar",
+        "Ventiladores de teto e portáteis declarados",
+        "Lavadora e Wi-Fi"
       ],
       "pontos_negativos": [
-        "Um banheiro",
-        "Água quente e itens básicos indicados indisponíveis",
-        "Sala com mobiliário limitado"
+        "Banheiro único",
+        "Água quente e itens básicos listados como não oferecidos",
+        "Mobiliário simples"
       ],
       "evidencias": [
-        "Galeria: cozinha, jantar, sala e banheiro",
-        "Destaques: forno, fogão e liquidificador",
-        "Texto complementar: comodidades"
+        "Galeria: cozinha azulejada, geladeira, fogão, sala com sofás e banheiro com box.",
+        "Comodidades: ventiladores, forno, utensílios, lavadora; água quente indisponível."
       ]
     },
     "localizacao": {
-      "nota": 4,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Rio do Nunes oferece natureza e comércio declarado nas proximidades, mas a proposta é fluvial e não há evidência de acesso conveniente à praia marítima. Isso limita a rotina de praia repetida, sem invalidar o lazer de rio.",
+      "nota": 4.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A localização favorece descanso junto ao rio e oferece comércio mencionado pelo anfitrião, mas não demonstra acesso conveniente a praia marítima. Para idas e voltas frequentes ao mar, a logística permanece incerta; o rio é um atrativo distinto, não um substituto automático.",
       "pontos_positivos": [
-        "Mercado, bares e lanchonetes declarados próximos",
-        "Passeios de caiaque nas proximidades",
-        "Estacionamento no local"
+        "Mercado, bares e lanchonetes mencionados",
+        "Entorno natural e passeios de caiaque próximos"
       ],
       "pontos_negativos": [
-        "Acesso a praia marítima não demonstrado; localização voltada ao rio"
+        "Localização voltada ao rio, sem acesso marítimo demonstrado"
       ],
       "evidencias": [
-        "Descrição integral: Rio do Nunes em Antonina",
-        "Destaques de acesso ao lago e passeios de caiaque"
+        "Descrição integral: Rio do Nunes, Antonina, próximo a comércio e caiaques.",
+        "Destaques: às margens do Rio do Nunes; nenhuma distância de praia registrada."
       ]
     },
     "lazer_convivencia": {
-      "nota": 7.5,
+      "nota": 7,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Varanda coberta ampla e mesa de madeira favorecem churrasco e resenha de cinco mesmo com chuva. Jardim, redes e ambiente natural ampliam o lazer; fotos de rio e caiaques não demonstram que sejam exclusivos ou incluídos.",
+      "justificativa": "A varanda coberta com mesa e bancos, jardim e churrasqueira declarada criam um espaço convidativo para almoçar e conversar mesmo sob chuva leve. A natureza enriquece as tardes, mas os caiaques fotografados não estão confirmados como parte da hospedagem.",
       "pontos_positivos": [
-        "Varanda coberta com mesa e bancos",
-        "Churrasqueira, quintal e rede declarados",
-        "Ambiente de natureza"
+        "Varanda coberta e mobiliada",
+        "Quintal, rede e churrasqueira declarados",
+        "Contato com a natureza"
       ],
       "pontos_negativos": [
-        "Sala interna com poucos assentos",
-        "Exclusividade e inclusão do lazer aquático não confirmadas"
+        "Sala com poucos assentos confortáveis para cinco",
+        "Uso e exclusividade do acesso à água não esclarecidos"
       ],
       "evidencias": [
-        "Galeria: pátio, exterior e fotos adicionais",
-        "Destaques: churrasco, rede e área de jantar externa"
+        "Galeria: pátio comprido com mesa e bancos, vegetação e imagens do rio.",
+        "Comodidades: rede, área de jantar externa, churrasqueira, quintal."
       ]
     },
     "capacidade_distribuicao": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "As camas declaradas oferecem lugares suficientes sem exigir colchões extras necessariamente, mas estão concentradas em um único quarto e um banheiro atende todos. A foto parcial não comprova a circulação com todas as camas montadas.",
+      "justificativa": "As camas declaradas permitem dividir os cinco sem depender necessariamente de colchões no chão, mas há apenas um quarto e um banheiro. A concentração dos leitos reduz privacidade e pode tornar a circulação apertada.",
       "pontos_positivos": [
         "Duas camas de casal e duas de solteiro declaradas",
-        "Alternativas de sofá-cama e colchões"
+        "Opções adicionais de descanso"
       ],
       "pontos_negativos": [
         "Um quarto compartilhado",
-        "Um banheiro",
-        "Privacidade reduzida"
+        "Um banheiro para cinco"
       ],
       "evidencias": [
-        "Texto complementar: um quarto, cinco camas, um banheiro",
-        "Distribuição detalhada de camas e redes",
-        "Galeria: quarto parcialmente mostrado"
+        "Texto complementar: 6 hóspedes, 1 quarto, 5 camas, 1 banheiro.",
+        "Distribuição: 2 camas de casal, 2 de solteiro, sofá-cama, colchões extras e redes.",
+        "Galeria: camas próximas entre si no quarto fotografado."
       ]
     },
     "conservacao_estetica": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Casa rústica de acabamento simples, azulejos antigos e mobiliário tradicional. Varanda e vegetação são agradáveis; não há evidência visual inequívoca de problemas graves de conservação.",
+      "justificativa": "Casa de campo simples, com pisos e revestimentos aparentemente funcionais, mobiliário de estilo antigo e acabamento modesto. O pátio parece útil e cuidado o suficiente, sem evidência fotográfica de deterioração grave; limpeza atual não é verificável.",
       "pontos_positivos": [
-        "Varanda e entorno verde agradáveis",
-        "Pisos e revestimentos aparentemente funcionais"
+        "Pisos revestidos e banheiro com box",
+        "Varanda de aparência funcional"
       ],
       "pontos_negativos": [
-        "Acabamentos e mobiliário básicos"
+        "Mobiliário e decoração pouco refinados"
       ],
       "evidencias": [
-        "Galeria: cozinha, banheiro, sala e pátio"
+        "Galeria: móveis tradicionais, cortinas, cozinha revestida e fachada azul.",
+        "Anúncio sem avaliações do imóvel."
       ]
     },
     "confiabilidade_anuncio": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Anúncio sem avaliações próprias, porém anfitriã tem histórico em outros imóveis e resposta rápida. A galeria corrobora os espaços básicos, mas não esclarece a distribuição completa de camas ou acesso aquático.",
+      "justificativa": "A descrição do retiro junto à natureza é coerente com a galeria. A anfitriã possui histórico em outras acomodações e responde rapidamente, mas esta casa não tem avaliações que confirmem conservação e acesso ao rio.",
       "pontos_positivos": [
-        "Anfitriã com seis avaliações em outros imóveis e média 4,67",
-        "Resposta de 100% em até uma hora",
-        "Galeria compatível com casa de campo"
+        "Coerência entre descrição e fotos",
+        "Anfitriã com 6 avaliações em outras acomodações e média 4,67",
+        "Resposta anunciada em até 1 hora"
       ],
       "pontos_negativos": [
-        "Sem avaliações desta unidade",
-        "Descrição breve e cobertura visual parcial"
+        "Nenhuma avaliação do imóvel",
+        "Regras completas não capturadas"
       ],
       "evidencias": [
-        "Texto complementar: perfil da anfitriã e ausência de avaliações",
-        "Descrição e galeria"
+        "Texto complementar: sem avaliações; 6 avaliações da anfitriã, média 4,67 e taxa de resposta 100%.",
+        "Galeria e descrição do pátio e entorno natural."
       ]
     },
     "custo_beneficio": {
-      "nota": 5,
+      "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 840 (R$ 168 por pessoa) são razoáveis para casa de campo com varanda e lazer natural, mas deixam R$ 160 de margem e não resolvem o acesso à praia marítima nem a privacidade do grupo.",
+      "justificativa": "R$ 840 (R$ 168 por pessoa) deixam R$ 160 até o teto. O espaço externo e a cozinha justificam parte do preço, mas o foco fluvial, a privacidade reduzida e a falta de logística comprovada para praia marítima diminuem o valor para esta viagem.",
       "pontos_positivos": [
-        "Área de convivência externa funcional",
-        "Preço dentro do teto"
+        "Área externa útil para refeições e convivência",
+        "Dentro do orçamento"
       ],
       "pontos_negativos": [
-        "Localização pouco alinhada ao foco de praia",
-        "Quarto único e possíveis despesas de passeios"
+        "Preço relativamente próximo do teto diante das concessões",
+        "Acesso à praia marítima incerto"
       ],
       "evidencias": [
-        "Reserva capturada: R$ 840",
-        "Descrição de localização e capacidade",
-        "Galeria: varanda e cozinha"
+        "Reserva capturada: total R$ 840 para 5 hóspedes e 2 noites.",
+        "Galeria e descrição: varanda, um quarto e localização junto ao rio."
       ]
     }
   },
   "analise_visual": {
     "galeria_analisada": true,
     "ambientes_identificados": [
-      "Sala",
-      "Cozinha",
+      "Sala de estar",
+      "Cozinha completa",
       "Área de jantar",
       "Quarto",
-      "Banheiro",
-      "Varanda coberta",
-      "Quintal e imagens de paisagem fluvial"
+      "Banheiro completo",
+      "Pátio",
+      "Exterior",
+      "Fotos do rio e entorno"
     ],
     "observacoes": [
-      "Cozinha com área de circulação e mesa de jantar em ambiente separado.",
-      "Varanda coberta com mesa e bancos oferece espaço coletivo protegido.",
-      "Quarto aparece parcialmente, com cama e ventilador.",
-      "Fotos de rio e caiaques ilustram o entorno, não comprovam acesso privativo."
+      "Cozinha tem circulação razoável e área de jantar separada.",
+      "Varanda coberta e mesa com bancos favorecem a resenha.",
+      "Quarto com camas próximas; sala com assentos de padrão simples.",
+      "Imagens do rio e caiaques sugerem lazer local, não comprovam que equipamentos estejam incluídos."
     ],
     "limitacoes": [
-      "Há quadros vazios e imagens repetidas; distribuição completa das camas e distância real ao rio não verificáveis."
+      "Alguns quadros da galeria estão em branco; nem todos os leitos estão visíveis.",
+      "Não se verifica trajeto ao mar, condição térmica ou acesso privativo ao rio."
     ]
   },
   "parecer": {
-    "resumo": "Casa de campo com boa convivência protegida e lazer fluvial, mas foco distinto de praia marítima e pouca privacidade para dormir.",
-    "experiencia_esperada": "Almoço em casa e tardes de churrasco e conversa funcionam; passeios de rio podem ocupar o tempo, mas a rotina de praia marítima não está demonstrada.",
+    "resumo": "Casa de campo apropriada para convívio tranquilo junto à natureza, com encaixe limitado na rotina centrada em praia marítima.",
+    "experiencia_esperada": "Almoços e conversas na varanda podem ser agradáveis, mas o grupo divide dormitório e banheiro e precisará esclarecer como chegar ao mar.",
     "principais_pontos_positivos": [
-      "Varanda coberta",
-      "Cozinha e jantar separados",
-      "Natureza e comércio declarado próximo"
+      "Varanda coberta e churrasqueira",
+      "Cozinha funcional",
+      "Entorno natural"
     ],
     "principais_pontos_negativos": [
-      "Um quarto e um banheiro",
-      "Acesso à praia marítima desconhecido",
-      "Sem avaliações do imóvel"
+      "Privacidade reduzida",
+      "Acesso ao mar não demonstrado",
+      "Água quente não oferecida"
     ],
     "diferenciais": [
-      "Varanda extensa e opções de lazer de rio nas proximidades"
+      "Proximidade do Rio do Nunes e passeios de caiaque na região"
     ],
     "riscos": [
-      "Água quente indisponível segundo anúncio",
-      "Condições e custo de caiaque desconhecidos",
-      "Detectores não informados"
+      "Ausência de avaliações do imóvel",
+      "Detectores de fumaça e monóxido não informados",
+      "Condições do acesso ao rio e banho precisam ser confirmadas"
     ],
     "divergencias": [
-      "Cabeçalho anuncia seis hóspedes, campo normalizado cinco reflete consulta.",
-      "Cinco camas no cabeçalho; descrição inclui ainda colchões e redes, que não equivalem a camas convencionais."
+      "Campo hospedes_max=5 parece refletir a consulta: cabeçalho informa 6 hóspedes.",
+      "TV visível na sala, mas explicitamente listada como não oferecida; não presumir funcionamento."
     ],
     "pendencias": [
-      "Confirmar rota até praia marítima, disposição real das camas, horários, regras, utensílios e condições de acesso ao rio."
+      "Confirmar distância e percurso até praia marítima e comércio.",
+      "Confirmar roupas de cama, água quente, regras, horário de checkout e acesso ao rio.",
+      "Sem evidências de embarque para Ilha do Mel; nenhuma etiqueta especial aplicada."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

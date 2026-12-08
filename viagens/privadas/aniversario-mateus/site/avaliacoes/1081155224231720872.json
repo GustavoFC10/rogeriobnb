@@ -1,0 +1,202 @@
+{
+  "airbnb_id": "1081155224231720872",
+  "titulo": "guaratuba",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta de R$ 900 para cinco hóspedes e duas noites, com botão Reservar.",
+      "Cabeçalho admite oito hóspedes."
+    ],
+    "pendencias": [
+      "Confirmar configuração das três camas, horários, regras, identidade da unidade e preço final."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 900,
+    "por_pessoa_brl": 180,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "estrutura_conforto": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Cozinha integrada com geladeira, fogão e circulação livre atende refeições básicas; freezer adicional e lavadora são declarados. Água quente e itens básicos não oferecidos, banheiro único e mobiliário escasso impõem concessões para cinco.",
+      "pontos_positivos": [
+        "Cozinha, geladeira e freezer adicional declarado",
+        "Lavadora e TV declaradas",
+        "Ventilador visível e chuveiro externo"
+      ],
+      "pontos_negativos": [
+        "Água quente e itens básicos indisponíveis segundo lista",
+        "Pouca superfície de apoio e assentos visíveis"
+      ],
+      "evidencias": [
+        "Galeria: bancada, fogão, geladeira, ventilador, sofá e TV",
+        "Descrição: freezer reserva junto à churrasqueira",
+        "Lista de comodidades"
+      ]
+    },
+    "localizacao": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A descrição de Barra do Saí e aproximadamente 200 m do mar é favorável à rotina, mas o destaque indica cerca de 20 minutos a pé à Praia de Guaratuba, possivelmente outra referência de praia. A conveniência efetiva das idas e voltas não está plenamente demonstrada.",
+      "pontos_positivos": [
+        "Acesso à praia anunciado",
+        "Garagem para dois carros"
+      ],
+      "pontos_negativos": [
+        "Percurso até a praia de interesse não esclarecido"
+      ],
+      "evidencias": [
+        "Descrição: Barra do Saí, aproximadamente 200 m do mar",
+        "Destaque: Praia de Guaratuba a cerca de 20 minutos a pé"
+      ]
+    },
+    "lazer_convivencia": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A varanda coberta, churrasqueira declarada e freezer de apoio podem funcionar bem para resenha e almoço. A sala com sofá e TV proporciona alternativa simples em chuva, mas não há assentos coletivos suficientes claramente demonstrados.",
+      "pontos_positivos": [
+        "Varanda coberta e churrasqueira",
+        "Freezer de apoio declarado",
+        "Sala com TV e sofá"
+      ],
+      "pontos_negativos": [
+        "Mobiliário coletivo pouco demonstrado"
+      ],
+      "evidencias": [
+        "Galeria: área coberta com bancada, sala com TV, sofá e mesa pequena",
+        "Descrição: freezer ao lado da churrasqueira"
+      ]
+    },
+    "capacidade_distribuicao": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Três camas em dois quartos podem acomodar cinco com compartilhamento, desde que os tipos sejam adequados. A galeria mostra duas camas e colchão apoiado, sem comprovar o terceiro leito anunciado. O banheiro único gera gargalo potencial.",
+      "pontos_positivos": [
+        "Dois quartos",
+        "Três camas anunciadas"
+      ],
+      "pontos_negativos": [
+        "Um banheiro",
+        "Terceiro leito e tipos de cama não comprovados"
+      ],
+      "evidencias": [
+        "Cabeçalho: 8 hóspedes, 2 quartos, 3 camas, 1 banheiro",
+        "Galeria: duas camas e colchão encostado"
+      ]
+    },
+    "conservacao_estetica": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Ambientes revestidos, janelas grandes e sala aparentemente funcional, com mobiliário e acabamentos simples. Não há indício visual inequívoco de dano importante; o banheiro não pode ser inspecionado.",
+      "pontos_positivos": [
+        "Piso cerâmico e entrada de luz",
+        "Sala de aparência funcional"
+      ],
+      "pontos_negativos": [
+        "Apresentação modesta e móveis esparsos"
+      ],
+      "evidencias": [
+        "Galeria: paredes revestidas, sofá e quartos simples"
+      ]
+    },
+    "confiabilidade_anuncio": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Sem avaliações de hóspedes, a descrição de conforto e a localização não têm confirmação independente. O anfitrião declara resposta em alguns dias ou mais. A identidade da unidade merece confirmação diante das fotos coincidentes e informações divergentes em outra entrada.",
+      "pontos_positivos": [
+        "Preço e datas exibidos",
+        "Anfitrião com três anos de hospedagem"
+      ],
+      "pontos_negativos": [
+        "Sem avaliações",
+        "Resposta lenta",
+        "Identidade e arranjo de camas a confirmar"
+      ],
+      "evidencias": [
+        "Texto complementar: sem avaliações, responde em alguns dias ou mais",
+        "Galeria e descrição da unidade",
+        "Destaque de 20 min a pé versus descrição de 200 m do mar"
+      ]
+    },
+    "custo_beneficio": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 900 (R$ 180 por pessoa) deixa apenas R$ 100 de margem. A praia, a varanda e o freezer de apoio podem tornar a estadia funcional, mas a infraestrutura de banho, os assentos e o descanso ainda exigem concessões ou confirmação.",
+      "pontos_positivos": [
+        "Dentro do teto",
+        "Churrasqueira, TV e estacionamento declarados"
+      ],
+      "pontos_negativos": [
+        "Margem limitada para uma casa básica",
+        "Conforto dos cinco pouco comprovado"
+      ],
+      "evidencias": [
+        "Total de R$ 900 na reserva",
+        "Galeria, descrição e comodidades"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala e cozinha integradas",
+      "Quartos",
+      "Varanda coberta",
+      "Fachada"
+    ],
+    "observacoes": [
+      "Sofá e TV na sala, janela ampla e circulação aparentemente livre.",
+      "Varanda com cobertura e bancada de apoio; freezer adicional declarado.",
+      "Camas simples e colchão apoiado, sem prova de três leitos preparados.",
+      "Fotos de praia e barco representam arredores; não provam acesso direto nem vista da casa."
+    ],
+    "limitacoes": [
+      "Banheiro não fotografado de forma verificável; terceira cama, utensílios e assentos não plenamente demonstrados."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa de praia funcional em potencial, com estrutura simples e dúvidas relevantes sobre a unidade e os leitos.",
+    "experiencia_esperada": "Pode servir como base para praia, almoço e resenha na varanda, se o acesso e o arranjo das camas forem confirmados. A falta de água quente anunciada e o único banheiro limitam o retorno coletivo da praia.",
+    "principais_pontos_positivos": [
+      "Praia próxima declarada",
+      "Varanda coberta, churrasqueira e freezer de apoio",
+      "Garagem para dois carros"
+    ],
+    "principais_pontos_negativos": [
+      "Sem avaliações",
+      "Um banheiro e água quente não oferecida segundo lista",
+      "Preço próximo ao teto para estrutura básica"
+    ],
+    "diferenciais": [
+      "Freezer adicional junto à churrasqueira declarado",
+      "Cancelamento gratuito antes de 7 de janeiro na captura"
+    ],
+    "riscos": [
+      "Resposta lenta",
+      "Detectores não informados",
+      "Possível anúncio da mesma unidade que 1069067879086785730"
+    ],
+    "divergencias": [
+      "Capacidade estruturada de cinco versus cabeçalho de oito; provável confusão com consulta.",
+      "Fotos coincidentes com 1069067879086785730; diferenças de camas, comodidades, preço e acesso precisam ser esclarecidas.",
+      "200 m até o mar versus 20 minutos à Praia de Guaratuba; referências podem corresponder a locais distintos."
+    ],
+    "pendencias": [
+      "Confirmar unidade exata, três camas e distribuição dos cinco",
+      "Confirmar água quente, roupa de cama, assentos, freezer e regras",
+      "Confirmar caminho até a praia de uso cotidiano, horários e total final."
+    ]
+  },
+  "metodologia_version": "mateus-1.0.0"
+}

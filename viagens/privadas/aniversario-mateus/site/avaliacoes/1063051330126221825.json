@@ -5,13 +5,11 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Oferta de reserva para cinco hóspedes e duas noites no período solicitado",
-      "Total exibido de R$ 970",
-      "Restrições declaradas não proíbem convivência casual entre os cinco"
+      "Oferta de reserva exibida para 5 hóspedes de 08 a 10/01/2027, total de R$ 970.",
+      "Capacidade anunciada permite cinco pessoas; não há proibição comprovada de convivência casual entre os hóspedes."
     ],
     "pendencias": [
-      "Confirmar que as datas se enquadram na tarifa normal e verificar custo da jacuzzi e climatização",
-      "Verificar possibilidade de chegada entre 10h e 14h e total final"
+      "Confirmar enquadramento das datas na tarifa normal e eventuais extras obrigatórios; verificar se chegada entre 10h e 14h é viável e regras integrais"
     ]
   },
   "preco_considerado": {
@@ -25,185 +23,192 @@
       "nota": 5,
       "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "A casa anuncia cozinha, TV e climatização, mas não permite usar ar-condicionado durante o dia sem cobrança adicional e restringe aparelhos externos. A galeria não permite verificar a cozinha ou o banheiro, deixando dúvidas importantes para tardes de verão e preparo de almoço.",
+      "justificativa": "Cozinha, TV, Wi-Fi e ar-condicionado são anunciados, mas a cozinha não é demonstrada. O uso do ar é restrito à noite, com cobrança extra se usado de dia, o que compromete tardes quentes; água quente consta como indisponível.",
       "pontos_positivos": [
-        "Cozinha e ar-condicionado declarados",
-        "Entrada individual e estacionamento"
+        "Cozinha e louça declaradas",
+        "Ar-condicionado noturno",
+        "TV e Wi-Fi"
       ],
       "pontos_negativos": [
         "Climatização diurna restrita",
-        "Proibição de instalar aparelhos elétricos próprios",
-        "Enxoval disponível para locação"
+        "Proibição de instalar eletrodomésticos externos",
+        "Água quente listada como indisponível"
       ],
       "evidencias": [
-        "Descrição integral: ar-condicionado somente à noite sem extra, restrição de eletrodomésticos e locação de enxoval",
-        "Texto complementar: cozinha, TV, Wi-Fi",
-        "Galeria não mostra cozinha ou banheiro"
+        "Descrição integral: ar noturno e cobrança extra diurna, proibição de air fryer externa",
+        "Lista de comodidades",
+        "Galeria sem cozinha ou banheiro"
       ]
     },
     "localizacao": {
       "nota": 6,
       "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "A hospedagem oferece acesso à praia e a apresentação do anfitrião situa o residencial perto de uma avenida da orla. Isso sugere uma base utilizável, mas não demonstra a distância real a pé até a areia ou a facilidade de abastecimento.",
+      "justificativa": "Acesso à praia é anunciado, e o perfil menciona Balneário Nereidas a 60 m da avenida da orla. Sem distância ou percurso até a areia para esta unidade, a facilidade de retornos frequentes permanece incerta. Estacionamento facilita deslocamentos.",
       "pontos_positivos": [
         "Acesso à praia declarado",
-        "Estacionamento gratuito",
-        "Anfitrião descreve localidade sossegada"
+        "Estacionamento",
+        "Região sossegada segundo perfil"
       ],
-      "pontos_negativos": [],
+      "pontos_negativos": [
+        "Trajeto à praia não comprovado"
+      ],
       "evidencias": [
-        "Destaque: Praia da Barra do Saí-Mirim indicada como mais próxima",
-        "Perfil no texto complementar: Balneário Nereidas, 60 m da Avenida Visconde do Rio Branco, situada na orla",
-        "Sem distância efetiva da praia ou mercados"
+        "Texto complementar: perfil informa 60 m da Avenida Visconde do Rio Branco",
+        "Destaque: Praia da Barra do Saí-Mirim mais próxima",
+        "Comodidade estacionamento"
       ]
     },
     "lazer_convivencia": {
-      "nota": 5.5,
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A hidromassagem é uma atividade interessante, mas a imagem mostra uma cuba compacta em corredor estreito, pouco apropriada à utilização simultânea pelos cinco. É compartilhada, precisa ser preparada a pedido e a churrasqueira não é demonstrada em fotos.",
+      "justificativa": "Jacuzzi de alvenaria com água em circulação é um diferencial para relaxar, mas é compartilhada, preparada sob solicitação e parece compacta para cinco simultaneamente. Churrasqueira e pátio complementam a convivência; não há demonstração de área coletiva com mesa e assentos.",
       "pontos_positivos": [
-        "Jacuzzi observada",
-        "Churrasqueira e pátio declarados",
-        "TV e Wi-Fi"
+        "Jacuzzi",
+        "Churrasqueira declarada",
+        "Pátio"
       ],
       "pontos_negativos": [
-        "Hidromassagem compartilhada e sob solicitação",
-        "Área externa visível estreita, com pouca acomodação coletiva"
+        "Jacuzzi compartilhada e sob solicitação",
+        "Área de permanência pouco demonstrada"
       ],
       "evidencias": [
-        "Galeria: jacuzzi retangular e passagem lateral estreita, pátio junto à fachada",
-        "Descrição: hidro compartilhada, preparada a pedido",
-        "Destaques: churrasqueira e pátio"
+        "Galeria: jacuzzi compacta e pátio estreito",
+        "Descrição: hidro externa compartilhada, preparada a pedido"
       ]
     },
     "capacidade_distribuicao": {
       "nota": 6,
       "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "Três quartos para cinco hóspedes são promissores, mas apenas parte de um dormitório com camas é mostrada. O banheiro único gera um gargalo potencial para o grupo e não há distribuição de camas suficiente para confirmar o conforto.",
+      "justificativa": "Três quartos anunciados favorecem privacidade potencial e a capacidade pública de dez inclui o grupo, mas a distribuição de camas é desconhecida e apenas um quarto aparece. Um banheiro para cinco pode gerar fila após a praia.",
       "pontos_positivos": [
         "Três quartos anunciados",
-        "Capacidade declarada de dez pessoas",
         "Entrada individual"
       ],
       "pontos_negativos": [
-        "Um banheiro para o grupo",
-        "Distribuição e qualidade de todas as camas não verificadas"
+        "Um banheiro",
+        "Distribuição de camas não demonstrada"
       ],
       "evidencias": [
-        "Texto complementar: dez hóspedes, três quartos, um banheiro",
-        "Galeria: parte de duas superfícies de cama no quarto 1"
+        "Texto complementar: 10 hóspedes, 3 quartos, 1 banheiro",
+        "Galeria: duas superfícies de cama parcialmente visíveis em um quarto"
       ]
     },
     "conservacao_estetica": {
       "nota": 5.5,
       "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "Os trechos visíveis parecem simples e revestidos, com camas básicas e jacuzzi revestida. Relatos de limpeza e organização são favoráveis, mas faltam fotos de quase todos os interiores para sustentar uma nota superior.",
+      "justificativa": "O revestimento do pátio e da jacuzzi parece simples e íntegro nas imagens, sem evidência de acabamento superior. Comentário recente relata limpeza e organização, mas a cobertura interna é mínima.",
       "pontos_positivos": [
-        "Relato de ambiente limpo e arrumado",
-        "Pátio e jacuzzi revestidos"
+        "Relato de limpeza",
+        "Revestimentos do pátio aparentemente íntegros"
       ],
       "pontos_negativos": [
-        "Acabamento simples e pouca evidência dos interiores"
+        "Estética simples"
       ],
       "evidencias": [
-        "Galeria: camas, fachada revestida e jacuzzi",
-        "Comentário de janeiro de 2026 elogia limpeza e organização",
-        "Texto complementar: limpeza 5,0"
+        "Galeria: revestimento amadeirado no pátio, bordas revestidas da jacuzzi",
+        "Comentário janeiro/2026: limpo e arrumado"
       ]
     },
     "confiabilidade_anuncio": {
-      "nota": 6.5,
+      "nota": 7,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "O anfitrião tem histórico positivo e explicita muitas condições de uso, mas o anúncio tem apenas três avaliações e a galeria é insuficiente para validar integralmente a casa. A localização específica e a disponibilidade efetiva da jacuzzi exigem esclarecimento.",
+      "justificativa": "Superhost com resposta rápida, três avaliações máximas e dois relatos positivos recentes dão respaldo. A descrição esclarece restrições e compartilhamento da jacuzzi, embora condições e custos de uso permaneçam pouco precisos.",
       "pontos_positivos": [
-        "Superhost há quatro anos de hospedagem",
-        "Três avaliações de cinco estrelas",
-        "Descrição explicita multas, horários e compartilhamento"
+        "Resposta 100% em até uma hora",
+        "Superhost",
+        "Relatos positivos de atendimento e limpeza",
+        "Restrições explicitadas"
       ],
       "pontos_negativos": [
-        "Poucas avaliações específicas",
-        "Fotos de interiores insuficientes e identificação da unidade pouco clara"
+        "Amostra pequena",
+        "Condições de uso e valores extras indefinidos"
       ],
       "evidencias": [
-        "Texto complementar: 5,0/3 avaliações, perfil 4,73/22 avaliações, resposta 100%, exatidão 4,7",
-        "Comentários de janeiro e fevereiro de 2026",
-        "Descrição: casa na segunda foto e consultar utilização"
+        "Texto complementar: 5,0/3, exatidão 4,7, anfitrião 4,73/22",
+        "Comentários janeiro e fevereiro/2026",
+        "Descrição integral"
       ]
     },
     "custo_beneficio": {
-      "nota": 4,
+      "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A R$ 970 (R$ 194 por pessoa), restam somente R$ 30 até o teto. O principal diferencial é compartilhado e sujeito a solicitação, enquanto climatização diurna, enxoval e kits podem gerar custos; a janela de chegada e saída também reduz a flexibilidade.",
+      "justificativa": "R$ 970 (R$ 194 por pessoa) deixa só R$ 30 de margem. Jacuzzi compartilhada e condicionada a preparo, aluguel de enxoval e possível cobrança pelo ar diurno reduzem a vantagem; horários também encurtam o uso efetivo.",
       "pontos_positivos": [
-        "Hidromassagem e churrasqueira podem agregar à experiência"
+        "Jacuzzi e churrasqueira",
+        "Três quartos anunciados"
       ],
       "pontos_negativos": [
-        "Margem de apenas R$ 30",
-        "Possíveis custos de enxoval, climatização e uso de equipamentos",
-        "Multa de R$ 100 por descumprir horário de chegada"
+        "Preço praticamente no teto",
+        "Extras possíveis",
+        "Checkout muito cedo"
       ],
       "evidencias": [
-        "Reserva: R$ 970 para cinco pessoas e duas noites",
-        "Descrição: locação de kits, cobrança extra por ar diurno, multa de check-in, jacuzzi a pedido"
+        "Total R$ 970 confirmado",
+        "Descrição: locação de kits, cobrança extra ar diurno, multas e jacuzzi sob pedido",
+        "Checkout 09h"
       ]
     }
   },
   "analise_visual": {
     "galeria_analisada": true,
     "ambientes_identificados": [
-      "Quarto 1 (parcial)",
-      "Pátio lateral",
+      "Quarto parcialmente visível",
+      "Pátio",
       "Jacuzzi",
       "Fachada do residencial"
     ],
     "observacoes": [
-      "A foto do quarto mostra partes de duas camas, sem revelar circulação ou demais dormitórios.",
-      "Jacuzzi parece compacta, com borda revestida e acesso lateral estreito; não comprova capacidade para cinco ao mesmo tempo.",
-      "Pátio com chuveiro externo e bancos/ressaltos junto à parede, pouco demonstrativo de uma área coletiva completa.",
-      "Fachada de edifício com várias aberturas e varandas não identifica inequivocamente a unidade."
+      "Jacuzzi de alvenaria compacta em área delimitada",
+      "Pátio estreito com ducha",
+      "Camas aparecem apenas parcialmente",
+      "Fachada indica conjunto com várias unidades"
     ],
     "limitacoes": [
-      "Não há fotos utilizáveis de cozinha, sala, banheiro e churrasqueira.",
-      "Metadados do JSON não listam fotos, embora a galeria anexada seja visível.",
-      "Exclusividade, dimensões e condições de uso da jacuzzi não verificadas visualmente."
+      "JSON registra zero fotos, mas anexo contém imagens utilizáveis",
+      "Cozinha, banheiro, sala, churrasqueira e demais quartos não demonstrados",
+      "Não é possível confirmar exclusividade visual das áreas"
     ]
   },
   "parecer": {
-    "resumo": "Casa simples com hidromassagem compartilhada, mas restrições e cobertura visual reduzida dificultam avaliar uma estadia com tardes no imóvel.",
-    "experiencia_esperada": "Pode servir de base para praia e descanso, com jacuzzi mediante solicitação; preparar refeições e permanecer no imóvel no calor exigem confirmação da estrutura e das condições de uso.",
+    "resumo": "Hospedagem simples com hidro compartilhada, porém com regras e horários que limitam a flexibilidade do grupo.",
+    "experiencia_esperada": "Almoço é possível pela cozinha declarada, mas tardes no imóvel podem ser quentes sem ar diurno; jacuzzi exige combinação e checkout até 09h reduz a manhã de domingo.",
     "principais_pontos_positivos": [
-      "Jacuzzi observada",
-      "Três quartos declarados",
-      "Histórico positivo do anfitrião"
+      "Jacuzzi",
+      "Churrasqueira anunciada",
+      "Anfitrião responsivo",
+      "Três quartos declarados"
     ],
     "principais_pontos_negativos": [
-      "Ar-condicionado diurno restrito",
-      "Check-in 10h–14h e checkout antes de 9h",
-      "Poucas imagens dos ambientes internos",
-      "Preço muito próximo do teto"
+      "Ar diurno restrito",
+      "Checkout cedo",
+      "Janela de entrada curta",
+      "Preço quase no teto"
     ],
     "diferenciais": [
-      "Hidromassagem externa compartilhada preparada a pedido"
+      "Jacuzzi preparada a pedido e possibilidade de alugar kit de praia"
     ],
     "riscos": [
-      "Possíveis cobranças adicionais acima do orçamento",
-      "Multas por descumprimento de horários e regras de equipamentos",
-      "Cancelamento não reembolsável após 24h"
+      "Multa de R$ 100 por quebra do horário de entrada; sem atendimento noturno",
+      "Multas de R$ 50 por fumar ou deixar ar/TV ligados sem uso",
+      "Extras de enxoval e ar podem ultrapassar o teto",
+      "Detectores não informados",
+      "Reserva não reembolsável após 24h"
     ],
     "divergencias": [
-      "Campo normalizado jacuzzi é nulo, embora comodidades, descrição e fotos confirmem hidromassagem.",
-      "Capacidade estruturada de cinco reflete consulta; cabeçalho anuncia dez.",
-      "Proibição de fumar consta na descrição, embora campo normalizado seja nulo.",
-      "Galeria anexada possui imagens apesar da lista de fotos vazia."
+      "Campo normalizado não identifica jacuzzi, mas descrição, comodidades e fotos confirmam existência compartilhada",
+      "Metadados registram zero fotos, anexo mostra imagens",
+      "Destaque menciona Barra do Saí-Mirim, perfil menciona Nereidas; confirmar localização da unidade"
     ],
     "pendencias": [
-      "Confirmar distância real ao mar, unidade exata, cozinha, distribuição de camas, banheiro, ventilação diurna, horários, preço e disponibilidade da jacuzzi e regras de convivência."
+      "Confirmar distância real à praia, regras da jacuzzi e custo de uso",
+      "Confirmar se datas são tratadas como normais, preço final sem extras obrigatórios e horário de chegada",
+      "Confirmar camas, banho quente, enxoval e climatização"
     ]
   },
   "metodologia_version": "mateus-1.0.0"

@@ -1,0 +1,185 @@
+{
+  "airbnb_id": "1309423218349985559",
+  "titulo": "Apartamento térreo",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta de R$ 800 para cinco pessoas e duas noites, de 08 a 10/01/2027, com botão Reservar exibido.",
+      "Capacidade anunciada suficiente para cinco; nenhuma restrição comprovadamente incompatível com a rotina casual."
+    ],
+    "pendencias": [
+      "Horários e regras integrais não capturados; confirmar capacidade efetiva e condições da cozinha.",
+      "Reconfirmar disponibilidade, preço final com taxas e regras integrais de ruído e uso das áreas."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 800,
+    "por_pessoa_brl": 160,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "estrutura_conforto": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Cozinha, máquina de lavar e estacionamento sugerem infraestrutura básica útil, mas a descrição não esclarece equipamentos, tamanho nem conforto para cozinhar em grupo. A lista informa ausência de água quente, ar-condicionado e itens básicos; sem fotos não se pode aferir o conforto térmico.",
+      "pontos_positivos": [
+        "Cozinha e máquina de lavar declaradas",
+        "Estacionamento"
+      ],
+      "pontos_negativos": [
+        "Água quente e itens básicos listados como não oferecidos",
+        "Ar-condicionado não oferecido; alternativas térmicas desconhecidas"
+      ],
+      "evidencias": [
+        "Lista de cinco comodidades disponíveis e indisponíveis",
+        "Texto complementar: apartamento inteiro"
+      ]
+    },
+    "localizacao": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Cerca de 15 minutos a pé até as praias do Leme e de Ipanema permite uma rotina de praia, mas idas e voltas frequentes exigem caminhada apreciável. Não há evidência específica de comércio nem do trajeto real.",
+      "pontos_positivos": [
+        "Duas praias mencionadas como acessíveis a pé",
+        "Estacionamento gratuito"
+      ],
+      "pontos_negativos": [
+        "Caminhada de cerca de 15 minutos por trecho",
+        "Comércio e serviços não confirmados"
+      ],
+      "evidencias": [
+        "Texto complementar e destaque de localização"
+      ]
+    },
+    "lazer_convivencia": {
+      "nota": 4.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "TV e Wi-Fi oferecem alguma alternativa de descanso, mas não há evidências de dimensão, assentos ou integração das áreas coletivas. A nota provisória reflete apenas a convivência básica sustentada pelas comodidades, não a ausência presumida de lazer externo.",
+      "pontos_positivos": [
+        "TV e Wi-Fi declarados",
+        "Apartamento inteiro"
+      ],
+      "pontos_negativos": [
+        "Não há demonstração de espaços coletivos adequados para cinco"
+      ],
+      "evidencias": [
+        "Comodidades e descrição breve; galeria sem imagens visíveis"
+      ]
+    },
+    "capacidade_distribuicao": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Dois quartos e três camas oferecem possibilidade de organizar cinco pessoas, mas os tipos de cama e distribuição são desconhecidos. Um banheiro gera possível gargalo no retorno da praia; a capacidade nominal de sete não garante conforto.",
+      "pontos_positivos": [
+        "Dois quartos",
+        "Cabeçalho anuncia até sete hóspedes"
+      ],
+      "pontos_negativos": [
+        "Um banheiro",
+        "Arranjo das três camas não confirmado"
+      ],
+      "evidencias": [
+        "Texto complementar: sete hóspedes, dois quartos, três camas, um banheiro",
+        "Reserva para cinco"
+      ]
+    },
+    "conservacao_estetica": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "A galeria anexada não exibiu fotos e não há comentários que permitam julgar conservação, limpeza ou estética. A existência de referências de imagens no JSON não demonstra seu conteúdo.",
+      "pontos_positivos": [],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Captura visual em branco, exceto elementos de interface",
+        "Sem avaliações no texto complementar"
+      ]
+    },
+    "confiabilidade_anuncio": {
+      "nota": 4.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O anúncio apresenta poucas informações e ainda não tem avaliações. A anfitriã hospeda desde 2025, mas o prazo de resposta de alguns dias ou mais torna mais difícil esclarecer pontos essenciais. A falha visual da captura reduz a confiança da análise, sem ser imputada ao anúncio.",
+      "pontos_positivos": [
+        "Oferta e capacidade textual identificadas",
+        "Anfitriã com histórico temporal de hospedagem"
+      ],
+      "pontos_negativos": [
+        "Sem avaliações",
+        "Descrição genérica",
+        "Resposta anunciada em alguns dias ou mais"
+      ],
+      "evidencias": [
+        "Texto complementar: sem avaliações, anfitriã desde 2025 e tempo de resposta",
+        "Descrição integral"
+      ]
+    },
+    "custo_beneficio": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "R$ 800 (R$ 160 por pessoa) deixa R$ 200 de margem e permite uma base com cozinha e dois quartos, mas a caminhada até a praia, a ausência de confirmação visual e o conforto desconhecido impedem concluir que a oferta tenha vantagem expressiva.",
+      "pontos_positivos": [
+        "Folga de R$ 200",
+        "Cozinha, dois quartos e estacionamento declarados"
+      ],
+      "pontos_negativos": [
+        "Conforto e lazer pouco demonstrados",
+        "Possíveis necessidades de levar itens básicos"
+      ],
+      "evidencias": [
+        "Total capturado R$ 800",
+        "Descrição e comodidades",
+        "Galeria sem imagens visíveis"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": false,
+    "ambientes_identificados": [],
+    "observacoes": [
+      "A captura anexada foi inspecionada: exibe essencialmente página em branco com cabeçalho e rodapé, sem fotografias dos ambientes."
+    ],
+    "limitacoes": [
+      "O JSON registra cinco referências de fotos, porém seus conteúdos não estão visíveis na galeria anexada.",
+      "Não foi possível realizar avaliação visual efetiva de nenhum ambiente; nenhuma pesquisa externa foi realizada."
+    ]
+  },
+  "parecer": {
+    "resumo": "Apartamento com oferta dentro do orçamento e comodidades básicas declaradas, mas com evidência insuficiente sobre conforto, conservação e convivência.",
+    "experiencia_esperada": "Em tese permite dormir, cozinhar e caminhar até a praia, porém a experiência real dos cinco depende de comprovar arranjo das camas, equipamento da cozinha e áreas coletivas.",
+    "principais_pontos_positivos": [
+      "Dois quartos declarados",
+      "Cozinha e estacionamento",
+      "Margem no orçamento"
+    ],
+    "principais_pontos_negativos": [
+      "Sem avaliações",
+      "Descrição genérica",
+      "Resposta lenta",
+      "Galeria anexada sem fotos visíveis"
+    ],
+    "diferenciais": [],
+    "riscos": [
+      "Conforto e estado do imóvel desconhecidos",
+      "Água quente e itens básicos listados como não oferecidos",
+      "Dificuldade de esclarecer detalhes em tempo hábil"
+    ],
+    "divergencias": [
+      "Campo estruturado indica cinco hóspedes, mas cabeçalho e destaque do anúncio informam sete; ambos comportam a consulta.",
+      "Metadados registram cinco fotos, mas captura visual não as exibe; provável limitação da coleta, não comprovação de ausência de fotos no anúncio."
+    ],
+    "pendencias": [
+      "Obter galeria utilizável e confirmar camas, cozinha, assentos e conservação.",
+      "Confirmar ventilação, água quente, enxoval, horários e regras.",
+      "Confirmar trajeto e comércio; não há informação de acesso ao embarque que sustente caso especial Ilha do Mel."
+    ]
+  },
+  "metodologia_version": "mateus-1.0.0"
+}

@@ -5,14 +5,12 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Oferta de reserva exibida para cinco hóspedes, 08–10/01/2027, por R$ 800 no total.",
-      "Capacidade anunciada de cinco; nenhuma restrição comprovadamente incompatível com refeições e convivência casual dos hóspedes."
+      "Anúncio de acomodação inteira para cinco hóspedes, com oferta de reserva habilitada para 08–10/01/2027 e total de R$ 800 na captura.",
+      "Não foi identificada restrição comprovadamente incompatível com a convivência casual dos cinco hóspedes."
     ],
     "pendencias": [
       "Reconfirmar disponibilidade e total final com taxas antes de reservar.",
-      "Consultar regras integrais, silêncio e condições de utilização dos espaços.",
-      "Confirmar chuveiro, itens básicos, ventilação dos quartos, tipos de cama e área externa utilizável.",
-      "Check-in 15h–22h e checkout antes das 11h."
+      "Confirmar regras integrais de convivência, ruído e horários."
     ]
   },
   "preco_considerado": {
@@ -23,137 +21,140 @@
   },
   "criterios": {
     "estrutura_conforto": {
-      "nota": 5.5,
+      "nota": 5,
       "confianca": "medio",
       "provisorio": true,
-      "justificativa": "A cozinha mostra utensílios variados, eletrodomésticos e armários, permitindo refeições simples. Sala com sofá, TV e ventilador oferece descanso, mas o conjunto é básico e o único banheiro sem água quente anunciada limita o uso coletivo.",
+      "justificativa": "Cozinha com utensílios e eletrodomésticos visíveis permite preparar refeições, e a casa tem sala e ventilador. A infraestrutura é básica, com água quente não oferecida e um relato específico de insetos, que pode afetar o descanso.",
       "pontos_positivos": [
-        "Utensílios de cozinha elogiados",
-        "Micro-ondas, geladeira e ventilador visíveis",
-        "Sala com sofá"
+        "Cozinha com micro-ondas, geladeira e utensílios",
+        "Ventilador visível",
+        "Wi-Fi e estacionamento"
       ],
       "pontos_negativos": [
-        "Um banheiro",
-        "Água quente e itens básicos indisponíveis",
-        "Mobiliário simples"
+        "Água quente não oferecida",
+        "Ar-condicionado indisponível; ventilação dos quartos não verificada",
+        "Relato de pernilongos e outros insetos"
       ],
       "evidencias": [
-        "Galeria parcialmente encoberta: cozinha, utensílios, sofá e ventilador",
-        "Avaliação 6: bons utensílios",
-        "Comodidades indisponíveis"
+        "Galeria: ventilador, micro-ondas, utensílios e sofá",
+        "Avaliação 6 elogia utensílios",
+        "Avaliação 4 recomenda repelente",
+        "Lista de comodidades"
       ]
     },
     "localizacao": {
       "nota": 7,
       "confianca": "alto",
       "provisorio": false,
-      "justificativa": "Mercado a 150 m é particularmente útil para cozinhar; a praia a 800 m é caminhável segundo hóspedes, mas idas repetidas exigem algum esforço e um relato considera a casa não muito próxima do mar.",
+      "justificativa": "Praia a 800 m e mercado a 150 m favorecem almoço em casa e deslocamentos a pé. Há relatos confirmando a caminhada, embora um hóspede considere a praia não muito próxima, indicando alguma concessão nas idas repetidas.",
       "pontos_positivos": [
-        "Mercado muito próximo",
-        "Praia alcançável a pé",
-        "Local tranquilo declarado"
+        "Mercado a 150 m",
+        "Praia acessível a pé",
+        "Estacionamento gratuito"
       ],
       "pontos_negativos": [
-        "Distância moderada para várias idas e voltas"
+        "Caminhada repetida pode ser menos conveniente com equipamentos de praia"
       ],
       "evidencias": [
-        "Descrição: 800 m do mar, mercado a 150 m",
-        "Avaliações 2 e 6: caminhada viável, mas não tão perto",
-        "Localização 4,6 no texto complementar"
+        "Descrição: 800 m do mar e mercado a 150 m",
+        "Avaliação 2: iam a pé; avaliação 6: praia não muito próxima",
+        "Texto complementar: localização 4,6"
       ]
     },
     "lazer_convivencia": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": true,
-      "justificativa": "A sala com sofá e TV e a mesa permitem conversa e refeições, mas as fotos mostram uma área coletiva essencialmente doméstica, sem espaço de lazer externo bem demonstrado. O pátio frontal parece mais voltado a circulação.",
+      "justificativa": "Sofá e mesa permitem convivência básica e refeições; a casa parece voltada principalmente a dormir e cozinhar. O exterior mostrado é sobretudo fachada e acesso, sem área de lazer coletiva claramente demonstrada.",
       "pontos_positivos": [
-        "Sala com sofá e TV visíveis",
-        "Mesa de refeições"
+        "Sofá, mesa e Wi-Fi",
+        "Televisor aparece na galeria"
       ],
       "pontos_negativos": [
-        "Área externa visível com pouca estrutura para permanência",
-        "Assentos de sala limitados para cinco"
+        "TV não garantida pela lista de comodidades",
+        "Pouca evidência de lazer externo equipado ou espaço coletivo confortável para cinco"
       ],
       "evidencias": [
-        "Galeria: sofá, TV, mesa e fachada",
-        "Descrição voltada a descanso e alimentação"
+        "Galeria: sofá escuro, mesa e fachada",
+        "Lista de comodidades: Wi-Fi, TV indisponível",
+        "Descrição: casa básica para descanso e alimentação"
       ]
     },
     "capacidade_distribuicao": {
       "nota": 7,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "Quatro camas fixas, sendo três de casal ou queen e uma de solteiro segundo a descrição, oferecem flexibilidade para cinco sem necessidade evidente de colchões avulsos. Dois quartos preservam alguma separação, mas só há um banheiro.",
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A descrição informa quatro camas distribuídas em dois quartos, suficientes para cinco sem depender de colchões extras. A galeria parcialmente obstruída sugere camas próximas entre si, e o único banheiro impõe alguma espera.",
       "pontos_positivos": [
-        "Quatro camas descritas",
-        "Dois quartos",
-        "Flexibilidade para dividir camas"
+        "Quatro camas convencionais declaradas",
+        "Dois quartos separados",
+        "Flexibilidade na divisão do grupo"
       ],
       "pontos_negativos": [
         "Um banheiro para cinco",
-        "Quarto com duas camas pode ter circulação limitada"
+        "Circulação entre camas parece limitada"
       ],
       "evidencias": [
-        "Descrição integral: uma cama “quem” e uma solteiro; duas de casal no outro quarto",
-        "Capacidade: quatro camas, dois quartos",
-        "Galeria: camas visíveis parcialmente"
+        "Descrição: uma cama queen e uma de solteiro em um quarto, duas de casal no outro",
+        "Capacidade estruturada: quatro camas e um banheiro",
+        "Galeria: camas agrupadas"
       ]
     },
     "conservacao_estetica": {
-      "nota": 5,
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": true,
-      "justificativa": "Casa de aspecto básico, com armário rústico, mobiliário simples e revestimentos convencionais. Não há evidência de abandono; limpeza é relatada, mas o estado de superfícies está parcialmente oculto.",
+      "justificativa": "Mobiliário simples e heterogêneo, com armário de madeira e camas convencionais, indica padrão funcional sem refinamento. Hóspedes relatam limpeza e correspondência ao anúncio; o recobrimento das imagens limita a inspeção de desgaste.",
       "pontos_positivos": [
         "Limpeza relatada",
-        "Ambientes mobiliados e funcionais"
+        "Ambientes revestidos e mobiliados"
       ],
       "pontos_negativos": [
-        "Estética simples e pouco integrada"
+        "Acabamento básico e decoração pouco integrada"
       ],
       "evidencias": [
-        "Galeria: armário de madeira, camas, revestimentos e fachada",
-        "Limpeza 4,7; avaliação 6"
+        "Galeria: armários, quartos, banheiro e sala parcialmente visíveis",
+        "Avaliações 5 e 6",
+        "Texto complementar: limpeza 4,7"
       ]
     },
     "confiabilidade_anuncio": {
       "nota": 8,
       "confianca": "alto",
       "provisorio": false,
-      "justificativa": "Histórico de 37 avaliações, superhost com experiência ampla e relatos de flexibilidade sustentam o caráter simples e funcional anunciado. Há ressalva concreta sobre insetos e algumas avaliações abaixo de cinco.",
+      "justificativa": "Há histórico consistente de 37 avaliações e anfitrião experiente, com elogios à flexibilidade e à correspondência do imóvel à descrição. A discrepância sobre a TV e o alerta de insetos merecem confirmação, sem invalidar o conjunto.",
       "pontos_positivos": [
-        "4,81/5 em 37 avaliações",
-        "Superhost, 148 avaliações no perfil e resposta de 100%",
-        "Relatos de correspondência ao anúncio e auxílio"
+        "Superhost com três anos e 148 avaliações no perfil",
+        "Resposta de 100% em até uma hora",
+        "Comentários específicos sobre utilidade e localização"
       ],
       "pontos_negativos": [
-        "Relato recomenda repelente contra insetos",
-        "Avaliações inferiores a cinco e amostra parcial"
+        "TV fotografada, mas não oferecida",
+        "Amostra de seis comentários não cobre todo o histórico"
       ],
       "evidencias": [
-        "Avaliações 1–6, especialmente 4, 5 e 6",
-        "Texto complementar: exatidão 4,8 e comunicação 4,9"
+        "4,81/5 em 37 avaliações",
+        "Texto complementar: exatidão 4,8 e comunicação 4,9",
+        "Avaliações 1–6"
       ]
     },
     "custo_beneficio": {
-      "nota": 6.5,
+      "nota": 7,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 800 (R$ 160 por pessoa) preserva R$ 200 do teto, com quatro camas e mercado perto. É uma relação razoavelmente boa para um grupo voltado à praia, mas a pouca estrutura de lazer e o banho limitam o valor da permanência na casa.",
+      "justificativa": "R$ 800 (R$ 160 por pessoa) deixam R$ 200 de margem e oferecem camas suficientes, mercado muito próximo e cozinha útil. O padrão básico e a pouca estrutura de lazer impedem considerar a oferta excepcional.",
       "pontos_positivos": [
-        "Margem orçamentária de R$ 200",
-        "Camas suficientes e cozinha funcional",
-        "Mercado a 150 m"
+        "Preço com margem de 20%",
+        "Quatro camas e mercado perto",
+        "Cozinha corroborada por hóspedes"
       ],
       "pontos_negativos": [
-        "Convivência simples",
-        "Água quente indisponível"
+        "Pouco lazer demonstrado e água quente não oferecida"
       ],
       "evidencias": [
         "Reserva: R$ 800",
-        "Descrição: quatro camas e distâncias",
-        "Galeria e comodidades"
+        "Descrição: quatro camas, mercado a 150 m",
+        "Comodidades e galeria"
       ]
     }
   },
@@ -163,46 +164,47 @@
       "Sala",
       "Cozinha",
       "Área de jantar",
-      "Quarto 1",
-      "Quarto 2",
+      "Dois quartos",
       "Banheiro",
-      "Exterior frontal"
+      "Exterior"
     ],
     "observacoes": [
-      "Sofá escuro, TV e ventilador visíveis; sala integrada à área de refeições.",
-      "Utensílios e armário rústico demonstram funcionalidade da cozinha.",
-      "Quartos com camas múltiplas parcialmente visíveis; exterior simples."
+      "Cozinha com utensílios, recipientes e micro-ondas; há área de refeições.",
+      "Sofá e televisor visíveis, mas TV não é garantida.",
+      "Camas próximas em quartos simples; fachada com acesso pavimentado."
     ],
     "limitacoes": [
-      "Avisos de tradução e botões cobrem parte importante das fotos.",
-      "Não se confirma qualidade dos colchões, climatização de todos os quartos ou estrutura do pátio além do enquadramento."
+      "Pop-ups de tradução ocultam partes importantes das imagens; inspeção de circulação, banheiro e equipamentos incompleta.",
+      "Não há comprovação visual de área externa de lazer equipada."
     ]
   },
   "parecer": {
-    "resumo": "Casa básica e funcional, com boa distribuição de camas e mercado próximo; pouco atrativa como espaço de lazer por si só.",
-    "experiencia_esperada": "Adequada a cozinhar, descansar e caminhar até a praia; tardes em casa tendem a se concentrar na sala e na mesa.",
+    "resumo": "Casa básica funcional com boa distribuição de camas, mercado muito próximo e preço com margem; oferece pouco lazer próprio.",
+    "experiencia_esperada": "Boa para praia, almoço e descanso, com tardes mais centradas em conversar na sala do que em atividades de lazer doméstico.",
     "principais_pontos_positivos": [
-      "Quatro camas",
-      "Mercado a 150 m",
-      "Anfitrião experiente e flexível"
+      "Quatro camas para cinco",
+      "Mercado a 150 m e praia a 800 m",
+      "Cozinha funcional e preço de R$ 800"
     ],
     "principais_pontos_negativos": [
-      "Pouca estrutura de lazer demonstrada",
-      "Um banheiro e água quente indisponível",
-      "Insetos mencionados por hóspede"
+      "Um banheiro e água quente não oferecida",
+      "Pouco lazer demonstrado",
+      "Relato de insetos"
     ],
     "diferenciais": [
-      "Quatro camas fixas em dois dormitórios e mercado muito próximo"
+      "Distribuição de camas e conveniência de compras"
     ],
     "riscos": [
-      "Levar repelente conforme relato de hóspede.",
-      "Detectores não informados na seção de segurança."
+      "Possível incômodo por pernilongos conforme avaliação 4",
+      "Detectores não informados"
     ],
-    "divergencias": [],
+    "divergencias": [
+      "TV aparece na galeria, porém está explicitamente indisponível na lista de comodidades; funcionamento não garantido."
+    ],
     "pendencias": [
-      "Confirmar chuveiro, itens básicos, ventilação dos quartos, tipos de cama e área externa utilizável.",
-      "Check-in 15h–22h e checkout antes das 11h.",
-      "Conferir regras completas e total final, inclusive eventuais taxas; oferta válida apenas na captura."
+      "Confirmar ventilação, repelentes ou telas, TV e roupas de cama",
+      "Confirmar regras de ruído e espaços externos disponíveis",
+      "Revalidar preço e disponibilidade"
     ]
   },
   "metodologia_version": "mateus-1.0.0"

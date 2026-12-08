@@ -5,14 +5,12 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Oferta de reserva exibida para cinco hóspedes, 08–10/01/2027, por R$ 950 no total.",
-      "Capacidade anunciada de cinco; nenhuma restrição comprovadamente incompatível com refeições e convivência casual dos hóspedes."
+      "Anúncio de acomodação inteira para cinco hóspedes, com oferta de reserva habilitada para 08–10/01/2027 e total de R$ 950 na captura.",
+      "Não foi identificada restrição comprovadamente incompatível com a convivência casual dos cinco hóspedes."
     ],
     "pendencias": [
       "Reconfirmar disponibilidade e total final com taxas antes de reservar.",
-      "Consultar regras integrais, silêncio e condições de utilização dos espaços.",
-      "Confirmar colchões, roupa de cama, toalhas, equipamento da cozinha, climatização e assentos para cinco.",
-      "Confirmar vagas e horário de chegada (14h–19h); saída antes das 11h."
+      "Confirmar regras integrais de convivência, ruído e horários."
     ]
   },
   "preco_considerado": {
@@ -23,135 +21,138 @@
   },
   "criterios": {
     "estrutura_conforto": {
-      "nota": 6.5,
+      "nota": 6,
       "confianca": "medio",
       "provisorio": true,
-      "justificativa": "Casa doméstica funcional, com dois banheiros que facilitam a rotina pós-praia e conforto corroborado por hóspedes. A cozinha e o conforto térmico do conjunto não estão suficientemente demonstrados.",
+      "justificativa": "Casa familiar com dois banheiros e infraestrutura útil no retorno da praia. O conforto é corroborado por hóspedes, mas a cozinha está pouco visível e o ventilador observado não comprova conforto térmico em todos os ambientes.",
       "pontos_positivos": [
-        "Dois banheiros",
-        "Ventilador de teto visível em um quarto",
-        "Cozinha anunciada e estacionamento coberto"
+        "Dois banheiros com água quente anunciada",
+        "Chuveiro externo",
+        "Ventilador de teto visível e garagem coberta"
       ],
       "pontos_negativos": [
-        "Itens básicos não oferecidos",
-        "Equipamento e bancada da cozinha não avaliáveis em detalhe"
+        "Sem ar-condicionado; alcance da ventilação desconhecido",
+        "Equipamentos e área de trabalho da cozinha pouco verificáveis",
+        "Itens básicos não incluídos"
       ],
       "evidencias": [
-        "Galeria: quartos, sofá, banheiros e ventilador de teto",
-        "Descrição: casa de uso cotidiano da família",
-        "Avaliações 1, 2 e 3: conforto, limpeza e espaço"
+        "Descrição e lista de comodidades",
+        "Galeria: ventilador no quarto, sofá e banheiros parcialmente visíveis",
+        "Avaliações 2, 3 e 5 elogiam conforto e espaço"
       ]
     },
     "localizacao": {
       "nota": 8,
       "confianca": "alto",
       "provisorio": false,
-      "justificativa": "Os 700 m declarados e o destaque de aproximadamente dez minutos a pé até Ipanema, corroborados por hóspedes, permitem alternar praia e casa com pouca fricção. Comércio próximo favorece o almoço preparado no imóvel.",
+      "justificativa": "Os 700 m até a praia e a proximidade do comércio de Ipanema permitem alternar praia, almoço e descanso sem depender necessariamente de carro. O caráter residencial favorece uma estadia tranquila, embora o trajeto exato não esteja documentado.",
       "pontos_positivos": [
-        "Praia acessível a pé",
+        "Praia a cerca de 10 minutos a pé",
         "Comércio e centrinho próximos",
-        "Rua sem saída residencial descrita"
+        "Rua residencial sem saída segundo o anúncio"
       ],
       "pontos_negativos": [],
       "evidencias": [
-        "Descrição: 700 m da praia e comércio local",
-        "Destaque do anúncio: dez minutos a pé até Praia de Ipanema",
-        "Avaliações 2, 5 e 6 corroboram proximidade; localização 4,9 no texto complementar"
+        "Descrição: 700 m da praia",
+        "Destaque: Praia de Ipanema a 10 minutos a pé",
+        "Avaliações 2 e 5 confirmam caminhada e comércio",
+        "Texto complementar: rua sem saída e rede de vizinhos"
       ]
     },
     "lazer_convivencia": {
-      "nota": 7,
+      "nota": 6.5,
       "confianca": "medio",
       "provisorio": true,
-      "justificativa": "Churrasqueira de alvenaria, rede declarada e quintal amplo tornam a casa útil para tardes de conversa e almoço coletivo. O pátio de brita tem menos conforto imediato que uma área mobiliada, cuja configuração não é verificável.",
+      "justificativa": "Churrasqueira, rede e quintal amplo criam alternativas reais para as tardes, mas o pátio de brita parece mais voltado a circulação e estacionamento do que a refeições coletivas. Não há boa demonstração de uma área gourmet mobiliada.",
       "pontos_positivos": [
-        "Churrasqueira fixa",
-        "Quintal amplo relatado e visível",
-        "Rede e sala com sofá"
+        "Churrasqueira de alvenaria",
+        "Rede de descanso declarada",
+        "Quintal amplo corroborado por hóspede",
+        "TV e Wi-Fi"
       ],
       "pontos_negativos": [
-        "Pátio predominantemente de brita",
-        "Não é possível verificar mesa e assentos para cinco junto à churrasqueira"
+        "Pouca evidência de assentos coletivos externos ou cobertura junto à churrasqueira"
       ],
       "evidencias": [
-        "Galeria: churrasqueira, pátio murado e sofá",
+        "Galeria: churrasqueira revestida, pátio de brita e sofá",
         "Descrição: rede e churrasqueira",
-        "Avaliação 3: quintal amplo e pontos para rede"
+        "Avaliação 3: quintal amplo e espaço para rede"
       ]
     },
     "capacidade_distribuicao": {
-      "nota": 6.5,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "Dois quartos com camas de casal e dois colchões de solteiro permitem acomodar cinco, embora pelo menos um precise de colchão avulso. Dois banheiros reduzem filas após a praia.",
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Dois quartos e dois banheiros reduzem os gargalos após a praia. As duas camas de casal acomodam quatro pessoas; o quinto depende de um colchão extra anunciado, cuja qualidade e posição não são verificáveis.",
       "pontos_positivos": [
         "Dois quartos separados",
         "Dois banheiros",
-        "Dois colchões adicionais declarados"
+        "Dois colchões de solteiro declarados"
       ],
       "pontos_negativos": [
         "Ao menos um hóspede em colchão extra",
-        "Local e qualidade dos colchões não demonstrados"
+        "Posição e qualidade dos colchões desconhecidas"
       ],
       "evidencias": [
-        "Descrição integral: duas camas de casal e dois colchões de solteiro",
-        "Tour: dois quartos e dois banheiros",
-        "Capacidade anunciada: cinco"
+        "Capacidade: duas camas de casal e dois banheiros",
+        "Descrição integral: dois colchões de solteiro",
+        "Galeria: quartos com cama de casal"
       ]
     },
     "conservacao_estetica": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": true,
-      "justificativa": "Ambientes de padrão residencial simples, aparentemente cuidados, com acabamentos comuns. Comentários reforçam limpeza e organização, mas os avisos sobrepostos limitam a inspeção.",
+      "justificativa": "Acabamentos domésticos simples, revestimentos cerâmicos e mobiliário comum dão aparência funcional. Relatos de limpeza e organização sustentam uma impressão satisfatória, sem evidência de acabamento diferenciado.",
       "pontos_positivos": [
-        "Limpeza elogiada repetidamente",
-        "Banheiros revestidos e quartos mobiliados"
+        "Limpeza elogiada",
+        "Revestimentos e mobiliário aparentemente funcionais"
       ],
       "pontos_negativos": [
-        "Estética doméstica sem acabamento diferenciado"
+        "Estética simples e heterogênea"
       ],
       "evidencias": [
-        "Galeria parcialmente encoberta: revestimentos, camas e mobiliário",
-        "Limpeza 4,9; avaliações 1 e 2"
+        "Galeria: churrasqueira revestida, banheiros azulejados, quartos e pátio",
+        "Avaliações 1 e 2 elogiam limpeza",
+        "Texto complementar: limpeza 4,9/5"
       ]
     },
     "confiabilidade_anuncio": {
       "nota": 8,
       "confianca": "alto",
       "provisorio": false,
-      "justificativa": "Histórico favorável e comunicação muito bem corroborada; descrição e fotos concordam nos principais pontos. A amostra não inclui a avaliação de três estrelas e regras completas não foram capturadas.",
+      "justificativa": "A anfitriã Superhost e os relatos consistentes sobre limpeza, localização e comunicação sustentam o anúncio. A amostra não cobre o único relato de três estrelas e há detalhes de garagem ainda incertos.",
       "pontos_positivos": [
-        "4,86/5 em 14 avaliações",
-        "Superhost, resposta de 100% em até uma hora",
-        "Seis comentários capturados positivos"
+        "Superhost com dois anos de atividade",
+        "Comunicação 5,0 e resposta 100%",
+        "Relatos específicos coerentes com a descrição"
       ],
       "pontos_negativos": [
-        "7% de avaliações de três estrelas sem comentário correspondente capturado"
+        "14 avaliações, das quais seis comentários capturados; motivo da avaliação de três estrelas desconhecido"
       ],
       "evidencias": [
-        "Texto complementar: distribuição de estrelas e exatidão 4,9",
+        "4,86/5 em 14 avaliações; 93% cinco estrelas",
         "Avaliações 1–6",
-        "Anfitriã com dois anos de hospedagem"
+        "Texto complementar: exatidão 4,9; resposta em até uma hora"
       ]
     },
     "custo_beneficio": {
-      "nota": 6.5,
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 950 (R$ 190 por pessoa) consome quase todo o teto, mas a localização caminhável, churrasqueira e dois banheiros justificam parte do custo. O colchão extra e a estrutura simples limitam a vantagem.",
+      "justificativa": "Por R$ 950 (R$ 190 por pessoa), oferece localização prática, churrasqueira e dois banheiros, vantagens úteis para o roteiro. A margem de apenas R$ 50 até o teto e o uso de colchão extra limitam a atratividade.",
       "pontos_positivos": [
-        "Boa logística de praia e refeições",
-        "Estrutura de convivência útil"
+        "Praia e comércio caminháveis",
+        "Churrasqueira e dois banheiros"
       ],
       "pontos_negativos": [
-        "Apenas R$ 50 de margem no teto",
-        "Itens básicos a providenciar"
+        "Preço próximo do teto",
+        "Conforto de dormir parcialmente improvisado"
       ],
       "evidencias": [
-        "Reserva capturada: R$ 950 para cinco e duas noites",
-        "Descrição e galeria: dois banheiros, churrasqueira e colchões extras",
-        "Avaliações sobre localização e conforto"
+        "Reserva: total de R$ 950 para cinco e duas noites",
+        "Descrição e comentários sobre praia e quintal",
+        "Distribuição de camas"
       ]
     }
   },
@@ -161,50 +162,49 @@
       "Área de jantar/estar",
       "Quarto 1",
       "Quarto 2",
+      "Dois banheiros",
       "Churrasqueira",
-      "Banheiro 1",
-      "Banheiro 2",
-      "Quintal e garagem"
+      "Garagem e quintal"
     ],
     "observacoes": [
-      "Sofá e ambiente social de padrão doméstico.",
-      "Churrasqueira revestida de alvenaria; pátio amplo com brita, muro e portão.",
-      "Quarto com ventilador de teto; dois banheiros distintos visíveis parcialmente."
+      "Pátio de brita com portão e espaço livre; parte do espaço serve a veículos.",
+      "Churrasqueira de alvenaria e ventilador de teto em um quarto.",
+      "Mobiliário residencial simples; sofá visível na área coletiva."
     ],
     "limitacoes": [
-      "Avisos de tradução repetidos encobrem grande parte das fotos.",
-      "Cozinha, assentos coletivos e colchões avulsos não inspecionáveis integralmente."
+      "Pop-ups de tradução encobrem grande parte da galeria, sobretudo cozinha, quartos e banheiros.",
+      "Não é possível verificar a mesa, os colchões extras ou o espaço de apoio da churrasqueira por inteiro."
     ]
   },
   "parecer": {
-    "resumo": "Casa de praia familiar com bom acesso a Ipanema e espaços úteis para convivência, embora simples e perto do teto.",
-    "experiencia_esperada": "Idas e voltas a pé, almoço em casa e tardes de churrasqueira ou rede são plausíveis; um hóspede precisará de colchão extra.",
+    "resumo": "Casa de praia familiar e prática, com boa logística de praia e algum lazer doméstico, mas com concessões no conforto de dormir e preço próximo do teto.",
+    "experiencia_esperada": "Favorece idas a pé à praia, preparo de almoço e churrasco casual; dois banheiros ajudam nos retornos em grupo.",
     "principais_pontos_positivos": [
       "Praia e comércio próximos",
-      "Dois banheiros",
-      "Churrasqueira e quintal"
+      "Dois banheiros e chuveiro externo",
+      "Quintal, churrasqueira e rede"
     ],
     "principais_pontos_negativos": [
-      "Colchão avulso necessário",
-      "Cozinha e climatização pouco verificáveis",
-      "Itens básicos indisponíveis"
+      "Sem ar-condicionado; itens básicos não incluídos",
+      "Quinto hóspede em colchão extra",
+      "R$ 950, pouca margem"
     ],
     "diferenciais": [
-      "Dois banheiros e quintal amplo com churrasqueira em casa caminhável até a praia"
+      "Dois banheiros combinados com quintal e localização caminhável"
     ],
     "riscos": [
-      "Cancelamento gratuito somente por 24 horas, depois não reembolsável.",
-      "Detectores de fumaça e CO constam como não informados na seção de segurança.",
-      "Casa de uso cotidiano da família: respeitar pertences e vizinhança."
+      "Casa usada cotidianamente pela família: cuidado com pertences e convivência residencial",
+      "Detectores de fumaça e monóxido não informados",
+      "Cancelamento não reembolsável após 24 horas"
     ],
     "divergencias": [
-      "Captura sinaliza divergência sobre vagas; destaque indica uma coberta e legenda de foto menciona espaço para dois carros, sem confirmação da capacidade total.",
-      "As duas camas cadastradas não incluem os dois colchões descritos; diferença explicável, não contradição comprovada."
+      "Captura sinaliza divergência no número de vagas; uma vaga coberta declarada e legenda menciona espaço para dois carros.",
+      "Título limpo de artefato de tradução da interface."
     ],
     "pendencias": [
-      "Confirmar colchões, roupa de cama, toalhas, equipamento da cozinha, climatização e assentos para cinco.",
-      "Confirmar vagas e horário de chegada (14h–19h); saída antes das 11h.",
-      "Conferir regras completas e total final, inclusive eventuais taxas; oferta válida apenas na captura."
+      "Confirmar ventilação, utensílios, roupas de cama e colchões extras",
+      "Confirmar número de vagas, horários e regras de ruído",
+      "Revalidar preço e disponibilidade"
     ]
   },
   "metodologia_version": "mateus-1.0.0"

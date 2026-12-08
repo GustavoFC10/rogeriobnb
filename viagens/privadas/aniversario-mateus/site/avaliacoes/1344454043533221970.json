@@ -5,12 +5,12 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Oferta de reserva para cinco pessoas e duas noites (08–10/01/2027) por R$ 778, dentro do teto.",
-      "Capacidade anunciada comporta cinco hóspedes; nenhuma regra capturada comprova incompatibilidade com a rotina casual."
+      "Oferta de reserva capturada para cinco pessoas de 08 a 10/01/2027 por R$ 778.",
+      "Casa inteira com capacidade anunciada compatível; nenhuma restrição incompatível comprovada."
     ],
     "pendencias": [
-      "Confirmar horários de entrada e saída e funcionamento da cozinha.",
-      "Confirmar regras completas de ruído, uso das áreas e horários, além do preço final e disponibilidade atual."
+      "Reconfirmar disponibilidade, total final com taxas e regras integrais de convivência.",
+      "Confirmar horários de check-in e checkout."
     ]
   },
   "preco_considerado": {
@@ -21,196 +21,183 @@
   },
   "criterios": {
     "estrutura_conforto": {
-      "nota": 6,
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Ar-condicionado split, cozinha equipada declarada e Wi-Fi favorecem a estadia no verão. A sala muito estreita, os móveis simples e um único banheiro limitam o conforto simultâneo; a cozinha não aparece nas fotos.",
+      "justificativa": "Climatização split, Wi-Fi e cozinha equipada declarada tornam a casa funcional no verão. A sala estreita e o banheiro simples limitam a utilização simultânea; a cozinha não aparece com detalhe.",
       "pontos_positivos": [
-        "Ar-condicionado split visível e anunciado",
-        "Cozinha equipada declarada",
-        "Wi-Fi e estacionamento"
+        "Ar-condicionado split visível",
+        "Wi-Fi e cozinha declarados",
+        "Estacionamento"
       ],
       "pontos_negativos": [
-        "Sala estreita com circulação junto aos sofás",
-        "Um banheiro"
+        "Sala estreita",
+        "Banheiro simples",
+        "Água quente e itens básicos listados como não inclusos"
       ],
       "evidencias": [
-        "Galeria: dois registros de split, sala alongada e banheiro",
-        "Descrição integral: cozinha equipada e Wi-Fi de alta velocidade"
+        "Galeria: aparelhos split, sofás em corredor e banheiro",
+        "Descrição e lista de comodidades"
       ]
     },
     "localizacao": {
       "nota": 6.5,
       "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Os 900 metros declarados até o mar permitem acesso em princípio caminhável, porém a repetição de trajetos com pertences de praia é uma concessão. A disponibilidade de estacionamento facilita a alternativa de carro; comércio e caminho exato não foram especificados.",
+      "provisorio": true,
+      "justificativa": "Os 900 m declarados até o mar permitem acesso relativamente conveniente, embora não imediato para repetidas idas e voltas com objetos. Estacionamento ajuda; comércio não está demonstrado.",
       "pontos_positivos": [
-        "Praia a 900 metros declarados",
+        "Distância declarada de 900 m do mar",
         "Estacionamento gratuito"
       ],
       "pontos_negativos": [
-        "Afastamento da orla para idas e voltas frequentes"
+        "Retornos frequentes menos imediatos que uma casa muito próxima"
       ],
       "evidencias": [
-        "Descrição integral: 900 metros do mar no Balneário Albatroz",
-        "Texto complementar: estacionamento gratuito"
+        "Descrição integral: Balneário Albatroz, 900 metros do mar",
+        "Comodidades: estacionamento"
       ]
     },
     "lazer_convivencia": {
       "nota": 7,
-      "confianca": "medio",
+      "confianca": "alto",
       "provisorio": false,
-      "justificativa": "A churrasqueira de alvenaria com mesa comprida e bancos sob cobertura é um espaço apropriado para os cinco almoçarem e conversarem, inclusive com chuva. A área interna estreita reduz as alternativas de convivência longe do quintal.",
+      "justificativa": "A churrasqueira de tijolos e a mesa longa sob cobertura constituem um espaço de convivência efetivamente utilizável pelos cinco, inclusive sob chuva leve. Sala estreita oferece alternativa menos confortável.",
       "pontos_positivos": [
-        "Churrasqueira com área coberta",
-        "Mesa coletiva com vários assentos",
-        "Pátio de acesso"
+        "Churrasqueira fixa",
+        "Mesa longa com bancos/assentos",
+        "Cobertura e pátio privativo da casa inteira"
       ],
       "pontos_negativos": [
-        "Sala estreita com poucos assentos confortáveis para reunião",
-        "Área externa de acabamento básico"
+        "Sala interna estreita",
+        "Pátio predominantemente pavimentado"
       ],
       "evidencias": [
-        "Galeria: churrasqueira de tijolos, mesa grande com bancos e telhado, sofás junto às paredes",
-        "Destaque: churrasqueira e jantar ao ar livre"
+        "Galeria: churrasqueira, mesa e cobertura metálica, pátio murado e sofás",
+        "Descrição: área de jantar externa e churrasqueira"
       ]
     },
     "capacidade_distribuicao": {
-      "nota": 7,
-      "confianca": "medio",
+      "nota": 7.5,
+      "confianca": "alto",
       "provisorio": false,
-      "justificativa": "Os três quartos fotografados mostram camas e beliches em distribuição que permite acomodar cinco sem grandes improvisações aparentes. O espaço de circulação dos dormitórios é reduzido e o único banheiro cria gargalo após a praia.",
+      "justificativa": "Três quartos e beliches permitem distribuir cinco pessoas sem depender necessariamente de colchões avulsos. O banheiro único e a circulação compacta junto às camas limitam a comodidade.",
       "pontos_positivos": [
-        "Três quartos com camas e beliches visíveis",
-        "Sete camas anunciadas",
-        "Privacidade entre dormitórios"
+        "Três quartos",
+        "Sete camas anunciadas; camas e beliches visíveis",
+        "Flexibilidade de separação"
       ],
       "pontos_negativos": [
-        "Beliches e colchões simples",
-        "Um banheiro para cinco",
-        "Quartos compactos"
+        "Banheiro único",
+        "Quartos com circulação limitada"
       ],
       "evidencias": [
-        "Texto complementar: dez hóspedes, três quartos, sete camas e um banheiro",
-        "Galeria: três quartos, dois com beliche e cama adicional"
+        "Texto complementar: 10 hóspedes, 3 quartos, 7 camas e 1 banheiro",
+        "Galeria: três quartos com camas e dois beliches"
       ]
     },
     "conservacao_estetica": {
-      "nota": 4.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Os ambientes são básicos, com colchões e sofás de aparência simples, pátio de concreto e paredes externas com alvenaria aparente. O banheiro apresenta acabamento e organização modestos; não é possível confirmar higiene ou problemas de manutenção pelas imagens.",
-      "pontos_positivos": [
-        "Pisos cerâmicos em áreas internas",
-        "Área de churrasco coberta"
-      ],
-      "pontos_negativos": [
-        "Acabamentos externos rústicos e parcialmente aparentes",
-        "Mobiliário simples",
-        "Banheiro de aparência modesta"
-      ],
-      "evidencias": [
-        "Galeria: quartos, banheiro, sofás, pátio e churrasqueira"
-      ]
-    },
-    "confiabilidade_anuncio": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Há coerência entre o texto e as fotos de quartos, churrasqueira e ar-condicionado, mas a cozinha não é mostrada e não há avaliações para confirmar limpeza, exatidão ou equipamentos. A resposta de 80% também recomenda verificar detalhes.",
+      "justificativa": "Ambientes simples, com camas organizadas e paredes revestidas no banheiro. Acabamentos modestos, paredes externas parcialmente brutas e pátio básico limitam a qualidade estética.",
       "pontos_positivos": [
-        "Fotos de vários cômodos corroboram descrição",
-        "Anfitriã com dois anos de hospedagem"
+        "Camas visualmente organizadas",
+        "Pisos revestidos"
       ],
       "pontos_negativos": [
-        "Sem avaliações",
-        "Taxa de resposta de 80%",
-        "Cozinha não documentada visualmente"
+        "Acabamento externo simples",
+        "Banheiro e mobiliário modestos"
       ],
       "evidencias": [
-        "Texto complementar: sem avaliações, resposta em até um dia e taxa de 80%",
-        "Galeria de quartos, banheiro e exterior"
+        "Galeria: colchões azuis, parede externa com tijolos aparentes, banheiro com cortina"
+      ]
+    },
+    "confiabilidade_anuncio": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Descrição específica e galeria sustentam boa parte dos recursos, inclusive quartos, climatização e churrasqueira. Sem avaliações, não se confirma o funcionamento; resposta de 80% em até um dia.",
+      "pontos_positivos": [
+        "Coerência visual dos principais diferenciais",
+        "Descrição específica"
+      ],
+      "pontos_negativos": [
+        "Sem avaliações de hóspedes",
+        "Horários e regras integrais não capturados"
+      ],
+      "evidencias": [
+        "Texto complementar: sem avaliações, resposta 80% em até um dia",
+        "Galeria e descrição integral"
       ]
     },
     "custo_beneficio": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 778 (R$ 155,60 por pessoa) deixam R$ 222 de folga e oferecem três quartos, climatização e churrasqueira coberta, combinação útil para o grupo. O único banheiro, os ambientes modestos e os 900 metros até o mar evitam uma nota mais elevada.",
+      "justificativa": "Por R$ 778 (R$ 155,60 por pessoa), a casa combina distribuição adequada, climatização e churrasqueira coberta, com R$ 222 de margem. O banheiro único e a distância moderada impedem excelência.",
       "pontos_positivos": [
-        "Margem de R$ 222",
-        "Climatização e camas suficientes aparentes",
-        "Área coberta de churrasco"
+        "Boa configuração para cinco",
+        "Área coletiva coberta",
+        "Folga de R$ 222"
       ],
       "pontos_negativos": [
-        "Banheiro único",
-        "Distância de 900 metros",
-        "Cozinha não fotografada"
+        "Um banheiro",
+        "Distância de 900 m e ausência de histórico"
       ],
       "evidencias": [
-        "Reserva capturada: R$ 778",
-        "Descrição integral e galeria de quartos, split e churrasqueira"
+        "Reserva: R$ 778 para cinco e duas noites",
+        "Galeria, descrição e comodidades"
       ]
     }
   },
   "analise_visual": {
     "galeria_analisada": true,
     "ambientes_identificados": [
-      "Sala de estar estreita",
-      "Quarto 1",
-      "Quarto 2",
-      "Quarto 3",
-      "Banheiro completo",
-      "Área de churrasqueira coberta",
-      "Pátio de entrada",
-      "Fachada"
+      "Sala estreita",
+      "Três quartos",
+      "Banheiro",
+      "Churrasqueira coberta",
+      "Pátio",
+      "Entrada"
     ],
     "observacoes": [
-      "Sala de formato alongado com sofás junto às paredes; pouco espaço para reunião coletiva interna.",
-      "Três quartos visíveis, com camas e beliches; circulação próxima às camas limitada.",
-      "Banheiro com revestimento cerâmico e cortina de banho, de configuração básica.",
-      "Mesa comprida e bancos sob cobertura junto à churrasqueira são adequados ao almoço coletivo.",
-      "Registros de aparelho split corroboram climatização, mas não permitem estabelecer a cobertura de todos os quartos."
+      "Sofás dispostos em ambiente comprido e estreito.",
+      "Quartos com camas e beliches; colchões com capas azuis.",
+      "Mesa longa sob cobertura junto à churrasqueira; acesso por pátio murado.",
+      "Aparelhos split fotografados, sem confirmação de quantos quartos atendem."
     ],
     "limitacoes": [
-      "Mosaico longo e resolução reduzida dificultam detalhes de conservação.",
-      "Cozinha não aparece.",
-      "Fotos de praia não demonstram a distância ou o trajeto efetivo; não é possível verificar a quantidade de aparelhos de ar-condicionado."
+      "Cozinha não retratada com detalhe suficiente.",
+      "Fotos de praia não demonstram distância ou trajeto.",
+      "Imagens do banheiro podem mostrar o mesmo ambiente sob ângulos distintos."
     ]
   },
   "parecer": {
-    "resumo": "Casa simples e funcional para grupo de cinco, com área de churrasco efetivamente utilizável e climatização, mas com espaço interno limitado e um banheiro.",
-    "experiencia_esperada": "A convivência deve se concentrar nas refeições e conversas na churrasqueira coberta. A caminhada de 900 metros até o mar precisa ser considerada para retornos frequentes, e os banhos exigem alguma coordenação.",
+    "resumo": "Casa de praia funcional com boa distribuição de camas e convivência externa protegida, mas interior simples.",
+    "experiencia_esperada": "Almoços e tardes de resenha podem ocorrer na churrasqueira coberta; a praia exige deslocamento moderado e o banheiro único pode gerar espera.",
     "principais_pontos_positivos": [
-      "Churrasqueira coberta com mesa coletiva",
-      "Três quartos e beliches",
+      "Churrasqueira coberta",
+      "Três quartos e sete camas",
       "Ar-condicionado",
-      "Preço com margem"
+      "Estacionamento"
     ],
     "principais_pontos_negativos": [
       "Sala estreita",
-      "Um banheiro",
-      "Cozinha sem fotos",
+      "Banheiro único",
       "Sem avaliações",
-      "Praia a 900 metros declarados"
+      "Praia a 900 m declarados"
     ],
     "diferenciais": [
-      "Combinação de climatização e área de convivência externa coberta"
+      "Área de jantar coberta com mesa longa e ampla oferta de camas"
     ],
     "riscos": [
-      "Ausência de relatos independentes",
-      "Detectores não informados",
-      "Horário de checkout desconhecido"
+      "Água quente e itens básicos não inclusos",
+      "Funcionamento e abrangência da climatização não confirmados"
     ],
-    "divergencias": [
-      "Campo hóspedes_max = 5 reflete a consulta; descrição e cabeçalho anunciam dez.",
-      "Campo bairro_balneario inclui trecho do título; descrição identifica Balneário Albatroz."
-    ],
+    "divergencias": [],
     "pendencias": [
-      "Confirmar cozinha e utensílios com fotos",
-      "Confirmar ambientes climatizados e funcionamento do split",
-      "Confirmar enxoval, horários e regras",
-      "Confirmar trajeto até praia e mercados"
+      "Confirmar horários de entrada e saída, regras, água quente, roupas de cama e cozinha equipada.",
+      "Confirmar percurso real e comércio próximo."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

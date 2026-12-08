@@ -1,0 +1,197 @@
+{
+  "airbnb_id": "1362545075338383968",
+  "titulo": "Alugo casa na praia",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta de reserva capturada para cinco pessoas de 08 a 10/01/2027 por R$ 960.",
+      "Casa inteira com capacidade anunciada compatível; nenhuma restrição incompatível comprovada."
+    ],
+    "pendencias": [
+      "Reconfirmar disponibilidade, total final com taxas e regras integrais de convivência.",
+      "Confirmar manutenção do desconto, checkout e distribuição das camas."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 960,
+    "por_pessoa_brl": 192,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "estrutura_conforto": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Cozinha com fogão e armários parece funcional para preparo básico, porém mesa pequena e banheiro único reduzem a praticidade para cinco. Há ducha externa declarada, mas água quente, Wi-Fi e climatização não são inclusos.",
+      "pontos_positivos": [
+        "Fogão e armários visíveis",
+        "Chuveiro externo e estacionamento declarados"
+      ],
+      "pontos_negativos": [
+        "Mesa pequena",
+        "Água quente e itens básicos não inclusos",
+        "Sem Wi-Fi e climatização anunciados"
+      ],
+      "evidencias": [
+        "Galeria: cozinha, mesa com cadeiras plásticas e banheiro",
+        "Lista de comodidades"
+      ]
+    },
+    "localizacao": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os 400 m declarados da praia de Coroados e a proximidade de mercados, lojas, padarias e farmácia favorecem diretamente os retornos para almoço e banho. Sem confirmação de trajeto, não se justifica excelência.",
+      "pontos_positivos": [
+        "Praia a 400 m declarados",
+        "Comércio e farmácia próximos segundo descrição",
+        "Estacionamento gratuito"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral: Coroados, 400 m da praia, mercados, lojas, panificadoras e farmácia",
+        "Comodidades: acesso à praia e estacionamento"
+      ]
+    },
+    "lazer_convivencia": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Churrasqueira, pátio e ducha externa declarados favorecem tardes e refeições após a praia, mas nenhuma imagem comprova a qualidade da área externa. A mesa interna parece pequena para cinco.",
+      "pontos_positivos": [
+        "Churrasqueira e pátio declarados",
+        "TV e ducha externa"
+      ],
+      "pontos_negativos": [
+        "Mesa interna compacta"
+      ],
+      "evidencias": [
+        "Destaques do anúncio e lista de comodidades",
+        "Galeria: mesa com cadeiras plásticas; área externa não retratada"
+      ]
+    },
+    "capacidade_distribuicao": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cinco camas são anunciadas, mas há apenas um quarto e um banheiro. A única cama maior fotografada não esclarece onde os demais dormem; a falta de separação é uma concessão relevante.",
+      "pontos_positivos": [
+        "Capacidade textual de seis hóspedes",
+        "Cinco camas anunciadas"
+      ],
+      "pontos_negativos": [
+        "Apenas um quarto e um banheiro",
+        "Distribuição real das camas não demonstrada"
+      ],
+      "evidencias": [
+        "Texto complementar: 6 hóspedes, 1 quarto, 5 camas, 1 banheiro",
+        "Galeria: cama maior e armário espelhado"
+      ]
+    },
+    "conservacao_estetica": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Cozinha com armários de aparência razoável e quarto organizado sugerem conservação básica satisfatória. Banheiro e mobiliário de jantar são modestos, sem acabamento diferenciado.",
+      "pontos_positivos": [
+        "Armários de cozinha e quarto aparentemente organizados",
+        "Banheiro revestido"
+      ],
+      "pontos_negativos": [
+        "Mobiliário de jantar plástico e acabamento simples"
+      ],
+      "evidencias": [
+        "Galeria: guarda-roupa, fogão, bancada, banheiro e mesa"
+      ]
+    },
+    "confiabilidade_anuncio": {
+      "nota": 4,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Descrição curta, cobertura fotográfica limitada e ausência de avaliações reduzem a comprovação das comodidades e camas. A taxa de resposta de apenas 25% e a demora de dias representam dificuldade concreta de esclarecimento.",
+      "pontos_positivos": [
+        "Descrição informa distância e comércio",
+        "Preço e capacidade visíveis na captura"
+      ],
+      "pontos_negativos": [
+        "Resposta de 25%, em alguns dias ou mais",
+        "Sem avaliações",
+        "Área externa e maior parte das camas não demonstradas"
+      ],
+      "evidencias": [
+        "Texto complementar: sem avaliações e resposta 25%",
+        "Galeria e descrição integral"
+      ]
+    },
+    "custo_beneficio": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 960 (R$ 192 por pessoa) deixam apenas R$ 40 de margem. A localização declarada atende bem à rotina, mas o único quarto, a infraestrutura básica e a convivência pouco demonstrada limitam o valor da oferta.",
+      "pontos_positivos": [
+        "Praia e comércio próximos segundo descrição",
+        "Churrasqueira declarada"
+      ],
+      "pontos_negativos": [
+        "Preço quase no teto",
+        "Configuração pouco privada",
+        "Desconto pode deixar de valer"
+      ],
+      "evidencias": [
+        "Reserva: total de R$ 960, reduzido de R$ 1.200",
+        "Descrição, capacidade e galeria"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Quarto",
+      "Cozinha",
+      "Área de jantar",
+      "Banheiro"
+    ],
+    "observacoes": [
+      "Quarto com cama maior e guarda-roupa espelhado.",
+      "Cozinha com fogão e armários; mesa redonda com cadeiras plásticas em ambiente compacto.",
+      "Banheiro revestido, com vaso e lavatório.",
+      "Fotos repetem ângulos do quarto e da cozinha, sem ampliar a comprovação da capacidade."
+    ],
+    "limitacoes": [
+      "Não aparecem quatro das cinco camas anunciadas de forma identificável.",
+      "Pátio, churrasqueira, ducha externa e estacionamento não demonstrados visualmente.",
+      "Não é possível avaliar toda a circulação interna."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa básica com localização declarada bastante favorável, mas acomodação pouco privada e anúncio que exige confirmação cuidadosa.",
+    "experiencia_esperada": "Facilitaria ir à praia e retornar para almoçar; a convivência depende da qualidade real do pátio e do churrasco, e o único quarto pode limitar o descanso.",
+    "principais_pontos_positivos": [
+      "Praia a 400 m declarados",
+      "Comércio próximo",
+      "Cozinha e churrasqueira declaradas"
+    ],
+    "principais_pontos_negativos": [
+      "Apenas um quarto e banheiro",
+      "Preço muito próximo do teto",
+      "Resposta lenta e baixa",
+      "Galeria incompleta quanto ao exterior"
+    ],
+    "diferenciais": [
+      "Proximidade declarada de praia e serviços, além de ducha externa"
+    ],
+    "riscos": [
+      "Desconto necessário para permanecer dentro do teto",
+      "Água quente e itens básicos não inclusos",
+      "Anfitrião com baixa taxa de resposta"
+    ],
+    "divergencias": [],
+    "pendencias": [
+      "Confirmar distribuição das cinco camas, fotos externas, água quente, roupa de cama, percurso até a praia, checkout e regras.",
+      "Revalidar desconto e total com taxas."
+    ]
+  },
+  "metodologia_version": "mateus-1.0.0"
+}

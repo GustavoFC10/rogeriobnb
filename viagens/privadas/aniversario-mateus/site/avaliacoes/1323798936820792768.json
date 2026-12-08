@@ -5,15 +5,13 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Oferta de reserva exibida para cinco hóspedes, 08–10/01/2027, por R$ 860 no total.",
-      "Capacidade anunciada de cinco; nenhuma restrição comprovadamente incompatível com refeições e convivência casual dos hóspedes."
+      "Anúncio de acomodação inteira para cinco hóspedes, com oferta de reserva habilitada para 08–10/01/2027 e total de R$ 860 na captura.",
+      "Não foi identificada restrição comprovadamente incompatível com a convivência casual dos cinco hóspedes."
     ],
     "pendencias": [
       "Reconfirmar disponibilidade e total final com taxas antes de reservar.",
-      "Consultar regras integrais, silêncio e condições de utilização dos espaços.",
-      "Confirmar camas ou colchões adicionais, itens básicos, água quente e ventilação.",
-      "Confirmar distância até a praia, mercados e acesso ao estacionamento.",
-      "Confirmar possibilidade de chegada após as 15h se necessário; checkout antes das 11h."
+      "Confirmar regras integrais de convivência, ruído e horários.",
+      "Confirmar arranjo de dormir para os cinco hóspedes; a capacidade anunciada não comprova cinco lugares confortáveis."
     ]
   },
   "preco_considerado": {
@@ -27,193 +25,194 @@
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A sala e cozinha lineares oferecem espaço de circulação e mesa para refeições; hóspedes destacam ventilação e utensílios disponíveis. Mobiliário básico, banheiro único e água quente indicada como indisponível tornam a utilização coletiva menos confortável.",
+      "justificativa": "A sala comprida integrada à cozinha oferece espaço de passagem e mesa útil para refeições. Hóspedes relatam ventilação e utensílios suficientes, mas mobiliário é básico e o banho sem água quente anunciada reduz a comodidade.",
       "pontos_positivos": [
-        "Cozinha e geladeira visíveis",
-        "Ventilação elogiada por hóspedes",
-        "Mesa e sofá"
+        "Área integrada relativamente alongada",
+        "Cozinha e mesa de jantar",
+        "Ventilação natural corroborada por hóspedes",
+        "Máquina de lavar aparece na galeria, mas não é garantida"
       ],
       "pontos_negativos": [
-        "Um banheiro",
-        "Água quente e itens básicos indisponíveis",
-        "Mobiliário básico"
+        "Água quente não oferecida",
+        "Mobiliário simples e conforto térmico sem climatização garantida",
+        "Itens básicos não incluídos"
       ],
       "evidencias": [
-        "Galeria: sala/cozinha integrada, mesa e banheiro",
-        "Avaliações 1 e 2: ventilação e utensílios",
-        "Comodidades indisponíveis"
+        "Galeria: mesa plástica, geladeira, sofá e área de serviço",
+        "Avaliações 1 e 2 sobre ventilação e utensílios",
+        "Comodidades: cozinha; ar-condicionado e água quente indisponíveis"
       ]
     },
     "localizacao": {
-      "nota": 5.5,
-      "confianca": "baixo",
+      "nota": 6,
+      "confianca": "medio",
       "provisorio": true,
-      "justificativa": "Acesso à praia anunciado e região tranquila descrita favorecem a viagem, mas não há percurso, distância nem comércio identificado. A rua de terra observada não comprova dificuldade de acesso, apenas deixa a logística pouco definida.",
+      "justificativa": "O anúncio declara acesso à praia e um hóspede confirma facilidade de acesso, mas não há medida ou nome de praia para avaliar idas repetidas. A rua de terra e o entorno residencial visível sugerem acesso simples, sem comprovação de comércio caminhável.",
       "pontos_positivos": [
-        "Acesso à praia anunciado",
-        "Tranquilidade relatada",
-        "Estacionamento gratuito anunciado"
+        "Acesso à praia declarado e corroborado",
+        "Área tranquila segundo hóspedes",
+        "Estacionamento gratuito"
       ],
-      "pontos_negativos": [],
+      "pontos_negativos": [
+        "Rua não pavimentada visível"
+      ],
       "evidencias": [
-        "Destaque: acesso à praia em Guaratuba",
-        "Avaliação 2: local calmo",
-        "Texto complementar: localização 4,9",
-        "Galeria: via de terra aparente"
+        "Destaque: acesso à praia em área calma",
+        "Avaliações 2 e 3",
+        "Galeria: rua de terra iluminada à noite",
+        "Texto complementar: localização 4,9"
       ]
     },
     "lazer_convivencia": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "O ambiente integrado com mesa e sofá permite refeições e conversa, e há terreno gramado com portão. A parte externa é pouco equipada nas fotos, sem assentos ou cobertura de convivência demonstrados; o lazer interno é básico.",
+      "justificativa": "Sala integrada com mesa, cadeiras e sofá oferece convivência simples, e o pátio gramado tem potencial para ficar ao ar livre. O exterior aparece mais como circulação e jardim sem estrutura coletiva equipada demonstrada.",
       "pontos_positivos": [
-        "Mesa coletiva e sofá",
-        "Pátio gramado e acesso com portão",
-        "TV e Wi-Fi anunciados"
+        "Mesa e sofá em ambiente integrado",
+        "Pátio gramado com iluminação externa",
+        "TV e Wi-Fi declarados"
       ],
       "pontos_negativos": [
-        "Área externa sem estrutura de permanência demonstrada",
-        "Assentos sociais modestos"
+        "Assentos e mobiliário externos não demonstrados",
+        "Poucas alternativas de lazer próprias comprovadas"
       ],
       "evidencias": [
-        "Galeria: área de jantar e pátio",
-        "Destaque: casa com pátio",
-        "Comodidades: TV e Wi-Fi"
+        "Galeria: sala comprida, mesa plástica, sofá e pátio",
+        "Comodidades: TV, Wi-Fi e mesa de jantar",
+        "Destaque: casa com pátio"
       ]
     },
     "capacidade_distribuicao": {
-      "nota": 3.5,
+      "nota": 4,
       "confianca": "alto",
       "provisorio": false,
-      "justificativa": "Os dois quartos favorecem alguma privacidade, porém as camas declaradas (solteiro e casal) somam três lugares. Um colchão ou peça estofada avulsa aparece no quarto 2, sem confirmação de uso; dois hóspedes podem depender de improviso.",
+      "justificativa": "Os dois quartos conferem alguma separação, mas a cama de solteiro e a de casal declaradas atendem apenas três pessoas. Um colchão encostado aparece na foto, sem tamanho ou condições de uso confirmados; cinco pessoas podem exigir arranjos extras.",
       "pontos_positivos": [
-        "Dois quartos separados",
-        "Uma cama de casal e uma de solteiro"
+        "Dois quartos com janelas segundo hóspede",
+        "Separação dos espaços de dormir"
       ],
       "pontos_negativos": [
-        "Somente três lugares fixos confirmados",
-        "Quartos com circulação limitada",
-        "Um banheiro"
+        "Apenas três lugares em camas declaradas",
+        "Colchão adicional visível, sem capacidade confirmada",
+        "Um banheiro para cinco"
       ],
       "evidencias": [
-        "Capacidade: cinco hóspedes, duas camas, um banheiro",
-        "Tour e distribuição declarada: uma solteiro e uma casal",
-        "Galeria: peça estofada vertical no quarto 2"
+        "Capacidade: cama de solteiro e cama de casal",
+        "Galeria: colchão encostado no quarto 2 e cama de solteiro no quarto 1",
+        "Avaliação 1: ambos os quartos com janela"
       ]
     },
     "conservacao_estetica": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Paredes coloridas, pisos simples e móveis heterogêneos resultam em estética modesta. O imóvel parece funcional, e os relatos de limpeza e organização são favoráveis; fotos externas noturnas dificultam inspecionar acabamentos.",
+      "justificativa": "A casa apresenta acabamentos básicos, mobiliário esparso e piso de aparência rústica, sem evidência conclusiva de problemas de manutenção. Os relatos repetidos de limpeza e organização favorecem a avaliação, embora a aparência geral seja pouco refinada.",
       "pontos_positivos": [
-        "Limpeza e organização relatadas",
-        "Ambientes de aparência funcional"
+        "Limpeza e organização reiteradas",
+        "Exterior iluminado e fachada simples"
       ],
       "pontos_negativos": [
-        "Acabamentos e mobiliário simples",
-        "Peças avulsas nos quartos"
+        "Acabamento básico e mobiliário heterogêneo"
       ],
       "evidencias": [
-        "Galeria: dormitórios, banheiro e área social",
-        "Avaliação 2 e limpeza 5,0 no texto complementar"
+        "Galeria: quartos com poucos móveis, piso simples, banheiro revestido e fachada",
+        "Avaliações 2, 4, 5 e 6",
+        "Texto complementar: limpeza 5,0"
       ]
     },
     "confiabilidade_anuncio": {
-      "nota": 6,
+      "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "As sete avaliações máximas e dois comentários favoráveis sustentam limpeza e recepção, mas a taxa de resposta de 50% é uma limitação concreta para confirmar camas, localização e chegada. A descrição genérica pouco esclarece essas questões.",
+      "justificativa": "As sete avaliações de cinco estrelas são coerentes quanto à limpeza e hospitalidade. A comunicação histórica é positiva, mas a taxa atual de resposta de 50%, a descrição curta e a distribuição insuficientemente explicada para cinco reduzem a segurança.",
       "pontos_positivos": [
-        "5/5 em sete avaliações",
-        "Relatos positivos de ventilação e recepção",
-        "Exatidão 5,0"
+        "Sete avaliações de cinco estrelas, todas capturadas",
+        "Exatidão e limpeza 5,0",
+        "Relatos positivos sobre recepção"
       ],
       "pontos_negativos": [
-        "Taxa de resposta de 50%",
-        "Somente dois comentários capturados",
-        "Arranjo de sono para cinco pouco esclarecido"
+        "Taxa de resposta de 50%, até um dia",
+        "Descrição pouco detalhada e leitos insuficientemente explicados"
       ],
       "evidencias": [
-        "Texto complementar: anfitriã há dois anos, resposta em até um dia",
-        "Avaliações 1 e 2",
-        "Distribuição de camas"
+        "Avaliações 1–7",
+        "Texto complementar: exatidão e comunicação 5,0",
+        "Anfitriã: dois anos, resposta 50%",
+        "Capacidade e distribuição declaradas"
       ]
     },
     "custo_beneficio": {
-      "nota": 4.5,
+      "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 860 (R$ 172 por pessoa) deixa R$ 140 de margem, mas não garante descanso de cinco sem arranjos adicionais. A estrutura de lazer básica, o banho e a distância da praia indefinida tornam a oferta pouco vantajosa até esclarecimento.",
+      "justificativa": "R$ 860 (R$ 172 por pessoa) deixam R$ 140 de margem e dão acesso a casa inteira com cozinha e pátio. O conforto de dormir não demonstrado para cinco, a falta de água quente e o lazer básico limitam o valor prático.",
       "pontos_positivos": [
-        "Cozinha funcional e pátio",
-        "Margem de R$ 140"
+        "Preço abaixo do teto",
+        "Casa inteira, cozinha e pátio",
+        "Limpeza elogiada"
       ],
       "pontos_negativos": [
-        "Acomodações de sono insuficientemente demonstradas",
-        "Água quente indisponível",
-        "Logística de praia indefinida"
+        "Dois lugares de dormir em camas não demonstrados",
+        "Sem água quente e lazer pouco estruturado"
       ],
       "evidencias": [
         "Reserva: R$ 860",
-        "Descrição, distribuição de camas e galeria",
-        "Comodidades indisponíveis"
+        "Capacidade: uma cama de casal e uma de solteiro",
+        "Lista de comodidades e galeria"
       ]
     }
   },
   "analise_visual": {
     "galeria_analisada": true,
     "ambientes_identificados": [
-      "Área de jantar/estar",
-      "Cozinha integrada",
-      "Quarto 1",
-      "Quarto 2",
-      "Banheiro",
-      "Área de serviço",
-      "Pátio gramado",
-      "Exterior e rua"
+      "Área integrada de jantar e estar",
+      "Cozinha",
+      "Dois quartos",
+      "Banheiro e área de serviço",
+      "Pátio gramado e entrada",
+      "Rua"
     ],
     "observacoes": [
-      "Área social linear com mesa e cadeiras plásticas, sofá e cozinha ao fundo.",
-      "Quartos pequenos com camas e peças avulsas; um banheiro com acabamento simples.",
-      "Pátio com gramado, calçadas estreitas e portão; iluminação externa visível em fotos noturnas."
+      "Sala comprida permite separar parcialmente mesa e sofá, com mobiliário simples.",
+      "Quartos compactos; colchão encostado em um deles, sem comprovação de condições para dormir.",
+      "Pátio com gramado e caminho pavimentado junto à casa, iluminação externa forte.",
+      "Fotos noturnas mostram rua de terra e portão."
     ],
     "limitacoes": [
-      "Fotos externas predominantemente noturnas dificultam inspeção do terreno e entorno.",
-      "Não se comprova que a peça estofada avulsa seja um colchão utilizável nem a capacidade de assentos para cinco."
+      "Fotos externas são noturnas e limitam avaliação do entorno e conservação externa.",
+      "A cozinha e os utensílios não são detalhados na galeria; não se confirmam todos os lugares de dormir."
     ]
   },
   "parecer": {
-    "resumo": "Casa simples e ventilada, com pátio e espaço para refeições, mas com importantes dúvidas sobre acomodação de cinco e acesso à praia.",
-    "experiencia_esperada": "Pode servir para almoço e descanso básico; o grupo precisa esclarecer onde todos dormirão e o trajeto das idas e voltas antes de reservar.",
+    "resumo": "Casa simples e ventilada, com limpeza bem avaliada, mas distribuição de camas insuficientemente esclarecida e lazer pouco equipado.",
+    "experiencia_esperada": "Pode atender refeições e convivência casual, desde que sejam confirmados leitos para cinco; pátio e sala oferecem alternativas básicas de descanso.",
     "principais_pontos_positivos": [
-      "Ventilação e limpeza elogiadas",
-      "Mesa e cozinha integradas",
-      "Pátio e estacionamento anunciado"
+      "Limpeza e ventilação natural relatadas",
+      "Casa inteira com pátio",
+      "Acesso à praia elogiado"
     ],
     "principais_pontos_negativos": [
-      "Somente três lugares fixos de dormir confirmados",
-      "Água quente indisponível",
-      "Distância da praia indefinida",
-      "Resposta do anfitrião de 50%"
+      "Apenas três lugares em camas declaradas",
+      "Água quente não oferecida",
+      "Distância até a praia não quantificada"
     ],
     "diferenciais": [
-      "Pátio gramado e dois dormitórios em casa de planta social integrada"
+      "Pátio gramado e acesso iluminado"
     ],
     "riscos": [
-      "Check-in restrito a 13h–15h, especialmente relevante na sexta-feira.",
-      "Cancelamento gratuito por 24 horas, depois não reembolsável.",
-      "Detectores não informados na seção de segurança."
+      "Check-in restrito entre 13h e 15h",
+      "Taxa de resposta de 50% pode dificultar esclarecimentos",
+      "Detectores não informados; cancelamento não reembolsável após 24 horas"
     ],
     "divergencias": [
-      "Capacidade anunciada de cinco, mas somente três lugares fixos explicitamente identificados; os dois restantes não estão comprovados."
+      "Capacidade anunciada para cinco, mas distribuição de camas declara apenas três lugares. Colchão visível não resolve a lacuna sem confirmação.",
+      "Máquina de lavar visível, embora anunciada como indisponível."
     ],
     "pendencias": [
-      "Confirmar camas ou colchões adicionais, itens básicos, água quente e ventilação.",
-      "Confirmar distância até a praia, mercados e acesso ao estacionamento.",
-      "Confirmar possibilidade de chegada após as 15h se necessário; checkout antes das 11h.",
-      "Conferir regras completas e total final, inclusive eventuais taxas; oferta válida apenas na captura."
+      "Confirmar leitos para todos, colchões, roupas de cama e banho",
+      "Confirmar distância da praia e comércio, horário de chegada e regras de ruído",
+      "Confirmar equipamentos disponíveis e preço final"
     ]
   },
   "metodologia_version": "mateus-1.0.0"

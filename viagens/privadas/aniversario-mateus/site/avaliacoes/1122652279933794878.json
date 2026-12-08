@@ -5,14 +5,12 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "6 hóspedes no cabeçalho do texto complementar",
-      "Oferta de reserva para 08–10/01/2027, cinco pessoas, total R$ 995.",
-      "Nenhuma restrição capturada impede a convivência casual dos cinco."
+      "Oferta de reserva habilitada para cinco hóspedes de 08 a 10/01/2027, por R$ 995 no total.",
+      "Capacidade anunciada comporta cinco pessoas; nenhuma restrição incompatível com convivência casual comprovada."
     ],
     "pendencias": [
-      "Reconfirmar disponibilidade e total final, inclusive taxas obrigatórias.",
-      "Consultar regras integrais, horários de silêncio e condições de uso dos espaços.",
-      "Confirmar quinto lugar para dormir e eventuais taxas: margem de R$ 5."
+      "Reconfirmar disponibilidade, preço final e eventual cobrança adicional antes de reservar.",
+      "Confirmar regras integrais, horários de silêncio e condições para convivência dos cinco."
     ]
   },
   "preco_considerado": {
@@ -23,132 +21,140 @@
   },
   "criterios": {
     "estrutura_conforto": {
-      "nota": 5,
+      "nota": 4.5,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Apartamento básico com cozinha declarada e ar-condicionado funcional segundo hóspede. A sala integrada parece pequena, e a geladeira precisou ser substituída em uma estadia; não há fotos da cozinha ou do banheiro para confirmar facilidade de preparar almoço.",
+      "provisorio": false,
+      "justificativa": "A cozinha é declarada, mas a galeria mostra principalmente a bancada e não permite verificar os equipamentos de preparo. A geladeira apresentou falha em estadia anterior, embora tenha sido substituída. O espaço compacto e itens básicos e água quente listados como não oferecidos tornam a rotina dos cinco menos confortável.",
       "pontos_positivos": [
-        "Cozinha e TV declaradas",
-        "Ar-condicionado relatado",
-        "Estacionamento"
+        "Cozinha, Wi-Fi e TV declarados",
+        "Chuveiro externo e estacionamento",
+        "Ajuda presencial para resolver a geladeira em relato"
       ],
       "pontos_negativos": [
-        "Espaço interno compacto",
-        "Histórico de falha na geladeira"
+        "Espaço interno pequeno segundo hóspede",
+        "Equipamentos da cozinha pouco demonstrados",
+        "Itens básicos, água quente e ar-condicionado listados como não oferecidos"
       ],
       "evidencias": [
-        "Galeria: bancada/mesa e sofá em área integrada",
-        "Avaliações de janeiro/2026 e janeiro/2025",
-        "Texto complementar: cozinha, TV, Wi-Fi"
+        "Galeria: bancada, sofá e quarto",
+        "Comodidades e comentários de janeiro de 2026 e janeiro de 2025"
       ]
     },
     "localizacao": {
       "nota": 8,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A Praia Brava a cerca de dez minutos a pé e comércio próximo favorecem retornos para almoço e banho sem depender do carro. A localização é bem avaliada, embora o acesso exato não esteja disponível.",
+      "justificativa": "A localização anunciada perto da praia central e de serviços, com estimativa de dez minutos a pé até a Praia Brava, favorece a rotina de retornar para almoço e banho. A nota de localização dos hóspedes é favorável; o trajeto e endereço exatos permanecem sem verificação.",
       "pontos_positivos": [
-        "Praia caminhável",
-        "Lojas e restaurantes próximos",
-        "Estacionamento gratuito"
+        "Praia e comércio próximos segundo descrição",
+        "Destaque indica cerca de dez minutos a pé até Praia Brava de Caiobá",
+        "Estacionamento declarado"
       ],
-      "pontos_negativos": [],
+      "pontos_negativos": [
+        "Trajeto e endereço exatos não capturados",
+        "Descrição e destaque usam referências diferentes de praia"
+      ],
       "evidencias": [
-        "Destaque do anúncio: Praia Brava a cerca de 10 minutos a pé",
-        "Descrição: praia central e estabelecimentos úteis",
-        "Localização 4,8/5 no texto complementar"
+        "Descrição integral e destaques",
+        "Texto complementar: localização 4,8/5 e temas de localização mencionados"
       ]
     },
     "lazer_convivencia": {
       "nota": 4.5,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "A área integrada com sofá e mesa oferece convivência básica, mas não demonstra capacidade de reunir cinco com folga. Pátio e gramado podem ampliar o uso, porém parecem pertencer ao conjunto de hospedagem e a exclusividade não está comprovada.",
+      "provisorio": false,
+      "justificativa": "A bancada, o sofá e o pátio anunciado dão algum espaço para conversar, porém a área interna parece compacta e não há demonstração de mobiliário externo para reunir cinco. A hospedagem integra uma pousada, então o uso privativo das áreas externas não pode ser presumido.",
       "pontos_positivos": [
-        "TV declarada",
-        "Pátio e gramado visíveis"
+        "Sofá, bancada e TV declarada",
+        "Pátio e área verde visíveis"
       ],
       "pontos_negativos": [
-        "Sala compacta",
-        "Privacidade e uso do pátio indefinidos"
+        "Pouca área social interna documentada",
+        "Privacidade e uso coletivo do exterior não confirmados"
       ],
       "evidencias": [
-        "Galeria: área de jantar, sofá, corredor e gramado",
-        "Anfitrião descreve pousada com apartamentos e suítes"
+        "Galeria: bancada com cadeiras, sofá, corredor externo e gramado",
+        "Texto complementar: pousada com apartamentos e suítes; destaque de pátio"
       ]
     },
     "capacidade_distribuicao": {
       "nota": 4.5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "Dois quartos e um banheiro permitem alguma separação, mas duas camas anunciadas e apenas uma cama de casal claramente visível não comprovam cinco lugares confortáveis. O quinto hóspede provavelmente exige arranjo adicional a confirmar.",
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O anúncio permite cinco, mas informa dois quartos e somente duas camas, sem explicar o quinto lugar de dormir. A foto comprova apenas uma cama de casal; não é possível determinar se haverá colchão ou sofá adequado. Um banheiro também concentra o uso após a praia.",
       "pontos_positivos": [
         "Dois quartos declarados",
-        "Capacidade anunciada de seis"
+        "Uma cama de casal visível"
       ],
       "pontos_negativos": [
-        "Distribuição das camas não detalhada",
-        "Um banheiro para cinco"
+        "Arranjo de cinco lugares não demonstrado",
+        "Apenas um banheiro declarado",
+        "Espaço interno descrito como pequeno por hóspede"
       ],
       "evidencias": [
-        "Texto complementar: 6 hóspedes, 2 quartos, 2 camas, 1 banheiro",
-        "Galeria: uma cama de casal e outro quarto parcialmente visível"
+        "Cabeçalho: 6 hóspedes, 2 quartos, 2 camas e 1 banheiro",
+        "Galeria: um quarto e sofá parcial",
+        "Comentário de janeiro de 2025"
       ]
     },
     "conservacao_estetica": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A aparência é simples e razoavelmente organizada nas fotos, mas o relato recente de cupins nas portas e sujeira recorrente sustenta ressalva concreta de conservação. Não se sabe se houve correção.",
+      "justificativa": "O piso, a bancada e a área externa parecem simples e organizados, mas o relato de cupins nas portas e sujeira recorrente durante uma estadia é uma ressalva concreta. Não há evidência de que o problema permaneça ou tenha sido reparado.",
       "pontos_positivos": [
-        "Piso e superfícies aparentam organizados",
-        "Relato de ambiente agradável"
+        "Piso e bancada aparentemente íntegros",
+        "Fachada e jardim visualmente cuidados",
+        "Relato de ambiente simples e agradável"
       ],
       "pontos_negativos": [
-        "Cupins e sujeira relatados em janeiro/2026"
+        "Relato de cupins danificando portas e gerando sujeira",
+        "Cobertura visual pequena para avaliar conservação geral"
       ],
       "evidencias": [
-        "Galeria: piso cerâmico e portas de madeira",
-        "Avaliação de janeiro/2026: cupins nas portas",
-        "Limpeza 4,2/5"
+        "Galeria: interior, quarto e exterior",
+        "Comentário de janeiro de 2026 sobre cupins",
+        "Limpeza 4,2/5 no texto complementar"
       ]
     },
     "confiabilidade_anuncio": {
-      "nota": 4,
-      "confianca": "alto",
+      "nota": 4.5,
+      "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Há histórico limitado com nota moderada, reclamações de manutenção e baixa taxa de resposta do responsável; o auxílio local é um contrapeso. A plataforma sinaliza baixa popularidade relativa por confiabilidade, mas não é a base isolada da nota.",
+      "justificativa": "Há confirmação de que o espaço corresponde às fotos e de suporte presencial, mas o histórico é limitado e traz problemas de manutenção. A baixa taxa de resposta do anunciante e as divergências sobre climatização e camas exigem confirmação prévia.",
       "pontos_positivos": [
-        "Cuidadora local prestativa",
-        "Relato de correspondência às fotos"
+        "Seis avaliações, média 4,33/5",
+        "Hóspede confirma aparência e auxílio da responsável local"
       ],
       "pontos_negativos": [
-        "Resposta de 10%, em dias ou mais",
-        "Problemas de geladeira e cupins",
-        "Descrição pouco informativa"
+        "Taxa de resposta de 10% e demora de dias",
+        "Histórico de geladeira defeituosa e cupins",
+        "Ar-condicionado relatado em estadia, mas listado como indisponível"
       ],
       "evidencias": [
-        "4,33/5 em 6 avaliações",
-        "Anfitrião: 12 avaliações, média 4,0",
-        "Texto complementar: aviso da plataforma; dois comentários capturados"
+        "Texto complementar: anfitrião com 12 avaliações, média 4,0/5; anúncio entre 10% menos populares",
+        "Comentários capturados de janeiro de 2025 e janeiro de 2026",
+        "Comodidades e galeria"
       ]
     },
     "custo_beneficio": {
-      "nota": 4,
+      "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 995 (R$ 199 por pessoa) praticamente esgotam o teto. A localização é uma vantagem significativa, mas espaço básico, incerteza de camas e histórico de manutenção não justificam com folga o preço.",
+      "justificativa": "R$ 995 (R$ 199 por pessoa) consome praticamente todo o teto, deixando apenas R$ 5. A localização favorece a praia, mas o espaço básico, a distribuição de camas indefinida e a manutenção relatada não sustentam uma oferta particularmente vantajosa nesse valor.",
       "pontos_positivos": [
-        "Praia a cerca de 10 minutos a pé"
+        "Acesso à praia e serviços anunciado a pé",
+        "Cozinha e estacionamento declarados"
       ],
       "pontos_negativos": [
-        "Margem de apenas R$ 5",
-        "Conforto e manutenção com ressalvas"
+        "Margem de apenas R$ 5 no teto",
+        "Possíveis despesas com enxoval e itens básicos",
+        "Pouca estrutura de lazer documentada e risco de manutenção"
       ],
       "evidencias": [
-        "Reserva confirmada na captura: R$ 995",
-        "Comentários e galeria",
-        "Cancelamento gratuito por apenas 24 horas"
+        "Reserva: total R$ 995 para cinco e duas noites",
+        "Comodidades e avaliações de hóspedes",
+        "Galeria de interior compacto"
       ]
     }
   },
@@ -157,47 +163,52 @@
     "ambientes_identificados": [
       "Área de jantar",
       "Sala parcialmente visível",
-      "Quarto",
-      "Exterior e corredor"
+      "Um quarto",
+      "Corredor externo",
+      "Pátio e gramado"
     ],
     "observacoes": [
-      "Bancada/mesa junto à circulação e sofá pequeno.",
-      "Cama de casal ocupa boa parte do quarto mostrado.",
-      "Gramado e corredor externo parecem integrar conjunto de hospedagem."
+      "Bancada escura com cadeiras ao lado da sala, espaço aparentemente compacto.",
+      "Cama de casal próxima à janela em dormitório de circulação pouco demonstrada.",
+      "Exterior mostra área gramada, estacionamento e corredor em frente a múltiplas unidades.",
+      "A área externa pode favorecer a circulação, mas não está comprovado que seja exclusiva do apartamento."
     ],
     "limitacoes": [
-      "Sem fotos de cozinha, banheiro ou distribuição completa dos quartos.",
-      "Metadados de galeria registram zero fotos, mas o anexo visual contém imagens; não foi interpretado como ausência de galeria."
+      "Galeria com poucos ambientes; não mostra o segundo quarto, banheiro nem cozinha completa.",
+      "Não há fotos suficientes para confirmar capacidade das camas ou equipamentos.",
+      "O campo total_fotos_capturado é zero, mas o mosaico anexado contém imagens efetivamente analisadas."
     ]
   },
   "parecer": {
-    "resumo": "Base bem localizada, mas com concessões de conforto e manutenção pouco atraentes junto ao teto.",
-    "experiencia_esperada": "Ir e voltar da praia seria fácil; almoços e tardes no apartamento podem ser apertados para cinco.",
+    "resumo": "Apartamento básico com localização promissora, mas estrutura social e acomodação de cinco pouco demonstradas, além de ressalvas de manutenção.",
+    "experiencia_esperada": "Pode facilitar deslocamentos a pé à praia e refeições simples; as tardes em casa tendem a ser menos confortáveis se a área externa não for utilizável pelo grupo.",
     "principais_pontos_positivos": [
-      "Praia caminhável",
-      "Comércio",
-      "Dois quartos declarados"
+      "Praia e serviços próximos segundo anúncio",
+      "Estacionamento e Wi-Fi",
+      "Suporte local relatado"
     ],
     "principais_pontos_negativos": [
-      "Camas insuficientemente documentadas",
-      "Cupins e falha de geladeira relatados",
-      "Comunicação lenta"
+      "Distribuição de camas indefinida",
+      "Espaço coletivo pequeno",
+      "Preço quase no teto e histórico de cupins"
     ],
     "diferenciais": [
-      "Pátio e apoio da cuidadora local"
+      "Localização favorável à rotina de praia"
     ],
     "riscos": [
-      "Problemas de manutenção não resolvidos comprovadamente",
-      "Cancelamento pouco flexível",
-      "Margem mínima no orçamento"
+      "Confirmar reparos de cupins e geladeira",
+      "Apenas 24 horas de cancelamento gratuito, depois não reembolsável",
+      "Área externa possivelmente compartilhada"
     ],
     "divergencias": [
-      "Campo hospedes_max informa 5; cabeçalho anuncia 6, enquanto quadro de reserva é para 5.",
-      "Galeria estruturada com zero fotos apesar do anexo visível."
+      "Ar-condicionado consta como não oferecido, embora hóspede tenha relatado funcionamento em janeiro de 2026.",
+      "Campo hospedes_max=5 versus cabeçalho de 6; ambos comportam cinco, mas leitos não esclarecidos.",
+      "Praia central na descrição e Praia Brava de Caiobá no destaque; confirmar acesso."
     ],
     "pendencias": [
-      "Confirmar configuração de camas, manutenção, ar-condicionado e acesso ao pátio.",
-      "Checkout antes das 10h; planejar saída."
+      "Confirmar cinco lugares de dormir, acesso ao pátio, utensílios e banho quente.",
+      "Confirmar regras da pousada e reparos antes de reservar.",
+      "Checkout antes das 10h."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

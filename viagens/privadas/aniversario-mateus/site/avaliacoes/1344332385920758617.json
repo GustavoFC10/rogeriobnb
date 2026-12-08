@@ -1,0 +1,195 @@
+{
+  "airbnb_id": "1344332385920758617",
+  "titulo": "Casa em Guaratuba - Nereidas",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta de reserva capturada para cinco pessoas de 08 a 10/01/2027 por R$ 620.",
+      "Casa inteira com capacidade anunciada compatível; nenhuma restrição incompatível comprovada."
+    ],
+    "pendencias": [
+      "Reconfirmar disponibilidade, total final com taxas e regras integrais de convivência.",
+      "Confirmar condições de utilização e configuração das três camas."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 620,
+    "por_pessoa_brl": 124,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "estrutura_conforto": {
+      "nota": 4,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A casa oferece cozinha, lavanderia e conectividade, mas as imagens sugerem ambientes ainda pouco preparados, com mobiliário escasso e banheiro de acabamento incompleto.",
+      "pontos_positivos": [
+        "Cozinha declarada",
+        "Wi-Fi, TV e máquina de lavar"
+      ],
+      "pontos_negativos": [
+        "Acabamentos incompletos e objetos armazenados",
+        "Água quente e itens básicos não inclusos",
+        "Conforto térmico não demonstrado"
+      ],
+      "evidencias": [
+        "Galeria: sofá, escada, fios, banheiro com cortina e batentes sem acabamento",
+        "Lista de comodidades"
+      ]
+    },
+    "localizacao": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O título situa a casa em Nereidas, Guaratuba, mas não fornece distância até a praia ou comércio. A localização litorânea permite considerar o cenário, sem comprovar a conveniência das idas e voltas.",
+      "pontos_positivos": [
+        "Balneário indicado no título"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Título e texto complementar: Guaratuba/Nereidas",
+        "Distância e transporte não capturados"
+      ]
+    },
+    "lazer_convivencia": {
+      "nota": 4,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Área ampla coberta e praticamente vazia tem potencial para conversar, mas sem mobiliário coletivo suficiente demonstrado; a sala oferece sofá e entretenimento básico.",
+      "pontos_positivos": [
+        "Área coberta espaçosa",
+        "TV e Wi-Fi declarados"
+      ],
+      "pontos_negativos": [
+        "Área coberta pouco equipada",
+        "Sala sem integração coletiva bem demonstrada"
+      ],
+      "evidencias": [
+        "Galeria: área pavimentada com mesa e objetos, sofá na sala",
+        "Comodidades declaradas"
+      ]
+    },
+    "capacidade_distribuicao": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Dois quartos e três camas anunciadas permitem cinco com compartilhamento, dependendo da terceira cama. Uma cama de solteiro e outra aparentemente de casal aparecem; banheiro único e objetos nos quartos limitam conforto.",
+      "pontos_positivos": [
+        "Dois quartos",
+        "Capacidade textual de seis pessoas"
+      ],
+      "pontos_negativos": [
+        "Banheiro único",
+        "Terceira cama não visível; espaço ocupado por objetos"
+      ],
+      "evidencias": [
+        "Texto complementar: 6 hóspedes, 2 quartos, 3 camas e 1 banheiro",
+        "Galeria: dois quartos, cama estreita e cama maior"
+      ]
+    },
+    "conservacao_estetica": {
+      "nota": 3.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Fios soltos, batentes e acabamento do banheiro aparentemente incompletos, objetos de armazenamento e colchões expostos indicam preparação visual insuficiente. Não é possível concluir falta de higiene.",
+      "pontos_positivos": [
+        "Pisos revestidos e paredes claras"
+      ],
+      "pontos_negativos": [
+        "Acabamentos pendentes",
+        "Desorganização e materiais armazenados"
+      ],
+      "evidencias": [
+        "Galeria: fios no chão e junto ao banheiro, escada e bicicleta no interior, batentes brutos"
+      ]
+    },
+    "confiabilidade_anuncio": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A descrição reconhece a simplicidade, porém é genérica e as fotos deixam dúvidas sobre o estágio de preparação. Sem avaliações e com resposta em alguns dias, confirmar condições pode ser difícil.",
+      "pontos_positivos": [
+        "Descrição assume padrão simples",
+        "Horários de entrada e saída informados"
+      ],
+      "pontos_negativos": [
+        "Sem avaliações de hóspedes",
+        "Resposta lenta",
+        "Pouca especificidade sobre equipamentos e localização"
+      ],
+      "evidencias": [
+        "Texto complementar: sem avaliações; responde em alguns dias ou mais",
+        "Descrição integral e galeria"
+      ]
+    },
+    "custo_beneficio": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 620 (R$ 124 por pessoa) deixam R$ 380 de margem, o que favorece a proposta econômica. A apresentação pouco preparada e a logística de praia desconhecida impedem caracterizar uma grande oportunidade.",
+      "pontos_positivos": [
+        "Preço baixo dentro do orçamento",
+        "Casa inteira com cozinha e dois quartos"
+      ],
+      "pontos_negativos": [
+        "Concessões materiais relevantes",
+        "Acesso à praia não demonstrado"
+      ],
+      "evidencias": [
+        "Reserva: R$ 620 para cinco e duas noites",
+        "Galeria e descrição"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Área coberta pavimentada",
+      "Sala/cozinha",
+      "Dois quartos",
+      "Banheiro"
+    ],
+    "observacoes": [
+      "Área coberta ampla, com poucos móveis e objetos armazenados.",
+      "Sala estreita integrada à cozinha ao fundo.",
+      "Quartos com camas e pertences; banheiro com cortina e acabamento de batentes aparentemente incompleto."
+    ],
+    "limitacoes": [
+      "Equipamentos da cozinha pouco legíveis.",
+      "Terceira cama e exterior não demonstrados com clareza.",
+      "Não se confirma se as fotos representam o estado atual."
+    ]
+  },
+  "parecer": {
+    "resumo": "Hospedagem econômica, mas de apresentação pouco preparada e logística de praia ainda incerta.",
+    "experiencia_esperada": "Pode servir para dormir e cozinhar de forma básica; tardes no imóvel dependeriam de organizar os espaços e de confirmar o estado atual.",
+    "principais_pontos_positivos": [
+      "Preço com folga",
+      "Casa inteira",
+      "Área coberta ampla",
+      "Wi-Fi e lavanderia"
+    ],
+    "principais_pontos_negativos": [
+      "Acabamentos aparentes incompletos",
+      "Poucos assentos coletivos",
+      "Distância à praia desconhecida",
+      "Banheiro único"
+    ],
+    "diferenciais": [
+      "Área coberta com potencial de uso flexível"
+    ],
+    "riscos": [
+      "Fios aparentes e acabamento incompleto requerem confirmação de segurança",
+      "Resposta lenta do anfitrião",
+      "Água quente e itens básicos não inclusos"
+    ],
+    "divergencias": [],
+    "pendencias": [
+      "Solicitar fotos atuais, confirmar condições elétricas, terceira cama, utensílios, estacionamento, distância à praia e comércio.",
+      "Confirmar taxas e regras integrais."
+    ]
+  },
+  "metodologia_version": "mateus-1.0.0"
+}

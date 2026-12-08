@@ -5,14 +5,13 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "5 hóspedes no cabeçalho do anúncio",
-      "Oferta de reserva para 08–10/01/2027, cinco pessoas, total R$ 704.",
-      "Nenhuma restrição capturada impede a convivência casual dos cinco."
+      "Oferta de reserva habilitada para cinco hóspedes de 08 a 10/01/2027, por R$ 704 no total.",
+      "Capacidade anunciada comporta cinco pessoas; nenhuma restrição incompatível com convivência casual comprovada."
     ],
     "pendencias": [
-      "Reconfirmar disponibilidade e total final, inclusive taxas obrigatórias.",
-      "Consultar regras integrais, horários de silêncio e condições de uso dos espaços.",
-      "Confirmar valores opcionais e condições da estrada."
+      "Reconfirmar disponibilidade, preço final e eventual cobrança adicional antes de reservar.",
+      "Confirmar regras integrais, horários de silêncio e condições para convivência dos cinco.",
+      "Check-in entre 11h e 17h; confirmar viabilidade da chegada na sexta."
     ]
   },
   "preco_considerado": {
@@ -23,188 +22,201 @@
   },
   "criterios": {
     "estrutura_conforto": {
-      "nota": 5.5,
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A cozinha tem bancada, fogão e geladeira de porte doméstico, suficientes para preparar almoço. A sala e os assentos são básicos; a roupa de cama e banho precisa ser levada. O ambiente arborizado favorece sombra, mas o conforto térmico do quarto não foi confirmado.",
+      "justificativa": "A cozinha tem equipamentos suficientes para preparar refeições e o lavabo complementa o banheiro. A casa é simples, com mobiliário interno modesto e ventiladores, mas a sombra e ventilação aparente ajudam no uso diurno; conforto térmico efetivo não comprovado.",
       "pontos_positivos": [
-        "Cozinha funcional",
-        "Lavanderia visível",
-        "Lavabo adicional"
+        "Fogão, forno, geladeira, utensílios e mesa declarados",
+        "Água quente e ventiladores portáteis",
+        "Banheiro e lavabo"
       ],
       "pontos_negativos": [
-        "Mobiliário simples",
-        "Levar lençóis, fronhas e toalhas"
+        "Enxoval de cama e banho deve ser levado",
+        "Sala interna com mobiliário básico",
+        "Acesso ao terraço por escada"
       ],
       "evidencias": [
-        "Galeria: fogão, geladeira, armários e tanque/máquina",
-        "Descrição: travesseiros e cobertores disponíveis; roupas de cama e banho por conta do hóspede"
+        "Descrição integral e comodidades",
+        "Galeria: cozinha com armários, fogão, geladeira, sala e sanitários",
+        "Comentários elogiam limpeza e tranquilidade"
       ]
     },
     "localizacao": {
-      "nota": 2.5,
+      "nota": 3,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A zona rural de Morretes e a estrada de pedra e saibro tornam a base pouco adequada a idas e voltas frequentes à praia. Há mercado relativamente próximo, mas não há evidência de acesso prático ao litoral.",
+      "justificativa": "O contexto rural de Morretes favorece tranquilidade, mas é pouco compatível com idas frequentes à praia. O acesso parcialmente de pedra e saibro e a dificuldade relatada de chegar tornam o deslocamento repetido menos conveniente. Não há tempo ou distância de praia informado.",
       "pontos_positivos": [
-        "Tranquilidade rural",
-        "Mercado básico a 2 km"
+        "Mercado básico a 2 km segundo descrição do bairro",
+        "Tranquilidade e natureza"
       ],
       "pontos_negativos": [
-        "Trecho de acesso difícil relatado",
-        "Praia sem acesso conveniente demonstrado"
+        "Localização rural sem acesso prático à praia demonstrado",
+        "Estrada de pedra e saibro, com dificuldade relatada",
+        "Dependência provável de carro para compras e deslocamentos"
       ],
       "evidencias": [
-        "Texto complementar: bairro rural, estrada asfaltada depois de pedra e saibro, mercado a 2 km",
-        "Avaliação de março/2025: estrada judia do carro"
+        "Texto complementar: bairro rural e mercado a 2 km",
+        "Comentário de março de 2025 sobre estrada difícil para o carro",
+        "Descrição integral: chácara imersa na Mata Atlântica"
       ]
     },
     "lazer_convivencia": {
-      "nota": 7.5,
+      "nota": 8,
       "confianca": "alto",
       "provisorio": false,
-      "justificativa": "Terraço parcialmente coberto e privativo, mata, redes e riacho oferecem atividades e convivência mesmo sem praia; o mobiliário coletivo é rudimentar. Piscina pequena e fogueira são opcionais com custo adicional, não equivalem a lazer incluído.",
+      "justificativa": "O terraço amplo parcialmente coberto, o pátio privativo e o contato direto com a mata oferecem oportunidades de convivência distintas mesmo sem praia. A pequena piscina e a fogueira são opcionais pagas, portanto não as trato como lazer incluído; o riacho tem acesso íngreme.",
       "pontos_positivos": [
-        "Terraço amplo e coberto em parte",
-        "Privacidade e natureza",
-        "Riacho e redes"
+        "Terraço com cobertura, cadeiras e área livre",
+        "Quintal privativo e natureza ao redor",
+        "Riacho e rede visíveis; alternativas externas com chuva"
       ],
       "pontos_negativos": [
-        "Piscina de 2400 L e fogueira opcionais",
-        "Descida íngreme e escadas",
-        "Poucos assentos confortáveis"
+        "Piscina de 2.400 L e fogueira custam extra",
+        "Riacho exige descida íngreme de 100 m",
+        "Sala interna pouco equipada para entretenimento; TV não oferecida"
       ],
       "evidencias": [
-        "Galeria: terraço com cadeiras, pátio, rede e mata",
-        "Descrição: riacho a 100 m de descida íngreme; piscina e lareira extras"
+        "Descrição integral: privacidade, terraço, riacho e extras",
+        "Galeria: terraço coberto, pátio, rede, piscina pequena e mata",
+        "Comodidades: pátio e quintal privativos"
       ]
     },
     "capacidade_distribuicao": {
       "nota": 5.5,
       "confianca": "alto",
       "provisorio": false,
-      "justificativa": "Cinco lugares para dormir sem depender do sofá, mas concentrados em um quarto com dois beliches. O lavabo reduz filas de sanitário sem acrescentar outro banho completo.",
+      "justificativa": "Os cinco podem dormir em leitos convencionais, mas ficam concentrados no mesmo quarto, com dois beliches e uma cama de solteiro. O lavabo ajuda no uso simultâneo, porém há apenas um banheiro completo.",
       "pontos_positivos": [
-        "Cinco lugares fixos declarados",
-        "Banheiro e lavabo"
+        "Cinco lugares de dormir sem colchões extras declarados",
+        "Banheiro completo e lavabo"
       ],
       "pontos_negativos": [
-        "Todos dormem no mesmo quarto",
-        "Colchões e circulação básicos"
+        "Um único dormitório para cinco",
+        "Beliches e privacidade reduzida",
+        "Um único chuveiro previsto"
       ],
       "evidencias": [
-        "Descrição de camas: 1 solteiro e 2 beliches",
-        "Galeria: beliches, banheiro e lavabo"
+        "Distribuição declarada: uma cama de solteiro, dois beliches e sofá na sala",
+        "Galeria: beliches, banheiro e lavabo",
+        "Cabeçalho: 5 hóspedes, 1 quarto, 5 camas, 1,5 banheiros"
       ]
     },
     "conservacao_estetica": {
-      "nota": 6,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Ambientes simples, pisos e revestimentos aparentemente funcionais; a paisagem natural é agradável. Os três relatos favorecem a limpeza, sem evidência visual de acabamento superior.",
-      "pontos_positivos": [
-        "Limpeza corroborada",
-        "Exterior verde agradável"
-      ],
-      "pontos_negativos": [
-        "Acabamentos e mobiliário básicos"
-      ],
-      "evidencias": [
-        "Galeria: piso, paredes e móveis simples",
-        "Texto complementar: limpeza 5,0 e comentários de 2024–2025"
-      ]
-    },
-    "confiabilidade_anuncio": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Descrição transparente sobre extras e acesso, fotos coerentes e comentários positivos, mas são apenas três e o mais recente é de março de 2025. A anfitriã tem experiência e resposta rápida.",
+      "justificativa": "A arquitetura e os acabamentos são simples, mas o espaço externo integrado à vegetação é agradável. Os três comentários elogiam limpeza ou tranquilidade, sem indícios claros de desgaste grave nas imagens disponíveis.",
       "pontos_positivos": [
-        "Descrição explicita custos extras e enxoval",
-        "Comentários coerentes",
-        "Resposta 100% em até 1 h"
+        "Ambientes aparentemente limpos e organizados",
+        "Terraço e paisagem natural agradáveis",
+        "Relatos de limpeza favoráveis"
       ],
       "pontos_negativos": [
-        "Histórico pequeno e antigo",
-        "Dificuldade de acesso relatada"
+        "Acabamentos e mobiliário básicos",
+        "Detalhes de conservação pouco legíveis na galeria"
       ],
       "evidencias": [
-        "4,67/5 em 3 avaliações; exatidão 5,0",
-        "Anfitriã: 10 anos, 17 avaliações, média 4,35"
+        "Galeria: cozinha, quarto, banheiros, pátio e mata",
+        "Comentários capturados; limpeza 5/5 no texto complementar"
+      ]
+    },
+    "confiabilidade_anuncio": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A descrição é específica sobre acesso, enxoval e custos opcionais, e as fotos corroboram a proposta de retiro. Os três relatos são favoráveis e a anfitriã responde rapidamente, embora o histórico específico seja curto.",
+      "pontos_positivos": [
+        "Transparência sobre extras, escadas e enxoval",
+        "Três avaliações capturadas, média 4,67/5",
+        "Resposta de 100% em até uma hora"
+      ],
+      "pontos_negativos": [
+        "Amostra pequena de avaliações",
+        "Valor dos extras não informado",
+        "Máquina de lavar aparece na galeria, mas consta como não oferecida"
+      ],
+      "evidencias": [
+        "Descrição integral e comodidades",
+        "Texto complementar: anfitriã com 17 avaliações, média 4,35/5, 10 anos de hospedagem",
+        "Galeria e comentários capturados"
       ]
     },
     "custo_beneficio": {
-      "nota": 4.5,
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 704 (R$ 140,80 por pessoa) deixam R$ 296 de margem e compram privacidade e lazer natural, mas para uma viagem de praia a logística consome parte da vantagem. Extras de lazer e enxoval exigem planejamento.",
+      "justificativa": "R$ 704 (R$ 140,80 por pessoa) deixa R$ 296 de margem e compra um espaço privativo de convivência muito agradável. Para a rotina principal, a localização rural e os custos de lazer opcional diminuem a vantagem, pois o grupo pretende frequentar a praia em vez de passar toda a viagem na chácara.",
       "pontos_positivos": [
-        "Margem de R$ 296",
-        "Espaços externos privativos"
+        "Preço dentro do teto",
+        "Lazer externo privativo e cozinha funcional"
       ],
       "pontos_negativos": [
-        "Deslocamentos pouco práticos",
-        "Piscina e fogueira com cobrança extra"
+        "Deslocamentos potencialmente onerosos e pouco práticos",
+        "Piscina e fogueira têm preço extra não informado",
+        "Necessidade de levar enxoval"
       ],
       "evidencias": [
-        "Reserva: total R$ 704 para datas e grupo",
-        "Descrição: extras pagos",
-        "Relato de estrada difícil"
+        "Reserva: total R$ 704 para cinco e duas noites",
+        "Descrição sobre extras, acesso e enxoval",
+        "Texto complementar sobre localização rural"
       ]
     }
   },
   "analise_visual": {
     "galeria_analisada": true,
     "ambientes_identificados": [
-      "Sala",
+      "Sala de estar",
       "Cozinha",
-      "Área de jantar/terraço",
+      "Área de jantar e terraço coberto",
       "Quarto",
-      "Banheiro",
+      "Banheiro completo",
       "Lavabo",
-      "Quintal",
-      "Pátio",
+      "Quintal e pátio",
       "Lavanderia",
-      "Riacho e mata"
+      "Exterior com mata e riacho"
     ],
     "observacoes": [
-      "Sala com sofá e cadeiras plásticas, conforto limitado.",
-      "Terraço coberto comporta reunião informal com mobiliário simples.",
-      "Quarto de beliches compacto; dois sanitários visíveis.",
-      "Piscina desmontável pequena; mata e riacho são o atrativo principal."
+      "Terraço com ampla área livre, cobertura e cadeiras soltas, adequado para conversar e reunir cinco.",
+      "Cozinha com armários, geladeira e fogão de tamanho doméstico.",
+      "Quarto com beliches de madeira e colchões simples.",
+      "Pátio arborizado com piscina pequena, rede e imagens de fogueira; piscina e fogueira são opcionais pagas.",
+      "Escadas e ambiente natural com pedras exigem cuidado."
     ],
     "limitacoes": [
-      "Mosaico estreito limita detalhes de acabamento e colchões.",
-      "Não é possível verificar temperatura, utensílios ou segurança do riacho."
+      "Resolução reduzida e elementos da interface sobrepostos às fotos.",
+      "Não é possível confirmar a disponibilidade de todos os equipamentos fotografados.",
+      "A máquina de lavar visível não é oferecida segundo a lista; não presumir uso."
     ]
   },
   "parecer": {
-    "resumo": "Refúgio rural agradável para natureza, mas desalinhado à rotina de praia.",
-    "experiencia_esperada": "Almoços e tardes no terraço seriam agradáveis; deslocamentos recorrentes para praia seriam o maior obstáculo.",
+    "resumo": "Retiro rural com lazer próprio e privacidade, mas pouco adequado à rotina de praia com retornos frequentes.",
+    "experiencia_esperada": "Tardes agradáveis no terraço, almoço em casa e contato com a mata; deslocamentos até o litoral exigiriam planejamento, sem tempo de acesso comprovado.",
     "principais_pontos_positivos": [
-      "Privacidade",
-      "Terraço coberto",
-      "Cozinha e cinco lugares para dormir"
+      "Terraço privativo amplo",
+      "Cozinha equipada",
+      "Natureza e tranquilidade"
     ],
     "principais_pontos_negativos": [
-      "Localização rural",
-      "Quarto coletivo",
-      "Extras pagos e enxoval próprio"
+      "Localização rural e estrada de acesso menos conveniente",
+      "Cinco no mesmo quarto",
+      "Enxoval próprio e extras pagos"
     ],
     "diferenciais": [
-      "Riacho e mata privativos declarados"
+      "Contato direto com a Mata Atlântica e riacho"
     ],
     "riscos": [
-      "Estrada difícil",
-      "Escadas e descida íngreme",
-      "Custos opcionais"
+      "Trecho de estrada de acesso difícil conforme hóspede",
+      "Escadas e descida íngreme ao riacho",
+      "Check-in até 17h pode limitar chegada na sexta"
     ],
     "divergencias": [
-      "Campos normalizados não registram piscina opcional e terraço descritos; fotos e texto foram priorizados."
+      "Máquina de lavar visível na galeria, mas listada como não oferecida."
     ],
     "pendencias": [
-      "Confirmar acesso à praia, custos extras e regras de ruído.",
-      "Checkout antes de 12h; confirmar logística de saída."
+      "Confirmar trajeto e tempo até a praia, valores da piscina e fogueira, regras de ruído e chegada até 17h.",
+      "Checkout antes de 12h."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

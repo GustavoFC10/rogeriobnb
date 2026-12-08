@@ -5,13 +5,11 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Oferta de reserva para cinco hóspedes nas datas",
-      "R$ 870 no anúncio",
-      "Capacidade declarada de sete pessoas"
+      "Oferta de reserva exibida para 5 hóspedes de 08 a 10/01/2027, total de R$ 870.",
+      "Capacidade anunciada permite cinco pessoas; não há proibição comprovada de convivência casual entre os hóspedes."
     ],
     "pendencias": [
-      "Confirmar horários, regras de ruído e estacionamento externo",
-      "Revalidar total e disponibilidade"
+      "Confirmar regras integrais, horários e valor final"
     ]
   },
   "preco_considerado": {
@@ -22,190 +20,186 @@
   },
   "criterios": {
     "estrutura_conforto": {
-      "nota": 4.5,
-      "confianca": "alto",
+      "nota": 5,
+      "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A cozinha compacta possui fogão e geladeira, mas a bancada e a mesa pequena restringem o preparo e a refeição coletiva. Há ventiladores visíveis e relato de boa ventilação; a água quente não é oferecida segundo o anúncio.",
+      "justificativa": "Apartamento funcional para refeições simples, com geladeira e fogão visíveis, mas a mesa pequena e assentos limitam o almoço simultâneo. Ventiladores e relato de ambiente arejado ajudam; não há ar-condicionado e água quente é listada como indisponível.",
       "pontos_positivos": [
-        "Cozinha funcional para refeições simples",
-        "Ventiladores visíveis e relato de ambiente arejado",
-        "Lavanderia declarada"
+        "Cozinha funcional",
+        "Ventiladores visíveis",
+        "Ambiente arejado segundo hóspede"
       ],
       "pontos_negativos": [
-        "Água quente indicada como indisponível",
-        "Levar roupa de cama e banho",
-        "Mobiliário e superfícies de trabalho limitados"
+        "Mesa pequena",
+        "Água quente indisponível segundo lista",
+        "Levar roupa de cama e banho"
       ],
       "evidencias": [
-        "Galeria: fogão, geladeira, micro-ondas, mesa pequena, bancos e ventiladores",
-        "Texto complementar: água quente e itens básicos indisponíveis",
-        "Avaliação de janeiro de 2024 relata limpeza e ventilação"
+        "Galeria: fogão, geladeira, bancos, ventiladores",
+        "Descrição: roupa de cama e banho por conta do hóspede",
+        "Comentário janeiro/2024"
       ]
     },
     "localizacao": {
-      "nota": 7,
-      "confianca": "alto",
+      "nota": 7.5,
+      "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A distância de 150 m do mar é uma vantagem concreta para saídas frequentes. A localização junto à rodovia, com ruído noturno corroborado por hóspede, e a falta de garagem limitam a conveniência.",
+      "justificativa": "A proximidade declarada de 150 m do mar é muito favorável para idas e voltas. A rodovia ruidosa e ausência de garagem reduzem a tranquilidade e conveniência de chegada; comércio não detalhado.",
       "pontos_positivos": [
-        "Acesso curto à praia a pé",
-        "Perequê, com praia próxima confirmada por hóspede"
+        "Praia muito próxima",
+        "Acesso a pé corroborado"
       ],
       "pontos_negativos": [
-        "Ruído de veículos inclusive de madrugada",
-        "Sem garagem; estacionamento alternativo não confirmado"
+        "Ruído de tráfego inclusive de madrugada",
+        "Sem garagem"
       ],
       "evidencias": [
-        "Descrição: 150 m do mar, Balneário Perequê, frente à rodovia, sem garagem",
-        "Destaque: cerca de cinco minutos a pé",
-        "Comentário de janeiro de 2024 confirma acesso a pé e incômodo sonoro"
+        "Descrição: Perequê, 150 m do mar, rodovia",
+        "Destaque: cerca de 5 minutos a pé",
+        "Comentário janeiro/2024 confirma caminhada e ruído"
       ]
     },
     "lazer_convivencia": {
       "nota": 4.5,
-      "confianca": "alto",
+      "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A sacada voltada às montanhas é agradável para conversar, mas estreita e com cadeiras alinhadas. A sala conjugada e a mesa com bancos não formam um espaço coletivo particularmente confortável para cinco durante tardes longas.",
+      "justificativa": "Sala conjugada com poltronas, TV e sacada estreita permite conversar, mas a pequena mesa e poucos assentos confortáveis limitam reunir os cinco. A vista das montanhas é agradável, sem estrutura coletiva ampla demonstrada.",
       "pontos_positivos": [
-        "Sacada com vista declarada e cadeiras",
-        "Sala com poltronas e TV"
+        "Sacada com cadeiras",
+        "TV e Wi-Fi",
+        "Vista das montanhas declarada"
       ],
       "pontos_negativos": [
-        "Mesa pequena e assentos pouco confortáveis para convivência prolongada",
-        "Sacada estreita, sem integração ampla"
+        "Sala e mesa pequenas",
+        "Sacada estreita"
       ],
       "evidencias": [
-        "Galeria: poltronas, bancos baixos, mesa compacta e sacada estreita",
-        "Descrição: sala e cozinha conjugadas, sacada para montanhas"
+        "Galeria: duas poltronas, bancos e cadeiras em fila na sacada",
+        "Descrição: sala conjugada e sacada"
       ]
     },
     "capacidade_distribuicao": {
       "nota": 6.5,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Três quartos e cinco camas anunciados permitem separar o grupo, mas apenas dois quartos são reconhecíveis no tour. O banheiro único pode gerar fila após a praia.",
+      "provisorio": false,
+      "justificativa": "Três quartos e cinco camas declarados favorecem divisão do grupo, porém só dois quartos aparecem identificados no tour e as aberturas internas sugerem privacidade a verificar. Um banheiro limita banhos simultâneos.",
       "pontos_positivos": [
-        "Três quartos e cinco camas declarados",
-        "Dois dormitórios separados visíveis"
+        "Três quartos e cinco camas anunciados"
       ],
       "pontos_negativos": [
-        "Banheiro único",
-        "Terceiro quarto e tipos de todas as camas não confirmados"
+        "Um banheiro",
+        "Privacidade das divisões incerta"
       ],
       "evidencias": [
-        "Texto complementar: sete hóspedes, três quartos, cinco camas, um banheiro",
-        "Galeria: quartos 1 e 2 e banheiro pequeno"
+        "Texto complementar: 7 hóspedes, 3 quartos, 5 camas, 1 banheiro",
+        "Galeria: dois quartos identificados e corredores"
       ]
     },
     "conservacao_estetica": {
-      "nota": 5.5,
+      "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "O apartamento apresenta acabamentos antigos e móveis simples, mas não há indício inequívoco de manutenção grave. Um comentário elogia a limpeza; a fiação aparente e a decoração pouco integrada limitam a impressão visual.",
+      "justificativa": "Revestimento de madeira e móveis antigos dão caráter simples; os ambientes aparentam uso regular e organização básica. O relato de limpeza é favorável, mas antigo.",
       "pontos_positivos": [
-        "Relato de limpeza",
-        "Ambientes com luz natural",
-        "Revestimentos simples aparentemente funcionais"
+        "Ambientes simples aparentemente organizados",
+        "Relato de limpeza"
       ],
       "pontos_negativos": [
-        "Mobiliário antigo e fiação visível",
-        "Acabamentos modestos"
+        "Acabamento e mobiliário modestos"
       ],
       "evidencias": [
-        "Galeria: lambris de madeira, piso, móveis e banheiro",
-        "Comentário de janeiro de 2024 relata apartamento muito limpo"
+        "Galeria: paredes de madeira, poltronas e camas simples",
+        "Comentário janeiro/2024: limpo e arejado"
       ]
     },
     "confiabilidade_anuncio": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "As duas avaliações de cinco estrelas corroboram acolhimento e localização, inclusive o ruído que a própria descrição reconhece. A amostra é pequena e antiga, e não esclarece todas as condições atuais.",
+      "justificativa": "Anfitriã explicita ruído, ausência de garagem e enxoval próprio, e os dois relatos confirmam acolhimento e acesso à praia. Histórico muito pequeno e de 2024 não assegura condição atual.",
       "pontos_positivos": [
-        "Transparência sobre ruído, garagem e enxoval",
-        "Dois relatos positivos de 2024"
+        "Transparência sobre ruído e garagem",
+        "Dois relatos de cinco estrelas"
       ],
       "pontos_negativos": [
-        "Somente duas avaliações, ambas antigas",
-        "Horários e configuração completa ainda não documentados"
+        "Histórico limitado e antigo"
       ],
       "evidencias": [
-        "Texto complementar: duas avaliações de 5 estrelas; média pública depende de três avaliações",
-        "Relato de fevereiro de 2024 menciona auxílio com problemas sem especificá-los",
-        "Descrição e relato convergem sobre ruído"
+        "Texto complementar: duas avaliações; média pública ainda não consolidada",
+        "Comentários de janeiro e fevereiro/2024"
       ]
     },
     "custo_beneficio": {
-      "nota": 5,
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Por R$ 870 (R$ 174 por pessoa), a proximidade da praia e os quartos separados têm valor, mas a estrutura básica, o ruído e a falta de garagem e água quente são concessões importantes para uma economia de R$ 130.",
+      "justificativa": "R$ 870 (R$ 174 por pessoa) é razoável pela praia muito próxima e três quartos anunciados, mas a convivência limitada, ruído e necessidade de enxoval reduzem o ganho.",
       "pontos_positivos": [
         "Boa proximidade da praia",
-        "Distribuição potencialmente funcional"
+        "R$ 130 de margem"
       ],
       "pontos_negativos": [
-        "Margem de R$ 130 apenas",
-        "Enxoval por conta dos hóspedes e estacionamento a resolver"
+        "Ruído e ausência de garagem",
+        "Estrutura coletiva simples"
       ],
       "evidencias": [
-        "Reserva: total R$ 870 para duas noites e cinco pessoas",
-        "Descrição e texto complementar: sem garagem, enxoval próprio e água quente não oferecida"
+        "Total R$ 870 para datas e hóspedes",
+        "Descrição e galeria"
       ]
     }
   },
   "analise_visual": {
     "galeria_analisada": true,
     "ambientes_identificados": [
-      "Sala de estar",
+      "Sala",
       "Cozinha",
-      "Quarto 1",
-      "Quarto 2",
+      "Dois quartos identificados",
       "Banheiro",
       "Sacada",
-      "Lavanderia e acesso externo"
+      "Lavanderia e fachada"
     ],
     "observacoes": [
-      "Sala conjugada com mesa pequena, bancos e poltronas; circulação compartilhada com cozinha.",
-      "Fogão, geladeira e micro-ondas visíveis em cozinha simples.",
-      "Dois quartos com camas e ventiladores visíveis; divisórias e corredor compactos.",
-      "Sacada estreita permite sentar, mas com arranjo linear."
+      "Mesa pequena com bancos",
+      "Poltronas e TV na sala conjugada",
+      "Sacada estreita com cadeiras",
+      "Divisórias de madeira e circulação compacta"
     ],
     "limitacoes": [
-      "Terceiro quarto e cinco camas não aparecem integralmente.",
-      "Foto do banheiro não demonstra chuveiro nem existência de água quente.",
-      "Fotos não confirmam facilidade de estacionar."
+      "Terceiro quarto e distribuição completa das camas não demonstrados",
+      "Chuveiro não aparece claramente"
     ]
   },
   "parecer": {
-    "resumo": "Apartamento voltado a passar o dia na praia, com convivência interna básica e ruído rodoviário comprovado.",
-    "experiencia_esperada": "As idas a pé ao mar são fáceis; preparar almoço é viável, mas tardes em grupo na sala compacta e descanso noturno podem ser menos confortáveis.",
+    "resumo": "Base de praia muito próxima, com distribuição anunciada favorável, mas convivência modesta e ruído.",
+    "experiencia_esperada": "Permite voltar da praia facilmente para almoço; tardes no imóvel tendem a ser simples, e o sono pode ser afetado pelo trânsito.",
     "principais_pontos_positivos": [
-      "150 m do mar declarados",
+      "Praia a 150 m declarados",
       "Três quartos anunciados",
-      "Anfitriã elogiada"
+      "Sacada"
     ],
     "principais_pontos_negativos": [
       "Ruído noturno",
       "Sem garagem",
-      "Água quente não oferecida",
-      "Espaço coletivo compacto"
+      "Enxoval próprio",
+      "Área coletiva limitada"
     ],
     "diferenciais": [
-      "Sacada voltada para as montanhas"
+      "Vista para montanhas e pôr do sol declarada"
     ],
     "riscos": [
-      "Sono prejudicado pelo trânsito",
+      "Estacionamento a resolver",
+      "Água quente listada como indisponível",
       "Cancelamento não reembolsável após 24h",
       "Detectores não informados"
     ],
     "divergencias": [
-      "Campo normalizado indica garagem, mas descrição afirma que não há; prevalece a descrição.",
-      "Capacidade estruturada de cinco corresponde à consulta; cabeçalho anuncia sete.",
-      "Galeria identifica dois dos três quartos."
+      "Tour identifica dois quartos, cabeçalho declara três; não comprova ausência do terceiro",
+      "Campo estruturado registra cinco hóspedes, cabeçalho declara sete"
     ],
     "pendencias": [
-      "Confirmar estacionamento, terceiro quarto, camas, chuveiro, horários e regras."
+      "Confirmar camas e portas dos quartos",
+      "Verificar estacionamento, banho quente e regras",
+      "Confirmar horário de entrada e saída e disponibilidade"
     ]
   },
   "metodologia_version": "mateus-1.0.0"

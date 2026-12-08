@@ -5,12 +5,13 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Cabeçalho do texto complementar anuncia 6 hóspedes, comportando os cinco solicitados.",
-      "Total capturado de R$ 670.00 para 08–10/01/2027 e cinco hóspedes, dentro do teto.",
-      "Oferta exibida com botão Reservar habilitado; nenhuma restrição incompatível comprovada."
+      "Oferta de reserva habilitada para cinco hóspedes de 08 a 10/01/2027, por R$ 670 no total.",
+      "Capacidade anunciada comporta cinco pessoas; nenhuma restrição incompatível com convivência casual comprovada."
     ],
     "pendencias": [
-      "Revalidar disponibilidade, total final com taxas e regras integrais de ruído e ocupação antes de reservar."
+      "Reconfirmar disponibilidade, preço final e eventual cobrança adicional antes de reservar.",
+      "Confirmar regras integrais, horários de silêncio e condições para convivência dos cinco.",
+      "Horários de entrada e saída não capturados."
     ]
   },
   "preco_considerado": {
@@ -21,189 +22,194 @@
   },
   "criterios": {
     "estrutura_conforto": {
-      "nota": 7,
+      "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Sala espaçosa integrada à cozinha e dois banheiros favorecem a utilização coletiva e o almoço. Comentários corroboram cozinha completa e espaço, embora haja relato de falta de micro-ondas e varal; climatização integral não está demonstrada.",
+      "justificativa": "Sala integrada e cozinha com balcão e mesa favorecem refeições e circulação. Dois banheiros ajudam depois da praia. A ausência anunciada de climatização e água quente e a falta de micro-ondas relatada limitam o conforto, sem tornar a cozinha inutilizável.",
       "pontos_positivos": [
-        "Sofá grande e cozinha integrada",
-        "Dois banheiros",
-        "Estacionamento e máquina de lavar",
-        "Utensílios elogiados"
+        "Cozinha com bancada, geladeira e mesa",
+        "Sofá de canto e área interna ampla",
+        "Máquina de lavar e dois banheiros declarados"
       ],
       "pontos_negativos": [
-        "Falta de micro-ondas e varal relatada",
-        "Climatização não confirmada"
+        "Ar-condicionado e água quente não oferecidos na lista",
+        "Sem micro-ondas segundo relato",
+        "Itens básicos não oferecidos"
       ],
       "evidencias": [
-        "Galeria: sala com sofá em L, bancada, geladeira, mesa e dois banheiros",
-        "Avaliações janeiro/2025 elogiam espaço e utensílios; uma menciona micro-ondas e varal"
+        "Galeria: cozinha integrada, sala e banheiros",
+        "Comodidades",
+        "Comentários de janeiro de 2025 sobre espaço, utensílios e micro-ondas"
       ]
     },
     "localizacao": {
       "nota": 7,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "O destaque indica dez minutos a pé da Praia do Leste, adequado a idas e voltas; porém hóspede relata localização incorreta no aplicativo e a proximidade de comércio não é detalhada. A conveniência depende de confirmar o endereço.",
+      "provisorio": false,
+      "justificativa": "O acesso anunciado em cerca de dez minutos a pé favorece ir e voltar da praia para o almoço. A tranquilidade é corroborada, mas a localização indicada no aplicativo foi contestada por um hóspede, exigindo confirmação do trajeto real.",
       "pontos_positivos": [
-        "Praia caminhável segundo destaque",
-        "Estacionamento declarado",
-        "Tranquilidade relatada"
+        "Praia acessível a pé segundo destaque",
+        "Região tranquila segundo hóspede",
+        "Estacionamento declarado"
       ],
       "pontos_negativos": [
-        "Localização do aplicativo contestada por hóspede"
+        "Endereço do aplicativo contestado por hóspede",
+        "Comércio e trajeto efetivo não detalhados"
       ],
       "evidencias": [
-        "Destaque: cerca de dez minutos a pé da Praia do Leste",
-        "Avaliação de janeiro/2025: localização do aplicativo não reflete a real",
-        "Texto complementar: localização 4,1"
+        "Destaques: Praia do Leste a 10 min a pé",
+        "Comentários de janeiro de 2025 e janeiro de 2026",
+        "Localização 4,1/5 no texto complementar"
       ]
     },
     "lazer_convivencia": {
-      "nota": 7.5,
+      "nota": 7,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A sala ampla com sofá em L, cozinha integrada e área externa coberta dão boa base para conversar e preparar refeições juntos. Churrasqueira anunciada amplia o lazer, mas equipamento e montagem do jantar externo não são plenamente demonstrados; ausência de muro relatada reduz privacidade.",
+      "justificativa": "A sala de canto, mesa, bancada e área coberta oferecem opções complementares para reunir os cinco, inclusive com chuva. Churrasqueira e jantar externo são declarados, mas a varanda aberta limita privacidade e armazenamento de objetos.",
       "pontos_positivos": [
-        "Sala ampla integrada",
-        "Área coberta e gramado",
+        "Sofá amplo e espaços integrados",
+        "Quintal com gramado e área coberta",
         "Churrasqueira e jantar externo anunciados"
       ],
       "pontos_negativos": [
-        "Área externa aberta conforme hóspede",
-        "Estrutura da churrasqueira pouco detalhada nas fotos"
+        "Varanda aberta e ausência de muro relatadas",
+        "Estrutura da churrasqueira pouco demonstrada"
       ],
       "evidencias": [
-        "Galeria: sala com sofá em L, gramado e área coberta",
-        "Destaque: churrasqueira e jantar ao ar livre",
-        "Avaliação janeiro/2025: ausência de muro e receio de deixar pertences na varanda"
+        "Galeria: sofá em L, bancada, mesa, gramado e área coberta",
+        "Comodidades: churrasqueira e jantar externo",
+        "Comentário de janeiro de 2025 sobre área aberta"
       ]
     },
     "capacidade_distribuicao": {
       "nota": 5.5,
       "confianca": "alto",
       "provisorio": false,
-      "justificativa": "Dois quartos e dois banheiros ajudam no fluxo dos cinco, mas apenas uma cama queen e uma solteiro são declaradas. Mesmo compartilhando a queen, pelo menos dois hóspedes precisarão de colchões extras, com perda de circulação e conforto.",
+      "justificativa": "Os dois quartos e dois banheiros dão boa separação funcional, porém apenas três lugares convencionais de dormir são explicitados; cinco hóspedes exigem ao menos dois lugares em colchões extras, com provável perda de área livre.",
       "pontos_positivos": [
-        "Dois quartos e dois banheiros",
-        "Colchões extras declarados",
-        "Quarto principal parece amplo"
+        "Cama queen e cama de solteiro",
+        "Quatro colchões extras declarados",
+        "Dois banheiros"
       ],
       "pontos_negativos": [
-        "Pelo menos dois hóspedes em colchões extras",
-        "Qualidade e tamanho dos colchões não verificados"
+        "Necessidade de colchões adicionais para cinco",
+        "Quarto secundário com circulação potencialmente reduzida"
       ],
       "evidencias": [
-        "Texto complementar: queen e colchão extra no quarto 1; solteiro e três extras no quarto 2",
-        "Galeria: cama queen, solteiro e indicação de colchões no chão"
+        "Distribuição: queen + colchão; solteiro + três colchões",
+        "Galeria: cama de casal, cama de solteiro e dois banheiros"
       ]
     },
     "conservacao_estetica": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Pisos, sala integrada e cozinha apresentam aparência agradável e organizada. Relatos elogiam limpeza e estado dos cômodos, embora a cobertura dos banheiros e exterior seja parcial e área externa pareça mais simples.",
+      "justificativa": "A sala e a cozinha mostram pisos e mobiliário visualmente agradáveis, com organização coerente para uma casa de praia. As áreas externas têm acabamento mais simples, sem indícios inequívocos de deterioração nas imagens.",
       "pontos_positivos": [
-        "Sala com acabamento agradável",
-        "Mobiliário coletivo confortável na aparência",
-        "Limpeza e organização elogiadas"
+        "Sala e cozinha organizadas",
+        "Relatos de limpeza e cômodos em bom estado"
       ],
-      "pontos_negativos": [],
+      "pontos_negativos": [
+        "Área externa de acabamento básico"
+      ],
       "evidencias": [
-        "Galeria: piso amadeirado aparente, sofá amplo, cozinha clara e banheiros revestidos",
-        "Comentários janeiro/2025: casa limpa, organizada e em bom estado"
+        "Galeria de sala, cozinha, quartos e exterior",
+        "Comentários de janeiro de 2025: casa limpa, organizada e cômodos em perfeito estado"
       ]
     },
     "confiabilidade_anuncio": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Comentários majoritariamente elogiosos sustentam a estrutura, mas a localização incorreta relatada, descrição genérica e resposta de 10% em alguns dias ou mais são ressalvas importantes para esclarecer logística e check-in.",
+      "justificativa": "Os sete comentários oferecem confirmação útil de espaço e equipamentos, mas a descrição é genérica e a taxa de resposta capturada é baixa. O erro de localização relatado aumenta a importância de validar o endereço diretamente.",
       "pontos_positivos": [
-        "Seis comentários capturados com detalhes de estadia",
-        "Elogios à amplitude e hospitalidade"
+        "Sete avaliações, média 4,43/5, todas capturadas",
+        "Relatos de ajuda da anfitriã e de familiar vizinha"
       ],
       "pontos_negativos": [
-        "Taxa de resposta de 10%",
-        "Relato de localização incorreta",
-        "Descrição curta e horários não capturados"
+        "Taxa de resposta de 10% e prazo de dias",
+        "Endereço do aplicativo contestado",
+        "Horários e regras integrais não capturados"
       ],
       "evidencias": [
-        "Texto complementar: 4,43 de 7 avaliações; entre 10% menos populares; exatidão 4,3",
-        "Avaliação janeiro/2025 sobre localização e comunicação histórica",
-        "Perfil: 3 anos, resposta em alguns dias ou mais"
+        "Texto complementar: anfitriã com 9 avaliações, média 4,44/5",
+        "Comentários capturados, especialmente avaliação_5",
+        "Descrição integral curta e dados de regras"
       ]
     },
     "custo_beneficio": {
       "nota": 8,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Por R$ 670 (R$ 134 por pessoa), a casa oferece áreas coletivas amplas, dois banheiros e praia declarada a pé, com R$ 330 de margem. Colchões extras e necessidade de validar endereço e comunicação impedem classificá-la como oportunidade excepcional.",
+      "justificativa": "R$ 670 (R$ 134 por pessoa) deixa R$ 330 de margem e oferece espaços coletivos úteis, cozinha e acesso à praia anunciado a pé. O preço é atrativo mesmo com colchões extras e necessidade de confirmar a localização.",
       "pontos_positivos": [
         "Boa margem no orçamento",
-        "Estrutura coletiva e cozinha bem avaliadas",
+        "Casa com espaço de convivência e churrasqueira anunciada",
         "Dois banheiros"
       ],
       "pontos_negativos": [
-        "Colchões no chão necessários",
-        "Localização ainda sujeita a confirmação"
+        "Colchões extras e itens básicos a providenciar",
+        "Possível necessidade de ajustar logística caso a distância real difira"
       ],
       "evidencias": [
         "Reserva: R$ 670 para cinco e duas noites",
-        "Galeria e descrição: espaços coletivos; avaliações corroboram amplitude"
+        "Galeria, distribuição e relatos de hóspedes"
       ]
     }
   },
   "analise_visual": {
     "galeria_analisada": true,
     "ambientes_identificados": [
-      "Sala",
-      "Área de jantar/cozinha",
-      "Dois quartos",
+      "Sala de estar",
+      "Área de jantar e cozinha",
+      "Quarto 1",
+      "Quarto 2",
       "Dois banheiros",
       "Quintal",
-      "Área externa coberta"
+      "Área coberta"
     ],
     "observacoes": [
-      "Sofá em L e integração com bancada favorecem convivência.",
-      "Mesa de refeições e geladeira visíveis; dois banheiros aliviam revezamento.",
-      "Gramado e área coberta oferecem espaço adicional, mas a delimitação da propriedade não é clara."
+      "Sofá em L e sala integrada à bancada favorecem conversa durante preparo de refeições.",
+      "Mesa e balcão oferecem alternativas de assento.",
+      "Quarto principal tem espaço aparente ao redor da cama; quarto secundário é mais estreito.",
+      "Área coberta externa ampla, mas com mobiliário pouco demonstrado."
     ],
     "limitacoes": [
-      "Não se vê integralmente churrasqueira, equipamentos de cozinha ou colchões extras.",
-      "Fotos parciais dos banheiros e exteriores não permitem verificar todos os detalhes."
+      "Imagens repetidas no segundo quarto e enquadramentos parciais dos banheiros.",
+      "Churrasqueira e quantidade de utensílios não demonstradas claramente.",
+      "Não é possível determinar ventilação efetiva nem delimitação do terreno apenas pelas fotos."
     ]
   },
   "parecer": {
-    "resumo": "Casa convidativa para almoços e resenha, com boa relação entre estrutura e preço, condicionada a validar localização e pernoite.",
-    "experiencia_esperada": "A rotina de praia a pé e tardes na sala ou área coberta parece viável se o endereço anunciado for confirmado; dois hóspedes devem aceitar colchões extras.",
+    "resumo": "Casa de praia com boa estrutura social e acesso anunciado a pé, condicionada à confirmação do endereço e da acomodação em colchões.",
+    "experiencia_esperada": "Almoços preparados em grupo e tardes na sala ou na área coberta; banhos distribuídos em dois banheiros e deslocamentos a pé se a localização for confirmada.",
     "principais_pontos_positivos": [
-      "Sala integrada ampla",
+      "Sala integrada",
+      "Quintal e churrasqueira declarada",
       "Dois banheiros",
-      "Churrasqueira anunciada",
-      "Preço com boa margem"
+      "Praia anunciada a dez minutos a pé"
     ],
     "principais_pontos_negativos": [
-      "Poucas camas convencionais",
-      "Localização contestada",
-      "Resposta lenta da anfitriã"
+      "Colchões extras para parte do grupo",
+      "Comunicação atual lenta",
+      "Varanda aberta"
     ],
     "diferenciais": [
-      "Ambientes coletivos amplos e dois banheiros por valor moderado"
+      "Integração de sala, cozinha e área externa"
     ],
     "riscos": [
-      "Área externa sem muro conforme relato; guardar pertences com cuidado",
-      "Dificuldade de obter esclarecimentos antes da viagem"
+      "Endereço divergente no aplicativo segundo hóspede",
+      "Pouca proteção de objetos na varanda",
+      "Conforto térmico e banho quente não garantidos"
     ],
     "divergencias": [
-      "Campo normalizado 5 versus cabeçalho 6; cinco estão contemplados.",
-      "Hóspede informa que posição no aplicativo não corresponde à localização real; tempo de caminhada exige validação.",
-      "Comentários elogiam comunicação durante estadias antigas, mas métrica capturada mostra resposta de 10%."
+      "Campo hospedes_max=5 versus cabeçalho de 6; não afeta a capacidade para cinco.",
+      "Relato de localização do aplicativo incorreta."
     ],
     "pendencias": [
-      "Confirmar endereço, acesso real ao mar, horários de check-in/checkout e regras de ruído",
-      "Confirmar colchões, roupa de cama, ventilação e churrasqueira; verificar total final.",
-      "Confirmar proteção contra fumaça e monóxido de carbono; detectores não oferecidos ou não informados na captura."
+      "Confirmar endereço e caminhada real à praia.",
+      "Confirmar horários de check-in e checkout, ventilação, banho, colchões, enxoval e regras."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

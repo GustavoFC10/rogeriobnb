@@ -5,12 +5,12 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Oferta de reserva para cinco pessoas e duas noites (08–10/01/2027) por R$ 858, dentro do teto.",
-      "Capacidade anunciada comporta cinco hóspedes; nenhuma regra capturada comprova incompatibilidade com a rotina casual."
+      "Oferta de reserva capturada para cinco pessoas de 08 a 10/01/2027 por R$ 858.",
+      "Casa inteira com capacidade anunciada compatível; nenhuma restrição incompatível comprovada."
     ],
     "pendencias": [
-      "Confirmar inventário de camas e horários (check-in 15h–22h, checkout antes das 11h).",
-      "Confirmar regras completas de ruído, uso das áreas e horários, além do preço final e disponibilidade atual."
+      "Reconfirmar disponibilidade, total final com taxas e regras integrais de convivência.",
+      "Confirmar configuração de camas e acesso à praia."
     ]
   },
   "preco_considerado": {
@@ -21,194 +21,188 @@
   },
   "criterios": {
     "estrutura_conforto": {
-      "nota": 6,
+      "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A cozinha tem fogão, bancada e armários básicos, e um hóspede confirma utensílios suficientes. A sala com vários assentos, dois banheiros anunciados e garagem coberta favorecem o uso de cinco pessoas, embora o mobiliário e acabamento sejam modestos.",
+      "justificativa": "Casa funcional de padrão antigo, com cozinha comprovadamente utilizável e espaço interno elogiado. A infraestrutura de verão e as tomadas exigem concessões.",
       "pontos_positivos": [
-        "Cozinha funcional corroborada por hóspede",
-        "Sala com sofás e poltrona",
-        "Dois banheiros e estacionamento"
+        "Cozinha com utensílios elogiados",
+        "Sofás e espaço interno",
+        "Dois banheiros declarados"
       ],
       "pontos_negativos": [
-        "Mobiliário antigo",
-        "Conforto térmico não demonstrado"
+        "Ar-condicionado, Wi-Fi e água quente listados como não inclusos",
+        "Tomadas com falhas relatadas"
       ],
       "evidencias": [
-        "Galeria: fogão, bancada, armários e sala",
-        "Avaliação 1: todos os utensílios para cozinhar",
-        "Texto complementar: dois banheiros"
+        "Galeria: fogão, bancada, mesa e sala mobiliada",
+        "Comentários 1, 3 e 4",
+        "Lista de comodidades e texto complementar"
       ]
     },
     "localizacao": {
-      "nota": 6.5,
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "O anfitrião declara poucos metros até a praia, o que seria conveniente para retornos frequentes, mas não fornece distância verificável. O destaque de Barrancos a 25 minutos a pé refere-se a uma praia específica e não necessariamente à mais próxima.",
+      "justificativa": "O acesso à praia é possível, mas o destaque de 25 minutos a pé até Barrancos e o relato de distância reduzem a espontaneidade das idas e voltas.",
       "pontos_positivos": [
-        "Proximidade da praia declarada",
-        "Estacionamento no local"
+        "Região litorânea",
+        "Estacionamento",
+        "Tranquilidade relatada"
       ],
       "pontos_negativos": [
-        "Acesso exato à praia mais próxima não esclarecido"
+        "Caminhada relevante até Barrancos",
+        "Comércio e acesso à praia mais próxima não esclarecidos"
       ],
       "evidencias": [
-        "Descrição integral: poucos metros da praia",
         "Destaque: Praia de Barrancos a cerca de 25 minutos a pé",
-        "Texto complementar: localização 4,4/5"
+        "Descrição afirma poucos metros da praia",
+        "Comentário 3: um pouco longe da praia; comentário 4: lugar tranquilo"
       ]
     },
     "lazer_convivencia": {
       "nota": 6.5,
-      "confianca": "medio",
+      "confianca": "alto",
       "provisorio": false,
-      "justificativa": "A churrasqueira de alvenaria e a mesa sob a garagem coberta formam um espaço utilizável para almoço e resenha mesmo em chuva. O gramado e a sala complementam a convivência, embora a garagem também sirva ao carro e não seja uma área gourmet dedicada.",
+      "justificativa": "A garagem coberta com churrasqueira de alvenaria e mesa permite almoços e conversas protegidos da chuva; gramado e sala ampliam as opções, embora a garagem também seja usada por carro.",
       "pontos_positivos": [
         "Churrasqueira visível",
-        "Mesa e bancos sob cobertura",
-        "Quintal gramado",
-        "Sala com vários assentos"
+        "Área coberta com mesa",
+        "Gramado e sala com assentos"
       ],
       "pontos_negativos": [
-        "Área de churrasco compartilha espaço com estacionamento",
-        "Mobiliário externo simples"
+        "Espaço de churrasco compartilhado com estacionamento",
+        "Mobiliário coletivo simples"
       ],
       "evidencias": [
-        "Galeria: churrasqueira, mesa, carro sob a cobertura, gramado e sala de estar",
-        "Destaque: grande quintal"
+        "Galeria: churrasqueira, mesa, carro, gramado e sofás",
+        "Área de jantar externa declarada"
       ]
     },
     "capacidade_distribuicao": {
       "nota": 6.5,
-      "confianca": "baixo",
+      "confianca": "medio",
       "provisorio": true,
-      "justificativa": "Três quartos grandes, dois banheiros e seis camas descritas indicam boa possibilidade de distribuir cinco pessoas, mas o cabeçalho informa apenas uma cama de casal. Sem fotos dos quartos, é necessário confirmar o inventário antes de depender dele.",
+      "justificativa": "Três quartos e dois banheiros favorecem cinco pessoas, e a descrição de seis camas indica margem. A divergência com a ficha de uma cama e a ausência de fotos dos quartos impedem confirmar a configuração.",
       "pontos_positivos": [
-        "Três quartos e dois banheiros anunciados",
-        "Descrição menciona seis camas e colchões"
+        "Três quartos",
+        "Dois banheiros",
+        "Seis camas e colchões declarados na descrição"
       ],
       "pontos_negativos": [
-        "Inconsistência relevante no número de camas"
+        "Distribuição e qualidade das camas não verificadas"
       ],
       "evidencias": [
-        "Descrição integral: seis camas, incluindo duas de casal, e colchões",
-        "Texto complementar e Onde você vai dormir: uma cama de casal",
-        "Galeria sem quartos"
+        "Texto complementar: 10 hóspedes, 3 quartos, 1 cama e 2 banheiros",
+        "Descrição: 6 camas, duas de casal, e colchões"
       ]
     },
     "conservacao_estetica": {
-      "nota": 5,
+      "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Casa de aparência tradicional e funcional, com mobiliário datado e acabamento básico, especialmente na cozinha e churrasqueira. Os comentários recentes não indicam problemas específicos de conservação e a limpeza tem avaliação favorável.",
+      "justificativa": "Mobiliário antigo e acabamento rústico com desgaste visível, particularmente na churrasqueira e cozinha. A simplicidade não implica falta de limpeza, que tem avaliação favorável.",
       "pontos_positivos": [
-        "Quintal gramado e piso coberto",
-        "Relatos de estadia tranquila"
+        "Limpeza 4,7/5",
+        "Sala organizada"
       ],
       "pontos_negativos": [
-        "Acabamentos rústicos e sinais de uso",
-        "Mobiliário antigo"
+        "Acabamentos brutos e desgaste localizado",
+        "Tomadas com falhas relatadas"
       ],
       "evidencias": [
-        "Galeria: TV de tubo, sofás, bancada e churrasqueira de alvenaria",
-        "Texto complementar: limpeza 4,7/5",
-        "Avaliação 1: casa simples"
+        "Galeria: cozinha com paredes e bancada de acabamento simples, churrasqueira desgastada",
+        "Texto complementar: limpeza 4,7",
+        "Comentário 4"
       ]
     },
     "confiabilidade_anuncio": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Nove avaliações e um anfitrião experiente, com respostas rápidas e comentários recentes favoráveis, conferem segurança razoável. A inconsistência das camas requer confirmação, e só dois dos nove comentários estão disponíveis.",
+      "justificativa": "Histórico real, boa comunicação e relatos de conforto e utensílios sustentam o anúncio, mas a divergência de camas e a ambiguidade da praia pedem confirmação.",
       "pontos_positivos": [
-        "Dez anos de hospedagem",
-        "Resposta de 100% em até uma hora",
-        "Comentários recentes positivos",
-        "Exatidão 4,8 e check-in 5,0"
+        "9 avaliações com média 4,56",
+        "Comunicação 4,9 e check-in 5,0",
+        "Anfitrião com 100% de resposta e dez anos de hospedagem"
       ],
       "pontos_negativos": [
-        "Divergência no inventário de camas",
-        "Sete comentários não capturados"
+        "Apenas quatro comentários integrais capturados",
+        "Divergência na quantidade de camas"
       ],
       "evidencias": [
-        "Texto complementar: 4,56/5 em nove avaliações, 11% de três estrelas, comunicação 4,9/5",
-        "Avaliações 1 e 2",
-        "Descrição e seção Onde você vai dormir"
+        "Texto complementar: exatidão 4,8 e distribuição de estrelas 67% cinco, 22% quatro, 11% três",
+        "Descrição e ficha de camas",
+        "Comentários 1 a 4"
       ]
     },
     "custo_beneficio": {
-      "nota": 6.5,
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 858 (R$ 171,60 por pessoa) compram uma casa inteira com dois banheiros, churrasqueira coberta, quintal e cozinha corroborada. A estrutura simples e a incerteza das camas e da caminhada até a praia limitam a vantagem dos R$ 142 restantes.",
+      "justificativa": "R$ 858 (R$ 171,60 por pessoa) compram espaço e churrasco coberto, mas deixam apenas R$ 142 de margem para uma casa antiga com acesso à praia pouco esclarecido.",
       "pontos_positivos": [
-        "Área coberta de convivência e quintal",
-        "Dois banheiros",
-        "Histórico favorável"
+        "Estrutura coletiva e dois banheiros",
+        "Total dentro do teto"
       ],
       "pontos_negativos": [
-        "Margem moderada de R$ 142",
-        "Camas e acesso exato pendentes"
+        "Margem pequena para padrão básico",
+        "Concessões de conforto e deslocamento"
       ],
       "evidencias": [
-        "Reserva capturada: R$ 858",
-        "Galeria da churrasqueira e quintal",
-        "Avaliação 1: cozinha com utensílios e tamanho adequado"
+        "Reserva: total R$ 858 para cinco e duas noites",
+        "Galeria e comentários sobre tamanho, cozinha e distância"
       ]
     }
   },
   "analise_visual": {
     "galeria_analisada": true,
     "ambientes_identificados": [
-      "Sala de estar",
+      "Sala",
       "Cozinha",
-      "Quintal gramado",
-      "Garagem coberta",
-      "Área de churrasqueira"
+      "Garagem/varanda coberta",
+      "Churrasqueira",
+      "Gramado"
     ],
     "observacoes": [
-      "Sala com vários sofás e poltrona, mas mobiliário antigo.",
-      "Cozinha simples com fogão, pia e armários; espaço para preparo parece básico.",
-      "Churrasqueira de alvenaria ao lado de mesa e bancos sob a cobertura favorece almoços e conversas.",
-      "A mesma área abriga o carro, reduzindo a área livre dependendo de como for usada."
+      "Sala com sofás de padrão antigo e TV de tubo.",
+      "Cozinha com fogão, pia e mesa com banco; acabamento básico.",
+      "Churrasqueira fixa junto à garagem e mesa de apoio; uso coletivo viável se houver espaço livre."
     ],
     "limitacoes": [
-      "Seis fotos; nenhum quarto ou banheiro mostrado.",
-      "Climatização, camas, utensílios completos e estado dos banheiros não verificáveis visualmente."
+      "Quartos e banheiros não aparecem; não se verifica a distribuição das camas.",
+      "Não é possível avaliar funcionamento elétrico ou temperatura pelas fotos."
     ]
   },
   "parecer": {
-    "resumo": "Casa tradicional com área de churrasco útil para convivência e dois banheiros anunciados, mas com importante incerteza sobre as camas e distância efetiva da praia.",
-    "experiencia_esperada": "Permite almoços caseiros e tardes na área coberta ou sala. Se a proximidade da praia e as camas forem confirmadas, deve atender bem à rotina; o checkout às 11h limita a manhã de domingo.",
+    "resumo": "Casa ampla de padrão simples, interessante pela convivência coberta, mas com incerteza de acesso à praia e das camas.",
+    "experiencia_esperada": "Almoços caseiros e resenha sob cobertura são plausíveis; retornos da praia podem exigir caminhadas maiores e o conforto de verão é limitado.",
     "principais_pontos_positivos": [
-      "Churrasqueira coberta",
-      "Quintal gramado",
-      "Dois banheiros",
-      "Anfitrião experiente e responsivo"
+      "Área coberta com churrasqueira",
+      "Dois banheiros declarados",
+      "Cozinha elogiada",
+      "Anfitrião responsivo"
     ],
     "principais_pontos_negativos": [
-      "Inventário de camas contraditório",
-      "Mobiliário antigo",
-      "Checkout às 11h",
-      "Distância exata da praia indefinida"
+      "Padrão antigo",
+      "Distância ambígua",
+      "Sem Wi-Fi e ar-condicionado anunciados"
     ],
     "diferenciais": [
-      "Área coberta com churrasqueira e mesa; política de cancelamento gratuito antes de 7 de janeiro"
+      "Churrasqueira coberta e quintal"
     ],
     "riscos": [
-      "Possível necessidade de colchões adicionais",
-      "Detectores não informados",
-      "Sete avaliações sem texto capturado"
+      "Tomadas com falhas relatadas",
+      "Água quente e itens básicos marcados como não inclusos; confirmar",
+      "Checkout antes das 11h limita a manhã de domingo"
     ],
     "divergencias": [
-      "Cabeçalho e seção Onde você vai dormir informam uma cama de casal; descrição afirma seis camas, duas de casal, além de colchões.",
-      "Campo hóspedes_max = 5 reflete a consulta; cabeçalho informa dez hóspedes."
+      "Ficha indica uma cama; descrição indica seis",
+      "Descrição diz poucos metros da praia, destaque aponta 25 minutos até Barrancos (possivelmente praias distintas)"
     ],
     "pendencias": [
-      "Confirmar quantidade e distribuição real das camas com fotos",
-      "Confirmar distância à praia mais próxima e comércio",
-      "Confirmar climatização, enxoval e estado dos banheiros",
-      "Confirmar regras de ruído e uso da churrasqueira"
+      "Confirmar camas, distância até acesso mais próximo, comércio, água quente, roupa de cama e tomadas.",
+      "Confirmar regras integrais e taxas."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

@@ -5,12 +5,11 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Oferta de reserva exibida para cinco hóspedes, de 08 a 10/01/2027, por R$ 800.00.",
-      "Capacidade anunciada suficiente no texto complementar; nenhuma restrição capturada comprova incompatibilidade com a convivência casual dos cinco."
+      "Oferta de reserva para cinco pessoas de 08 a 10/01/2027, total de R$ 800.",
+      "Capacidade anunciada suficiente e nenhuma restrição comprovadamente incompatível com convivência casual dos cinco."
     ],
     "pendencias": [
-      "Confirmar disponibilidade e total final antes de reservar.",
-      "Consultar regras integrais, especialmente silêncio e utilização das áreas coletivas."
+      "Reconfirmar disponibilidade, total final e regras completas de ruído e utilização."
     ]
   },
   "preco_considerado": {
@@ -21,188 +20,187 @@
   },
   "criterios": {
     "estrutura_conforto": {
-      "nota": 5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Infraestrutura rural aparentemente funcional, mas o interior mostrado é compacto e a circulação pela escada caracol pode ser inconveniente. A cozinha externa é elogiada, porém há relato recente de manutenção e limpeza deficientes.",
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Cozinha externa elogiada e dois banheiros anunciados favorecem o uso coletivo, mas a sala vista é compacta, há escada caracol e não se veem cozinha, quartos ou banheiros. A manutenção recebeu ressalva recente.",
       "pontos_positivos": [
-        "Cozinha externa corroborada por hóspede",
-        "TV, Wi-Fi e estacionamento"
+        "Cozinha externa elogiada",
+        "Dois banheiros anunciados",
+        "Internet e TV"
       ],
       "pontos_negativos": [
-        "Sala pequena para cinco",
-        "Escada caracol",
-        "Ressalva de manutenção"
+        "Água quente e ar-condicionado não oferecidos",
+        "Escada caracol estreita",
+        "Relato de manutenção e limpeza insuficientes"
       ],
       "evidencias": [
-        "Galeria: sofá, TV e escada caracol",
-        "Descrição e avaliação_4: cozinha externa",
-        "avaliacao_1 (jan/2026): manutenção e limpeza"
+        "Descrição integral e comodidades",
+        "Galeria: sala e escada",
+        "Comentários de Matheus (2024) e Ivo (2026)"
       ]
     },
     "localizacao": {
-      "nota": 3,
+      "nota": 3.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A localização em Morretes favorece descanso junto ao rio, não a rotina de idas e voltas à praia marítima. A descrição situa a casa a poucos quilômetros do centro, sem demonstrar acesso conveniente ao mar.",
+      "justificativa": "A localização à beira do rio em Morretes, a poucos quilômetros do centro segundo descrição, é atraente para natureza, mas não sustenta a rotina de idas e voltas frequentes à praia marítima. O percurso ao litoral não foi informado.",
       "pontos_positivos": [
-        "Ambiente natural tranquilo",
-        "Estacionamento no local"
+        "Ambiente natural tranquilo corroborado por hóspedes",
+        "Centro a poucos quilômetros, segundo descrição"
       ],
       "pontos_negativos": [
-        "Base interiorana pouco alinhada à praia",
-        "Acesso a comércio e praia sem rota informada"
+        "Acesso conveniente à praia marítima não demonstrado; cenário predominante é fluvial",
+        "Distância e transporte ao comércio não detalhados"
       ],
       "evidencias": [
-        "Texto complementar: Morretes, Paraná",
-        "Descrição: poucos km do centro, rio nos fundos",
-        "Comentários confirmam tranquilidade e rio"
+        "Descrição: rio nos fundos e poucos km do centro",
+        "Texto complementar: Morretes; comentários sobre tranquilidade e rio"
       ]
     },
     "lazer_convivencia": {
       "nota": 8,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "O rio nos fundos e o conjunto declarado de cozinha externa, churrasqueira e pátio oferecem uma experiência coletiva realmente diferenciada, especialmente à tarde. A sala pequena e a cobertura não demonstrada do pátio limitam a alternativa em chuva.",
+      "justificativa": "O acesso ao poço do rio, vegetação, varanda e cozinha externa com churrasqueira proporcionam lazer próprio e convivência ao ar livre. A qualidade da área externa é corroborada por hóspedes; cobertura para chuva e segurança do banho precisam ser confirmadas.",
       "pontos_positivos": [
-        "Banho de rio e poço natural",
-        "Churrasqueira e refeições junto à água",
-        "Varanda e vegetação"
+        "Rio e poço com acesso direto declarado",
+        "Cozinha externa e churrasqueira",
+        "Varanda em meio à vegetação"
       ],
       "pontos_negativos": [
-        "Sala interna compacta",
-        "Proteção contra chuva não demonstrada"
+        "Sala interna pequena na foto",
+        "Lazer fluvial depende das condições da água e clima"
       ],
       "evidencias": [
-        "Galeria: poço rochoso, varanda e vegetação",
-        "Destaques: cozinha e pátio à beira-rio",
-        "avaliacao_4: acesso direto e boa cozinha externa"
+        "Galeria: rio rochoso, varanda e vegetação",
+        "Descrição e comentários de Matheus, Milena e Ivo",
+        "Comodidades: área de jantar externa, churrasqueira"
       ]
     },
     "capacidade_distribuicao": {
-      "nota": 7,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Quatro quartos e dois banheiros declarados permitem boa distribuição dos cinco, embora não seja possível verificar os colchões, a privacidade de cada quarto ou a dependência de camas improvisadas.",
+      "nota": 7.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Quatro quartos, oito camas e dois banheiros anunciados sugerem boa separação para cinco sem depender de todos os leitos extras, mas não se conhece a qualidade ou disposição das camas e dos banheiros.",
       "pontos_positivos": [
-        "Quatro quartos e dois banheiros",
-        "Oito camas anunciadas"
+        "Quatro quartos e dois banheiros declarados",
+        "Oito camas e capacidade de 15 anunciada"
       ],
       "pontos_negativos": [
-        "Tipos e estado das camas não verificados",
-        "Escada interna estreita"
+        "Configuração dos leitos não mostrada",
+        "Escada caracol pode dificultar circulação"
       ],
       "evidencias": [
         "Texto complementar: 15 hóspedes, 4 quartos, 8 camas, 2 banheiros",
         "Descrição menciona colchões e sofá-cama",
-        "Galeria não exibe dormitórios"
+        "Galeria não mostra dormitórios"
       ]
     },
     "conservacao_estetica": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A madeira e a vegetação conferem personalidade, mas o interior tem mobiliário simples, aparência carregada e relato específico de limpeza e manutenção insuficientes. Não há evidência de deterioração generalizada.",
+      "justificativa": "A madeira e o entorno natural têm identidade, porém o interior visto é simples e carregado de objetos. Comentário recente aponta manutenção e limpeza aquém do esperado, sem fotografias suficientes para verificar extensão.",
       "pontos_positivos": [
-        "Arquitetura rústica com personalidade",
-        "Entorno verde agradável"
+        "Arquitetura rústica e vegetação",
+        "Relato positivo sobre itens de coleção e aconchego"
       ],
       "pontos_negativos": [
-        "Manutenção e limpeza questionadas em avaliação recente"
+        "Ressalva recente de manutenção e limpeza"
       ],
       "evidencias": [
-        "Galeria: fachada de madeira e sala com objetos de coleção",
-        "avaliacao_1: ressalvas de manutenção e limpeza",
-        "avaliacao_6: casa aconchegante"
+        "Galeria: fachada em madeira e sala",
+        "Ivo, janeiro de 2026, 3 estrelas; Carol, outubro de 2024"
       ]
     },
     "confiabilidade_anuncio": {
-      "nota": 5,
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Cinco avaliações positivas corroboram o diferencial natural, mas o histórico é pequeno e a taxa de resposta de 14% torna confirmações importantes difíceis. A escassa documentação dos interiores também limita a segurança.",
+      "justificativa": "Seis avaliações, cinco de cinco estrelas, corroboram sobretudo a experiência fluvial e a descrição; a reclamação recente sobre manutenção e a taxa de resposta de 14% reduzem a segurança.",
       "pontos_positivos": [
-        "Seis comentários capturados",
-        "Rio e cozinha externa corroborados"
+        "Comentários confirmam acesso ao rio e cozinha externa",
+        "Média 4,67 em seis avaliações",
+        "Comunicação histórica 5/5"
       ],
       "pontos_negativos": [
-        "Taxa de resposta de 14%, demora de dias",
-        "Uma reclamação relevante de manutenção"
+        "Taxa de resposta de 14% e prazo de dias",
+        "Relato recente de manutenção e limpeza",
+        "Cobertura visual insuficiente dos interiores"
       ],
       "evidencias": [
-        "Nota 4,67 em 6 avaliações",
-        "Texto complementar: 83% cinco estrelas e 17% três estrelas",
-        "Anfitrião há 2 anos; resposta em alguns dias ou mais"
+        "Texto complementar e seis comentários estruturados",
+        "Anfitrião há dois anos"
       ]
     },
     "custo_beneficio": {
-      "nota": 5,
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Por R$ 800 (R$ 160 por pessoa), o rio e a estrutura externa são atrativos, mas não compensam plenamente o desalinhamento com praia marítima e as ressalvas de conforto para este roteiro.",
+      "justificativa": "R$ 800 (R$ 160 por pessoa) oferece bastante potencial de lazer e capacidade, mas não resolve a prioridade de praia marítima; deslocamentos para ela podem reduzir a vantagem. É um preço defensável para uma estadia de natureza, com concessões no cenário solicitado.",
       "pontos_positivos": [
-        "R$ 200 de folga no teto",
-        "Lazer natural e capacidade ampla"
+        "Margem de R$ 200",
+        "Lazer fluvial e capacidade ampla declarada"
       ],
       "pontos_negativos": [
-        "Possíveis deslocamentos adicionais para praia",
-        "Incerteza de manutenção"
+        "Logística de praia não comprovada",
+        "Conservação e conforto pouco documentados"
       ],
       "evidencias": [
-        "Reserva: total R$ 800 para 5 e 2 noites",
-        "Descrição e galeria: chácara à beira-rio",
-        "avaliacao_1: manutenção e limpeza"
+        "Reserva: R$ 800",
+        "Descrição, galeria e comentários"
       ]
     }
   },
   "analise_visual": {
     "galeria_analisada": true,
     "ambientes_identificados": [
-      "Sala de estar",
+      "Sala",
+      "Escada caracol",
       "Fachada",
-      "Varanda",
-      "Escada externa e área verde",
-      "Rio"
+      "Varanda lateral",
+      "Área arborizada",
+      "Rio e poço"
     ],
     "observacoes": [
-      "Sala estreita com sofá e escada caracol ocupando parte da circulação.",
-      "Varanda comprida e estreita, mais de passagem do que de reunião.",
-      "Rio com pedras e poço em ambiente arborizado."
+      "Sala estreita com sofá e escada caracol metálica",
+      "Varanda lateral de madeira com vista para vegetação",
+      "Rio rochoso com poço e correnteza visíveis; potencial de lazer natural"
     ],
     "limitacoes": [
-      "Somente cinco fotos; quartos, banheiros e cozinha/churrasqueira não fotografados.",
-      "Não é possível avaliar segurança ou condições de banho no rio."
+      "Cozinha, churrasqueira, quartos e banheiros não fotografados",
+      "Não se confirma a profundidade, segurança ou condição sazonal da água"
     ]
   },
   "parecer": {
-    "resumo": "Chácara interessante para um fim de semana de rio, mas pouco compatível com o foco de praia marítima.",
-    "experiencia_esperada": "As tardes poderiam ser muito agradáveis junto ao rio; os deslocamentos para praia e o conforto interno seriam as principais concessões.",
+    "resumo": "Chácara com forte apelo de natureza e convivência fluvial, mas pouco alinhada à rotina prioritária de praia marítima.",
+    "experiencia_esperada": "Tardes junto ao rio e refeições na cozinha externa tendem a ser o destaque; usar como base para idas e voltas à praia exigiria logística ainda não demonstrada.",
     "principais_pontos_positivos": [
-      "Rio junto à casa",
-      "Cozinha externa elogiada",
-      "Capacidade ampla e checkout até 18h"
+      "Rio nos fundos",
+      "Quatro quartos declarados",
+      "Checkout até 18h"
     ],
     "principais_pontos_negativos": [
-      "Localização pouco conveniente para praia",
-      "Resposta muito baixa do anfitrião",
-      "Ressalvas de conservação"
+      "Acesso à praia não demonstrado",
+      "Manutenção e limpeza com ressalva",
+      "Baixa taxa de resposta"
     ],
     "diferenciais": [
-      "Poço natural e pátio à beira-rio"
+      "Poço natural e ambiente arborizado",
+      "Cozinha externa elogiada"
     ],
     "riscos": [
-      "Correnteza e pedras: verificar segurança e condições do rio",
-      "Possível demora na resolução de problemas",
-      "Detectores de fumaça e CO não informados"
+      "Condições de correnteza e banho não verificadas",
+      "Escada caracol",
+      "Água quente não oferecida"
     ],
     "divergencias": [
-      "Campo hospedes_max registra 5; cabeçalho do texto complementar anuncia 15. Os cinco parecem ser o tamanho da consulta.",
-      "Comodidade genérica acesso ao lago; descrição, fotos e comentários identificam rio."
+      "Campo estruturado indica cinco hóspedes, enquanto texto complementar anuncia capacidade de 15; ambos comportam o grupo, provável confusão com parâmetro de consulta.",
+      "Comodidade rotulada acesso ao lago, mas descrição e imagens mostram rio."
     ],
     "pendencias": [
-      "Confirmar localização e acesso à praia, se ainda considerada.",
-      "Solicitar fotos e distribuição de dormitórios, banheiros, cozinha e churrasqueira.",
-      "Confirmar manutenção, ventilação, regras integrais e total final."
+      "Confirmar acesso à praia marítima, cozinha e banheiros, leitos, manutenção, regras e condições de segurança do rio."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

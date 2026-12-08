@@ -5,12 +5,12 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Oferta de R$ 900.00 para cinco hóspedes e duas noites, de 08 a 10/01/2027, com botão Reservar na captura.",
-      "Capacidade anunciada compatível com cinco pessoas; nenhuma restrição capturada inviabiliza a convivência casual."
+      "Oferta de reserva capturada para cinco pessoas de 08 a 10/01/2027 por R$ 900.",
+      "Casa inteira com capacidade anunciada compatível; nenhuma restrição incompatível comprovada."
     ],
     "pendencias": [
-      "Confirmar horários, arranjos de sono, condições de banho e regras de convivência.",
-      "Reconfirmar disponibilidade, total e regras completas antes de reservar."
+      "Reconfirmar disponibilidade, total final com taxas e regras integrais de convivência.",
+      "Confirmar horários e configuração do sofá-cama."
     ]
   },
   "preco_considerado": {
@@ -21,178 +21,186 @@
   },
   "criterios": {
     "estrutura_conforto": {
-      "nota": 4,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A casa rústica permite cozinhar, mas a infraestrutura é bastante enxuta para cinco pessoas e a água quente é explicitamente listada como indisponível. O sofá único e a bancada simples limitam o uso coletivo; climatização não esclarecida.",
-      "pontos_positivos": [
-        "Fogão e geladeira visíveis",
-        "Wi-Fi e estacionamento declarados"
-      ],
-      "pontos_negativos": [
-        "Água quente e itens básicos não oferecidos",
-        "Pouco mobiliário coletivo visível"
-      ],
-      "evidencias": [
-        "Galeria: cozinha com pia, fogão e refrigerador; sala com sofá único",
-        "Texto complementar: água quente e itens básicos indisponíveis"
-      ]
-    },
-    "localizacao": {
-      "nota": 4,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Os 6 km declarados até o mar tornam pouco espontâneas as idas e voltas à praia; a tranquilidade rural é um benefício, mas não substitui acesso conveniente.",
-      "pontos_positivos": [
-        "Entorno verde e sossegado declarado",
-        "Estacionamento no local"
-      ],
-      "pontos_negativos": [
-        "Distância de 6 km do mar",
-        "Comércio e trajeto não verificados"
-      ],
-      "evidencias": [
-        "Descrição: 6km do mar",
-        "Localização: Pontal do Paraná",
-        "Galeria: terreno gramado"
-      ]
-    },
-    "lazer_convivencia": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "O gramado permite convivência informal e o alpendre oferece algum abrigo, mas a sala tem apenas um sofá visível e não há estrutura coletiva de lazer comprovada.",
+      "justificativa": "Cozinha com fogão e geladeira permite refeições simples, mas bancada e sala são pequenas para cinco. A rusticidade, ausência declarada de ar-condicionado e água quente e poucos equipamentos limitam o conforto.",
       "pontos_positivos": [
-        "Espaço externo gramado",
-        "Possibilidade de acampar declarada"
+        "Cozinha com eletrodomésticos visíveis",
+        "Wi-Fi e estacionamento"
       ],
       "pontos_negativos": [
-        "Sala pouco preparada para cinco",
-        "Área de refeições coletivas e churrasqueira não comprovadas"
+        "Sala com um sofá",
+        "Água quente e itens básicos não inclusos",
+        "Sem climatização anunciada"
       ],
       "evidencias": [
-        "Galeria: fachada com pequeno alpendre, quintal e sala compacta",
-        "Descrição: possibilidade de acampar"
+        "Galeria: fogão, geladeira, pia, sofá e banheiro",
+        "Lista de comodidades"
+      ]
+    },
+    "localizacao": {
+      "nota": 3.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A distância declarada de 6 km do mar compromete a rotina de retornos frequentes, com provável dependência de carro. A proposta de sossego em meio à natureza oferece descanso, mas não resolve a logística de praia.",
+      "pontos_positivos": [
+        "Entorno arborizado visível e sossego declarado",
+        "Estacionamento gratuito"
+      ],
+      "pontos_negativos": [
+        "Praia a 6 km",
+        "Deslocamentos repetidos tendem a exigir veículo"
+      ],
+      "evidencias": [
+        "Descrição integral: 6km do mar e estilo chácara",
+        "Galeria externa e estacionamento declarado"
+      ]
+    },
+    "lazer_convivencia": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O gramado e a varanda pequena possibilitam ficar ao ar livre, mas não há demonstração de mesa coletiva ou área de lazer equipada. Em chuva, a sala compacta e o sofá restringem as alternativas.",
+      "pontos_positivos": [
+        "Gramado e entorno verde",
+        "Pequena varanda",
+        "Wi-Fi"
+      ],
+      "pontos_negativos": [
+        "Sala pouco preparada para cinco juntos",
+        "Sem estrutura coletiva externa equipada demonstrada",
+        "TV não inclusa"
+      ],
+      "evidencias": [
+        "Galeria: gramado, varanda e sofá",
+        "Descrição: possibilidade de acampar",
+        "Lista de comodidades"
       ]
     },
     "capacidade_distribuicao": {
       "nota": 5,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Dois quartos e sofá-cama podem acomodar cinco se as camas forem de casal. O uso da sala para dormir e o banheiro único exigem concessões; a distribuição e o tamanho das camas não estão confirmados.",
+      "provisorio": false,
+      "justificativa": "Duas camas em dois quartos e sofá-cama declarado permitem acomodar cinco mediante compartilhamento e ocupação da sala. Banheiro único e pouca circulação no quarto com armário geram concessões.",
       "pontos_positivos": [
-        "Dois quartos",
+        "Dois quartos independentes",
         "Sofá-cama declarado"
       ],
       "pontos_negativos": [
-        "Quinto lugar depende da configuração das camas e sofá",
-        "Um banheiro"
+        "Quinto hóspede tende a utilizar a sala",
+        "Banheiro único",
+        "Circulação compacta"
       ],
       "evidencias": [
-        "Texto complementar: 5 hóspedes, 2 quartos, 2 camas",
-        "Descrição: sofá cama na sala",
-        "Galeria: colchões e armário"
+        "Texto complementar: 5 hóspedes, 2 quartos, 2 camas, 1 banheiro",
+        "Descrição: sofá-cama na sala",
+        "Galeria: camas, armário e sofá"
       ]
     },
     "conservacao_estetica": {
-      "nota": 5,
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Madeira aparente confere identidade rústica, mas há acabamentos muito básicos, mobiliário modesto e pouca organização decorativa; não se comprova deterioração grave.",
+      "justificativa": "Madeira aparente confere identidade rústica coerente com a proposta. Ambientes de acabamento modesto e pouco decorados parecem razoavelmente organizados, sem evidência suficiente para atestar conservação superior.",
       "pontos_positivos": [
-        "Piso cerâmico e banheiro revestido",
-        "Identidade rústica"
+        "Identidade visual rústica",
+        "Pisos revestidos e armário amplo"
       ],
       "pontos_negativos": [
-        "Acabamentos e mobiliário elementares"
+        "Acabamentos básicos e sinais localizados de uso",
+        "Banheiro simples"
       ],
       "evidencias": [
-        "Galeria: paredes de madeira, lâmpadas simples, sofá e banheiro revestido"
+        "Galeria: paredes de madeira, forro claro, piso cerâmico e banheiro revestido"
       ]
     },
     "confiabilidade_anuncio": {
-      "nota": 5,
+      "nota": 5.5,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "A descrição rústica é coerente com as fotos e explicita limitações; a ausência de avaliações impede corroborar a experiência. O anfitrião declara resposta razoável.",
+      "provisorio": false,
+      "justificativa": "Descrição transparente sobre rusticidade, distância e sofá-cama, coerente com a galeria. Anfitrião responde em poucas horas com taxa de 90%, porém não há relatos que confirmem a experiência.",
       "pontos_positivos": [
-        "Descrição coerente com galeria",
-        "90% de resposta"
+        "Descrição admite distância e rusticidade",
+        "Comunicação anunciada favorável"
       ],
       "pontos_negativos": [
         "Sem avaliações",
-        "Horários e regras completas não capturados"
+        "Horários e regras integrais não disponíveis"
       ],
       "evidencias": [
-        "Texto complementar: ainda não tem avaliações; anfitrião responde em poucas horas",
-        "Galeria e descrição"
+        "Texto complementar: sem avaliações, resposta de 90% em poucas horas",
+        "Descrição integral e galeria"
       ]
     },
     "custo_beneficio": {
-      "nota": 3.5,
+      "nota": 4,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 900 (R$ 180 por pessoa) consomem 90% do teto para uma estrutura básica, sem água quente declarada e com deslocamento relevante até o mar. O sossego não compensa suficientemente essas concessões na rotina proposta.",
+      "justificativa": "R$ 900 (R$ 180 por pessoa) deixam R$ 100 de margem para uma hospedagem rústica com estrutura coletiva básica e deslocamento de 6 km até o mar. A natureza agrega valor, mas pouco compensa as concessões para este roteiro.",
       "pontos_positivos": [
-        "Dentro do teto",
-        "Cozinha e estacionamento"
+        "Casa inteira com quintal e estacionamento"
       ],
       "pontos_negativos": [
-        "Pouca margem de R$ 100",
-        "Deslocamentos e eventual necessidade de levar itens básicos"
+        "Preço próximo ao teto",
+        "Dependência de deslocamentos",
+        "Conforto básico e sofá-cama"
       ],
       "evidencias": [
-        "Reserva: total R$ 900, cinco hóspedes, duas noites",
+        "Reserva: R$ 900 para cinco e duas noites",
         "Descrição: 6 km do mar",
-        "Comodidades indisponíveis"
+        "Galeria e comodidades"
       ]
     }
   },
   "analise_visual": {
     "galeria_analisada": true,
     "ambientes_identificados": [
-      "Sala de estar",
+      "Sala",
       "Cozinha",
-      "Quarto 1",
-      "Quarto 2",
+      "Dois quartos",
       "Banheiro",
-      "Alpendre",
-      "Quintal"
+      "Varanda",
+      "Gramado"
     ],
     "observacoes": [
-      "Casa de madeira com ambientes compactos e sofá único.",
-      "Cozinha com fogão e refrigerador, mas bancada limitada.",
-      "Quarto 2 com armário ocupando boa parte da parede; banheiro simples revestido.",
-      "Terreno gramado com espaço livre, sem lazer equipado comprovado."
+      "Casa de madeira com aparência rústica e sala compacta.",
+      "Cozinha tem fogão, geladeira e pia, mas superfície de trabalho aparentemente limitada.",
+      "Quarto com armário grande reduz área de circulação; sofá da sala pode servir de cama conforme descrição.",
+      "Área externa gramada com vegetação e pequena varanda."
     ],
     "limitacoes": [
-      "Ângulos não permitem verificar todas as camas, utensílios ou ventilação.",
-      "Não é possível testar água, manutenção ou limpeza pelas fotos."
+      "Não se confirma qualidade dos colchões, funcionamento do sofá-cama ou conforto térmico.",
+      "A foto adicional de ambiente vazio não esclarece sua função.",
+      "Não se demonstra mobiliário de convivência externa suficiente."
     ]
   },
   "parecer": {
-    "resumo": "Refúgio rústico com concessões importantes de conforto e acesso ao mar.",
-    "experiencia_esperada": "Almoços simples e conversas no quintal são possíveis, mas a ida à praia tende a demandar planejamento e o banho após a praia é uma preocupação pela água quente não oferecida.",
+    "resumo": "Casa de campo rústica com natureza e tranquilidade, porém afastada do mar e pouco equipada para cinco passarem tardes juntos.",
+    "experiencia_esperada": "O grupo pode cozinhar e descansar em ambiente campestre, mas tende a organizar a praia em saídas mais longas, em vez de ir e voltar livremente.",
     "principais_pontos_positivos": [
-      "Quintal",
-      "Dois quartos",
-      "Estacionamento"
+      "Gramado e ambiente rústico",
+      "Cozinha e estacionamento",
+      "Descrição clara sobre distância"
     ],
     "principais_pontos_negativos": [
-      "Praia a 6 km",
-      "Água quente e itens básicos indisponíveis",
-      "Sala pouco coletiva"
+      "6 km do mar",
+      "Sala pequena",
+      "Quinto hóspede provavelmente na sala",
+      "Preço próximo ao teto"
     ],
     "diferenciais": [
-      "Ambiente de chácara"
+      "Proposta de chácara com possibilidade declarada de acampar"
     ],
     "riscos": [
-      "Confirmar condições de banho, enxoval e configuração das camas.",
-      "Detectores não informados."
+      "Água quente e itens básicos não inclusos",
+      "Sem histórico de hóspedes",
+      "Horários indefinidos"
     ],
     "divergencias": [],
     "pendencias": [
-      "Horários de entrada e saída; regras de silêncio; água quente e itens básicos; percurso até praia e mercado; distribuição das camas."
+      "Confirmar percurso, comércio, sofá-cama, roupa de cama, água quente, ventilação e horários.",
+      "Confirmar regras e taxas."
     ]
   },
   "metodologia_version": "mateus-1.0.0"
