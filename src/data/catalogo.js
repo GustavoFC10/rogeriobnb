@@ -12,6 +12,12 @@ const labels = {
 
 export const criteria = Object.entries(PESOS).map(([id, weight]) => ({ id, label: labels[id], weight }));
 
+export function criteriaByWeight(weights = {}) {
+  const order = new Map(Object.keys(weights).map((id, index) => [id, index]));
+  return criteria.map((criterion) => ({ ...criterion, weight: weights[criterion.id] ?? criterion.weight }))
+    .sort((a, b) => b.weight - a.weight || (order.get(a.id) ?? order.size) - (order.get(b.id) ?? order.size));
+}
+
 export const tiers = [...RANKS, 'sem-classificacao'];
 
 export function scoreTier(note) {

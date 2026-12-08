@@ -1,4 +1,5 @@
 import { useOutletContext } from 'react-router';
+import { criteriaByWeight } from './catalogo';
 const shortDate = new Intl.DateTimeFormat('pt-BR', { day: '2-digit', month: 'short', timeZone: 'UTC' });
 const monthAndYear = new Intl.DateTimeFormat('pt-BR', { month: 'short', year: 'numeric', timeZone: 'UTC' });
 
@@ -31,7 +32,7 @@ export function makeTrip(id, definition, { metadata, listings }, isPrivate = fal
     photo: definition.foto,
     heroListingId: definition.imovelDeCapa,
     hasClassification: Boolean(definition.classificador),
-    weights: definition.pesos ?? {},
+    criteria: criteriaByWeight(definition.pesos),
     specialCaseLabels: definition.casosEspeciais ?? {},
     metadata,
     listings,

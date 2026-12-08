@@ -4,7 +4,7 @@ import { useLocation, useSearchParams } from 'react-router';
 import AmenityFilters, { amenitiesFromParams, matchingFilters } from './AmenityFilters';
 import { ListingCard, PageTitle } from './components';
 import { amenityLabels } from './data/amenities.mjs';
-import { classificationOf, criteria, sortByClassification } from './data/catalogo';
+import { classificationOf, sortByClassification } from './data/catalogo';
 import { useTrip } from './data/viagens';
 
 const PAGE_SIZE = 12;
@@ -12,10 +12,7 @@ const catalogKeys = ['ordem', 'direcao', 'pagina', 'busca', 'cidade', 'caso-espe
 const normalize = (text) => text.toLocaleLowerCase('pt-BR').normalize('NFD').replace(/\p{Diacritic}/gu, '');
 
 const overallOrder = { id: 'nota-geral', label: 'Nota geral', value: (item) => classificationOf(item)?.pontuacao_geral };
-const criterionOrders = [
-  { id: 'preco', label: 'Preço total', value: (item) => item.price },
-  ...criteria.map(({ id, label }) => ({ id, label, value: (item) => item.evaluation?.scores[id] })),
-];
+const priceOrder = { id: 'preco', label: 'Preço total', value: (item) => item.price };
 
 const otherSorting = {
   classificacao: sortByClassification,
@@ -88,7 +85,7 @@ function MobileSort({ order, ascending, options, otherOptions, onApply }) {
 }
 
 export default function Catalog() {
-  const { cities, listings, hasClassification, specialCaseLabels } = useTrip();
+  const { cities, listings, hasClassification, specialCaseLabels, criteria } = useTrip();
   const [params, setParams] = useSearchParams();
   const location = useLocation();
   const filters = amenitiesFromParams(params);
@@ -107,7 +104,8 @@ export default function Catalog() {
   const legacyPrice = requestedOrder === 'barato' || requestedOrder === 'caro';
   const orderId = legacyPrice ? 'preco' : requestedOrder;
   const defaultOrder = hasClassification ? overallOrder.id : criteria[0].id;
-  const orderOptions = hasClassification ? [overallOrder, ...criterionOrders] : criterionOrders;
+  const criterionOrders = criteria.map(({ id, label }) => ({ id, label, value: (item) => item.evaluation?.scores[id] }));
+  const orderOptions = [...(hasClassification ? [overallOrder] : []), priceOrder, ...criterionOrders];
   const otherOptions = hasClassification ? extraOrders : extraOrders.slice(1);
   const order = [...orderOptions, ...otherOptions].some(({ id }) => id === orderId) ? orderId : defaultOrder;
   const activeOrder = orderOptions.find(({ id }) => id === order);

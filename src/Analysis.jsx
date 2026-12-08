@@ -3,11 +3,11 @@ import { ArrowRight, ChartNoAxesColumn, ClipboardCheck, House, Wallet } from 'lu
 import { Link, useSearchParams } from 'react-router';
 import { CityChart, Histogram, PriceChart, PriceScoreChart } from './charts';
 import { PageTitle, SectionTitle, Stat } from './components';
-import { brl, classificationOf, criteria, mean, number, quantile, scoreBuckets, tierOf, tiers } from './data/catalogo';
+import { brl, classificationOf, mean, number, quantile, scoreBuckets, tierOf, tiers } from './data/catalogo';
 import { useTrip } from './data/viagens';
 
 export default function Analysis() {
-  const { catalogLink, cities, listings, metadata, hasClassification, weights } = useTrip();
+  const { catalogLink, cities, listings, metadata, hasClassification, criteria } = useTrip();
   const [params, setParams] = useSearchParams();
   const [selectedCriterion, setSelectedCriterion] = useState(criteria[0].id);
   const city = cities.includes(params.get('cidade')) ? params.get('cidade') : '';
@@ -75,7 +75,7 @@ export default function Analysis() {
         <table className="criteria-table"><thead><tr><th scope="col">Critério</th>{hasClassification && <th scope="col">Peso</th>}<th scope="col">Imóveis</th><th scope="col">Média</th></tr></thead>
           <tbody>{criteria.map(({ id, label, weight }) => {
             const values = evaluated.map(({ evaluation }) => evaluation.scores[id]).filter(Number.isFinite);
-            return <tr key={id}><th scope="row">{label}</th>{hasClassification && <td>{weights[id] ?? weight}%</td>}<td>{values.length}</td><td>{number(mean(values))}</td></tr>;
+            return <tr key={id}><th scope="row">{label}</th>{hasClassification && <td>{weight}%</td>}<td>{values.length}</td><td>{number(mean(values))}</td></tr>;
           })}</tbody>
         </table>
       </section>

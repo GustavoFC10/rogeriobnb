@@ -104,7 +104,7 @@ Não concentre automaticamente as notas entre 7 e 9.
 
 ## 4. Critérios de avaliação
 
-### A. Estrutura e conforto — peso 10%
+### A. Estrutura e conforto — peso 15%
 
 Avalie a qualidade funcional da hospedagem para cinco pessoas.
 
@@ -163,7 +163,7 @@ Referências:
 
 Não invente distâncias, condições de trânsito, características da vizinhança ou qualidade das praias.
 
-### C. Lazer e convivência — peso 27%
+### C. Lazer e convivência — peso 20%
 
 Avalie quanto a própria hospedagem contribui para a experiência da viagem.
 
@@ -196,7 +196,7 @@ Referências:
 - 9: excelente estrutura de convivência, capaz de proporcionar experiências memoráveis ao grupo.
 - 10: hospedagem que funciona como uma atração por si só, com estrutura excepcional de lazer.
 
-### D. Capacidade e distribuição — peso 9%
+### D. Capacidade e distribuição — peso 8%
 
 Avalie o conforto real da acomodação para cinco pessoas.
 
@@ -225,7 +225,7 @@ Referências:
 - 9: excelente distribuição, conforto e privacidade para cinco pessoas.
 - 10: acomodação excepcionalmente confortável, sem gargalos relevantes identificados.
 
-### E. Conservação e estética — peso 3%
+### E. Conservação e estética — peso 8%
 
 Avalie criticamente as fotografias e as demais evidências sobre o estado do imóvel.
 
@@ -256,7 +256,7 @@ Referências:
 - 9: ambientes muito bem cuidados, com acabamento ou estética diferenciados.
 - 10: qualidade visual e conservação aparente excepcionais.
 
-### F. Confiabilidade do anúncio — peso 6%
+### F. Confiabilidade do anúncio — peso 4%
 
 Avalie quanto as evidências disponíveis sustentam as informações apresentadas pelo anúncio.
 

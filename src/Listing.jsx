@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { ArrowLeft, Bath, BedDouble, CalendarDays, ChevronDown, ExternalLink, House, MapPin, Star, Users } from 'lucide-react';
 import { Link, useLocation, useParams } from 'react-router';
 import { EmptyPage, PageTitle, Price, SectionTitle, SpecialCaseBadge } from './components';
-import { airbnbLink, brlExact, classificationOf, criteria, eligibilityLabels, number, readableClassificationReason, readableCriterionNames, scoreTier, tierOf } from './data/catalogo';
+import { airbnbLink, brlExact, classificationOf, eligibilityLabels, number, readableClassificationReason, readableCriterionNames, scoreTier, tierOf } from './data/catalogo';
 import { useTrip } from './data/viagens';
 import PropertyPhotos from './PropertyPhotos';
 
@@ -71,7 +71,7 @@ function Classification({ listing, review }) {
 }
 
 function CriterionDetails({ review, scores }) {
-  const { hasClassification, weights } = useTrip();
+  const { hasClassification, criteria } = useTrip();
   const [selected, setSelected] = useState(null);
   const criterion = criteria.find(({ id }) => id === selected);
   const entry = review?.criterios?.[selected];
@@ -91,7 +91,7 @@ function CriterionDetails({ review, scores }) {
     <div className={`criterion-body tier-${scoreTier(entry?.nota ?? scores?.[selected])}`} id="criterion-reasons" hidden={!criterion}>
       {criterion && <>
         <h3>{criterion.label}</h3>
-        <small>{[hasClassification && `Peso ${weights[selected] ?? criterion.weight}%`, entry?.confianca && `Confiança ${confidence[entry.confianca] ?? entry.confianca}`, entry?.provisorio && 'Nota provisória'].filter(Boolean).join(' · ')}</small>
+        <small>{[hasClassification && `Peso ${criterion.weight}%`, entry?.confianca && `Confiança ${confidence[entry.confianca] ?? entry.confianca}`, entry?.provisorio && 'Nota provisória'].filter(Boolean).join(' · ')}</small>
         <p>{entry?.justificativa ?? (review ? 'Sem justificativa para este critério.' : 'Justificativa indisponível.')}</p>
         <TextList title="Pontos positivos" items={entry?.pontos_positivos} tone="positive" />
         <TextList title="Pontos negativos" items={entry?.pontos_negativos} tone="negative" />

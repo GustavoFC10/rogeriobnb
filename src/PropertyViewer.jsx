@@ -2,7 +2,7 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { ArrowDown, ArrowUp, ExternalLink, Heart, House, MapPin, Star, X } from 'lucide-react';
 import { Link } from 'react-router';
 import { Price } from './components';
-import { airbnbLink, brlExact, classificationOf, criteria, number, scoreTier, tierOf } from './data/catalogo';
+import { airbnbLink, brlExact, classificationOf, number, scoreTier, tierOf } from './data/catalogo';
 import { useTrip } from './data/viagens';
 import PropertyPhotos from './PropertyPhotos';
 import usePagedMotion from './usePagedMotion';
@@ -85,7 +85,7 @@ export default function PropertyViewer({ listings, initialIndex, previewPath, on
                   <li className={`explore-overall tier-${tierOf(listing)}`}>
                     <strong>{number(score)}{Number.isFinite(score) && <small>/10</small>}</strong><span>Nota geral</span>
                   </li>
-                  {criteria.map(({ id, label }) => <li key={id} className={`tier-${scoreTier(scores[id])}`} title={label}>
+                  {trip.criteria.map(({ id, label }) => <li key={id} className={`tier-${scoreTier(scores[id])}`} title={label}>
                     <strong>{number(scores[id])}</strong><span aria-hidden="true">{shortCriteria[id]}</span><span className="visually-hidden">{label}</span>
                   </li>)}
                 </ul>}
