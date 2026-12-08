@@ -33,18 +33,21 @@ export function amenitiesFromParams(params) {
   }));
 }
 
-export default function AmenityFilters({ listings, filters, caseOptions, activeCase, onApply }) {
+export default function AmenityFilters({ listings, cities, city, filters, caseOptions, activeCase, onApply }) {
   const dialog = useRef(null);
   const content = useRef(null);
   const [draft, setDraft] = useState({});
   const [draftCase, setDraftCase] = useState(undefined);
-  const activeCount = Object.keys(filters).length + Number(Boolean(activeCase));
-  const listingsInCase = draftCase ? matchingFilters(listings, {}, draftCase) : listings;
+  const [draftCity, setDraftCity] = useState('');
+  const activeCount = Object.keys(filters).length + Number(Boolean(activeCase)) + Number(Boolean(city));
+  const listingsInCity = draftCity ? listings.filter((listing) => listing.city === draftCity) : listings;
+  const listingsInCase = draftCase ? matchingFilters(listingsInCity, {}, draftCase) : listingsInCity;
   const resultCount = matchingFilters(listingsInCase, draft).length;
 
   function open() {
     setDraft(filters);
     setDraftCase(activeCase);
+    setDraftCity(city);
     dialog.current.showModal();
     content.current.scrollTop = 0;
   }
@@ -70,11 +73,18 @@ export default function AmenityFilters({ listings, filters, caseOptions, activeC
           <button type="button" className="icon-button" autoFocus aria-label="Fechar filtros" onClick={() => dialog.current.close()}><X size={21} aria-hidden="true" /></button>
         </header>
         <div className="amenities-sheet-content" ref={content}>
+          <label className="filter-city">
+            <span>Cidade</span>
+            <select value={draftCity} onChange={(event) => setDraftCity(event.target.value)}>
+              <option value="">Todas as cidades</option>
+              {cities.map((name) => <option key={name}>{name}</option>)}
+            </select>
+          </label>
           {caseOptions.length > 0 && <section className="catalog-cases" aria-labelledby="catalog-cases-title">
             <h3 id="catalog-cases-title"><Tag size={16} aria-hidden="true" /> Casos especiais</h3>
             <div className="catalog-case-options">
               {caseOptions.map(([id, label]) => <button type="button" key={id} aria-pressed={id === draftCase} onClick={() => setDraftCase(id === draftCase ? undefined : id)}>
-                {label} <span>{matchingFilters(listings, draft, id).length}</span>
+                {label} <span>{matchingFilters(listingsInCity, draft, id).length}</span>
               </button>)}
             </div>
           </section>}
@@ -97,9 +107,9 @@ export default function AmenityFilters({ listings, filters, caseOptions, activeC
           </div>
         </div>
         <footer className="amenities-sheet-footer">
-          <button type="button" className="button button-outline" disabled={!draftCase && Object.keys(draft).length === 0} onClick={() => { setDraft({}); setDraftCase(undefined); }}>Limpar</button>
+          <button type="button" className="button button-outline" disabled={!draftCity && !draftCase && Object.keys(draft).length === 0} onClick={() => { setDraft({}); setDraftCase(undefined); setDraftCity(''); }}>Limpar</button>
           <span className="visually-hidden" role="status">{resultCount} {resultCount === 1 ? 'imóvel encontrado' : 'imóveis encontrados'}</span>
-          <button type="button" className="button button-primary" onClick={() => { onApply(draft, draftCase); dialog.current.close(); }}>
+          <button type="button" className="button button-primary" onClick={() => { dialog.current.close(); onApply(draft, draftCase, draftCity); }}>
             {`Ver ${resultCount} ${resultCount === 1 ? 'imóvel' : 'imóveis'}`}
           </button>
         </footer>

@@ -1,22 +1,16 @@
 import { useEffect, useState } from 'react';
-import { ArrowLeft, Bath, BedDouble, CalendarDays, ChevronDown, ExternalLink, House, ImageOff, MapPin, Star, Users } from 'lucide-react';
+import { ArrowLeft, Bath, BedDouble, CalendarDays, ChevronDown, ExternalLink, House, MapPin, Star, Users } from 'lucide-react';
 import { Link, useLocation, useParams } from 'react-router';
-import { EmptyPage, PageTitle, Price, SectionTitle, SpecialCaseBadge, TierBadge } from './components';
-import { airbnbLink, brlExact, classificationOf, criteria, eligibilityLabels, number, readableCriterionNames, tierOf } from './data/catalogo';
+import { EmptyPage, PageTitle, Price, SectionTitle, SpecialCaseBadge } from './components';
+import { airbnbLink, brlExact, classificationOf, criteria, eligibilityLabels, number, readableClassificationReason, readableCriterionNames, scoreTier, tierOf } from './data/catalogo';
 import { useTrip } from './data/viagens';
+import PropertyPhotos from './PropertyPhotos';
 
 const confidence = { baixo: 'Baixa', medio: 'Média', alto: 'Alta', insuficiente: 'Insuficiente' };
 
 function TextList({ title, items, tone }) {
   if (!items?.length) return null;
   return <div className={tone ? `text-list text-list-${tone}` : 'text-list'}><h3>{title}</h3><ul>{items.map((item, index) => <li key={`${index}-${item}`}>{readableCriterionNames(item)}</li>)}</ul></div>;
-}
-
-function ListingPhoto({ listing }) {
-  const { coverUrl } = useTrip();
-  return <div className="detail-photo">
-    {listing.hasPhoto ? <img src={coverUrl(listing)} alt={`Foto principal de ${listing.title}`} fetchPriority="high" /> : <div className="missing-photo"><ImageOff size={32} aria-hidden="true" /> Foto indisponível na captura</div>}
-  </div>;
 }
 
 function BookingSummary({ listing, summary }) {
@@ -29,13 +23,24 @@ function BookingSummary({ listing, summary }) {
     { icon: Bath, value: listing.bathrooms },
   ];
   return <aside className="surface booking">
-    <p className="booking-label">Preço total na busca</p>
-    <div className="booking-price"><strong>{listing.price == null ? 'A confirmar' : <Price value={listing.price} />}</strong>{listing.price != null && nights && <span> / {nights} {nights === 1 ? 'noite' : 'noites'}</span>}</div>
-    {listing.perPerson != null && <p className="booking-person"><strong>{brlExact(listing.perPerson)}</strong> por pessoa</p>}
+    <div className="booking-prices">
+      <div>
+        <p className="booking-label">Preço total na busca</p>
+        <p className="booking-price"><strong>{listing.price == null ? 'A confirmar' : <Price value={listing.price} />}</strong>{listing.price != null && nights && <span> / {nights} {nights === 1 ? 'noite' : 'noites'}</span>}</p>
+      </div>
+      {listing.perPerson != null && <div className="booking-person"><p className="booking-label">Por pessoa</p><strong>{brlExact(listing.perPerson)}</strong></div>}
+    </div>
+    <h2 className="mobile-stay-title">Sobre a estadia</h2>
     <div className="booking-facts">{metrics.filter(({ value }) => value != null).map(({ icon: Icon, value }) => <span key={value}><Icon size={17} aria-hidden="true" /> {value}</span>)}</div>
     {listing.airbnbRating != null && <div className="booking-rating"><Star size={17} aria-hidden="true" /> <strong>{number(listing.airbnbRating)}</strong><span>no Airbnb{listing.reviewCount != null ? ` · ${listing.reviewCount} ${listing.reviewCount === 1 ? 'avaliação' : 'avaliações'}` : ''}</span></div>}
-    {summary && <p className="booking-summary">{summary}</p>}
+    {summary && <details className="booking-opinion">
+      <summary><span className="booking-summary">{summary}</span><ChevronDown size={15} aria-hidden="true" /></summary>
+    </details>}
     <div className="booking-actions">
+      <div className="mobile-booking-price">
+        <strong>{listing.price == null ? 'Preço a confirmar' : <Price value={listing.price} />}</strong>
+        {listing.perPerson != null && <span>{brlExact(listing.perPerson)} por pessoa</span>}
+      </div>
       <a className="button button-primary" href={airbnbLink(listing.id, metadata)} target="_blank" rel="noreferrer">Abrir no Airbnb <ExternalLink size={16} aria-hidden="true" /></a>
       <p className="booking-note">Confira preço e disponibilidade atuais no anúncio.</p>
     </div>
@@ -47,14 +52,14 @@ function Classification({ listing, review }) {
   const eligibility = review.elegibilidade;
   const status = eligibilityLabels[eligibility?.status] ?? eligibility?.status;
   return <section className={`surface detail-panel classification-panel tier-${tierOf(listing)}`}>
-    <SectionTitle title="Classificação geral"><TierBadge tier={tierOf(listing)} provisional={classification.provisorio} /></SectionTitle>
+    <SectionTitle title="Classificação geral">{classification.provisorio && <span className="classification-provisional">Provisória</span>}</SectionTitle>
     <div className="classification-facts">
       <div><span>Pontuação ponderada</span><strong>{classification.pontuacao_geral == null ? '—' : `${number(classification.pontuacao_geral)}/10`}</strong></div>
       <div><span>Qualidade sem preço</span><strong>{classification.qualidade_sem_preco == null ? '—' : `${number(classification.qualidade_sem_preco)}/10`}</strong></div>
       <div><span>Cobertura ponderada</span><strong>{number(classification.cobertura * 100)}%</strong></div>
       {status && <div><span>Elegibilidade</span><strong>{status}</strong></div>}
     </div>
-    <TextList title="Motivos da classificação" items={classification.motivos} />
+    <TextList title="Motivos da classificação" items={classification.motivos?.map(readableClassificationReason)} />
     <TextList title="Alertas" items={classification.alertas} tone="negative" />
     <details className="detail-disclosure">
       <summary className="button button-outline">Pendências e elegibilidade <ChevronDown size={18} aria-hidden="true" /></summary>
@@ -63,15 +68,6 @@ function Classification({ listing, review }) {
       <TextList title="Confirmações de elegibilidade" items={eligibility?.pendencias} />
     </details>
   </section>;
-}
-
-function scoreTier(note) {
-  if (!Number.isFinite(note)) return 'sem-classificacao';
-  if (note < 5) return 'vermelho';
-  if (note < 7) return 'bronze';
-  if (note < 8) return 'prata';
-  if (note < 9) return 'ouro';
-  return note < 10 ? 'diamante' : 'colorido';
 }
 
 function CriterionDetails({ review, scores }) {
@@ -99,7 +95,7 @@ function CriterionDetails({ review, scores }) {
         <p>{entry?.justificativa ?? (review ? 'Sem justificativa para este critério.' : 'Justificativa indisponível.')}</p>
         <TextList title="Pontos positivos" items={entry?.pontos_positivos} tone="positive" />
         <TextList title="Pontos negativos" items={entry?.pontos_negativos} tone="negative" />
-        <TextList title="Evid?ncias" items={entry?.evidencias} />
+        <TextList title="Evidências" items={entry?.evidencias} />
       </>}
     </div>
   </section>;
@@ -110,6 +106,7 @@ function ListingDetail({ listing, from }) {
   const [review, setReview] = useState(null);
   const [failed, setFailed] = useState(false);
   const [attempt, setAttempt] = useState(0);
+  const [analysisOpen, setAnalysisOpen] = useState(false);
   useEffect(() => {
     if (!listing.evaluation) return;
     const controller = new AbortController();
@@ -126,13 +123,18 @@ function ListingDetail({ listing, from }) {
   const opinion = review?.parecer;
   const visual = review?.analise_visual;
   const location = [listing.city, listing.type].filter(Boolean).join(' · ');
+  const fromViewer = new URLSearchParams(from?.split('?')[1]).has('imovel');
   return <>
+    <div className="listing-backbar">
+      <Link className="text-link back-link" to={from ?? trip.path('/imoveis')} state={from ? { returnToListing: listing.id } : undefined}>
+        <ArrowLeft size={17} aria-hidden="true" /> {fromViewer ? 'Voltar à exploração' : 'Voltar aos imóveis'}
+      </Link>
+    </div>
     <div className="listing-heading">
-      <Link className="text-link back-link" to={from ?? trip.path('/imoveis')} state={from ? { returnToListing: listing.id } : undefined}><ArrowLeft size={17} aria-hidden="true" /> Voltar aos imóveis</Link>
       <PageTitle title={listing.title} description={location ? <span className="detail-location"><MapPin size={18} aria-hidden="true" />{location}</span> : undefined} />
     </div>
     <div className="detail-grid">
-      <ListingPhoto listing={listing} />
+      <PropertyPhotos listing={listing} className="detail-photo" priority />
       {listing.evaluation && <CriterionDetails review={review} scores={listing.evaluation.scores} />}
       <BookingSummary listing={listing} summary={opinion?.resumo ?? listing.evaluation?.summary} />
     </div>
@@ -142,8 +144,12 @@ function ListingDetail({ listing, from }) {
     </section>}
     {review ? <div className="detail-sections">
       {classificationOf(listing) && <Classification listing={listing} review={review} />}
-      {(opinion || visual) && <section className="surface detail-panel">
+      {(opinion || visual) && <section className="surface detail-panel listing-analysis" data-expanded={analysisOpen}>
         <SectionTitle title="Análise detalhada" />
+        <h2 className="mobile-analysis-heading"><button type="button" aria-expanded={analysisOpen} aria-controls="listing-analysis-content" onClick={() => setAnalysisOpen(!analysisOpen)}>
+          Análise detalhada <ChevronDown size={18} aria-hidden="true" />
+        </button></h2>
+        <div id="listing-analysis-content">
         {opinion?.experiencia_esperada && <p>{opinion?.experiencia_esperada}</p>}
         <div className="opinion-grid">
           <TextList title="Pontos positivos" items={opinion?.principais_pontos_positivos} tone="positive" />
@@ -159,6 +165,7 @@ function ListingDetail({ listing, from }) {
         <TextList title="Ambientes identificados" items={visual?.ambientes_identificados} />
         <TextList title="Observações visuais" items={visual?.observacoes} />
         <TextList title="Limitações" items={visual?.limitacoes} />
+        </div>
       </section>}
     </div> : <section className="surface detail-panel page-section">
       {!listing.evaluation ? <SectionTitle title="Avaliação GPT pendente" description="O parecer aparecerá quando o lote deste imóvel for importado para esta viagem." /> : failed ? <>

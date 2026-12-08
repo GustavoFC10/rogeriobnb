@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { ArrowRight, ChartNoAxesColumn, ClipboardCheck, House, Wallet } from 'lucide-react';
 import { Link, useSearchParams } from 'react-router';
 import { CityChart, Histogram, PriceChart, PriceScoreChart } from './charts';
-import { PageTitle, SectionTitle, Stat, TierBadge } from './components';
+import { PageTitle, SectionTitle, Stat } from './components';
 import { brl, classificationOf, criteria, mean, number, quantile, scoreBuckets, tierOf, tiers } from './data/catalogo';
 import { useTrip } from './data/viagens';
 
@@ -21,7 +21,7 @@ export default function Analysis() {
   const scored = scores.filter(Number.isFinite);
   const average = mean(scored);
   const coverage = items.length ? Math.round(evaluated.length / items.length * 100) : 0;
-  const tierCounts = new Map(tiers.map(({ id }) => [id, items.filter((item) => tierOf(item) === id).length]));
+  const tierCounts = new Map(tiers.map((id) => [id, items.filter((item) => tierOf(item) === id).length]));
   const provisional = evaluated.filter((listing) => classificationOf(listing)?.provisorio).length;
 
   if (!listings.length) return <><PageTitle title="Análise de dados" description="Os gráficos desta viagem serão exibidos após a importação dos imóveis." /></>;
@@ -60,8 +60,8 @@ export default function Analysis() {
         {hasClassification && <section className="surface chart-panel">
           <div className="chart-heading"><div><h3>Classes da fórmula</h3><p>{provisional} avaliações com pendências</p></div></div>
           <div className="tier-bars">
-            {tiers.map(({ id }) => <div key={id} className={`tier-row tier-${id}`}>
-              <TierBadge tier={id} /><span className="tier-track" aria-hidden="true"><span style={{ width: `${items.length ? tierCounts.get(id) / items.length * 100 : 0}%` }} /></span><strong>{tierCounts.get(id)}</strong>
+            {tiers.map((id, index) => <div key={id} className={`tier-row tier-${id}`}>
+              <span className="tier-chart-label"><i aria-hidden="true" />{id === 'sem-classificacao' ? 'Sem classificação' : `Faixa ${index + 1}`}</span><span className="tier-track" aria-hidden="true"><span style={{ width: `${items.length ? tierCounts.get(id) / items.length * 100 : 0}%` }} /></span><strong>{tierCounts.get(id)}</strong>
             </div>)}
           </div>
         </section>}
@@ -85,7 +85,7 @@ export default function Analysis() {
       <SectionTitle title="Escopo e metodologia" />
       {metadata.cobertura && <p>{metadata.cobertura}</p>}
       <p>{metadata.disponibilidade ?? 'A análise usa os imóveis vinculados a esta viagem.'} {metadata.precos}</p>
-      {hasClassification && <p>A classificação pondera os sete critérios e aplica limites de elegibilidade, qualidade e preço. Comodidades e riscos sem dados estruturados aparecem como pendências.</p>}
+      {hasClassification && <p>A classificação pondera os sete critérios e aplica limites de elegibilidade, qualidade e preço. Os requisitos de comodidades variam conforme a viagem.</p>}
       <Link className="text-link" to={catalogLink()}>Ver imóveis <ArrowRight size={16} aria-hidden="true" /></Link>
     </section>
   </>;

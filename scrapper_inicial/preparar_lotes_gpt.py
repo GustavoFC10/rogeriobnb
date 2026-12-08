@@ -34,7 +34,8 @@ from html.parser import HTMLParser
 from pathlib import Path
 from typing import Any
 from unicodedata import normalize
-from urllib.parse import urlsplit
+from urllib.parse import urlsplit, urlunsplit
+from uuid import uuid4
 
 from PIL import Image
 
@@ -149,12 +150,17 @@ def argumentos() -> argparse.Namespace:
         help="Quantidade máxima de imóveis por lote (padrão: 5).",
     )
     parser.add_argument("--airbnb-id", help="Processa somente este imóvel, se houver captura.")
+    parser.add_argument("--indice-fotos", type=Path, help="Grava as fotos individuais para o catálogo.")
+    parser.add_argument("--somente-fotos", action="store_true", help="Atualiza apenas o índice de fotos individuais.")
     parser.add_argument(
         "--sem-validacao",
         action="store_true",
         help="Não valida os dados contra o JSON Schema, mesmo se jsonschema estiver instalado.",
     )
-    return parser.parse_args()
+    args = parser.parse_args()
+    if args.somente_fotos and not args.indice_fotos:
+        parser.error("--somente-fotos exige --indice-fotos.")
+    return args
 
 
 class LeitorHTML(HTMLParser):
@@ -1053,6 +1059,55 @@ def imagens_unicas(captura: dict[str, Any], airbnb_id: str) -> list[dict[str, An
     return list(por_caminho.values())
 
 
+def fotos_individuais(captura: dict[str, Any], airbnb_id: str, html: LeitorHTML) -> list[dict[str, str]]:
+    fotos: dict[str, dict[str, str]] = {}
+
+    def adicionar(url: Any, legenda: Any = None) -> None:
+        if not isinstance(url, str):
+            return
+        try:
+            partes = urlsplit(url)
+        except ValueError:
+            return
+        if (partes.scheme != "https" or not re.fullmatch(r"a\d+\.muscache\.com", partes.netloc)
+                or not re.fullmatch(r"/im/pictures/.+\.(?:jpe?g|png|webp)", partes.path, re.IGNORECASE)):
+            return
+        foto = fotos.setdefault(partes.path, {"url": urlunsplit(partes._replace(query="im_w=720", fragment=""))})
+        if isinstance(legenda, str) and legenda.strip():
+            foto.setdefault("legenda", legenda.strip())
+
+    def adicionar_imagem(item: dict, ambiente: str | None = None) -> None:
+        imagem = item.get("image") or {}
+        texto = ((imagem.get("caption") or {}).get("user") or {})
+        adicionar(imagem.get("uri"), texto.get("localizedString") or imagem.get("altText") or ambiente)
+
+    for _, no in consultas_do_imovel(html, airbnb_id):
+        apresentacao = no.get("pdpPresentation") or {}
+        for borda in (apresentacao.get("heroMedia") or {}).get("edges") or []:
+            adicionar_imagem(borda.get("node") or {})
+        for parada in (apresentacao.get("mediaTour") or {}).get("stops") or []:
+            for item in parada.get("items") or []:
+                adicionar_imagem(item, parada.get("name"))
+
+    identificador = base64.b64encode(f"DemandStayListing:{airbnb_id}".encode("ascii")).decode("ascii")
+    for bruto in (captura.get("pagina") or {}).get("json_ld") or []:
+        try:
+            dados = json.loads(bruto) if isinstance(bruto, str) else bruto
+        except ValueError:
+            continue
+        if (isinstance(dados, dict) and dados.get("@type") == "VacationRental"
+                and str(dados.get("identifier")) in {airbnb_id, identificador}):
+            imagens = dados.get("image")
+            if isinstance(imagens, list):
+                for url in imagens:
+                    adicionar(url)
+            elif isinstance(imagens, str):
+                adicionar(imagens)
+    for foto in imagens_unicas(captura, airbnb_id):
+        adicionar(foto.get("url"), foto.get("alt"))
+    return list(fotos.values())
+
+
 def localizar_imagem_galeria(captura: dict[str, Any], pasta: Path) -> Path | None:
     nome = (captura.get("galeria") or {}).get("imagem_completa") or captura.get("arquivos", {}).get("imagem_galeria_completa")
     nomes = dict.fromkeys([nome, *FORMATOS_GALERIA.values()])
@@ -1122,6 +1177,7 @@ def montar_dados(
     pagina_html: Path,
     galeria_html: Path,
     imagem_galeria: Path | None,
+    html_info: LeitorHTML | None = None,
 ) -> dict[str, Any]:
     dados = copy.deepcopy(modelo)
     airbnb_id = str(captura.get("airbnb_id") or original.get("airbnb_id") or "")
@@ -1133,7 +1189,8 @@ def montar_dados(
     linhas = [" ".join(linha.split()) for linha in texto.splitlines() if linha.strip()]
     fim_anuncio = next((i for i, linha in enumerate(linhas) if linha.casefold() in FIM_ANUNCIO), len(linhas))
     linhas = linhas[:fim_anuncio]
-    html_info = ler_html(pagina_html)
+    if html_info is None:
+        html_info = ler_html(pagina_html)
     consultas = consultas_do_imovel(html_info, airbnb_id)
     h1 = " ".join(html_info.h1).strip() or None
     title_html = " ".join(html_info.titulo).strip() or None
@@ -1452,11 +1509,6 @@ def main() -> None:
     if args.por_lote < 1:
         raise ValueError("--por-lote precisa ser pelo menos 1.")
 
-    modelos = ler_json(args.modelo)
-    schema = ler_json(args.schema)
-    coleta = ler_json(args.entrada)
-    originais = {str(item.get("airbnb_id")): item for item in coleta.get("imoveis", [])}
-    aplicar_contexto_coleta(modelos, coleta.get("metadados") or {})
     arquivos_captura = sorted(args.capturas.glob("*/captura.json"))
     if args.airbnb_id:
         arquivos_captura = [
@@ -1466,17 +1518,34 @@ def main() -> None:
     if not arquivos_captura:
         raise ValueError(f"Nenhum captura.json encontrado em {args.capturas}.")
 
-    args.saida.mkdir(parents=True, exist_ok=True)
+    if not args.somente_fotos:
+        modelos = ler_json(args.modelo)
+        schema = ler_json(args.schema)
+        coleta = ler_json(args.entrada)
+        originais = {str(item.get("airbnb_id")): item for item in coleta.get("imoveis", [])}
+        aplicar_contexto_coleta(modelos, coleta.get("metadados") or {})
+        args.saida.mkdir(parents=True, exist_ok=True)
     prontos: list[tuple[str, dict[str, Any], Path]] = []
     pendentes: list[dict[str, Any]] = []
     erros_schema: list[dict[str, Any]] = []
+    indice = ler_json(args.indice_fotos) if args.indice_fotos and args.airbnb_id and args.indice_fotos.is_file() else {}
 
     for caminho in arquivos_captura:
         captura = ler_json(caminho)
         airbnb_id = str(captura.get("airbnb_id") or caminho.parent.name)
+        pagina_html = caminho.parent / "pagina.html"
+        html_info = None
+        if args.indice_fotos:
+            html_info = ler_html(pagina_html)
+            fotos = fotos_individuais(captura, airbnb_id, html_info)
+            if fotos:
+                indice[airbnb_id] = fotos
+            else:
+                indice.pop(airbnb_id, None)
+        if args.somente_fotos:
+            continue
         original = captura.get("registro_original") or originais.get(airbnb_id, {})
         imagem_origem = localizar_imagem_galeria(captura, caminho.parent)
-        pagina_html = caminho.parent / "pagina.html"
         galeria_html = caminho.parent / "galeria.html"
 
         dados = montar_dados(
@@ -1487,6 +1556,7 @@ def main() -> None:
             pagina_html=pagina_html,
             galeria_html=galeria_html,
             imagem_galeria=imagem_origem,
+            html_info=html_info,
         )
         erros = validar_schema(dados, schema, not args.sem_validacao)
         if erros:
@@ -1501,6 +1571,18 @@ def main() -> None:
                 if imagem_origem else "arquivo da galeria ausente"
             )
             pendentes.append({"airbnb_id": airbnb_id, "dados": dados, "motivo": motivo})
+
+    if args.indice_fotos:
+        args.indice_fotos.parent.mkdir(parents=True, exist_ok=True)
+        tmp = args.indice_fotos.with_name(f"{args.indice_fotos.name}.{uuid4().hex}.tmp")
+        try:
+            tmp.write_text(json.dumps(indice, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
+            tmp.replace(args.indice_fotos)
+        finally:
+            tmp.unlink(missing_ok=True)
+        print(f"Fotos individuais: {sum(map(len, indice.values()))} em {len(indice)} imóveis.")
+    if args.somente_fotos:
+        return
 
     lotes: list[dict[str, Any]] = []
     for inicio in range(0, len(prontos), args.por_lote):

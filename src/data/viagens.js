@@ -46,6 +46,7 @@ export function makeTrip(id, definition, { metadata, listings }, isPrivate = fal
       return `${path('/imoveis')}${query.size ? `?${query}` : ''}`;
     },
     reviewUrl: (listingId) => assetPath('avaliacoes', listingId, 'json'),
+    galleriesUrl: isPrivate ? `/api/viagem-privada?viagem=${id}&arquivo=galerias` : `/arquivos/viagens/${id}/galerias.json`,
     screenshotUrl: (listingId) => assetPath('capturas', listingId, 'jpg'),
     coverUrl: (listing) => listing.hasTripPhoto ? assetPath('fotos', listing.id, 'jpg') : `/fotos/${listing.id}.jpg`,
   };

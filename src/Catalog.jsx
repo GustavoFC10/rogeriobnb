@@ -1,4 +1,5 @@
-import { ArrowDown, ArrowDownWideNarrow, ArrowUp, ChevronLeft, ChevronRight, Search } from 'lucide-react';
+import { useEffect, useRef, useState } from 'react';
+import { ArrowDown, ArrowDownWideNarrow, ArrowUp, ChevronLeft, ChevronRight, Search, X } from 'lucide-react';
 import { useLocation, useSearchParams } from 'react-router';
 import AmenityFilters, { amenitiesFromParams, matchingFilters } from './AmenityFilters';
 import { ListingCard, PageTitle } from './components';
@@ -21,11 +22,69 @@ const otherSorting = {
   airbnb: (a, b) => (b.airbnbRating ?? -1) - (a.airbnbRating ?? -1),
   nome: (a, b) => a.title.localeCompare(b.title, 'pt-BR'),
 };
+const extraOrders = [
+  { id: 'classificacao', label: 'Classificação geral' },
+  { id: 'airbnb', label: 'Melhor nota Airbnb' },
+  { id: 'nome', label: 'Título (A–Z)' },
+];
 
 function compareValues(a, b, ascending) {
   if (!Number.isFinite(a)) return Number.isFinite(b) ? 1 : 0;
   if (!Number.isFinite(b)) return -1;
   return ascending ? a - b : b - a;
+}
+
+function MobileSort({ order, ascending, options, otherOptions, onApply }) {
+  const dialog = useRef(null);
+  const content = useRef(null);
+  const [draftOrder, setDraftOrder] = useState(order);
+  const [draftAscending, setDraftAscending] = useState(ascending);
+
+  function open() {
+    setDraftOrder(order);
+    setDraftAscending(ascending);
+    dialog.current.showModal();
+    content.current.scrollTop = 0;
+  }
+
+  function apply(event) {
+    event.preventDefault();
+    dialog.current.close();
+    onApply(draftOrder, options.some(({ id }) => id === draftOrder) && draftAscending);
+  }
+
+  return <>
+    <button type="button" className="button button-outline catalog-sort-open" aria-haspopup="dialog" onClick={open}>
+      <ArrowDownWideNarrow size={17} aria-hidden="true" /> Ordenar
+    </button>
+    <dialog ref={dialog} className="amenities-dialog catalog-sort-dialog" aria-labelledby="mobile-sort-title"
+      onClick={(event) => { if (event.target === event.currentTarget) dialog.current.close(); }}>
+      <form className="amenities-sheet" onSubmit={apply}>
+        <header className="amenities-sheet-header">
+          <h2 id="mobile-sort-title">Ordenar imóveis</h2>
+          <button type="button" className="icon-button" autoFocus aria-label="Fechar ordenação" onClick={() => dialog.current.close()}><X size={21} aria-hidden="true" /></button>
+        </header>
+        <div className="amenities-sheet-content" ref={content}>
+          <fieldset className="mobile-sort-options">
+            <legend>Ordenar por</legend>
+            {[...options, ...otherOptions].map(({ id, label }) => <label key={id}>
+              <input type="radio" name="mobile-order" value={id} checked={draftOrder === id}
+                onChange={() => { setDraftOrder(id); setDraftAscending(id === 'preco'); }} />
+              {label}
+            </label>)}
+          </fieldset>
+          {options.some(({ id }) => id === draftOrder) && <fieldset className="mobile-sort-direction">
+            <legend>Direção</legend>
+            <label><input type="radio" name="mobile-direction" checked={!draftAscending} onChange={() => setDraftAscending(false)} /> Maior primeiro</label>
+            <label><input type="radio" name="mobile-direction" checked={draftAscending} onChange={() => setDraftAscending(true)} /> Menor primeiro</label>
+          </fieldset>}
+        </div>
+        <footer className="amenities-sheet-footer">
+          <button type="submit" className="button button-primary">Aplicar ordenação</button>
+        </footer>
+      </form>
+    </dialog>
+  </>;
 }
 
 export default function Catalog() {
@@ -36,17 +95,23 @@ export default function Catalog() {
   const caseOptions = Object.entries(specialCaseLabels);
   const activeCase = caseOptions.find(([id]) => id === params.get('caso-especial'))?.[0];
   const search = params.get('busca') ?? '';
+  const [searchInput, setSearchInput] = useState(search);
+  useEffect(() => {
+    setSearchInput(new URLSearchParams(window.location.search).get('busca') ?? '');
+  }, [search]);
   const term = normalize(search).trim();
   const city = cities.includes(params.get('cidade')) ? params.get('cidade') : '';
-  const available = listings.filter((item) => (!city || item.city === city)
-    && (!term || normalize(`${item.title} ${item.city ?? ''} ${item.type ?? ''} ${item.id}`).includes(term)));
+  const searchMatches = listings.filter((item) => !term || normalize(`${item.title} ${item.city ?? ''} ${item.type ?? ''} ${item.id}`).includes(term));
+  const available = city ? searchMatches.filter((item) => item.city === city) : searchMatches;
   const requestedOrder = params.get('ordem');
   const legacyPrice = requestedOrder === 'barato' || requestedOrder === 'caro';
   const orderId = legacyPrice ? 'preco' : requestedOrder;
   const defaultOrder = hasClassification ? overallOrder.id : criteria[0].id;
   const orderOptions = hasClassification ? [overallOrder, ...criterionOrders] : criterionOrders;
-  const order = orderOptions.some(({ id }) => id === orderId) || Object.hasOwn(otherSorting, orderId) ? orderId : defaultOrder;
+  const otherOptions = hasClassification ? extraOrders : extraOrders.slice(1);
+  const order = [...orderOptions, ...otherOptions].some(({ id }) => id === orderId) ? orderId : defaultOrder;
   const activeOrder = orderOptions.find(({ id }) => id === order);
+  const orderLabel = activeOrder?.label ?? otherOptions.find(({ id }) => id === order)?.label;
   const rating = order === 'preco' ? undefined : activeOrder;
   const ascending = requestedOrder === 'barato' || (requestedOrder !== 'caro' && params.get('direcao') === 'asc');
   const DirectionIcon = ascending ? ArrowUp : ArrowDown;
@@ -60,7 +125,8 @@ export default function Catalog() {
   const page = Math.max(1, Math.min(pages, requestedPage));
 
   function update(changes, options) {
-    const next = new URLSearchParams([...params].filter(([key]) => catalogKeys.includes(key)));
+    const current = new URLSearchParams(window.location.search);
+    const next = new URLSearchParams([...current].filter(([key]) => catalogKeys.includes(key)));
     next.delete('pagina');
     for (const [key, value] of Object.entries(changes)) {
       if (value == null) next.delete(key);
@@ -69,9 +135,20 @@ export default function Catalog() {
     setParams(next, options);
   }
 
-  function applyFilters(selection, caseId) {
+  function returnToCatalogTop() {
+    if (window.matchMedia('(max-width: 650px)').matches) window.scrollTo(0, 0);
+  }
+
+  function changeSearch(event) {
+    const value = event.target.value;
+    setSearchInput(value);
+    update({ busca: value || null }, { replace: true });
+  }
+
+  function applyFilters(selection, caseId, selectedCity) {
     const amenities = Object.fromEntries(Object.keys(amenityLabels).map((id) => [id, selection[id]]));
-    update({ ...amenities, 'caso-especial': caseId });
+    update({ ...amenities, 'caso-especial': caseId, cidade: selectedCity || null });
+    returnToCatalogTop();
   }
 
   function gotoPage(next) {
@@ -81,7 +158,7 @@ export default function Catalog() {
 
   if (!listings.length) return <PageTitle title="Imóveis" description="Os anúncios desta viagem aparecerão aqui após a importação dos links." />;
 
-  return <>
+  return <div className="catalog-page">
     <PageTitle title="Imóveis" />
 
     <section className="surface catalog-priority" aria-labelledby="catalog-order-title">
@@ -97,28 +174,34 @@ export default function Catalog() {
     </section>
 
     <div className="catalog-toolbar">
-      <label className="search-box"><Search size={18} aria-hidden="true" /><input type="search" aria-label="Buscar imóveis" placeholder="Buscar imóveis" value={search} onChange={(event) => update({ busca: event.target.value || null }, { replace: true })} /></label>
-      <select aria-label="Cidade" value={city} onChange={(event) => update({ cidade: event.target.value || null })}>
+      <label className="search-box"><Search size={18} aria-hidden="true" /><input type="search" aria-label="Buscar imóveis" placeholder="Buscar imóveis" value={searchInput} onChange={changeSearch} /></label>
+      <select className="catalog-city" aria-label="Cidade" value={city} onChange={(event) => update({ cidade: event.target.value || null })}>
         <option value="">Todas as cidades</option>
         {cities.map((name) => <option key={name}>{name}</option>)}
       </select>
-      <AmenityFilters listings={available} filters={filters} caseOptions={caseOptions} activeCase={activeCase} onApply={applyFilters} />
+      <MobileSort order={order} ascending={ascending} options={orderOptions} otherOptions={otherOptions} onApply={(id, asc) => {
+        update({ ordem: id, direcao: asc ? 'asc' : null });
+        returnToCatalogTop();
+      }} />
+      <AmenityFilters listings={searchMatches} cities={cities} city={city} filters={filters} caseOptions={caseOptions} activeCase={activeCase} onApply={applyFilters} />
     </div>
 
     <div className="results-heading" id="resultados">
-      <p aria-live="polite"><strong>{filtered.length}</strong> {filtered.length === 1 ? 'imóvel encontrado' : 'imóveis encontrados'}</p>
+      <p aria-live="polite"><strong>{filtered.length}</strong> {filtered.length === 1 ? 'imóvel encontrado' : 'imóveis encontrados'}{city && <span className="mobile-result-city"> · {city}</span>}</p>
+      <span className="mobile-results-sort">{activeOrder && <DirectionIcon size={13} aria-hidden="true" />}{orderLabel}</span>
       <label className="sort-select"><ArrowDownWideNarrow size={17} aria-hidden="true" /><select aria-label="Outras ordenações" value={activeOrder ? '' : order} onChange={(event) => update({ ordem: event.target.value, direcao: null })}>
-        <option value="" disabled>Outras ordenações</option>{hasClassification && <option value="classificacao">Classificação geral</option>}<option value="airbnb">Melhor nota Airbnb</option><option value="nome">Título (A–Z)</option>
+        <option value="" disabled>Outras ordenações</option>{otherOptions.map(({ id, label }) => <option key={id} value={id}>{label}</option>)}
       </select></label>
     </div>
 
     {filtered.length ? <div className="listing-grid catalog-feed">{filtered.map((item, index) => <ListingCard key={item.id}
       listing={item} rating={rating} mobileOnly={Math.floor(index / PAGE_SIZE) + 1 !== page}
+      priority={index === 0 || index === (page - 1) * PAGE_SIZE}
       from={`${location.pathname}${location.search}`} />)}</div> : <div className="surface empty-state"><Search size={26} aria-hidden="true" /><h2>Nenhum imóvel neste recorte</h2><p>Ajuste a busca, a cidade ou os filtros.</p></div>}
     {pages > 1 && <nav className="pagination catalog-pagination" aria-label="Paginação dos imóveis">
       <button type="button" className="button button-outline" disabled={page <= 1} onClick={() => gotoPage(page - 1)}><ChevronLeft size={17} aria-hidden="true" /> Anterior</button>
       <span>Página {page} de {pages}</span>
       <button type="button" className="button button-outline" disabled={page >= pages} onClick={() => gotoPage(page + 1)}>Próxima <ChevronRight size={17} aria-hidden="true" /></button>
     </nav>}
-  </>;
+  </div>;
 }

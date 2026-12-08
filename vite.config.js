@@ -14,7 +14,7 @@ export default defineConfig(({ mode }) => {
     server.middlewares.use(async (req, res, next) => {
       const pathname = req.url?.split('?')[0];
       if (pathname === '/api/viagem-privada') return privateTrip(req, res, env);
-      const match = /^\/arquivos\/viagens\/([a-z0-9-]+)\/(capa\.jpg|(?:fotos|capturas|avaliacoes)\/\d+\.(?:jpg|json))$/.exec(pathname ?? '');
+      const match = /^\/arquivos\/viagens\/([a-z0-9-]+)\/(capa\.jpg|galerias\.json|(?:fotos|capturas|avaliacoes)\/\d+\.(?:jpg|json))$/.exec(pathname ?? '');
       const trip = match && publicTrips.find(({ id }) => id === match[1]);
       if (!trip) return next();
       try {

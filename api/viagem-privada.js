@@ -68,9 +68,10 @@ export default async function handler(req, res, env = process.env) {
     const trip = trips.get(query.get('viagem'));
     if (!trip || !authorized(trip.id, req.headers.cookie, secret)) return end(401);
     const entry = /^(fotos|capturas|avaliacoes)\/(\d{1,25})$/.exec(asset);
-    if (asset !== 'capa' && !entry) return end(404);
-    const json = entry?.[1] === 'avaliacoes';
-    const file = asset === 'capa' ? 'capa.jpg' : `${entry[1]}/${entry[2]}.${json ? 'json' : 'jpg'}`;
+    const gallery = asset === 'galerias';
+    if (asset !== 'capa' && !gallery && !entry) return end(404);
+    const json = gallery || entry?.[1] === 'avaliacoes';
+    const file = gallery ? 'galerias.json' : asset === 'capa' ? 'capa.jpg' : `${entry[1]}/${entry[2]}.${json ? 'json' : 'jpg'}`;
     const data = await readFile(join(trip.site, file));
     res.setHeader('Content-Type', json ? 'application/json; charset=utf-8' : 'image/jpeg');
     res.end(data);

@@ -12,15 +12,16 @@ const labels = {
 
 export const criteria = Object.entries(PESOS).map(([id, weight]) => ({ id, label: labels[id], weight }));
 
-export const tiers = [
-  { id: 'vermelho', label: 'Vermelho' },
-  { id: 'bronze', label: 'Bronze' },
-  { id: 'prata', label: 'Prata' },
-  { id: 'ouro', label: 'Ouro' },
-  { id: 'diamante', label: 'Diamante' },
-  { id: 'colorido', label: 'Colorido' },
-  { id: 'sem-classificacao', label: 'Sem classificação' },
-];
+export const tiers = [...RANKS, 'sem-classificacao'];
+
+export function scoreTier(note) {
+  if (!Number.isFinite(note)) return 'sem-classificacao';
+  if (note < 5) return 'vermelho';
+  if (note < 7) return 'bronze';
+  if (note < 8) return 'prata';
+  if (note < 9) return 'ouro';
+  return note < 10 ? 'diamante' : 'colorido';
+}
 
 export const eligibilityLabels = {
   elegivel_na_captura: 'Elegível na captura',
@@ -96,4 +97,12 @@ export function sortByClassification(left, right) {
 
 export function readableCriterionNames(text) {
   return criteria.reduce((message, { id, label }) => message.replaceAll(id, label.toLocaleLowerCase('pt-BR')), text);
+}
+
+export function readableClassificationReason(text) {
+  return readableCriterionNames(text)
+    .replace(/^Condições mínimas do Prata não atendidas:/, 'Notas mínimas abaixo do exigido em:')
+    .replace(/^Requisitos do Diamante sem confirmação:/, 'Requisitos para uma classificação mais alta sem confirmação:')
+    .replace('Não atende à exigência do Ouro.', 'As notas por critério ou a qualidade pelo preço ficaram abaixo dos mínimos exigidos.')
+    .replace('Não atende às condições excepcionais do Diamante.', 'As notas ou o nível de confiança ficaram abaixo dos requisitos da faixa superior.');
 }

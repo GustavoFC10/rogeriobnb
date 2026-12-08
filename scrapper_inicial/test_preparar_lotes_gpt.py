@@ -5,7 +5,37 @@ import unittest
 from html import escape
 from pathlib import Path
 
-from preparar_lotes_gpt import MODELO_PADRAO, aplicar_contexto_coleta, galeria_completa, ler_json, montar_dados
+from preparar_lotes_gpt import (
+    MODELO_PADRAO, LeitorHTML, aplicar_contexto_coleta, fotos_individuais, galeria_completa, ler_json, montar_dados,
+)
+
+
+class FotosIndividuaisTest(unittest.TestCase):
+    def test_combina_capa_e_tour_sem_duplicatas_ou_fotos_de_outro_anuncio(self):
+        base = "https://a0.muscache.com/im/pictures"
+        capa = f"{base}/foto-legada.jpg"
+        quarto = f"{base}/hosting/Hosting-101/original/quarto.jpeg"
+        outro = f"{base}/hosting/Hosting-102/original/outro.jpeg"
+        identificador = base64.b64encode(b"DemandStayListing:101").decode()
+        identificador_outro = base64.b64encode(b"DemandStayListing:102").decode()
+        html = LeitorHTML()
+        html.consultas = [
+            ({"demandStayListingId": identificador}, {"pdpPresentation": {
+                "heroMedia": {"edges": [{"node": {"image": {"uri": capa}}}]},
+                "mediaTour": {"stops": [{"name": "Quarto", "items": [{"image": {"uri": quarto}}]}]},
+            }}),
+            ({"demandStayListingId": identificador_outro}, {"pdpPresentation": {
+                "heroMedia": {"edges": [{"node": {"image": {"uri": outro}}}]},
+            }}),
+        ]
+        captura = {"pagina": {"json_ld": [
+            json.dumps({"@type": "VacationRental", "identifier": identificador, "image": [f"{capa}?im_w=240"]}),
+            json.dumps({"@type": "VacationRental", "identifier": identificador_outro, "image": [outro]}),
+        ]}}
+        self.assertEqual(fotos_individuais(captura, "101", html), [
+            {"url": f"{capa}?im_w=720"},
+            {"url": f"{quarto}?im_w=720", "legenda": "Quarto"},
+        ])
 
 
 class NormalizacaoAnuncioTest(unittest.TestCase):

@@ -1,33 +1,51 @@
 import { ArrowLeft, ArrowRight, BedDouble, CalendarDays, ChartNoAxesColumn, ChevronRight, House, ImageOff, List, MapPin, Star, Tag, Users, Waves } from 'lucide-react';
-import { Link, NavLink, Navigate, Outlet, useLocation, useNavigate, useParams } from 'react-router';
-import { useEffect } from 'react';
-import { brl, brlExact, classificationOf, number, tierOf, tiers } from './data/catalogo';
+import { Link, NavLink, Navigate, Outlet, useLocation, useNavigate, useNavigationType, useParams } from 'react-router';
+import { useEffect, useRef } from 'react';
+import { brl, brlExact, classificationOf, number, tierOf } from './data/catalogo';
 import { useTrip } from './data/viagens';
 import { useTripAccess } from './TripAccess';
 
 const navigation = [
-  { to: '/', label: 'Visão geral', icon: House },
-  { to: '/imoveis', label: 'Imóveis', icon: List },
-  { to: '/dados', label: 'Análise de dados', icon: ChartNoAxesColumn },
+  { to: '/', label: 'Visão geral', shortLabel: 'Início', icon: House },
+  { to: '/imoveis', label: 'Imóveis', shortLabel: 'Imóveis', icon: List },
+  { to: '/dados', label: 'Análise de dados', shortLabel: 'Análise', icon: ChartNoAxesColumn },
 ];
 
+function Brand({ to, mobile }) {
+  return <Link to={to} className={mobile ? 'brand mobile-brand' : 'brand'}>
+    <span className="brand-icon"><Waves size={23} aria-hidden="true" /></span>
+    <span>Rogério<span className="brand-accent">BNB</span><small>Pesquisa de hospedagens</small></span>
+  </Link>;
+}
+
 export function Layout() {
-  const { pathname, state } = useLocation();
+  const { pathname, search, state } = useLocation();
   const { tripId, id } = useParams();
   const { trips, loading } = useTripAccess();
   const trip = trips.find(({ id: key }) => key === tripId);
   const navigate = useNavigate();
+  const navigationType = useNavigationType();
+  const previousPath = useRef(null);
+  const lastOpenedListing = useRef(null);
   const sectionPath = pathname.replace(/^\/viagens\/[^/]+/, '') || '/';
   const section = navigation.find(({ to }) => to === '/' ? sectionPath === '/' : sectionPath.startsWith(to));
   useEffect(() => {
-    const card = state?.returnToListing && window.matchMedia('(max-width: 650px)').matches
-      ? document.getElementById(`imovel-${state.returnToListing}`) : null;
+    const pathChanged = previousPath.current !== pathname;
+    previousPath.current = pathname;
+    if (id) lastOpenedListing.current = state?.from ? { id, from: state.from } : null;
+    if (!pathChanged) return;
+
+    const lastOpened = lastOpenedListing.current;
+    const historyReturn = navigationType === 'POP' && lastOpened?.from === `${pathname}${search}` ? lastOpened.id : null;
+    const returnId = state?.returnToListing ?? historyReturn;
+    const card = returnId && window.matchMedia('(max-width: 650px)').matches
+      ? document.getElementById(`imovel-${returnId}`) : null;
     if (card) {
       card.scrollIntoView({ block: 'center' });
       return;
     }
     window.scrollTo(0, 0);
-  }, [pathname, state?.returnToListing]);
+  }, [id, navigationType, pathname, search, state?.from, state?.returnToListing]);
 
   if (!trip) return loading ? <main className="main"><p role="status">Carregando viagens…</p></main> : <Navigate to="/" replace />;
 
@@ -39,18 +57,15 @@ export function Layout() {
   }
 
   return (
-    <div className="layout">
+    <div className={id && section?.to === '/imoveis' ? 'layout layout-listing-detail' : 'layout'}>
       <a className="skip-link" href="#conteudo">Pular para o conteúdo</a>
       <aside className="sidebar">
-        <Link to={trip.path()} className="brand">
-          <span className="brand-icon"><Waves size={23} aria-hidden="true" /></span>
-          <span>Rogério<span className="brand-accent">BNB</span><small>Pesquisa de hospedagens</small></span>
-        </Link>
+        <Brand to={trip.path()} />
         <nav className="side-nav" aria-label="Principal">
           <span className="nav-label">Navegação</span>
-          {navigation.map(({ to, label, icon: Icon }) => (
+          {navigation.map(({ to, label, shortLabel, icon: Icon }) => (
             <NavLink key={to} to={trip.path(to)} end={to === '/'}>
-              <Icon size={19} aria-hidden="true" /> {label}<ChevronRight className="nav-arrow" size={15} aria-hidden="true" />
+              <Icon size={19} aria-hidden="true" /><span className="nav-desktop-label">{label}</span><span className="nav-mobile-label">{shortLabel}</span><ChevronRight className="nav-arrow" size={15} aria-hidden="true" />
             </NavLink>
           ))}
         </nav>
@@ -64,6 +79,7 @@ export function Layout() {
 
       <div className="workspace">
         <header className="topbar">
+          <Brand to={trip.path()} mobile />
           <div className="breadcrumb">{trip.region && <><MapPin size={17} aria-hidden="true" /><span>{trip.region}</span><ChevronRight size={14} aria-hidden="true" /></>}<strong>{section?.label ?? 'Página'}</strong></div>
           <div className="topbar-actions">
             {(trip.dates || trip.metadata.hospedes) && <div className="topbar-meta">
@@ -103,11 +119,6 @@ export function Stat({ icon: Icon, tone = 'green', label, value, detail }) {
   </div>;
 }
 
-export function TierBadge({ tier, provisional = false }) {
-  const label = tiers.find(({ id }) => id === tier)?.label;
-  return <span className={`tier-badge tier-${tier}`}>{label}{provisional && <span className="tier-provisional" title="Classificação provisória" aria-label="provisório"> · prov.</span>}</span>;
-}
-
 export function Price({ value }) {
   return Number.isInteger(value) ? brl(value) : brlExact(value);
 }
@@ -116,17 +127,16 @@ export function SpecialCaseBadge({ label }) {
   return <span className="special-case-badge"><Tag size={13} aria-hidden="true" />{label}</span>;
 }
 
-export function ListingCard({ listing, rating, from, mobileOnly }) {
+export function ListingCard({ listing, rating, from, mobileOnly, priority = false }) {
   const trip = useTrip();
   const tier = tierOf(listing);
   const classification = classificationOf(listing);
-  const tierLabel = tiers.find(({ id }) => id === tier)?.label;
   const score = rating?.value(listing);
   const location = [listing.city, listing.type].filter(Boolean).join(' · ');
   return (
     <Link id={from ? `imovel-${listing.id}` : undefined} className={`listing-card tier-${tier}${mobileOnly ? ' listing-mobile-only' : ''}`} to={trip.path(`/imoveis/${listing.id}`)} state={from ? { from } : undefined}>
       <div className="listing-image">
-        {listing.hasPhoto ? <img src={trip.coverUrl(listing)} alt="" width="556" height="530" loading="lazy" /> : <div className="missing-photo"><ImageOff size={25} aria-hidden="true" /> Foto indisponível</div>}
+        {listing.hasPhoto ? <img src={trip.coverUrl(listing)} alt="" width="556" height="530" loading={priority ? 'eager' : 'lazy'} fetchPriority={priority ? 'high' : undefined} /> : <div className="missing-photo"><ImageOff size={25} aria-hidden="true" /> Foto indisponível</div>}
       </div>
       <div className="listing-body">
         {location && <div className="listing-location"><MapPin size={14} aria-hidden="true" />{location}</div>}
@@ -134,7 +144,7 @@ export function ListingCard({ listing, rating, from, mobileOnly }) {
         {listing.specialCases?.length > 0 && <div className="listing-special-cases">
           {listing.specialCases.map(({ id }) => <SpecialCaseBadge key={id} label={trip.specialCaseLabels[id]} />)}
         </div>}
-        <span className="visually-hidden">{tierLabel}{classification?.provisorio && ' · classificação provisória'}</span>
+        {classification?.provisorio && <span className="visually-hidden">Classificação provisória</span>}
         {rating && <p className="listing-criterion"><span>{rating.label}</span><strong>{Number.isFinite(score) ? `${number(score)}/10` : 'Sem nota'}</strong></p>}
         {listing.evaluation?.summary && <p className="listing-summary">{listing.evaluation.summary}</p>}
         <div className="listing-features">
@@ -144,6 +154,7 @@ export function ListingCard({ listing, rating, from, mobileOnly }) {
         </div>
         <div className="listing-footer">
           <div><strong>{listing.price == null ? 'Preço a confirmar' : <Price value={listing.price} />}</strong>{listing.price != null && trip.nights && <small> / {trip.nights} {trip.nights === 1 ? 'noite' : 'noites'}</small>}</div>
+          {from && listing.perPerson != null && <small className="mobile-card-price">{brlExact(listing.perPerson)} por pessoa</small>}
           <div className="card-arrow"><ArrowRight size={17} aria-hidden="true" /></div>
         </div>
       </div>
