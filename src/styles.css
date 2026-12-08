@@ -80,8 +80,10 @@ svg { flex-shrink: 0; vertical-align: middle; }
 .trip-unlocked-label { align-self: flex-start; margin-bottom: 6px; padding: 4px 7px; border-radius: 6px; background: #e8f3e5; color: var(--forest); font-size: 11px; font-weight: 750; }
 .trip-photo-overlay { position: fixed; inset: 0; z-index: 30; pointer-events: none; opacity: 0; background: #15231b; }
 .trip-photo-overlay img { width: 100%; height: 100%; object-fit: cover; object-position: center 65%; }
-.trip-photo-overlay.is-ready { animation: trip-photo-reveal .95s ease-in-out both; }
-@keyframes trip-photo-reveal { 0%, 100% { opacity: 0; } 22%, 60% { opacity: 1; } }
+.trip-photo-overlay.is-ready { animation: trip-photo-enter .57s ease-in-out both; }
+.trip-photo-overlay.is-exiting { animation: trip-photo-exit .38s ease-in-out both; }
+@keyframes trip-photo-enter { 0% { opacity: 0; } 37%, 100% { opacity: 1; } }
+@keyframes trip-photo-exit { from { opacity: 1; } to { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) {
   .trip-photo-overlay { display: none; }
 }

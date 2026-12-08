@@ -5,14 +5,15 @@ import { useTripAccess } from './TripAccess';
 
 const normalize = (value) => value.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLocaleLowerCase('pt-BR');
 
-function TripPhotoReveal({ photo, onDone }) {
+function TripPhotoReveal({ photo, exiting, onExit, onDone }) {
   const [ready, setReady] = useState(false);
   useEffect(() => {
     const timeout = window.setTimeout(onDone, 2500);
     return () => window.clearTimeout(timeout);
   }, [onDone]);
 
-  return <div className={`trip-photo-overlay${ready ? ' is-ready' : ''}`} aria-hidden="true" onAnimationEnd={onDone}>
+  const phase = exiting ? ' is-exiting' : ready ? ' is-ready' : '';
+  return <div className={`trip-photo-overlay${phase}`} aria-hidden="true" onAnimationEnd={exiting ? onDone : onExit}>
     <img src={photo} alt="" onLoad={() => setReady(true)} onError={onDone} />
   </div>;
 }
@@ -21,12 +22,16 @@ export default function TripSelection() {
   const { trips, unlock } = useTripAccess();
   const [search, setSearch] = useState('');
   const [revealed, setRevealed] = useState(null);
-  const [showReveal, setShowReveal] = useState(false);
+  const [revealPhase, setRevealPhase] = useState(null);
   const revealedCard = useRef(null);
-  const finishReveal = useCallback(() => setShowReveal(false), []);
+  const finishReveal = useCallback(() => setRevealPhase(null), []);
+  const startExit = () => setRevealPhase('exit');
   const term = normalize(search.trim());
-  const visibleTrips = trips.filter(({ name, region }) => normalize(`${name} ${region ?? ''}`).includes(term));
-  const revealedPhoto = showReveal ? trips.find(({ id }) => id === revealed)?.photo : null;
+  const revealedPhoto = revealPhase && (revealed === 'aniversario-mateus'
+    ? '/api/viagem-privada?viagem=aniversario-mateus&arquivo=revelacao'
+    : trips.find(({ id }) => id === revealed)?.photo);
+  const pendingCard = revealedPhoto && revealPhase === 'enter' ? revealed : null;
+  const visibleTrips = trips.filter(({ id, name, region }) => id !== pendingCard && normalize(`${name} ${region ?? ''}`).includes(term));
 
   useEffect(() => {
     if (!search.trim()) return;
@@ -36,7 +41,7 @@ export default function TripSelection() {
         const id = await unlock(search, controller.signal);
         if (!id || controller.signal.aborted) return;
         setRevealed(id);
-        setShowReveal(!window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+        setRevealPhase(window.matchMedia('(prefers-reduced-motion: reduce)').matches ? null : 'enter');
         setSearch('');
       } catch {
         // A busca pública continua disponível.
@@ -53,11 +58,11 @@ export default function TripSelection() {
   }, []);
 
   useEffect(() => {
-    if (!revealed) return;
+    if (!revealed || pendingCard) return;
     const card = revealedCard.current;
     card?.focus({ preventScroll: true });
     card?.scrollIntoView({ block: 'nearest', inline: 'start' });
-  }, [revealed]);
+  }, [revealed, pendingCard]);
 
   return <div className="trip-selection">
     <header className="trip-selection-header">
@@ -103,8 +108,8 @@ export default function TripSelection() {
         })}
       </section>
       {visibleTrips.length === 0 && <p className="muted" role="status">Nenhuma viagem encontrada.</p>}
-      <span className="visually-hidden" role="status">{revealed && 'Viagem desbloqueada e disponível na seleção.'}</span>
+      <span className="visually-hidden" role="status">{revealed && !pendingCard && 'Viagem desbloqueada e disponível na seleção.'}</span>
     </main>
-    {revealedPhoto && <TripPhotoReveal key={revealed} photo={revealedPhoto} onDone={finishReveal} />}
+    {revealedPhoto && <TripPhotoReveal key={revealed} photo={revealedPhoto} exiting={revealPhase === 'exit'} onExit={startExit} onDone={finishReveal} />}
   </div>;
 }
