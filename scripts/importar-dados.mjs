@@ -1,7 +1,7 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, renameSync, unlinkSync, writeFileSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { classificarImovel } from '../src/data/classificacao.mjs';
+import { classificarImovel, extrasParaClassificacao } from '../src/data/classificacao.mjs';
 import { amenityLabels } from '../src/data/amenities.mjs';
 import { packageData, readJson, refreshProperties, roomUrl } from './banco-imoveis.mjs';
 import { discoverTrips } from './viagens.mjs';
@@ -162,7 +162,8 @@ const listings = source.imoveis.map((record) => {
   const property = properties.get(id);
   const review = batches.get(id);
   const capturedPrice = confirmedPrice(record, packages.get(id)?.reserva);
-  const reportedAmenities = packages.get(id)?.comodidades?.destaques_normalizados ?? previousAmenities.get(id);
+  const comodidades = packages.get(id)?.comodidades;
+  const reportedAmenities = comodidades?.destaques_normalizados ?? previousAmenities.get(id);
   const amenities = Object.fromEntries(Object.keys(amenityLabels)
     .filter((key) => typeof reportedAmenities?.[key] === 'boolean')
     .map((key) => [key, reportedAmenities[key]]));
@@ -190,11 +191,14 @@ const listings = source.imoveis.map((record) => {
     collectedAt: record.coletado_em ?? null,
     evaluation: review ? {
       eligibility: review.elegibilidade?.status ?? null,
+      summary: review.parecer?.resumo ?? null,
       scores: Object.fromEntries(Object.entries(review.criterios ?? {}).map(([key, value]) => [key, value?.nota ?? null])),
-      classification: trip.classificador && hospedes > 0 && tetoTotal > 0 ? classificarImovel(review, review.extras ?? {}, {
+      classification: trip.classificador && hospedes > 0 && tetoTotal > 0 ? classificarImovel(review, extrasParaClassificacao(review.extras, reportedAmenities, comodidades), {
         pesos: trip.pesos,
         hospedes,
         tetoTotal,
+        exigirChurrasqueira: trip.exigirChurrasqueira,
+        regraComodidades: trip.regraComodidades,
       }) : null,
     } : null,
   };

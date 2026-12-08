@@ -12,7 +12,7 @@ const navigation = [
 ];
 
 export function Layout() {
-  const { pathname } = useLocation();
+  const { pathname, state } = useLocation();
   const { tripId, id } = useParams();
   const { trips, loading } = useTripAccess();
   const trip = trips.find(({ id: key }) => key === tripId);
@@ -20,8 +20,14 @@ export function Layout() {
   const sectionPath = pathname.replace(/^\/viagens\/[^/]+/, '') || '/';
   const section = navigation.find(({ to }) => to === '/' ? sectionPath === '/' : sectionPath.startsWith(to));
   useEffect(() => {
+    const card = state?.returnToListing && window.matchMedia('(max-width: 650px)').matches
+      ? document.getElementById(`imovel-${state.returnToListing}`) : null;
+    if (card) {
+      card.scrollIntoView({ block: 'center' });
+      return;
+    }
     window.scrollTo(0, 0);
-  }, [pathname]);
+  }, [pathname, state?.returnToListing]);
 
   if (!trip) return loading ? <main className="main"><p role="status">Carregando viagens…</p></main> : <Navigate to="/" replace />;
 
@@ -110,7 +116,7 @@ export function SpecialCaseBadge({ label }) {
   return <span className="special-case-badge"><Tag size={13} aria-hidden="true" />{label}</span>;
 }
 
-export function ListingCard({ listing, rating, from }) {
+export function ListingCard({ listing, rating, from, mobileOnly }) {
   const trip = useTrip();
   const tier = tierOf(listing);
   const classification = classificationOf(listing);
@@ -118,7 +124,7 @@ export function ListingCard({ listing, rating, from }) {
   const score = rating?.value(listing);
   const location = [listing.city, listing.type].filter(Boolean).join(' · ');
   return (
-    <Link className={`listing-card tier-${tier}`} to={trip.path(`/imoveis/${listing.id}`)} state={from ? { from } : undefined}>
+    <Link id={from ? `imovel-${listing.id}` : undefined} className={`listing-card tier-${tier}${mobileOnly ? ' listing-mobile-only' : ''}`} to={trip.path(`/imoveis/${listing.id}`)} state={from ? { from } : undefined}>
       <div className="listing-image">
         {listing.hasPhoto ? <img src={trip.coverUrl(listing)} alt="" width="556" height="530" loading="lazy" /> : <div className="missing-photo"><ImageOff size={25} aria-hidden="true" /> Foto indisponível</div>}
       </div>
@@ -130,6 +136,7 @@ export function ListingCard({ listing, rating, from }) {
         </div>}
         <span className="visually-hidden">{tierLabel}{classification?.provisorio && ' · classificação provisória'}</span>
         {rating && <p className="listing-criterion"><span>{rating.label}</span><strong>{Number.isFinite(score) ? `${number(score)}/10` : 'Sem nota'}</strong></p>}
+        {listing.evaluation?.summary && <p className="listing-summary">{listing.evaluation.summary}</p>}
         <div className="listing-features">
           {listing.bedrooms != null && <span><House size={14} aria-hidden="true" />{listing.bedrooms} {listing.bedrooms === 1 ? 'quarto' : 'quartos'}</span>}
           {listing.beds != null && <span><BedDouble size={15} aria-hidden="true" />{listing.beds} {listing.beds === 1 ? 'cama' : 'camas'}</span>}

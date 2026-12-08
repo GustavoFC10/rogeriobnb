@@ -58,7 +58,6 @@ export default function Catalog() {
   const pages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
   const requestedPage = Number.parseInt(params.get('pagina'), 10) || 1;
   const page = Math.max(1, Math.min(pages, requestedPage));
-  const visible = filtered.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE);
 
   function update(changes, options) {
     const next = new URLSearchParams([...params].filter(([key]) => catalogKeys.includes(key)));
@@ -113,8 +112,10 @@ export default function Catalog() {
       </select></label>
     </div>
 
-    {visible.length ? <div className="listing-grid">{visible.map((item) => <ListingCard key={item.id} listing={item} rating={rating} from={`${location.pathname}${location.search}`} />)}</div> : <div className="surface empty-state"><Search size={26} aria-hidden="true" /><h2>Nenhum imóvel neste recorte</h2><p>Ajuste a busca, a cidade ou os filtros.</p></div>}
-    {pages > 1 && <nav className="pagination" aria-label="Paginação dos imóveis">
+    {filtered.length ? <div className="listing-grid catalog-feed">{filtered.map((item, index) => <ListingCard key={item.id}
+      listing={item} rating={rating} mobileOnly={Math.floor(index / PAGE_SIZE) + 1 !== page}
+      from={`${location.pathname}${location.search}`} />)}</div> : <div className="surface empty-state"><Search size={26} aria-hidden="true" /><h2>Nenhum imóvel neste recorte</h2><p>Ajuste a busca, a cidade ou os filtros.</p></div>}
+    {pages > 1 && <nav className="pagination catalog-pagination" aria-label="Paginação dos imóveis">
       <button type="button" className="button button-outline" disabled={page <= 1} onClick={() => gotoPage(page - 1)}><ChevronLeft size={17} aria-hidden="true" /> Anterior</button>
       <span>Página {page} de {pages}</span>
       <button type="button" className="button button-outline" disabled={page >= pages} onClick={() => gotoPage(page + 1)}>Próxima <ChevronRight size={17} aria-hidden="true" /></button>

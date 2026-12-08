@@ -68,7 +68,54 @@ function mediaPonderada(notas, pesos) {
     evidências relevantes de problemas.
 */
 
-export function classificarImovel(avaliacao, extras = {}, { pesos = PESOS, hospedes, tetoTotal }) {
+function comodidadeNaLista(comodidades, padrao) {
+  const presente = comodidades?.disponiveis?.some(({ nome }) => padrao.test(nome)) ?? false;
+  const ausente = comodidades?.indisponiveis?.some(({ nome }) => padrao.test(nome)) ?? false;
+  return presente === ausente ? null : presente;
+}
+
+export function extrasParaClassificacao(extras, amenities, comodidades) {
+  const resultado = { ...extras };
+  for (const campo of [
+    "churrasqueira", "wifi", "tv", "ar_condicionado", "ventilador", "garagem",
+    "cozinha", "geladeira", "piscina", "estacionamento_gratuito", "agua_quente",
+  ]) {
+    const valor = amenities?.[campo];
+    if (typeof valor === "boolean") {
+      resultado[campo] = typeof resultado[campo] === "boolean" && resultado[campo] !== valor ? null : valor;
+    }
+  }
+  resultado.agua_quente ??= comodidadeNaLista(comodidades, /\bágua quente\b|\bhot water\b/i);
+  const vagas = comodidades?.detalhes?.vagas_estacionamento;
+  resultado.estacionamento = Number.isInteger(vagas) && vagas > 0
+    ? true
+    : comodidadeNaLista(comodidades, /\bestacionamento\b|\bparking\b/i);
+  if (Number.isInteger(vagas) && vagas >= 2) {
+    resultado.estacionamentoDoisCarros = resultado.estacionamentoDoisCarros === false ? null : true;
+  }
+  return resultado;
+}
+
+function qualquerComodidade(...valores) {
+  if (valores.includes(true)) return true;
+  return valores.every(valor => valor === false) ? false : null;
+}
+
+function regrasMateus(extras) {
+  return [
+    [0, "Ventilador ou ar-condicionado", qualquerComodidade(extras.ventilador, extras.ar_condicionado)],
+    [0, "Estacionamento ou garagem", qualquerComodidade(extras.estacionamento ?? extras.estacionamento_gratuito, extras.garagem)],
+    [0, "Cozinha", extras.cozinha],
+    [0, "Geladeira", extras.geladeira],
+    [1, "Wi-Fi", extras.wifi],
+    [1, "Água quente", extras.agua_quente],
+    [2, "Televisão", extras.tv],
+    [3, "Ar-condicionado", extras.ar_condicionado],
+    [3, "Churrasqueira", extras.churrasqueira],
+  ];
+}
+
+export function classificarImovel(avaliacao, extras = {}, { pesos = PESOS, hospedes, tetoTotal, exigirChurrasqueira = false, regraComodidades }) {
   const motivos = [];
   const pendencias = [];
   const alertas = [];
@@ -251,31 +298,32 @@ export function classificarImovel(avaliacao, extras = {}, { pesos = PESOS, hospe
 
   // 5. Comodidades e necessidades do grupo.
 
-  if (extras.churrasqueira === false) {
-    limitarRank(1, "Sem churrasqueira utilizável.");
-  }
-
-  if (extras.estacionamentoDoisCarros === false) {
-    limitarRank(
-      1,
-      "Sem estacionamento adequado para dois carros."
-    );
-  }
-
-  if (extras.wifi === false && extras.tv === false) {
-    limitarRank(1, "Ausência de Wi-Fi e televisão.");
+  if (regraComodidades === "mateus") {
+    const requisitos = regrasMateus(extras);
+    for (const [teto, rotulo, estado] of requisitos) {
+      if (estado === false) limitarRank(teto, `Sem o requisito: ${rotulo}.`);
+    }
+    const incertos = requisitos.filter(([, , estado]) => estado == null).map(([, rotulo]) => rotulo);
+    if (incertos.length) limitarRank(3, `Requisitos do Diamante sem confirmação: ${incertos.join(", ")}.`);
   } else {
-    if (extras.wifi === false) {
-      limitarRank(2, "Sem Wi-Fi.");
+    if (exigirChurrasqueira && extras.churrasqueira === false) {
+      limitarRank(1, "Sem churrasqueira utilizável.");
     }
 
-    if (extras.tv === false) {
-      limitarRank(2, "Sem televisão.");
+    if (extras.estacionamentoDoisCarros === false) {
+      limitarRank(1, "Sem estacionamento adequado para dois carros.");
     }
-  }
 
-  if (extras.privacidadeCasal === false) {
-    limitarRank(2, "Privacidade do casal limitada.");
+    if (extras.wifi === false && extras.tv === false) {
+      limitarRank(1, "Ausência de Wi-Fi e televisão.");
+    } else {
+      if (extras.wifi === false) limitarRank(2, "Sem Wi-Fi.");
+      if (extras.tv === false) limitarRank(2, "Sem televisão.");
+    }
+
+    if (extras.privacidadeCasal === false) {
+      limitarRank(2, "Privacidade do casal limitada.");
+    }
   }
 
   if (extras.riscoEssencial === "relevante") {
@@ -345,6 +393,7 @@ export function classificarImovel(avaliacao, extras = {}, { pesos = PESOS, hospe
 
   const ofertaAnomala =
     rank === 4 &&
+    (regraComodidades !== "mateus" || extras.piscina === true) &&
     P != null &&
     custoBeneficio >= 9.5 &&
     (
@@ -357,31 +406,6 @@ export function classificarImovel(avaliacao, extras = {}, { pesos = PESOS, hospe
       "Oferta extraordinária: verificar manualmente " +
       "preço, taxas, datas e condições."
     );
-  }
-
-  // 9. Informações ausentes não são negativas.
-
-  const camposEssenciais = {
-    churrasqueira: "Churrasqueira",
-    wifi: "Wi-Fi",
-    tv: "Televisão",
-    estacionamentoDoisCarros: "Vagas para dois carros",
-    privacidadeCasal: "Privacidade do casal",
-  };
-
-  for (const [campo, nome] of Object.entries(
-    camposEssenciais
-  )) {
-    if (extras[campo] == null) {
-      pendencias.push(`Verificar: ${nome}.`);
-    }
-  }
-
-  if (
-    extras.riscoEssencial == null ||
-    extras.riscoEssencial === "desconhecido"
-  ) {
-    pendencias.push("Verificar riscos essenciais.");
   }
 
   if (excecaoHistorico) {
