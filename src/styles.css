@@ -74,14 +74,8 @@ svg { flex-shrink: 0; vertical-align: middle; }
 .trip-selection-intro { max-width: 680px; margin-bottom: 28px; }
 .eyebrow { color: var(--green); font-size: 11px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
 .trip-selection-intro h1 { margin-top: 9px; font-size: clamp(34px, 5vw, 54px); letter-spacing: -.065em; line-height: 1.05; }
-.trip-selection-intro p { margin-top: 10px; color: var(--muted); line-height: 1.55; }
 .trip-selection-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
-.trip-access { margin-top: 24px; max-width: 340px; color: var(--muted); font-size: 13px; }
-.trip-access summary { display: inline-flex; justify-content: flex-start; gap: 7px; padding: 5px 0; color: var(--green); font-weight: 700; }
-.trip-access form { margin-top: 8px; }
-.trip-access-controls { display: flex; gap: 7px; margin-top: 5px; }
-.trip-access-controls input { width: 100%; min-width: 0; padding: 7px 9px; border: 1px solid var(--line); border-radius: 8px; background: white; color: var(--ink); }
-.trip-access form p { margin-top: 5px; color: #942d30; }
+.trip-search { width: min(100%, 390px); margin-bottom: 21px; }
 .trip-choice-unlocked { animation: trip-reveal .48s ease-out both; }
 .trip-choice-unlocked .trip-choice-image { position: relative; }
 .trip-choice-unlocked img { animation: trip-photo-reveal .64s ease-out both; }

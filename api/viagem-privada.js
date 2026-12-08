@@ -45,10 +45,10 @@ export default async function handler(req, res, env = process.env) {
       let input;
       try { input = await readCode(req); } catch { return end(400); }
       if (typeof input !== 'string' || input.length > 100 || !input.trim()) return end(401);
-      const supplied = digest(input.trim().toLowerCase());
-      const matches = [...trips.values()].filter(({ id, config }) => {
-        const name = config.codigoEnv ?? `CODIGO_VIAGEM_${id.toUpperCase().replaceAll('-', '_')}`;
-        const code = env[name]?.trim().toLowerCase();
+      const supplied = digest(input);
+      const matches = [...trips.values()].filter(({ id }) => {
+        const name = `CODIGO_VIAGEM_${id.toUpperCase().replaceAll('-', '_')}`;
+        const code = env[name];
         return code && timingSafeEqual(supplied, digest(code));
       });
       if (matches.length !== 1) return end(401);

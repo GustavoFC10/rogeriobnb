@@ -1,4 +1,4 @@
-import { createContext, useContext, useEffect, useState } from 'react';
+import { createContext, useCallback, useContext, useEffect, useState } from 'react';
 import { makeTrip, publicTrips } from './data/viagens';
 
 const TripAccess = createContext(null);
@@ -26,18 +26,20 @@ export function TripAccessProvider({ children }) {
     return () => controller.abort();
   }, []);
 
-  async function unlock(code) {
+  const unlock = useCallback(async (code, signal) => {
     const response = await fetch(endpoint, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ code }),
+      signal,
     });
-    if (response.status === 401) throw new Error('Código incorreto.');
-    if (!response.ok) throw new Error('Não foi possível liberar o acesso. Tente novamente.');
+    if (response.status === 401) return null;
+    if (!response.ok) throw new Error('Falha na busca de viagens.');
     const trip = toTrip(await response.json());
+    if (signal?.aborted) return null;
     setPrivateTrips((current) => [...current.filter(({ id }) => id !== trip.id), trip]);
     return trip.id;
-  }
+  }, []);
 
   const trips = [...publicTrips, ...privateTrips];
   return <TripAccess.Provider value={{ trips, loading, unlock }}>{children}</TripAccess.Provider>;

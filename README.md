@@ -1,6 +1,6 @@
 # Rogério BNB
 
-Catálogo de hospedagens por viagem. A página inicial lista as viagens públicas e libera viagens privadas pelo código, sem login.
+Catálogo de hospedagens por viagem. A página inicial lista as viagens públicas. A busca filtra por nome ou localidade e libera viagens privadas na sessão ao receber o código exato, sem login.
 
 ## Estrutura
 
@@ -52,4 +52,4 @@ Com Node.js 22.13 ou posterior, rode `npm ci` e `npm run dev`. Cada viagem tem U
 
 O build copia apenas os arquivos de `site/` das viagens públicas para `dist`. A função `api/viagem-privada.js` serve os arquivos de `site/` das viagens privadas para as sessões que desbloquearam cada uma delas. Inclua os arquivos gerados de `site/` na publicação.
 
-Para cada viagem privada, configure `CODIGO_VIAGEM_<ID>` com o identificador em maiúsculas e hífens trocados por `_`, por exemplo `CODIGO_VIAGEM_FERIADO_GRUPO`. Use códigos distintos. Mateus continua usando `CODIGO_VIAGEM_PRIVADA`, indicado em seu `viagem.json`. `SEGREDO_SESSAO_VIAGEM` é compartilhado e deve ter pelo menos 32 caracteres. Use `.env.local` localmente e as variáveis do projeto na Vercel. [Variáveis de ambiente da Vercel](https://vercel.com/docs/environment-variables)
+Para cada viagem privada, configure `CODIGO_VIAGEM_<ID>` com o identificador em maiúsculas e hífens trocados por `_`. Exemplos: `CODIGO_VIAGEM_ANIVERSARIO_MATEUS` e `CODIGO_VIAGEM_FERIADO_GRUPO`. Use códigos distintos. Cada código libera sua viagem, e uma sessão pode acessar várias viagens desbloqueadas. `SEGREDO_SESSAO_VIAGEM` é compartilhado e deve ter pelo menos 32 caracteres. Use `.env.local` localmente e as variáveis do projeto na Vercel. [Variáveis de ambiente da Vercel](https://vercel.com/docs/environment-variables)
