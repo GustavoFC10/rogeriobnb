@@ -1,0 +1,208 @@
+{
+  "airbnb_id": "1614115008794152906",
+  "titulo": "Alugo sobrado completo",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta para cinco hóspedes de 08 a 10/01/2027, com botão Reservar habilitado e total de R$ 900.00.",
+      "Capacidade anunciada suficiente para cinco; nenhuma restrição comprovadamente incompatível com a convivência casual dos hóspedes registrados."
+    ],
+    "pendencias": [
+      "Reconfirmar disponibilidade, preço final e eventuais taxas.",
+      "Consultar regras integrais de ruído, horários e uso dos espaços."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 900,
+    "por_pessoa_brl": 180,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "estrutura_conforto": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Fogão, geladeira, utensílios e ventiladores turbo em ambos os quartos são declarados; os dois banheiros e lavanderia facilitam a rotina. As fotos mostram áreas sociais estreitas e a cozinha apenas parcialmente, sem comprovar conforto superior.",
+      "pontos_positivos": [
+        "Dois banheiros em pavimentos distintos",
+        "Ventiladores turbo declarados",
+        "Cozinha equipada e lavanderia declaradas"
+      ],
+      "pontos_negativos": [
+        "Mesa e corredor de refeições estreitos",
+        "Itens básicos listados como indisponíveis"
+      ],
+      "evidencias": [
+        "Descrição integral: ventilador por quarto, cozinha com utensílios, máquina de lavar",
+        "Galeria: mesa, sofá e boxes de banheiro"
+      ]
+    },
+    "localizacao": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A praia a 1.500 m declarados permite deslocamentos a pé, embora retornos frequentes sejam menos espontâneos. Supermercado nas proximidades e duas vagas facilitam a logística de compras e praia.",
+      "pontos_positivos": [
+        "Praia a cerca de 15 minutos a pé segundo destaque",
+        "Supermercado Maresia próximo declarado",
+        "Duas vagas"
+      ],
+      "pontos_negativos": [
+        "Retornos frequentes demandam caminhada ou carro"
+      ],
+      "evidencias": [
+        "Descrição: 1.500m da praia",
+        "Destaques: 15 minutos a pé, praça a 10 minutos",
+        "Texto complementar: bairro próximo ao supermercado e posto"
+      ]
+    },
+    "lazer_convivencia": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A TV com Sky e HDMI e o sofá fornecem opção em dias de chuva, mas o conjunto de mesa estreita e sofá não demonstra boa acomodação simultânea de cinco. A varanda aparece na fachada sem evidência de mobiliário de convivência.",
+      "pontos_positivos": [
+        "TV, Wi-Fi e HDMI declarados",
+        "Varanda observada na fachada"
+      ],
+      "pontos_negativos": [
+        "Espaços coletivos aparentemente estreitos",
+        "Nenhuma estrutura de lazer externo funcional demonstrada"
+      ],
+      "evidencias": [
+        "Galeria: sofá, mesa encostada à parede e varanda frontal",
+        "Descrição: TV com Sky e HDMI"
+      ]
+    },
+    "capacidade_distribuicao": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A configuração conservadora de uma cama de casal e um beliche por quarto já comporta cinco sem improviso. Dois banheiros em pavimentos diferentes ajudam, embora a seção de camas apresente números divergentes e a circulação dos quartos não esteja bem documentada.",
+      "pontos_positivos": [
+        "Dois quartos com casal e beliche segundo descrição",
+        "Dois banheiros"
+      ],
+      "pontos_negativos": [
+        "Quantidade real de camas incerta",
+        "Distribuição vertical envolve escadas"
+      ],
+      "evidencias": [
+        "Descrição: casal e beliche em cada quarto",
+        "Seção de camas: duas de casal e duas de solteiro por quarto",
+        "Galeria: beliche e cama de casal em fotos separadas"
+      ]
+    },
+    "conservacao_estetica": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Revestimentos dos banheiros e fachada apresentam aspecto funcional e relativamente íntegro, com estética simples. As fotos parciais não permitem verificar todos os acabamentos ou o estado dos equipamentos.",
+      "pontos_positivos": [
+        "Boxes de vidro e fachada com pintura clara",
+        "Camas com lençóis visíveis"
+      ],
+      "pontos_negativos": [
+        "Mobiliário simples e combinação de acabamentos pouco coesa"
+      ],
+      "evidencias": [
+        "Galeria: sofá estampado, mesa de madeira, beliche, banheiro revestido e fachada"
+      ]
+    },
+    "confiabilidade_anuncio": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O anúncio detalha equipamentos e a comunicação declarada é razoável, mas não possui avaliações próprias e informa duas configurações de camas diferentes. A galeria confirma parte da estrutura, não a totalidade.",
+      "pontos_positivos": [
+        "Descrição relativamente detalhada",
+        "Anfitrião responde a 90% em poucas horas"
+      ],
+      "pontos_negativos": [
+        "Sem avaliações",
+        "Divergência de distribuição de camas"
+      ],
+      "evidencias": [
+        "Texto complementar: sem avaliações e 90% de respostas",
+        "Descrição e seção Onde você vai dormir apresentam contagens distintas"
+      ]
+    },
+    "custo_beneficio": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 900 (R$ 180 por pessoa) deixam apenas R$ 100 de margem. Dois banheiros, ventiladores e estacionamento justificam parte do valor, mas a convivência é modesta e a praia não fica imediatamente próxima.",
+      "pontos_positivos": [
+        "Dois banheiros e estacionamento",
+        "Cozinha e ventiladores declarados"
+      ],
+      "pontos_negativos": [
+        "Pouca margem",
+        "Área de convivência sem diferencial demonstrado"
+      ],
+      "evidencias": [
+        "Reserva capturada: R$ 900",
+        "Descrição: 1.500 m da praia e duas vagas",
+        "Galeria: sala e jantar compactos"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Área de jantar",
+      "Quarto 1",
+      "Quarto 2",
+      "Banheiro 1",
+      "Banheiro 2",
+      "Fachada e varanda"
+    ],
+    "observacoes": [
+      "Sofá e mesa de refeições aparecem em ambientes estreitos; não há demonstração de assentos coletivos amplos.",
+      "Beliche de madeira e cama de casal aparecem em fotos isoladas.",
+      "Banheiros revestidos, com divisórias de vidro visíveis.",
+      "Fachada com varanda comprida e garagem na parte inferior."
+    ],
+    "limitacoes": [
+      "Fotos não mostram a cozinha integral, circulação dos quartos, escadas ou mobiliário da varanda.",
+      "Imagens dos banheiros têm enquadramento parcial e botões sobrepostos."
+    ]
+  },
+  "parecer": {
+    "resumo": "Sobrado funcional para dormir, cozinhar e tomar banho, com estrutura logística útil, porém pouco demonstrado como espaço de convivência.",
+    "experiencia_esperada": "O grupo pode descansar em dois quartos e cozinhar; idas à praia exigem caminhada planejada e as tardes no imóvel tenderiam a se concentrar na sala.",
+    "principais_pontos_positivos": [
+      "Dois banheiros",
+      "Ventiladores nos quartos",
+      "Duas vagas",
+      "Supermercado próximo"
+    ],
+    "principais_pontos_negativos": [
+      "Área social modesta",
+      "Sem avaliações",
+      "Itens básicos indisponíveis",
+      "Distância de 1,5 km da praia"
+    ],
+    "diferenciais": [
+      "Dois banheiros em pavimentos diferentes e garagem para dois carros"
+    ],
+    "riscos": [
+      "Preço capturado depende de desconto",
+      "Detectores não informados",
+      "Escadas e quantidade real de camas precisam ser esclarecidas"
+    ],
+    "divergencias": [
+      "Distância normalizada de 1,5 m é erro de interpretação de 1.500m; usada distância textual de 1.500 metros.",
+      "Seção de camas anuncia duas de casal e duas de solteiro em cada quarto, enquanto descrição informa uma de casal e beliche por quarto.",
+      "Campo hóspedes_max=5 reflete consulta; cabeçalho anuncia oito."
+    ],
+    "pendencias": [
+      "Confirmar camas, equipamentos da cozinha, roupas de cama, área externa utilizável e regras.",
+      "Verificar trajeto de praia e disponibilidade final."
+    ]
+  },
+  "metodologia_version": "mateus-1.0.0"
+}

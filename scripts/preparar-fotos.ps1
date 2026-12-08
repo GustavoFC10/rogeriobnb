@@ -47,10 +47,12 @@ function Find-PhotoEdge($bitmap, [int]$start, [int]$end, [int]$background, [bool
     return $null
 }
 
-$files = @(Get-ChildItem -LiteralPath $source -Recurse -File -Filter 'tela_inicial.png')
+$files = @(Get-ChildItem -LiteralPath $source -Directory | Where-Object Name -Match '^\d+$' | ForEach-Object {
+    $path = Join-Path $_.FullName 'tela_inicial.png'
+    if (Test-Path -LiteralPath $path -PathType Leaf) { Get-Item -LiteralPath $path }
+})
 foreach ($file in $files) {
     $id = $file.Directory.Name
-    if ($id -notmatch '^\d+$') { continue }
     $bitmap = [Drawing.Bitmap]::new($file.FullName)
     try {
         Save-Jpeg $bitmap (Join-Path $screenshots "$id.jpg") 77

@@ -1,0 +1,206 @@
+{
+  "airbnb_id": "1340724981805113590",
+  "titulo": "Apartamento Pontal do PR Carmery",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta de reserva para cinco pessoas e duas noites (08–10/01/2027) por R$ 900, dentro do teto.",
+      "Capacidade anunciada comporta cinco hóspedes; nenhuma regra capturada comprova incompatibilidade com a rotina casual."
+    ],
+    "pendencias": [
+      "Confirmar quinto lugar de dormir e uso da área de churrasco.",
+      "Confirmar regras completas de ruído, uso das áreas e horários, além do preço final e disponibilidade atual."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 900,
+    "por_pessoa_brl": 180,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "estrutura_conforto": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Fogão, geladeira, armário e utensílios declarados viabilizam almoços, mas a cozinha compacta tem mesa pequena e cadeiras de plástico. A ventilação anunciada é básica para cinco pessoas.",
+      "pontos_positivos": [
+        "Cozinha equipada com fogão e geladeira",
+        "Ventilador declarado",
+        "Chuveiro externo declarado"
+      ],
+      "pontos_negativos": [
+        "Mesa pequena e circulação limitada",
+        "Um banheiro privativo para cinco"
+      ],
+      "evidencias": [
+        "Galeria: cozinhas compactas, mesa redonda e cadeiras empilhadas",
+        "Descrição: panelas, pratos, ventilador e banheiro"
+      ]
+    },
+    "localizacao": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A localização beira-mar declarada favorece retornos frequentes ao imóvel e reduz a necessidade de carro para a praia. A posição precisa, comércio e rota efetiva não estão demonstrados.",
+      "pontos_positivos": [
+        "Beira-mar e acesso fácil declarados",
+        "Praia de Ipanema a cerca de 20 minutos a pé segundo destaque",
+        "Vaga rotativa"
+      ],
+      "pontos_negativos": [
+        "Estacionamento sem vaga fixa"
+      ],
+      "evidencias": [
+        "Descrição integral: beira-mar no Carmery, vista para o mar e estacionamento rotativo",
+        "Destaque: acesso à praia e Ipanema a 20 minutos a pé"
+      ]
+    },
+    "lazer_convivencia": {
+      "nota": 4,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Há churrasqueira anunciada e uma área coberta ampla que aparece como garagem, mas não se confirma que possa ser usada para reunião privada. A cozinha com pequena mesa é pouco apropriada a cinco pessoas passando tardes juntas.",
+      "pontos_positivos": [
+        "Churrasqueira ao ar livre declarada",
+        "TV na cozinha"
+      ],
+      "pontos_negativos": [
+        "Mesa pequena",
+        "Privacidade e uso recreativo das áreas comuns não esclarecidos"
+      ],
+      "evidencias": [
+        "Galeria: mesa redonda, cadeiras empilhadas e garagem com carro",
+        "Descrição: apartamento em ambiente familiar; destaque de churrasqueira"
+      ]
+    },
+    "capacidade_distribuicao": {
+      "nota": 3.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O único quarto concentra os hóspedes e a cama de casal com beliche descritas oferecem quatro lugares convencionais. O quinto lugar para dormir não está explicado; mesmo que exista, a privacidade e o único banheiro são limitações importantes.",
+      "pontos_positivos": [
+        "Banheiro privativo",
+        "Cama de casal e beliche declaradas"
+      ],
+      "pontos_negativos": [
+        "Quarto único",
+        "Quinto lugar não esclarecido",
+        "Um banheiro"
+      ],
+      "evidencias": [
+        "Texto complementar: cinco hóspedes, um quarto, duas camas, um banheiro",
+        "Descrição integral: uma cama de casal e uma beliche"
+      ]
+    },
+    "conservacao_estetica": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Ambientes fotografados têm revestimentos cerâmicos e equipamentos de aparência funcional, mas o conjunto é simples, com mobiliário utilitário e pouca organização estética. Não se pode julgar quarto e banheiro.",
+      "pontos_positivos": [
+        "Revestimentos laváveis",
+        "Garagem com piso cerâmico"
+      ],
+      "pontos_negativos": [
+        "Móveis de plástico e acabamentos básicos"
+      ],
+      "evidencias": [
+        "Galeria: cozinhas com azulejos contrastantes, cadeiras e área coberta"
+      ]
+    },
+    "confiabilidade_anuncio": {
+      "nota": 4,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O anúncio explica a cozinha e o acesso à praia, mas não esclarece o quinto lugar nem mostra quarto e banheiro. Há fotografias de cozinhas com revestimentos distintos, sem identificar a unidade exata. Sem avaliações e com resposta lenta, as lacunas são relevantes.",
+      "pontos_positivos": [
+        "Descrição identifica equipamentos e vaga rotativa"
+      ],
+      "pontos_negativos": [
+        "Sem avaliações",
+        "Resposta em alguns dias ou mais",
+        "Unidade exata e quinto lugar incertos"
+      ],
+      "evidencias": [
+        "Texto complementar: sem avaliações, anfitriã há dois anos",
+        "Galeria: cozinhas visualmente diferentes",
+        "Descrição: cama de casal e beliche para cinco"
+      ]
+    },
+    "custo_beneficio": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 900 (R$ 180 por pessoa) consomem 90% do teto. A localização beira-mar é uma vantagem importante, mas a capacidade efetiva e a convivência restrita tornam a oferta pouco atraente para passar tardes e cozinhar em grupo.",
+      "pontos_positivos": [
+        "Acesso à praia declarado como beira-mar",
+        "Cozinha equipada"
+      ],
+      "pontos_negativos": [
+        "Apenas R$ 100 de margem",
+        "Concessões de acomodação e convivência"
+      ],
+      "evidencias": [
+        "Reserva capturada: R$ 900",
+        "Descrição de um quarto com casal e beliche",
+        "Galeria da cozinha compacta"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Cozinhas compactas fotografadas",
+      "Fachada de edifício",
+      "Garagem ou área coberta com portões"
+    ],
+    "observacoes": [
+      "Mesa redonda pequena e cadeiras empilhadas limitam refeições coletivas confortáveis.",
+      "As fotos exibem configurações de cozinha com revestimentos diferentes; não se identifica a unidade ofertada com segurança.",
+      "Garagem ampla não comprova área privativa de lazer."
+    ],
+    "limitacoes": [
+      "Cinco fotos; quarto e banheiro não aparecem.",
+      "Churrasqueira, vista para o mar e chuveiro externo não demonstrados.",
+      "Não se pode determinar exclusividade das áreas externas."
+    ]
+  },
+  "parecer": {
+    "resumo": "Apartamento de praia com acesso potencialmente excelente, mas com concessões importantes de espaço, privacidade e acomodação para cinco.",
+    "experiencia_esperada": "Funciona melhor como ponto de apoio às idas à praia do que como lugar para passar tardes de resenha; os almoços tendem a exigir organização em espaço reduzido.",
+    "principais_pontos_positivos": [
+      "Localização beira-mar declarada",
+      "Cozinha equipada",
+      "Chuveiro externo"
+    ],
+    "principais_pontos_negativos": [
+      "Um quarto e um banheiro",
+      "Quinto lugar não demonstrado",
+      "Pouca área coletiva comprovada",
+      "Preço próximo ao teto"
+    ],
+    "diferenciais": [
+      "Possibilidade de retornar rapidamente da praia"
+    ],
+    "riscos": [
+      "Quinto hóspede pode depender de cama extra",
+      "Garagem rotativa",
+      "Sem avaliações e cancelamento não reembolsável após 24 horas",
+      "Detectores não informados"
+    ],
+    "divergencias": [
+      "Capacidade anunciada de cinco frente a quatro lugares convencionais descritos; possível cama extra não informada.",
+      "Fotos mostram configurações diferentes de cozinha, sem esclarecer qual integra a reserva."
+    ],
+    "pendencias": [
+      "Confirmar unidade exata e fotos dos quartos e banheiro",
+      "Confirmar quinto lugar para dormir",
+      "Confirmar uso e privacidade da churrasqueira",
+      "Confirmar localização, comércio, estacionamento e checkout",
+      "Confirmar regras e ventilação"
+    ]
+  },
+  "metodologia_version": "mateus-1.0.0"
+}

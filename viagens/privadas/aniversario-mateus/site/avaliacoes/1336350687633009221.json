@@ -1,0 +1,201 @@
+{
+  "airbnb_id": "1336350687633009221",
+  "titulo": "Casa Coroados Guaratuba",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta de reserva para cinco pessoas e duas noites (08–10/01/2027) por R$ 648, dentro do teto.",
+      "Capacidade anunciada comporta cinco hóspedes; nenhuma regra capturada comprova incompatibilidade com a rotina casual."
+    ],
+    "pendencias": [
+      "Confirmar distribuição das camas e horários de entrada e saída.",
+      "Confirmar regras completas de ruído, uso das áreas e horários, além do preço final e disponibilidade atual."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 648,
+    "por_pessoa_brl": 129.6,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "estrutura_conforto": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Cozinha doméstica funcional e sala integrada atendem refeições simples, mas a bancada limitada e o mobiliário básico restringem o conforto coletivo. Chuveiro externo e lavanderia ajudam na rotina de praia.",
+      "pontos_positivos": [
+        "Fogão amplo e micro-ondas visíveis",
+        "Máquina de lavar e chuveiro externo declarados",
+        "Estacionamento gratuito"
+      ],
+      "pontos_negativos": [
+        "Apoio de bancada reduzido e sofá modesto para cinco"
+      ],
+      "evidencias": [
+        "Galeria: fogão, pia, micro-ondas, mesa e sofá",
+        "Texto complementar: cozinha, máquina de lavar, chuveiro externo e Wi-Fi; conforto térmico não informado"
+      ]
+    },
+    "localizacao": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "O título situa a casa em Coroados, Guaratuba, mas a referência genérica a praias próximas não permite julgar o acesso repetido à praia ou ao comércio.",
+      "pontos_positivos": [
+        "Localidade litorânea declarada"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Título Casa Coroados Guaratuba",
+        "Texto complementar menciona praias e baía nas proximidades sem distância ou trajeto"
+      ]
+    },
+    "lazer_convivencia": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A varanda coberta e o espaço aberto junto à casa oferecem alternativas simples para conversar. A churrasqueira anunciada acrescenta utilidade, mas a galeria não confirma sua configuração nem assentos externos.",
+      "pontos_positivos": [
+        "Varanda comprida e área externa",
+        "Churrasqueira declarada",
+        "Sala integrada à mesa"
+      ],
+      "pontos_negativos": [
+        "Poucos assentos coletivos visíveis; área externa sem mobiliário de convivência demonstrado"
+      ],
+      "evidencias": [
+        "Galeria: varanda, área de brita, mesa e sofá",
+        "Destaque do anúncio: churrasqueira ao ar livre"
+      ]
+    },
+    "capacidade_distribuicao": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Três quartos para cinco permitem separar o grupo com alguma privacidade, mas há somente um banheiro e a distribuição das três camas não foi demonstrada.",
+      "pontos_positivos": [
+        "Três quartos",
+        "Casa inteira"
+      ],
+      "pontos_negativos": [
+        "Um banheiro para cinco",
+        "Único quarto fotografado com colchão e mobiliário mínimos"
+      ],
+      "evidencias": [
+        "Texto complementar: seis hóspedes, três quartos, três camas e um banheiro",
+        "Galeria: quarto 2 com cama de aparência simples"
+      ]
+    },
+    "conservacao_estetica": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Pisos e paredes aparentam funcionais, com fachada simples e uniforme. Internamente, móveis antigos, colchão exposto e marcas na região da pia sugerem cuidado visual modesto, sem comprovar problemas sanitários.",
+      "pontos_positivos": [
+        "Fachada e varanda de acabamento uniforme",
+        "Pisos cerâmicos"
+      ],
+      "pontos_negativos": [
+        "Marcas e desgaste visual na cozinha",
+        "Mobiliário antigo e quarto pouco equipado"
+      ],
+      "evidencias": [
+        "Galeria: piso junto à pia, sofá, colchão e fachada"
+      ]
+    },
+    "confiabilidade_anuncio": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "As fotos sustentam a existência de uma casa simples, porém não há relatos independentes e a descrição é genérica. A resposta em alguns dias pode dificultar a confirmação de detalhes importantes.",
+      "pontos_positivos": [
+        "Anfitrião com dois anos de hospedagem",
+        "Cozinha e exterior documentados"
+      ],
+      "pontos_negativos": [
+        "Sem avaliações",
+        "Resposta demorada",
+        "Descrição pouco detalhada"
+      ],
+      "evidencias": [
+        "Texto complementar: sem avaliações; responde em alguns dias ou mais",
+        "Descrição integral de uma frase"
+      ]
+    },
+    "custo_beneficio": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": false,
+      "justificativa": "R$ 648 (R$ 129,60 por pessoa) deixam R$ 352 de folga e oferecem casa inteira com três quartos e estrutura básica de refeições. A vantagem depende de a praia ser realmente prática e dos equipamentos anunciados estarem disponíveis.",
+      "pontos_positivos": [
+        "Margem de R$ 352",
+        "Casa inteira e três quartos",
+        "Churrasqueira e chuveiro externo declarados"
+      ],
+      "pontos_negativos": [
+        "Acesso à praia não demonstrado",
+        "Conforto e lazer modestos"
+      ],
+      "evidencias": [
+        "Reserva capturada: R$ 648 para cinco e duas noites",
+        "Galeria e descrição integral"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Cozinha",
+      "Sala integrada à área de jantar",
+      "Quarto 2",
+      "Varanda coberta",
+      "Área externa de brita"
+    ],
+    "observacoes": [
+      "Fogão largo e micro-ondas possibilitam cozinhar; bancada de apoio é curta.",
+      "Mesa e sofá ocupam a mesma sala, com assentos limitados para reunião prolongada.",
+      "Quarto fotografado tem colchão exposto e poucos móveis.",
+      "Varanda comprida dá abrigo, mas não há mobiliário externo demonstrado."
+    ],
+    "limitacoes": [
+      "Cinco fotos; apenas um quarto mostrado.",
+      "Banheiro, churrasqueira, lavanderia e climatização não demonstrados.",
+      "Não é possível avaliar distribuição completa das camas."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa de praia básica e econômica, com potencial de convivência simples, mas localização prática ainda indeterminada.",
+    "experiencia_esperada": "Deve servir para preparar almoço e descansar com certa autonomia. As tardes podem aproveitar a varanda e churrasqueira, se confirmada a configuração; a facilidade de ir e voltar da praia continua desconhecida.",
+    "principais_pontos_positivos": [
+      "Três quartos",
+      "Preço com folga",
+      "Chuveiro externo e churrasqueira declarados"
+    ],
+    "principais_pontos_negativos": [
+      "Um banheiro",
+      "Mobiliário simples",
+      "Sem histórico de avaliações",
+      "Distância da praia desconhecida"
+    ],
+    "diferenciais": [
+      "Varanda coberta e recursos de pós-praia"
+    ],
+    "riscos": [
+      "Resposta lenta do anfitrião",
+      "Cancelamento gratuito apenas por 24 horas; depois não reembolsável",
+      "Detectores de fumaça e CO não informados"
+    ],
+    "divergencias": [
+      "Campo estruturado hóspedes_max = 5 coincide com a consulta; texto do anúncio anuncia seis hóspedes."
+    ],
+    "pendencias": [
+      "Confirmar distância e caminho até a praia e mercados",
+      "Confirmar camas, ventilação, roupas de cama e banho e banheiro",
+      "Confirmar churrasqueira e assentos externos",
+      "Confirmar horários de entrada e saída e regras completas"
+    ]
+  },
+  "metodologia_version": "mateus-1.0.0"
+}

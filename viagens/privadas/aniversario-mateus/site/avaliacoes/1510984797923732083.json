@@ -1,0 +1,181 @@
+{
+  "airbnb_id": "1510984797923732083",
+  "titulo": "Casa beia-rio",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Preço preliminar de R$ 639 para cinco pessoas, dentro do teto.",
+      "Capacidade anunciada de seis pessoas, mas somente quatro lugares em camas descritas.",
+      "Página individual restringia a reserva a hóspedes elegíveis/experientes; perfil do responsável não verificado."
+    ],
+    "pendencias": [
+      "Verificar se o responsável pela reserva atende à restrição de hóspedes experientes.",
+      "Confirmar preço final e quinto lugar de dormir.",
+      "Reconfirmar disponibilidade, total final e regras integrais antes de reservar."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 639,
+    "por_pessoa_brl": 127.8,
+    "origem": "coleta_original",
+    "provisorio": true
+  },
+  "criterios": {
+    "estrutura_conforto": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Cozinha, lavadora e ar-condicionado anunciados permitem esperar estrutura básica, mas não há imagens utilizáveis para confirmar funcionalidade; água quente e itens básicos marcados indisponíveis são concessões concretas.",
+      "pontos_positivos": [
+        "Cozinha e lavadora declaradas",
+        "Ar-condicionado e estacionamento declarados"
+      ],
+      "pontos_negativos": [
+        "Água quente e itens básicos não oferecidos na captura",
+        "Um banheiro"
+      ],
+      "evidencias": [
+        "Lista integral das seis comodidades",
+        "Texto complementar",
+        "Galeria sem fotos renderizadas"
+      ]
+    },
+    "localizacao": {
+      "nota": 4.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Morretes é apresentada como base tranquila com natureza e referências genéricas a restaurantes e transporte, mas não há evidência de acesso conveniente à praia para a rotina proposta.",
+      "pontos_positivos": [
+        "Localidade descrita como tranquila",
+        "Estacionamento declarado"
+      ],
+      "pontos_negativos": [
+        "Logística de praia não demonstrada"
+      ],
+      "evidencias": [
+        "Texto complementar: Morretes, referências genéricas a cafés, restaurantes e transporte",
+        "Descrição integral"
+      ]
+    },
+    "lazer_convivencia": {
+      "nota": 4.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "TV, Wi-Fi e cozinha são evidências de convivência doméstica básica. Não há comprovação do tamanho ou qualidade da área coletiva nem de lazer externo, sem presumir que tais espaços não existam.",
+      "pontos_positivos": [
+        "TV e Wi-Fi anunciados",
+        "Cozinha disponível"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Lista de comodidades e descrição breve",
+        "Galeria sem conteúdo útil"
+      ]
+    },
+    "capacidade_distribuicao": {
+      "nota": 4,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Apesar de anunciar seis hóspedes, as duas camas descritas acomodam quatro. O quinto precisaria de solução adicional não demonstrada; banheiro único limita simultaneidade.",
+      "pontos_positivos": [
+        "Dois quartos, cama queen e cama de casal"
+      ],
+      "pontos_negativos": [
+        "Quinto lugar para dormir não demonstrado",
+        "Um banheiro"
+      ],
+      "evidencias": [
+        "Distribuição de camas e texto complementar: seis hóspedes e duas camas"
+      ]
+    },
+    "conservacao_estetica": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "A captura da galeria está vazia e não há comentários de hóspedes ou descrição de acabamentos que permitam avaliar a conservação.",
+      "pontos_positivos": [],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: página branca e rodapé",
+        "Anúncio sem avaliações"
+      ]
+    },
+    "confiabilidade_anuncio": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Anúncio novo sem avaliações, descrição genérica e distribuição incompleta para a lotação; não há prova de má qualidade, mas a sustentação das informações é limitada.",
+      "pontos_positivos": [
+        "Comodidades e dois tipos de cama explicitados"
+      ],
+      "pontos_negativos": [
+        "Sem avaliações",
+        "Anfitriã responde em alguns dias ou mais",
+        "Capacidade anunciada não explicada pelas camas descritas"
+      ],
+      "evidencias": [
+        "Texto complementar: sem avaliações, resposta em alguns dias ou mais",
+        "Descrição e distribuição de camas"
+      ]
+    },
+    "custo_beneficio": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O preço preliminar de R$ 639 (R$ 127,80 por pessoa) deixa margem relevante, mas a estrutura pouco verificada, quinto lugar de dormir indefinido e acesso à praia incerto impedem considerar uma oportunidade forte.",
+      "pontos_positivos": [
+        "Margem preliminar de R$ 361",
+        "Cozinha e ar-condicionado declarados"
+      ],
+      "pontos_negativos": [
+        "Preço não confirmado na página individual",
+        "Concessões de acomodação e logística"
+      ],
+      "evidencias": [
+        "Coleta original: R$ 639",
+        "Página individual sem total, reserva restrita"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": false,
+    "ambientes_identificados": [],
+    "observacoes": [
+      "A captura foi examinada: mostra somente área branca e rodapé da interface, sem fotografias de ambientes."
+    ],
+    "limitacoes": [
+      "Nenhuma evidência visual utilizável, apesar de metadados indicarem cinco fotos capturadas.",
+      "Estrutura, mobiliário, conservação e lazer não puderam ser conferidos visualmente."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa de proposta básica e preço preliminar atrativo, mas com incertezas substanciais de reserva, capacidade real e rotina de praia.",
+    "experiencia_esperada": "Pode servir para refeições e descanso se houver acomodação adequada para o quinto hóspede e acesso aceitável à praia; a experiência coletiva não está demonstrada.",
+    "principais_pontos_positivos": [
+      "Preço preliminar abaixo do teto",
+      "Ar-condicionado e cozinha declarados"
+    ],
+    "principais_pontos_negativos": [
+      "Quinto lugar de dormir não comprovado",
+      "Água quente e itens básicos indisponíveis",
+      "Sem fotos úteis nem avaliações"
+    ],
+    "diferenciais": [],
+    "riscos": [
+      "Reserva restrita a hóspedes experientes na captura; perfil do responsável desconhecido.",
+      "Resposta do anfitrião lenta.",
+      "Detectores não informados."
+    ],
+    "divergencias": [
+      "Seis hóspedes anunciados, mas somente duas camas para quatro descritas.",
+      "Metadados indicam galeria completa, porém imagem não renderizou fotos."
+    ],
+    "pendencias": [
+      "Confirmar acesso à reserva pelo perfil responsável, preço total e datas.",
+      "Solicitar fotos, confirmar cama adicional, água quente, itens básicos, cozinha e localização.",
+      "Check-in após 15h; checkout não informado."
+    ]
+  },
+  "metodologia_version": "mateus-1.0.0"
+}

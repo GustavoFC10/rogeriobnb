@@ -41,7 +41,7 @@ export function TripAccessProvider({ children }) {
     return trip.id;
   }, []);
 
-  const trips = [...publicTrips, ...privateTrips];
+  const trips = [...privateTrips, ...publicTrips];
   return <TripAccess.Provider value={{ trips, loading, unlock }}>{children}</TripAccess.Provider>;
 }
 

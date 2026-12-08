@@ -1,0 +1,203 @@
+{
+  "airbnb_id": "1446023122197346709",
+  "titulo": "chacara prox ao Rio",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta de R$ 840.00 para cinco hóspedes e duas noites, de 08 a 10/01/2027, com botão Reservar na captura.",
+      "Capacidade anunciada compatível com cinco pessoas; nenhuma restrição capturada inviabiliza a convivência casual."
+    ],
+    "pendencias": [
+      "Confirmar horários, arranjos de sono e regras; check-in indicado como flexível.",
+      "Reconfirmar disponibilidade, total e regras completas antes de reservar."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 840,
+    "por_pessoa_brl": 168,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "estrutura_conforto": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A casa dispõe de cozinha com espaço razoável de trabalho, banheiro com box, sala e área coberta para refeições. O mobiliário é básico e o conforto térmico de todos os ambientes não está estabelecido.",
+      "pontos_positivos": [
+        "Cozinha com fogão, refrigerador e utensílios declarados",
+        "Ventilador visível",
+        "Varanda utilizável"
+      ],
+      "pontos_negativos": [
+        "Banheiro único",
+        "Conforto térmico parcialmente demonstrado"
+      ],
+      "evidencias": [
+        "Galeria: cozinha revestida, geladeira, fogão, ventilador de parede, box",
+        "Destaques: forno e liquidificador"
+      ]
+    },
+    "localizacao": {
+      "nota": 4,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A localização em Antonina junto à água beneficia passeios de natureza, mas não oferece evidência de acesso prático à praia marítima, comércio ou deslocamentos frequentes.",
+      "pontos_positivos": [
+        "Entorno arborizado",
+        "Acesso ao lago declarado",
+        "Estacionamento"
+      ],
+      "pontos_negativos": [
+        "Distância e percurso ao mar desconhecidos",
+        "Serviços não comprovados"
+      ],
+      "evidencias": [
+        "Texto complementar: Antonina, acesso ao lago",
+        "Galeria: rio, montanhas e vegetação"
+      ]
+    },
+    "lazer_convivencia": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Varanda coberta com mesa e bancos e churrasqueira aparente permite refeições e conversas de cinco. Quintal e acesso à água ampliam o lazer, mas não há confirmação de equipamentos aquáticos inclusos ou variedade interna.",
+      "pontos_positivos": [
+        "Pátio coberto com mesa coletiva",
+        "Churrasqueira declarada",
+        "Quintal arborizado e acesso à água"
+      ],
+      "pontos_negativos": [
+        "Lazer interno simples",
+        "Atividades aquáticas e equipamentos sem confirmação"
+      ],
+      "evidencias": [
+        "Galeria: mesa e bancos, pilar/churrasqueira, quintal, caiaques na água",
+        "Destaques: jantar ao ar livre e churrasqueira"
+      ]
+    },
+    "capacidade_distribuicao": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Dois quartos fotografados, com camas adicionais aparentes, ajudam a dividir o grupo, mas a distribuição anunciada só detalha um quarto com casal, solteiro e dois colchões extras. O quinto lugar pode depender de improvisação e há um banheiro.",
+      "pontos_positivos": [
+        "Dois quartos",
+        "Camas e colchões extras declarados"
+      ],
+      "pontos_negativos": [
+        "Distribuição incompleta e inconsistente",
+        "Possível uso de colchões extras",
+        "Banheiro único"
+      ],
+      "evidencias": [
+        "Texto complementar: 6 hóspedes, 2 quartos, 2 camas; distribuição de 1 casal, 1 solteiro e 2 colchões extras",
+        "Galeria: duas camas em mais de um enquadramento"
+      ]
+    },
+    "conservacao_estetica": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A casa tem acabamento simples, mas cozinha e banheiro revestidos, mobiliário funcional e ambiente externo agradável. A aparência doméstica e enxuta não demonstra deterioração grave.",
+      "pontos_positivos": [
+        "Pisos e banheiro revestidos",
+        "Varanda e jardim agradáveis"
+      ],
+      "pontos_negativos": [
+        "Mobiliário básico e decoração simples"
+      ],
+      "evidencias": [
+        "Galeria: sala, cozinha, quartos, banheiro com box e fachada azul"
+      ]
+    },
+    "confiabilidade_anuncio": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A única avaliação de quatro estrelas confirma tranquilidade, mas pouco informa sobre o funcionamento da casa. O anfitrião tem boa responsividade; a descrição curta e a distribuição de camas imprecisa deixam dúvidas.",
+      "pontos_positivos": [
+        "Resposta de 100% em até uma hora",
+        "Comentário confirma sossego"
+      ],
+      "pontos_negativos": [
+        "Apenas um comentário breve",
+        "Descrição vaga e camas mal detalhadas"
+      ],
+      "evidencias": [
+        "Texto complementar: avaliação de junho de 2025, 4 estrelas, local tranquilo",
+        "Anfitriã: 6 avaliações, média 4,67 e 100% de resposta"
+      ]
+    },
+    "custo_beneficio": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Por R$ 840 (R$ 168 por pessoa), a varanda e a cozinha agregam valor, mas o acesso marítimo não comprovado e a acomodação possivelmente dependente de colchões extras reduzem a justificativa de gastar 84% do teto.",
+      "pontos_positivos": [
+        "Convivência externa e cozinha funcional",
+        "Dentro do teto"
+      ],
+      "pontos_negativos": [
+        "Margem de R$ 160",
+        "Logística de praia e camas incertas"
+      ],
+      "evidencias": [
+        "Reserva: R$ 840",
+        "Galeria: pátio e quartos",
+        "Descrição: acesso ao lago e churrasqueira"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala",
+      "Cozinha/área de jantar",
+      "Dois quartos",
+      "Banheiro",
+      "Pátio coberto",
+      "Quintal",
+      "Rio e paisagem em fotos adicionais"
+    ],
+    "observacoes": [
+      "Pátio com bancos e mesa longa favorece resenha e almoço coletivo.",
+      "Cozinha tem bancada, fogão e refrigeração visíveis.",
+      "Quartos mostram camas em configurações variadas, mas não permitem distinguir todas as unidades.",
+      "Fotos adicionais mostram caiaques e paisagem fluvial, sem provar disponibilidade dos equipamentos."
+    ],
+    "limitacoes": [
+      "Há imagem externa parcialmente não carregada.",
+      "Galeria de tour mais abrangente que a contagem de três fotos estruturada; contagem não usada como medida de qualidade."
+    ]
+  },
+  "parecer": {
+    "resumo": "Chácara funcional para almoço e convivência na natureza, sem acesso ao mar demonstrado.",
+    "experiencia_esperada": "A varanda favorece as tardes no imóvel, mas a experiência de praia frequente depende de logística ainda desconhecida.",
+    "principais_pontos_positivos": [
+      "Varanda com mesa e bancos",
+      "Cozinha equipada",
+      "Quintal e água próxima"
+    ],
+    "principais_pontos_negativos": [
+      "Praia marítima sem percurso demonstrado",
+      "Colchões extras possíveis",
+      "Histórico escasso"
+    ],
+    "diferenciais": [
+      "Ambiente verde com convivência coberta"
+    ],
+    "riscos": [
+      "Segurança do acesso à água e disponibilidade de caiaques não confirmadas.",
+      "Detectores não informados."
+    ],
+    "divergencias": [
+      "Texto complementar anuncia seis hóspedes versus cinco normalizados; fotos sugerem mais camas que as duas anunciadas, sem contagem conclusiva."
+    ],
+    "pendencias": [
+      "Confirmar camas e colchões, condições de banho, checkout, regras de ruído, distância ao mar e comércio, uso do acesso à água."
+    ]
+  },
+  "metodologia_version": "mateus-1.0.0"
+}
