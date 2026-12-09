@@ -20,7 +20,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 560 (R$ 112 por pessoa) deixam R$ 440 do teto e oferecem cozinha funcional e possibilidade de churrasco. É uma boa economia para a rotina proposta, embora a acomodação do quinto, a climatização e a logística da praia impeçam excelência.",
+      "pontos_positivos": [
+        "Folga de 44% do teto",
+        "Cozinha adequada para economizar com almoço"
+      ],
+      "pontos_negativos": [
+        "Possível necessidade de levar itens de cama e banho",
+        "Acesso à praia e quinto leito ainda precisam ser esclarecidos"
+      ],
+      "evidencias": [
+        "Reserva: total de R$ 560 para cinco e duas noites",
+        "Galeria e descrição; lista de itens não inclusos"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -39,24 +57,7 @@
         "Lista de comodidades e não inclusos; um banheiro"
       ]
     },
-    "localizacao": {
-      "nota": 6,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "O acesso anunciado à Praia do Leste em 20 minutos é utilizável, mas pode pesar nas idas e voltas se for a pé. Não há comprovação de comércio próximo nem do modo de deslocamento.",
-      "pontos_positivos": [
-        "Acesso à praia declarado",
-        "Vizinhança tranquila segundo descrição"
-      ],
-      "pontos_negativos": [
-        "Tempo de 20 minutos para praia, com modo não esclarecido"
-      ],
-      "evidencias": [
-        "Destaques: 20 minutos da Praia do Leste e cerca de 15 minutos a pé do Parque Nacional Marinho das Ilhas dos Currais",
-        "Texto complementar: localização exata após reserva"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -74,7 +75,7 @@
         "Galeria: cozinha e bancos, sala longitudinal e fachada com carro"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": true,
@@ -91,23 +92,24 @@
         "Galeria: cama de casal no quarto 1 e colchões no quarto 2"
       ]
     },
-    "conservacao_estetica": {
+    "localizacao_entorno": {
       "nota": 6,
       "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A cozinha apresenta acabamento coerente e pisos aparentemente íntegros; quartos e sala têm mobiliário simples. O banheiro aparece sob forte iluminação verde, o que limita verificar limpeza e acabamentos.",
+      "provisorio": true,
+      "justificativa": "O acesso anunciado à Praia do Leste em 20 minutos é utilizável, mas pode pesar nas idas e voltas se for a pé. Não há comprovação de comércio próximo nem do modo de deslocamento.",
       "pontos_positivos": [
-        "Cozinha com móveis planejados",
-        "Piso e paredes aparentam conservação razoável"
+        "Acesso à praia declarado",
+        "Vizinhança tranquila segundo descrição"
       ],
       "pontos_negativos": [
-        "Acabamentos e mobiliário dos quartos básicos"
+        "Tempo de 20 minutos para praia, com modo não esclarecido"
       ],
       "evidencias": [
-        "Galeria: bancada escura e armários de madeira clara, sofá, banheiro com box e luz verde"
+        "Destaques: 20 minutos da Praia do Leste e cerca de 15 minutos a pé do Parque Nacional Marinho das Ilhas dos Currais",
+        "Texto complementar: localização exata após reserva"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -125,22 +127,20 @@
         "Descrição e lista de comodidades; galeria"
       ]
     },
-    "custo_beneficio": {
-      "nota": 8,
+    "conservacao_limpeza": {
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 560 (R$ 112 por pessoa) deixam R$ 440 do teto e oferecem cozinha funcional e possibilidade de churrasco. É uma boa economia para a rotina proposta, embora a acomodação do quinto, a climatização e a logística da praia impeçam excelência.",
+      "justificativa": "A cozinha apresenta acabamento coerente e pisos aparentemente íntegros; quartos e sala têm mobiliário simples. O banheiro aparece sob forte iluminação verde, o que limita verificar limpeza e acabamentos.",
       "pontos_positivos": [
-        "Folga de 44% do teto",
-        "Cozinha adequada para economizar com almoço"
+        "Cozinha com móveis planejados",
+        "Piso e paredes aparentam conservação razoável"
       ],
       "pontos_negativos": [
-        "Possível necessidade de levar itens de cama e banho",
-        "Acesso à praia e quinto leito ainda precisam ser esclarecidos"
+        "Acabamentos e mobiliário dos quartos básicos"
       ],
       "evidencias": [
-        "Reserva: total de R$ 560 para cinco e duas noites",
-        "Galeria e descrição; lista de itens não inclusos"
+        "Galeria: bancada escura e armários de madeira clara, sofá, banheiro com box e luz verde"
       ]
     }
   },

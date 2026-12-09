@@ -20,7 +20,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 180 por pessoa deixa apenas R$ 100 do teto. A cozinha e o comércio são úteis, mas dormir com colchão extra, lazer modesto e praia a oito quadras tornam o preço pouco atraente.",
+      "pontos_positivos": [
+        "Cozinha funcional e quintal",
+        "Dentro do teto"
+      ],
+      "pontos_negativos": [
+        "Margem de R$ 100",
+        "Concessões no descanso e lazer"
+      ],
+      "evidencias": [
+        "Reserva: R$ 900 para cinco, duas noites",
+        "Galeria e descrição: loft compacto, churrasqueira pequena, oito quadras da praia"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -38,25 +56,7 @@
         "Comodidades: água quente, ventiladores, utensílios, fogão"
       ]
     },
-    "localizacao": {
-      "nota": 6.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Oito quadras da praia tornam os retornos menos espontâneos, mas quatro quadras do comércio ajudam na rotina de almoço; há relato de tranquilidade.",
-      "pontos_positivos": [
-        "Comércio a quatro quadras",
-        "Praia alcançável em caminhada segundo anúncio",
-        "Região tranquila segundo hóspede"
-      ],
-      "pontos_negativos": [
-        "Percurso de oito quadras repetido várias vezes"
-      ],
-      "evidencias": [
-        "Descrição integral: 8 quadras da praia e 4 do comércio",
-        "Avaliação de dezembro de 2025: local tranquilo"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -74,7 +74,7 @@
         "Comodidades: quintal, churrasqueira, TV e Wi-Fi"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -94,24 +94,25 @@
         "Comentário sobre colchões"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5,
+    "localizacao_entorno": {
+      "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Visual rústico com fachada cuidada e identidade de cores, mas interior escuro, acabamentos simples e mobiliário básico. Não há evidência suficiente de deterioração grave.",
+      "justificativa": "Oito quadras da praia tornam os retornos menos espontâneos, mas quatro quadras do comércio ajudam na rotina de almoço; há relato de tranquilidade.",
       "pontos_positivos": [
-        "Fachada organizada com jardim",
-        "Identidade visual própria"
+        "Comércio a quatro quadras",
+        "Praia alcançável em caminhada segundo anúncio",
+        "Região tranquila segundo hóspede"
       ],
       "pontos_negativos": [
-        "Iluminação interna limitada nas imagens",
-        "Acabamento e mobiliário básicos"
+        "Percurso de oito quadras repetido várias vezes"
       ],
       "evidencias": [
-        "Galeria: fachada, paredes em faixas, cozinha e camas"
+        "Descrição integral: 8 quadras da praia e 4 do comércio",
+        "Avaliação de dezembro de 2025: local tranquilo"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -130,22 +131,21 @@
         "Descrição: mínimo de 5 diárias em Ano Novo, Carnaval e Páscoa"
       ]
     },
-    "custo_beneficio": {
-      "nota": 4.5,
+    "conservacao_limpeza": {
+      "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 180 por pessoa deixa apenas R$ 100 do teto. A cozinha e o comércio são úteis, mas dormir com colchão extra, lazer modesto e praia a oito quadras tornam o preço pouco atraente.",
+      "justificativa": "Visual rústico com fachada cuidada e identidade de cores, mas interior escuro, acabamentos simples e mobiliário básico. Não há evidência suficiente de deterioração grave.",
       "pontos_positivos": [
-        "Cozinha funcional e quintal",
-        "Dentro do teto"
+        "Fachada organizada com jardim",
+        "Identidade visual própria"
       ],
       "pontos_negativos": [
-        "Margem de R$ 100",
-        "Concessões no descanso e lazer"
+        "Iluminação interna limitada nas imagens",
+        "Acabamento e mobiliário básicos"
       ],
       "evidencias": [
-        "Reserva: R$ 900 para cinco, duas noites",
-        "Galeria e descrição: loft compacto, churrasqueira pequena, oito quadras da praia"
+        "Galeria: fachada, paredes em faixas, cozinha e camas"
       ]
     }
   },

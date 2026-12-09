@@ -22,7 +22,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "R$ 900 (R$ 180 por pessoa) deixa apenas R$ 100 de margem. A cozinha e o quintal são atrativos, mas a dificuldade de acesso e a ausência de evidência de conveniência praiana reduzem a adequação ao preço.",
+      "pontos_positivos": [
+        "Equipamentos de cozinha e capacidade declarada",
+        "Checkout tardio"
+      ],
+      "pontos_negativos": [
+        "Margem pequena",
+        "Logística e conforto interno incertos"
+      ],
+      "evidencias": [
+        "Total capturado R$ 900",
+        "Descrição",
+        "Avaliação sobre acesso"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 6.5,
       "confianca": "baixo",
       "provisorio": true,
@@ -41,27 +60,7 @@
         "Galeria externa"
       ]
     },
-    "localizacao": {
-      "nota": 3.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A proximidade do rio e do mercado oferece atividades e abastecimento, mas não estabelece acesso prático à praia; a via final estreita relatada torna saídas repetidas menos convenientes.",
-      "pontos_positivos": [
-        "Rio Nhundiaquara a dez minutos de caminhada declarados",
-        "Mercado a oito minutos declarados (modal não informado)",
-        "Natureza e passeios"
-      ],
-      "pontos_negativos": [
-        "Acesso difícil para carros grandes",
-        "Praia sem percurso informado"
-      ],
-      "evidencias": [
-        "Descrição integral",
-        "Avaliação de Patrick, janeiro de 2024",
-        "Galeria de caminhos e acesso"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6.5,
       "confianca": "baixo",
       "provisorio": true,
@@ -81,7 +80,7 @@
         "Galeria externa"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": true,
@@ -99,24 +98,27 @@
         "Capacidade estruturada"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5.5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "A fachada e a garagem parecem simples e funcionalmente conservadas, com entorno de vegetação agradável; a qualidade dos acabamentos internos e da limpeza não pode ser avaliada.",
+    "localizacao_entorno": {
+      "nota": 3.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A proximidade do rio e do mercado oferece atividades e abastecimento, mas não estabelece acesso prático à praia; a via final estreita relatada torna saídas repetidas menos convenientes.",
       "pontos_positivos": [
-        "Fachada aparentemente íntegra",
-        "Ambiente verde agradável"
+        "Rio Nhundiaquara a dez minutos de caminhada declarados",
+        "Mercado a oito minutos declarados (modal não informado)",
+        "Natureza e passeios"
       ],
       "pontos_negativos": [
-        "Conservação interna desconhecida"
+        "Acesso difícil para carros grandes",
+        "Praia sem percurso informado"
       ],
       "evidencias": [
-        "Galeria: fachada, garagem e caminhos",
-        "Avaliação de Patrick elogia ambiente natural"
+        "Descrição integral",
+        "Avaliação de Patrick, janeiro de 2024",
+        "Galeria de caminhos e acesso"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -136,23 +138,21 @@
         "Galeria"
       ]
     },
-    "custo_beneficio": {
-      "nota": 4.5,
-      "confianca": "medio",
+    "conservacao_limpeza": {
+      "nota": 5.5,
+      "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "R$ 900 (R$ 180 por pessoa) deixa apenas R$ 100 de margem. A cozinha e o quintal são atrativos, mas a dificuldade de acesso e a ausência de evidência de conveniência praiana reduzem a adequação ao preço.",
+      "justificativa": "A fachada e a garagem parecem simples e funcionalmente conservadas, com entorno de vegetação agradável; a qualidade dos acabamentos internos e da limpeza não pode ser avaliada.",
       "pontos_positivos": [
-        "Equipamentos de cozinha e capacidade declarada",
-        "Checkout tardio"
+        "Fachada aparentemente íntegra",
+        "Ambiente verde agradável"
       ],
       "pontos_negativos": [
-        "Margem pequena",
-        "Logística e conforto interno incertos"
+        "Conservação interna desconhecida"
       ],
       "evidencias": [
-        "Total capturado R$ 900",
-        "Descrição",
-        "Avaliação sobre acesso"
+        "Galeria: fachada, garagem e caminhos",
+        "Avaliação de Patrick elogia ambiente natural"
       ]
     }
   },

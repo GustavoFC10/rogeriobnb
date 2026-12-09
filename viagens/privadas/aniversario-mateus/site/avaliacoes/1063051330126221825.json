@@ -19,7 +19,27 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 970 (R$ 194 por pessoa) deixa só R$ 30 de margem. Jacuzzi compartilhada e condicionada a preparo, aluguel de enxoval e possível cobrança pelo ar diurno reduzem a vantagem; horários também encurtam o uso efetivo.",
+      "pontos_positivos": [
+        "Jacuzzi e churrasqueira",
+        "Três quartos anunciados"
+      ],
+      "pontos_negativos": [
+        "Preço praticamente no teto",
+        "Extras possíveis",
+        "Checkout muito cedo"
+      ],
+      "evidencias": [
+        "Total R$ 970 confirmado",
+        "Descrição: locação de kits, cobrança extra ar diurno, multas e jacuzzi sob pedido",
+        "Checkout 09h"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5,
       "confianca": "baixo",
       "provisorio": true,
@@ -40,26 +60,7 @@
         "Galeria sem cozinha ou banheiro"
       ]
     },
-    "localizacao": {
-      "nota": 6,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "Acesso à praia é anunciado, e o perfil menciona Balneário Nereidas a 60 m da avenida da orla. Sem distância ou percurso até a areia para esta unidade, a facilidade de retornos frequentes permanece incerta. Estacionamento facilita deslocamentos.",
-      "pontos_positivos": [
-        "Acesso à praia declarado",
-        "Estacionamento",
-        "Região sossegada segundo perfil"
-      ],
-      "pontos_negativos": [
-        "Trajeto à praia não comprovado"
-      ],
-      "evidencias": [
-        "Texto complementar: perfil informa 60 m da Avenida Visconde do Rio Branco",
-        "Destaque: Praia da Barra do Saí-Mirim mais próxima",
-        "Comodidade estacionamento"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -78,7 +79,7 @@
         "Descrição: hidro externa compartilhada, preparada a pedido"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6,
       "confianca": "baixo",
       "provisorio": true,
@@ -96,24 +97,26 @@
         "Galeria: duas superfícies de cama parcialmente visíveis em um quarto"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5.5,
+    "localizacao_entorno": {
+      "nota": 6,
       "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "O revestimento do pátio e da jacuzzi parece simples e íntegro nas imagens, sem evidência de acabamento superior. Comentário recente relata limpeza e organização, mas a cobertura interna é mínima.",
+      "justificativa": "Acesso à praia é anunciado, e o perfil menciona Balneário Nereidas a 60 m da avenida da orla. Sem distância ou percurso até a areia para esta unidade, a facilidade de retornos frequentes permanece incerta. Estacionamento facilita deslocamentos.",
       "pontos_positivos": [
-        "Relato de limpeza",
-        "Revestimentos do pátio aparentemente íntegros"
+        "Acesso à praia declarado",
+        "Estacionamento",
+        "Região sossegada segundo perfil"
       ],
       "pontos_negativos": [
-        "Estética simples"
+        "Trajeto à praia não comprovado"
       ],
       "evidencias": [
-        "Galeria: revestimento amadeirado no pátio, bordas revestidas da jacuzzi",
-        "Comentário janeiro/2026: limpo e arrumado"
+        "Texto complementar: perfil informa 60 m da Avenida Visconde do Rio Branco",
+        "Destaque: Praia da Barra do Saí-Mirim mais próxima",
+        "Comodidade estacionamento"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -134,24 +137,21 @@
         "Descrição integral"
       ]
     },
-    "custo_beneficio": {
-      "nota": 4.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "R$ 970 (R$ 194 por pessoa) deixa só R$ 30 de margem. Jacuzzi compartilhada e condicionada a preparo, aluguel de enxoval e possível cobrança pelo ar diurno reduzem a vantagem; horários também encurtam o uso efetivo.",
+    "conservacao_limpeza": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O revestimento do pátio e da jacuzzi parece simples e íntegro nas imagens, sem evidência de acabamento superior. Comentário recente relata limpeza e organização, mas a cobertura interna é mínima.",
       "pontos_positivos": [
-        "Jacuzzi e churrasqueira",
-        "Três quartos anunciados"
+        "Relato de limpeza",
+        "Revestimentos do pátio aparentemente íntegros"
       ],
       "pontos_negativos": [
-        "Preço praticamente no teto",
-        "Extras possíveis",
-        "Checkout muito cedo"
+        "Estética simples"
       ],
       "evidencias": [
-        "Total R$ 970 confirmado",
-        "Descrição: locação de kits, cobrança extra ar diurno, multas e jacuzzi sob pedido",
-        "Checkout 09h"
+        "Galeria: revestimento amadeirado no pátio, bordas revestidas da jacuzzi",
+        "Comentário janeiro/2026: limpo e arrumado"
       ]
     }
   },

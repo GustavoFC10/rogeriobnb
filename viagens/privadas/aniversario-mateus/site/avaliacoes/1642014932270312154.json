@@ -20,7 +20,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "R$ 910 (R$ 182 por pessoa) compra uma casa confortável para cozinhar e conviver, mas deixa só R$ 90 de margem e não confirma a facilidade de ir repetidamente à praia, principal propósito da viagem.",
+      "pontos_positivos": [
+        "Cozinha completa, camas suficientes e churrasqueira",
+        "Histórico favorável"
+      ],
+      "pontos_negativos": [
+        "Preço próximo ao teto",
+        "Acesso à praia sem distância documentada"
+      ],
+      "evidencias": [
+        "reserva.preco_total_brl: 910",
+        "Descrição e galeria da estrutura",
+        "Localização sem percurso de praia"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 7,
       "confianca": "alto",
       "provisorio": false,
@@ -40,22 +59,7 @@
         "Comentários de conforto e limpeza"
       ]
     },
-    "localizacao": {
-      "nota": 5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "A proximidade declarada de comércio e serviços ajuda nas compras e a descrição menciona acesso às praias do litoral, mas não documenta a distância até o mar nem a viabilidade das idas e voltas diárias.",
-      "pontos_positivos": [
-        "Mercados, restaurantes e farmácias próximos segundo anfitrião",
-        "Estacionamento local e na rua"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "anuncio.descricao_integral: fácil acesso ao centro, ilhas e praias",
-        "texto_complementar: Paranaguá; localização 4,9"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -75,7 +79,7 @@
         "Descrição menciona outros dois espaços no local"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 7.5,
       "confianca": "alto",
       "provisorio": false,
@@ -93,24 +97,22 @@
         "Galeria: dormitórios com múltiplas camas"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A casa tem acabamento tradicional, pisos antigos e mobiliário simples, mas os espaços parecem cuidados e os relatos de limpeza são fortes. A aparência não é sofisticada, mas é agradável e funcional.",
+    "localizacao_entorno": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A proximidade declarada de comércio e serviços ajuda nas compras e a descrição menciona acesso às praias do litoral, mas não documenta a distância até o mar nem a viabilidade das idas e voltas diárias.",
       "pontos_positivos": [
-        "Ambientes organizados",
-        "Limpeza elogiada e nota 5,0 no texto complementar"
+        "Mercados, restaurantes e farmácias próximos segundo anfitrião",
+        "Estacionamento local e na rua"
       ],
-      "pontos_negativos": [
-        "Acabamentos e móveis de estilo antigo"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria: pisos, móveis, quartos e banheiro",
-        "Comentários de limpeza e correspondência às fotos"
+        "anuncio.descricao_integral: fácil acesso ao centro, ilhas e praias",
+        "texto_complementar: Paranaguá; localização 4,9"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 8,
       "confianca": "alto",
       "provisorio": false,
@@ -129,23 +131,21 @@
         "avaliacoes: quatro comentários capturados"
       ]
     },
-    "custo_beneficio": {
-      "nota": 5.5,
+    "conservacao_limpeza": {
+      "nota": 6.5,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "R$ 910 (R$ 182 por pessoa) compra uma casa confortável para cozinhar e conviver, mas deixa só R$ 90 de margem e não confirma a facilidade de ir repetidamente à praia, principal propósito da viagem.",
+      "provisorio": false,
+      "justificativa": "A casa tem acabamento tradicional, pisos antigos e mobiliário simples, mas os espaços parecem cuidados e os relatos de limpeza são fortes. A aparência não é sofisticada, mas é agradável e funcional.",
       "pontos_positivos": [
-        "Cozinha completa, camas suficientes e churrasqueira",
-        "Histórico favorável"
+        "Ambientes organizados",
+        "Limpeza elogiada e nota 5,0 no texto complementar"
       ],
       "pontos_negativos": [
-        "Preço próximo ao teto",
-        "Acesso à praia sem distância documentada"
+        "Acabamentos e móveis de estilo antigo"
       ],
       "evidencias": [
-        "reserva.preco_total_brl: 910",
-        "Descrição e galeria da estrutura",
-        "Localização sem percurso de praia"
+        "Galeria: pisos, móveis, quartos e banheiro",
+        "Comentários de limpeza e correspondência às fotos"
       ]
     }
   },

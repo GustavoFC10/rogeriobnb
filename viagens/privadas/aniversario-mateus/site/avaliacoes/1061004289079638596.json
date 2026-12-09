@@ -19,7 +19,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 630 (R$ 126 por pessoa) deixa R$ 370 de margem e oferece cozinha, pátio e acesso ao litoral declarado. A vantagem é relevante para uma estadia básica, apesar das incertezas de banho, acesso e camas.",
+      "pontos_positivos": [
+        "Preço com margem expressiva",
+        "Área externa e cozinha"
+      ],
+      "pontos_negativos": [
+        "Conforto básico",
+        "Logística da praia ainda incerta"
+      ],
+      "evidencias": [
+        "Total R$ 630 no quadro de reserva",
+        "Descrição e galeria"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -39,26 +57,7 @@
         "Lista de comodidades e indisponíveis"
       ]
     },
-    "localizacao": {
-      "nota": 6.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Os 200 m declarados do mar favorecem retornos frequentes, porém o destaque situa a praia nomeada a 30 minutos a pé. O rio próximo amplia opções, mas centro a 5 km exige planejamento de compras.",
-      "pontos_positivos": [
-        "Mar e rio próximos segundo descrição",
-        "Estacionamento no imóvel",
-        "Região tranquila segundo anfitrião"
-      ],
-      "pontos_negativos": [
-        "Distância de acesso à praia utilizável incerta",
-        "Centro a 5 km"
-      ],
-      "evidencias": [
-        "Descrição: mar a 200 m, rio a 300 m, centro a 5 km",
-        "Destaque: Praia da Barra do Saí-Mirim a 30 minutos a pé"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -77,7 +76,7 @@
         "Comodidades: churrasqueira, Wi-Fi, TV indisponível"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -95,24 +94,26 @@
         "Galeria: cama com colcha rosa e outra estampada, colchão encostado"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5,
+    "localizacao_entorno": {
+      "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Acabamentos revestidos simples e mobiliário básico parecem utilizáveis. A área externa tem piso de concreto e cobertura aparente, sem evidência suficiente para afirmar manutenção ruim ou limpeza superior.",
+      "justificativa": "Os 200 m declarados do mar favorecem retornos frequentes, porém o destaque situa a praia nomeada a 30 minutos a pé. O rio próximo amplia opções, mas centro a 5 km exige planejamento de compras.",
       "pontos_positivos": [
-        "Pisos e paredes internos revestidos",
-        "Ambientes pouco obstruídos"
+        "Mar e rio próximos segundo descrição",
+        "Estacionamento no imóvel",
+        "Região tranquila segundo anfitrião"
       ],
       "pontos_negativos": [
-        "Acabamento externo rudimentar",
-        "Mobiliário básico"
+        "Distância de acesso à praia utilizável incerta",
+        "Centro a 5 km"
       ],
       "evidencias": [
-        "Galeria: cerâmica interna, bancada aberta, cobertura com vigas aparentes"
+        "Descrição: mar a 200 m, rio a 300 m, centro a 5 km",
+        "Destaque: Praia da Barra do Saí-Mirim a 30 minutos a pé"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -132,22 +133,21 @@
         "Destaque: praia nomeada a 30 minutos a pé"
       ]
     },
-    "custo_beneficio": {
-      "nota": 7.5,
+    "conservacao_limpeza": {
+      "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 630 (R$ 126 por pessoa) deixa R$ 370 de margem e oferece cozinha, pátio e acesso ao litoral declarado. A vantagem é relevante para uma estadia básica, apesar das incertezas de banho, acesso e camas.",
+      "justificativa": "Acabamentos revestidos simples e mobiliário básico parecem utilizáveis. A área externa tem piso de concreto e cobertura aparente, sem evidência suficiente para afirmar manutenção ruim ou limpeza superior.",
       "pontos_positivos": [
-        "Preço com margem expressiva",
-        "Área externa e cozinha"
+        "Pisos e paredes internos revestidos",
+        "Ambientes pouco obstruídos"
       ],
       "pontos_negativos": [
-        "Conforto básico",
-        "Logística da praia ainda incerta"
+        "Acabamento externo rudimentar",
+        "Mobiliário básico"
       ],
       "evidencias": [
-        "Total R$ 630 no quadro de reserva",
-        "Descrição e galeria"
+        "Galeria: cerâmica interna, bancada aberta, cobertura com vigas aparentes"
       ]
     }
   },

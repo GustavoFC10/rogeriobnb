@@ -19,7 +19,26 @@
     "provisorio": true
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 7,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Se os R$ 720 preliminares fossem novamente ofertados, R$ 144 por pessoa seria uma boa relação para casa inteira com cozinha, sala e camas suficientes, apesar da simplicidade e necessidade de levar itens. O preço não é contratável na captura.",
+      "pontos_positivos": [
+        "Margem teórica de R$ 280",
+        "Cozinha e sala funcionais"
+      ],
+      "pontos_negativos": [
+        "Preço não confirmado; datas indisponíveis",
+        "Itens pessoais precisam ser levados"
+      ],
+      "evidencias": [
+        "coleta_original.preco_total_brl: 720",
+        "reserva.disponibilidade: indisponivel",
+        "Descrição e galeria"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -38,7 +57,44 @@
         "Descrição integral e lista de comodidades"
       ]
     },
-    "localizacao": {
+    "convivencia_lazer": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O sofá amplo, TV e mesa de jantar favorecem resenha dentro de casa. A garagem coberta e pátio aberto ampliam as possibilidades, e há utensílios para churrasco e estrutura simples visível, mas pouca evidência de mobiliário de lazer externo ou privacidade.",
+      "pontos_positivos": [
+        "Sala com sofá amplo e TV",
+        "Mesa de jantar",
+        "Garagem coberta e espaço aberto"
+      ],
+      "pontos_negativos": [
+        "Quintal aberto",
+        "Estrutura externa de lazer básica"
+      ],
+      "evidencias": [
+        "Galeria: sala, mesa, garagem, pátio e estrutura de alvenaria",
+        "Descrição: quintal aberto; utensílios de churrasco anunciados"
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Duas divisões com três camas de casal e uma de solteiro acomodam cinco sem colchão extra, desde que haja compartilhamento. Camas justapostas diminuem circulação e há somente um banheiro.",
+      "pontos_positivos": [
+        "Quatro camas com capacidade nominal para sete",
+        "Dois quartos"
+      ],
+      "pontos_negativos": [
+        "Camas muito próximas",
+        "Um banheiro; roupa de cama não fornecida"
+      ],
+      "evidencias": [
+        "Distribuição do anúncio e galeria de quartos",
+        "Descrição: levar roupas de cama e toalhas"
+      ]
+    },
+    "localizacao_entorno": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -58,62 +114,7 @@
         "Avaliação 3: mercadinho em frente"
       ]
     },
-    "lazer_convivencia": {
-      "nota": 6,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "O sofá amplo, TV e mesa de jantar favorecem resenha dentro de casa. A garagem coberta e pátio aberto ampliam as possibilidades, e há utensílios para churrasco e estrutura simples visível, mas pouca evidência de mobiliário de lazer externo ou privacidade.",
-      "pontos_positivos": [
-        "Sala com sofá amplo e TV",
-        "Mesa de jantar",
-        "Garagem coberta e espaço aberto"
-      ],
-      "pontos_negativos": [
-        "Quintal aberto",
-        "Estrutura externa de lazer básica"
-      ],
-      "evidencias": [
-        "Galeria: sala, mesa, garagem, pátio e estrutura de alvenaria",
-        "Descrição: quintal aberto; utensílios de churrasco anunciados"
-      ]
-    },
-    "capacidade_distribuicao": {
-      "nota": 6.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Duas divisões com três camas de casal e uma de solteiro acomodam cinco sem colchão extra, desde que haja compartilhamento. Camas justapostas diminuem circulação e há somente um banheiro.",
-      "pontos_positivos": [
-        "Quatro camas com capacidade nominal para sete",
-        "Dois quartos"
-      ],
-      "pontos_negativos": [
-        "Camas muito próximas",
-        "Um banheiro; roupa de cama não fornecida"
-      ],
-      "evidencias": [
-        "Distribuição do anúncio e galeria de quartos",
-        "Descrição: levar roupas de cama e toalhas"
-      ]
-    },
-    "conservacao_estetica": {
-      "nota": 5.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Interiores de aparência simples, com sofá confortável, paredes claras e pisos de fácil manutenção. Externamente há tijolos expostos e terreno pouco preparado; não se observa indício inequívoco de falta de limpeza, corroborada pelas avaliações.",
-      "pontos_positivos": [
-        "Interiores relativamente organizados",
-        "Limpeza avaliada em 5,0"
-      ],
-      "pontos_negativos": [
-        "Acabamento externo rudimentar",
-        "Visual interno básico"
-      ],
-      "evidencias": [
-        "Galeria: sala, dormitórios, fachada e quintal",
-        "texto_complementar: limpeza 5,0"
-      ]
-    },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -133,23 +134,22 @@
         "Descrição e destaques de distância"
       ]
     },
-    "custo_beneficio": {
-      "nota": 7,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "Se os R$ 720 preliminares fossem novamente ofertados, R$ 144 por pessoa seria uma boa relação para casa inteira com cozinha, sala e camas suficientes, apesar da simplicidade e necessidade de levar itens. O preço não é contratável na captura.",
+    "conservacao_limpeza": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Interiores de aparência simples, com sofá confortável, paredes claras e pisos de fácil manutenção. Externamente há tijolos expostos e terreno pouco preparado; não se observa indício inequívoco de falta de limpeza, corroborada pelas avaliações.",
       "pontos_positivos": [
-        "Margem teórica de R$ 280",
-        "Cozinha e sala funcionais"
+        "Interiores relativamente organizados",
+        "Limpeza avaliada em 5,0"
       ],
       "pontos_negativos": [
-        "Preço não confirmado; datas indisponíveis",
-        "Itens pessoais precisam ser levados"
+        "Acabamento externo rudimentar",
+        "Visual interno básico"
       ],
       "evidencias": [
-        "coleta_original.preco_total_brl: 720",
-        "reserva.disponibilidade: indisponivel",
-        "Descrição e galeria"
+        "Galeria: sala, dormitórios, fachada e quintal",
+        "texto_complementar: limpeza 5,0"
       ]
     }
   },

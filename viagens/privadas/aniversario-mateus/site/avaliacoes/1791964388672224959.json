@@ -20,7 +20,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 172 por pessoa e R$ 140 de folga são razoáveis, mas o espaço compartilhado, higiene incerta e logística de praia não quantificada limitam o retorno pelo valor.",
+      "pontos_positivos": [
+        "Total dentro do teto",
+        "Churrasqueira privativa"
+      ],
+      "pontos_negativos": [
+        "Concessões de descanso e espaço",
+        "Possível necessidade de comprar itens básicos"
+      ],
+      "evidencias": [
+        "Total R$ 860 confirmado no quadro para 08–10/01",
+        "Comodidades e relatos"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -40,25 +58,7 @@
         "Avaliação 3 de novembro de 2026"
       ]
     },
-    "localizacao": {
-      "nota": 6.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A localização é bem avaliada e há acesso a praia próxima declarado, mas não há percurso mensurado que comprove a facilidade de voltar para almoçar e sair novamente.",
-      "pontos_positivos": [
-        "Avaliação de localização 5,0",
-        "Acesso à praia compartilhado declarado"
-      ],
-      "pontos_negativos": [
-        "Trajeto e serviços específicos não demonstrados"
-      ],
-      "evidencias": [
-        "Texto complementar: localização 5,0",
-        "Descrição: perto de tudo",
-        "Comodidade de acesso à praia"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -76,7 +76,7 @@
         "Comodidades e destaques"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -95,25 +95,25 @@
         "Galeria: cama e sofá visíveis"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 4.5,
+    "localizacao_entorno": {
+      "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Acabamentos simples e mobiliário aparentemente utilizável; a avaliação específica de higiene reduz a segurança de encontrar cozinha pronta para uso, sem provar problema permanente.",
+      "justificativa": "A localização é bem avaliada e há acesso a praia próxima declarado, mas não há percurso mensurado que comprove a facilidade de voltar para almoçar e sair novamente.",
       "pontos_positivos": [
-        "Dois hóspedes confirmam correspondência com fotos/anúncio"
+        "Avaliação de localização 5,0",
+        "Acesso à praia compartilhado declarado"
       ],
       "pontos_negativos": [
-        "Relato de sujeira aderida em utensílios e falta de papel higiênico",
-        "Limpeza 4,2/5"
+        "Trajeto e serviços específicos não demonstrados"
       ],
       "evidencias": [
-        "Galeria com sobreposição que impede inspeção detalhada",
-        "Texto complementar: limpeza 4,2",
-        "Avaliação 3"
+        "Texto complementar: localização 5,0",
+        "Descrição: perto de tudo",
+        "Comodidade de acesso à praia"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -133,22 +133,22 @@
         "Descrição integral"
       ]
     },
-    "custo_beneficio": {
-      "nota": 5,
+    "conservacao_limpeza": {
+      "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 172 por pessoa e R$ 140 de folga são razoáveis, mas o espaço compartilhado, higiene incerta e logística de praia não quantificada limitam o retorno pelo valor.",
+      "justificativa": "Acabamentos simples e mobiliário aparentemente utilizável; a avaliação específica de higiene reduz a segurança de encontrar cozinha pronta para uso, sem provar problema permanente.",
       "pontos_positivos": [
-        "Total dentro do teto",
-        "Churrasqueira privativa"
+        "Dois hóspedes confirmam correspondência com fotos/anúncio"
       ],
       "pontos_negativos": [
-        "Concessões de descanso e espaço",
-        "Possível necessidade de comprar itens básicos"
+        "Relato de sujeira aderida em utensílios e falta de papel higiênico",
+        "Limpeza 4,2/5"
       ],
       "evidencias": [
-        "Total R$ 860 confirmado no quadro para 08–10/01",
-        "Comodidades e relatos"
+        "Galeria com sobreposição que impede inspeção detalhada",
+        "Texto complementar: limpeza 4,2",
+        "Avaliação 3"
       ]
     }
   },

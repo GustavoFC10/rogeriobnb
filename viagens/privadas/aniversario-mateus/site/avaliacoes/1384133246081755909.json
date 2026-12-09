@@ -19,7 +19,27 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 800 deixam R$ 200 de margem, mas a distância da praia indefinida, a estrutura simples e o risco concreto de desconforto de sono enfraquecem a proposta. A cozinha e os equipamentos de praia compensam parcialmente.",
+      "pontos_positivos": [
+        "R$ 160 por pessoa",
+        "Cozinha, churrasqueira e itens de praia"
+      ],
+      "pontos_negativos": [
+        "Folga de apenas R$ 200",
+        "Risco de conservação e sono",
+        "Acesso à praia indefinido"
+      ],
+      "evidencias": [
+        "Reserva: R$ 800 para cinco",
+        "Comentário de fevereiro de 2026 sobre mofo e colchões",
+        "Comodidades: itens de praia e duas vagas"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -39,26 +59,7 @@
         "Comentário de fevereiro de 2026: mofo e mau cheiro"
       ]
     },
-    "localizacao": {
-      "nota": 5.5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "Guaratuba e relatos de passeios às praias sustentam a utilização como base litorânea, porém não há distância nem trajeto comprovado para idas e voltas. Um hóspede relatou desconforto com a rua à noite, sem confirmação de problema generalizado.",
-      "pontos_positivos": [
-        "Cidade litorânea",
-        "Duas vagas declaradas",
-        "Relato positivo de passeios às praias"
-      ],
-      "pontos_negativos": [
-        "Relato isolado de rua estreita e escura e cães soltos"
-      ],
-      "evidencias": [
-        "Texto complementar: Guaratuba, localização exata após reserva",
-        "Comentário de janeiro de 2026: estadia favorável a passeios de praia",
-        "Comentário de fevereiro de 2026: percepção de insegurança na rua"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -77,7 +78,7 @@
         "Comodidades: churrasqueira e TV"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -97,25 +98,26 @@
         "Comentário de fevereiro de 2026 sobre colchões"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 4,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A sala e camas aparecem arrumadas, mas há superfícies externas com aparência desgastada. A reclamação específica sobre mofo e colchões antigos merece peso, mesmo diante de avaliações posteriores elogiando a limpeza; o estado atual precisa ser confirmado.",
+    "localizacao_entorno": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Guaratuba e relatos de passeios às praias sustentam a utilização como base litorânea, porém não há distância nem trajeto comprovado para idas e voltas. Um hóspede relatou desconforto com a rua à noite, sem confirmação de problema generalizado.",
       "pontos_positivos": [
-        "Roupas de cama e sofás organizados nas fotos",
-        "Relato recente de limpeza e organização"
+        "Cidade litorânea",
+        "Duas vagas declaradas",
+        "Relato positivo de passeios às praias"
       ],
       "pontos_negativos": [
-        "Relato grave de mofo e desgaste de colchões",
-        "Paredes externas visualmente desgastadas"
+        "Relato isolado de rua estreita e escura e cães soltos"
       ],
       "evidencias": [
-        "Galeria: pátio com parede manchada e móveis simples",
-        "Comentários de fevereiro e setembro de 2026 com experiências divergentes"
+        "Texto complementar: Guaratuba, localização exata após reserva",
+        "Comentário de janeiro de 2026: estadia favorável a passeios de praia",
+        "Comentário de fevereiro de 2026: percepção de insegurança na rua"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -135,24 +137,22 @@
         "Descrição integral: Espaço inteiro."
       ]
     },
-    "custo_beneficio": {
-      "nota": 4.5,
+    "conservacao_limpeza": {
+      "nota": 4,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 800 deixam R$ 200 de margem, mas a distância da praia indefinida, a estrutura simples e o risco concreto de desconforto de sono enfraquecem a proposta. A cozinha e os equipamentos de praia compensam parcialmente.",
+      "justificativa": "A sala e camas aparecem arrumadas, mas há superfícies externas com aparência desgastada. A reclamação específica sobre mofo e colchões antigos merece peso, mesmo diante de avaliações posteriores elogiando a limpeza; o estado atual precisa ser confirmado.",
       "pontos_positivos": [
-        "R$ 160 por pessoa",
-        "Cozinha, churrasqueira e itens de praia"
+        "Roupas de cama e sofás organizados nas fotos",
+        "Relato recente de limpeza e organização"
       ],
       "pontos_negativos": [
-        "Folga de apenas R$ 200",
-        "Risco de conservação e sono",
-        "Acesso à praia indefinido"
+        "Relato grave de mofo e desgaste de colchões",
+        "Paredes externas visualmente desgastadas"
       ],
       "evidencias": [
-        "Reserva: R$ 800 para cinco",
-        "Comentário de fevereiro de 2026 sobre mofo e colchões",
-        "Comodidades: itens de praia e duas vagas"
+        "Galeria: pátio com parede manchada e móveis simples",
+        "Comentários de fevereiro e setembro de 2026 com experiências divergentes"
       ]
     }
   },

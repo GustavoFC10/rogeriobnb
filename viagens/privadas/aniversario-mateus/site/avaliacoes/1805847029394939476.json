@@ -21,7 +21,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "R$ 636 (R$ 127,20 por pessoa) deixa R$ 364 de margem e proporciona piscina e cozinha, mas a adequação à praia e o descanso do quinto hóspede continuam indefinidos. A economia não assegura uma boa experiência para o roteiro.",
+      "pontos_positivos": [
+        "Preço com margem expressiva",
+        "Piscina e cozinha declaradas"
+      ],
+      "pontos_negativos": [
+        "Quinto lugar de dormir sem comprovação",
+        "Logística de praia indeterminada"
+      ],
+      "evidencias": [
+        "Reserva: R$ 636",
+        "Distribuição de camas e localização sem distância declarada",
+        "Galeria: piscina desmontável"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5,
       "confianca": "baixo",
       "provisorio": true,
@@ -40,23 +59,7 @@
         "Comodidades: água quente, cozinha, geladeira e utensílios"
       ]
     },
-    "localizacao": {
-      "nota": null,
-      "confianca": "insuficiente",
-      "provisorio": true,
-      "justificativa": "O contexto de casa de campo em Antonina indica proposta de natureza e descanso, mas não há distância, trajeto ou evidência de acesso a praia de banho e comércio que permita pontuar a conveniência para a rotina principal.",
-      "pontos_positivos": [
-        "Ambiente de natureza declarado",
-        "Estacionamento no local declarado"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Descrição integral: acomodação tranquila em contato com a natureza",
-        "Localização: Antonina, sem distância ou endereço",
-        "Galeria: vegetação e casa de madeira"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6,
       "confianca": "baixo",
       "provisorio": true,
@@ -75,7 +78,7 @@
         "Comodidades: piscina e TV"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 4,
       "confianca": "medio",
       "provisorio": false,
@@ -92,22 +95,23 @@
         "Galeria: uma cama de casal e sofá parcialmente visíveis"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 4.5,
-      "confianca": "baixo",
+    "localizacao_entorno": {
+      "nota": null,
+      "confianca": "insuficiente",
       "provisorio": true,
-      "justificativa": "O estilo de madeira e o piso interno têm identidade rural e aparência utilizável, mas a cobertura, acabamento externo e entorno da piscina são rudimentares. O aviso de tradução impede avaliar melhor conservação, limpeza e organização.",
+      "justificativa": "O contexto de casa de campo em Antonina indica proposta de natureza e descanso, mas não há distância, trajeto ou evidência de acesso a praia de banho e comércio que permita pontuar a conveniência para a rotina principal.",
       "pontos_positivos": [
-        "Madeira aparente e pisos de aparência funcional"
+        "Ambiente de natureza declarado",
+        "Estacionamento no local declarado"
       ],
-      "pontos_negativos": [
-        "Acabamentos externos rústicos e área de piscina pouco estruturada"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria: madeira, telhas aparentes, terreno com vegetação e piscina elevada"
+        "Descrição integral: acomodação tranquila em contato com a natureza",
+        "Localização: Antonina, sem distância ou endereço",
+        "Galeria: vegetação e casa de madeira"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -126,23 +130,19 @@
         "Distribuição de duas camas de casal para capacidade anunciada de seis"
       ]
     },
-    "custo_beneficio": {
-      "nota": 5.5,
+    "conservacao_limpeza": {
+      "nota": 4.5,
       "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "R$ 636 (R$ 127,20 por pessoa) deixa R$ 364 de margem e proporciona piscina e cozinha, mas a adequação à praia e o descanso do quinto hóspede continuam indefinidos. A economia não assegura uma boa experiência para o roteiro.",
+      "justificativa": "O estilo de madeira e o piso interno têm identidade rural e aparência utilizável, mas a cobertura, acabamento externo e entorno da piscina são rudimentares. O aviso de tradução impede avaliar melhor conservação, limpeza e organização.",
       "pontos_positivos": [
-        "Preço com margem expressiva",
-        "Piscina e cozinha declaradas"
+        "Madeira aparente e pisos de aparência funcional"
       ],
       "pontos_negativos": [
-        "Quinto lugar de dormir sem comprovação",
-        "Logística de praia indeterminada"
+        "Acabamentos externos rústicos e área de piscina pouco estruturada"
       ],
       "evidencias": [
-        "Reserva: R$ 636",
-        "Distribuição de camas e localização sem distância declarada",
-        "Galeria: piscina desmontável"
+        "Galeria: madeira, telhas aparentes, terreno com vegetação e piscina elevada"
       ]
     }
   },

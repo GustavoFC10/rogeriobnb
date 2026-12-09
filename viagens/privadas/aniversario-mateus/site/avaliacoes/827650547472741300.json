@@ -22,7 +22,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 852 (R$ 170,40 por pessoa) compra dois quartos, cozinha e piscina, mas a margem de R$ 148 é pequena diante da distância da praia, do lazer compartilhado e das concessões de banho.",
+      "pontos_positivos": [
+        "Piscina e dois quartos dentro do orçamento"
+      ],
+      "pontos_negativos": [
+        "Margem limitada",
+        "Possíveis gastos com itens básicos",
+        "Cancelamento restritivo"
+      ],
+      "evidencias": [
+        "Total capturado R$ 852",
+        "Descrição e comodidades",
+        "Política de cancelamento"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -41,25 +60,7 @@
         "Comodidades disponíveis e indisponíveis"
       ]
     },
-    "localizacao": {
-      "nota": 6,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A distância de aproximadamente um quilômetro permite ir à praia a pé, mas cerca de vinte minutos em cada sentido tornam retornos para almoço e banho menos espontâneos. A conveniência comercial não está demonstrada.",
-      "pontos_positivos": [
-        "Praia acessível a pé",
-        "Local calmo segundo descrição"
-      ],
-      "pontos_negativos": [
-        "Caminhada relativamente longa para retornos frequentes",
-        "Proximidade de comércio não comprovada"
-      ],
-      "evidencias": [
-        "Descrição: 1.000 m da praia",
-        "Destaques: Praia do Leste a cerca de 20 minutos a pé"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -79,7 +80,7 @@
         "Descrição explicita compartilhamento"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -98,24 +99,25 @@
         "Galeria dos dormitórios e banheiro"
       ]
     },
-    "conservacao_estetica": {
+    "localizacao_entorno": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Pisos e paredes claras, revestimentos e cozinha parecem simples e razoavelmente conservados. Área da piscina e muros têm acabamento modesto, sem evidência de problemas internos graves.",
+      "justificativa": "A distância de aproximadamente um quilômetro permite ir à praia a pé, mas cerca de vinte minutos em cada sentido tornam retornos para almoço e banho menos espontâneos. A conveniência comercial não está demonstrada.",
       "pontos_positivos": [
-        "Ambientes relativamente limpos e organizados nas imagens",
-        "Revestimentos funcionais"
+        "Praia acessível a pé",
+        "Local calmo segundo descrição"
       ],
       "pontos_negativos": [
-        "Acabamento básico",
-        "Muros e áreas externas visualmente simples"
+        "Caminhada relativamente longa para retornos frequentes",
+        "Proximidade de comércio não comprovada"
       ],
       "evidencias": [
-        "Galeria de interiores e piscina"
+        "Descrição: 1.000 m da praia",
+        "Destaques: Praia do Leste a cerca de 20 minutos a pé"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -134,23 +136,21 @@
         "Texto complementar do perfil"
       ]
     },
-    "custo_beneficio": {
-      "nota": 5.5,
+    "conservacao_limpeza": {
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 852 (R$ 170,40 por pessoa) compra dois quartos, cozinha e piscina, mas a margem de R$ 148 é pequena diante da distância da praia, do lazer compartilhado e das concessões de banho.",
+      "justificativa": "Pisos e paredes claras, revestimentos e cozinha parecem simples e razoavelmente conservados. Área da piscina e muros têm acabamento modesto, sem evidência de problemas internos graves.",
       "pontos_positivos": [
-        "Piscina e dois quartos dentro do orçamento"
+        "Ambientes relativamente limpos e organizados nas imagens",
+        "Revestimentos funcionais"
       ],
       "pontos_negativos": [
-        "Margem limitada",
-        "Possíveis gastos com itens básicos",
-        "Cancelamento restritivo"
+        "Acabamento básico",
+        "Muros e áreas externas visualmente simples"
       ],
       "evidencias": [
-        "Total capturado R$ 852",
-        "Descrição e comodidades",
-        "Política de cancelamento"
+        "Galeria de interiores e piscina"
       ]
     }
   },

@@ -20,7 +20,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 985 (R$ 197 por pessoa) deixam só R$ 15 de margem. O quintal e a convivência interna são atrativos, mas o sono de três hóspedes está indefinido e o acesso à praia não é comprovado, enfraquecendo o valor para este roteiro.",
+      "pontos_positivos": [
+        "Quintal e área coletiva úteis"
+      ],
+      "pontos_negativos": [
+        "Quase todo o orçamento comprometido",
+        "Possíveis custos extras de enxoval e deslocamento",
+        "Três leitos não demonstrados"
+      ],
+      "evidencias": [
+        "Reserva: total R$ 985",
+        "Galeria, descrição e distribuição de camas"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -39,23 +57,7 @@
         "Lista de comodidades e descrição integral"
       ]
     },
-    "localizacao": {
-      "nota": 5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "O ambiente rural perto de Pontal do Paraná favorece tranquilidade, mas o anúncio está em Paranaguá e não indica praia, trajeto ou comércio próximo. A conveniência para idas e voltas ao mar permanece incerta.",
-      "pontos_positivos": [
-        "Ambiente natural e estacionamento declarado"
-      ],
-      "pontos_negativos": [
-        "Acesso à praia e aos serviços não demonstrado"
-      ],
-      "evidencias": [
-        "Destaques: chácara rural perto de Pontal do Paraná",
-        "Texto complementar: Paranaguá, sem distâncias"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -71,7 +73,7 @@
         "Comodidades: quintal totalmente cercado, TV e Wi-Fi"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 3.5,
       "confianca": "alto",
       "provisorio": true,
@@ -88,23 +90,23 @@
         "Seção de dormir e galeria: uma cama queen"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "O interior tem acabamento rústico coerente, piso com aparência de madeira, teto de madeira e decoração colorida. A sala e a cozinha parecem organizadas, e o exterior é agradável, mas não há foto do banheiro para avaliar manutenção e limpeza.",
+    "localizacao_entorno": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O ambiente rural perto de Pontal do Paraná favorece tranquilidade, mas o anúncio está em Paranaguá e não indica praia, trajeto ou comércio próximo. A conveniência para idas e voltas ao mar permanece incerta.",
       "pontos_positivos": [
-        "Interior rústico organizado",
-        "Área verde visualmente agradável"
+        "Ambiente natural e estacionamento declarado"
       ],
       "pontos_negativos": [
-        "Mobiliário heterogêneo e simples"
+        "Acesso à praia e aos serviços não demonstrado"
       ],
       "evidencias": [
-        "Galeria: sala, cozinha/jantar, quarto e exterior"
+        "Destaques: chácara rural perto de Pontal do Paraná",
+        "Texto complementar: Paranaguá, sem distâncias"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -123,22 +125,20 @@
         "Descrição integral: regras de limpeza"
       ]
     },
-    "custo_beneficio": {
-      "nota": 4.5,
+    "conservacao_limpeza": {
+      "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 985 (R$ 197 por pessoa) deixam só R$ 15 de margem. O quintal e a convivência interna são atrativos, mas o sono de três hóspedes está indefinido e o acesso à praia não é comprovado, enfraquecendo o valor para este roteiro.",
+      "justificativa": "O interior tem acabamento rústico coerente, piso com aparência de madeira, teto de madeira e decoração colorida. A sala e a cozinha parecem organizadas, e o exterior é agradável, mas não há foto do banheiro para avaliar manutenção e limpeza.",
       "pontos_positivos": [
-        "Quintal e área coletiva úteis"
+        "Interior rústico organizado",
+        "Área verde visualmente agradável"
       ],
       "pontos_negativos": [
-        "Quase todo o orçamento comprometido",
-        "Possíveis custos extras de enxoval e deslocamento",
-        "Três leitos não demonstrados"
+        "Mobiliário heterogêneo e simples"
       ],
       "evidencias": [
-        "Reserva: total R$ 985",
-        "Galeria, descrição e distribuição de camas"
+        "Galeria: sala, cozinha/jantar, quarto e exterior"
       ]
     }
   },

@@ -20,7 +20,24 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "R$ 520 (R$ 104 por pessoa) deixa R$ 480 de margem e oferece camas suficientes e cozinha básica. A economia é expressiva, mas a falta de logística de praia demonstrada e a estrutura de convivência simples reduzem a vantagem para a rotina principal.",
+      "pontos_positivos": [
+        "Preço bastante abaixo do teto",
+        "Cozinha e camas convencionais"
+      ],
+      "pontos_negativos": [
+        "Deslocamentos e despesas associados à praia não esclarecidos"
+      ],
+      "evidencias": [
+        "Reserva: R$ 520",
+        "Descrição e galeria: chalé rústico, sem distância de praia informada"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": true,
@@ -39,25 +56,7 @@
         "Comodidades: ar-condicionado não incluso; água quente e roupa de cama disponíveis"
       ]
     },
-    "localizacao": {
-      "nota": 4,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "O cenário de natureza em Antonina favorece descanso, mas o anúncio não identifica praia de banho, distância de comércio ou facilidade das idas e voltas. A proposta documentada é de retiro tranquilo, com adequação limitada demonstrada para o roteiro de praia.",
-      "pontos_positivos": [
-        "Entorno natural",
-        "Estacionamento gratuito"
-      ],
-      "pontos_negativos": [
-        "Acesso prático à praia não demonstrado"
-      ],
-      "evidencias": [
-        "Descrição: lugar cercado por natureza, ideal para tranquilidade",
-        "Galeria: terreno arborizado, animais e entrada",
-        "Localização: Antonina, sem distância de praia"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": true,
@@ -75,7 +74,7 @@
         "Descrição: ambiente de tranquilidade"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6,
       "confianca": "alto",
       "provisorio": false,
@@ -94,23 +93,25 @@
         "Galeria: guarda-corpo e teto inclinado no quarto superior"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A arquitetura de madeira tem caráter próprio e aparência rústica, com mobiliário básico e acabamentos simples. Não se observam evidências conclusivas de má conservação; o banheiro com cortina e a cozinha aberta têm apresentação modesta.",
+    "localizacao_entorno": {
+      "nota": 4,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O cenário de natureza em Antonina favorece descanso, mas o anúncio não identifica praia de banho, distância de comércio ou facilidade das idas e voltas. A proposta documentada é de retiro tranquilo, com adequação limitada demonstrada para o roteiro de praia.",
       "pontos_positivos": [
-        "Arquitetura rústica coerente com o entorno",
-        "Paredes de madeira e piso funcional"
+        "Entorno natural",
+        "Estacionamento gratuito"
       ],
       "pontos_negativos": [
-        "Acabamento e mobiliário modestos"
+        "Acesso prático à praia não demonstrado"
       ],
       "evidencias": [
-        "Galeria: fachada de madeira, escada aberta, armários simples e banheiro revestido"
+        "Descrição: lugar cercado por natureza, ideal para tranquilidade",
+        "Galeria: terreno arborizado, animais e entrada",
+        "Localização: Antonina, sem distância de praia"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -127,21 +128,20 @@
         "Texto complementar: novo anúncio, anfitrião há dois meses, sem avaliações"
       ]
     },
-    "custo_beneficio": {
-      "nota": 6.5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "R$ 520 (R$ 104 por pessoa) deixa R$ 480 de margem e oferece camas suficientes e cozinha básica. A economia é expressiva, mas a falta de logística de praia demonstrada e a estrutura de convivência simples reduzem a vantagem para a rotina principal.",
+    "conservacao_limpeza": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A arquitetura de madeira tem caráter próprio e aparência rústica, com mobiliário básico e acabamentos simples. Não se observam evidências conclusivas de má conservação; o banheiro com cortina e a cozinha aberta têm apresentação modesta.",
       "pontos_positivos": [
-        "Preço bastante abaixo do teto",
-        "Cozinha e camas convencionais"
+        "Arquitetura rústica coerente com o entorno",
+        "Paredes de madeira e piso funcional"
       ],
       "pontos_negativos": [
-        "Deslocamentos e despesas associados à praia não esclarecidos"
+        "Acabamento e mobiliário modestos"
       ],
       "evidencias": [
-        "Reserva: R$ 520",
-        "Descrição e galeria: chalé rústico, sem distância de praia informada"
+        "Galeria: fachada de madeira, escada aberta, armários simples e banheiro revestido"
       ]
     }
   },

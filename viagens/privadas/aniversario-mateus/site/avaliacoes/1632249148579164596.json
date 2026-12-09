@@ -20,107 +20,6 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
-      "nota": 3.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A casa fornece recursos de apoio à praia, mas a cozinha consta como indisponível apesar de aparecer parcialmente nas fotos. Sem confirmação de uso, o almoço cotidiano fica comprometido; os quartos são apertados e água quente e ar-condicionado constam como indisponíveis.",
-      "pontos_positivos": [
-        "Lavadora, Wi-Fi, chuveiro externo e itens básicos declarados"
-      ],
-      "pontos_negativos": [
-        "Cozinha marcada indisponível",
-        "Circulação restrita nos quartos; água quente não oferecida",
-        "Conforto térmico não demonstrado"
-      ],
-      "evidencias": [
-        "comodidades.disponiveis e indisponiveis",
-        "Galeria: quartos e pequeno mosaico de cozinha/sala"
-      ]
-    },
-    "localizacao": {
-      "nota": 7.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "O destaque de praia a poucos passos favorece idas e voltas frequentes e o estacionamento facilita a chegada. Não há distância medida nem confirmação de comércio a pé.",
-      "pontos_positivos": [
-        "Acesso próximo à Praia do Leste declarado",
-        "Estacionamento gratuito"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "anuncio.destaques: Praia do Leste a poucos passos",
-        "texto_complementar: Matinhos"
-      ]
-    },
-    "lazer_convivencia": {
-      "nota": 5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "Churrasqueira e chuveiro externo favorecem encontros simples após a praia, mas não se vê a área de churrasco nem assentos externos; a sala mostrada no mosaico parece limitada para cinco.",
-      "pontos_positivos": [
-        "Churrasqueira declarada",
-        "TV e mesa na área interna"
-      ],
-      "pontos_negativos": [
-        "Área coletiva aparentemente compacta"
-      ],
-      "evidencias": [
-        "comodidades: churrasqueira e TV",
-        "Galeria: mosaico de sala com mesa e sofá"
-      ]
-    },
-    "capacidade_distribuicao": {
-      "nota": 5.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Dois quartos e quatro camas anunciadas permitem dividir o grupo, mas as camas quase ocupam toda a largura dos dormitórios e um único banheiro concentra os banhos.",
-      "pontos_positivos": [
-        "Dois dormitórios separados",
-        "Camas de casal e superfícies adicionais visíveis"
-      ],
-      "pontos_negativos": [
-        "Pouco espaço de circulação",
-        "Um banheiro"
-      ],
-      "evidencias": [
-        "texto_complementar: sete hóspedes, quatro camas e dois quartos",
-        "Galeria: quartos 1 e 2"
-      ]
-    },
-    "conservacao_estetica": {
-      "nota": 4.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Acabamentos domésticos simples, móveis de estilos diversos e banheiro básico; a janela com tijolos visíveis e a organização apertada reduzem a sensação de cuidado visual, sem comprovar problemas estruturais.",
-      "pontos_positivos": [
-        "Banheiro revestido",
-        "Camas com roupa de cama nas fotos"
-      ],
-      "pontos_negativos": [
-        "Visual pouco elaborado e ambientes congestionados"
-      ],
-      "evidencias": [
-        "Galeria: quartos, banheiro e fotos adicionais"
-      ]
-    },
-    "confiabilidade_anuncio": {
-      "nota": 4.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Não há avaliações, o texto é genérico e a anfitriã responde a apenas 20% das consultas, o que dificulta esclarecer a cozinha e outras condições essenciais. A ausência de histórico não demonstra má hospedagem.",
-      "pontos_positivos": [
-        "Preço e horários capturados de forma clara"
-      ],
-      "pontos_negativos": [
-        "Baixa taxa de resposta e descrição pouco informativa",
-        "Cozinha visível parcialmente mas marcada indisponível"
-      ],
-      "evidencias": [
-        "texto_complementar: sem avaliações, resposta em alguns dias ou mais",
-        "comodidades.indisponiveis: Cozinha"
-      ]
-    },
     "custo_beneficio": {
       "nota": 4,
       "confianca": "medio",
@@ -138,6 +37,107 @@
         "reserva.preco_total_brl: 896",
         "regras.checkout_ate: 08:00",
         "Lista de comodidades marca cozinha indisponível"
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 3.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A casa fornece recursos de apoio à praia, mas a cozinha consta como indisponível apesar de aparecer parcialmente nas fotos. Sem confirmação de uso, o almoço cotidiano fica comprometido; os quartos são apertados e água quente e ar-condicionado constam como indisponíveis.",
+      "pontos_positivos": [
+        "Lavadora, Wi-Fi, chuveiro externo e itens básicos declarados"
+      ],
+      "pontos_negativos": [
+        "Cozinha marcada indisponível",
+        "Circulação restrita nos quartos; água quente não oferecida",
+        "Conforto térmico não demonstrado"
+      ],
+      "evidencias": [
+        "comodidades.disponiveis e indisponiveis",
+        "Galeria: quartos e pequeno mosaico de cozinha/sala"
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Churrasqueira e chuveiro externo favorecem encontros simples após a praia, mas não se vê a área de churrasco nem assentos externos; a sala mostrada no mosaico parece limitada para cinco.",
+      "pontos_positivos": [
+        "Churrasqueira declarada",
+        "TV e mesa na área interna"
+      ],
+      "pontos_negativos": [
+        "Área coletiva aparentemente compacta"
+      ],
+      "evidencias": [
+        "comodidades: churrasqueira e TV",
+        "Galeria: mosaico de sala com mesa e sofá"
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Dois quartos e quatro camas anunciadas permitem dividir o grupo, mas as camas quase ocupam toda a largura dos dormitórios e um único banheiro concentra os banhos.",
+      "pontos_positivos": [
+        "Dois dormitórios separados",
+        "Camas de casal e superfícies adicionais visíveis"
+      ],
+      "pontos_negativos": [
+        "Pouco espaço de circulação",
+        "Um banheiro"
+      ],
+      "evidencias": [
+        "texto_complementar: sete hóspedes, quatro camas e dois quartos",
+        "Galeria: quartos 1 e 2"
+      ]
+    },
+    "localizacao_entorno": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O destaque de praia a poucos passos favorece idas e voltas frequentes e o estacionamento facilita a chegada. Não há distância medida nem confirmação de comércio a pé.",
+      "pontos_positivos": [
+        "Acesso próximo à Praia do Leste declarado",
+        "Estacionamento gratuito"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "anuncio.destaques: Praia do Leste a poucos passos",
+        "texto_complementar: Matinhos"
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Não há avaliações, o texto é genérico e a anfitriã responde a apenas 20% das consultas, o que dificulta esclarecer a cozinha e outras condições essenciais. A ausência de histórico não demonstra má hospedagem.",
+      "pontos_positivos": [
+        "Preço e horários capturados de forma clara"
+      ],
+      "pontos_negativos": [
+        "Baixa taxa de resposta e descrição pouco informativa",
+        "Cozinha visível parcialmente mas marcada indisponível"
+      ],
+      "evidencias": [
+        "texto_complementar: sem avaliações, resposta em alguns dias ou mais",
+        "comodidades.indisponiveis: Cozinha"
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Acabamentos domésticos simples, móveis de estilos diversos e banheiro básico; a janela com tijolos visíveis e a organização apertada reduzem a sensação de cuidado visual, sem comprovar problemas estruturais.",
+      "pontos_positivos": [
+        "Banheiro revestido",
+        "Camas com roupa de cama nas fotos"
+      ],
+      "pontos_negativos": [
+        "Visual pouco elaborado e ambientes congestionados"
+      ],
+      "evidencias": [
+        "Galeria: quartos, banheiro e fotos adicionais"
       ]
     }
   },

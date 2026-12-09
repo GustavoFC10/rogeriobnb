@@ -23,7 +23,24 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 697 (R$ 139,40 por pessoa) deixam R$ 303 de margem e entregam lazer próprio substancial e espaço para cinco. A logística de praia incerta diminui o valor para esta viagem específica.",
+      "pontos_positivos": [
+        "Boa margem no orçamento",
+        "Piscina e espaço coletivo relevantes"
+      ],
+      "pontos_negativos": [
+        "Possíveis deslocamentos adicionais para praia"
+      ],
+      "evidencias": [
+        "Reserva: total confirmado R$ 697 para cinco e duas noites",
+        "Galeria e descrição: piscina, três quartos, dois banheiros"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -42,25 +59,7 @@
         "Comodidades: cozinha, geladeira, itens básicos de cozinha, água quente"
       ]
     },
-    "localizacao": {
-      "nota": 3.5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "O ambiente de chácara em Morretes favorece natureza e descanso, mas não há acesso a praia balneável demonstrado; as idas e voltas frequentes ficam pouco sustentadas pela localização.",
-      "pontos_positivos": [
-        "Rios e trilhas declarados",
-        "Estacionamento no local"
-      ],
-      "pontos_negativos": [
-        "Nenhuma praia ou trajeto até ela informado"
-      ],
-      "evidencias": [
-        "Descrição: Mata Atlântica, rios e trilhas",
-        "Localização: Morretes; distância de praia não informada",
-        "Destaque menciona praça Rocha Pombo a curta caminhada"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 8.5,
       "confianca": "medio",
       "provisorio": false,
@@ -79,7 +78,7 @@
         "Descrição: fonte natural e rede de vôlei"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 8,
       "confianca": "medio",
       "provisorio": false,
@@ -98,24 +97,25 @@
         "Galeria: camas, beliches e dois banheiros"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Estética colonial simples, coerente com o ambiente rural, mas interiores escuros, móveis básicos e acabamentos modestos limitam a sensação de cuidado visual. Não se confirma sujeira.",
+    "localizacao_entorno": {
+      "nota": 3.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O ambiente de chácara em Morretes favorece natureza e descanso, mas não há acesso a praia balneável demonstrado; as idas e voltas frequentes ficam pouco sustentadas pela localização.",
       "pontos_positivos": [
-        "Paisagem e área externa visualmente agradáveis",
-        "Estilo rústico coerente"
+        "Rios e trilhas declarados",
+        "Estacionamento no local"
       ],
       "pontos_negativos": [
-        "Interior pouco iluminado em parte das fotos",
-        "Acabamentos e mobiliário modestos"
+        "Nenhuma praia ou trajeto até ela informado"
       ],
       "evidencias": [
-        "Galeria: painéis de madeira, banco simples, banheiros e exterior"
+        "Descrição: Mata Atlântica, rios e trilhas",
+        "Localização: Morretes; distância de praia não informada",
+        "Destaque menciona praça Rocha Pombo a curta caminhada"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -134,21 +134,21 @@
         "Galeria: piscina e quartos"
       ]
     },
-    "custo_beneficio": {
-      "nota": 7,
+    "conservacao_limpeza": {
+      "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 697 (R$ 139,40 por pessoa) deixam R$ 303 de margem e entregam lazer próprio substancial e espaço para cinco. A logística de praia incerta diminui o valor para esta viagem específica.",
+      "justificativa": "Estética colonial simples, coerente com o ambiente rural, mas interiores escuros, móveis básicos e acabamentos modestos limitam a sensação de cuidado visual. Não se confirma sujeira.",
       "pontos_positivos": [
-        "Boa margem no orçamento",
-        "Piscina e espaço coletivo relevantes"
+        "Paisagem e área externa visualmente agradáveis",
+        "Estilo rústico coerente"
       ],
       "pontos_negativos": [
-        "Possíveis deslocamentos adicionais para praia"
+        "Interior pouco iluminado em parte das fotos",
+        "Acabamentos e mobiliário modestos"
       ],
       "evidencias": [
-        "Reserva: total confirmado R$ 697 para cinco e duas noites",
-        "Galeria e descrição: piscina, três quartos, dois banheiros"
+        "Galeria: painéis de madeira, banco simples, banheiros e exterior"
       ]
     }
   },

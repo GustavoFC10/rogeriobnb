@@ -20,7 +20,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 894 (R$ 178,80 por pessoa) compra estrutura interna e lazer de bom nível, mas deixa R$ 106 de margem e não resolve a logística de praia. O desconto é efetivo na captura, não garantido depois.",
+      "pontos_positivos": [
+        "Climatização e área gourmet",
+        "Riacho e natureza sem necessidade de passeio externo"
+      ],
+      "pontos_negativos": [
+        "Preço próximo ao teto",
+        "Preço anterior R$ 1.022, acima do teto; dependência do desconto"
+      ],
+      "evidencias": [
+        "Total com desconto R$ 894, anterior R$ 1.022",
+        "Descrição, fotos e comentários"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 8,
       "confianca": "medio",
       "provisorio": false,
@@ -40,25 +58,7 @@
         "Hóspedes relatam conforto e equipamentos suficientes"
       ]
     },
-    "localizacao": {
-      "nota": 4,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Sítio a 6 km do centro de Morretes com último quilômetro de terra, atraente para natureza, mas pouco conveniente como base para idas e voltas à praia marítima.",
-      "pontos_positivos": [
-        "Acesso rodoviário descrito",
-        "Natureza e tranquilidade"
-      ],
-      "pontos_negativos": [
-        "Localização rural",
-        "Trecho de terra e nenhum acesso à praia demonstrado"
-      ],
-      "evidencias": [
-        "Descrição: 6 km do centro, último km de terra compactada",
-        "Sítio aos pés do Marumbi"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 8.5,
       "confianca": "medio",
       "provisorio": false,
@@ -75,7 +75,7 @@
         "Comentário de agosto de 2026 sobre diversão na churrasqueira"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": true,
@@ -93,23 +93,25 @@
         "Galeria: camas e beliches nos dois quartos"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 8,
+    "localizacao_entorno": {
+      "nota": 4,
       "confianca": "medio",
       "provisorio": true,
-      "justificativa": "Murais de aves, madeira, janelas altas e paleta coerente tornam o imóvel visualmente diferenciado. Relatos de casa nova e estilosa corroboram as imagens; limpeza 4,5 recomenda alguma cautela.",
+      "justificativa": "Sítio a 6 km do centro de Morretes com último quilômetro de terra, atraente para natureza, mas pouco conveniente como base para idas e voltas à praia marítima.",
       "pontos_positivos": [
-        "Arquitetura e arte integradas à natureza",
-        "Acabamentos aparentemente recentes"
+        "Acesso rodoviário descrito",
+        "Natureza e tranquilidade"
       ],
-      "pontos_negativos": [],
+      "pontos_negativos": [
+        "Localização rural",
+        "Trecho de terra e nenhum acesso à praia demonstrado"
+      ],
       "evidencias": [
-        "Galeria: murais e revestimentos coloridos",
-        "Comentários de julho e agosto sobre casa nova",
-        "Texto complementar: limpeza 4,5/5"
+        "Descrição: 6 km do centro, último km de terra compactada",
+        "Sítio aos pés do Marumbi"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
@@ -129,22 +131,20 @@
         "Descrição de dedetização e fauna"
       ]
     },
-    "custo_beneficio": {
-      "nota": 6.5,
+    "conservacao_limpeza": {
+      "nota": 8,
       "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "R$ 894 (R$ 178,80 por pessoa) compra estrutura interna e lazer de bom nível, mas deixa R$ 106 de margem e não resolve a logística de praia. O desconto é efetivo na captura, não garantido depois.",
+      "provisorio": true,
+      "justificativa": "Murais de aves, madeira, janelas altas e paleta coerente tornam o imóvel visualmente diferenciado. Relatos de casa nova e estilosa corroboram as imagens; limpeza 4,5 recomenda alguma cautela.",
       "pontos_positivos": [
-        "Climatização e área gourmet",
-        "Riacho e natureza sem necessidade de passeio externo"
+        "Arquitetura e arte integradas à natureza",
+        "Acabamentos aparentemente recentes"
       ],
-      "pontos_negativos": [
-        "Preço próximo ao teto",
-        "Preço anterior R$ 1.022, acima do teto; dependência do desconto"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Total com desconto R$ 894, anterior R$ 1.022",
-        "Descrição, fotos e comentários"
+        "Galeria: murais e revestimentos coloridos",
+        "Comentários de julho e agosto sobre casa nova",
+        "Texto complementar: limpeza 4,5/5"
       ]
     }
   },

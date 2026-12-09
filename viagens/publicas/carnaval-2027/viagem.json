@@ -1,22 +1,41 @@
 {
   "nome": "Carnaval 2027",
-  "local": "Litoral do Paraná",
+  "local": "Litoral do Paraná e de Santa Catarina até Bombinhas",
   "checkin": "2027-02-06",
   "checkout": "2027-02-09",
   "hospedes": 8,
-  "teto_total_brl": 2400,
+  "teto_total_brl": 3600,
   "imovelDeCapa": "1833720877221401295",
   "tituloDestaque": "Seu Carnaval no litoral.",
   "descricao": "Compare as hospedagens pesquisadas em Guaratuba, Matinhos e Pontal do Paraná para a viagem do grupo.",
   "classificador": true,
-  "exigirChurrasqueira": true,
+  "metodologia": "carnaval-2027-1.0.0",
+  "considerarRiscos": false,
+  "requisitosPorFaixa": {
+    "prata": [
+      { "rotulo": "Churrasqueira", "qualquerDe": ["churrasqueira"], "motivo": "Sem churrasqueira utilizável." },
+      { "rotulo": "Estacionamento", "qualquerDe": ["estacionamento", "garagem"], "motivo": "Sem estacionamento." },
+      { "rotulo": "Wi-Fi ou televisão", "qualquerDe": ["wifi", "tv"], "motivo": "Ausência de Wi-Fi e televisão." }
+    ],
+    "ouro": [
+      { "rotulo": "Wi-Fi", "qualquerDe": ["wifi"], "motivo": "Sem Wi-Fi." },
+      { "rotulo": "Televisão", "qualquerDe": ["tv"], "motivo": "Sem televisão." }
+    ]
+  },
   "pesos": {
-    "estrutura_conforto": 25,
-    "lazer_convivencia": 22,
-    "capacidade_distribuicao": 18,
-    "localizacao": 12,
-    "custo_beneficio": 10,
-    "confiabilidade_anuncio": 8,
-    "conservacao_estetica": 5
+    "infraestrutura_praticidade": 25,
+    "convivencia_lazer": 22,
+    "acomodacao_descanso": 18,
+    "localizacao_entorno": 12,
+    "confiabilidade_hospedagem": 8,
+    "conservacao_limpeza": 5
+  },
+  "nomesCriteriosAnteriores": {
+    "estrutura_conforto": "infraestrutura_praticidade",
+    "lazer_convivencia": "convivencia_lazer",
+    "capacidade_distribuicao": "acomodacao_descanso",
+    "localizacao": "localizacao_entorno",
+    "confiabilidade_anuncio": "confiabilidade_hospedagem",
+    "conservacao_estetica": "conservacao_limpeza"
   }
 }

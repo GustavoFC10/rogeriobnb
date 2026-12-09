@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { classificarImovel, extrasParaClassificacao } from '../src/data/classificacao.mjs';
 import { amenityLabels } from '../src/data/amenities.mjs';
 import { packageData, readJson, refreshProperties, roomUrl } from './banco-imoveis.mjs';
-import { discoverTrips } from './viagens.mjs';
+import { discoverTrips, renomearCriterios } from './viagens.mjs';
 import { join, relative } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
@@ -122,9 +122,11 @@ function readReviews() {
   return results;
 }
 
-function confirmedPrice(record, booking) {
+function confirmedPrice(record, booking, metadata) {
   if (booking?.parametros_confirmados_na_pagina !== true || !Number.isFinite(booking.preco_total_brl)) return null;
-  if (booking.checkin !== record.checkin || booking.checkout !== record.checkout || booking.hospedes_consulta !== record.hospedes_consulta) return null;
+  if (booking.checkin !== (record.checkin ?? metadata.checkin)
+      || booking.checkout !== (record.checkout ?? metadata.checkout)
+      || booking.hospedes_consulta !== (record.hospedes_consulta ?? metadata.hospedes)) return null;
   return booking.preco_total_brl;
 }
 
@@ -160,8 +162,11 @@ const { hospedes, teto_total_brl: tetoTotal } = source.metadados;
 const listings = source.imoveis.map((record) => {
   const id = record.airbnb_id;
   const property = properties.get(id);
-  const review = batches.get(id);
-  const capturedPrice = confirmedPrice(record, packages.get(id)?.reserva);
+  const parecer = batches.get(id);
+  const review = parecer && trip.nomesCriteriosAnteriores
+    ? { ...parecer, criterios: renomearCriterios(parecer.criterios, trip.nomesCriteriosAnteriores) }
+    : parecer;
+  const capturedPrice = confirmedPrice(record, packages.get(id)?.reserva, source.metadados);
   const comodidades = packages.get(id)?.comodidades;
   const reportedAmenities = comodidades?.destaques_normalizados ?? previousAmenities.get(id);
   const amenities = Object.fromEntries(Object.keys(amenityLabels)
@@ -169,7 +174,8 @@ const listings = source.imoveis.map((record) => {
     .map((key) => [key, reportedAmenities[key]]));
   const price = record.preco_total_brl ?? capturedPrice;
   const hasTripPhoto = existsSync(new URL(`fotos/${id}.jpg`, site));
-  const perPerson = record.preco_por_pessoa_brl ?? (price != null && record.hospedes_consulta ? Math.round(price / record.hospedes_consulta * 100) / 100 : null);
+  const guests = record.hospedes_consulta ?? hospedes;
+  const perPerson = record.preco_por_pessoa_brl ?? (price != null && guests ? Math.round(price / guests * 100) / 100 : null);
   if (review) reviews.set(id, { ...review, casos_especiais: review.casos_especiais ?? [] });
   return {
     id,
@@ -192,13 +198,17 @@ const listings = source.imoveis.map((record) => {
     evaluation: review ? {
       eligibility: review.elegibilidade?.status ?? null,
       summary: review.parecer?.resumo ?? null,
-      scores: Object.fromEntries(Object.entries(review.criterios ?? {}).map(([key, value]) => [key, value?.nota ?? null])),
+      scores: Object.fromEntries(Object.entries(review.criterios ?? {})
+        .filter(([key]) => key !== 'custo_beneficio')
+        .map(([key, value]) => [key, value?.nota ?? null])),
       classification: trip.classificador && hospedes > 0 && tetoTotal > 0 ? classificarImovel(review, extrasParaClassificacao(review.extras, reportedAmenities, comodidades), {
         pesos: trip.pesos,
         hospedes,
         tetoTotal,
-        exigirChurrasqueira: trip.exigirChurrasqueira,
-        regraComodidades: trip.regraComodidades,
+        requisitosPorFaixa: trip.requisitosPorFaixa,
+        confirmarRequisitosParaFaixa: trip.confirmarRequisitosParaFaixa,
+        nomesCriteriosAnteriores: trip.nomesCriteriosAnteriores,
+        considerarRiscos: trip.considerarRiscos,
       }) : null,
     } : null,
   };

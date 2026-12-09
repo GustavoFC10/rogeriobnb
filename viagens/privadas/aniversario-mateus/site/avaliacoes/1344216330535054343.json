@@ -20,7 +20,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 858 (R$ 171,60 por pessoa) compram espaço e churrasco coberto, mas deixam apenas R$ 142 de margem para uma casa antiga com acesso à praia pouco esclarecido.",
+      "pontos_positivos": [
+        "Estrutura coletiva e dois banheiros",
+        "Total dentro do teto"
+      ],
+      "pontos_negativos": [
+        "Margem pequena para padrão básico",
+        "Concessões de conforto e deslocamento"
+      ],
+      "evidencias": [
+        "Reserva: total R$ 858 para cinco e duas noites",
+        "Galeria e comentários sobre tamanho, cozinha e distância"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -40,7 +58,44 @@
         "Lista de comodidades e texto complementar"
       ]
     },
-    "localizacao": {
+    "convivencia_lazer": {
+      "nota": 6.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "A garagem coberta com churrasqueira de alvenaria e mesa permite almoços e conversas protegidos da chuva; gramado e sala ampliam as opções, embora a garagem também seja usada por carro.",
+      "pontos_positivos": [
+        "Churrasqueira visível",
+        "Área coberta com mesa",
+        "Gramado e sala com assentos"
+      ],
+      "pontos_negativos": [
+        "Espaço de churrasco compartilhado com estacionamento",
+        "Mobiliário coletivo simples"
+      ],
+      "evidencias": [
+        "Galeria: churrasqueira, mesa, carro, gramado e sofás",
+        "Área de jantar externa declarada"
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três quartos e dois banheiros favorecem cinco pessoas, e a descrição de seis camas indica margem. A divergência com a ficha de uma cama e a ausência de fotos dos quartos impedem confirmar a configuração.",
+      "pontos_positivos": [
+        "Três quartos",
+        "Dois banheiros",
+        "Seis camas e colchões declarados na descrição"
+      ],
+      "pontos_negativos": [
+        "Distribuição e qualidade das camas não verificadas"
+      ],
+      "evidencias": [
+        "Texto complementar: 10 hóspedes, 3 quartos, 1 cama e 2 banheiros",
+        "Descrição: 6 camas, duas de casal, e colchões"
+      ]
+    },
+    "localizacao_entorno": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -60,63 +115,7 @@
         "Comentário 3: um pouco longe da praia; comentário 4: lugar tranquilo"
       ]
     },
-    "lazer_convivencia": {
-      "nota": 6.5,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "A garagem coberta com churrasqueira de alvenaria e mesa permite almoços e conversas protegidos da chuva; gramado e sala ampliam as opções, embora a garagem também seja usada por carro.",
-      "pontos_positivos": [
-        "Churrasqueira visível",
-        "Área coberta com mesa",
-        "Gramado e sala com assentos"
-      ],
-      "pontos_negativos": [
-        "Espaço de churrasco compartilhado com estacionamento",
-        "Mobiliário coletivo simples"
-      ],
-      "evidencias": [
-        "Galeria: churrasqueira, mesa, carro, gramado e sofás",
-        "Área de jantar externa declarada"
-      ]
-    },
-    "capacidade_distribuicao": {
-      "nota": 6.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Três quartos e dois banheiros favorecem cinco pessoas, e a descrição de seis camas indica margem. A divergência com a ficha de uma cama e a ausência de fotos dos quartos impedem confirmar a configuração.",
-      "pontos_positivos": [
-        "Três quartos",
-        "Dois banheiros",
-        "Seis camas e colchões declarados na descrição"
-      ],
-      "pontos_negativos": [
-        "Distribuição e qualidade das camas não verificadas"
-      ],
-      "evidencias": [
-        "Texto complementar: 10 hóspedes, 3 quartos, 1 cama e 2 banheiros",
-        "Descrição: 6 camas, duas de casal, e colchões"
-      ]
-    },
-    "conservacao_estetica": {
-      "nota": 4.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Mobiliário antigo e acabamento rústico com desgaste visível, particularmente na churrasqueira e cozinha. A simplicidade não implica falta de limpeza, que tem avaliação favorável.",
-      "pontos_positivos": [
-        "Limpeza 4,7/5",
-        "Sala organizada"
-      ],
-      "pontos_negativos": [
-        "Acabamentos brutos e desgaste localizado",
-        "Tomadas com falhas relatadas"
-      ],
-      "evidencias": [
-        "Galeria: cozinha com paredes e bancada de acabamento simples, churrasqueira desgastada",
-        "Texto complementar: limpeza 4,7",
-        "Comentário 4"
-      ]
-    },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -136,22 +135,23 @@
         "Comentários 1 a 4"
       ]
     },
-    "custo_beneficio": {
-      "nota": 5.5,
+    "conservacao_limpeza": {
+      "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 858 (R$ 171,60 por pessoa) compram espaço e churrasco coberto, mas deixam apenas R$ 142 de margem para uma casa antiga com acesso à praia pouco esclarecido.",
+      "justificativa": "Mobiliário antigo e acabamento rústico com desgaste visível, particularmente na churrasqueira e cozinha. A simplicidade não implica falta de limpeza, que tem avaliação favorável.",
       "pontos_positivos": [
-        "Estrutura coletiva e dois banheiros",
-        "Total dentro do teto"
+        "Limpeza 4,7/5",
+        "Sala organizada"
       ],
       "pontos_negativos": [
-        "Margem pequena para padrão básico",
-        "Concessões de conforto e deslocamento"
+        "Acabamentos brutos e desgaste localizado",
+        "Tomadas com falhas relatadas"
       ],
       "evidencias": [
-        "Reserva: total R$ 858 para cinco e duas noites",
-        "Galeria e comentários sobre tamanho, cozinha e distância"
+        "Galeria: cozinha com paredes e bancada de acabamento simples, churrasqueira desgastada",
+        "Texto complementar: limpeza 4,7",
+        "Comentário 4"
       ]
     }
   },

@@ -21,7 +21,27 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 480 (R$ 96 por pessoa) deixa R$ 520 de margem e oferece praia muito próxima, três quartos e área coberta. A proposta é muito vantajosa para o roteiro se a estrutura corresponder à oferta, mas a incerteza do anúncio e os itens básicos ausentes impedem tratar a oferta como excepcional.",
+      "pontos_positivos": [
+        "Preço confirmado na captura com desconto de R$ 120",
+        "Praia próxima e ampla capacidade declarada",
+        "Espaço coletivo e estacionamento"
+      ],
+      "pontos_negativos": [
+        "Enxoval e itens básicos podem gerar despesas",
+        "Risco de divergência prática por falta de histórico próprio"
+      ],
+      "evidencias": [
+        "Reserva: de R$ 600 por R$ 480 para cinco e duas noites",
+        "Galeria e descrição de acesso à praia",
+        "Texto complementar sobre histórico do anfitrião"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -42,26 +62,7 @@
         "Descrição integral"
       ]
     },
-    "localizacao": {
-      "nota": 8,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A distância declarada de 150 metros da praia é especialmente favorável à rotina de sair e voltar várias vezes, com possibilidade de almoçar em casa sem carro. A conveniência de mercados e serviços não está documentada, impedindo nota de excelência ampla.",
-      "pontos_positivos": [
-        "Praia anunciada a 150 m",
-        "Acesso à Praia de Ipanema indicado no destaque",
-        "Estacionamento no local declarado"
-      ],
-      "pontos_negativos": [
-        "Comércio próximo e condições do acesso não confirmados"
-      ],
-      "evidencias": [
-        "Título e fotografia com texto de 150 metros",
-        "Destaques do anúncio: Praia de Ipanema",
-        "Galeria: rua de acesso sem pavimentação aparente"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -80,7 +81,7 @@
         "Comodidades: churrasqueira, área de jantar externa e TV"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
@@ -98,25 +99,26 @@
         "Galeria: camas de casal, beliches e cama de solteiro"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5,
+    "localizacao_entorno": {
+      "nota": 8,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "As imagens mostram uma casa de praia antiga e simples, com pisos, paredes e móveis de acabamento básico. Não há evidência suficiente para afirmar degradação grave, mas detalhes de limpeza e conservação não estão bem demonstrados.",
+      "justificativa": "A distância declarada de 150 metros da praia é especialmente favorável à rotina de sair e voltar várias vezes, com possibilidade de almoçar em casa sem carro. A conveniência de mercados e serviços não está documentada, impedindo nota de excelência ampla.",
       "pontos_positivos": [
-        "Paredes e pisos aparentemente funcionais",
-        "Áreas cobertas visualmente utilizáveis"
+        "Praia anunciada a 150 m",
+        "Acesso à Praia de Ipanema indicado no destaque",
+        "Estacionamento no local declarado"
       ],
       "pontos_negativos": [
-        "Mobiliário e acabamentos simples, com aparência de uso",
-        "Pouca cobertura visual dos banheiros"
+        "Comércio próximo e condições do acesso não confirmados"
       ],
       "evidencias": [
-        "Galeria: fachada, quartos, cozinha e pátio",
-        "Ausência de comentários sobre esta acomodação"
+        "Título e fotografia com texto de 150 metros",
+        "Destaques do anúncio: Praia de Ipanema",
+        "Galeria: rua de acesso sem pavimentação aparente"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 3.5,
       "confianca": "medio",
       "provisorio": false,
@@ -136,24 +138,22 @@
         "Dados de anfitrião e regras"
       ]
     },
-    "custo_beneficio": {
-      "nota": 8.5,
+    "conservacao_limpeza": {
+      "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 480 (R$ 96 por pessoa) deixa R$ 520 de margem e oferece praia muito próxima, três quartos e área coberta. A proposta é muito vantajosa para o roteiro se a estrutura corresponder à oferta, mas a incerteza do anúncio e os itens básicos ausentes impedem tratar a oferta como excepcional.",
+      "justificativa": "As imagens mostram uma casa de praia antiga e simples, com pisos, paredes e móveis de acabamento básico. Não há evidência suficiente para afirmar degradação grave, mas detalhes de limpeza e conservação não estão bem demonstrados.",
       "pontos_positivos": [
-        "Preço confirmado na captura com desconto de R$ 120",
-        "Praia próxima e ampla capacidade declarada",
-        "Espaço coletivo e estacionamento"
+        "Paredes e pisos aparentemente funcionais",
+        "Áreas cobertas visualmente utilizáveis"
       ],
       "pontos_negativos": [
-        "Enxoval e itens básicos podem gerar despesas",
-        "Risco de divergência prática por falta de histórico próprio"
+        "Mobiliário e acabamentos simples, com aparência de uso",
+        "Pouca cobertura visual dos banheiros"
       ],
       "evidencias": [
-        "Reserva: de R$ 600 por R$ 480 para cinco e duas noites",
-        "Galeria e descrição de acesso à praia",
-        "Texto complementar sobre histórico do anfitrião"
+        "Galeria: fachada, quartos, cozinha e pátio",
+        "Ausência de comentários sobre esta acomodação"
       ]
     }
   },

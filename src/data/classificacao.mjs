@@ -76,11 +76,7 @@ function comodidadeNaLista(comodidades, padrao) {
 
 export function extrasParaClassificacao(extras, amenities, comodidades) {
   const resultado = { ...extras };
-  for (const campo of [
-    "churrasqueira", "wifi", "tv", "ar_condicionado", "ventilador", "garagem",
-    "cozinha", "geladeira", "piscina", "estacionamento_gratuito", "agua_quente",
-  ]) {
-    const valor = amenities?.[campo];
+  for (const [campo, valor] of Object.entries(amenities ?? {})) {
     if (typeof valor === "boolean") {
       resultado[campo] = typeof resultado[campo] === "boolean" && resultado[campo] !== valor ? null : valor;
     }
@@ -96,26 +92,39 @@ export function extrasParaClassificacao(extras, amenities, comodidades) {
   return resultado;
 }
 
-function qualquerComodidade(...valores) {
+function estadoRequisito({ qualquerDe }, extras) {
+  const valores = qualquerDe.map(campo => Object.hasOwn(extras, campo) ? extras[campo] : null);
   if (valores.includes(true)) return true;
   return valores.every(valor => valor === false) ? false : null;
 }
 
-function regrasMateus(extras) {
-  return [
-    [0, "Ventilador ou ar-condicionado", qualquerComodidade(extras.ventilador, extras.ar_condicionado)],
-    [0, "Estacionamento ou garagem", qualquerComodidade(extras.estacionamento ?? extras.estacionamento_gratuito, extras.garagem)],
-    [0, "Cozinha", extras.cozinha],
-    [0, "Geladeira", extras.geladeira],
-    [1, "Wi-Fi", extras.wifi],
-    [1, "Água quente", extras.agua_quente],
-    [2, "Televisão", extras.tv],
-    [3, "Ar-condicionado", extras.ar_condicionado],
-    [3, "Churrasqueira", extras.churrasqueira],
-  ];
+export function validarRequisitosPorFaixa({ requisitosPorFaixa = {}, confirmarRequisitosParaFaixa }, caminho) {
+  const faixas = RANKS.slice(1);
+  if (!requisitosPorFaixa || typeof requisitosPorFaixa !== "object" || Array.isArray(requisitosPorFaixa)) {
+    throw new Error(`requisitosPorFaixa deve ser um objeto em ${caminho}.`);
+  }
+  for (const [faixa, requisitos] of Object.entries(requisitosPorFaixa)) {
+    if (!faixas.includes(faixa) || !Array.isArray(requisitos)) {
+      throw new Error(`Faixa inválida ou sem lista de requisitos: ${faixa} em ${caminho}.`);
+    }
+    for (const requisito of requisitos) {
+      if (typeof requisito?.rotulo !== "string" || !requisito.rotulo.trim()
+          || !Array.isArray(requisito.qualquerDe) || !requisito.qualquerDe.length
+          || requisito.qualquerDe.some(campo => typeof campo !== "string" || !/^[a-zA-Z][a-zA-Z0-9_]*$/.test(campo))
+          || (requisito.motivo != null && typeof requisito.motivo !== "string")) {
+        throw new Error(`Cada requisito de ${faixa} precisa de rotulo e qualquerDe com campos de comodidades em ${caminho}.`);
+      }
+    }
+  }
+  if (confirmarRequisitosParaFaixa != null && !faixas.slice(0, -1).includes(confirmarRequisitosParaFaixa)) {
+    throw new Error(`confirmarRequisitosParaFaixa deve indicar uma faixa de bronze a diamante em ${caminho}.`);
+  }
 }
 
-export function classificarImovel(avaliacao, extras = {}, { pesos = PESOS, hospedes, tetoTotal, exigirChurrasqueira = false, regraComodidades }) {
+export function classificarImovel(avaliacao, extras = {}, {
+  pesos = PESOS, hospedes, tetoTotal, requisitosPorFaixa = {}, confirmarRequisitosParaFaixa,
+  nomesCriteriosAnteriores = {}, considerarRiscos = true,
+}) {
   const motivos = [];
   const pendencias = [];
   const alertas = [];
@@ -134,10 +143,12 @@ export function classificarImovel(avaliacao, extras = {}, { pesos = PESOS, hospe
         : null;
   }
 
-  const estrutura = notas.estrutura_conforto;
-  const lazer = notas.lazer_convivencia;
-  const capacidade = notas.capacidade_distribuicao;
-  const confiabilidade = notas.confiabilidade_anuncio;
+  const nomeCriterio = nome => nomesCriteriosAnteriores[nome] ?? nome;
+  const fundamentais = ["estrutura_conforto", "lazer_convivencia", "capacidade_distribuicao"].map(nomeCriterio);
+  const confiabilidadeId = nomeCriterio("confiabilidade_anuncio");
+  const [estrutura, lazer, capacidade] = fundamentais.map(id => notas[id]);
+  const confiabilidade = notas[confiabilidadeId];
+  const temCustoBeneficio = Object.hasOwn(pesos, "custo_beneficio");
   const custoBeneficio = notas.custo_beneficio;
 
   const criteriosFundamentais = [
@@ -220,7 +231,7 @@ export function classificarImovel(avaliacao, extras = {}, { pesos = PESOS, hospe
     motivos.push("Confiabilidade muito baixa.");
   }
 
-  if (extras.riscoEssencial === "grave") {
+  if (considerarRiscos && extras.riscoEssencial === "grave") {
     motivos.push("Risco grave em aspecto essencial.");
   }
 
@@ -258,12 +269,8 @@ export function classificarImovel(avaliacao, extras = {}, { pesos = PESOS, hospe
   if (rank != null && rank > 1) {
     const falhasPrata = [];
 
-    for (const criterio of [
-      "estrutura_conforto",
-      "lazer_convivencia",
-      "capacidade_distribuicao",
-      "custo_beneficio",
-    ]) {
+    const exigidos = temCustoBeneficio ? [...fundamentais, "custo_beneficio"] : fundamentais;
+    for (const criterio of exigidos) {
       if (
         notas[criterio] == null ||
         notas[criterio] < 5.5
@@ -276,7 +283,7 @@ export function classificarImovel(avaliacao, extras = {}, { pesos = PESOS, hospe
       !excecaoHistorico &&
       (confiabilidade == null || confiabilidade < 5.5)
     ) {
-      falhasPrata.push("confiabilidade_anuncio");
+      falhasPrata.push(confiabilidadeId);
     }
 
     if (falhasPrata.length) {
@@ -298,35 +305,23 @@ export function classificarImovel(avaliacao, extras = {}, { pesos = PESOS, hospe
 
   // 5. Comodidades e necessidades do grupo.
 
-  if (regraComodidades === "mateus") {
-    const requisitos = regrasMateus(extras);
-    for (const [teto, rotulo, estado] of requisitos) {
-      if (estado === false) limitarRank(teto, `Sem o requisito: ${rotulo}.`);
-    }
-    const incertos = requisitos.filter(([, , estado]) => estado == null).map(([, rotulo]) => rotulo);
-    if (incertos.length) limitarRank(3, `Requisitos do Diamante sem confirmação: ${incertos.join(", ")}.`);
-  } else {
-    if (exigirChurrasqueira && extras.churrasqueira === false) {
-      limitarRank(1, "Sem churrasqueira utilizável.");
-    }
-
-    if (extras.estacionamentoDoisCarros === false) {
-      limitarRank(1, "Sem estacionamento adequado para dois carros.");
-    }
-
-    if (extras.wifi === false && extras.tv === false) {
-      limitarRank(1, "Ausência de Wi-Fi e televisão.");
-    } else {
-      if (extras.wifi === false) limitarRank(2, "Sem Wi-Fi.");
-      if (extras.tv === false) limitarRank(2, "Sem televisão.");
-    }
-
-    if (extras.privacidadeCasal === false) {
-      limitarRank(2, "Privacidade do casal limitada.");
+  const comodidades = { ...extras, estacionamento: extras.estacionamento ?? extras.estacionamento_gratuito };
+  const confirmar = RANKS.indexOf(confirmarRequisitosParaFaixa);
+  const incertos = [];
+  for (const faixa of RANKS.slice(1, -1)) {
+    const nivel = RANKS.indexOf(faixa);
+    for (const requisito of requisitosPorFaixa[faixa] ?? []) {
+      const estado = estadoRequisito(requisito, comodidades);
+      if (estado === false) limitarRank(nivel - 1, requisito.motivo ?? `Sem o requisito: ${requisito.rotulo}.`);
+      if (estado == null && nivel <= confirmar) incertos.push(requisito.rotulo);
     }
   }
+  if (incertos.length) {
+    const faixa = confirmarRequisitosParaFaixa;
+    limitarRank(confirmar - 1, `Requisitos do ${faixa[0].toUpperCase()}${faixa.slice(1)} sem confirmação: ${incertos.join(", ")}.`);
+  }
 
-  if (extras.riscoEssencial === "relevante") {
+  if (considerarRiscos && extras.riscoEssencial === "relevante") {
     limitarRank(1, "Risco relevante ainda não resolvido.");
   }
 
@@ -349,8 +344,7 @@ export function classificarImovel(avaliacao, extras = {}, { pesos = PESOS, hospe
       excecaoHistorico ||
       (confiabilidade != null && confiabilidade >= 6.5)
     ) &&
-    custoBeneficio != null &&
-    custoBeneficio >= 7 &&
+    (!temCustoBeneficio || (custoBeneficio != null && custoBeneficio >= 7)) &&
     Q != null &&
     Q >= minQualidadeOuro;
 
@@ -361,10 +355,8 @@ export function classificarImovel(avaliacao, extras = {}, { pesos = PESOS, hospe
   // 7. Condições excepcionais do Diamante.
 
   const confiancaFundamentalSuficiente = [
-    "estrutura_conforto",
-    "lazer_convivencia",
-    "capacidade_distribuicao",
-    "custo_beneficio",
+    ...fundamentais,
+    ...(temCustoBeneficio ? ["custo_beneficio"] : []),
   ].every(criterio =>
     ["medio", "alto"].includes(
       avaliacao.criterios?.[criterio]?.confianca
@@ -378,7 +370,7 @@ export function classificarImovel(avaliacao, extras = {}, { pesos = PESOS, hospe
       excecaoHistorico ||
       (confiabilidade != null && confiabilidade >= 7)
     ) &&
-    custoBeneficio >= 9 &&
+    (!temCustoBeneficio || custoBeneficio >= 9) &&
     Q >= 8.5 &&
     confiancaFundamentalSuficiente;
 
@@ -393,9 +385,9 @@ export function classificarImovel(avaliacao, extras = {}, { pesos = PESOS, hospe
 
   const ofertaAnomala =
     rank === 4 &&
-    (regraComodidades !== "mateus" || extras.piscina === true) &&
+    (requisitosPorFaixa.colorido ?? []).every(requisito => estadoRequisito(requisito, comodidades) === true) &&
     P != null &&
-    custoBeneficio >= 9.5 &&
+    (!temCustoBeneficio || custoBeneficio >= 9.5) &&
     (
       (P <= tetoIndividual / 3 && Q >= 9) ||
       (P <= tetoIndividual / 2 && Q >= 9.5)
@@ -461,7 +453,7 @@ export function classificarImovel(avaliacao, extras = {}, { pesos = PESOS, hospe
     rank_qualitativo:
       rank == null ? null : RANKS[rank],
 
-    pontuacao_geral: arredondar(S),
+    pontuacao_geral: rank == null ? 0 : arredondar(S),
     qualidade_sem_preco: arredondar(Q),
 
     preco_por_pessoa: arredondar(P),

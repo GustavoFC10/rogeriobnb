@@ -20,7 +20,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "R$ 156 por pessoa deixa R$ 220 de margem, com boa logística de praia e infraestrutura suficiente para refeições simples. A vantagem depende de confirmar acomodação adequada do quinto e aceitar áreas coletivas compactas.",
+      "pontos_positivos": [
+        "Folga de R$ 220",
+        "Praia a pé e estacionamento"
+      ],
+      "pontos_negativos": [
+        "Descanso do quinto hóspede indefinido",
+        "Espaço coletivo limitado"
+      ],
+      "evidencias": [
+        "Preço R$ 780 confirmado",
+        "Galeria e distribuição de camas"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -40,26 +58,7 @@
         "Comodidades"
       ]
     },
-    "localizacao": {
-      "nota": 7.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A praia a cerca de dez minutos a pé e estacionamento gratuito favorecem idas e voltas durante o dia. Há confirmação qualitativa de proximidade por hóspede, mas comércio e percurso exato não foram documentados.",
-      "pontos_positivos": [
-        "Praia a dez minutos a pé declarados",
-        "Estacionamento gratuito",
-        "Hóspede relata local próximo à praia"
-      ],
-      "pontos_negativos": [
-        "Serviços próximos não comprovados"
-      ],
-      "evidencias": [
-        "Destaque Near Praia de Guaratuba",
-        "Avaliação 1",
-        "Título"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -78,7 +77,7 @@
         "Descrição integral"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 3.5,
       "confianca": "alto",
       "provisorio": false,
@@ -96,25 +95,26 @@
         "Galeria: cama e beliche"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6.5,
-      "confianca": "alto",
+    "localizacao_entorno": {
+      "nota": 7.5,
+      "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Acabamentos neutros e básicos, pisos e banheiro aparentam conservação satisfatória; pátio externo é pouco elaborado. A limpeza recebe evidência favorável específica, sem indicar acabamento diferenciado.",
+      "justificativa": "A praia a cerca de dez minutos a pé e estacionamento gratuito favorecem idas e voltas durante o dia. Há confirmação qualitativa de proximidade por hóspede, mas comércio e percurso exato não foram documentados.",
       "pontos_positivos": [
-        "Quarto e cozinha organizados",
-        "Limpeza 5/5 e comentário específico"
+        "Praia a dez minutos a pé declarados",
+        "Estacionamento gratuito",
+        "Hóspede relata local próximo à praia"
       ],
       "pontos_negativos": [
-        "Mobiliário simples",
-        "Pátio de concreto pouco elaborado"
+        "Serviços próximos não comprovados"
       ],
       "evidencias": [
-        "Galeria: quarto, cozinha, banheiro e exterior",
-        "Texto complementar e avaliação 1"
+        "Destaque Near Praia de Guaratuba",
+        "Avaliação 1",
+        "Título"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -135,22 +135,22 @@
         "Distribuição declarada"
       ]
     },
-    "custo_beneficio": {
+    "conservacao_limpeza": {
       "nota": 6.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "R$ 156 por pessoa deixa R$ 220 de margem, com boa logística de praia e infraestrutura suficiente para refeições simples. A vantagem depende de confirmar acomodação adequada do quinto e aceitar áreas coletivas compactas.",
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Acabamentos neutros e básicos, pisos e banheiro aparentam conservação satisfatória; pátio externo é pouco elaborado. A limpeza recebe evidência favorável específica, sem indicar acabamento diferenciado.",
       "pontos_positivos": [
-        "Folga de R$ 220",
-        "Praia a pé e estacionamento"
+        "Quarto e cozinha organizados",
+        "Limpeza 5/5 e comentário específico"
       ],
       "pontos_negativos": [
-        "Descanso do quinto hóspede indefinido",
-        "Espaço coletivo limitado"
+        "Mobiliário simples",
+        "Pátio de concreto pouco elaborado"
       ],
       "evidencias": [
-        "Preço R$ 780 confirmado",
-        "Galeria e distribuição de camas"
+        "Galeria: quarto, cozinha, banheiro e exterior",
+        "Texto complementar e avaliação 1"
       ]
     }
   },

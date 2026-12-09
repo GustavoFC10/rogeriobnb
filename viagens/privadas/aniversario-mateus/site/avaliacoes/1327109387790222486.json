@@ -19,7 +19,24 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "R$ 900 (R$ 180 por pessoa) compra proximidade da praia e três dormitórios, mas deixa apenas R$ 100 de margem. A estrutura coletiva e os quartos pouco demonstrados e o enxoval por conta própria enfraquecem a vantagem.",
+      "pontos_positivos": [
+        "Localização favorável e divisão anunciada"
+      ],
+      "pontos_negativos": [
+        "Margem de R$ 100",
+        "Enxoval e funcionamento de ambientes por confirmar"
+      ],
+      "evidencias": [
+        "Reserva: R$ 900 para cinco, duas noites",
+        "Descrição: sacada com churrasqueira, três quartos e ausência de enxoval"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "baixo",
       "provisorio": true,
@@ -39,24 +56,7 @@
         "Descrição: três quartos, banheiro e utensílios; comodidades"
       ]
     },
-    "localizacao": {
-      "nota": 8,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A distância declarada de 60 m favorece muito as idas e voltas e a redução do uso do carro. Não há confirmação própria do trajeto nem do acesso ao comércio, e a vaga anunciada é na rua.",
-      "pontos_positivos": [
-        "Praia muito próxima segundo descrição",
-        "Estacionamento gratuito na rua declarado"
-      ],
-      "pontos_negativos": [
-        "Rota real e comércio não verificados"
-      ],
-      "evidencias": [
-        "Descrição integral: Albatroz, 60 m da praia",
-        "Comodidades: acesso à praia, estacionamento na rua"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6,
       "confianca": "baixo",
       "provisorio": true,
@@ -75,7 +75,7 @@
         "Galeria: cozinha, bancada, mesa parcial e área externa"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6.5,
       "confianca": "baixo",
       "provisorio": true,
@@ -94,24 +94,24 @@
         "Descrição: sem roupa de cama, travesseiros e toalhas; galeria: fachada de vários pavimentos"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5.5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "Piso amadeirado e bancada clara deixam a cozinha com aspecto funcional, mas há superfícies externas de concreto bruto e armazenamento exposto. A galeria não permite avaliar conservação dos espaços de dormir e banho.",
+    "localizacao_entorno": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A distância declarada de 60 m favorece muito as idas e voltas e a redução do uso do carro. Não há confirmação própria do trajeto nem do acesso ao comércio, e a vaga anunciada é na rua.",
       "pontos_positivos": [
-        "Cozinha com acabamento interno aparentemente regular",
-        "Piso e bancadas visíveis organizados de modo simples"
+        "Praia muito próxima segundo descrição",
+        "Estacionamento gratuito na rua declarado"
       ],
       "pontos_negativos": [
-        "Exterior pouco acabado",
-        "Dormitórios e banheiro sem imagens"
+        "Rota real e comércio não verificados"
       ],
       "evidencias": [
-        "Galeria: fachada, pátio e duas fotos internas da cozinha"
+        "Descrição integral: Albatroz, 60 m da praia",
+        "Comodidades: acesso à praia, estacionamento na rua"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -130,21 +130,21 @@
         "Galeria: cinco fotos; descrição integral"
       ]
     },
-    "custo_beneficio": {
+    "conservacao_limpeza": {
       "nota": 5.5,
-      "confianca": "medio",
+      "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "R$ 900 (R$ 180 por pessoa) compra proximidade da praia e três dormitórios, mas deixa apenas R$ 100 de margem. A estrutura coletiva e os quartos pouco demonstrados e o enxoval por conta própria enfraquecem a vantagem.",
+      "justificativa": "Piso amadeirado e bancada clara deixam a cozinha com aspecto funcional, mas há superfícies externas de concreto bruto e armazenamento exposto. A galeria não permite avaliar conservação dos espaços de dormir e banho.",
       "pontos_positivos": [
-        "Localização favorável e divisão anunciada"
+        "Cozinha com acabamento interno aparentemente regular",
+        "Piso e bancadas visíveis organizados de modo simples"
       ],
       "pontos_negativos": [
-        "Margem de R$ 100",
-        "Enxoval e funcionamento de ambientes por confirmar"
+        "Exterior pouco acabado",
+        "Dormitórios e banheiro sem imagens"
       ],
       "evidencias": [
-        "Reserva: R$ 900 para cinco, duas noites",
-        "Descrição: sacada com churrasqueira, três quartos e ausência de enxoval"
+        "Galeria: fachada, pátio e duas fotos internas da cozinha"
       ]
     }
   },

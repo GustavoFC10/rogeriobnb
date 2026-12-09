@@ -8,7 +8,7 @@ Parâmetros da viagem:
 - Check-in: 06/02/2027.
 - Check-out: 09/02/2027.
 - Hóspedes: 8 pessoas.
-- Orçamento máximo: R$ 2.400 pelo período completo.
+- Orçamento máximo: R$ 3.600 pelo período completo.
 
 ## Objetivo
 

@@ -21,7 +21,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "R$ 704 (R$ 140,80 por pessoa) dão margem de R$ 296 e oferecem espaço coletivo e três quartos. Entretanto, o acesso à praia é desconhecido, impedindo confirmar se o custo da logística preserva a vantagem para esta viagem.",
+      "pontos_positivos": [
+        "Valor dentro do teto com margem",
+        "Três quartos e espaços de convivência"
+      ],
+      "pontos_negativos": [
+        "Benefício para rotina de praia não demonstrado",
+        "Possíveis despesas de deslocamento não estimáveis"
+      ],
+      "evidencias": [
+        "Reserva: total atualizado de R$ 704 após desconto",
+        "Descrição e galeria: área de churrasco e cozinha",
+        "Localização sem dados de praia"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -42,22 +61,7 @@
         "Comodidades: água quente e ar-condicionado não inclusos"
       ]
     },
-    "localizacao": {
-      "nota": null,
-      "confianca": "insuficiente",
-      "provisorio": true,
-      "justificativa": "A propriedade é descrita como sítio em Antonina, com mata e estacionamento, mas não há distância até praia, comércio ou informação de acesso que permita avaliar a rotina de idas e voltas sem inventar deslocamentos.",
-      "pontos_positivos": [
-        "Ambiente arborizado e estacionamento coberto declarados"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Localização: Antonina, sem coordenadas ou distância de praia",
-        "Galeria: entorno arborizado",
-        "Descrição: casa de sítio"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -77,7 +81,7 @@
         "Comodidades: TV não inclusa"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -96,24 +100,22 @@
         "Galeria: cama de casal e banheiro com box"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A casa tem aparência simples, com pisos cerâmicos, cozinha e banheiro revestidos e entorno verde agradável. O mobiliário é básico e alguns acabamentos são modestos; sem avaliações, não há corroboração independente da conservação.",
+    "localizacao_entorno": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "A propriedade é descrita como sítio em Antonina, com mata e estacionamento, mas não há distância até praia, comércio ou informação de acesso que permita avaliar a rotina de idas e voltas sem inventar deslocamentos.",
       "pontos_positivos": [
-        "Ambientes claros e piso cerâmico",
-        "Área verde visualmente agradável"
+        "Ambiente arborizado e estacionamento coberto declarados"
       ],
-      "pontos_negativos": [
-        "Acabamentos e mobiliário modestos"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria: fachada, gramado, cozinha, banheiro revestido e sofá simples",
-        "Anúncio novo sem avaliações"
+        "Localização: Antonina, sem coordenadas ou distância de praia",
+        "Galeria: entorno arborizado",
+        "Descrição: casa de sítio"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -133,23 +135,21 @@
         "Regras: horários ausentes"
       ]
     },
-    "custo_beneficio": {
-      "nota": 5.5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "R$ 704 (R$ 140,80 por pessoa) dão margem de R$ 296 e oferecem espaço coletivo e três quartos. Entretanto, o acesso à praia é desconhecido, impedindo confirmar se o custo da logística preserva a vantagem para esta viagem.",
+    "conservacao_limpeza": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A casa tem aparência simples, com pisos cerâmicos, cozinha e banheiro revestidos e entorno verde agradável. O mobiliário é básico e alguns acabamentos são modestos; sem avaliações, não há corroboração independente da conservação.",
       "pontos_positivos": [
-        "Valor dentro do teto com margem",
-        "Três quartos e espaços de convivência"
+        "Ambientes claros e piso cerâmico",
+        "Área verde visualmente agradável"
       ],
       "pontos_negativos": [
-        "Benefício para rotina de praia não demonstrado",
-        "Possíveis despesas de deslocamento não estimáveis"
+        "Acabamentos e mobiliário modestos"
       ],
       "evidencias": [
-        "Reserva: total atualizado de R$ 704 após desconto",
-        "Descrição e galeria: área de churrasco e cozinha",
-        "Localização sem dados de praia"
+        "Galeria: fachada, gramado, cozinha, banheiro revestido e sofá simples",
+        "Anúncio novo sem avaliações"
       ]
     }
   },

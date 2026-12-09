@@ -20,7 +20,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 932 (R$ 186,40 por pessoa) deixa apenas R$ 68 de margem. Piscina e jardim agregam valor às tardes, mas a estrutura doméstica simples, o banho sem água quente anunciada e as manobras compartilhadas tornam a oferta apenas moderadamente atraente.",
+      "pontos_positivos": [
+        "Piscina e jardim justificam parte do preço",
+        "Cozinha permite economizar nas refeições"
+      ],
+      "pontos_negativos": [
+        "Pouca margem no teto",
+        "Concessões de conforto e logística"
+      ],
+      "evidencias": [
+        "Reserva: R$ 932 confirmados para cinco e duas noites.",
+        "Galeria da piscina e dormitórios; relato sobre estacionamento e cozinha."
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -40,25 +58,7 @@
         "Comodidades: água quente e itens básicos indisponíveis."
       ]
     },
-    "localizacao": {
-      "nota": 5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "A região litorânea é pertinente, mas o destaque sugere deslocamento de carro até Caiobá e o estacionamento compartilhado pode dificultar as saídas repetidas. Não há medida de acesso à praia nem comércio identificado.",
-      "pontos_positivos": [
-        "Estacionamento no terreno",
-        "Praia Brava de Caiobá mencionada no destaque"
-      ],
-      "pontos_negativos": [
-        "Manobras dependentes de outros veículos conforme relato"
-      ],
-      "evidencias": [
-        "Destaque: Praia Brava a curta distância de carro.",
-        "Comentário: carros da Copel e de outros hóspedes podem bloquear a saída.",
-        "Localização: Matinhos, sem bairro ou distância precisa."
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
@@ -78,7 +78,7 @@
         "Comodidades: piscina e Wi-Fi, TV indisponível."
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -97,24 +97,25 @@
         "Comentário confirma várias camas."
       ]
     },
-    "conservacao_estetica": {
+    "localizacao_entorno": {
       "nota": 5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Os interiores são utilitários, com pisos aparentemente íntegros, mobiliário básico e iluminação exposta. A área verde é agradável, mas a pavimentação junto à piscina e a viga apresentam marcas de uso.",
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A região litorânea é pertinente, mas o destaque sugere deslocamento de carro até Caiobá e o estacionamento compartilhado pode dificultar as saídas repetidas. Não há medida de acesso à praia nem comércio identificado.",
       "pontos_positivos": [
-        "Jardim visualmente agradável",
-        "Pisos internos aparentemente funcionais"
+        "Estacionamento no terreno",
+        "Praia Brava de Caiobá mencionada no destaque"
       ],
       "pontos_negativos": [
-        "Acabamentos simples e móveis pouco diferenciados",
-        "Marcas aparentes na viga e piso externo"
+        "Manobras dependentes de outros veículos conforme relato"
       ],
       "evidencias": [
-        "Galeria: viga escurecida em pontos, pedras externas irregulares e camas de madeira simples."
+        "Destaque: Praia Brava a curta distância de carro.",
+        "Comentário: carros da Copel e de outros hóspedes podem bloquear a saída.",
+        "Localização: Matinhos, sem bairro ou distância precisa."
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -133,22 +134,21 @@
         "Descrição integral de uma frase."
       ]
     },
-    "custo_beneficio": {
-      "nota": 5.5,
+    "conservacao_limpeza": {
+      "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 932 (R$ 186,40 por pessoa) deixa apenas R$ 68 de margem. Piscina e jardim agregam valor às tardes, mas a estrutura doméstica simples, o banho sem água quente anunciada e as manobras compartilhadas tornam a oferta apenas moderadamente atraente.",
+      "justificativa": "Os interiores são utilitários, com pisos aparentemente íntegros, mobiliário básico e iluminação exposta. A área verde é agradável, mas a pavimentação junto à piscina e a viga apresentam marcas de uso.",
       "pontos_positivos": [
-        "Piscina e jardim justificam parte do preço",
-        "Cozinha permite economizar nas refeições"
+        "Jardim visualmente agradável",
+        "Pisos internos aparentemente funcionais"
       ],
       "pontos_negativos": [
-        "Pouca margem no teto",
-        "Concessões de conforto e logística"
+        "Acabamentos simples e móveis pouco diferenciados",
+        "Marcas aparentes na viga e piso externo"
       ],
       "evidencias": [
-        "Reserva: R$ 932 confirmados para cinco e duas noites.",
-        "Galeria da piscina e dormitórios; relato sobre estacionamento e cozinha."
+        "Galeria: viga escurecida em pontos, pedras externas irregulares e camas de madeira simples."
       ]
     }
   },

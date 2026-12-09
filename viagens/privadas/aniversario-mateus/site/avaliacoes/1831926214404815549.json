@@ -21,7 +21,24 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 740 (R$ 148 por pessoa) deixam R$ 260 de margem. A conservação e a cozinha são adequadas ao preço, mas a falta de lugares para dormir demonstrados e a localização pouco especificada comprometem a vantagem para cinco.",
+      "pontos_positivos": [
+        "Preço abaixo do teto",
+        "Cozinha e sala utilizáveis"
+      ],
+      "pontos_negativos": [
+        "Possível necessidade de colchões adicionais"
+      ],
+      "evidencias": [
+        "Reserva: total R$ 740, parâmetros confirmados.",
+        "Galeria dos quartos, cozinha e sala."
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -40,22 +57,7 @@
         "Comodidades: cozinha, água quente, itens básicos; ar-condicionado indisponível."
       ]
     },
-    "localizacao": {
-      "nota": 5.5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "O acesso a praia próxima é anunciado, e o estacionamento facilita deslocamentos. Sem balneário, distância ou percurso, não há como confirmar a praticidade das idas e voltas ou o acesso a mercados.",
-      "pontos_positivos": [
-        "Acesso à praia declarado",
-        "Estacionamento gratuito"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Localização: Pontal do Paraná; comodidade acesso à praia próxima.",
-        "Galeria: pátio frontal com portão."
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -72,7 +74,7 @@
         "Galeria: sala com sofás de dois e três lugares, TV e pátio frontal pavimentado."
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 3.5,
       "confianca": "medio",
       "provisorio": false,
@@ -89,22 +91,22 @@
         "Cabeçalho: seis hóspedes, duas camas, dois quartos, um banheiro."
       ]
     },
-    "conservacao_estetica": {
-      "nota": 7,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Os ambientes parecem limpos, organizados e com revestimentos e mobiliário em bom estado aparente. A decoração é simples, e o banheiro tem acabamento funcional sem sinais evidentes de deterioração nas fotos.",
+    "localizacao_entorno": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O acesso a praia próxima é anunciado, e o estacionamento facilita deslocamentos. Sem balneário, distância ou percurso, não há como confirmar a praticidade das idas e voltas ou o acesso a mercados.",
       "pontos_positivos": [
-        "Pisos e paredes claros e cuidados",
-        "Móveis organizados",
-        "Pátio pavimentado"
+        "Acesso à praia declarado",
+        "Estacionamento gratuito"
       ],
       "pontos_negativos": [],
       "evidencias": [
-        "Galeria: sala, cozinha, dois quartos, banheiro e fachada."
+        "Localização: Pontal do Paraná; comodidade acesso à praia próxima.",
+        "Galeria: pátio frontal com portão."
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -122,21 +124,19 @@
         "Galeria e cabeçalho de capacidade."
       ]
     },
-    "custo_beneficio": {
-      "nota": 5,
+    "conservacao_limpeza": {
+      "nota": 7,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 740 (R$ 148 por pessoa) deixam R$ 260 de margem. A conservação e a cozinha são adequadas ao preço, mas a falta de lugares para dormir demonstrados e a localização pouco especificada comprometem a vantagem para cinco.",
+      "justificativa": "Os ambientes parecem limpos, organizados e com revestimentos e mobiliário em bom estado aparente. A decoração é simples, e o banheiro tem acabamento funcional sem sinais evidentes de deterioração nas fotos.",
       "pontos_positivos": [
-        "Preço abaixo do teto",
-        "Cozinha e sala utilizáveis"
+        "Pisos e paredes claros e cuidados",
+        "Móveis organizados",
+        "Pátio pavimentado"
       ],
-      "pontos_negativos": [
-        "Possível necessidade de colchões adicionais"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Reserva: total R$ 740, parâmetros confirmados.",
-        "Galeria dos quartos, cozinha e sala."
+        "Galeria: sala, cozinha, dois quartos, banheiro e fachada."
       ]
     }
   },

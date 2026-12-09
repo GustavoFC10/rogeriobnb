@@ -20,7 +20,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Por R$ 828 (R$ 165,60 por pessoa), a localização, dois banheiros e área coberta oferecem utilidade real, mas o preço ainda consome boa parte do teto para um imóvel de acabamento básico e cozinha pouco documentada.",
+      "pontos_positivos": [
+        "R$ 172 abaixo do teto",
+        "Boa logística e espaço coletivo coberto"
+      ],
+      "pontos_negativos": [
+        "Qualidade aparente modesta para o valor",
+        "Taxas não discriminadas"
+      ],
+      "evidencias": [
+        "Reserva capturada: R$ 828 para cinco e duas noites",
+        "Descrição: 800 m da praia",
+        "Galeria: varanda e dois banheiros"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -40,23 +59,7 @@
         "Comodidades: água quente, lavanderia e itens básicos"
       ]
     },
-    "localizacao": {
-      "nota": 7,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Os 800 m declarados até a praia e a proximidade de mercados favorecem almoço em casa e retornos frequentes, embora não seja uma posição imediata à areia. A garagem facilita deslocamentos adicionais.",
-      "pontos_positivos": [
-        "Praia a 800 m declarados",
-        "Centro, mercados e farmácias próximos segundo anfitrião",
-        "Garagem para até quatro carros declarada"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Descrição integral: 800 metros da praia, próxima ao centro, mercados e farmácias",
-        "Título: Praia de Leste; cidade Pontal do Paraná"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -74,7 +77,7 @@
         "Comodidades: TV e Wi-Fi"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -93,24 +96,23 @@
         "Galeria: cama azul em um quarto e duas superfícies de dormir no outro"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 4.5,
+    "localizacao_entorno": {
+      "nota": 7,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "O interior tem pisos e paredes de aparência funcional, mas a área externa apresenta acabamento bruto, superfícies manchadas e mobiliário modesto. A simplicidade não demonstra falta de higiene, porém o conjunto é pouco cuidado visualmente.",
+      "justificativa": "Os 800 m declarados até a praia e a proximidade de mercados favorecem almoço em casa e retornos frequentes, embora não seja uma posição imediata à areia. A garagem facilita deslocamentos adicionais.",
       "pontos_positivos": [
-        "Pisos internos aparentemente íntegros",
-        "Banheiros revestidos"
+        "Praia a 800 m declarados",
+        "Centro, mercados e farmácias próximos segundo anfitrião",
+        "Garagem para até quatro carros declarada"
       ],
-      "pontos_negativos": [
-        "Acabamentos externos rudimentares",
-        "Manchas visíveis em paredes e piso externo"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria: pátio, cobertura aparente, churrasqueira sem acabamento refinado e móveis plásticos"
+        "Descrição integral: 800 metros da praia, próxima ao centro, mercados e farmácias",
+        "Título: Praia de Leste; cidade Pontal do Paraná"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -129,23 +131,21 @@
         "Anfitrião: começou em 2026"
       ]
     },
-    "custo_beneficio": {
-      "nota": 6,
+    "conservacao_limpeza": {
+      "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Por R$ 828 (R$ 165,60 por pessoa), a localização, dois banheiros e área coberta oferecem utilidade real, mas o preço ainda consome boa parte do teto para um imóvel de acabamento básico e cozinha pouco documentada.",
+      "justificativa": "O interior tem pisos e paredes de aparência funcional, mas a área externa apresenta acabamento bruto, superfícies manchadas e mobiliário modesto. A simplicidade não demonstra falta de higiene, porém o conjunto é pouco cuidado visualmente.",
       "pontos_positivos": [
-        "R$ 172 abaixo do teto",
-        "Boa logística e espaço coletivo coberto"
+        "Pisos internos aparentemente íntegros",
+        "Banheiros revestidos"
       ],
       "pontos_negativos": [
-        "Qualidade aparente modesta para o valor",
-        "Taxas não discriminadas"
+        "Acabamentos externos rudimentares",
+        "Manchas visíveis em paredes e piso externo"
       ],
       "evidencias": [
-        "Reserva capturada: R$ 828 para cinco e duas noites",
-        "Descrição: 800 m da praia",
-        "Galeria: varanda e dois banheiros"
+        "Galeria: pátio, cobertura aparente, churrasqueira sem acabamento refinado e móveis plásticos"
       ]
     }
   },

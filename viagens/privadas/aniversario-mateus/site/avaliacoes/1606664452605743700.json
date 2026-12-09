@@ -21,107 +21,6 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
-      "nota": 4.5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "Cozinha, TV, Wi-Fi e ducha externa são declarados e dão base à rotina, mas água quente e itens básicos constam como indisponíveis. Sem fotos úteis, não é possível avaliar mobiliário, ventilação ou equipamentos de cozinha para cinco.",
-      "pontos_positivos": [
-        "Cozinha, Wi-Fi e TV declarados",
-        "Ducha externa declarada"
-      ],
-      "pontos_negativos": [
-        "Água quente e itens básicos não inclusos"
-      ],
-      "evidencias": [
-        "Descrição e lista de nove comodidades disponíveis",
-        "Lista de indisponíveis: água quente, itens básicos, ar-condicionado",
-        "Galeria em branco"
-      ]
-    },
-    "localizacao": {
-      "nota": 5.5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "A caminhada declarada de cerca de 25 minutos até a Praia do Leste é utilizável, mas pouco prática para repetidos retornos durante o dia. Estacionamento no local pode facilitar deslocamentos; não há informação específica de comércio próximo.",
-      "pontos_positivos": [
-        "Acesso à praia declarado",
-        "Estacionamento gratuito no local"
-      ],
-      "pontos_negativos": [
-        "Caminhada de cerca de 25 minutos até a praia indicada"
-      ],
-      "evidencias": [
-        "Destaque: Praia do Leste a cerca de 25 minutos a pé",
-        "Comodidades: acesso à praia e estacionamento"
-      ]
-    },
-    "lazer_convivencia": {
-      "nota": 6.5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "Piscina compartilhada e churrasqueira pequena podem tornar as tardes mais agradáveis, com TV como alternativa interna. A piscina não é privativa, a churrasqueira tem porte limitado declarado e nenhuma foto permite verificar assentos, dimensões ou regras de uso.",
-      "pontos_positivos": [
-        "Piscina compartilhada",
-        "Churrasqueira",
-        "TV e Wi-Fi"
-      ],
-      "pontos_negativos": [
-        "Piscina compartilhada restringe exclusividade",
-        "Churrasqueira pequena declarada"
-      ],
-      "evidencias": [
-        "Descrição integral: piscina compartilhada e churrasqueira pequena",
-        "Lista de comodidades confirma piscina e churrasqueira"
-      ]
-    },
-    "capacidade_distribuicao": {
-      "nota": 6,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "Dois quartos e cinco camas anunciados sugerem uma distribuição potencialmente suficiente, mas tipos de camas, localização e espaço de circulação são desconhecidos. Um banheiro cria gargalo provável após a praia.",
-      "pontos_positivos": [
-        "Dois quartos e cinco camas declarados"
-      ],
-      "pontos_negativos": [
-        "Um banheiro"
-      ],
-      "evidencias": [
-        "Texto complementar: 6 hóspedes, 2 quartos, 5 camas, 1 banheiro",
-        "Sem distribuição detalhada ou imagens utilizáveis"
-      ]
-    },
-    "conservacao_estetica": {
-      "nota": null,
-      "confianca": "insuficiente",
-      "provisorio": true,
-      "justificativa": "A captura da galeria está em branco, sem imagens úteis do imóvel, e não há relatos de hóspedes. Não há base para julgar conservação ou estética; a falha de captura não constitui defeito do imóvel.",
-      "pontos_positivos": [],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Imagem anexada: interface sem fotos carregadas",
-        "Anúncio sem avaliações"
-      ]
-    },
-    "confiabilidade_anuncio": {
-      "nota": 4.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "O título anuncia mínimo de cinco noites para o ano novo enquanto a captura oferece duas noites nas datas da viagem; o alcance temporal dessa regra precisa ser confirmado. A ausência de avaliações limita a corroboração; a falha da galeria não foi usada como demérito do anúncio.",
-      "pontos_positivos": [
-        "Oferta com parâmetros explícitos",
-        "Anfitriã responde em até um dia"
-      ],
-      "pontos_negativos": [
-        "Regra de estadia mínima ambígua para as datas",
-        "Sem avaliações do imóvel"
-      ],
-      "evidencias": [
-        "Título: mín de 5 noites",
-        "Texto complementar: duas noites de 8 a 10/01, R$ 958, botão Reservar",
-        "Anfitriã: 83% de resposta, 10 meses"
-      ]
-    },
     "custo_beneficio": {
       "nota": 5,
       "confianca": "baixo",
@@ -140,6 +39,107 @@
         "Total confirmado na página: R$ 958",
         "Título menciona cinco noites para ano novo; oferta de duas noites exibida",
         "Descrição e comodidades"
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 4.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Cozinha, TV, Wi-Fi e ducha externa são declarados e dão base à rotina, mas água quente e itens básicos constam como indisponíveis. Sem fotos úteis, não é possível avaliar mobiliário, ventilação ou equipamentos de cozinha para cinco.",
+      "pontos_positivos": [
+        "Cozinha, Wi-Fi e TV declarados",
+        "Ducha externa declarada"
+      ],
+      "pontos_negativos": [
+        "Água quente e itens básicos não inclusos"
+      ],
+      "evidencias": [
+        "Descrição e lista de nove comodidades disponíveis",
+        "Lista de indisponíveis: água quente, itens básicos, ar-condicionado",
+        "Galeria em branco"
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Piscina compartilhada e churrasqueira pequena podem tornar as tardes mais agradáveis, com TV como alternativa interna. A piscina não é privativa, a churrasqueira tem porte limitado declarado e nenhuma foto permite verificar assentos, dimensões ou regras de uso.",
+      "pontos_positivos": [
+        "Piscina compartilhada",
+        "Churrasqueira",
+        "TV e Wi-Fi"
+      ],
+      "pontos_negativos": [
+        "Piscina compartilhada restringe exclusividade",
+        "Churrasqueira pequena declarada"
+      ],
+      "evidencias": [
+        "Descrição integral: piscina compartilhada e churrasqueira pequena",
+        "Lista de comodidades confirma piscina e churrasqueira"
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Dois quartos e cinco camas anunciados sugerem uma distribuição potencialmente suficiente, mas tipos de camas, localização e espaço de circulação são desconhecidos. Um banheiro cria gargalo provável após a praia.",
+      "pontos_positivos": [
+        "Dois quartos e cinco camas declarados"
+      ],
+      "pontos_negativos": [
+        "Um banheiro"
+      ],
+      "evidencias": [
+        "Texto complementar: 6 hóspedes, 2 quartos, 5 camas, 1 banheiro",
+        "Sem distribuição detalhada ou imagens utilizáveis"
+      ]
+    },
+    "localizacao_entorno": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A caminhada declarada de cerca de 25 minutos até a Praia do Leste é utilizável, mas pouco prática para repetidos retornos durante o dia. Estacionamento no local pode facilitar deslocamentos; não há informação específica de comércio próximo.",
+      "pontos_positivos": [
+        "Acesso à praia declarado",
+        "Estacionamento gratuito no local"
+      ],
+      "pontos_negativos": [
+        "Caminhada de cerca de 25 minutos até a praia indicada"
+      ],
+      "evidencias": [
+        "Destaque: Praia do Leste a cerca de 25 minutos a pé",
+        "Comodidades: acesso à praia e estacionamento"
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O título anuncia mínimo de cinco noites para o ano novo enquanto a captura oferece duas noites nas datas da viagem; o alcance temporal dessa regra precisa ser confirmado. A ausência de avaliações limita a corroboração; a falha da galeria não foi usada como demérito do anúncio.",
+      "pontos_positivos": [
+        "Oferta com parâmetros explícitos",
+        "Anfitriã responde em até um dia"
+      ],
+      "pontos_negativos": [
+        "Regra de estadia mínima ambígua para as datas",
+        "Sem avaliações do imóvel"
+      ],
+      "evidencias": [
+        "Título: mín de 5 noites",
+        "Texto complementar: duas noites de 8 a 10/01, R$ 958, botão Reservar",
+        "Anfitriã: 83% de resposta, 10 meses"
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "A captura da galeria está em branco, sem imagens úteis do imóvel, e não há relatos de hóspedes. Não há base para julgar conservação ou estética; a falha de captura não constitui defeito do imóvel.",
+      "pontos_positivos": [],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Imagem anexada: interface sem fotos carregadas",
+        "Anúncio sem avaliações"
       ]
     }
   },

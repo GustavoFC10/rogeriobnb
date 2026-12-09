@@ -21,7 +21,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 3.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 959 (R$ 191,80 por pessoa) consomem quase todo o teto por um estúdio limpo e funcional, mas com arranjo de dormir muito limitado e caminhada longa até a praia. A churrasqueira não compensa essas concessões para cinco.",
+      "pontos_positivos": [
+        "Limpeza e churrasqueira privativa declarada"
+      ],
+      "pontos_negativos": [
+        "Margem de apenas R$ 41",
+        "Distribuição insuficientemente demonstrada para cinco e praia distante a pé"
+      ],
+      "evidencias": [
+        "Reserva: R$ 959",
+        "Descrição: cama de casal e colchão",
+        "Destaque: Praia Central a 35 minutos a pé"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -43,26 +61,7 @@
         "Lista de comodidades: água quente indisponível"
       ]
     },
-    "localizacao": {
-      "nota": 5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Comércio próximo ajuda no preparo do almoço, porém a caminhada de cerca de 35 minutos até a Praia Central é pouco conveniente para ir e voltar várias vezes. O trajeto de carro e a distância de outras praias não estão comprovados.",
-      "pontos_positivos": [
-        "Mercados próximos relatados",
-        "Acesso fácil ao imóvel segundo hóspedes"
-      ],
-      "pontos_negativos": [
-        "Praia Central a cerca de 35 minutos a pé",
-        "Rua de terra visível na galeria"
-      ],
-      "evidencias": [
-        "Destaque do anúncio: 35 minutos a pé à Praia Central",
-        "Avaliações 3, 7 e 10",
-        "Galeria: rua não pavimentada"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": true,
@@ -83,7 +82,7 @@
         "Galeria: pátio coberto, sofá e mesa pequena"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 3,
       "confianca": "alto",
       "provisorio": false,
@@ -103,26 +102,26 @@
         "Galeria: cama junto à sala"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 7,
-      "confianca": "alto",
+    "localizacao_entorno": {
+      "nota": 5,
+      "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Pisos claros, paredes e banheiro revestido em bom estado aparente e pouca poluição visual transmitem ambiente cuidado. Mobiliário simples, mas funcional, e comentários repetidos de limpeza sustentam a nota.",
+      "justificativa": "Comércio próximo ajuda no preparo do almoço, porém a caminhada de cerca de 35 minutos até a Praia Central é pouco conveniente para ir e voltar várias vezes. O trajeto de carro e a distância de outras praias não estão comprovados.",
       "pontos_positivos": [
-        "Ambientes claros e aparentemente bem conservados",
-        "Banheiro com revestimento uniforme",
-        "Limpeza consistentemente elogiada"
+        "Mercados próximos relatados",
+        "Acesso fácil ao imóvel segundo hóspedes"
       ],
       "pontos_negativos": [
-        "Decoração e mobiliário básicos"
+        "Praia Central a cerca de 35 minutos a pé",
+        "Rua de terra visível na galeria"
       ],
       "evidencias": [
-        "Galeria: pisos claros, paredes uniformes e banheiro",
-        "Avaliações 1, 2, 4, 6, 7 e 10",
-        "Texto complementar: limpeza 5,0"
+        "Destaque do anúncio: 35 minutos a pé à Praia Central",
+        "Avaliações 3, 7 e 10",
+        "Galeria: rua não pavimentada"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 7.5,
       "confianca": "alto",
       "provisorio": false,
@@ -142,22 +141,23 @@
         "Descrição integral e capacidade anunciada"
       ]
     },
-    "custo_beneficio": {
-      "nota": 3.5,
-      "confianca": "medio",
+    "conservacao_limpeza": {
+      "nota": 7,
+      "confianca": "alto",
       "provisorio": false,
-      "justificativa": "R$ 959 (R$ 191,80 por pessoa) consomem quase todo o teto por um estúdio limpo e funcional, mas com arranjo de dormir muito limitado e caminhada longa até a praia. A churrasqueira não compensa essas concessões para cinco.",
+      "justificativa": "Pisos claros, paredes e banheiro revestido em bom estado aparente e pouca poluição visual transmitem ambiente cuidado. Mobiliário simples, mas funcional, e comentários repetidos de limpeza sustentam a nota.",
       "pontos_positivos": [
-        "Limpeza e churrasqueira privativa declarada"
+        "Ambientes claros e aparentemente bem conservados",
+        "Banheiro com revestimento uniforme",
+        "Limpeza consistentemente elogiada"
       ],
       "pontos_negativos": [
-        "Margem de apenas R$ 41",
-        "Distribuição insuficientemente demonstrada para cinco e praia distante a pé"
+        "Decoração e mobiliário básicos"
       ],
       "evidencias": [
-        "Reserva: R$ 959",
-        "Descrição: cama de casal e colchão",
-        "Destaque: Praia Central a 35 minutos a pé"
+        "Galeria: pisos claros, paredes uniformes e banheiro",
+        "Avaliações 1, 2, 4, 6, 7 e 10",
+        "Texto complementar: limpeza 5,0"
       ]
     }
   },

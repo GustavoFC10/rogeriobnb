@@ -20,7 +20,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "R$ 621 (R$ 124,20 por pessoa) deixa R$ 379 de margem e oferece cozinha e quintal úteis, mas a localização rural e o quinto leito incerto limitam a vantagem para a rotina de praia.",
+      "pontos_positivos": [
+        "Margem orçamentária de R$ 379",
+        "Boa estrutura declarada de refeições"
+      ],
+      "pontos_negativos": [
+        "Acesso à praia não demonstrado",
+        "Acomodação do quinto hóspede indefinida"
+      ],
+      "evidencias": [
+        "Reserva capturada: total R$ 621",
+        "Comodidades e capacidade"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": true,
@@ -38,24 +56,7 @@
         "Comentários de agosto de 2026 e recente sobre conforto e casa grande"
       ]
     },
-    "localizacao": {
-      "nota": 3.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "O entorno tranquilo de Morretes favorece descanso, mas o anúncio enfatiza acesso de carro ao centro e não demonstra acesso prático à praia marítima para idas e voltas.",
-      "pontos_positivos": [
-        "Natureza e tranquilidade",
-        "Centro acessível de carro segundo anúncio"
-      ],
-      "pontos_negativos": [
-        "Acesso à praia não demonstrado",
-        "Deslocamento ao centro indicado por carro"
-      ],
-      "evidencias": [
-        "Destaques e texto complementar: Morretes, bairro Central e curta distância de carro do centro"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": true,
@@ -73,7 +74,7 @@
         "Anfitriã informa possibilidade de acampar no quintal"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 4.5,
       "confianca": "baixo",
       "provisorio": true,
@@ -90,21 +91,24 @@
         "Distribuição de camas vazia"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6.5,
+    "localizacao_entorno": {
+      "nota": 3.5,
       "confianca": "medio",
       "provisorio": true,
-      "justificativa": "Os relatos recentes convergem em limpeza e organização, favorecendo a expectativa de conservação. Acabamentos, móveis e estética não podem ser examinados sem fotos úteis.",
+      "justificativa": "O entorno tranquilo de Morretes favorece descanso, mas o anúncio enfatiza acesso de carro ao centro e não demonstra acesso prático à praia marítima para idas e voltas.",
       "pontos_positivos": [
-        "Limpeza 4,9 e elogios recorrentes à organização"
+        "Natureza e tranquilidade",
+        "Centro acessível de carro segundo anúncio"
       ],
-      "pontos_negativos": [],
+      "pontos_negativos": [
+        "Acesso à praia não demonstrado",
+        "Deslocamento ao centro indicado por carro"
+      ],
       "evidencias": [
-        "Texto complementar: limpeza 4,9",
-        "Quatro comentários estruturados sobre limpeza e conforto"
+        "Destaques e texto complementar: Morretes, bairro Central e curta distância de carro do centro"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 8,
       "confianca": "alto",
       "provisorio": false,
@@ -121,22 +125,18 @@
         "Anfitriã responde em até uma hora"
       ]
     },
-    "custo_beneficio": {
-      "nota": 6,
+    "conservacao_limpeza": {
+      "nota": 6.5,
       "confianca": "medio",
       "provisorio": true,
-      "justificativa": "R$ 621 (R$ 124,20 por pessoa) deixa R$ 379 de margem e oferece cozinha e quintal úteis, mas a localização rural e o quinto leito incerto limitam a vantagem para a rotina de praia.",
+      "justificativa": "Os relatos recentes convergem em limpeza e organização, favorecendo a expectativa de conservação. Acabamentos, móveis e estética não podem ser examinados sem fotos úteis.",
       "pontos_positivos": [
-        "Margem orçamentária de R$ 379",
-        "Boa estrutura declarada de refeições"
+        "Limpeza 4,9 e elogios recorrentes à organização"
       ],
-      "pontos_negativos": [
-        "Acesso à praia não demonstrado",
-        "Acomodação do quinto hóspede indefinida"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Reserva capturada: total R$ 621",
-        "Comodidades e capacidade"
+        "Texto complementar: limpeza 4,9",
+        "Quatro comentários estruturados sobre limpeza e conforto"
       ]
     }
   },

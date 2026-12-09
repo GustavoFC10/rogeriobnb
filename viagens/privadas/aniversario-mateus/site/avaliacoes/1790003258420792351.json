@@ -20,113 +20,6 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
-      "nota": 6.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "O sobrado possui bom espaço interno, cozinha funcional e banheiros completos. Contudo, o relato de incompatibilidade elétrica das tomadas dos aparelhos de ar-condicionado e micro-ondas impede considerar esses recursos plenamente funcionais até confirmação de reparo.",
-      "pontos_positivos": [
-        "Cozinha com espaço de circulação",
-        "Água quente e itens básicos anunciados",
-        "Três suítes e lavabo"
-      ],
-      "pontos_negativos": [
-        "Funcionamento da climatização e micro-ondas questionado por hóspede"
-      ],
-      "evidencias": [
-        "Galeria: cozinha, sala de jantar e banheiros modernos",
-        "Avaliação de outubro de 2026: tomadas de 10 A incompatíveis com aparelhos de 20 A"
-      ]
-    },
-    "localizacao": {
-      "nota": 4.5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "O anúncio situa o imóvel em Paranaguá e enfatiza turismo histórico e passeios de barco, mas não demonstra acesso conveniente a praias para as repetidas idas e voltas. A localização tem utilidade urbana, sem comprovação de adequação à rotina litorânea.",
-      "pontos_positivos": [
-        "Possibilidades de turismo urbano anunciadas",
-        "Estacionamento gratuito"
-      ],
-      "pontos_negativos": [
-        "Acesso às praias não demonstrado"
-      ],
-      "evidencias": [
-        "Texto complementar: Paranaguá, patrimônio colonial e passeios de barco",
-        "Nenhuma distância de praia ou comércio específico informada"
-      ]
-    },
-    "lazer_convivencia": {
-      "nota": 6.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "A área de jantar integrada e o espaço interno oferecem boa base para refeições e conversa. A churrasqueira anunciada acrescenta potencial, mas não é possível confirmar sua configuração, cobertura e capacidade de reunir os cinco.",
-      "pontos_positivos": [
-        "Área de jantar ampla em aparência",
-        "Churrasqueira declarada",
-        "TV e Wi-Fi"
-      ],
-      "pontos_negativos": [
-        "Estrutura da churrasqueira não demonstrada visualmente"
-      ],
-      "evidencias": [
-        "Descrição integral: churrasqueira e ambientes planejados",
-        "Galeria: área de jantar, TV e área adicional revestida"
-      ]
-    },
-    "capacidade_distribuicao": {
-      "nota": 9,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "Três quartos com camas de casal ou queen, três banheiros privativos e lavabo eliminam a maior parte dos gargalos de banho e oferecem excelente privacidade para cinco, desde que parte do grupo compartilhe camas.",
-      "pontos_positivos": [
-        "Três suítes",
-        "Duas camas queen e uma de casal",
-        "Lavabo adicional"
-      ],
-      "pontos_negativos": [
-        "Escada interna entre pavimentos"
-      ],
-      "evidencias": [
-        "Tour: três quartos, três banheiros completos e lavabo",
-        "Comentário de outubro: três suítes e boa distribuição"
-      ]
-    },
-    "conservacao_estetica": {
-      "nota": 8,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Ambientes de aparência recente, com acabamento uniforme, camas arrumadas, iluminação agradável e boxes de vidro. O comentário confirma que a casa é nova, mas aponta ajustes de instalação ainda necessários, sem indicar desgaste visual significativo.",
-      "pontos_positivos": [
-        "Acabamentos modernos e coerentes",
-        "Quartos bem apresentados",
-        "Banheiros com boxes"
-      ],
-      "pontos_negativos": [
-        "Ajustes de instalação relatados"
-      ],
-      "evidencias": [
-        "Galeria: pisos claros, roupa de cama coordenada, bancadas escuras e boxes",
-        "Comentário: casa nova, precisa de alguns ajustes"
-      ]
-    },
-    "confiabilidade_anuncio": {
-      "nota": 5.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "A descrição e as fotos corroboram a distribuição, e a anfitriã tem resposta rápida e histórico geral favorável. Entretanto, a única avaliação deste imóvel traz uma ressalva material sobre o funcionamento de equipamentos anunciados.",
-      "pontos_positivos": [
-        "Distribuição confirmada por hóspede",
-        "Anfitriã bem avaliada em geral e responsiva"
-      ],
-      "pontos_negativos": [
-        "Problema elétrico sem confirmação de correção",
-        "Apenas um comentário do imóvel"
-      ],
-      "evidencias": [
-        "Texto complementar: anfitriã 4,75 em quatro avaliações, resposta 100% em até uma hora",
-        "Comentário de quatro estrelas de outubro de 2026"
-      ]
-    },
     "custo_beneficio": {
       "nota": 5.5,
       "confianca": "medio",
@@ -144,6 +37,113 @@
       "evidencias": [
         "Reserva: R$ 960, reduzido de R$ 1.199",
         "Comentário sobre tomadas; ausência de distância de praia"
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O sobrado possui bom espaço interno, cozinha funcional e banheiros completos. Contudo, o relato de incompatibilidade elétrica das tomadas dos aparelhos de ar-condicionado e micro-ondas impede considerar esses recursos plenamente funcionais até confirmação de reparo.",
+      "pontos_positivos": [
+        "Cozinha com espaço de circulação",
+        "Água quente e itens básicos anunciados",
+        "Três suítes e lavabo"
+      ],
+      "pontos_negativos": [
+        "Funcionamento da climatização e micro-ondas questionado por hóspede"
+      ],
+      "evidencias": [
+        "Galeria: cozinha, sala de jantar e banheiros modernos",
+        "Avaliação de outubro de 2026: tomadas de 10 A incompatíveis com aparelhos de 20 A"
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A área de jantar integrada e o espaço interno oferecem boa base para refeições e conversa. A churrasqueira anunciada acrescenta potencial, mas não é possível confirmar sua configuração, cobertura e capacidade de reunir os cinco.",
+      "pontos_positivos": [
+        "Área de jantar ampla em aparência",
+        "Churrasqueira declarada",
+        "TV e Wi-Fi"
+      ],
+      "pontos_negativos": [
+        "Estrutura da churrasqueira não demonstrada visualmente"
+      ],
+      "evidencias": [
+        "Descrição integral: churrasqueira e ambientes planejados",
+        "Galeria: área de jantar, TV e área adicional revestida"
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 9,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Três quartos com camas de casal ou queen, três banheiros privativos e lavabo eliminam a maior parte dos gargalos de banho e oferecem excelente privacidade para cinco, desde que parte do grupo compartilhe camas.",
+      "pontos_positivos": [
+        "Três suítes",
+        "Duas camas queen e uma de casal",
+        "Lavabo adicional"
+      ],
+      "pontos_negativos": [
+        "Escada interna entre pavimentos"
+      ],
+      "evidencias": [
+        "Tour: três quartos, três banheiros completos e lavabo",
+        "Comentário de outubro: três suítes e boa distribuição"
+      ]
+    },
+    "localizacao_entorno": {
+      "nota": 4.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O anúncio situa o imóvel em Paranaguá e enfatiza turismo histórico e passeios de barco, mas não demonstra acesso conveniente a praias para as repetidas idas e voltas. A localização tem utilidade urbana, sem comprovação de adequação à rotina litorânea.",
+      "pontos_positivos": [
+        "Possibilidades de turismo urbano anunciadas",
+        "Estacionamento gratuito"
+      ],
+      "pontos_negativos": [
+        "Acesso às praias não demonstrado"
+      ],
+      "evidencias": [
+        "Texto complementar: Paranaguá, patrimônio colonial e passeios de barco",
+        "Nenhuma distância de praia ou comércio específico informada"
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A descrição e as fotos corroboram a distribuição, e a anfitriã tem resposta rápida e histórico geral favorável. Entretanto, a única avaliação deste imóvel traz uma ressalva material sobre o funcionamento de equipamentos anunciados.",
+      "pontos_positivos": [
+        "Distribuição confirmada por hóspede",
+        "Anfitriã bem avaliada em geral e responsiva"
+      ],
+      "pontos_negativos": [
+        "Problema elétrico sem confirmação de correção",
+        "Apenas um comentário do imóvel"
+      ],
+      "evidencias": [
+        "Texto complementar: anfitriã 4,75 em quatro avaliações, resposta 100% em até uma hora",
+        "Comentário de quatro estrelas de outubro de 2026"
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Ambientes de aparência recente, com acabamento uniforme, camas arrumadas, iluminação agradável e boxes de vidro. O comentário confirma que a casa é nova, mas aponta ajustes de instalação ainda necessários, sem indicar desgaste visual significativo.",
+      "pontos_positivos": [
+        "Acabamentos modernos e coerentes",
+        "Quartos bem apresentados",
+        "Banheiros com boxes"
+      ],
+      "pontos_negativos": [
+        "Ajustes de instalação relatados"
+      ],
+      "evidencias": [
+        "Galeria: pisos claros, roupa de cama coordenada, bancadas escuras e boxes",
+        "Comentário: casa nova, precisa de alguns ajustes"
       ]
     }
   },

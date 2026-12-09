@@ -23,7 +23,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 975 (R$ 195 por pessoa) compra espaço coletivo e boa distribuição, mas deixa somente R$ 25 de margem e impõe deslocamentos de praia que enfraquecem a proposta principal.",
+      "pontos_positivos": [
+        "Estrutura coletiva substancial",
+        "Camas e banheiros suficientes"
+      ],
+      "pontos_negativos": [
+        "Quase todo o orçamento comprometido",
+        "Possível gasto com deslocamentos"
+      ],
+      "evidencias": [
+        "Quadro de reserva: R$ 975 para duas noites e cinco hóspedes",
+        "Destaque: praia a 55 minutos a pé"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 7.5,
       "confianca": "alto",
       "provisorio": false,
@@ -43,26 +61,7 @@
         "Comentário de maio de 2026 relata TV quebrada e ausência de Wi-Fi"
       ]
     },
-    "localizacao": {
-      "nota": 4,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Os 55 minutos a pé até a Praia de Guaratuba tornam pouco espontâneas as idas e voltas para almoço e banho; o estacionamento facilita uma estratégia de carro, mas não resolve a distância.",
-      "pontos_positivos": [
-        "Estacionamento anunciado",
-        "Hospedagem descrita como tranquila"
-      ],
-      "pontos_negativos": [
-        "Praia distante a pé",
-        "Acesso a comércio e trajeto de carro não detalhados"
-      ],
-      "evidencias": [
-        "Destaque do anúncio: cerca de 55 minutos a pé",
-        "Avaliação de maio reclama da distância",
-        "Descrição: três vagas"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 8,
       "confianca": "alto",
       "provisorio": false,
@@ -82,7 +81,7 @@
         "Geovana elogia espaço externo no texto complementar"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 8,
       "confianca": "alto",
       "provisorio": false,
@@ -102,24 +101,26 @@
         "Descrição: colchões adicionais e sofá-cama"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6,
+    "localizacao_entorno": {
+      "nota": 4,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Revestimentos e móveis são tradicionais, com acabamento básico, mas os espaços parecem organizados e funcionais. Os relatos de limpeza sustentam uma conservação satisfatória sem sugerir acabamento superior.",
+      "justificativa": "Os 55 minutos a pé até a Praia de Guaratuba tornam pouco espontâneas as idas e voltas para almoço e banho; o estacionamento facilita uma estratégia de carro, mas não resolve a distância.",
       "pontos_positivos": [
-        "Pisos revestidos e ambientes arrumados",
-        "Comentários reiterados de limpeza"
+        "Estacionamento anunciado",
+        "Hospedagem descrita como tranquila"
       ],
       "pontos_negativos": [
-        "Acabamentos antigos e mobiliário heterogêneo"
+        "Praia distante a pé",
+        "Acesso a comércio e trajeto de carro não detalhados"
       ],
       "evidencias": [
-        "Galeria: pisos cerâmicos, armários e banheiros revestidos",
-        "Texto complementar: limpeza 4,8 e relatos de casa limpa"
+        "Destaque do anúncio: cerca de 55 minutos a pé",
+        "Avaliação de maio reclama da distância",
+        "Descrição: três vagas"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 6.5,
       "confianca": "alto",
       "provisorio": false,
@@ -138,22 +139,21 @@
         "Título: 5 camas; ficha: 7 camas"
       ]
     },
-    "custo_beneficio": {
-      "nota": 5.5,
+    "conservacao_limpeza": {
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 975 (R$ 195 por pessoa) compra espaço coletivo e boa distribuição, mas deixa somente R$ 25 de margem e impõe deslocamentos de praia que enfraquecem a proposta principal.",
+      "justificativa": "Revestimentos e móveis são tradicionais, com acabamento básico, mas os espaços parecem organizados e funcionais. Os relatos de limpeza sustentam uma conservação satisfatória sem sugerir acabamento superior.",
       "pontos_positivos": [
-        "Estrutura coletiva substancial",
-        "Camas e banheiros suficientes"
+        "Pisos revestidos e ambientes arrumados",
+        "Comentários reiterados de limpeza"
       ],
       "pontos_negativos": [
-        "Quase todo o orçamento comprometido",
-        "Possível gasto com deslocamentos"
+        "Acabamentos antigos e mobiliário heterogêneo"
       ],
       "evidencias": [
-        "Quadro de reserva: R$ 975 para duas noites e cinco hóspedes",
-        "Destaque: praia a 55 minutos a pé"
+        "Galeria: pisos cerâmicos, armários e banheiros revestidos",
+        "Texto complementar: limpeza 4,8 e relatos de casa limpa"
       ]
     }
   },

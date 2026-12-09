@@ -23,7 +23,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 910 (R$ 182 por pessoa) deixa apenas R$ 90 de margem. A varanda e a distribuição sem improvisos ajudam, mas o trajeto de 1,6 km, o único chuveiro e a necessidade de levar itens pessoais tornam a oferta apenas razoável.",
+      "pontos_positivos": [
+        "Boa área de convivência",
+        "Leitos definidos"
+      ],
+      "pontos_negativos": [
+        "Margem pequena",
+        "Concessões de banho e enxoval",
+        "Praia não imediata"
+      ],
+      "evidencias": [
+        "Reserva: R$ 910",
+        "Descrição: 1.600 m da praia, um chuveiro e restrição de enxoval"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": true,
@@ -44,26 +63,7 @@
         "Comentário de Bruna: casa arejada"
       ]
     },
-    "localizacao": {
-      "nota": 6,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "O acesso a Ipanema é possível a pé, mas 1,6 km e cerca de 20 minutos por trecho tornam os retornos frequentes menos espontâneos. Estacionamento favorece deslocamentos de carro quando necessário.",
-      "pontos_positivos": [
-        "Praia acessível a pé",
-        "Estacionamento no local e na rua"
-      ],
-      "pontos_negativos": [
-        "Caminhada relativamente longa para repetidas idas e voltas",
-        "Comércio próximo não documentado"
-      ],
-      "evidencias": [
-        "Descrição: 1.600 metros da praia",
-        "Destaque: Ipanema a cerca de 20 minutos a pé",
-        "Comodidades: estacionamento"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
@@ -83,7 +83,7 @@
         "Descrição: ambiente externo com mesa e churrasqueira"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -103,24 +103,26 @@
         "Galeria: lavabo e quarto 2"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5.5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "Os trechos visíveis mostram piso cerâmico, paredes de cores fortes e mobiliário simples, com organização razoável. As sobreposições da interface impedem exame mais detalhado da conservação.",
+    "localizacao_entorno": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O acesso a Ipanema é possível a pé, mas 1,6 km e cerca de 20 minutos por trecho tornam os retornos frequentes menos espontâneos. Estacionamento favorece deslocamentos de carro quando necessário.",
       "pontos_positivos": [
-        "Varanda aparentemente organizada",
-        "Ambientes revestidos"
+        "Praia acessível a pé",
+        "Estacionamento no local e na rua"
       ],
       "pontos_negativos": [
-        "Acabamentos básicos",
-        "Cobertura visual insuficiente para julgar cozinha e quarto 1"
+        "Caminhada relativamente longa para repetidas idas e voltas",
+        "Comércio próximo não documentado"
       ],
       "evidencias": [
-        "Galeria parcialmente coberta por avisos de tradução; banheiro, lavabo e varanda visíveis"
+        "Descrição: 1.600 metros da praia",
+        "Destaque: Ipanema a cerca de 20 minutos a pé",
+        "Comodidades: estacionamento"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -139,23 +141,21 @@
         "Descrição: não fornece roupas de cama, mas menciona lençóis e travesseiros"
       ]
     },
-    "custo_beneficio": {
+    "conservacao_limpeza": {
       "nota": 5.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "R$ 910 (R$ 182 por pessoa) deixa apenas R$ 90 de margem. A varanda e a distribuição sem improvisos ajudam, mas o trajeto de 1,6 km, o único chuveiro e a necessidade de levar itens pessoais tornam a oferta apenas razoável.",
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Os trechos visíveis mostram piso cerâmico, paredes de cores fortes e mobiliário simples, com organização razoável. As sobreposições da interface impedem exame mais detalhado da conservação.",
       "pontos_positivos": [
-        "Boa área de convivência",
-        "Leitos definidos"
+        "Varanda aparentemente organizada",
+        "Ambientes revestidos"
       ],
       "pontos_negativos": [
-        "Margem pequena",
-        "Concessões de banho e enxoval",
-        "Praia não imediata"
+        "Acabamentos básicos",
+        "Cobertura visual insuficiente para julgar cozinha e quarto 1"
       ],
       "evidencias": [
-        "Reserva: R$ 910",
-        "Descrição: 1.600 m da praia, um chuveiro e restrição de enxoval"
+        "Galeria parcialmente coberta por avisos de tradução; banheiro, lavabo e varanda visíveis"
       ]
     }
   },

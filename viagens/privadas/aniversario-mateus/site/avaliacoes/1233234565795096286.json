@@ -21,7 +21,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 546 (R$ 109,20 por pessoa) deixam R$ 454 do teto, e estacionamento e lavanderia são úteis. Contudo, as deficiências relatadas de sono e cozinha e a distância da praia comprometem justamente as funções principais da viagem.",
+      "pontos_positivos": [
+        "Folga financeira",
+        "Garagem gratuita anunciada e lavadora"
+      ],
+      "pontos_negativos": [
+        "Risco de gastos com refeições fora se cozinha falhar",
+        "Conforto e lazer limitados"
+      ],
+      "evidencias": [
+        "Reserva: total R$ 546",
+        "avaliacao_1: problemas de cozinha e cama",
+        "Descrição: 25 min das praias"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 3.5,
       "confianca": "medio",
       "provisorio": false,
@@ -42,26 +61,7 @@
         "Descrição promete split 12000 BTU; lista o marca indisponível"
       ]
     },
-    "localizacao": {
-      "nota": 4,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A localização urbana perto da saída para Curitiba facilita chegada e retorno, mas 25 minutos até as praias dificultam a rotina de idas e voltas. Não há evidência específica de mercados próximos ou rota a pé.",
-      "pontos_positivos": [
-        "Acesso ao centro e saída para Curitiba declarados",
-        "Relatos de tranquilidade"
-      ],
-      "pontos_negativos": [
-        "Praias a 25 min segundo descrição",
-        "Dependência provável de carro"
-      ],
-      "evidencias": [
-        "Descrição: região portuária, 25 min das praias",
-        "avaliacoes_1 e 3: local tranquilo",
-        "Texto complementar: localização 4,5/5"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 3,
       "confianca": "medio",
       "provisorio": false,
@@ -79,7 +79,7 @@
         "Comodidades: TV, mesa de jantar e Wi-Fi indisponível"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 4,
       "confianca": "alto",
       "provisorio": false,
@@ -98,25 +98,26 @@
         "avaliacao_1: colchão antigo e desconfortável e colchões usados no chão"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 4.5,
+    "localizacao_entorno": {
+      "nota": 4,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "O piso e a cozinha parecem visualmente organizados, mas a estrutura de madeira das camas e os colchões são básicos. O relato de ferrugem e utensílios sujos reduz a confiança na conservação funcional, sem provar que os problemas continuam.",
+      "justificativa": "A localização urbana perto da saída para Curitiba facilita chegada e retorno, mas 25 minutos até as praias dificultam a rotina de idas e voltas. Não há evidência específica de mercados próximos ou rota a pé.",
       "pontos_positivos": [
-        "Piso e armários com aparência organizada"
+        "Acesso ao centro e saída para Curitiba declarados",
+        "Relatos de tranquilidade"
       ],
       "pontos_negativos": [
-        "Ferrugem e sujeira relatadas",
-        "Colchão e roupa de cama criticados"
+        "Praias a 25 min segundo descrição",
+        "Dependência provável de carro"
       ],
       "evidencias": [
-        "Galeria: móveis brancos e triliche de madeira simples",
-        "avaliacao_1: ferrugem, utensílios sujos e colchão antigo",
-        "Texto complementar: limpeza 4,6/5"
+        "Descrição: região portuária, 25 min das praias",
+        "avaliacoes_1 e 3: local tranquilo",
+        "Texto complementar: localização 4,5/5"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4.5,
       "confianca": "alto",
       "provisorio": false,
@@ -135,23 +136,22 @@
         "Texto complementar: anfitrião com 421 avaliações e média 4,73"
       ]
     },
-    "custo_beneficio": {
+    "conservacao_limpeza": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 546 (R$ 109,20 por pessoa) deixam R$ 454 do teto, e estacionamento e lavanderia são úteis. Contudo, as deficiências relatadas de sono e cozinha e a distância da praia comprometem justamente as funções principais da viagem.",
+      "justificativa": "O piso e a cozinha parecem visualmente organizados, mas a estrutura de madeira das camas e os colchões são básicos. O relato de ferrugem e utensílios sujos reduz a confiança na conservação funcional, sem provar que os problemas continuam.",
       "pontos_positivos": [
-        "Folga financeira",
-        "Garagem gratuita anunciada e lavadora"
+        "Piso e armários com aparência organizada"
       ],
       "pontos_negativos": [
-        "Risco de gastos com refeições fora se cozinha falhar",
-        "Conforto e lazer limitados"
+        "Ferrugem e sujeira relatadas",
+        "Colchão e roupa de cama criticados"
       ],
       "evidencias": [
-        "Reserva: total R$ 546",
-        "avaliacao_1: problemas de cozinha e cama",
-        "Descrição: 25 min das praias"
+        "Galeria: móveis brancos e triliche de madeira simples",
+        "avaliacao_1: ferrugem, utensílios sujos e colchão antigo",
+        "Texto complementar: limpeza 4,6/5"
       ]
     }
   },

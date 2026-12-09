@@ -20,7 +20,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "R$ 780 (R$ 156 por pessoa) deixa R$ 220 de margem e inclui lazer variado e cozinha privativa. A distância de oito quadras, a divisão em um quarto e a incerteza visual e de manutenção impedem tratar a oferta como excepcional.",
+      "pontos_positivos": [
+        "Preço com margem e lazer diversificado",
+        "Cozinha privativa e estacionamento"
+      ],
+      "pontos_negativos": [
+        "Privacidade e conservação incertas",
+        "Áreas compartilhadas; água quente não anunciada"
+      ],
+      "evidencias": [
+        "reserva.preco_total_brl: 780",
+        "Descrição integral, comodidades e avaliações"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 6,
       "confianca": "baixo",
       "provisorio": true,
@@ -40,26 +58,7 @@
         "Comentários 1, 3 e 8"
       ]
     },
-    "localizacao": {
-      "nota": 6,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Oito quadras até o mar, conforme anfitrião, tornam a praia acessível em princípio, porém retornos repetidos exigem algum planejamento. O centro está a 5 km e o estacionamento ajuda em deslocamentos; faltam dados de comércio imediato e rota.",
-      "pontos_positivos": [
-        "Acesso ao mar declarado a oito quadras",
-        "Estacionamento gratuito",
-        "Relato de fácil acesso"
-      ],
-      "pontos_negativos": [
-        "Centro a 5 km",
-        "Percurso de praia e comércio não detalhados"
-      ],
-      "evidencias": [
-        "Descrição: oito quadras do mar, 5 km do centro, avenida Paraná",
-        "Avaliação 4: fácil acesso"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -79,7 +78,7 @@
         "Avaliações 1 e 2"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 5,
       "confianca": "baixo",
       "provisorio": true,
@@ -97,25 +96,26 @@
         "Descrição: casa privativa"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5.5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "Há vários relatos de limpeza, organização e cuidado, mas uma reclamação recente de duas estrelas aponta necessidade de manutenção e faxina pesada. Sem imagens renderizadas não é possível confirmar acabamento colonial ou estado atual.",
+    "localizacao_entorno": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Oito quadras até o mar, conforme anfitrião, tornam a praia acessível em princípio, porém retornos repetidos exigem algum planejamento. O centro está a 5 km e o estacionamento ajuda em deslocamentos; faltam dados de comércio imediato e rota.",
       "pontos_positivos": [
-        "Relatos favoráveis de limpeza e conservação",
-        "Limpeza 4,8 no texto complementar"
+        "Acesso ao mar declarado a oito quadras",
+        "Estacionamento gratuito",
+        "Relato de fácil acesso"
       ],
       "pontos_negativos": [
-        "Reclamação específica de manutenção e limpeza pesada"
+        "Centro a 5 km",
+        "Percurso de praia e comércio não detalhados"
       ],
       "evidencias": [
-        "Avaliações 1, 2, 4 e 7",
-        "Descrição integral: estilo colonial",
-        "Galeria anexada sem imagens do imóvel"
+        "Descrição: oito quadras do mar, 5 km do centro, avenida Paraná",
+        "Avaliação 4: fácil acesso"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -134,22 +134,22 @@
         "avaliacoes: oito comentários capturados"
       ]
     },
-    "custo_beneficio": {
-      "nota": 7,
-      "confianca": "medio",
+    "conservacao_limpeza": {
+      "nota": 5.5,
+      "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "R$ 780 (R$ 156 por pessoa) deixa R$ 220 de margem e inclui lazer variado e cozinha privativa. A distância de oito quadras, a divisão em um quarto e a incerteza visual e de manutenção impedem tratar a oferta como excepcional.",
+      "justificativa": "Há vários relatos de limpeza, organização e cuidado, mas uma reclamação recente de duas estrelas aponta necessidade de manutenção e faxina pesada. Sem imagens renderizadas não é possível confirmar acabamento colonial ou estado atual.",
       "pontos_positivos": [
-        "Preço com margem e lazer diversificado",
-        "Cozinha privativa e estacionamento"
+        "Relatos favoráveis de limpeza e conservação",
+        "Limpeza 4,8 no texto complementar"
       ],
       "pontos_negativos": [
-        "Privacidade e conservação incertas",
-        "Áreas compartilhadas; água quente não anunciada"
+        "Reclamação específica de manutenção e limpeza pesada"
       ],
       "evidencias": [
-        "reserva.preco_total_brl: 780",
-        "Descrição integral, comodidades e avaliações"
+        "Avaliações 1, 2, 4 e 7",
+        "Descrição integral: estilo colonial",
+        "Galeria anexada sem imagens do imóvel"
       ]
     }
   },

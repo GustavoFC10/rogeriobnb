@@ -20,7 +20,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 484, ou R$ 96,80 por pessoa, deixa R$ 516 abaixo do teto e entrega leitos e cozinha por um valor baixo. O benefício é real para quem aceita uma hospedagem espartana, embora deslocamentos à praia e pouca convivência impeçam uma nota de excelência.",
+      "pontos_positivos": [
+        "Preço bem abaixo do teto",
+        "Camas e cozinha para o grupo"
+      ],
+      "pontos_negativos": [
+        "Despesas de deslocamento potencialmente maiores",
+        "Lazer e conforto coletivo limitados"
+      ],
+      "evidencias": [
+        "Reserva: total R$ 484 nas datas para cinco",
+        "Galeria e descrição dos deslocamentos"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -38,24 +56,7 @@
         "Descrição anuncia ar-condicionado; lista de indisponíveis o contradiz"
       ]
     },
-    "localizacao": {
-      "nota": 4.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Perto da entrada de Paranaguá, com praias a cerca de vinte minutos de carro segundo a descrição. Isso é utilizável, mas repetidas idas e voltas para almoçar e descansar demandam deslocamentos de veículo e reduzem a espontaneidade do roteiro.",
-      "pontos_positivos": [
-        "Acesso viário à região litorânea declarado",
-        "Estacionamento anunciado"
-      ],
-      "pontos_negativos": [
-        "Dependência de carro para as praias",
-        "Centro a 17 minutos de carro segundo anfitrião"
-      ],
-      "evidencias": [
-        "Descrição integral: 20 min das praias, 17 min do centro, 12 min da região portuária; estimativas de carro"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 3.5,
       "confianca": "medio",
       "provisorio": false,
@@ -72,7 +73,7 @@
         "Galeria: sofá estreito, bancos e TV na área integrada à cozinha"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -90,24 +91,24 @@
         "Galeria: cama de casal e quarto com beliches"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6,
+    "localizacao_entorno": {
+      "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Piso claro, paredes brancas e bancada escura sugerem conservação aparente razoável e acabamentos simples. O mobiliário espartano e a ausência de maior elaboração visual limitam a nota, sem indícios evidentes de deterioração importante.",
+      "justificativa": "Perto da entrada de Paranaguá, com praias a cerca de vinte minutos de carro segundo a descrição. Isso é utilizável, mas repetidas idas e voltas para almoçar e descansar demandam deslocamentos de veículo e reduzem a espontaneidade do roteiro.",
       "pontos_positivos": [
-        "Revestimentos claros aparentemente íntegros",
-        "Ambientes visualmente desimpedidos"
+        "Acesso viário à região litorânea declarado",
+        "Estacionamento anunciado"
       ],
       "pontos_negativos": [
-        "Mobiliário muito básico",
-        "Decoração mínima"
+        "Dependência de carro para as praias",
+        "Centro a 17 minutos de carro segundo anfitrião"
       ],
       "evidencias": [
-        "Galeria: cozinha com armário, quartos com beliches e banheiro revestido"
+        "Descrição integral: 20 min das praias, 17 min do centro, 12 min da região portuária; estimativas de carro"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -127,22 +128,21 @@
         "Descrição integral versus comodidades indisponíveis"
       ]
     },
-    "custo_beneficio": {
-      "nota": 7.5,
+    "conservacao_limpeza": {
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 484, ou R$ 96,80 por pessoa, deixa R$ 516 abaixo do teto e entrega leitos e cozinha por um valor baixo. O benefício é real para quem aceita uma hospedagem espartana, embora deslocamentos à praia e pouca convivência impeçam uma nota de excelência.",
+      "justificativa": "Piso claro, paredes brancas e bancada escura sugerem conservação aparente razoável e acabamentos simples. O mobiliário espartano e a ausência de maior elaboração visual limitam a nota, sem indícios evidentes de deterioração importante.",
       "pontos_positivos": [
-        "Preço bem abaixo do teto",
-        "Camas e cozinha para o grupo"
+        "Revestimentos claros aparentemente íntegros",
+        "Ambientes visualmente desimpedidos"
       ],
       "pontos_negativos": [
-        "Despesas de deslocamento potencialmente maiores",
-        "Lazer e conforto coletivo limitados"
+        "Mobiliário muito básico",
+        "Decoração mínima"
       ],
       "evidencias": [
-        "Reserva: total R$ 484 nas datas para cinco",
-        "Galeria e descrição dos deslocamentos"
+        "Galeria: cozinha com armário, quartos com beliches e banheiro revestido"
       ]
     }
   },

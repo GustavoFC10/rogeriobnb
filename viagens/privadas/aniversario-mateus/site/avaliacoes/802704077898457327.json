@@ -20,7 +20,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 3.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "R$ 990 (R$ 198 por pessoa) deixa apenas R$ 10 de margem para uma acomodação apertada e com ar-condicionado cobrado à parte. A localização útil não compensa plenamente as concessões para cinco.",
+      "pontos_positivos": [
+        "Acesso à praia e cozinha"
+      ],
+      "pontos_negativos": [
+        "Margem de R$ 10",
+        "Climatização paga à parte",
+        "Pouca convivência e quinto leito indefinido"
+      ],
+      "evidencias": [
+        "Reserva capturada: R$ 990 após desconto",
+        "Descrição: custo adicional do ar-condicionado"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -40,7 +58,42 @@
         "Texto complementar: comentário de dezembro de 2024"
       ]
     },
-    "localizacao": {
+    "convivencia_lazer": {
+      "nota": 3.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A kitnet oferece TV e churrasqueira declarada, mas a área externa mostrada é principalmente corredor de acesso compartilhado. A infraestrutura parece priorizar dormir e comer, não tardes coletivas confortáveis.",
+      "pontos_positivos": [
+        "TV e churrasqueira declaradas"
+      ],
+      "pontos_negativos": [
+        "Pátio compartilhado",
+        "Pouco espaço interno coletivo demonstrado"
+      ],
+      "evidencias": [
+        "Galeria: corredor entre unidades e cozinha compacta",
+        "Comodidades: pátio compartilhado e churrasqueira"
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 3.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Um quarto concentra todos os hóspedes; cama de casal e beliche representam quatro lugares claramente identificados. O quinto exige solução não informada e o banheiro único concentra a demanda.",
+      "pontos_positivos": [
+        "Beliche e cama de casal"
+      ],
+      "pontos_negativos": [
+        "Quinto lugar não identificado",
+        "Pouca privacidade",
+        "Um banheiro"
+      ],
+      "evidencias": [
+        "Galeria: beliche e cama de casal",
+        "Distribuição de camas e texto complementar: cinco hóspedes, três camas"
+      ]
+    },
+    "localizacao_entorno": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -60,60 +113,7 @@
         "Texto complementar: comentário de dezembro de 2024"
       ]
     },
-    "lazer_convivencia": {
-      "nota": 3.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A kitnet oferece TV e churrasqueira declarada, mas a área externa mostrada é principalmente corredor de acesso compartilhado. A infraestrutura parece priorizar dormir e comer, não tardes coletivas confortáveis.",
-      "pontos_positivos": [
-        "TV e churrasqueira declaradas"
-      ],
-      "pontos_negativos": [
-        "Pátio compartilhado",
-        "Pouco espaço interno coletivo demonstrado"
-      ],
-      "evidencias": [
-        "Galeria: corredor entre unidades e cozinha compacta",
-        "Comodidades: pátio compartilhado e churrasqueira"
-      ]
-    },
-    "capacidade_distribuicao": {
-      "nota": 3.5,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "Um quarto concentra todos os hóspedes; cama de casal e beliche representam quatro lugares claramente identificados. O quinto exige solução não informada e o banheiro único concentra a demanda.",
-      "pontos_positivos": [
-        "Beliche e cama de casal"
-      ],
-      "pontos_negativos": [
-        "Quinto lugar não identificado",
-        "Pouca privacidade",
-        "Um banheiro"
-      ],
-      "evidencias": [
-        "Galeria: beliche e cama de casal",
-        "Distribuição de camas e texto complementar: cinco hóspedes, três camas"
-      ]
-    },
-    "conservacao_estetica": {
-      "nota": 4.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "O visual é simples, com mobiliário antigo e acabamentos modestos. A reclamação de mofo e cama quebrada é relevante, mas antiga, e relatos recentes não confirmam sua persistência.",
-      "pontos_positivos": [
-        "Banheiro revestido e cozinha funcional"
-      ],
-      "pontos_negativos": [
-        "Mobiliário de aspecto antigo",
-        "Relato antigo de mofo e cama quebrada"
-      ],
-      "evidencias": [
-        "Galeria: cozinha, cama, beliche e banheiro",
-        "Texto complementar: comentário de 1 estrela de dezembro de 2024",
-        "Comentários de janeiro de 2026 positivos"
-      ]
-    },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5,
       "confianca": "alto",
       "provisorio": false,
@@ -132,22 +132,22 @@
         "Comentários estruturados recentes"
       ]
     },
-    "custo_beneficio": {
-      "nota": 3.5,
-      "confianca": "alto",
+    "conservacao_limpeza": {
+      "nota": 4.5,
+      "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 990 (R$ 198 por pessoa) deixa apenas R$ 10 de margem para uma acomodação apertada e com ar-condicionado cobrado à parte. A localização útil não compensa plenamente as concessões para cinco.",
+      "justificativa": "O visual é simples, com mobiliário antigo e acabamentos modestos. A reclamação de mofo e cama quebrada é relevante, mas antiga, e relatos recentes não confirmam sua persistência.",
       "pontos_positivos": [
-        "Acesso à praia e cozinha"
+        "Banheiro revestido e cozinha funcional"
       ],
       "pontos_negativos": [
-        "Margem de R$ 10",
-        "Climatização paga à parte",
-        "Pouca convivência e quinto leito indefinido"
+        "Mobiliário de aspecto antigo",
+        "Relato antigo de mofo e cama quebrada"
       ],
       "evidencias": [
-        "Reserva capturada: R$ 990 após desconto",
-        "Descrição: custo adicional do ar-condicionado"
+        "Galeria: cozinha, cama, beliche e banheiro",
+        "Texto complementar: comentário de 1 estrela de dezembro de 2024",
+        "Comentários de janeiro de 2026 positivos"
       ]
     }
   },

@@ -31,6 +31,24 @@ Preencha `viagem.json` e cole os links em `links.txt`, um por linha. Se você j�
 
 Use a seção **Casos especiais** do prompt para descrever roteiros alternativos. Cadastre o mesmo ID e o texto da etiqueta em `casosEspeciais` no `viagem.json`. Cada avaliação pode retornar `casos_especiais` com pares de `id` e `justificativa`. O catálogo exibe essas etiquetas nos cards, com a justificativa na página do imóvel. A nota geral usa os critérios da rotina principal.
 
+Use `requisitosPorFaixa` no `viagem.json` para declarar necessidades próprias da viagem. Cada faixa, de `bronze` a `colorido`, recebe uma lista de requisitos. Cada requisito tem um `rotulo` e uma lista `qualquerDe` com os campos que podem atendê-lo. Use um único campo para exigir uma comodidade específica e requisitos separados quando todos precisam ser atendidos. `motivo` pode personalizar a mensagem exibida.
+
+```json
+{
+  "requisitosPorFaixa": {
+    "prata": [
+      { "rotulo": "Churrasqueira", "qualquerDe": ["churrasqueira"] }
+    ],
+    "ouro": [
+      { "rotulo": "Ventilador ou ar-condicionado", "qualquerDe": ["ventilador", "ar_condicionado"] }
+    ]
+  },
+  "confirmarRequisitosParaFaixa": "diamante"
+}
+```
+
+Se uma ausência for confirmada, a maior faixa possível passa a ser a anterior à do requisito. `confirmarRequisitosParaFaixa` exige que os requisitos daquela faixa e das anteriores estejam confirmados para avançar. Os requisitos de `colorido` exigem confirmação para a oferta extraordinária. Uma viagem sem `requisitosPorFaixa` segue os critérios gerais. Rode `npm run viagem -- atualizar <viagem>` para recalcular o catálogo após editar a configuração.
+
 ## Busca de imóveis no Airbnb (scraper 0)
 
 Copie [busca-modelo.json](scrapper_inicial/busca-modelo.json) para `busca.json` na pasta da viagem. Preencha `cidades` com os destinos, incluindo estado e país quando necessário, e ajuste os filtros.
@@ -51,9 +69,9 @@ npm run viagem -- coletar aniversario-mateus
 npm run viagem -- capturar aniversario-mateus --listar
 ```
 
-`coletar` usa o mesmo Playwright e Chromium de `capturar`. Use `--visivel` para acompanhar o navegador e `--limite-paginas 1` para uma primeira amostra de cada cidade. O scraper segue as páginas de resultados e grava `coleta.json` com os links em `imoveis`. Cada imóvel aparece uma vez e registra as cidades cujas buscas o encontraram. O Airbnb pode mostrar imóveis de cidades vizinhas. Um link na busca fica disponível para a etapa de captura, que confere os detalhes do anúncio.
+`coletar` usa o mesmo Playwright e Chromium de `capturar`. Use `--visivel` para acompanhar o navegador e `--limite-paginas 1` para uma primeira amostra de cada cidade. Ao concluir cada destino, o scraper atualiza `coleta.json` com os links e IDs únicos em `imoveis` e os parâmetros da viagem em `metadados`. Se a execução parar, ficam salvos os destinos concluídos e o arquivo indica `status: "parcial"`. O Airbnb pode mostrar imóveis de cidades vizinhas. A etapa `capturar` confere os detalhes do anúncio.
 
-Para comparar com uma coleta existente, use `--saida caminho/alternativo.json` em `coletar` e `--entrada caminho/alternativo.json` em `capturar`. Use `--substituir` para trocar explicitamente o arquivo anterior depois de concluir a busca. Deixe `links.txt` sem links ativos se for usar o JSON como fonte do catálogo.
+Para comparar com uma coleta existente, use `--saida caminho/alternativo.json` em `coletar` e `--entrada caminho/alternativo.json` em `capturar`. Use `--substituir` para trocar explicitamente o arquivo anterior ao salvar o primeiro destino. Deixe `links.txt` sem links ativos se for usar o JSON como fonte do catálogo.
 
 ## Captura e avaliação
 
@@ -63,6 +81,7 @@ Rode os comandos na raiz. Substitua `aniversario-mateus` pelo identificador da v
 npm run viagem -- atualizar aniversario-mateus
 npm run viagem -- capturar aniversario-mateus --limite 5
 npm run viagem -- preparar aniversario-mateus
+npm run viagem -- organizar aniversario-mateus
 npm run viagem -- planejar aniversario-mateus
 npm run viagem -- avaliar aniversario-mateus --lote lote_01
 npm run viagem -- atualizar aniversario-mateus
@@ -73,12 +92,13 @@ npm run viagem -- atualizar aniversario-mateus
 Depois do parser, a triagem provisória usa os dados de `dados.json` para dar prioridade a imóveis com estrutura para o grupo, bom histórico e itens básicos. Disponibilidade, preço confirmado, capacidade e ausência explícita de cozinha ajudam a adiar casos com impedimentos. A triagem define a ordem de envio para avaliação. O catálogo recebe a classificação a partir dos pareceres.
 
 ```powershell
+npm run viagem -- organizar carnaval-2027 --por-lote 5
 npm run viagem -- planejar carnaval-2027 --limite-lotes 5
 npm run viagem -- avaliar carnaval-2027
 npm run viagem -- validar-prioridade
 ```
 
-`preparar` agrupa imóveis novos por prioridade e reaproveita a composição dos lotes existentes. `--por-lote` define o tamanho dos lotes novos. `planejar` e `avaliar` priorizam os lotes pendentes e os imóveis dentro de cada lote. Use `--ordem-lotes` para seguir a ordem dos lotes no disco. A validação compara as regras com os rótulos do catálogo para cada viagem com pacotes e pareceres. O último terço da fila de imóveis avaliados mede a concentração dos vermelhos.
+`preparar` gera pacotes individuais em `pacotes/prontos/`. Em seguida, `organizar` agrupa os imóveis por prioridade na fila de avaliação. Use `organizar <viagem> --por-lote 5` para definir o tamanho dos lotes novos. O organizador também aproveita os pacotes de lotes antigos e preserva os identificadores e a composição dos lotes com pareceres. A fila fica em `pacotes/fila-avaliacao.json` e é usada por `planejar` e `avaliar`. Use `--ordem-lotes` para seguir a ordem numérica. A validação compara as regras com os rótulos do catálogo para cada viagem com pacotes e pareceres.
 
 O scraper 2 conta até oito lotes enviados por ciclo, aguarda 3h15 e retoma enquanto houver pendências. A contagem e o horário de retomada são preservados ao fechar o script. Use `--sem-pausa` para seguir sem a pausa local naquela execução quando o ChatGPT aceitar novos lotes. `--limite-lotes` define o máximo total da execução. No modo GUI, mantenha a janela do Edge ativa na hora da retomada. Use `Ctrl+C` para encerrar durante a pausa.
 
@@ -91,7 +111,7 @@ O primeiro comando retoma os lotes pendentes. O segundo cria uma rodada de compa
 
 O scraper abre **Mostrar todas as comodidades** quando o botão está disponível. `preparar` também lê a lista completa quando ela já está nos dados da página salva. O catálogo diferencia os itens anunciados, os que o Airbnb marca como indisponíveis e os que ficam sem confirmação.
 
-Na captura padrão, o scraper também expande a descrição e lê até 10 comentários. Ele seleciona **Mais recentes** quando essa ordenação está disponível e registra a ordem usada. Para atualizar essas partes separadamente, os comandos abaixo gravam apenas os JSONs extras e o manifesto da execução. `preparar` incorpora os dados à próxima geração dos lotes.
+Na captura padrão, o scraper também expande a descrição e lê até 10 comentários. Ele seleciona **Mais recentes** quando essa ordenação está disponível e registra a ordem usada. Para atualizar essas partes separadamente, os comandos abaixo gravam apenas os JSONs extras e o manifesto da execução. `preparar` incorpora os dados à próxima geração dos pacotes individuais.
 
 ```powershell
 npm run viagem -- capturar aniversario-mateus --so-descricao --limite 1

@@ -20,7 +20,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 848, ou R$ 169,60 por pessoa, preserva R$ 152 do teto e oferece acesso a pé à praia e cozinha funcional. Contudo, o nível básico de conforto e convivência e a dificuldade de esclarecer detalhes reduzem a vantagem do preço.",
+      "pontos_positivos": [
+        "Distância a pé favorável",
+        "Cozinha e itens básicos incluídos"
+      ],
+      "pontos_negativos": [
+        "Estrutura coletiva limitada",
+        "Comunicação pouco confiável"
+      ],
+      "evidencias": [
+        "Reserva: R$ 848 para cinco hóspedes nas datas",
+        "Distância declarada e galeria"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -38,22 +56,7 @@
         "Comodidades: água quente, geladeira e itens básicos; ar-condicionado indisponível"
       ]
     },
-    "localizacao": {
-      "nota": 7.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Os dez minutos a pé declarados até a Praia do Leste permitem ir e voltar para almoçar ou descansar, com menor dependência do carro. Comércio e trajeto preciso não estão documentados.",
-      "pontos_positivos": [
-        "Praia a cerca de dez minutos a pé",
-        "Estacionamento gratuito"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "localizacao.distancia_praia_texto: 10 minutos a pé até a Praia do Leste",
-        "Texto complementar: Pontal do Paraná e estacionamento"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -70,7 +73,7 @@
         "Galeria: sala, mesa com cadeiras plásticas e fachada coberta"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -88,24 +91,22 @@
         "Galeria: beliche e cama no quarto 1, cama no quarto 2"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5,
+    "localizacao_entorno": {
+      "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Ambientes de padrão simples, com piso revestido e móveis funcionais. A cozinha possui prateleiras abertas e objetos expostos, e a composição visual é pouco uniforme, sem comprovação de problemas graves de conservação.",
+      "justificativa": "Os dez minutos a pé declarados até a Praia do Leste permitem ir e voltar para almoçar ou descansar, com menor dependência do carro. Comércio e trajeto preciso não estão documentados.",
       "pontos_positivos": [
-        "Revestimentos laváveis",
-        "Sala com cortina e plantas"
+        "Praia a cerca de dez minutos a pé",
+        "Estacionamento gratuito"
       ],
-      "pontos_negativos": [
-        "Acabamentos e mobiliário heterogêneos",
-        "Cozinha visualmente carregada"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria: cozinha, banheiro com adesivos, quartos e fachada azul"
+        "localizacao.distancia_praia_texto: 10 minutos a pé até a Praia do Leste",
+        "Texto complementar: Pontal do Paraná e estacionamento"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4,
       "confianca": "medio",
       "provisorio": false,
@@ -123,22 +124,21 @@
         "Descrição integral: apenas convite a relaxar com a família"
       ]
     },
-    "custo_beneficio": {
-      "nota": 5.5,
+    "conservacao_limpeza": {
+      "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 848, ou R$ 169,60 por pessoa, preserva R$ 152 do teto e oferece acesso a pé à praia e cozinha funcional. Contudo, o nível básico de conforto e convivência e a dificuldade de esclarecer detalhes reduzem a vantagem do preço.",
+      "justificativa": "Ambientes de padrão simples, com piso revestido e móveis funcionais. A cozinha possui prateleiras abertas e objetos expostos, e a composição visual é pouco uniforme, sem comprovação de problemas graves de conservação.",
       "pontos_positivos": [
-        "Distância a pé favorável",
-        "Cozinha e itens básicos incluídos"
+        "Revestimentos laváveis",
+        "Sala com cortina e plantas"
       ],
       "pontos_negativos": [
-        "Estrutura coletiva limitada",
-        "Comunicação pouco confiável"
+        "Acabamentos e mobiliário heterogêneos",
+        "Cozinha visualmente carregada"
       ],
       "evidencias": [
-        "Reserva: R$ 848 para cinco hóspedes nas datas",
-        "Distância declarada e galeria"
+        "Galeria: cozinha, banheiro com adesivos, quartos e fachada azul"
       ]
     }
   },

@@ -21,7 +21,24 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Por R$ 160 por pessoa, a piscina e a área de churrasco integrada acrescentam valor real às tardes, com R$ 200 de margem no orçamento. A estrutura básica, o banho quente não oferecido e a falta de avaliações impedem nota mais alta.",
+      "pontos_positivos": [
+        "R$ 200 abaixo do teto",
+        "Lazer integrado útil para o grupo"
+      ],
+      "pontos_negativos": [
+        "Concessões de conforto e confiabilidade"
+      ],
+      "evidencias": [
+        "Reserva: total R$ 800 para 5 hóspedes e 2 noites",
+        "Galeria: piscina e área coberta com churrasqueira"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -41,24 +58,7 @@
         "Comodidades: cozinha, Wi-Fi; ar-condicionado e água quente não oferecidos"
       ]
     },
-    "localizacao": {
-      "nota": 6.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Os 800 m declarados permitem considerar a caminhada à praia, embora as idas e voltas frequentes exijam algum esforço. A UPA próxima é uma conveniência adicional; comércio e trajeto exato não foram demonstrados.",
-      "pontos_positivos": [
-        "Acesso à praia declarado",
-        "UPA próxima"
-      ],
-      "pontos_negativos": [
-        "Distância não é de frente para a praia"
-      ],
-      "evidencias": [
-        "Descrição integral: 800 metros da praia e 150 metros do UPA",
-        "Título Praia de Leste; cidade Pontal do Paraná"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
@@ -77,7 +77,7 @@
         "Comodidades: piscina e churrasqueira"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -95,24 +95,24 @@
         "Galeria: três ambientes de dormitório, um com duas camas"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 4.5,
+    "localizacao_entorno": {
+      "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A casa parece utilizável, porém há áreas com acabamento incompleto ou irregular, paredes externas marcadas e mobiliário básico. Não se pode concluir falta de limpeza apenas pela aparência.",
+      "justificativa": "Os 800 m declarados permitem considerar a caminhada à praia, embora as idas e voltas frequentes exijam algum esforço. A UPA próxima é uma conveniência adicional; comércio e trajeto exato não foram demonstrados.",
       "pontos_positivos": [
-        "Piso e revestimentos funcionais",
-        "Área de convivência organizada"
+        "Acesso à praia declarado",
+        "UPA próxima"
       ],
       "pontos_negativos": [
-        "Acabamento irregular junto à abertura da sala",
-        "Muros e superfícies externas com marcas"
+        "Distância não é de frente para a praia"
       ],
       "evidencias": [
-        "Galeria: sala com reboco aparente ao redor da abertura, cobertura exposta e muros marcados"
+        "Descrição integral: 800 metros da praia e 150 metros do UPA",
+        "Título Praia de Leste; cidade Pontal do Paraná"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -131,21 +131,21 @@
         "Galeria confirma piscina e churrasqueira"
       ]
     },
-    "custo_beneficio": {
-      "nota": 7.5,
+    "conservacao_limpeza": {
+      "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Por R$ 160 por pessoa, a piscina e a área de churrasco integrada acrescentam valor real às tardes, com R$ 200 de margem no orçamento. A estrutura básica, o banho quente não oferecido e a falta de avaliações impedem nota mais alta.",
+      "justificativa": "A casa parece utilizável, porém há áreas com acabamento incompleto ou irregular, paredes externas marcadas e mobiliário básico. Não se pode concluir falta de limpeza apenas pela aparência.",
       "pontos_positivos": [
-        "R$ 200 abaixo do teto",
-        "Lazer integrado útil para o grupo"
+        "Piso e revestimentos funcionais",
+        "Área de convivência organizada"
       ],
       "pontos_negativos": [
-        "Concessões de conforto e confiabilidade"
+        "Acabamento irregular junto à abertura da sala",
+        "Muros e superfícies externas com marcas"
       ],
       "evidencias": [
-        "Reserva: total R$ 800 para 5 hóspedes e 2 noites",
-        "Galeria: piscina e área coberta com churrasqueira"
+        "Galeria: sala com reboco aparente ao redor da abertura, cobertura exposta e muros marcados"
       ]
     }
   },

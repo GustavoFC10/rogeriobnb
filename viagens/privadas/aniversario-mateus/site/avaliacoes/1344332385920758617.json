@@ -20,7 +20,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 620 (R$ 124 por pessoa) deixam R$ 380 de margem, o que favorece a proposta econômica. A apresentação pouco preparada e a logística de praia desconhecida impedem caracterizar uma grande oportunidade.",
+      "pontos_positivos": [
+        "Preço baixo dentro do orçamento",
+        "Casa inteira com cozinha e dois quartos"
+      ],
+      "pontos_negativos": [
+        "Concessões materiais relevantes",
+        "Acesso à praia não demonstrado"
+      ],
+      "evidencias": [
+        "Reserva: R$ 620 para cinco e duas noites",
+        "Galeria e descrição"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 4,
       "confianca": "medio",
       "provisorio": false,
@@ -39,21 +57,7 @@
         "Lista de comodidades"
       ]
     },
-    "localizacao": {
-      "nota": 5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "O título situa a casa em Nereidas, Guaratuba, mas não fornece distância até a praia ou comércio. A localização litorânea permite considerar o cenário, sem comprovar a conveniência das idas e voltas.",
-      "pontos_positivos": [
-        "Balneário indicado no título"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Título e texto complementar: Guaratuba/Nereidas",
-        "Distância e transporte não capturados"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 4,
       "confianca": "medio",
       "provisorio": false,
@@ -71,7 +75,7 @@
         "Comodidades declaradas"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": true,
@@ -89,23 +93,21 @@
         "Galeria: dois quartos, cama estreita e cama maior"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 3.5,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "Fios soltos, batentes e acabamento do banheiro aparentemente incompletos, objetos de armazenamento e colchões expostos indicam preparação visual insuficiente. Não é possível concluir falta de higiene.",
+    "localizacao_entorno": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O título situa a casa em Nereidas, Guaratuba, mas não fornece distância até a praia ou comércio. A localização litorânea permite considerar o cenário, sem comprovar a conveniência das idas e voltas.",
       "pontos_positivos": [
-        "Pisos revestidos e paredes claras"
+        "Balneário indicado no título"
       ],
-      "pontos_negativos": [
-        "Acabamentos pendentes",
-        "Desorganização e materiais armazenados"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria: fios no chão e junto ao banheiro, escada e bicicleta no interior, batentes brutos"
+        "Título e texto complementar: Guaratuba/Nereidas",
+        "Distância e transporte não capturados"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -124,22 +126,20 @@
         "Descrição integral e galeria"
       ]
     },
-    "custo_beneficio": {
-      "nota": 5.5,
-      "confianca": "medio",
+    "conservacao_limpeza": {
+      "nota": 3.5,
+      "confianca": "alto",
       "provisorio": false,
-      "justificativa": "R$ 620 (R$ 124 por pessoa) deixam R$ 380 de margem, o que favorece a proposta econômica. A apresentação pouco preparada e a logística de praia desconhecida impedem caracterizar uma grande oportunidade.",
+      "justificativa": "Fios soltos, batentes e acabamento do banheiro aparentemente incompletos, objetos de armazenamento e colchões expostos indicam preparação visual insuficiente. Não é possível concluir falta de higiene.",
       "pontos_positivos": [
-        "Preço baixo dentro do orçamento",
-        "Casa inteira com cozinha e dois quartos"
+        "Pisos revestidos e paredes claras"
       ],
       "pontos_negativos": [
-        "Concessões materiais relevantes",
-        "Acesso à praia não demonstrado"
+        "Acabamentos pendentes",
+        "Desorganização e materiais armazenados"
       ],
       "evidencias": [
-        "Reserva: R$ 620 para cinco e duas noites",
-        "Galeria e descrição"
+        "Galeria: fios no chão e junto ao banheiro, escada e bicicleta no interior, batentes brutos"
       ]
     }
   },

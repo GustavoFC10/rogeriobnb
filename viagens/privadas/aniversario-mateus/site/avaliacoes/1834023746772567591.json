@@ -22,7 +22,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 3.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Por R$ 243,20 por pessoa, a estadia supera o teto em R$ 216. A proximidade do mar e a apresentação interna são vantagens, mas a estrutura de convivência é básica e não justifica romper o limite absoluto da viagem.",
+      "pontos_positivos": [
+        "Localização declarada muito próxima da praia",
+        "Distribuição de camas e acabamento favoráveis"
+      ],
+      "pontos_negativos": [
+        "R$ 216 acima do teto absoluto",
+        "Lazer próprio pouco equipado nas imagens"
+      ],
+      "evidencias": [
+        "Total confirmado R$ 1.216 para cinco hóspedes e duas noites",
+        "Busca original R$ 742, superada pelo valor da página",
+        "Galeria e título"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -42,23 +61,7 @@
         "Lista de comodidades"
       ]
     },
-    "localizacao": {
-      "nota": 8,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Os 100 m anunciados até a praia são uma vantagem relevante para voltar para almoçar, tomar banho e sair novamente. Estacionamento gratuito também facilita deslocamentos mais longos; o acesso exato e a proximidade de mercados não são demonstrados.",
-      "pontos_positivos": [
-        "Praia a 100 m declarados",
-        "Estacionamento gratuito",
-        "Destaque de facilidade de locomoção"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Título e campo distancia_praia_m_declarada: 100 m",
-        "Texto complementar: Pontal do Paraná e estacionamento"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -76,7 +79,7 @@
         "Comodidades: móveis na área externa, Wi-Fi, TV indisponível"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -95,24 +98,23 @@
         "Galeria: cama de casal, beliche e cama extra inferior"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 7.5,
+    "localizacao_entorno": {
+      "nota": 8,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Pisos claros, paredes uniformes, armário planejado e banheiro com box de vidro compõem aparência bem cuidada e organizada. A decoração é simples, mas o acabamento é agradável; as camas sem roupa preparada não permitem avaliar o estado dos enxovais.",
+      "justificativa": "Os 100 m anunciados até a praia são uma vantagem relevante para voltar para almoçar, tomar banho e sair novamente. Estacionamento gratuito também facilita deslocamentos mais longos; o acesso exato e a proximidade de mercados não são demonstrados.",
       "pontos_positivos": [
-        "Revestimentos bem apresentados",
-        "Banheiro com acabamento agradável",
-        "Armário planejado e iluminação funcional"
+        "Praia a 100 m declarados",
+        "Estacionamento gratuito",
+        "Destaque de facilidade de locomoção"
       ],
-      "pontos_negativos": [
-        "Apresentação pouco completa das camas"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria: piso brilhante, armário, bancada de pedra e box de vidro"
+        "Título e campo distancia_praia_m_declarada: 100 m",
+        "Texto complementar: Pontal do Paraná e estacionamento"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -130,23 +132,21 @@
         "Título, descrição e galeria"
       ]
     },
-    "custo_beneficio": {
-      "nota": 3.5,
-      "confianca": "alto",
+    "conservacao_limpeza": {
+      "nota": 7.5,
+      "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Por R$ 243,20 por pessoa, a estadia supera o teto em R$ 216. A proximidade do mar e a apresentação interna são vantagens, mas a estrutura de convivência é básica e não justifica romper o limite absoluto da viagem.",
+      "justificativa": "Pisos claros, paredes uniformes, armário planejado e banheiro com box de vidro compõem aparência bem cuidada e organizada. A decoração é simples, mas o acabamento é agradável; as camas sem roupa preparada não permitem avaliar o estado dos enxovais.",
       "pontos_positivos": [
-        "Localização declarada muito próxima da praia",
-        "Distribuição de camas e acabamento favoráveis"
+        "Revestimentos bem apresentados",
+        "Banheiro com acabamento agradável",
+        "Armário planejado e iluminação funcional"
       ],
       "pontos_negativos": [
-        "R$ 216 acima do teto absoluto",
-        "Lazer próprio pouco equipado nas imagens"
+        "Apresentação pouco completa das camas"
       ],
       "evidencias": [
-        "Total confirmado R$ 1.216 para cinco hóspedes e duas noites",
-        "Busca original R$ 742, superada pelo valor da página",
-        "Galeria e título"
+        "Galeria: piso brilhante, armário, bancada de pedra e box de vidro"
       ]
     }
   },

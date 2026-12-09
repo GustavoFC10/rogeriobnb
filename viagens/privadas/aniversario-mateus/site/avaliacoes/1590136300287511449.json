@@ -21,7 +21,27 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 3,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 921 (R$ 184,20 por pessoa) consomem quase todo o teto e deixam apenas R$ 79. As limitações de conforto, manutenção e segurança relatadas não são compensadas por vantagens de localização demonstradas nem por área coletiva comprovadamente boa.",
+      "pontos_positivos": [
+        "Cozinha e estacionamento incluídos",
+        "Churrasqueira declarada"
+      ],
+      "pontos_negativos": [
+        "Pouca folga financeira",
+        "Problemas relevantes de mobiliário e equipamentos",
+        "Acesso à praia indefinido"
+      ],
+      "evidencias": [
+        "Reserva: R$ 921",
+        "Galeria: ambientes compactos",
+        "Comentário de 1 estrela com críticas de manutenção e preço"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 3.5,
       "confianca": "medio",
       "provisorio": false,
@@ -42,23 +62,7 @@
         "Descrição: reparos em andamento"
       ]
     },
-    "localizacao": {
-      "nota": null,
-      "confianca": "insuficiente",
-      "provisorio": true,
-      "justificativa": "Matinhos e a tranquilidade relatada são informações úteis, mas não permitem avaliar o acesso cotidiano à praia nem a compra de mantimentos. Não há distância, bairro ou serviços identificados para fundamentar uma nota de conveniência.",
-      "pontos_positivos": [
-        "Estacionamento gratuito anunciado",
-        "Hóspede relata local silencioso"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Localização: cidade de Matinhos, distância não capturada",
-        "Comentário: lugar tranquilo, sem barulhos",
-        "Comodidades: estacionamento"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 4,
       "confianca": "medio",
       "provisorio": false,
@@ -77,7 +81,7 @@
         "Comodidades: churrasqueira, TV e Wi-Fi"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -96,26 +100,23 @@
         "Galeria: quartos, colchão e banheiro"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 3.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A fachada tem acabamento recente aparente, mas o interior revela mobiliário básico e usado, com organização irregular. O relato de odor, mesas e cadeiras muito velhas e reparos declarados pesa mais que a aparência externa.",
+    "localizacao_entorno": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "Matinhos e a tranquilidade relatada são informações úteis, mas não permitem avaliar o acesso cotidiano à praia nem a compra de mantimentos. Não há distância, bairro ou serviços identificados para fundamentar uma nota de conveniência.",
       "pontos_positivos": [
-        "Fachada com revestimento e porta de vidro",
-        "Pisos revestidos"
+        "Estacionamento gratuito anunciado",
+        "Hóspede relata local silencioso"
       ],
-      "pontos_negativos": [
-        "Móveis antigos e odor relatado",
-        "Reparos em andamento declarados"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria: fachada, móveis e banheiro",
-        "Descrição integral",
-        "Comentário único de 1 estrela"
+        "Localização: cidade de Matinhos, distância não capturada",
+        "Comentário: lugar tranquilo, sem barulhos",
+        "Comodidades: estacionamento"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 3.5,
       "confianca": "medio",
       "provisorio": false,
@@ -133,24 +134,23 @@
         "Anfitriã: 11 meses, responde em até um dia"
       ]
     },
-    "custo_beneficio": {
-      "nota": 3,
+    "conservacao_limpeza": {
+      "nota": 3.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 921 (R$ 184,20 por pessoa) consomem quase todo o teto e deixam apenas R$ 79. As limitações de conforto, manutenção e segurança relatadas não são compensadas por vantagens de localização demonstradas nem por área coletiva comprovadamente boa.",
+      "justificativa": "A fachada tem acabamento recente aparente, mas o interior revela mobiliário básico e usado, com organização irregular. O relato de odor, mesas e cadeiras muito velhas e reparos declarados pesa mais que a aparência externa.",
       "pontos_positivos": [
-        "Cozinha e estacionamento incluídos",
-        "Churrasqueira declarada"
+        "Fachada com revestimento e porta de vidro",
+        "Pisos revestidos"
       ],
       "pontos_negativos": [
-        "Pouca folga financeira",
-        "Problemas relevantes de mobiliário e equipamentos",
-        "Acesso à praia indefinido"
+        "Móveis antigos e odor relatado",
+        "Reparos em andamento declarados"
       ],
       "evidencias": [
-        "Reserva: R$ 921",
-        "Galeria: ambientes compactos",
-        "Comentário de 1 estrela com críticas de manutenção e preço"
+        "Galeria: fachada, móveis e banheiro",
+        "Descrição integral",
+        "Comentário único de 1 estrela"
       ]
     }
   },

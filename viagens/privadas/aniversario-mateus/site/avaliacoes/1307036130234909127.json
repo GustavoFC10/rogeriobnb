@@ -20,7 +20,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 821 (R$ 164,20 por pessoa) deixa R$ 179 de folga. A praia próxima e a ducha externa são úteis, mas o único quarto, a convivência limitada e a falta de histórico tornam a proposta apenas razoável para as tardes e refeições de cinco.",
+      "pontos_positivos": [
+        "Folga de R$ 179",
+        "Praia próxima e cozinha"
+      ],
+      "pontos_negativos": [
+        "Pouca privacidade",
+        "Estrutura básica e histórico inexistente"
+      ],
+      "evidencias": [
+        "Total capturado R$ 821",
+        "Descrição, galeria e ausência de avaliações"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -41,24 +59,7 @@
         "Descrição breve"
       ]
     },
-    "localizacao": {
-      "nota": 7,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A distância declarada de 300 metros do mar e estimativa de dez minutos a pé até Barra do Saí-Mirim permitem ir e voltar com relativa facilidade. Não há informação específica sobre comércio ou serviços, impedindo nota de excelência.",
-      "pontos_positivos": [
-        "Praia próxima declarada",
-        "Estacionamento gratuito"
-      ],
-      "pontos_negativos": [
-        "Comércio e trajeto não confirmados"
-      ],
-      "evidencias": [
-        "Descrição: 300 metros do mar",
-        "Destaque: dez minutos a pé até Barra do Saí-Mirim"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 4,
       "confianca": "medio",
       "provisorio": false,
@@ -78,7 +79,7 @@
         "Lista de comodidades"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 4,
       "confianca": "medio",
       "provisorio": false,
@@ -96,24 +97,24 @@
         "Capacidade estruturada"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 4.5,
+    "localizacao_entorno": {
+      "nota": 7,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A aparência é básica e há marcas visíveis na parede da sala e acabamento simples. As fotos não comprovam problemas estruturais ou de limpeza, mas não sustentam conservação acima do básico.",
+      "justificativa": "A distância declarada de 300 metros do mar e estimativa de dez minutos a pé até Barra do Saí-Mirim permitem ir e voltar com relativa facilidade. Não há informação específica sobre comércio ou serviços, impedindo nota de excelência.",
       "pontos_positivos": [
-        "Pisos cerâmicos aparentemente íntegros",
-        "Mobiliário funcional visível"
+        "Praia próxima declarada",
+        "Estacionamento gratuito"
       ],
       "pontos_negativos": [
-        "Marcas na parede",
-        "Acabamento e decoração simples"
+        "Comércio e trajeto não confirmados"
       ],
       "evidencias": [
-        "Galeria da sala, jantar, quarto e fachada"
+        "Descrição: 300 metros do mar",
+        "Destaque: dez minutos a pé até Barra do Saí-Mirim"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5,
       "confianca": "baixo",
       "provisorio": true,
@@ -133,22 +134,21 @@
         "Perfil com 100% de resposta"
       ]
     },
-    "custo_beneficio": {
-      "nota": 5.5,
+    "conservacao_limpeza": {
+      "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 821 (R$ 164,20 por pessoa) deixa R$ 179 de folga. A praia próxima e a ducha externa são úteis, mas o único quarto, a convivência limitada e a falta de histórico tornam a proposta apenas razoável para as tardes e refeições de cinco.",
+      "justificativa": "A aparência é básica e há marcas visíveis na parede da sala e acabamento simples. As fotos não comprovam problemas estruturais ou de limpeza, mas não sustentam conservação acima do básico.",
       "pontos_positivos": [
-        "Folga de R$ 179",
-        "Praia próxima e cozinha"
+        "Pisos cerâmicos aparentemente íntegros",
+        "Mobiliário funcional visível"
       ],
       "pontos_negativos": [
-        "Pouca privacidade",
-        "Estrutura básica e histórico inexistente"
+        "Marcas na parede",
+        "Acabamento e decoração simples"
       ],
       "evidencias": [
-        "Total capturado R$ 821",
-        "Descrição, galeria e ausência de avaliações"
+        "Galeria da sala, jantar, quarto e fachada"
       ]
     }
   },

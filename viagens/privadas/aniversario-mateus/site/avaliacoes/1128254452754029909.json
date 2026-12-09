@@ -21,7 +21,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 572 (R$ 114,40 por pessoa) preservam R$ 428 do teto e incluem climatização e infraestrutura básica, mas a dependência de carro e o aperto para cinco reduzem bastante o valor para esta rotina.",
+      "pontos_positivos": [
+        "Folga orçamentária significativa",
+        "Split e possibilidade de cozinhar"
+      ],
+      "pontos_negativos": [
+        "Garagem cobrada separadamente",
+        "Deslocamentos repetidos e convivência limitada"
+      ],
+      "evidencias": [
+        "Reserva: total R$ 572 para 5 e 2 noites",
+        "Descrição: estacionamento pago à parte e praia a 25 min de carro",
+        "Galeria: estúdio compacto"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5,
       "confianca": "alto",
       "provisorio": false,
@@ -41,26 +60,7 @@
         "Comodidades: água quente e fogão elétrico"
       ]
     },
-    "localizacao": {
-      "nota": 4,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A base urbana permite escolher praias, mas deslocamentos de carro de aproximadamente 25 minutos em cada sentido tornam pouco práticas as idas e voltas para almoçar. Há comércio próximo declarado, sem localização precisa.",
-      "pontos_positivos": [
-        "Farmácias e supermercados próximos declarados",
-        "Acesso à BR-277"
-      ],
-      "pontos_negativos": [
-        "Dependência de carro para praia",
-        "Endereço contestado em um relato"
-      ],
-      "evidencias": [
-        "Descrição: Praia de Leste e Gaivotas a 25 min de carro; Caiobá a 30 min",
-        "Destaque: costa a cerca de 17 min de carro",
-        "avaliacao_9: endereço e distância ao centro contestados"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 2.5,
       "confianca": "medio",
       "provisorio": false,
@@ -79,7 +79,7 @@
         "avaliacao_8: ambiente pequeno"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 4,
       "confianca": "alto",
       "provisorio": false,
@@ -98,26 +98,26 @@
         "Galeria: camas integradas à cozinha"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6,
+    "localizacao_entorno": {
+      "nota": 4,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "O mobiliário de cozinha e os revestimentos têm aparência organizada e razoavelmente conservada. As camas são simples, e há um relato isolado de limpeza insatisfatória em contraste com vários elogios.",
+      "justificativa": "A base urbana permite escolher praias, mas deslocamentos de carro de aproximadamente 25 minutos em cada sentido tornam pouco práticas as idas e voltas para almoçar. Há comércio próximo declarado, sem localização precisa.",
       "pontos_positivos": [
-        "Armários e revestimentos visualmente cuidados",
-        "Limpeza elogiada em diversos relatos"
+        "Farmácias e supermercados próximos declarados",
+        "Acesso à BR-277"
       ],
       "pontos_negativos": [
-        "Mobiliário de dormir básico",
-        "Histórico isolado de limpeza ruim"
+        "Dependência de carro para praia",
+        "Endereço contestado em um relato"
       ],
       "evidencias": [
-        "Galeria: armários brancos, banheiro revestido e beliche de madeira",
-        "Texto complementar: limpeza 4,9/5",
-        "avaliacoes_6, 7 e 9"
+        "Descrição: Praia de Leste e Gaivotas a 25 min de carro; Caiobá a 30 min",
+        "Destaque: costa a cerca de 17 min de carro",
+        "avaliacao_9: endereço e distância ao centro contestados"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 6.5,
       "confianca": "alto",
       "provisorio": false,
@@ -137,23 +137,23 @@
         "Lavadora relatada em avaliacao_8 mas listada como indisponível"
       ]
     },
-    "custo_beneficio": {
-      "nota": 5.5,
+    "conservacao_limpeza": {
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 572 (R$ 114,40 por pessoa) preservam R$ 428 do teto e incluem climatização e infraestrutura básica, mas a dependência de carro e o aperto para cinco reduzem bastante o valor para esta rotina.",
+      "justificativa": "O mobiliário de cozinha e os revestimentos têm aparência organizada e razoavelmente conservada. As camas são simples, e há um relato isolado de limpeza insatisfatória em contraste com vários elogios.",
       "pontos_positivos": [
-        "Folga orçamentária significativa",
-        "Split e possibilidade de cozinhar"
+        "Armários e revestimentos visualmente cuidados",
+        "Limpeza elogiada em diversos relatos"
       ],
       "pontos_negativos": [
-        "Garagem cobrada separadamente",
-        "Deslocamentos repetidos e convivência limitada"
+        "Mobiliário de dormir básico",
+        "Histórico isolado de limpeza ruim"
       ],
       "evidencias": [
-        "Reserva: total R$ 572 para 5 e 2 noites",
-        "Descrição: estacionamento pago à parte e praia a 25 min de carro",
-        "Galeria: estúdio compacto"
+        "Galeria: armários brancos, banheiro revestido e beliche de madeira",
+        "Texto complementar: limpeza 4,9/5",
+        "avaliacoes_6, 7 e 9"
       ]
     }
   },

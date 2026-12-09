@@ -2,7 +2,7 @@ import { useMemo } from 'react';
 import { ArrowRight, CalendarDays, ChevronRight, ImageOff, MapPin, Users } from 'lucide-react';
 import { Link, useLocation, useNavigate, useSearchParams } from 'react-router';
 import { PageTitle, Price, SectionTitle } from './components';
-import { classificationOf, number, sortByClassification, tierOf } from './data/catalogo';
+import { costBenefitOf, number, sortByCostBenefit, tierOf } from './data/catalogo';
 import { useTrip } from './data/viagens';
 import PropertyViewer from './PropertyViewer';
 import './discovery.css';
@@ -13,7 +13,7 @@ export default function Dashboard() {
   const { state } = useLocation();
   const navigate = useNavigate();
   const listings = useMemo(() => trip.hasClassification
-    ? [...trip.listings].sort(sortByClassification) : trip.listings, [trip.hasClassification, trip.listings]);
+    ? [...trip.listings].sort(sortByCostBenefit) : trip.listings, [trip.hasClassification, trip.listings]);
   const photoListing = trip.byId.get(trip.heroListingId) ?? listings.find(({ hasPhoto }) => hasPhoto);
   const photo = trip.photo ?? (photoListing?.hasPhoto ? trip.coverUrl(photoListing) : null);
   const previewPath = (id) => `${trip.path()}?${new URLSearchParams({ imovel: id })}`;
@@ -53,7 +53,7 @@ export default function Dashboard() {
       </div>
       {listings.length ? <ul className="home-list">
         {listings.map((listing, index) => {
-          const score = classificationOf(listing)?.pontuacao_geral;
+          const score = costBenefitOf(listing);
           return <li key={listing.id}>
             <Link id={`imovel-${listing.id}`} className={`home-listing tier-${tierOf(listing)}`} to={previewPath(listing.id)} state={{ exploreFromHome: true }}>
               <span className="home-listing-photo">
@@ -65,7 +65,7 @@ export default function Dashboard() {
                 <strong>{listing.title}</strong>
                 <span className="home-listing-meta">
                   <span>{listing.price == null ? 'Preço a confirmar' : <Price value={listing.price} />}</span>
-                  {Number.isFinite(score) && <span className="home-listing-score" aria-label={`Nota geral ${number(score)} de 10`}>{number(score)}/10</span>}
+                  {Number.isFinite(score) && <span className="home-listing-score" aria-label={`Custo-benefício ${number(score)} de 10`}>{number(score)}/10</span>}
                 </span>
               </span>
               <ChevronRight className="home-listing-arrow" size={16} aria-hidden="true" />

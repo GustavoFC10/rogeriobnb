@@ -21,7 +21,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 800 (R$ 160 por pessoa) deixa R$ 200 de margem e oferece piscina e proximidade declarada da praia, vantagens relevantes para a rotina. Interior básico, falta de Wi-Fi e arranjo do quinto leito reduzem o benefício.",
+      "pontos_positivos": [
+        "Piscina e praia próxima",
+        "Margem de R$ 200"
+      ],
+      "pontos_negativos": [
+        "Estrutura interna básica",
+        "Quinto leito por esclarecer"
+      ],
+      "evidencias": [
+        "reserva: R$ 800 para duas noites e cinco",
+        "Galeria e lista de comodidades"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -41,22 +59,7 @@
         "Comodidades e indisponibilidades"
       ]
     },
-    "localizacao": {
-      "nota": 7.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A distância declarada de 300 m é favorável a retornos frequentes para refeições e banho, com estacionamento na propriedade. O caminho real e serviços próximos ainda não estão comprovados.",
-      "pontos_positivos": [
-        "Praia a 300 metros segundo título",
-        "Estacionamento gratuito declarado"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Título e localizacao.distancia_praia_texto",
-        "Comodidades: acesso à praia e estacionamento"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -75,7 +78,7 @@
         "Comodidades: piscina e móveis externos"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -93,23 +96,22 @@
         "Galeria: cama larga e beliche; distribuição de camas não preenchida"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 4.5,
+    "localizacao_entorno": {
+      "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Acabamentos e móveis são simples, com cozinha de alvenaria aberta e banheiro com box opaco. O conjunto parece funcional, mas com apresentação pouco refinada e mobiliário básico; não há prova de sujeira ou manutenção grave.",
+      "justificativa": "A distância declarada de 300 m é favorável a retornos frequentes para refeições e banho, com estacionamento na propriedade. O caminho real e serviços próximos ainda não estão comprovados.",
       "pontos_positivos": [
-        "Piscina e gramado visualmente utilizáveis",
-        "Pisos e paredes revestidas em áreas molhadas"
+        "Praia a 300 metros segundo título",
+        "Estacionamento gratuito declarado"
       ],
-      "pontos_negativos": [
-        "Mobiliário básico e aparência pouco elaborada"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria: sofá vermelho, cozinha de alvenaria, paredes amarelas e banheiro parcialmente visível"
+        "Título e localizacao.distancia_praia_texto",
+        "Comodidades: acesso à praia e estacionamento"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -127,22 +129,20 @@
         "Galeria e descrição integral"
       ]
     },
-    "custo_beneficio": {
-      "nota": 7.5,
+    "conservacao_limpeza": {
+      "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 800 (R$ 160 por pessoa) deixa R$ 200 de margem e oferece piscina e proximidade declarada da praia, vantagens relevantes para a rotina. Interior básico, falta de Wi-Fi e arranjo do quinto leito reduzem o benefício.",
+      "justificativa": "Acabamentos e móveis são simples, com cozinha de alvenaria aberta e banheiro com box opaco. O conjunto parece funcional, mas com apresentação pouco refinada e mobiliário básico; não há prova de sujeira ou manutenção grave.",
       "pontos_positivos": [
-        "Piscina e praia próxima",
-        "Margem de R$ 200"
+        "Piscina e gramado visualmente utilizáveis",
+        "Pisos e paredes revestidas em áreas molhadas"
       ],
       "pontos_negativos": [
-        "Estrutura interna básica",
-        "Quinto leito por esclarecer"
+        "Mobiliário básico e aparência pouco elaborada"
       ],
       "evidencias": [
-        "reserva: R$ 800 para duas noites e cinco",
-        "Galeria e lista de comodidades"
+        "Galeria: sofá vermelho, cozinha de alvenaria, paredes amarelas e banheiro parcialmente visível"
       ]
     }
   },

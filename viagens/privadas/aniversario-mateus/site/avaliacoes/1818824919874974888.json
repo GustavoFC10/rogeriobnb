@@ -22,7 +22,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 450 (R$ 90 por pessoa) preservam R$ 550 e oferecem cozinha e acesso motorizado razoável à praia. A economia é concreta, mas a falta de água quente anunciada e o sono improvisado reduzem bastante a qualidade da experiência.",
+      "pontos_positivos": [
+        "Grande folga no teto",
+        "Cozinha e serviços próximos"
+      ],
+      "pontos_negativos": [
+        "Conforto coletivo limitado",
+        "Possível necessidade de transporte e roupa de cama própria"
+      ],
+      "evidencias": [
+        "Reserva: total R$ 450",
+        "Descrição e galeria: microcasa com colchões extras",
+        "Comodidades: água quente indisponível"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 3.5,
       "confianca": "medio",
       "provisorio": false,
@@ -41,25 +60,7 @@
         "Descrição integral e comodidades"
       ]
     },
-    "localizacao": {
-      "nota": 6.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Mercados, farmácias e distribuidora próximos favorecem o almoço e abastecimento; a praia central é declarada a oito minutos de carro. Brejatuba a 2 km exige deslocamento, e o destaque de 15 minutos a pé precisa de confirmação.",
-      "pontos_positivos": [
-        "Três mercados, duas farmácias e distribuidora 24h próximos segundo descrição",
-        "Oito minutos de carro até praia central declarados"
-      ],
-      "pontos_negativos": [
-        "Brejatuba a 2 km pela descrição",
-        "Estacionamento não confirmado"
-      ],
-      "evidencias": [
-        "Descrição integral: 2 km de Brejatuba e 8 min de carro da praia central",
-        "Destaque: cerca de 15 min a pé até Brejatuba"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 3,
       "confianca": "medio",
       "provisorio": false,
@@ -78,7 +79,7 @@
         "Descrição: sala/quarto"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 3.5,
       "confianca": "alto",
       "provisorio": false,
@@ -97,24 +98,25 @@
         "Galeria: colchões sobre a cama, sofá no mesmo cômodo"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5,
+    "localizacao_entorno": {
+      "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Pisos e revestimentos aparentam funcionalidade e organização simples, com paredes cinza e banheiro revestido. Colchões empilhados e móveis básicos dão aspecto improvisado, sem evidência de sujeira.",
+      "justificativa": "Mercados, farmácias e distribuidora próximos favorecem o almoço e abastecimento; a praia central é declarada a oito minutos de carro. Brejatuba a 2 km exige deslocamento, e o destaque de 15 minutos a pé precisa de confirmação.",
       "pontos_positivos": [
-        "Piso cerâmico e banheiro revestido",
-        "Ambientes aparentemente organizados"
+        "Três mercados, duas farmácias e distribuidora 24h próximos segundo descrição",
+        "Oito minutos de carro até praia central declarados"
       ],
       "pontos_negativos": [
-        "Mobiliário modesto",
-        "Colchões extras visualmente improvisados"
+        "Brejatuba a 2 km pela descrição",
+        "Estacionamento não confirmado"
       ],
       "evidencias": [
-        "Galeria: piso claro, paredes cinza, sofá marrom, banheiro revestido"
+        "Descrição integral: 2 km de Brejatuba e 8 min de carro da praia central",
+        "Destaque: cerca de 15 min a pé até Brejatuba"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -132,23 +134,21 @@
         "Avaliações: zero; anfitrião: 100% de resposta"
       ]
     },
-    "custo_beneficio": {
-      "nota": 6.5,
+    "conservacao_limpeza": {
+      "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 450 (R$ 90 por pessoa) preservam R$ 550 e oferecem cozinha e acesso motorizado razoável à praia. A economia é concreta, mas a falta de água quente anunciada e o sono improvisado reduzem bastante a qualidade da experiência.",
+      "justificativa": "Pisos e revestimentos aparentam funcionalidade e organização simples, com paredes cinza e banheiro revestido. Colchões empilhados e móveis básicos dão aspecto improvisado, sem evidência de sujeira.",
       "pontos_positivos": [
-        "Grande folga no teto",
-        "Cozinha e serviços próximos"
+        "Piso cerâmico e banheiro revestido",
+        "Ambientes aparentemente organizados"
       ],
       "pontos_negativos": [
-        "Conforto coletivo limitado",
-        "Possível necessidade de transporte e roupa de cama própria"
+        "Mobiliário modesto",
+        "Colchões extras visualmente improvisados"
       ],
       "evidencias": [
-        "Reserva: total R$ 450",
-        "Descrição e galeria: microcasa com colchões extras",
-        "Comodidades: água quente indisponível"
+        "Galeria: piso claro, paredes cinza, sofá marrom, banheiro revestido"
       ]
     }
   },

@@ -20,7 +20,24 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 928 (R$ 185,60 por pessoa) deixa apenas R$ 72 de folga. As atrações naturais agregam valor, mas não compensam plenamente a logística pouco alinhada à praia e a estrutura interna básica.",
+      "pontos_positivos": [
+        "Lazer natural diversificado incluído"
+      ],
+      "pontos_negativos": [
+        "Margem pequena no orçamento",
+        "Possíveis deslocamentos adicionais"
+      ],
+      "evidencias": [
+        "Total confirmado de R$ 928",
+        "Descrição e galeria do ecolodge"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": true,
@@ -38,24 +55,7 @@
         "Galeria: sala de madeira com mesa e poltronas"
       ]
     },
-    "localizacao": {
-      "nota": 3.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Refúgio aos pés do Marumbi favorece natureza, não a rotina de idas e voltas frequentes à praia. Não há acesso litorâneo ou comércio próximo demonstrado.",
-      "pontos_positivos": [
-        "Ambiente tranquilo e arborizado",
-        "Estacionamento no local"
-      ],
-      "pontos_negativos": [
-        "Implantação florestal pouco alinhada à praia marítima"
-      ],
-      "evidencias": [
-        "Descrição: Brisa da Mata Ecolodges, Morretes, aos pés do Marumbi",
-        "Localização exata e distância à praia não informadas"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 8,
       "confianca": "medio",
       "provisorio": false,
@@ -75,7 +75,7 @@
         "Galeria: água corrente e jardins"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": true,
@@ -92,23 +92,24 @@
         "Texto complementar: cinco hóspedes e um banheiro"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6.5,
+    "localizacao_entorno": {
+      "nota": 3.5,
       "confianca": "medio",
       "provisorio": true,
-      "justificativa": "Madeira, janelas arqueadas e entorno vegetal compõem ambiente rústico agradável; mobiliário básico mas aparentemente cuidado. Não se pode verificar conservação dos quartos.",
+      "justificativa": "Refúgio aos pés do Marumbi favorece natureza, não a rotina de idas e voltas frequentes à praia. Não há acesso litorâneo ou comércio próximo demonstrado.",
       "pontos_positivos": [
-        "Identidade de chalé",
-        "Piso e sala aparentemente organizados"
+        "Ambiente tranquilo e arborizado",
+        "Estacionamento no local"
       ],
       "pontos_negativos": [
-        "Mobiliário simples"
+        "Implantação florestal pouco alinhada à praia marítima"
       ],
       "evidencias": [
-        "Galeria: sala, fachada e jardim"
+        "Descrição: Brisa da Mata Ecolodges, Morretes, aos pés do Marumbi",
+        "Localização exata e distância à praia não informadas"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -123,21 +124,20 @@
         "Uma avaliação de 5 estrelas em agosto de 2026"
       ]
     },
-    "custo_beneficio": {
-      "nota": 5,
+    "conservacao_limpeza": {
+      "nota": 6.5,
       "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "R$ 928 (R$ 185,60 por pessoa) deixa apenas R$ 72 de folga. As atrações naturais agregam valor, mas não compensam plenamente a logística pouco alinhada à praia e a estrutura interna básica.",
+      "provisorio": true,
+      "justificativa": "Madeira, janelas arqueadas e entorno vegetal compõem ambiente rústico agradável; mobiliário básico mas aparentemente cuidado. Não se pode verificar conservação dos quartos.",
       "pontos_positivos": [
-        "Lazer natural diversificado incluído"
+        "Identidade de chalé",
+        "Piso e sala aparentemente organizados"
       ],
       "pontos_negativos": [
-        "Margem pequena no orçamento",
-        "Possíveis deslocamentos adicionais"
+        "Mobiliário simples"
       ],
       "evidencias": [
-        "Total confirmado de R$ 928",
-        "Descrição e galeria do ecolodge"
+        "Galeria: sala, fachada e jardim"
       ]
     }
   },

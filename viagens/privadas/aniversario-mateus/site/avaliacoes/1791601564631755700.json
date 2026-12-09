@@ -21,7 +21,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "R$ 870 (R$ 174 por pessoa) deixa R$ 130 de margem. A localização e a churrasqueira declarada justificam parte do valor, mas a acomodação concentrada e o potencial de desconforto de cinco pessoas diminuem a atratividade. A aceitação das duas noites permanece pendente.",
+      "pontos_positivos": [
+        "Praia acessível a pé segundo anúncio",
+        "Churrasqueira privativa"
+      ],
+      "pontos_negativos": [
+        "Distribuição de leitos com improvisações",
+        "Margem moderada diante do conforto limitado"
+      ],
+      "evidencias": [
+        "Reserva: total R$ 870 para duas noites",
+        "Descrição e distribuição de camas; regra de três diárias em datas comemorativas"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 4.5,
       "confianca": "baixo",
       "provisorio": true,
@@ -39,22 +57,7 @@
         "Lista de comodidades: água quente, cozinha, fogão; ar-condicionado indisponível"
       ]
     },
-    "localizacao": {
-      "nota": 7.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "O destaque de cerca de dez minutos a pé da Praia Central favorece retornos durante o dia sem depender necessariamente de carro. A localização de esquina é informada no anúncio, mas comércio, estacionamento e trajeto exato não foram comprovados.",
-      "pontos_positivos": [
-        "Praia Central a cerca de dez minutos a pé",
-        "Localização de referência informada"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Texto complementar: Praia Central a cerca de 10 minutos a pé; destaques do bairro indicam esquina de ruas",
-        "Descrição: fácil acesso à praia"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6,
       "confianca": "baixo",
       "provisorio": true,
@@ -73,7 +76,7 @@
         "Galeria encoberta: sofá e exterior do prédio"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 3.5,
       "confianca": "medio",
       "provisorio": true,
@@ -91,21 +94,22 @@
         "Galeria: cama e sofá visíveis parcialmente"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5.5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "Os trechos visíveis sugerem acabamentos relativamente simples, cozinha revestida e cama arrumada. As janelas de tradução ocultam grande parte das imagens e impedem julgar de forma segura manutenção e organização geral.",
+    "localizacao_entorno": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O destaque de cerca de dez minutos a pé da Praia Central favorece retornos durante o dia sem depender necessariamente de carro. A localização de esquina é informada no anúncio, mas comércio, estacionamento e trajeto exato não foram comprovados.",
       "pontos_positivos": [
-        "Revestimento de cozinha e prateleiras organizadas em aparência",
-        "Cama apresentada com roupa de cama"
+        "Praia Central a cerca de dez minutos a pé",
+        "Localização de referência informada"
       ],
       "pontos_negativos": [],
       "evidencias": [
-        "Galeria: partes visíveis do quarto, cozinha, banheiro e fachada"
+        "Texto complementar: Praia Central a cerca de 10 minutos a pé; destaques do bairro indicam esquina de ruas",
+        "Descrição: fácil acesso à praia"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": true,
@@ -123,22 +127,18 @@
         "Descrição: mínimo de três diárias em datas comemorativas; oferta de duas noites"
       ]
     },
-    "custo_beneficio": {
+    "conservacao_limpeza": {
       "nota": 5.5,
       "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "R$ 870 (R$ 174 por pessoa) deixa R$ 130 de margem. A localização e a churrasqueira declarada justificam parte do valor, mas a acomodação concentrada e o potencial de desconforto de cinco pessoas diminuem a atratividade. A aceitação das duas noites permanece pendente.",
+      "justificativa": "Os trechos visíveis sugerem acabamentos relativamente simples, cozinha revestida e cama arrumada. As janelas de tradução ocultam grande parte das imagens e impedem julgar de forma segura manutenção e organização geral.",
       "pontos_positivos": [
-        "Praia acessível a pé segundo anúncio",
-        "Churrasqueira privativa"
+        "Revestimento de cozinha e prateleiras organizadas em aparência",
+        "Cama apresentada com roupa de cama"
       ],
-      "pontos_negativos": [
-        "Distribuição de leitos com improvisações",
-        "Margem moderada diante do conforto limitado"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Reserva: total R$ 870 para duas noites",
-        "Descrição e distribuição de camas; regra de três diárias em datas comemorativas"
+        "Galeria: partes visíveis do quarto, cozinha, banheiro e fachada"
       ]
     }
   },

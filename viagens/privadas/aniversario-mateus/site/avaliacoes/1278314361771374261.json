@@ -19,7 +19,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 700 (R$ 140 por pessoa) deixa margem de R$ 300 para uma base simples com cozinha funcional, cinco camas e comércio declarado próximo. O valor é atrativo se o acesso à praia for realmente curto, ainda sujeito a confirmação.",
+      "pontos_positivos": [
+        "Margem de R$ 300",
+        "Cozinha e acomodação aparentemente suficientes"
+      ],
+      "pontos_negativos": [
+        "Convivência limitada",
+        "Acesso à praia e banheiro pouco esclarecidos"
+      ],
+      "evidencias": [
+        "Reserva: R$ 700 para cinco e duas noites",
+        "Descrição e galeria"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -39,25 +57,7 @@
         "Lista de comodidades"
       ]
     },
-    "localizacao": {
-      "nota": 7.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Duas quadras declaradas, mercados e farmácias próximos facilitariam a rotina. Entretanto, o destaque informa 30 minutos a pé até Praia Brava, identificada como mais próxima, o que torna a conveniência real menos segura.",
-      "pontos_positivos": [
-        "Mercados e farmácias próximos segundo descrição",
-        "Centro a 10 min declarados, sem modalidade indicada",
-        "Praia a duas quadras segundo título e descrição"
-      ],
-      "pontos_negativos": [
-        "Distância conflitante com destaque de 30 minutos a pé"
-      ],
-      "evidencias": [
-        "Descrição integral e destaque de Praia Brava de Caiobá",
-        "Texto complementar: Matinhos"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -76,7 +76,7 @@
         "Comodidades: churrasqueira"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -94,24 +94,25 @@
         "Galeria: um quarto com beliche"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5.5,
+    "localizacao_entorno": {
+      "nota": 7.5,
       "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Os espaços fotografados parecem simples e razoavelmente organizados; revestimentos e móveis são modestos, sem deterioração grave evidente. O banheiro não aparece e não há relatos de limpeza.",
+      "provisorio": true,
+      "justificativa": "Duas quadras declaradas, mercados e farmácias próximos facilitariam a rotina. Entretanto, o destaque informa 30 minutos a pé até Praia Brava, identificada como mais próxima, o que torna a conveniência real menos segura.",
       "pontos_positivos": [
-        "Cozinha revestida e organizada",
-        "Mobiliário funcional"
+        "Mercados e farmácias próximos segundo descrição",
+        "Centro a 10 min declarados, sem modalidade indicada",
+        "Praia a duas quadras segundo título e descrição"
       ],
       "pontos_negativos": [
-        "Móveis e TV de padrão antigo",
-        "Cobertura fotográfica limitada"
+        "Distância conflitante com destaque de 30 minutos a pé"
       ],
       "evidencias": [
-        "Galeria: sala, cozinha, quarto e lavanderia"
+        "Descrição integral e destaque de Praia Brava de Caiobá",
+        "Texto complementar: Matinhos"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -131,22 +132,21 @@
         "Galeria"
       ]
     },
-    "custo_beneficio": {
-      "nota": 7,
+    "conservacao_limpeza": {
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 700 (R$ 140 por pessoa) deixa margem de R$ 300 para uma base simples com cozinha funcional, cinco camas e comércio declarado próximo. O valor é atrativo se o acesso à praia for realmente curto, ainda sujeito a confirmação.",
+      "justificativa": "Os espaços fotografados parecem simples e razoavelmente organizados; revestimentos e móveis são modestos, sem deterioração grave evidente. O banheiro não aparece e não há relatos de limpeza.",
       "pontos_positivos": [
-        "Margem de R$ 300",
-        "Cozinha e acomodação aparentemente suficientes"
+        "Cozinha revestida e organizada",
+        "Mobiliário funcional"
       ],
       "pontos_negativos": [
-        "Convivência limitada",
-        "Acesso à praia e banheiro pouco esclarecidos"
+        "Móveis e TV de padrão antigo",
+        "Cobertura fotográfica limitada"
       ],
       "evidencias": [
-        "Reserva: R$ 700 para cinco e duas noites",
-        "Descrição e galeria"
+        "Galeria: sala, cozinha, quarto e lavanderia"
       ]
     }
   },

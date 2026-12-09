@@ -2,7 +2,7 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { ArrowDown, ArrowUp, ExternalLink, Heart, House, MapPin, Star, X } from 'lucide-react';
 import { Link } from 'react-router';
 import { Price } from './components';
-import { airbnbLink, brlExact, classificationOf, number, scoreTier, tierOf } from './data/catalogo';
+import { absoluteScoreOf, airbnbLink, brlExact, costBenefitOf, number, scoreTier, tierOf } from './data/catalogo';
 import { useTrip } from './data/viagens';
 import PropertyPhotos from './PropertyPhotos';
 import usePagedMotion from './usePagedMotion';
@@ -12,9 +12,14 @@ const shortCriteria = {
   lazer_convivencia: 'Lazer',
   capacidade_distribuicao: 'Capacidade',
   localizacao: 'Localização',
-  custo_beneficio: 'Custo-benefício',
   confiabilidade_anuncio: 'Confiança',
   conservacao_estetica: 'Conservação',
+  localizacao_entorno: 'Localização',
+  acomodacao_descanso: 'Descanso',
+  infraestrutura_praticidade: 'Infraestrutura',
+  convivencia_lazer: 'Convivência',
+  conservacao_limpeza: 'Conservação',
+  confiabilidade_hospedagem: 'Confiança',
 };
 
 export default function PropertyViewer({ listings, initialIndex, previewPath, onActive, onClose }) {
@@ -66,9 +71,9 @@ export default function PropertyViewer({ listings, initialIndex, previewPath, on
     <div className="explore-scroll" ref={scroll} {...dragHandlers}>
       {listings.map((listing, index) => {
         if (Math.abs(index - active) > 2) return <article key={listing.id} className="explore-page" data-index={index} aria-hidden="true" />;
-        const score = classificationOf(listing)?.pontuacao_geral;
+        const costBenefit = costBenefitOf(listing);
+        const absolute = absoluteScoreOf(listing);
         const scores = listing.evaluation?.scores ?? {};
-        const hasScores = Object.values(scores).some(Number.isFinite);
         const facts = [listing.city, listing.bedrooms != null && `${listing.bedrooms} ${listing.bedrooms === 1 ? 'quarto' : 'quartos'}`,
           listing.beds != null && `${listing.beds} ${listing.beds === 1 ? 'cama' : 'camas'}`, listing.bathrooms].filter(Boolean);
         return <article className="explore-page" key={listing.id} data-index={index} aria-label={listing.title}>
@@ -81,12 +86,17 @@ export default function PropertyViewer({ listings, initialIndex, previewPath, on
                 {listing.airbnbRating != null && <p className="explore-metrics"><Star size={14} aria-hidden="true" /> {number(listing.airbnbRating)} Airbnb{listing.reviewCount != null ? ` · ${listing.reviewCount} ${listing.reviewCount === 1 ? 'avaliação' : 'avaliações'}` : ''}</p>}
                 {listing.evaluation?.summary && <p className="explore-summary">{listing.evaluation.summary}</p>}
                 {!listing.evaluation && <p className="explore-summary">Avaliação GPT pendente</p>}
-                {(hasScores || Number.isFinite(score)) && <ul className="explore-scores" aria-label="Notas da avaliação">
-                  <li className={`explore-overall tier-${tierOf(listing)}`}>
-                    <strong>{number(score)}{Number.isFinite(score) && <small>/10</small>}</strong><span>Nota geral</span>
+                {listing.evaluation && <ul className="explore-scores" aria-label="Notas da avaliação">
+                  <li className={`explore-overall tier-${Number.isFinite(costBenefit) ? tierOf(listing) : 'sem-classificacao'}`}>
+                    <strong>{number(costBenefit)}{Number.isFinite(costBenefit) && <small>/10</small>}</strong>
+                    <span>Custo-benefício</span>
+                  </li>
+                  <li className="explore-absolute">
+                    <strong>{number(absolute)}{Number.isFinite(absolute) && <small>/10</small>}</strong>
+                    <span>Pontuação absoluta</span>
                   </li>
                   {trip.criteria.map(({ id, label }) => <li key={id} className={`tier-${scoreTier(scores[id])}`} title={label}>
-                    <strong>{number(scores[id])}</strong><span aria-hidden="true">{shortCriteria[id]}</span><span className="visually-hidden">{label}</span>
+                    <strong>{number(scores[id])}</strong><span aria-hidden="true">{shortCriteria[id] ?? label}</span><span className="visually-hidden">{label}</span>
                   </li>)}
                 </ul>}
               </div>

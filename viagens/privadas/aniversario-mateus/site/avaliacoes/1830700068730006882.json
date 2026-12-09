@@ -20,7 +20,24 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "R$ 709 (R$ 141,80 por pessoa) deixam R$ 291 de margem e remuneram uma distribuição interessante e recursos úteis para refeições. A distância pouco esclarecida e a falta de imagens impedem afirmar que a experiência seja claramente superior pelo valor.",
+      "pontos_positivos": [
+        "Margem de R$ 291",
+        "Três quartos e duas cozinhas declarados"
+      ],
+      "pontos_negativos": [
+        "Possível necessidade de deslocamentos e compra de itens básicos"
+      ],
+      "evidencias": [
+        "Reserva: R$ 709, reduzidos de R$ 836, para duas noites e cinco hóspedes.",
+        "Descrição e lista de comodidades."
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 6,
       "confianca": "baixo",
       "provisorio": true,
@@ -39,22 +56,7 @@
         "Lista de comodidades: refrigerador, água quente, máquina de lavar; itens básicos e ar-condicionado indisponíveis."
       ]
     },
-    "localizacao": {
-      "nota": 5.5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "Os 15 minutos declarados podem tornar as idas e voltas menos espontâneas; não se sabe se são a pé ou de carro. A garagem facilita o uso de veículo, mas o acesso a comércio não está demonstrado.",
-      "pontos_positivos": [
-        "Garagem para três carros",
-        "Praia a 15 minutos declarados"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Título: 15 minutos da praia.",
-        "Descrição: garagem para três carros; cidade Guaratuba."
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6,
       "confianca": "baixo",
       "provisorio": true,
@@ -70,7 +72,7 @@
         "Comodidades: móveis externos, TV e Wi-Fi."
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -87,19 +89,22 @@
         "Distribuição: duas camas de casal e uma de solteiro; descrição menciona dois colchões extras."
       ]
     },
-    "conservacao_estetica": {
-      "nota": null,
-      "confianca": "insuficiente",
+    "localizacao_entorno": {
+      "nota": 5.5,
+      "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "A captura de galeria está vazia; a descrição não fornece evidência suficiente de conservação, acabamento ou estética.",
-      "pontos_positivos": [],
+      "justificativa": "Os 15 minutos declarados podem tornar as idas e voltas menos espontâneas; não se sabe se são a pé ou de carro. A garagem facilita o uso de veículo, mas o acesso a comércio não está demonstrado.",
+      "pontos_positivos": [
+        "Garagem para três carros",
+        "Praia a 15 minutos declarados"
+      ],
       "pontos_negativos": [],
       "evidencias": [
-        "Imagem anexada sem fotografias do imóvel.",
-        "Anúncio sem avaliações de hóspedes."
+        "Título: 15 minutos da praia.",
+        "Descrição: garagem para três carros; cidade Guaratuba."
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -116,21 +121,16 @@
         "Descrição detalha camas, cozinhas e garagem."
       ]
     },
-    "custo_beneficio": {
-      "nota": 6.5,
-      "confianca": "baixo",
+    "conservacao_limpeza": {
+      "nota": null,
+      "confianca": "insuficiente",
       "provisorio": true,
-      "justificativa": "R$ 709 (R$ 141,80 por pessoa) deixam R$ 291 de margem e remuneram uma distribuição interessante e recursos úteis para refeições. A distância pouco esclarecida e a falta de imagens impedem afirmar que a experiência seja claramente superior pelo valor.",
-      "pontos_positivos": [
-        "Margem de R$ 291",
-        "Três quartos e duas cozinhas declarados"
-      ],
-      "pontos_negativos": [
-        "Possível necessidade de deslocamentos e compra de itens básicos"
-      ],
+      "justificativa": "A captura de galeria está vazia; a descrição não fornece evidência suficiente de conservação, acabamento ou estética.",
+      "pontos_positivos": [],
+      "pontos_negativos": [],
       "evidencias": [
-        "Reserva: R$ 709, reduzidos de R$ 836, para duas noites e cinco hóspedes.",
-        "Descrição e lista de comodidades."
+        "Imagem anexada sem fotografias do imóvel.",
+        "Anúncio sem avaliações de hóspedes."
       ]
     }
   },

@@ -19,7 +19,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 1.000 (R$ 200 por pessoa) remunera um lazer rural relevante, mas consome todo o orçamento sem resolver o objetivo de praia frequente. O valor é razoável para descanso na natureza, menos vantajoso para esta viagem.",
+      "pontos_positivos": [
+        "Lazer próprio diversificado",
+        "Três quartos"
+      ],
+      "pontos_negativos": [
+        "Sem margem até o teto",
+        "Possíveis deslocamentos adicionais à praia"
+      ],
+      "evidencias": [
+        "Reserva capturada: total R$ 1.000",
+        "Descrição e galeria: estrutura de campo"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -38,26 +56,7 @@
         "Hóspede de fevereiro de 2026 elogia cozinha completa"
       ]
     },
-    "localizacao": {
-      "nota": 3.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Porto de Cima oferece natureza e rio, mas é uma base rural de Morretes, sem acesso à praia marítima demonstrado. A rotina de várias idas e voltas à praia não encontra suporte nas evidências.",
-      "pontos_positivos": [
-        "Rio na propriedade e trilhas próximas",
-        "Acesso local elogiado"
-      ],
-      "pontos_negativos": [
-        "Não há acesso prático à praia marítima demonstrado",
-        "Comércio próximo não detalhado"
-      ],
-      "evidencias": [
-        "Descrição integral: Porto de Cima, rio e quiosques",
-        "Texto complementar: Morretes",
-        "Comentário de junho de 2026 relata fácil acesso"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 8,
       "confianca": "alto",
       "provisorio": false,
@@ -77,7 +76,7 @@
         "Comentário de novembro de 2026 confirma uso do rio e quiosques"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -96,24 +95,26 @@
         "Galeria: diferentes dormitórios"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6,
+    "localizacao_entorno": {
+      "nota": 3.5,
       "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A casa tem acabamento rústico e mobiliário modesto, mas as áreas verdes são agradáveis e a limpeza é reiteradamente elogiada. A baixa resolução impede verificar detalhes de desgaste.",
+      "provisorio": true,
+      "justificativa": "Porto de Cima oferece natureza e rio, mas é uma base rural de Morretes, sem acesso à praia marítima demonstrado. A rotina de várias idas e voltas à praia não encontra suporte nas evidências.",
       "pontos_positivos": [
-        "Entorno bem cuidado",
-        "Limpeza reiteradamente elogiada"
+        "Rio na propriedade e trilhas próximas",
+        "Acesso local elogiado"
       ],
       "pontos_negativos": [
-        "Acabamentos internos simples"
+        "Não há acesso prático à praia marítima demonstrado",
+        "Comércio próximo não detalhado"
       ],
       "evidencias": [
-        "Galeria: paredes de madeira, pisos simples e jardim",
-        "Comentários de novembro e fevereiro de 2026 sobre limpeza e cuidado"
+        "Descrição integral: Porto de Cima, rio e quiosques",
+        "Texto complementar: Morretes",
+        "Comentário de junho de 2026 relata fácil acesso"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 8,
       "confianca": "alto",
       "provisorio": false,
@@ -132,22 +133,21 @@
         "Descrição informa casa dos donos próxima e quiosques a 100 m"
       ]
     },
-    "custo_beneficio": {
-      "nota": 5,
+    "conservacao_limpeza": {
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 1.000 (R$ 200 por pessoa) remunera um lazer rural relevante, mas consome todo o orçamento sem resolver o objetivo de praia frequente. O valor é razoável para descanso na natureza, menos vantajoso para esta viagem.",
+      "justificativa": "A casa tem acabamento rústico e mobiliário modesto, mas as áreas verdes são agradáveis e a limpeza é reiteradamente elogiada. A baixa resolução impede verificar detalhes de desgaste.",
       "pontos_positivos": [
-        "Lazer próprio diversificado",
-        "Três quartos"
+        "Entorno bem cuidado",
+        "Limpeza reiteradamente elogiada"
       ],
       "pontos_negativos": [
-        "Sem margem até o teto",
-        "Possíveis deslocamentos adicionais à praia"
+        "Acabamentos internos simples"
       ],
       "evidencias": [
-        "Reserva capturada: total R$ 1.000",
-        "Descrição e galeria: estrutura de campo"
+        "Galeria: paredes de madeira, pisos simples e jardim",
+        "Comentários de novembro e fevereiro de 2026 sobre limpeza e cuidado"
       ]
     }
   },

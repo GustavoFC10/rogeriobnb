@@ -18,103 +18,6 @@
     "provisorio": true
   },
   "criterios": {
-    "estrutura_conforto": {
-      "nota": 5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "Cozinha, lavadora e ar-condicionado declarados fornecem infraestrutura básica promissora, mas sem fotografias úteis nem detalhamento dos equipamentos ou climatização. Água quente e itens básicos constam como não oferecidos.",
-      "pontos_positivos": [
-        "Cozinha declarada",
-        "Lavadora, TV, Wi-Fi e ar-condicionado",
-        "Estacionamento"
-      ],
-      "pontos_negativos": [
-        "Água quente e itens básicos não oferecidos",
-        "Banheiro único"
-      ],
-      "evidencias": [
-        "Descrição, destaques e lista de comodidades"
-      ]
-    },
-    "localizacao": {
-      "nota": 4.5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "Morretes é a localidade indicada e o anúncio enfatiza natureza e tranquilidade, mas não apresenta praia, trajeto ou comércio próximo suficientemente detalhados para a rotina de balneário.",
-      "pontos_positivos": [
-        "Ambiente tranquilo declarado",
-        "Atividades urbanas sugeridas no texto complementar"
-      ],
-      "pontos_negativos": [
-        "Acesso à praia e serviços próximos não demonstrados"
-      ],
-      "evidencias": [
-        "Texto complementar: Morretes",
-        "Destaque: natureza e tranquilidade"
-      ]
-    },
-    "lazer_convivencia": {
-      "nota": null,
-      "confianca": "insuficiente",
-      "provisorio": true,
-      "justificativa": "TV e Wi-Fi indicam alguma opção de entretenimento, mas não há evidência útil do espaço coletivo, assentos ou lazer externo para avaliar a convivência dos cinco.",
-      "pontos_positivos": [
-        "TV e Wi-Fi declarados"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Comodidades anunciadas",
-        "Galeria sem fotos visíveis"
-      ]
-    },
-    "capacidade_distribuicao": {
-      "nota": 3.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Apesar da capacidade nominal de seis, as duas camas declaradas acomodam apenas quatro pessoas em arranjo convencional. O quinto lugar não está documentado, de modo que a distribuição exige esclarecimento relevante.",
-      "pontos_positivos": [
-        "Dois quartos separados",
-        "Uma cama queen e uma de casal"
-      ],
-      "pontos_negativos": [
-        "Quinto lugar para dormir não demonstrado",
-        "Banheiro único"
-      ],
-      "evidencias": [
-        "Texto complementar: seis hóspedes e duas camas",
-        "Distribuição explícita dos quartos"
-      ]
-    },
-    "conservacao_estetica": {
-      "nota": null,
-      "confianca": "insuficiente",
-      "provisorio": true,
-      "justificativa": "A galeria enviada não exibe imagens do imóvel e não existem avaliações de hóspedes para sustentar julgamento de conservação e estética.",
-      "pontos_positivos": [],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Captura da galeria em branco",
-        "Anúncio sem avaliações"
-      ]
-    },
-    "confiabilidade_anuncio": {
-      "nota": 4.5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "Anúncio novo sem comentários, com anfitriã que responde em alguns dias ou mais e descrição bastante genérica. A discrepância entre capacidade e camas reduz a segurança da reserva, sem provar má qualidade.",
-      "pontos_positivos": [
-        "Lista de comodidades e distribuição parcial declaradas"
-      ],
-      "pontos_negativos": [
-        "Sem avaliações",
-        "Resposta lenta anunciada",
-        "Capacidade de dormir não esclarecida"
-      ],
-      "evidencias": [
-        "Texto complementar: ainda não tem avaliações, resposta em alguns dias ou mais",
-        "Duas camas para seis hóspedes anunciados"
-      ]
-    },
     "custo_beneficio": {
       "nota": 5,
       "confianca": "baixo",
@@ -132,6 +35,103 @@
       "evidencias": [
         "Coleta original: R$ 639",
         "Texto complementar: reserva não disponível para todos os hóspedes"
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Cozinha, lavadora e ar-condicionado declarados fornecem infraestrutura básica promissora, mas sem fotografias úteis nem detalhamento dos equipamentos ou climatização. Água quente e itens básicos constam como não oferecidos.",
+      "pontos_positivos": [
+        "Cozinha declarada",
+        "Lavadora, TV, Wi-Fi e ar-condicionado",
+        "Estacionamento"
+      ],
+      "pontos_negativos": [
+        "Água quente e itens básicos não oferecidos",
+        "Banheiro único"
+      ],
+      "evidencias": [
+        "Descrição, destaques e lista de comodidades"
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "TV e Wi-Fi indicam alguma opção de entretenimento, mas não há evidência útil do espaço coletivo, assentos ou lazer externo para avaliar a convivência dos cinco.",
+      "pontos_positivos": [
+        "TV e Wi-Fi declarados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comodidades anunciadas",
+        "Galeria sem fotos visíveis"
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 3.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Apesar da capacidade nominal de seis, as duas camas declaradas acomodam apenas quatro pessoas em arranjo convencional. O quinto lugar não está documentado, de modo que a distribuição exige esclarecimento relevante.",
+      "pontos_positivos": [
+        "Dois quartos separados",
+        "Uma cama queen e uma de casal"
+      ],
+      "pontos_negativos": [
+        "Quinto lugar para dormir não demonstrado",
+        "Banheiro único"
+      ],
+      "evidencias": [
+        "Texto complementar: seis hóspedes e duas camas",
+        "Distribuição explícita dos quartos"
+      ]
+    },
+    "localizacao_entorno": {
+      "nota": 4.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Morretes é a localidade indicada e o anúncio enfatiza natureza e tranquilidade, mas não apresenta praia, trajeto ou comércio próximo suficientemente detalhados para a rotina de balneário.",
+      "pontos_positivos": [
+        "Ambiente tranquilo declarado",
+        "Atividades urbanas sugeridas no texto complementar"
+      ],
+      "pontos_negativos": [
+        "Acesso à praia e serviços próximos não demonstrados"
+      ],
+      "evidencias": [
+        "Texto complementar: Morretes",
+        "Destaque: natureza e tranquilidade"
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 4.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Anúncio novo sem comentários, com anfitriã que responde em alguns dias ou mais e descrição bastante genérica. A discrepância entre capacidade e camas reduz a segurança da reserva, sem provar má qualidade.",
+      "pontos_positivos": [
+        "Lista de comodidades e distribuição parcial declaradas"
+      ],
+      "pontos_negativos": [
+        "Sem avaliações",
+        "Resposta lenta anunciada",
+        "Capacidade de dormir não esclarecida"
+      ],
+      "evidencias": [
+        "Texto complementar: ainda não tem avaliações, resposta em alguns dias ou mais",
+        "Duas camas para seis hóspedes anunciados"
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "A galeria enviada não exibe imagens do imóvel e não existem avaliações de hóspedes para sustentar julgamento de conservação e estética.",
+      "pontos_positivos": [],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Captura da galeria em branco",
+        "Anúncio sem avaliações"
       ]
     }
   },

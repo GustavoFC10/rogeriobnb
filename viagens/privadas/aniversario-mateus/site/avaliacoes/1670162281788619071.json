@@ -19,7 +19,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 4,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "R$ 991 (R$ 198,20 por pessoa) praticamente esgota o orçamento. Piscina, ar-condicionado e praia próxima ajudam a justificar parte do valor, mas manutenção questionada, acomodação incompleta e estrutura básica deixam pouca vantagem.",
+      "pontos_positivos": [
+        "Piscina e climatização anunciadas",
+        "Praia próxima segundo destaque"
+      ],
+      "pontos_negativos": [
+        "Margem de apenas R$ 9",
+        "Risco de manutenção e necessidade de confirmar cama adicional"
+      ],
+      "evidencias": [
+        "reserva.preco_total_brl: 991",
+        "Galeria e avaliação de outubro",
+        "Comodidades"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -39,22 +58,7 @@
         "Avaliação 1 de outubro de 2026"
       ]
     },
-    "localizacao": {
-      "nota": 7.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "O destaque informa cinco minutos a pé até a Praia de Matinhos, o que favoreceria retornos para almoço e banho. A falta de rota ou distância confirmada e de informações comerciais limita a segurança dessa vantagem.",
-      "pontos_positivos": [
-        "Praia a cerca de cinco minutos a pé segundo destaque",
-        "Localidade litorânea indicada"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "anuncio.destaques: Short walk to Praia de Matinhos",
-        "Título: Balneário Albatroz; texto_complementar: Matinhos"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -72,7 +76,7 @@
         "Avaliação 1: pedido de manutenção na piscina"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 4,
       "confianca": "alto",
       "provisorio": false,
@@ -90,24 +94,22 @@
         "Texto: seis hóspedes, três camas"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 4.5,
+    "localizacao_entorno": {
+      "nota": 7.5,
       "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Piso e revestimento do banheiro parecem simples e relativamente recentes; dormitórios pouco mobiliados e objetos pessoais à mostra. Um hóspede menciona reformas nas paredes e manutenção da piscina, impedindo inferir conservação plenamente satisfatória pelas fotos.",
+      "provisorio": true,
+      "justificativa": "O destaque informa cinco minutos a pé até a Praia de Matinhos, o que favoreceria retornos para almoço e banho. A falta de rota ou distância confirmada e de informações comerciais limita a segurança dessa vantagem.",
       "pontos_positivos": [
-        "Banheiro revestido e piscina com deck",
-        "Paredes internas de aparência simples"
+        "Praia a cerca de cinco minutos a pé segundo destaque",
+        "Localidade litorânea indicada"
       ],
-      "pontos_negativos": [
-        "Relato recente de manutenção de paredes e piscina"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria: banheiro, quartos e piscina",
-        "Avaliação 1: duas estrelas em outubro"
+        "anuncio.destaques: Short walk to Praia de Matinhos",
+        "Título: Balneário Albatroz; texto_complementar: Matinhos"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -126,23 +128,21 @@
         "Descrição, distribuição e galeria"
       ]
     },
-    "custo_beneficio": {
-      "nota": 4,
+    "conservacao_limpeza": {
+      "nota": 4.5,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "R$ 991 (R$ 198,20 por pessoa) praticamente esgota o orçamento. Piscina, ar-condicionado e praia próxima ajudam a justificar parte do valor, mas manutenção questionada, acomodação incompleta e estrutura básica deixam pouca vantagem.",
+      "provisorio": false,
+      "justificativa": "Piso e revestimento do banheiro parecem simples e relativamente recentes; dormitórios pouco mobiliados e objetos pessoais à mostra. Um hóspede menciona reformas nas paredes e manutenção da piscina, impedindo inferir conservação plenamente satisfatória pelas fotos.",
       "pontos_positivos": [
-        "Piscina e climatização anunciadas",
-        "Praia próxima segundo destaque"
+        "Banheiro revestido e piscina com deck",
+        "Paredes internas de aparência simples"
       ],
       "pontos_negativos": [
-        "Margem de apenas R$ 9",
-        "Risco de manutenção e necessidade de confirmar cama adicional"
+        "Relato recente de manutenção de paredes e piscina"
       ],
       "evidencias": [
-        "reserva.preco_total_brl: 991",
-        "Galeria e avaliação de outubro",
-        "Comodidades"
+        "Galeria: banheiro, quartos e piscina",
+        "Avaliação 1: duas estrelas em outubro"
       ]
     }
   },

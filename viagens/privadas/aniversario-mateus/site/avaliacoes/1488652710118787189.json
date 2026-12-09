@@ -18,7 +18,24 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 4,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 938 (R$ 187,60 por pessoa) consome quase todo o teto. A distribuição e a cozinha são úteis, mas a experiência coletiva básica e a conveniência praiana não demonstrada deixam pouco valor adicional.",
+      "pontos_positivos": [
+        "Três quartos e cozinha equipada"
+      ],
+      "pontos_negativos": [
+        "Margem de apenas R$ 62",
+        "Convivência limitada e deslocamentos indefinidos"
+      ],
+      "evidencias": [
+        "Reserva: R$ 938 para cinco por duas noites",
+        "Descrição e galeria"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 6,
       "confianca": "alto",
       "provisorio": false,
@@ -38,25 +55,7 @@
         "Galeria: bancada, fogão, sofá e banheiro reformado"
       ]
     },
-    "localizacao": {
-      "nota": 4.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A proximidade do centro e porto favorece atividades urbanas, mas não há demonstração de praia próxima. O anúncio indica deslocamento rodoviário até a barca, o que não resolve as idas e voltas à praia.",
-      "pontos_positivos": [
-        "Estacionamento no residencial",
-        "Poucos minutos do centro e porto, segundo anfitrião"
-      ],
-      "pontos_negativos": [
-        "Acesso à praia não comprovado",
-        "Logística de balneário indefinida"
-      ],
-      "evidencias": [
-        "Descrição: meia hora de carro até barca para Ilha do Mel (embarque não nomeado)",
-        "Texto complementar: Paranaguá"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 4.5,
       "confianca": "alto",
       "provisorio": false,
@@ -74,7 +73,7 @@
         "Descrição do conjunto residencial"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 7,
       "confianca": "alto",
       "provisorio": false,
@@ -92,24 +91,25 @@
         "Galeria: cama de casal, cama rosa com cabeceira infantil e beliche"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6.5,
-      "confianca": "alto",
+    "localizacao_entorno": {
+      "nota": 4.5,
+      "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Banheiro renovado é o destaque visual, com sala limpa e piso uniforme; quartos e cozinha apresentam mobiliário básico e heterogêneo, mas não sinais fortes de deterioração.",
+      "justificativa": "A proximidade do centro e porto favorece atividades urbanas, mas não há demonstração de praia próxima. O anúncio indica deslocamento rodoviário até a barca, o que não resolve as idas e voltas à praia.",
       "pontos_positivos": [
-        "Banheiro com box e acabamento atualizado",
-        "Ambientes organizados"
+        "Estacionamento no residencial",
+        "Poucos minutos do centro e porto, segundo anfitrião"
       ],
       "pontos_negativos": [
-        "Mobiliário e decoração simples"
+        "Acesso à praia não comprovado",
+        "Logística de balneário indefinida"
       ],
       "evidencias": [
-        "Galeria de sala, quartos e banheiro",
-        "Texto complementar: limpeza 5,0"
+        "Descrição: meia hora de carro até barca para Ilha do Mel (embarque não nomeado)",
+        "Texto complementar: Paranaguá"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
@@ -128,21 +128,21 @@
         "Comentários de março de 2026 elogiam atendimento"
       ]
     },
-    "custo_beneficio": {
-      "nota": 4,
-      "confianca": "medio",
+    "conservacao_limpeza": {
+      "nota": 6.5,
+      "confianca": "alto",
       "provisorio": false,
-      "justificativa": "R$ 938 (R$ 187,60 por pessoa) consome quase todo o teto. A distribuição e a cozinha são úteis, mas a experiência coletiva básica e a conveniência praiana não demonstrada deixam pouco valor adicional.",
+      "justificativa": "Banheiro renovado é o destaque visual, com sala limpa e piso uniforme; quartos e cozinha apresentam mobiliário básico e heterogêneo, mas não sinais fortes de deterioração.",
       "pontos_positivos": [
-        "Três quartos e cozinha equipada"
+        "Banheiro com box e acabamento atualizado",
+        "Ambientes organizados"
       ],
       "pontos_negativos": [
-        "Margem de apenas R$ 62",
-        "Convivência limitada e deslocamentos indefinidos"
+        "Mobiliário e decoração simples"
       ],
       "evidencias": [
-        "Reserva: R$ 938 para cinco por duas noites",
-        "Descrição e galeria"
+        "Galeria de sala, quartos e banheiro",
+        "Texto complementar: limpeza 5,0"
       ]
     }
   },

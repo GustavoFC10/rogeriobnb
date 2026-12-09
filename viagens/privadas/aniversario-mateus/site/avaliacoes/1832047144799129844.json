@@ -22,7 +22,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "R$ 670 (R$ 134 por pessoa) deixam R$ 330 de margem e a proximidade do mar agrega utilidade. Entretanto, a incerteza sobre poder cozinhar, os itens básicos não fornecidos e o conforto limitado podem gerar gastos e comprometer o roteiro.",
+      "pontos_positivos": [
+        "Margem de R$ 330",
+        "Praia próxima declarada"
+      ],
+      "pontos_negativos": [
+        "Possível gasto com itens básicos e refeições fora",
+        "Conforto modesto"
+      ],
+      "evidencias": [
+        "Reserva: total R$ 670; busca anterior R$ 733.",
+        "Descrição, comodidades e galeria."
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 3.5,
       "confianca": "medio",
       "provisorio": false,
@@ -41,21 +59,7 @@
         "Galeria: cozinha compacta, ventiladores e banheiro simples."
       ]
     },
-    "localizacao": {
-      "nota": 8,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A distância declarada de duas quadras do mar é uma vantagem concreta para retornar ao imóvel durante o dia. O balneário é identificado, mas comércio e condições efetivas do trajeto não estão demonstrados.",
-      "pontos_positivos": [
-        "Duas quadras do mar declaradas",
-        "Balneário Currais identificado"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Descrição integral: duas quadras do mar, Balneários Currais, Matinhos."
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 3.5,
       "confianca": "medio",
       "provisorio": false,
@@ -72,7 +76,7 @@
         "Comodidades: TV e Wi-Fi indisponíveis."
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 4.5,
       "confianca": "baixo",
       "provisorio": true,
@@ -90,24 +94,21 @@
         "Galeria: camas, colchões apoiados na parede e um ambiente vazio."
       ]
     },
-    "conservacao_estetica": {
-      "nota": 4.5,
+    "localizacao_entorno": {
+      "nota": 8,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Há revestimentos internos e banheiro azulejado, mas o conjunto tem mobiliário bastante básico, colchões armazenados à vista e exterior com terreno pouco organizado. O acabamento simples não é por si só defeito; a apresentação funcional é limitada.",
+      "justificativa": "A distância declarada de duas quadras do mar é uma vantagem concreta para retornar ao imóvel durante o dia. O balneário é identificado, mas comércio e condições efetivas do trajeto não estão demonstrados.",
       "pontos_positivos": [
-        "Banheiro revestido",
-        "Piso interno cerâmico"
+        "Duas quadras do mar declaradas",
+        "Balneário Currais identificado"
       ],
-      "pontos_negativos": [
-        "Mobiliário de aparência básica e heterogênea",
-        "Área frontal pouco organizada"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria: quartos com colchões encostados, cozinha simples, banheiro revestido, fachada azul com vegetação e terreno irregular."
+        "Descrição integral: duas quadras do mar, Balneários Currais, Matinhos."
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 3.5,
       "confianca": "medio",
       "provisorio": false,
@@ -126,22 +127,21 @@
         "Descrição e galeria mostram cozinha, lista de indisponíveis registra cozinha."
       ]
     },
-    "custo_beneficio": {
-      "nota": 5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "R$ 670 (R$ 134 por pessoa) deixam R$ 330 de margem e a proximidade do mar agrega utilidade. Entretanto, a incerteza sobre poder cozinhar, os itens básicos não fornecidos e o conforto limitado podem gerar gastos e comprometer o roteiro.",
+    "conservacao_limpeza": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Há revestimentos internos e banheiro azulejado, mas o conjunto tem mobiliário bastante básico, colchões armazenados à vista e exterior com terreno pouco organizado. O acabamento simples não é por si só defeito; a apresentação funcional é limitada.",
       "pontos_positivos": [
-        "Margem de R$ 330",
-        "Praia próxima declarada"
+        "Banheiro revestido",
+        "Piso interno cerâmico"
       ],
       "pontos_negativos": [
-        "Possível gasto com itens básicos e refeições fora",
-        "Conforto modesto"
+        "Mobiliário de aparência básica e heterogênea",
+        "Área frontal pouco organizada"
       ],
       "evidencias": [
-        "Reserva: total R$ 670; busca anterior R$ 733.",
-        "Descrição, comodidades e galeria."
+        "Galeria: quartos com colchões encostados, cozinha simples, banheiro revestido, fachada azul com vegetação e terreno irregular."
       ]
     }
   },

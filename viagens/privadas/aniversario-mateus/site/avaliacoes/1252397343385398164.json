@@ -19,7 +19,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 800 (R$ 160 por pessoa) oferece bastante potencial de lazer e capacidade, mas não resolve a prioridade de praia marítima; deslocamentos para ela podem reduzir a vantagem. É um preço defensável para uma estadia de natureza, com concessões no cenário solicitado.",
+      "pontos_positivos": [
+        "Margem de R$ 200",
+        "Lazer fluvial e capacidade ampla declarada"
+      ],
+      "pontos_negativos": [
+        "Logística de praia não comprovada",
+        "Conservação e conforto pouco documentados"
+      ],
+      "evidencias": [
+        "Reserva: R$ 800",
+        "Descrição, galeria e comentários"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "baixo",
       "provisorio": true,
@@ -40,25 +58,7 @@
         "Comentários de Matheus (2024) e Ivo (2026)"
       ]
     },
-    "localizacao": {
-      "nota": 3.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A localização à beira do rio em Morretes, a poucos quilômetros do centro segundo descrição, é atraente para natureza, mas não sustenta a rotina de idas e voltas frequentes à praia marítima. O percurso ao litoral não foi informado.",
-      "pontos_positivos": [
-        "Ambiente natural tranquilo corroborado por hóspedes",
-        "Centro a poucos quilômetros, segundo descrição"
-      ],
-      "pontos_negativos": [
-        "Acesso conveniente à praia marítima não demonstrado; cenário predominante é fluvial",
-        "Distância e transporte ao comércio não detalhados"
-      ],
-      "evidencias": [
-        "Descrição: rio nos fundos e poucos km do centro",
-        "Texto complementar: Morretes; comentários sobre tranquilidade e rio"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 8,
       "confianca": "medio",
       "provisorio": false,
@@ -78,7 +78,7 @@
         "Comodidades: área de jantar externa, churrasqueira"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 7.5,
       "confianca": "baixo",
       "provisorio": true,
@@ -97,24 +97,25 @@
         "Galeria não mostra dormitórios"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5,
+    "localizacao_entorno": {
+      "nota": 3.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A madeira e o entorno natural têm identidade, porém o interior visto é simples e carregado de objetos. Comentário recente aponta manutenção e limpeza aquém do esperado, sem fotografias suficientes para verificar extensão.",
+      "justificativa": "A localização à beira do rio em Morretes, a poucos quilômetros do centro segundo descrição, é atraente para natureza, mas não sustenta a rotina de idas e voltas frequentes à praia marítima. O percurso ao litoral não foi informado.",
       "pontos_positivos": [
-        "Arquitetura rústica e vegetação",
-        "Relato positivo sobre itens de coleção e aconchego"
+        "Ambiente natural tranquilo corroborado por hóspedes",
+        "Centro a poucos quilômetros, segundo descrição"
       ],
       "pontos_negativos": [
-        "Ressalva recente de manutenção e limpeza"
+        "Acesso conveniente à praia marítima não demonstrado; cenário predominante é fluvial",
+        "Distância e transporte ao comércio não detalhados"
       ],
       "evidencias": [
-        "Galeria: fachada em madeira e sala",
-        "Ivo, janeiro de 2026, 3 estrelas; Carol, outubro de 2024"
+        "Descrição: rio nos fundos e poucos km do centro",
+        "Texto complementar: Morretes; comentários sobre tranquilidade e rio"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -134,22 +135,21 @@
         "Anfitrião há dois anos"
       ]
     },
-    "custo_beneficio": {
-      "nota": 5.5,
+    "conservacao_limpeza": {
+      "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 800 (R$ 160 por pessoa) oferece bastante potencial de lazer e capacidade, mas não resolve a prioridade de praia marítima; deslocamentos para ela podem reduzir a vantagem. É um preço defensável para uma estadia de natureza, com concessões no cenário solicitado.",
+      "justificativa": "A madeira e o entorno natural têm identidade, porém o interior visto é simples e carregado de objetos. Comentário recente aponta manutenção e limpeza aquém do esperado, sem fotografias suficientes para verificar extensão.",
       "pontos_positivos": [
-        "Margem de R$ 200",
-        "Lazer fluvial e capacidade ampla declarada"
+        "Arquitetura rústica e vegetação",
+        "Relato positivo sobre itens de coleção e aconchego"
       ],
       "pontos_negativos": [
-        "Logística de praia não comprovada",
-        "Conservação e conforto pouco documentados"
+        "Ressalva recente de manutenção e limpeza"
       ],
       "evidencias": [
-        "Reserva: R$ 800",
-        "Descrição, galeria e comentários"
+        "Galeria: fachada em madeira e sala",
+        "Ivo, janeiro de 2026, 3 estrelas; Carol, outubro de 2024"
       ]
     }
   },

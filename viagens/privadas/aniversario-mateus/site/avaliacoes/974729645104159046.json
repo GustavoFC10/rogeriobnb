@@ -22,7 +22,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 720 (R$ 144 por pessoa) oferece piscina, churrasqueira e acesso próximo à praia com R$ 280 de margem. O valor é atrativo para tardes em grupo, desde que todos aceitem a distribuição apertada de camas.",
+      "pontos_positivos": [
+        "Margem de R$ 280",
+        "Lazer e localização úteis à rotina principal"
+      ],
+      "pontos_negativos": [
+        "Privacidade reduzida e possível colchão extra",
+        "Histórico inexistente gera incerteza"
+      ],
+      "evidencias": [
+        "Total capturado R$ 720",
+        "Descrição e galeria"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -42,25 +60,7 @@
         "Comodidades disponíveis e indisponíveis"
       ]
     },
-    "localizacao": {
-      "nota": 8,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Os 500 m declarados até o mar e a oferta próxima de mercado, bares e praça favorecem a rotina de praia e retornos para refeições, embora o percurso exato não esteja confirmado.",
-      "pontos_positivos": [
-        "Praia a 500 m declarados",
-        "Comércio e alimentação próximos",
-        "Praça e região tranquila declaradas"
-      ],
-      "pontos_negativos": [
-        "Rota e tempos reais não verificados"
-      ],
-      "evidencias": [
-        "Descrição integral",
-        "Destaques e texto complementar: Praça da Alvorada e comércio"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 8,
       "confianca": "medio",
       "provisorio": false,
@@ -81,7 +81,7 @@
         "Descrição: acesso a toda área interna e externa"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": true,
@@ -100,24 +100,25 @@
         "Descrição e galeria do quarto"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 4.5,
+    "localizacao_entorno": {
+      "nota": 8,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A casa parece funcional, porém o pátio de concreto e brita, muros marcados, mobiliário antigo e acabamentos heterogêneos conferem aparência pouco cuidada em partes. Não há relatos de hóspedes para verificar limpeza.",
+      "justificativa": "Os 500 m declarados até o mar e a oferta próxima de mercado, bares e praça favorecem a rotina de praia e retornos para refeições, embora o percurso exato não esteja confirmado.",
       "pontos_positivos": [
-        "Piso interno revestido",
-        "Cozinha e banheiro com equipamentos básicos visíveis"
+        "Praia a 500 m declarados",
+        "Comércio e alimentação próximos",
+        "Praça e região tranquila declaradas"
       ],
       "pontos_negativos": [
-        "Desgaste aparente na área externa",
-        "Acabamentos simples e irregulares"
+        "Rota e tempos reais não verificados"
       ],
       "evidencias": [
-        "Galeria: piscina, muros, churrasqueira, sala e quarto"
+        "Descrição integral",
+        "Destaques e texto complementar: Praça da Alvorada e comércio"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -137,22 +138,21 @@
         "Galeria"
       ]
     },
-    "custo_beneficio": {
-      "nota": 7.5,
+    "conservacao_limpeza": {
+      "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 720 (R$ 144 por pessoa) oferece piscina, churrasqueira e acesso próximo à praia com R$ 280 de margem. O valor é atrativo para tardes em grupo, desde que todos aceitem a distribuição apertada de camas.",
+      "justificativa": "A casa parece funcional, porém o pátio de concreto e brita, muros marcados, mobiliário antigo e acabamentos heterogêneos conferem aparência pouco cuidada em partes. Não há relatos de hóspedes para verificar limpeza.",
       "pontos_positivos": [
-        "Margem de R$ 280",
-        "Lazer e localização úteis à rotina principal"
+        "Piso interno revestido",
+        "Cozinha e banheiro com equipamentos básicos visíveis"
       ],
       "pontos_negativos": [
-        "Privacidade reduzida e possível colchão extra",
-        "Histórico inexistente gera incerteza"
+        "Desgaste aparente na área externa",
+        "Acabamentos simples e irregulares"
       ],
       "evidencias": [
-        "Total capturado R$ 720",
-        "Descrição e galeria"
+        "Galeria: piscina, muros, churrasqueira, sala e quarto"
       ]
     }
   },

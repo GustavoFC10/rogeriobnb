@@ -21,7 +21,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 963 (R$ 192,60 por pessoa) praticamente esgota o teto; a proximidade da praia pode justificar o valor, mas a área comum limitada e a acomodação ainda incerta impedem vantagem clara.",
+      "pontos_positivos": [
+        "Praia anunciada a poucos passos",
+        "Cozinha e climatização"
+      ],
+      "pontos_negativos": [
+        "Margem de apenas R$ 37",
+        "Incerteza sobre camas e banho quente"
+      ],
+      "evidencias": [
+        "reserva: R$ 963 para datas e grupo",
+        "Galeria e lista de comodidades"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -40,21 +58,7 @@
         "Lista de comodidades: ar-condicionado, máquina de lavar e água quente indisponível"
       ]
     },
-    "localizacao": {
-      "nota": 8,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Destaque de poucos passos da Praia do Leste sustenta idas e voltas muito práticas, se a posição for confirmada. Não há comprovação de comércio, percurso ou estacionamento.",
-      "pontos_positivos": [
-        "Proximidade imediata da praia declarada"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Destaque do anúncio: Praia do Leste bem do lado de fora",
-        "Texto complementar: Matinhos; sem distância métrica ou pontos próximos específicos"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -72,7 +76,7 @@
         "Lista de comodidades: TV e Wi-Fi"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 5.5,
       "confianca": "baixo",
       "provisorio": true,
@@ -91,21 +95,21 @@
         "Galeria: foto idêntica nos três quartos e imagem adicional de outra cama"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6.5,
+    "localizacao_entorno": {
+      "nota": 8,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Pisos, armários e paredes têm aparência relativamente recente e organizada, com decoração básica. Não há sinais claros de desgaste importante nas vistas disponíveis.",
+      "justificativa": "Destaque de poucos passos da Praia do Leste sustenta idas e voltas muito práticas, se a posição for confirmada. Não há comprovação de comércio, percurso ou estacionamento.",
       "pontos_positivos": [
-        "Armários e superfícies visualmente organizados",
-        "Banheiro com box de vidro"
+        "Proximidade imediata da praia declarada"
       ],
       "pontos_negativos": [],
       "evidencias": [
-        "Galeria: paredes claras, piso uniforme, armários planejados e banheiro revestido"
+        "Destaque do anúncio: Praia do Leste bem do lado de fora",
+        "Texto complementar: Matinhos; sem distância métrica ou pontos próximos específicos"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -124,22 +128,18 @@
         "Cabeçalho anuncia uma cama para cinco"
       ]
     },
-    "custo_beneficio": {
-      "nota": 5,
+    "conservacao_limpeza": {
+      "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 963 (R$ 192,60 por pessoa) praticamente esgota o teto; a proximidade da praia pode justificar o valor, mas a área comum limitada e a acomodação ainda incerta impedem vantagem clara.",
+      "justificativa": "Pisos, armários e paredes têm aparência relativamente recente e organizada, com decoração básica. Não há sinais claros de desgaste importante nas vistas disponíveis.",
       "pontos_positivos": [
-        "Praia anunciada a poucos passos",
-        "Cozinha e climatização"
+        "Armários e superfícies visualmente organizados",
+        "Banheiro com box de vidro"
       ],
-      "pontos_negativos": [
-        "Margem de apenas R$ 37",
-        "Incerteza sobre camas e banho quente"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "reserva: R$ 963 para datas e grupo",
-        "Galeria e lista de comodidades"
+        "Galeria: paredes claras, piso uniforme, armários planejados e banheiro revestido"
       ]
     }
   },

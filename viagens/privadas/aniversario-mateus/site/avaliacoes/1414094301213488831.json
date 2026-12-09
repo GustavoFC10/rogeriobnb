@@ -19,7 +19,27 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 810 remuneram uma área coletiva diferenciada, mas para a viagem focada em praia a conveniência do local é pouco demonstrada, e há concessões de banho e sono. O valor é razoável, não excepcional para esta rotina.",
+      "pontos_positivos": [
+        "R$ 162 por pessoa",
+        "Varanda e quintal com lazer próprio"
+      ],
+      "pontos_negativos": [
+        "Folga de R$ 190",
+        "Acesso à praia não demonstrado",
+        "Água quente não oferecida"
+      ],
+      "evidencias": [
+        "Reserva: total de R$ 810",
+        "Descrição e galeria: propriedade ribeirinha",
+        "Comodidades: água quente não incluída"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -39,25 +59,7 @@
         "Lista de comodidades: ar-condicionado e ausência de água quente"
       ]
     },
-    "localizacao": {
-      "nota": 3.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A localização ribeirinha favorece natureza e banho de rio, mas não demonstra acesso conveniente a praia marítima ou serviços para a rotina proposta. A estrada fotografada é de terra, sem elementos para estimar tempo ou dificuldade de deslocamento.",
-      "pontos_positivos": [
-        "Rio em frente",
-        "Trilhas e cachoeira nas proximidades segundo descrição"
-      ],
-      "pontos_negativos": [
-        "Foco geográfico em rio e mata, não praia marítima",
-        "Acesso rodoviário e comércio não esclarecidos"
-      ],
-      "evidencias": [
-        "Descrição integral: Rio Tagaçaba e Salto Morato",
-        "Galeria: rio, vegetação e trecho de estrada de terra"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 8.5,
       "confianca": "medio",
       "provisorio": false,
@@ -74,7 +76,7 @@
         "Descrição: mesa para 15 pessoas, banho de rio e pesca"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": true,
@@ -92,23 +94,25 @@
         "Galeria: camas/estruturas de dormir e beliche aparente"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6,
+    "localizacao_entorno": {
+      "nota": 3.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "O imóvel tem caráter rural simples, com espaços relativamente desimpedidos e varanda integrada à vegetação. Cozinha e banheiro têm acabamentos básicos, sem evidência visual suficiente de problemas graves de manutenção.",
+      "justificativa": "A localização ribeirinha favorece natureza e banho de rio, mas não demonstra acesso conveniente a praia marítima ou serviços para a rotina proposta. A estrada fotografada é de terra, sem elementos para estimar tempo ou dificuldade de deslocamento.",
       "pontos_positivos": [
-        "Varanda e jardim visualmente agradáveis",
-        "Interior aparentemente desimpedido"
+        "Rio em frente",
+        "Trilhas e cachoeira nas proximidades segundo descrição"
       ],
       "pontos_negativos": [
-        "Acabamento interno básico"
+        "Foco geográfico em rio e mata, não praia marítima",
+        "Acesso rodoviário e comércio não esclarecidos"
       ],
       "evidencias": [
-        "Galeria: piso e paredes simples, varanda e quintal arborizado"
+        "Descrição integral: Rio Tagaçaba e Salto Morato",
+        "Galeria: rio, vegetação e trecho de estrada de terra"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -128,24 +132,20 @@
         "Cabeçalho: uma cama para dez hóspedes"
       ]
     },
-    "custo_beneficio": {
-      "nota": 5.5,
+    "conservacao_limpeza": {
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 810 remuneram uma área coletiva diferenciada, mas para a viagem focada em praia a conveniência do local é pouco demonstrada, e há concessões de banho e sono. O valor é razoável, não excepcional para esta rotina.",
+      "justificativa": "O imóvel tem caráter rural simples, com espaços relativamente desimpedidos e varanda integrada à vegetação. Cozinha e banheiro têm acabamentos básicos, sem evidência visual suficiente de problemas graves de manutenção.",
       "pontos_positivos": [
-        "R$ 162 por pessoa",
-        "Varanda e quintal com lazer próprio"
+        "Varanda e jardim visualmente agradáveis",
+        "Interior aparentemente desimpedido"
       ],
       "pontos_negativos": [
-        "Folga de R$ 190",
-        "Acesso à praia não demonstrado",
-        "Água quente não oferecida"
+        "Acabamento interno básico"
       ],
       "evidencias": [
-        "Reserva: total de R$ 810",
-        "Descrição e galeria: propriedade ribeirinha",
-        "Comodidades: água quente não incluída"
+        "Galeria: piso e paredes simples, varanda e quintal arborizado"
       ]
     }
   },

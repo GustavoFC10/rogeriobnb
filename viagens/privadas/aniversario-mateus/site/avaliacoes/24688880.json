@@ -20,7 +20,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 7,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "R$ 793 (R$ 158,60 por pessoa) remuneram bem uma base com praia caminhável, churrasqueira e histórico sólido, embora o espaço compacto limite tardes prolongadas. Sobram R$ 207 do teto.",
+      "pontos_positivos": [
+        "Boa praticidade de praia e almoço",
+        "Checkout às 15h amplia o aproveitamento"
+      ],
+      "pontos_negativos": [
+        "Espaço coletivo modesto pelo valor",
+        "Possível necessidade de levar itens básicos"
+      ],
+      "evidencias": [
+        "Reserva: total R$ 793 para datas e cinco hóspedes",
+        "Galeria e descrição: sacada e cozinha compactas",
+        "Regras: checkout antes das 15h"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 6,
       "confianca": "alto",
       "provisorio": false,
@@ -39,26 +58,7 @@
         "Comodidades: micro-ondas e água quente"
       ]
     },
-    "localizacao": {
-      "nota": 7.5,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "Dez minutos a pé até o mar e comércio no bairro tornam viáveis idas e voltas no mesmo dia; não é uma localização à beira-mar, mas atende bem à rotina.",
-      "pontos_positivos": [
-        "Praia acessível a pé",
-        "Mercados, conveniências e restaurantes nos arredores",
-        "Transporte local citado"
-      ],
-      "pontos_negativos": [
-        "Cinco quadras de caminhada em cada sentido"
-      ],
-      "evidencias": [
-        "Descrição: cinco quadras, dez minutos a pé ou três de carro",
-        "Avaliação 1: foi à praia a pé diariamente e encontrou mercados e conveniências",
-        "Texto complementar: localização 4,8 e verificada pelo Airbnb"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6,
       "confianca": "alto",
       "provisorio": false,
@@ -78,7 +78,7 @@
         "Avaliação 3: relata privacidade apesar da proximidade dos anfitriões"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6,
       "confianca": "alto",
       "provisorio": false,
@@ -97,25 +97,26 @@
         "Cabeçalho: um banheiro"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 7,
+    "localizacao_entorno": {
+      "nota": 7.5,
       "confianca": "alto",
       "provisorio": false,
-      "justificativa": "A madeira confere identidade e os ambientes parecem organizados e cuidados, apesar de acabamentos rústicos e mobiliário básico. Os relatos de limpeza reforçam essa leitura.",
+      "justificativa": "Dez minutos a pé até o mar e comércio no bairro tornam viáveis idas e voltas no mesmo dia; não é uma localização à beira-mar, mas atende bem à rotina.",
       "pontos_positivos": [
-        "Arquitetura de madeira coerente",
-        "Ambientes aparentemente limpos e organizados"
+        "Praia acessível a pé",
+        "Mercados, conveniências e restaurantes nos arredores",
+        "Transporte local citado"
       ],
       "pontos_negativos": [
-        "Acabamentos simples e móveis modestos"
+        "Cinco quadras de caminhada em cada sentido"
       ],
       "evidencias": [
-        "Galeria: paredes de madeira, pisos cerâmicos e sacada",
-        "Avaliações 2 e 3 elogiam organização e limpeza",
-        "Texto complementar: limpeza 4,9"
+        "Descrição: cinco quadras, dez minutos a pé ou três de carro",
+        "Avaliação 1: foi à praia a pé diariamente e encontrou mercados e conveniências",
+        "Texto complementar: localização 4,8 e verificada pelo Airbnb"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 8.5,
       "confianca": "alto",
       "provisorio": false,
@@ -134,23 +135,22 @@
         "Descrição explicita restrições e compartilhamento"
       ]
     },
-    "custo_beneficio": {
+    "conservacao_limpeza": {
       "nota": 7,
       "confianca": "alto",
       "provisorio": false,
-      "justificativa": "R$ 793 (R$ 158,60 por pessoa) remuneram bem uma base com praia caminhável, churrasqueira e histórico sólido, embora o espaço compacto limite tardes prolongadas. Sobram R$ 207 do teto.",
+      "justificativa": "A madeira confere identidade e os ambientes parecem organizados e cuidados, apesar de acabamentos rústicos e mobiliário básico. Os relatos de limpeza reforçam essa leitura.",
       "pontos_positivos": [
-        "Boa praticidade de praia e almoço",
-        "Checkout às 15h amplia o aproveitamento"
+        "Arquitetura de madeira coerente",
+        "Ambientes aparentemente limpos e organizados"
       ],
       "pontos_negativos": [
-        "Espaço coletivo modesto pelo valor",
-        "Possível necessidade de levar itens básicos"
+        "Acabamentos simples e móveis modestos"
       ],
       "evidencias": [
-        "Reserva: total R$ 793 para datas e cinco hóspedes",
-        "Galeria e descrição: sacada e cozinha compactas",
-        "Regras: checkout antes das 15h"
+        "Galeria: paredes de madeira, pisos cerâmicos e sacada",
+        "Avaliações 2 e 3 elogiam organização e limpeza",
+        "Texto complementar: limpeza 4,9"
       ]
     }
   },

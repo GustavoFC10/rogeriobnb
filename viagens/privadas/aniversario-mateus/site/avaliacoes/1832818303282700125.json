@@ -23,7 +23,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 982 (R$ 196,40 por pessoa) deixam somente R$ 18 de margem no teto. A proximidade do mar, o quintal e a varanda favorecem o roteiro, mas o padrão interno simples e a despesa obrigatória da travessia para cinco enfraquecem substancialmente o valor da oferta.",
+      "pontos_positivos": [
+        "Boa proximidade declarada do mar",
+        "Áreas externas úteis para convivência"
+      ],
+      "pontos_negativos": [
+        "Margem de apenas R$ 18",
+        "Travessias de ida e volta cobradas à parte"
+      ],
+      "evidencias": [
+        "Reserva: R$ 982 confirmados para duas noites e cinco hóspedes.",
+        "Descrição integral: valores das travessias não inclusos na diária.",
+        "Galeria: estrutura rústica e varanda."
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -42,24 +61,7 @@
         "Lista de comodidades: cozinha, itens básicos de cozinha, água quente; ar-condicionado indisponível."
       ]
     },
-    "localizacao": {
-      "nota": 7.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A casa fica a cerca de 50 m do mar, segundo a descrição, favorecendo retornos frequentes para refeições e banho. Restaurantes, lanchonetes e trilhas próximos são atrativos. O acesso exclusivamente marítimo restringe deslocamentos ao continente e exige planejamento de compras e horários de transporte.",
-      "pontos_positivos": [
-        "Mar a aproximadamente 50 m",
-        "Restaurantes e lanchonete próximos declarados",
-        "Trilhas e ambiente natural declarados"
-      ],
-      "pontos_negativos": [
-        "Acesso exclusivamente por embarcação"
-      ],
-      "evidencias": [
-        "Descrição integral: ilha de Piaçaguera, cerca de 50 m do mar, travessia de 10–30 minutos desde Paranaguá, comércio de alimentação e trilhas."
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -79,7 +81,7 @@
         "Foto noturna com fogueira no terreno."
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -97,24 +99,24 @@
         "Galeria: quartos com beliches e cama de casal aparente."
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6,
+    "localizacao_entorno": {
+      "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A casa de madeira tem caráter rústico e um exterior agradável, com gramado e varanda organizada. Os acabamentos e o mobiliário interno são simples e de aspecto funcional, sem evidência suficiente de conservação excelente; o banheiro não está fotografado. Os quartos visíveis têm revestimento e roupa de cama simples.",
+      "justificativa": "A casa fica a cerca de 50 m do mar, segundo a descrição, favorecendo retornos frequentes para refeições e banho. Restaurantes, lanchonetes e trilhas próximos são atrativos. O acesso exclusivamente marítimo restringe deslocamentos ao continente e exige planejamento de compras e horários de transporte.",
       "pontos_positivos": [
-        "Exterior rústico agradável",
-        "Área externa organizada"
+        "Mar a aproximadamente 50 m",
+        "Restaurantes e lanchonete próximos declarados",
+        "Trilhas e ambiente natural declarados"
       ],
       "pontos_negativos": [
-        "Acabamento interno elementar"
+        "Acesso exclusivamente por embarcação"
       ],
       "evidencias": [
-        "Galeria: fachada de madeira, área gramada, varanda e cozinha compacta.",
-        "Fotos dos quartos com paredes de painéis e camas simples."
+        "Descrição integral: ilha de Piaçaguera, cerca de 50 m do mar, travessia de 10–30 minutos desde Paranaguá, comércio de alimentação e trilhas."
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -133,23 +135,21 @@
         "Galeria do imóvel."
       ]
     },
-    "custo_beneficio": {
-      "nota": 4.5,
+    "conservacao_limpeza": {
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 982 (R$ 196,40 por pessoa) deixam somente R$ 18 de margem no teto. A proximidade do mar, o quintal e a varanda favorecem o roteiro, mas o padrão interno simples e a despesa obrigatória da travessia para cinco enfraquecem substancialmente o valor da oferta.",
+      "justificativa": "A casa de madeira tem caráter rústico e um exterior agradável, com gramado e varanda organizada. Os acabamentos e o mobiliário interno são simples e de aspecto funcional, sem evidência suficiente de conservação excelente; o banheiro não está fotografado. Os quartos visíveis têm revestimento e roupa de cama simples.",
       "pontos_positivos": [
-        "Boa proximidade declarada do mar",
-        "Áreas externas úteis para convivência"
+        "Exterior rústico agradável",
+        "Área externa organizada"
       ],
       "pontos_negativos": [
-        "Margem de apenas R$ 18",
-        "Travessias de ida e volta cobradas à parte"
+        "Acabamento interno elementar"
       ],
       "evidencias": [
-        "Reserva: R$ 982 confirmados para duas noites e cinco hóspedes.",
-        "Descrição integral: valores das travessias não inclusos na diária.",
-        "Galeria: estrutura rústica e varanda."
+        "Galeria: fachada de madeira, área gramada, varanda e cozinha compacta.",
+        "Fotos dos quartos com paredes de painéis e camas simples."
       ]
     }
   },

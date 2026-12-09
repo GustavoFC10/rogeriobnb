@@ -21,7 +21,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 910 (R$ 182 por pessoa) deixam somente R$ 90 de margem. Praia e supermercado próximos são vantagens reais para a rotina, mas a incerteza de acomodar cinco sem improviso, o lazer básico e as limitações de equipamentos enfraquecem a oferta.",
+      "pontos_positivos": [
+        "Localização prática para refeições em casa",
+        "Dois banheiros e churrasqueira declarada"
+      ],
+      "pontos_negativos": [
+        "Pouca margem no orçamento",
+        "Camas insuficientemente esclarecidas",
+        "Água quente indisponível"
+      ],
+      "evidencias": [
+        "Total de R$ 910 confirmado no anúncio",
+        "Título, distribuição de camas, galeria e comodidades"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -42,27 +61,7 @@
         "Comentário de janeiro de 2026"
       ]
     },
-    "localizacao": {
-      "nota": 7,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Os 800 m declarados até a praia permitem deslocamentos a pé, embora retornos repetidos demandem alguma caminhada. A indicação de supermercado a uma quadra beneficia o almoço em casa e o relato de hóspede favorece a localização.",
-      "pontos_positivos": [
-        "Praia a 800 m declarados",
-        "Bavaresco a uma quadra segundo título",
-        "Estacionamento gratuito",
-        "Localização elogiada por hóspede"
-      ],
-      "pontos_negativos": [
-        "Percurso exato e praia de referência não identificados"
-      ],
-      "evidencias": [
-        "Título do anúncio",
-        "Comentário: ótima localização",
-        "Comodidades: acesso à praia e estacionamento"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -82,7 +81,7 @@
         "Comodidades: churrasqueira e TV indisponível"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 4,
       "confianca": "medio",
       "provisorio": true,
@@ -101,25 +100,27 @@
         "Galeria: camas com estampas distintas e seção área do quarto, sem identificação inequívoca de dormitório independente"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6,
+    "localizacao_entorno": {
+      "nota": 7,
       "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Pisos com padrão amadeirado, armários grandes e banheiros relativamente organizados conferem aspecto funcional e razoavelmente cuidado. A decoração é básica e algumas paredes aparentam marcas, sem evidência de deterioração grave.",
+      "provisorio": true,
+      "justificativa": "Os 800 m declarados até a praia permitem deslocamentos a pé, embora retornos repetidos demandem alguma caminhada. A indicação de supermercado a uma quadra beneficia o almoço em casa e o relato de hóspede favorece a localização.",
       "pontos_positivos": [
-        "Piso e armários visualmente coerentes",
-        "Banheiro com box de vidro",
-        "Fachada de aparência organizada"
+        "Praia a 800 m declarados",
+        "Bavaresco a uma quadra segundo título",
+        "Estacionamento gratuito",
+        "Localização elogiada por hóspede"
       ],
       "pontos_negativos": [
-        "Mobiliário simples e algumas marcas nas paredes",
-        "Área externa pouco elaborada"
+        "Percurso exato e praia de referência não identificados"
       ],
       "evidencias": [
-        "Galeria: quartos, sala, fachada, banheiros e quintal"
+        "Título do anúncio",
+        "Comentário: ótima localização",
+        "Comodidades: acesso à praia e estacionamento"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4,
       "confianca": "medio",
       "provisorio": false,
@@ -139,23 +140,22 @@
         "Comentário de janeiro de 2026 e perfil da anfitriã"
       ]
     },
-    "custo_beneficio": {
-      "nota": 5,
+    "conservacao_limpeza": {
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 910 (R$ 182 por pessoa) deixam somente R$ 90 de margem. Praia e supermercado próximos são vantagens reais para a rotina, mas a incerteza de acomodar cinco sem improviso, o lazer básico e as limitações de equipamentos enfraquecem a oferta.",
+      "justificativa": "Pisos com padrão amadeirado, armários grandes e banheiros relativamente organizados conferem aspecto funcional e razoavelmente cuidado. A decoração é básica e algumas paredes aparentam marcas, sem evidência de deterioração grave.",
       "pontos_positivos": [
-        "Localização prática para refeições em casa",
-        "Dois banheiros e churrasqueira declarada"
+        "Piso e armários visualmente coerentes",
+        "Banheiro com box de vidro",
+        "Fachada de aparência organizada"
       ],
       "pontos_negativos": [
-        "Pouca margem no orçamento",
-        "Camas insuficientemente esclarecidas",
-        "Água quente indisponível"
+        "Mobiliário simples e algumas marcas nas paredes",
+        "Área externa pouco elaborada"
       ],
       "evidencias": [
-        "Total de R$ 910 confirmado no anúncio",
-        "Título, distribuição de camas, galeria e comodidades"
+        "Galeria: quartos, sala, fachada, banheiros e quintal"
       ]
     }
   },

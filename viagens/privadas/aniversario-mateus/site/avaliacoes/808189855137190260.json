@@ -20,7 +20,27 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "R$ 740 (R$ 148 por pessoa) deixa R$ 260 de margem e oferece cozinha, proximidade declarada de praia, pátio e checkout tardio úteis para o roteiro. A incerteza de camas e comunicação impede tratar o valor como oportunidade excepcional.",
+      "pontos_positivos": [
+        "Margem de R$ 260",
+        "Localização declarada e cozinha funcional",
+        "Checkout às 17h"
+      ],
+      "pontos_negativos": [
+        "Quinto leito e acesso exato pendentes",
+        "Histórico de atendimento recente escasso"
+      ],
+      "evidencias": [
+        "Reserva capturada: R$ 740",
+        "Descrição: 450 m da praia",
+        "Regras: checkout às 17h"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -40,26 +60,7 @@
         "Lista de comodidades"
       ]
     },
-    "localizacao": {
-      "nota": 7.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "A distância de 450 m declarada e os comércios próximos favorecem alternar almoço em casa e praia. O destaque também menciona 25 minutos a pé até a Praia de Guaratuba, possivelmente outro trecho; sem endereço, não é possível tratar ambos como o mesmo acesso.",
-      "pontos_positivos": [
-        "Praia a 450 m segundo anfitriã",
-        "Supermercado e café próximos",
-        "Morro do Cristo a 5 min de carro segundo descrição"
-      ],
-      "pontos_negativos": [
-        "Trajeto exato e praia mais próxima indefinidos"
-      ],
-      "evidencias": [
-        "Descrição integral: 450 metros até a praia",
-        "Destaque: Praia de Guaratuba a cerca de 25 min a pé",
-        "Texto complementar: Guaratuba"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -78,7 +79,7 @@
         "Comodidades e destaques: pátio privativo e churrasqueira"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": true,
@@ -97,24 +98,26 @@
         "Quantidade de camas não informada"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5,
+    "localizacao_entorno": {
+      "nota": 7.5,
       "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A casa apresenta pisos cerâmicos, armários e banheiro funcionais, com estética simples e mobiliário básico. O colchão aparece sem roupa de cama e há ambientes pouco iluminados nas imagens, sem prova de falta de limpeza.",
+      "provisorio": true,
+      "justificativa": "A distância de 450 m declarada e os comércios próximos favorecem alternar almoço em casa e praia. O destaque também menciona 25 minutos a pé até a Praia de Guaratuba, possivelmente outro trecho; sem endereço, não é possível tratar ambos como o mesmo acesso.",
       "pontos_positivos": [
-        "Revestimentos e armários aparentemente funcionais"
+        "Praia a 450 m segundo anfitriã",
+        "Supermercado e café próximos",
+        "Morro do Cristo a 5 min de carro segundo descrição"
       ],
       "pontos_negativos": [
-        "Estética simples",
-        "Colchão sem roupa de cama na foto"
+        "Trajeto exato e praia mais próxima indefinidos"
       ],
       "evidencias": [
-        "Galeria: cozinha, quarto, banheiro e sala",
-        "Comentário de fevereiro de 2023 descreve casa simples e fiel ao anúncio"
+        "Descrição integral: 450 metros até a praia",
+        "Destaque: Praia de Guaratuba a cerca de 25 min a pé",
+        "Texto complementar: Guaratuba"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -132,24 +135,21 @@
         "Dados da anfitriã: 4 anos, 13% de resposta"
       ]
     },
-    "custo_beneficio": {
-      "nota": 7,
+    "conservacao_limpeza": {
+      "nota": 5,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "R$ 740 (R$ 148 por pessoa) deixa R$ 260 de margem e oferece cozinha, proximidade declarada de praia, pátio e checkout tardio úteis para o roteiro. A incerteza de camas e comunicação impede tratar o valor como oportunidade excepcional.",
+      "provisorio": false,
+      "justificativa": "A casa apresenta pisos cerâmicos, armários e banheiro funcionais, com estética simples e mobiliário básico. O colchão aparece sem roupa de cama e há ambientes pouco iluminados nas imagens, sem prova de falta de limpeza.",
       "pontos_positivos": [
-        "Margem de R$ 260",
-        "Localização declarada e cozinha funcional",
-        "Checkout às 17h"
+        "Revestimentos e armários aparentemente funcionais"
       ],
       "pontos_negativos": [
-        "Quinto leito e acesso exato pendentes",
-        "Histórico de atendimento recente escasso"
+        "Estética simples",
+        "Colchão sem roupa de cama na foto"
       ],
       "evidencias": [
-        "Reserva capturada: R$ 740",
-        "Descrição: 450 m da praia",
-        "Regras: checkout às 17h"
+        "Galeria: cozinha, quarto, banheiro e sala",
+        "Comentário de fevereiro de 2023 descreve casa simples e fiel ao anúncio"
       ]
     }
   },

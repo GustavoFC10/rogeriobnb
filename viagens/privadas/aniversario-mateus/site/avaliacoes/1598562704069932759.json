@@ -20,7 +20,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 904 (R$ 180,80 por pessoa) deixa somente R$ 96 de margem. A distância da praia e a churrasqueira são úteis, mas a conservação, o banheiro único e a baixa previsibilidade da comunicação reduzem o valor percebido próximo do teto.",
+      "pontos_positivos": [
+        "Praia a pé e churrasqueira privativa",
+        "Cozinha equipada"
+      ],
+      "pontos_negativos": [
+        "Pouca margem orçamentária",
+        "Conservação abaixo do desejável"
+      ],
+      "evidencias": [
+        "Total de R$ 904 confirmado na captura (antes R$ 1.017)",
+        "Galeria e comodidades; taxa de resposta de 13%"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -40,23 +58,7 @@
         "Galeria: cozinha com mesa e geladeira, sofás e ventilador no quarto, banheiro com revestimento irregular"
       ]
     },
-    "localizacao": {
-      "nota": 7.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Os 560 m declarados e a caminhada de cerca de dez minutos favorecem idas e voltas para almoço e banho sem depender do carro para cada saída. O comércio e o percurso exato não estão comprovados.",
-      "pontos_positivos": [
-        "Praia acessível a pé segundo anúncio",
-        "Estacionamento gratuito na rua"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Título: 560m da praia",
-        "Destaque: cerca de 10 minutos a pé até Praia do Leste",
-        "Texto complementar: Pontal do Paraná"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -75,7 +77,7 @@
         "Galeria: jardim plantado, sala com dois sofás e área coberta com mesas"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -94,26 +96,23 @@
         "Galeria confirma configuração geral"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 3.5,
+    "localizacao_entorno": {
+      "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Há sinais visíveis de acabamento incompleto e deterioração de paredes, sobretudo no banheiro, além de mobiliário e colchões de aparência bastante simples. O jardim acrescenta charme, mas não compensa a conservação interna irregular.",
+      "justificativa": "Os 560 m declarados e a caminhada de cerca de dez minutos favorecem idas e voltas para almoço e banho sem depender do carro para cada saída. O comércio e o percurso exato não estão comprovados.",
       "pontos_positivos": [
-        "Jardim com vegetação",
-        "Ambientes com iluminação natural"
+        "Praia acessível a pé segundo anúncio",
+        "Estacionamento gratuito na rua"
       ],
-      "pontos_negativos": [
-        "Paredes com áreas de reboco ou pintura degradada",
-        "Banheiro com acabamento irregular",
-        "Móveis de aparência desgastada"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria: parede do banheiro com áreas descascadas, quartos e sala de acabamento simples",
-        "Sem avaliações de limpeza"
+        "Título: 560m da praia",
+        "Destaque: cerca de 10 minutos a pé até Praia do Leste",
+        "Texto complementar: Pontal do Paraná"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4,
       "confianca": "medio",
       "provisorio": false,
@@ -131,22 +130,23 @@
         "Texto complementar: sem avaliações; cancelamento gratuito por 24h"
       ]
     },
-    "custo_beneficio": {
-      "nota": 4.5,
+    "conservacao_limpeza": {
+      "nota": 3.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 904 (R$ 180,80 por pessoa) deixa somente R$ 96 de margem. A distância da praia e a churrasqueira são úteis, mas a conservação, o banheiro único e a baixa previsibilidade da comunicação reduzem o valor percebido próximo do teto.",
+      "justificativa": "Há sinais visíveis de acabamento incompleto e deterioração de paredes, sobretudo no banheiro, além de mobiliário e colchões de aparência bastante simples. O jardim acrescenta charme, mas não compensa a conservação interna irregular.",
       "pontos_positivos": [
-        "Praia a pé e churrasqueira privativa",
-        "Cozinha equipada"
+        "Jardim com vegetação",
+        "Ambientes com iluminação natural"
       ],
       "pontos_negativos": [
-        "Pouca margem orçamentária",
-        "Conservação abaixo do desejável"
+        "Paredes com áreas de reboco ou pintura degradada",
+        "Banheiro com acabamento irregular",
+        "Móveis de aparência desgastada"
       ],
       "evidencias": [
-        "Total de R$ 904 confirmado na captura (antes R$ 1.017)",
-        "Galeria e comodidades; taxa de resposta de 13%"
+        "Galeria: parede do banheiro com áreas descascadas, quartos e sala de acabamento simples",
+        "Sem avaliações de limpeza"
       ]
     }
   },

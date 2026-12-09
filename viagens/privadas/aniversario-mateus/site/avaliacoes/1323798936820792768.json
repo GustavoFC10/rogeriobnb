@@ -21,7 +21,27 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 860 (R$ 172 por pessoa) deixam R$ 140 de margem e dão acesso a casa inteira com cozinha e pátio. O conforto de dormir não demonstrado para cinco, a falta de água quente e o lazer básico limitam o valor prático.",
+      "pontos_positivos": [
+        "Preço abaixo do teto",
+        "Casa inteira, cozinha e pátio",
+        "Limpeza elogiada"
+      ],
+      "pontos_negativos": [
+        "Dois lugares de dormir em camas não demonstrados",
+        "Sem água quente e lazer pouco estruturado"
+      ],
+      "evidencias": [
+        "Reserva: R$ 860",
+        "Capacidade: uma cama de casal e uma de solteiro",
+        "Lista de comodidades e galeria"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -43,27 +63,7 @@
         "Comodidades: cozinha; ar-condicionado e água quente indisponíveis"
       ]
     },
-    "localizacao": {
-      "nota": 6,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "O anúncio declara acesso à praia e um hóspede confirma facilidade de acesso, mas não há medida ou nome de praia para avaliar idas repetidas. A rua de terra e o entorno residencial visível sugerem acesso simples, sem comprovação de comércio caminhável.",
-      "pontos_positivos": [
-        "Acesso à praia declarado e corroborado",
-        "Área tranquila segundo hóspedes",
-        "Estacionamento gratuito"
-      ],
-      "pontos_negativos": [
-        "Rua não pavimentada visível"
-      ],
-      "evidencias": [
-        "Destaque: acesso à praia em área calma",
-        "Avaliações 2 e 3",
-        "Galeria: rua de terra iluminada à noite",
-        "Texto complementar: localização 4,9"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -83,7 +83,7 @@
         "Destaque: casa com pátio"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 4,
       "confianca": "alto",
       "provisorio": false,
@@ -103,25 +103,27 @@
         "Avaliação 1: ambos os quartos com janela"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5.5,
+    "localizacao_entorno": {
+      "nota": 6,
       "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A casa apresenta acabamentos básicos, mobiliário esparso e piso de aparência rústica, sem evidência conclusiva de problemas de manutenção. Os relatos repetidos de limpeza e organização favorecem a avaliação, embora a aparência geral seja pouco refinada.",
+      "provisorio": true,
+      "justificativa": "O anúncio declara acesso à praia e um hóspede confirma facilidade de acesso, mas não há medida ou nome de praia para avaliar idas repetidas. A rua de terra e o entorno residencial visível sugerem acesso simples, sem comprovação de comércio caminhável.",
       "pontos_positivos": [
-        "Limpeza e organização reiteradas",
-        "Exterior iluminado e fachada simples"
+        "Acesso à praia declarado e corroborado",
+        "Área tranquila segundo hóspedes",
+        "Estacionamento gratuito"
       ],
       "pontos_negativos": [
-        "Acabamento básico e mobiliário heterogêneo"
+        "Rua não pavimentada visível"
       ],
       "evidencias": [
-        "Galeria: quartos com poucos móveis, piso simples, banheiro revestido e fachada",
-        "Avaliações 2, 4, 5 e 6",
-        "Texto complementar: limpeza 5,0"
+        "Destaque: acesso à praia em área calma",
+        "Avaliações 2 e 3",
+        "Galeria: rua de terra iluminada à noite",
+        "Texto complementar: localização 4,9"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -142,24 +144,22 @@
         "Capacidade e distribuição declaradas"
       ]
     },
-    "custo_beneficio": {
-      "nota": 5,
+    "conservacao_limpeza": {
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 860 (R$ 172 por pessoa) deixam R$ 140 de margem e dão acesso a casa inteira com cozinha e pátio. O conforto de dormir não demonstrado para cinco, a falta de água quente e o lazer básico limitam o valor prático.",
+      "justificativa": "A casa apresenta acabamentos básicos, mobiliário esparso e piso de aparência rústica, sem evidência conclusiva de problemas de manutenção. Os relatos repetidos de limpeza e organização favorecem a avaliação, embora a aparência geral seja pouco refinada.",
       "pontos_positivos": [
-        "Preço abaixo do teto",
-        "Casa inteira, cozinha e pátio",
-        "Limpeza elogiada"
+        "Limpeza e organização reiteradas",
+        "Exterior iluminado e fachada simples"
       ],
       "pontos_negativos": [
-        "Dois lugares de dormir em camas não demonstrados",
-        "Sem água quente e lazer pouco estruturado"
+        "Acabamento básico e mobiliário heterogêneo"
       ],
       "evidencias": [
-        "Reserva: R$ 860",
-        "Capacidade: uma cama de casal e uma de solteiro",
-        "Lista de comodidades e galeria"
+        "Galeria: quartos com poucos móveis, piso simples, banheiro revestido e fachada",
+        "Avaliações 2, 4, 5 e 6",
+        "Texto complementar: limpeza 5,0"
       ]
     }
   },

@@ -20,7 +20,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Por R$ 848, ou R$ 169,60 por pessoa, a piscina e a proximidade declarada da praia justificam um valor razoável com R$ 152 de folga. O mobiliário básico, as incertezas sobre as camas e a necessidade de levar itens essenciais reduzem a vantagem.",
+      "pontos_positivos": [
+        "Dentro do teto com R$ 152 de margem",
+        "Piscina e climatização agregam utilidade"
+      ],
+      "pontos_negativos": [
+        "Itens básicos não oferecidos",
+        "Risco de comunicação lenta e trajeto não comprovado"
+      ],
+      "evidencias": [
+        "Reserva: total R$ 848, de R$ 1.060, para cinco nas datas",
+        "Galeria e lista de comodidades"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -39,21 +57,7 @@
         "Comodidades disponíveis e indisponíveis"
       ]
     },
-    "localizacao": {
-      "nota": 7.5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "A proximidade anunciada da Praia do Leste favoreceria retornos para almoço e banho sem grandes deslocamentos, mas o trajeto real e a oferta de comércio não estão demonstrados.",
-      "pontos_positivos": [
-        "Praia do Leste descrita como a poucos passos"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Destaques do anúncio: praia bem do lado de fora",
-        "Texto complementar: Matinhos; sem metragem ou coordenadas"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -71,7 +75,7 @@
         "Descrição: área externa com piscina"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": true,
@@ -89,23 +93,21 @@
         "Galeria: uma cama aparentemente de casal em cada quarto fotografado"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Acabamentos neutros, cozinha com armários e banheiro com box sugerem ambiente funcional e razoavelmente cuidado. A decoração é doméstica e simples, com pouca diferenciação estética.",
+    "localizacao_entorno": {
+      "nota": 7.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A proximidade anunciada da Praia do Leste favoreceria retornos para almoço e banho sem grandes deslocamentos, mas o trajeto real e a oferta de comércio não estão demonstrados.",
       "pontos_positivos": [
-        "Banheiro revestido e cozinha organizada",
-        "Piso e paredes aparentemente íntegros"
+        "Praia do Leste descrita como a poucos passos"
       ],
-      "pontos_negativos": [
-        "Iluminação interna pouco valorizada pelas cortinas fechadas"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria: bancada, armários, box, sofá e fachada"
+        "Destaques do anúncio: praia bem do lado de fora",
+        "Texto complementar: Matinhos; sem metragem ou coordenadas"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4,
       "confianca": "medio",
       "provisorio": false,
@@ -123,22 +125,20 @@
         "Galeria coerente com descrição"
       ]
     },
-    "custo_beneficio": {
+    "conservacao_limpeza": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Por R$ 848, ou R$ 169,60 por pessoa, a piscina e a proximidade declarada da praia justificam um valor razoável com R$ 152 de folga. O mobiliário básico, as incertezas sobre as camas e a necessidade de levar itens essenciais reduzem a vantagem.",
+      "justificativa": "Acabamentos neutros, cozinha com armários e banheiro com box sugerem ambiente funcional e razoavelmente cuidado. A decoração é doméstica e simples, com pouca diferenciação estética.",
       "pontos_positivos": [
-        "Dentro do teto com R$ 152 de margem",
-        "Piscina e climatização agregam utilidade"
+        "Banheiro revestido e cozinha organizada",
+        "Piso e paredes aparentemente íntegros"
       ],
       "pontos_negativos": [
-        "Itens básicos não oferecidos",
-        "Risco de comunicação lenta e trajeto não comprovado"
+        "Iluminação interna pouco valorizada pelas cortinas fechadas"
       ],
       "evidencias": [
-        "Reserva: total R$ 848, de R$ 1.060, para cinco nas datas",
-        "Galeria e lista de comodidades"
+        "Galeria: bancada, armários, box, sofá e fachada"
       ]
     }
   },

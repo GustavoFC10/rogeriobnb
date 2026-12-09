@@ -20,7 +20,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 4,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 900 (R$ 180 por pessoa) deixam R$ 100 de margem para uma hospedagem rústica com estrutura coletiva básica e deslocamento de 6 km até o mar. A natureza agrega valor, mas pouco compensa as concessões para este roteiro.",
+      "pontos_positivos": [
+        "Casa inteira com quintal e estacionamento"
+      ],
+      "pontos_negativos": [
+        "Preço próximo ao teto",
+        "Dependência de deslocamentos",
+        "Conforto básico e sofá-cama"
+      ],
+      "evidencias": [
+        "Reserva: R$ 900 para cinco e duas noites",
+        "Descrição: 6 km do mar",
+        "Galeria e comodidades"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -39,25 +58,7 @@
         "Lista de comodidades"
       ]
     },
-    "localizacao": {
-      "nota": 3.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A distância declarada de 6 km do mar compromete a rotina de retornos frequentes, com provável dependência de carro. A proposta de sossego em meio à natureza oferece descanso, mas não resolve a logística de praia.",
-      "pontos_positivos": [
-        "Entorno arborizado visível e sossego declarado",
-        "Estacionamento gratuito"
-      ],
-      "pontos_negativos": [
-        "Praia a 6 km",
-        "Deslocamentos repetidos tendem a exigir veículo"
-      ],
-      "evidencias": [
-        "Descrição integral: 6km do mar e estilo chácara",
-        "Galeria externa e estacionamento declarado"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -78,7 +79,7 @@
         "Lista de comodidades"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -98,24 +99,25 @@
         "Galeria: camas, armário e sofá"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5.5,
+    "localizacao_entorno": {
+      "nota": 3.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Madeira aparente confere identidade rústica coerente com a proposta. Ambientes de acabamento modesto e pouco decorados parecem razoavelmente organizados, sem evidência suficiente para atestar conservação superior.",
+      "justificativa": "A distância declarada de 6 km do mar compromete a rotina de retornos frequentes, com provável dependência de carro. A proposta de sossego em meio à natureza oferece descanso, mas não resolve a logística de praia.",
       "pontos_positivos": [
-        "Identidade visual rústica",
-        "Pisos revestidos e armário amplo"
+        "Entorno arborizado visível e sossego declarado",
+        "Estacionamento gratuito"
       ],
       "pontos_negativos": [
-        "Acabamentos básicos e sinais localizados de uso",
-        "Banheiro simples"
+        "Praia a 6 km",
+        "Deslocamentos repetidos tendem a exigir veículo"
       ],
       "evidencias": [
-        "Galeria: paredes de madeira, forro claro, piso cerâmico e banheiro revestido"
+        "Descrição integral: 6km do mar e estilo chácara",
+        "Galeria externa e estacionamento declarado"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -133,23 +135,21 @@
         "Descrição integral e galeria"
       ]
     },
-    "custo_beneficio": {
-      "nota": 4,
+    "conservacao_limpeza": {
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 900 (R$ 180 por pessoa) deixam R$ 100 de margem para uma hospedagem rústica com estrutura coletiva básica e deslocamento de 6 km até o mar. A natureza agrega valor, mas pouco compensa as concessões para este roteiro.",
+      "justificativa": "Madeira aparente confere identidade rústica coerente com a proposta. Ambientes de acabamento modesto e pouco decorados parecem razoavelmente organizados, sem evidência suficiente para atestar conservação superior.",
       "pontos_positivos": [
-        "Casa inteira com quintal e estacionamento"
+        "Identidade visual rústica",
+        "Pisos revestidos e armário amplo"
       ],
       "pontos_negativos": [
-        "Preço próximo ao teto",
-        "Dependência de deslocamentos",
-        "Conforto básico e sofá-cama"
+        "Acabamentos básicos e sinais localizados de uso",
+        "Banheiro simples"
       ],
       "evidencias": [
-        "Reserva: R$ 900 para cinco e duas noites",
-        "Descrição: 6 km do mar",
-        "Galeria e comodidades"
+        "Galeria: paredes de madeira, forro claro, piso cerâmico e banheiro revestido"
       ]
     }
   },

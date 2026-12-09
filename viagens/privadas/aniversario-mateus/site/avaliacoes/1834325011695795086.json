@@ -22,7 +22,24 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Por R$ 150 por pessoa, sobra R$ 250 do teto e há uma piscina como vantagem real. O valor é razoável para a proposta, mas a incerteza sobre cozinha, acesso à praia e espaços coletivos limita a atratividade.",
+      "pontos_positivos": [
+        "R$ 250 abaixo do teto",
+        "Piscina e cozinha declarada"
+      ],
+      "pontos_negativos": [
+        "Conveniência da praia e uso coletivo pouco esclarecidos"
+      ],
+      "evidencias": [
+        "Total de R$ 750 confirmado para cinco e duas noites",
+        "Galeria e comodidades"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5,
       "confianca": "baixo",
       "provisorio": true,
@@ -39,21 +56,7 @@
         "Galeria: dois quartos e banheiro com pia e vaso"
       ]
     },
-    "localizacao": {
-      "nota": 5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "O acesso a uma praia próxima é declarado, mas não se sabe se será prático voltar para almoçar e sair novamente. A cidade é conhecida, não o ponto de acesso. A nota representa uma estimativa básica, não uma penalização por distância presumida.",
-      "pontos_positivos": [
-        "Acesso à praia declarado"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Texto complementar: Pontal do Paraná",
-        "Comodidade acesso à praia; sem distância ou balneário"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -71,7 +74,7 @@
         "Anúncio destaca piscina"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 5.5,
       "confianca": "baixo",
       "provisorio": true,
@@ -88,24 +91,21 @@
         "Texto complementar: oito hóspedes, dois quartos, quatro camas e um banheiro"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Os acabamentos internos são simples e relativamente íntegros nas imagens, com banheiro de revestimento claro. Quartos pouco mobiliados e exterior predominantemente utilitário reduzem o apelo visual sem provar problemas de limpeza.",
+    "localizacao_entorno": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O acesso a uma praia próxima é declarado, mas não se sabe se será prático voltar para almoçar e sair novamente. A cidade é conhecida, não o ponto de acesso. A nota representa uma estimativa básica, não uma penalização por distância presumida.",
       "pontos_positivos": [
-        "Revestimentos internos de aparência íntegra",
-        "Ambientes sem desordem relevante aparente"
+        "Acesso à praia declarado"
       ],
-      "pontos_negativos": [
-        "Exterior com acabamento visual pouco acolhedor",
-        "Mobiliário e decoração elementares"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria: piso claro, paredes lisas, pátio de concreto e banheiro"
+        "Texto complementar: Pontal do Paraná",
+        "Comodidade acesso à praia; sem distância ou balneário"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -124,21 +124,21 @@
         "Galeria de cinco imagens"
       ]
     },
-    "custo_beneficio": {
-      "nota": 6,
+    "conservacao_limpeza": {
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Por R$ 150 por pessoa, sobra R$ 250 do teto e há uma piscina como vantagem real. O valor é razoável para a proposta, mas a incerteza sobre cozinha, acesso à praia e espaços coletivos limita a atratividade.",
+      "justificativa": "Os acabamentos internos são simples e relativamente íntegros nas imagens, com banheiro de revestimento claro. Quartos pouco mobiliados e exterior predominantemente utilitário reduzem o apelo visual sem provar problemas de limpeza.",
       "pontos_positivos": [
-        "R$ 250 abaixo do teto",
-        "Piscina e cozinha declarada"
+        "Revestimentos internos de aparência íntegra",
+        "Ambientes sem desordem relevante aparente"
       ],
       "pontos_negativos": [
-        "Conveniência da praia e uso coletivo pouco esclarecidos"
+        "Exterior com acabamento visual pouco acolhedor",
+        "Mobiliário e decoração elementares"
       ],
       "evidencias": [
-        "Total de R$ 750 confirmado para cinco e duas noites",
-        "Galeria e comodidades"
+        "Galeria: piso claro, paredes lisas, pátio de concreto e banheiro"
       ]
     }
   },

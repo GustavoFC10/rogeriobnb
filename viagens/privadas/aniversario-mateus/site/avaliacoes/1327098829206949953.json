@@ -20,7 +20,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 800 (R$ 160 por pessoa) é razoável pelo acesso à praia e três quartos, mas as concessões de enxoval e os riscos de funcionamento de cozinha, privacidade e banheiro diminuem o valor para esta rotina.",
+      "pontos_positivos": [
+        "Margem de R$ 200",
+        "Proximidade da praia e três quartos"
+      ],
+      "pontos_negativos": [
+        "Necessidade de levar enxoval",
+        "Risco de falhas em equipamentos essenciais"
+      ],
+      "evidencias": [
+        "Reserva: total R$ 800; descrição: diária alta temporada R$ 400",
+        "Comentários e fotos da cozinha e sala"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -40,25 +58,7 @@
         "Descrição: um banheiro; avaliação 1 estrela de jan/2025; lista de comodidades"
       ]
     },
-    "localizacao": {
-      "nota": 7.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A proximidade declarada de 60 m e os mercadinhos relatados favorecem retornos frequentes, mas um hóspede descreve desvio para chegar à areia e alagamento da rua quando chove. O acesso real é menos seguro que a distância isolada sugere.",
-      "pontos_positivos": [
-        "Praia muito próxima segundo descrição e vários hóspedes",
-        "Mercadinhos próximos segundo comentário"
-      ],
-      "pontos_negativos": [
-        "Desvio no acesso à praia e alagamento relatados",
-        "Estacionamento anunciado na rua"
-      ],
-      "evidencias": [
-        "Descrição: Balneário Albatroz, 60 m",
-        "Avaliações de fev/2025 e abr/2025; nota de localização 3,6 no texto complementar"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -78,7 +78,7 @@
         "Avaliação de jan/2025"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -97,25 +97,25 @@
         "Descrição integral; avaliação abr/2025; avaliação jan/2025"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 4.5,
+    "localizacao_entorno": {
+      "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Os interiores fotografados são simples e relativamente organizados, mas a área externa tem acabamento rudimentar. O relato antigo de reboco, portas travando e limpeza ruim indica risco de manutenção, sem demonstrar o estado atual.",
+      "justificativa": "A proximidade declarada de 60 m e os mercadinhos relatados favorecem retornos frequentes, mas um hóspede descreve desvio para chegar à areia e alagamento da rua quando chove. O acesso real é menos seguro que a distância isolada sugere.",
       "pontos_positivos": [
-        "Paredes internas claras e pisos aparentemente regulares",
-        "Relato posterior de limpeza satisfatória"
+        "Praia muito próxima segundo descrição e vários hóspedes",
+        "Mercadinhos próximos segundo comentário"
       ],
       "pontos_negativos": [
-        "Exterior com superfícies sem acabamento aparente",
-        "Reclamações de manutenção e higiene em jan/2025"
+        "Desvio no acesso à praia e alagamento relatados",
+        "Estacionamento anunciado na rua"
       ],
       "evidencias": [
-        "Galeria: fachada e pátio de concreto, quartos",
-        "Avaliações jan e fev/2025"
+        "Descrição: Balneário Albatroz, 60 m",
+        "Avaliações de fev/2025 e abr/2025; nota de localização 3,6 no texto complementar"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 3.5,
       "confianca": "alto",
       "provisorio": false,
@@ -134,22 +134,22 @@
         "Comentários de jan a abr/2025; anfitriã 20% de resposta"
       ]
     },
-    "custo_beneficio": {
-      "nota": 5.5,
+    "conservacao_limpeza": {
+      "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 800 (R$ 160 por pessoa) é razoável pelo acesso à praia e três quartos, mas as concessões de enxoval e os riscos de funcionamento de cozinha, privacidade e banheiro diminuem o valor para esta rotina.",
+      "justificativa": "Os interiores fotografados são simples e relativamente organizados, mas a área externa tem acabamento rudimentar. O relato antigo de reboco, portas travando e limpeza ruim indica risco de manutenção, sem demonstrar o estado atual.",
       "pontos_positivos": [
-        "Margem de R$ 200",
-        "Proximidade da praia e três quartos"
+        "Paredes internas claras e pisos aparentemente regulares",
+        "Relato posterior de limpeza satisfatória"
       ],
       "pontos_negativos": [
-        "Necessidade de levar enxoval",
-        "Risco de falhas em equipamentos essenciais"
+        "Exterior com superfícies sem acabamento aparente",
+        "Reclamações de manutenção e higiene em jan/2025"
       ],
       "evidencias": [
-        "Reserva: total R$ 800; descrição: diária alta temporada R$ 400",
-        "Comentários e fotos da cozinha e sala"
+        "Galeria: fachada e pátio de concreto, quartos",
+        "Avaliações jan e fev/2025"
       ]
     }
   },

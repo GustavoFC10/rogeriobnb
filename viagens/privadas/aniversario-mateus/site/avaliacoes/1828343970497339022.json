@@ -20,7 +20,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 4,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 872 (R$ 174,40 por pessoa) deixa R$ 128 no teto, mas a estrutura com água quente não oferecida, poucos espaços de convivência e localização pouco detalhada não justifica claramente um valor tão próximo do limite.",
+      "pontos_positivos": [
+        "Camas fixas e churrasqueira"
+      ],
+      "pontos_negativos": [
+        "Conforto básico com concessões importantes",
+        "Privacidade externa limitada",
+        "Proximidade efetiva do mar desconhecida"
+      ],
+      "evidencias": [
+        "Reserva: total R$ 872 para cinco",
+        "Comodidades: água quente, TV e ar-condicionado indisponíveis"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 4,
       "confianca": "medio",
       "provisorio": false,
@@ -39,24 +57,7 @@
         "Comodidades indisponíveis: água quente, ar-condicionado e itens básicos"
       ]
     },
-    "localizacao": {
-      "nota": 5.5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "Matinhos é uma base litorânea e a descrição afirma proximidade de tudo, porém não indica praia, comércio nem distâncias. A garagem compartilhada é útil, mas a facilidade das idas e voltas ao mar permanece incerta.",
-      "pontos_positivos": [
-        "Cidade litorânea",
-        "Estacionamento anunciado"
-      ],
-      "pontos_negativos": [
-        "Garagem compartilhada"
-      ],
-      "evidencias": [
-        "Descrição: bem localizado, garagem compartilhada com anfitriã",
-        "Destaque: Matinhos, sem pontos de interesse próximos anunciados"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -75,7 +76,7 @@
         "Descrição: anfitriã nos fundos, ambiente familiar"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -93,23 +94,24 @@
         "Galeria confirma disposição"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 4.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Mobiliário e revestimentos antigos, marcas visíveis em paredes do quarto e banheiro com cortina dão aparência abaixo do ideal, embora os espaços pareçam funcionais. Não há base para afirmar sujeira ou defeitos ocultos.",
+    "localizacao_entorno": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Matinhos é uma base litorânea e a descrição afirma proximidade de tudo, porém não indica praia, comércio nem distâncias. A garagem compartilhada é útil, mas a facilidade das idas e voltas ao mar permanece incerta.",
       "pontos_positivos": [
-        "Mesa e camas aparentemente utilizáveis"
+        "Cidade litorânea",
+        "Estacionamento anunciado"
       ],
       "pontos_negativos": [
-        "Marcas nas paredes e acabamento antigo",
-        "Área externa com piso irregular aparente"
+        "Garagem compartilhada"
       ],
       "evidencias": [
-        "Galeria: paredes marcadas no quarto 1, banheiro verde com cortina, acesso externo e churrasqueira simples"
+        "Descrição: bem localizado, garagem compartilhada com anfitriã",
+        "Destaque: Matinhos, sem pontos de interesse próximos anunciados"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -128,22 +130,20 @@
         "Descrição integral e fotos de acesso"
       ]
     },
-    "custo_beneficio": {
-      "nota": 4,
+    "conservacao_limpeza": {
+      "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 872 (R$ 174,40 por pessoa) deixa R$ 128 no teto, mas a estrutura com água quente não oferecida, poucos espaços de convivência e localização pouco detalhada não justifica claramente um valor tão próximo do limite.",
+      "justificativa": "Mobiliário e revestimentos antigos, marcas visíveis em paredes do quarto e banheiro com cortina dão aparência abaixo do ideal, embora os espaços pareçam funcionais. Não há base para afirmar sujeira ou defeitos ocultos.",
       "pontos_positivos": [
-        "Camas fixas e churrasqueira"
+        "Mesa e camas aparentemente utilizáveis"
       ],
       "pontos_negativos": [
-        "Conforto básico com concessões importantes",
-        "Privacidade externa limitada",
-        "Proximidade efetiva do mar desconhecida"
+        "Marcas nas paredes e acabamento antigo",
+        "Área externa com piso irregular aparente"
       ],
       "evidencias": [
-        "Reserva: total R$ 872 para cinco",
-        "Comodidades: água quente, TV e ar-condicionado indisponíveis"
+        "Galeria: paredes marcadas no quarto 1, banheiro verde com cortina, acesso externo e churrasqueira simples"
       ]
     }
   },

@@ -21,7 +21,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 940 (R$ 188 por pessoa) compram uma casa com climatização, dois banheiros e convivência interna funcional, vantagens reais. A margem de R$ 60, caminhada até a praia e ausência anunciada de itens básicos e água quente tornam a relação apenas satisfatória.",
+      "pontos_positivos": [
+        "Climatização e boa sala",
+        "Dois banheiros"
+      ],
+      "pontos_negativos": [
+        "Apenas R$ 60 de margem",
+        "Possíveis gastos com enxoval"
+      ],
+      "evidencias": [
+        "Reserva: R$ 940",
+        "Comodidades: itens básicos e água quente indisponíveis"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -40,24 +58,7 @@
         "Comodidades: fogão, refrigerador, água quente indisponível"
       ]
     },
-    "localizacao": {
-      "nota": 6,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A Praia Brava de Caiobá fica a aproximadamente 20 minutos a pé, viável para uma saída, embora retornos frequentes no calor consumam tempo. Estacionamento no imóvel melhora a flexibilidade; comércio próximo não comprovado.",
-      "pontos_positivos": [
-        "Praia a distância caminhável",
-        "Estacionamento gratuito"
-      ],
-      "pontos_negativos": [
-        "Retorno frequente exige caminhada moderada"
-      ],
-      "evidencias": [
-        "Destaques: Praia Brava de Caiobá, cerca de 20 minutos a pé",
-        "Galeria: pátio e portão"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -76,7 +77,7 @@
         "Comodidades: TV, Wi-Fi"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -94,24 +95,24 @@
         "Galeria: camas de casal e solteiro, splits"
       ]
     },
-    "conservacao_estetica": {
+    "localizacao_entorno": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Sala e quartos aparentam organização e conservação satisfatórias, com sofá confortável e móveis sólidos. O acabamento é convencional e a área externa simples; não há evidência de dano importante.",
+      "justificativa": "A Praia Brava de Caiobá fica a aproximadamente 20 minutos a pé, viável para uma saída, embora retornos frequentes no calor consumam tempo. Estacionamento no imóvel melhora a flexibilidade; comércio próximo não comprovado.",
       "pontos_positivos": [
-        "Ambientes organizados",
-        "Mobiliário de sala e jantar consistente"
+        "Praia a distância caminhável",
+        "Estacionamento gratuito"
       ],
       "pontos_negativos": [
-        "Acabamento simples",
-        "Pouca cobertura dos banheiros"
+        "Retorno frequente exige caminhada moderada"
       ],
       "evidencias": [
-        "Galeria: piso cerâmico, tapete, mesa de madeira e portão conservado"
+        "Destaques: Praia Brava de Caiobá, cerca de 20 minutos a pé",
+        "Galeria: pátio e portão"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 6.5,
       "confianca": "alto",
       "provisorio": false,
@@ -129,22 +130,21 @@
         "Regras: check-in 14h, checkout 12h"
       ]
     },
-    "custo_beneficio": {
+    "conservacao_limpeza": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 940 (R$ 188 por pessoa) compram uma casa com climatização, dois banheiros e convivência interna funcional, vantagens reais. A margem de R$ 60, caminhada até a praia e ausência anunciada de itens básicos e água quente tornam a relação apenas satisfatória.",
+      "justificativa": "Sala e quartos aparentam organização e conservação satisfatórias, com sofá confortável e móveis sólidos. O acabamento é convencional e a área externa simples; não há evidência de dano importante.",
       "pontos_positivos": [
-        "Climatização e boa sala",
-        "Dois banheiros"
+        "Ambientes organizados",
+        "Mobiliário de sala e jantar consistente"
       ],
       "pontos_negativos": [
-        "Apenas R$ 60 de margem",
-        "Possíveis gastos com enxoval"
+        "Acabamento simples",
+        "Pouca cobertura dos banheiros"
       ],
       "evidencias": [
-        "Reserva: R$ 940",
-        "Comodidades: itens básicos e água quente indisponíveis"
+        "Galeria: piso cerâmico, tapete, mesa de madeira e portão conservado"
       ]
     }
   },

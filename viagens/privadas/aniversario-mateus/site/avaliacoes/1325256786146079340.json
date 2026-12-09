@@ -20,7 +20,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Por R$ 878 (R$ 175,60 por pessoa), a casa combina acesso à praia, boa divisão e quintal com churrasqueira, mas deixa só R$ 122 de margem e a dúvida sobre cozinhar reduz a atratividade.",
+      "pontos_positivos": [
+        "Boa divisão para cinco e lazer doméstico",
+        "Preço dentro do teto"
+      ],
+      "pontos_negativos": [
+        "Margem de R$ 122",
+        "Uso da cozinha precisa de confirmação"
+      ],
+      "evidencias": [
+        "Reserva capturada: total R$ 878 para cinco e duas noites",
+        "Galeria e descrição: três quartos, dois banheiros e churrasqueira"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -40,25 +58,7 @@
         "Comodidades: água quente, pratos e talheres, cozinha indisponível"
       ]
     },
-    "localizacao": {
-      "nota": 8,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Dez minutos a pé da areia permitem retornos para almoçar sem depender obrigatoriamente do carro. Os serviços declarados próximos completam uma rotina de praia conveniente, embora o trajeto não tenha sido verificado.",
-      "pontos_positivos": [
-        "Praia de Ipanema a 10 minutos a pé",
-        "Supermercado, farmácia e padaria próximos segundo descrição",
-        "Estacionamento gratuito no local"
-      ],
-      "pontos_negativos": [
-        "Percurso e distância aos comércios não detalhados"
-      ],
-      "evidencias": [
-        "Descrição integral: 10 minutos a pé, 3 minutos de carro e serviços próximos",
-        "Comodidades: estacionamento gratuito"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -76,7 +76,7 @@
         "Destaques: pátio exclusivo"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
@@ -94,23 +94,25 @@
         "Galeria: uma cama ou colchão em cada quarto; dois banheiros"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5.5,
+    "localizacao_entorno": {
+      "nota": 8,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Acabamentos tradicionais, móveis simples e banheiros antigos dão aparência básica, sem evidência clara de degradação grave. O pátio revestido e o gramado dão impressão de cuidado funcional.",
+      "justificativa": "Dez minutos a pé da areia permitem retornos para almoçar sem depender obrigatoriamente do carro. Os serviços declarados próximos completam uma rotina de praia conveniente, embora o trajeto não tenha sido verificado.",
       "pontos_positivos": [
-        "Pátio revestido e gramado aparado",
-        "Ambientes aparentemente organizados"
+        "Praia de Ipanema a 10 minutos a pé",
+        "Supermercado, farmácia e padaria próximos segundo descrição",
+        "Estacionamento gratuito no local"
       ],
       "pontos_negativos": [
-        "Mobiliário e revestimentos antigos; um colchão aparece descoberto"
+        "Percurso e distância aos comércios não detalhados"
       ],
       "evidencias": [
-        "Galeria: sofás, armários de madeira, piso cerâmico, box antigo e cortina"
+        "Descrição integral: 10 minutos a pé, 3 minutos de carro e serviços próximos",
+        "Comodidades: estacionamento gratuito"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -129,22 +131,20 @@
         "Comodidades: cozinha indisponível; galeria: cozinha completa"
       ]
     },
-    "custo_beneficio": {
-      "nota": 6.5,
+    "conservacao_limpeza": {
+      "nota": 5.5,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Por R$ 878 (R$ 175,60 por pessoa), a casa combina acesso à praia, boa divisão e quintal com churrasqueira, mas deixa só R$ 122 de margem e a dúvida sobre cozinhar reduz a atratividade.",
+      "provisorio": false,
+      "justificativa": "Acabamentos tradicionais, móveis simples e banheiros antigos dão aparência básica, sem evidência clara de degradação grave. O pátio revestido e o gramado dão impressão de cuidado funcional.",
       "pontos_positivos": [
-        "Boa divisão para cinco e lazer doméstico",
-        "Preço dentro do teto"
+        "Pátio revestido e gramado aparado",
+        "Ambientes aparentemente organizados"
       ],
       "pontos_negativos": [
-        "Margem de R$ 122",
-        "Uso da cozinha precisa de confirmação"
+        "Mobiliário e revestimentos antigos; um colchão aparece descoberto"
       ],
       "evidencias": [
-        "Reserva capturada: total R$ 878 para cinco e duas noites",
-        "Galeria e descrição: três quartos, dois banheiros e churrasqueira"
+        "Galeria: sofás, armários de madeira, piso cerâmico, box antigo e cortina"
       ]
     }
   },

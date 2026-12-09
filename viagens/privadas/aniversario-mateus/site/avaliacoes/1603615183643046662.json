@@ -20,7 +20,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 900 (R$ 180 por pessoa) deixa R$ 100 de margem. Praia próxima, dois banheiros e churrasqueira tornam a oferta coerente com o objetivo; mobiliário simples, necessidade de levar enxoval e banho com ressalvas impedem uma nota alta perto do teto.",
+      "pontos_positivos": [
+        "Praia próxima e dois banheiros",
+        "Churrasqueira e camas suficientes"
+      ],
+      "pontos_negativos": [
+        "Margem pequena",
+        "Necessidade de transportar enxoval",
+        "Chuveiro interno com pouca vazão relatada"
+      ],
+      "evidencias": [
+        "Total de R$ 900 confirmado",
+        "Galeria, descrição e comentário 2"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -41,24 +60,7 @@
         "Descrição integral e lista de indisponíveis"
       ]
     },
-    "localizacao": {
-      "nota": 7.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A praia a 350 m declarados favorece a rotina de retornos frequentes, corroborada genericamente por hóspede que elogia a localização. O destaque de 20 minutos até Praia do Leste pode se referir a outra praia; é necessário esclarecer o acesso efetivo.",
-      "pontos_positivos": [
-        "Distância declarada curta",
-        "Hóspede elogia localização",
-        "Estacionamento para até três carros"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Título: 350 metros da praia",
-        "Destaque: Praia do Leste a cerca de 20 minutos a pé",
-        "Comentário 1: casa bem localizada"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -78,7 +80,7 @@
         "Descrição confirma churrasqueira; lista confirma TV"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 7.5,
       "confianca": "alto",
       "provisorio": false,
@@ -98,24 +100,24 @@
         "Galeria mostra quartos e banheiro"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6,
+    "localizacao_entorno": {
+      "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Paredes pintadas, pisos claros e quartos desobstruídos parecem bem mantidos, embora os móveis sejam básicos e as camas estejam sem enxoval. O relato de limpeza reforça o estado aparente; não há sinal visual de acabamento superior.",
+      "justificativa": "A praia a 350 m declarados favorece a rotina de retornos frequentes, corroborada genericamente por hóspede que elogia a localização. O destaque de 20 minutos até Praia do Leste pode se referir a outra praia; é necessário esclarecer o acesso efetivo.",
       "pontos_positivos": [
-        "Pisos e paredes aparentemente bem mantidos",
-        "Relato de limpeza e organização"
+        "Distância declarada curta",
+        "Hóspede elogia localização",
+        "Estacionamento para até três carros"
       ],
-      "pontos_negativos": [
-        "Mobiliário simples e colchões expostos"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria: quartos cinza, piso cerâmico, banheiro azulejado e fachada cuidada",
-        "Comentário 1: casa limpa e organizada"
+        "Título: 350 metros da praia",
+        "Destaque: Praia do Leste a cerca de 20 minutos a pé",
+        "Comentário 1: casa bem localizada"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -134,23 +136,21 @@
         "Descrição integral e comentários 1 e 2"
       ]
     },
-    "custo_beneficio": {
-      "nota": 6.5,
+    "conservacao_limpeza": {
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 900 (R$ 180 por pessoa) deixa R$ 100 de margem. Praia próxima, dois banheiros e churrasqueira tornam a oferta coerente com o objetivo; mobiliário simples, necessidade de levar enxoval e banho com ressalvas impedem uma nota alta perto do teto.",
+      "justificativa": "Paredes pintadas, pisos claros e quartos desobstruídos parecem bem mantidos, embora os móveis sejam básicos e as camas estejam sem enxoval. O relato de limpeza reforça o estado aparente; não há sinal visual de acabamento superior.",
       "pontos_positivos": [
-        "Praia próxima e dois banheiros",
-        "Churrasqueira e camas suficientes"
+        "Pisos e paredes aparentemente bem mantidos",
+        "Relato de limpeza e organização"
       ],
       "pontos_negativos": [
-        "Margem pequena",
-        "Necessidade de transportar enxoval",
-        "Chuveiro interno com pouca vazão relatada"
+        "Mobiliário simples e colchões expostos"
       ],
       "evidencias": [
-        "Total de R$ 900 confirmado",
-        "Galeria, descrição e comentário 2"
+        "Galeria: quartos cinza, piso cerâmico, banheiro azulejado e fachada cuidada",
+        "Comentário 1: casa limpa e organizada"
       ]
     }
   },

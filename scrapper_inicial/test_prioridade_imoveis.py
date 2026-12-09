@@ -1,8 +1,9 @@
+import json
 import tempfile
 import unittest
 from pathlib import Path
 
-from preparar_lotes_gpt import organizar_lotes
+from organizar_lotes import ARQUIVO_FILA, organizar
 from prioridade_imoveis import calcular_prioridade
 
 
@@ -22,18 +23,34 @@ class PrioridadeTest(unittest.TestCase):
         self.assertIn("preço confirmado acima do teto", prioridade.alertas)
         self.assertLess(prioridade.imovel, calcular_prioridade({}, self.viagem).imovel)
 
-    def test_imovel_novo_recebe_lote_priorizado_e_existente_conserva_o_seu(self):
+    def test_reorganiza_pendentes_e_preserva_lotes_com_resultado(self):
         with tempfile.TemporaryDirectory() as pasta:
-            saida = Path(pasta)
-            pacote = saida / "lote_03" / "100"
-            pacote.mkdir(parents=True)
-            (pacote / "dados.json").write_text("{}", encoding="utf-8")
-            lotes = organizar_lotes([
-                ("200", {}, None),
-                ("100", self.adequado, None),
-                ("300", self.adequado, None),
-            ], saida, por_lote=1, viagem=self.viagem)
-        self.assertEqual(
-            [(lote, [item[0] for item in itens]) for lote, itens in lotes],
-            [("lote_03", ["100"]), ("lote_04", ["300"]), ("lote_05", ["200"])],
-        )
+            raiz = Path(pasta)
+            pacotes = raiz / "pacotes"
+            avaliacoes = raiz / "avaliacoes"
+            rodada = avaliacoes / "rodadas" / "revisao"
+            rodada.mkdir(parents=True)
+            (rodada / "avaliacao_lote_01.json").touch()
+
+            for origem, ident, dados in (
+                ("lote_01", "100", {}),
+                ("lote_01", "150", {}),
+                ("lote_03", "200", {}),
+                ("prontos", "300", self.adequado),
+            ):
+                pacote = pacotes / origem / ident
+                pacote.mkdir(parents=True)
+                (pacote / "dados.json").write_text(json.dumps({"airbnb_id": ident, **dados}), encoding="utf-8")
+            fila = organizar(pacotes, avaliacoes, None, self.viagem, por_lote=1)
+            self.assertEqual(fila["lotes"]["lote_01"], {"100": "lote_01", "150": "lote_01"})
+            self.assertEqual(fila["lotes"]["lote_04"], {"300": "prontos"})
+            self.assertEqual(fila["lotes"]["lote_05"], {"200": "lote_03"})
+            self.assertEqual(next(iter(fila["lotes"])), "lote_04")
+            self.assertNotIn("lote_03", fila["lotes"])
+
+            (pacotes / ARQUIVO_FILA).write_text(json.dumps(fila), encoding="utf-8")
+            (avaliacoes / "avaliacao_lote_05.json").touch()
+            publicados = raiz / "publicados"
+            publicados.mkdir()
+            (publicados / "200.json").touch()
+            self.assertEqual(organizar(pacotes, avaliacoes, publicados, self.viagem, por_lote=1), fila)

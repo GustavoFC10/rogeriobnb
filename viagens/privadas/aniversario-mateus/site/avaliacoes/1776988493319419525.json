@@ -20,7 +20,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 873 (R$ 174,60 por pessoa) deixa R$ 127 de margem e oferece cinco camas, cozinha equipada e convivência externa. É uma relação satisfatória a boa, reduzida pela logística de enxoval, banho e caminhada até o mar.",
+      "pontos_positivos": [
+        "Distribuição de camas e cozinha úteis ao grupo",
+        "Margem de R$ 127"
+      ],
+      "pontos_negativos": [
+        "Enxoval por conta do grupo",
+        "Água quente não oferecida"
+      ],
+      "evidencias": [
+        "Reserva: total R$ 873",
+        "Descrição: cinco camas, cozinha externa e ausência de enxoval"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 6,
       "confianca": "alto",
       "provisorio": false,
@@ -41,26 +59,7 @@
         "Comentário de 4 estrelas: ventiladores muito bons"
       ]
     },
-    "localizacao": {
-      "nota": 6.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A distância anunciada de cerca de um quilômetro permite acesso a pé, embora as idas e voltas frequentes tenham maior esforço. A garagem e o relato de acesso fácil às praias de carro ajudam; comércio próximo não foi demonstrado.",
-      "pontos_positivos": [
-        "Praias acessíveis a pé segundo o anúncio",
-        "Garagem para até dois carros",
-        "Acesso de carro elogiado"
-      ],
-      "pontos_negativos": [
-        "Caminhada de cerca de 15 minutos a cada trecho"
-      ],
-      "evidencias": [
-        "Título: mil metros do mar",
-        "Destaque: Praia do Leste e Ipanema a cerca de 15 minutos a pé",
-        "Comentário de 4 estrelas: praias fáceis de chegar de carro"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -80,7 +79,7 @@
         "Comentário: privacidade e ambiente agradável"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 7,
       "confianca": "alto",
       "provisorio": false,
@@ -98,24 +97,26 @@
         "Cabeçalho: sete hóspedes e um banheiro"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5.5,
+    "localizacao_entorno": {
+      "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Mobiliário e revestimentos simples, com apresentação doméstica pouco uniforme, parecem funcionais. O relato explícito de limpeza reforça a percepção de cuidado, sem demonstrar acabamento superior.",
+      "justificativa": "A distância anunciada de cerca de um quilômetro permite acesso a pé, embora as idas e voltas frequentes tenham maior esforço. A garagem e o relato de acesso fácil às praias de carro ajudam; comércio próximo não foi demonstrado.",
       "pontos_positivos": [
-        "Limpeza elogiada",
-        "Área externa revestida e organizada"
+        "Praias acessíveis a pé segundo o anúncio",
+        "Garagem para até dois carros",
+        "Acesso de carro elogiado"
       ],
       "pontos_negativos": [
-        "Mobiliário e decoração modestos"
+        "Caminhada de cerca de 15 minutos a cada trecho"
       ],
       "evidencias": [
-        "Galeria: quartos com camas simples, armário e equipamentos domésticos",
-        "Comentário de 4 estrelas: tudo estava limpinho"
+        "Título: mil metros do mar",
+        "Destaque: Praia do Leste e Ipanema a cerca de 15 minutos a pé",
+        "Comentário de 4 estrelas: praias fáceis de chegar de carro"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -134,22 +135,21 @@
         "Texto complementar: anfitriã há dois meses; 100% de resposta"
       ]
     },
-    "custo_beneficio": {
-      "nota": 6.5,
+    "conservacao_limpeza": {
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 873 (R$ 174,60 por pessoa) deixa R$ 127 de margem e oferece cinco camas, cozinha equipada e convivência externa. É uma relação satisfatória a boa, reduzida pela logística de enxoval, banho e caminhada até o mar.",
+      "justificativa": "Mobiliário e revestimentos simples, com apresentação doméstica pouco uniforme, parecem funcionais. O relato explícito de limpeza reforça a percepção de cuidado, sem demonstrar acabamento superior.",
       "pontos_positivos": [
-        "Distribuição de camas e cozinha úteis ao grupo",
-        "Margem de R$ 127"
+        "Limpeza elogiada",
+        "Área externa revestida e organizada"
       ],
       "pontos_negativos": [
-        "Enxoval por conta do grupo",
-        "Água quente não oferecida"
+        "Mobiliário e decoração modestos"
       ],
       "evidencias": [
-        "Reserva: total R$ 873",
-        "Descrição: cinco camas, cozinha externa e ausência de enxoval"
+        "Galeria: quartos com camas simples, armário e equipamentos domésticos",
+        "Comentário de 4 estrelas: tudo estava limpinho"
       ]
     }
   },

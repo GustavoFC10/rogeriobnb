@@ -20,7 +20,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 614 oferecem boa folga e acesso a lazer variado, mas a provável necessidade de improvisar o sono de cinco limita a vantagem para duas noites.",
+      "pontos_positivos": [
+        "R$ 122,80 por pessoa",
+        "Folga de R$ 386",
+        "Piscina e atividades esportivas"
+      ],
+      "pontos_negativos": [
+        "Acomodação de dormir pouco esclarecida",
+        "Espaço interno reduzido"
+      ],
+      "evidencias": [
+        "Reserva: total de R$ 614 para cinco e duas noites",
+        "Galeria e cabeçalho: apartamento de um quarto e uma cama"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -38,24 +57,7 @@
         "Descrição: um quarto, sala, cozinha e banheiro"
       ]
     },
-    "localizacao": {
-      "nota": 7,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Os quinze minutos a pé anunciados até a Praia do Leste permitem dispensar carro em parte dos passeios, mas tornam as idas e voltas menos imediatas. Serviços próximos não estão detalhados.",
-      "pontos_positivos": [
-        "Praia acessível a pé",
-        "Estacionamento gratuito"
-      ],
-      "pontos_negativos": [
-        "Caminhada de cerca de quinze minutos em cada sentido"
-      ],
-      "evidencias": [
-        "Texto complementar e localização: 15 minutos a pé da Praia do Leste",
-        "Comodidades: estacionamento no local e na rua"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
@@ -74,7 +76,7 @@
         "Descrição e comodidades: salão de jogos, bilhar, churrasqueira, futebol e vôlei"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 3,
       "confianca": "medio",
       "provisorio": false,
@@ -92,23 +94,24 @@
         "Galeria: quarto com armário e sem cama visível; sofá na sala"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 4.5,
+    "localizacao_entorno": {
+      "nota": 7,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Os ambientes internos são simples e apresentam acabamentos antigos, especialmente armários, cozinha e banheiro. As áreas comuns parecem utilizáveis, mas o interior tem limitações visuais perceptíveis.",
+      "justificativa": "Os quinze minutos a pé anunciados até a Praia do Leste permitem dispensar carro em parte dos passeios, mas tornam as idas e voltas menos imediatas. Serviços próximos não estão detalhados.",
       "pontos_positivos": [
-        "Piscina e áreas externas aparentemente utilizáveis"
+        "Praia acessível a pé",
+        "Estacionamento gratuito"
       ],
       "pontos_negativos": [
-        "Acabamentos e móveis antigos",
-        "Organização interna pouco demonstrada"
+        "Caminhada de cerca de quinze minutos em cada sentido"
       ],
       "evidencias": [
-        "Galeria: armário de madeira, cozinha azul antiga e box de banheiro datado"
+        "Texto complementar e localização: 15 minutos a pé da Praia do Leste",
+        "Comodidades: estacionamento no local e na rua"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -127,23 +130,20 @@
         "Cabeçalho: uma cama para seis hóspedes"
       ]
     },
-    "custo_beneficio": {
-      "nota": 6,
+    "conservacao_limpeza": {
+      "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 614 oferecem boa folga e acesso a lazer variado, mas a provável necessidade de improvisar o sono de cinco limita a vantagem para duas noites.",
+      "justificativa": "Os ambientes internos são simples e apresentam acabamentos antigos, especialmente armários, cozinha e banheiro. As áreas comuns parecem utilizáveis, mas o interior tem limitações visuais perceptíveis.",
       "pontos_positivos": [
-        "R$ 122,80 por pessoa",
-        "Folga de R$ 386",
-        "Piscina e atividades esportivas"
+        "Piscina e áreas externas aparentemente utilizáveis"
       ],
       "pontos_negativos": [
-        "Acomodação de dormir pouco esclarecida",
-        "Espaço interno reduzido"
+        "Acabamentos e móveis antigos",
+        "Organização interna pouco demonstrada"
       ],
       "evidencias": [
-        "Reserva: total de R$ 614 para cinco e duas noites",
-        "Galeria e cabeçalho: apartamento de um quarto e uma cama"
+        "Galeria: armário de madeira, cozinha azul antiga e box de banheiro datado"
       ]
     }
   },

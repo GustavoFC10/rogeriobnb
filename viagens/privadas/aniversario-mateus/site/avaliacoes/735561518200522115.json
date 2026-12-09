@@ -23,7 +23,24 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "R$ 800 (R$ 160 por pessoa) deixam R$ 200 de margem e oferecem área externa especialmente útil e acesso curto à praia. A vantagem depende da confirmação da cozinha e de condições básicas de banho e descanso.",
+      "pontos_positivos": [
+        "Varanda, churrasqueira e gramado",
+        "Acesso curto à praia"
+      ],
+      "pontos_negativos": [
+        "Incerteza da cozinha pode gerar gastos com refeições",
+        "Conforto simples e atendimento prévio lento"
+      ],
+      "evidencias": [
+        "Total confirmado R$ 800; galeria da varanda e cozinha; custo-benefício dos hóspedes 3,8"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": true,
@@ -44,7 +61,41 @@
         "Lista de comodidades marca cozinha indisponível"
       ]
     },
-    "localizacao": {
+    "convivencia_lazer": {
+      "nota": 8,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Varanda extensa com redes e mesa comprida, churrasqueira e terreno gramado são uma combinação muito favorável a tardes de resenha entre cinco. A área coberta protege parte da convivência em chuva, apesar do interior mais básico.",
+      "pontos_positivos": [
+        "Varanda coberta com redes",
+        "Mesa longa e bancos",
+        "Churrasqueira e amplo gramado"
+      ],
+      "pontos_negativos": [
+        "Pouco entretenimento interno declarado"
+      ],
+      "evidencias": [
+        "Galeria: redes, mesa longa, churrasqueira de alvenaria e gramado; descrição confirma espaço para churrasco"
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Beliches e cama de casal fotografados sugerem lugares suficientes em dois quartos, mas a distribuição exata das três camas declaradas não está clara. Um banheiro e quartos com mobiliário concentrado restringem privacidade.",
+      "pontos_positivos": [
+        "Dois quartos",
+        "Beliches e cama de casal visíveis"
+      ],
+      "pontos_negativos": [
+        "Um banheiro",
+        "Distribuição exata das camas não confirmada"
+      ],
+      "evidencias": [
+        "Galeria: beliches em ambos os quartos e cama de casal em foto; cabeçalho sete hóspedes, dois quartos e três camas"
+      ]
+    },
+    "localizacao_entorno": {
       "nota": 8,
       "confianca": "alto",
       "provisorio": false,
@@ -63,59 +114,7 @@
         "Comentário janeiro de 2023 confirma proximidade da praia"
       ]
     },
-    "lazer_convivencia": {
-      "nota": 8,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "Varanda extensa com redes e mesa comprida, churrasqueira e terreno gramado são uma combinação muito favorável a tardes de resenha entre cinco. A área coberta protege parte da convivência em chuva, apesar do interior mais básico.",
-      "pontos_positivos": [
-        "Varanda coberta com redes",
-        "Mesa longa e bancos",
-        "Churrasqueira e amplo gramado"
-      ],
-      "pontos_negativos": [
-        "Pouco entretenimento interno declarado"
-      ],
-      "evidencias": [
-        "Galeria: redes, mesa longa, churrasqueira de alvenaria e gramado; descrição confirma espaço para churrasco"
-      ]
-    },
-    "capacidade_distribuicao": {
-      "nota": 6,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Beliches e cama de casal fotografados sugerem lugares suficientes em dois quartos, mas a distribuição exata das três camas declaradas não está clara. Um banheiro e quartos com mobiliário concentrado restringem privacidade.",
-      "pontos_positivos": [
-        "Dois quartos",
-        "Beliches e cama de casal visíveis"
-      ],
-      "pontos_negativos": [
-        "Um banheiro",
-        "Distribuição exata das camas não confirmada"
-      ],
-      "evidencias": [
-        "Galeria: beliches em ambos os quartos e cama de casal em foto; cabeçalho sete hóspedes, dois quartos e três camas"
-      ]
-    },
-    "conservacao_estetica": {
-      "nota": 5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Tijolos aparentes e acabamentos rústicos fazem parte da proposta, mas há detalhes funcionais que poderiam ser melhorados. O gramado e a varanda parecem agradáveis; a limpeza tem avaliação apenas moderada.",
-      "pontos_positivos": [
-        "Identidade rústica",
-        "Gramado e varanda agradáveis"
-      ],
-      "pontos_negativos": [
-        "Acabamentos básicos",
-        "Melhorias de iluminação e lavanderia apontadas"
-      ],
-      "evidencias": [
-        "Galeria: tijolos aparentes, piso cerâmico, mobiliário simples",
-        "Comentário de janeiro de 2024 menciona acabamento proposital e melhorias; limpeza 4,2"
-      ]
-    },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4.5,
       "confianca": "alto",
       "provisorio": false,
@@ -135,21 +134,22 @@
         "Lista de comodidades e comentário de fevereiro de 2023 divergem sobre cozinha"
       ]
     },
-    "custo_beneficio": {
-      "nota": 6.5,
+    "conservacao_limpeza": {
+      "nota": 5,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "R$ 800 (R$ 160 por pessoa) deixam R$ 200 de margem e oferecem área externa especialmente útil e acesso curto à praia. A vantagem depende da confirmação da cozinha e de condições básicas de banho e descanso.",
+      "provisorio": false,
+      "justificativa": "Tijolos aparentes e acabamentos rústicos fazem parte da proposta, mas há detalhes funcionais que poderiam ser melhorados. O gramado e a varanda parecem agradáveis; a limpeza tem avaliação apenas moderada.",
       "pontos_positivos": [
-        "Varanda, churrasqueira e gramado",
-        "Acesso curto à praia"
+        "Identidade rústica",
+        "Gramado e varanda agradáveis"
       ],
       "pontos_negativos": [
-        "Incerteza da cozinha pode gerar gastos com refeições",
-        "Conforto simples e atendimento prévio lento"
+        "Acabamentos básicos",
+        "Melhorias de iluminação e lavanderia apontadas"
       ],
       "evidencias": [
-        "Total confirmado R$ 800; galeria da varanda e cozinha; custo-benefício dos hóspedes 3,8"
+        "Galeria: tijolos aparentes, piso cerâmico, mobiliário simples",
+        "Comentário de janeiro de 2024 menciona acabamento proposital e melhorias; limpeza 4,2"
       ]
     }
   },

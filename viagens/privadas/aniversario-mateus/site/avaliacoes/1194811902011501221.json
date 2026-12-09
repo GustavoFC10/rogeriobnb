@@ -20,7 +20,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 810 (R$ 162 por pessoa) deixam apenas R$ 190 do teto. A praia próxima e as opções de convivência dão sentido à oferta, mas a falta de comprovação dos leitos e o padrão básico com água quente não oferecida tornam a relação preço-experiência apenas satisfatória.",
+      "pontos_positivos": [
+        "Praia caminhável e lazer declarado",
+        "Casa inteira"
+      ],
+      "pontos_negativos": [
+        "Folga limitada no orçamento",
+        "Itens básicos não oferecidos e risco de despesas extras"
+      ],
+      "evidencias": [
+        "Reserva: total R$ 810",
+        "Descrição: menos de 200 m do mar e área de lazer",
+        "Comodidades: água quente e itens básicos indisponíveis"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -40,25 +59,7 @@
         "Comodidades: ar-condicionado, água quente e itens básicos indisponíveis"
       ]
     },
-    "localizacao": {
-      "nota": 7.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A proximidade declarada do mar facilita os retornos ao imóvel. A vista para o rio e a vila de pescadores sugerem experiência tranquila; a conveniência de mercados e serviços não está demonstrada.",
-      "pontos_positivos": [
-        "Praia a pé declarada",
-        "Ambiente natural e vista para rio declarados"
-      ],
-      "pontos_negativos": [
-        "Comércio e caminho exato desconhecidos"
-      ],
-      "evidencias": [
-        "Descrição: menos de 200 m do mar, vila de pescadores",
-        "Destaque: cerca de 10 min a pé da Praia da Barra do Saí-Mirim",
-        "Galeria: foto de embarcação e vegetação, sem comprovar distância"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -78,7 +79,7 @@
         "Comodidades: churrasqueira e jantar externo"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 5.5,
       "confianca": "baixo",
       "provisorio": true,
@@ -96,24 +97,25 @@
         "Galeria: apenas uma cama fotografada"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5.5,
+    "localizacao_entorno": {
+      "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A sala tem decoração caseira, iluminação natural e revestimentos simples; o quarto fotografado tem acabamento básico. Não há evidência de luxo ou de deterioração grave, e a conservação do restante não é verificável.",
+      "justificativa": "A proximidade declarada do mar facilita os retornos ao imóvel. A vista para o rio e a vila de pescadores sugerem experiência tranquila; a conveniência de mercados e serviços não está demonstrada.",
       "pontos_positivos": [
-        "Sala com plantas e luz natural",
-        "Revestimentos aparentemente funcionais"
+        "Praia a pé declarada",
+        "Ambiente natural e vista para rio declarados"
       ],
       "pontos_negativos": [
-        "Quarto visualmente simples",
-        "Cobertura visual incompleta"
+        "Comércio e caminho exato desconhecidos"
       ],
       "evidencias": [
-        "Galeria: sofá marrom, plantas, cortinas, paredes revestidas e cama de madeira"
+        "Descrição: menos de 200 m do mar, vila de pescadores",
+        "Destaque: cerca de 10 min a pé da Praia da Barra do Saí-Mirim",
+        "Galeria: foto de embarcação e vegetação, sem comprovar distância"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -132,23 +134,21 @@
         "Galeria: cinco imagens"
       ]
     },
-    "custo_beneficio": {
-      "nota": 6,
+    "conservacao_limpeza": {
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 810 (R$ 162 por pessoa) deixam apenas R$ 190 do teto. A praia próxima e as opções de convivência dão sentido à oferta, mas a falta de comprovação dos leitos e o padrão básico com água quente não oferecida tornam a relação preço-experiência apenas satisfatória.",
+      "justificativa": "A sala tem decoração caseira, iluminação natural e revestimentos simples; o quarto fotografado tem acabamento básico. Não há evidência de luxo ou de deterioração grave, e a conservação do restante não é verificável.",
       "pontos_positivos": [
-        "Praia caminhável e lazer declarado",
-        "Casa inteira"
+        "Sala com plantas e luz natural",
+        "Revestimentos aparentemente funcionais"
       ],
       "pontos_negativos": [
-        "Folga limitada no orçamento",
-        "Itens básicos não oferecidos e risco de despesas extras"
+        "Quarto visualmente simples",
+        "Cobertura visual incompleta"
       ],
       "evidencias": [
-        "Reserva: total R$ 810",
-        "Descrição: menos de 200 m do mar e área de lazer",
-        "Comodidades: água quente e itens básicos indisponíveis"
+        "Galeria: sofá marrom, plantas, cortinas, paredes revestidas e cama de madeira"
       ]
     }
   },

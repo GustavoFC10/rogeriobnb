@@ -23,7 +23,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A tarifa promocional de R$ 906 (R$ 181,20 por pessoa) é defensável pela vista, cozinha e praia alegadamente próxima, mas deixa só R$ 94 de margem. O benefício depende da confirmação do acesso e dos leitos; o preço original de R$ 1.080 excede o teto.",
+      "pontos_positivos": [
+        "Vista e área social agradáveis",
+        "Desconto de R$ 174"
+      ],
+      "pontos_negativos": [
+        "Margem limitada",
+        "Preço sem desconto fora do teto",
+        "Condições do acesso ainda incertas"
+      ],
+      "evidencias": [
+        "Quadro de reserva: novo total R$ 906, original R$ 1.080",
+        "Descrição e galeria: cozinha, vista e varanda"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -44,26 +63,7 @@
         "Lista de itens indisponíveis"
       ]
     },
-    "localizacao": {
-      "nota": 7,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "A captura informa dez minutos a pé até a Praia do Leste e acesso à praia, o que favoreceria a rotina. A descrição também destaca canal para a Ilha do Mel e frente para praia, mas não identifica o trecho exato nem permite verificar se o acesso é à praia balneável pretendida.",
-      "pontos_positivos": [
-        "Praia declarada a curta caminhada",
-        "Vista e ambiente junto ao canal"
-      ],
-      "pontos_negativos": [
-        "Praia efetivamente acessível não corroborada",
-        "Comércio e estacionamento não confirmados"
-      ],
-      "evidencias": [
-        "Texto complementar: 10 minutos a pé até Praia do Leste",
-        "Descrição: vista do canal para Ilha do Mel e frente para praia",
-        "Galeria: fotografia noturna de canal com barco"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -83,7 +83,7 @@
         "Descrição e comodidades: churrasqueira"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": true,
@@ -103,25 +103,26 @@
         "Galeria: quarto 1 com cama de casal"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Os ambientes visíveis parecem organizados, com piso claro, cozinha revestida e quarto com painel de TV e armário espelhado. O conjunto é agradável e simples, sem comprovação do estado do banheiro e segundo quarto.",
+    "localizacao_entorno": {
+      "nota": 7,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A captura informa dez minutos a pé até a Praia do Leste e acesso à praia, o que favoreceria a rotina. A descrição também destaca canal para a Ilha do Mel e frente para praia, mas não identifica o trecho exato nem permite verificar se o acesso é à praia balneável pretendida.",
       "pontos_positivos": [
-        "Interior visualmente organizado",
-        "Mobiliário de quarto de aspecto cuidado",
-        "Janelas e varanda"
+        "Praia declarada a curta caminhada",
+        "Vista e ambiente junto ao canal"
       ],
       "pontos_negativos": [
-        "Acabamento predominantemente simples",
-        "Cobertura limitada de ambientes"
+        "Praia efetivamente acessível não corroborada",
+        "Comércio e estacionamento não confirmados"
       ],
       "evidencias": [
-        "Galeria: cozinha revestida, quarto com armário e sala de piso cerâmico"
+        "Texto complementar: 10 minutos a pé até Praia do Leste",
+        "Descrição: vista do canal para Ilha do Mel e frente para praia",
+        "Galeria: fotografia noturna de canal com barco"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -141,23 +142,22 @@
         "Galeria: apenas um quarto visível"
       ]
     },
-    "custo_beneficio": {
+    "conservacao_limpeza": {
       "nota": 6.5,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "A tarifa promocional de R$ 906 (R$ 181,20 por pessoa) é defensável pela vista, cozinha e praia alegadamente próxima, mas deixa só R$ 94 de margem. O benefício depende da confirmação do acesso e dos leitos; o preço original de R$ 1.080 excede o teto.",
+      "provisorio": false,
+      "justificativa": "Os ambientes visíveis parecem organizados, com piso claro, cozinha revestida e quarto com painel de TV e armário espelhado. O conjunto é agradável e simples, sem comprovação do estado do banheiro e segundo quarto.",
       "pontos_positivos": [
-        "Vista e área social agradáveis",
-        "Desconto de R$ 174"
+        "Interior visualmente organizado",
+        "Mobiliário de quarto de aspecto cuidado",
+        "Janelas e varanda"
       ],
       "pontos_negativos": [
-        "Margem limitada",
-        "Preço sem desconto fora do teto",
-        "Condições do acesso ainda incertas"
+        "Acabamento predominantemente simples",
+        "Cobertura limitada de ambientes"
       ],
       "evidencias": [
-        "Quadro de reserva: novo total R$ 906, original R$ 1.080",
-        "Descrição e galeria: cozinha, vista e varanda"
+        "Galeria: cozinha revestida, quarto com armário e sala de piso cerâmico"
       ]
     }
   },

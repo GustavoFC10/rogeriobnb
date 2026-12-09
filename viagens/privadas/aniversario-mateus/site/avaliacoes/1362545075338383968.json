@@ -20,7 +20,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 960 (R$ 192 por pessoa) deixam apenas R$ 40 de margem. A localização declarada atende bem à rotina, mas o único quarto, a infraestrutura básica e a convivência pouco demonstrada limitam o valor da oferta.",
+      "pontos_positivos": [
+        "Praia e comércio próximos segundo descrição",
+        "Churrasqueira declarada"
+      ],
+      "pontos_negativos": [
+        "Preço quase no teto",
+        "Configuração pouco privada",
+        "Desconto pode deixar de valer"
+      ],
+      "evidencias": [
+        "Reserva: total de R$ 960, reduzido de R$ 1.200",
+        "Descrição, capacidade e galeria"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -39,23 +58,7 @@
         "Lista de comodidades"
       ]
     },
-    "localizacao": {
-      "nota": 8,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Os 400 m declarados da praia de Coroados e a proximidade de mercados, lojas, padarias e farmácia favorecem diretamente os retornos para almoço e banho. Sem confirmação de trajeto, não se justifica excelência.",
-      "pontos_positivos": [
-        "Praia a 400 m declarados",
-        "Comércio e farmácia próximos segundo descrição",
-        "Estacionamento gratuito"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Descrição integral: Coroados, 400 m da praia, mercados, lojas, panificadoras e farmácia",
-        "Comodidades: acesso à praia e estacionamento"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 5.5,
       "confianca": "baixo",
       "provisorio": true,
@@ -72,7 +75,7 @@
         "Galeria: mesa com cadeiras plásticas; área externa não retratada"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": true,
@@ -90,23 +93,23 @@
         "Galeria: cama maior e armário espelhado"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5.5,
+    "localizacao_entorno": {
+      "nota": 8,
       "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Cozinha com armários de aparência razoável e quarto organizado sugerem conservação básica satisfatória. Banheiro e mobiliário de jantar são modestos, sem acabamento diferenciado.",
+      "provisorio": true,
+      "justificativa": "Os 400 m declarados da praia de Coroados e a proximidade de mercados, lojas, padarias e farmácia favorecem diretamente os retornos para almoço e banho. Sem confirmação de trajeto, não se justifica excelência.",
       "pontos_positivos": [
-        "Armários de cozinha e quarto aparentemente organizados",
-        "Banheiro revestido"
+        "Praia a 400 m declarados",
+        "Comércio e farmácia próximos segundo descrição",
+        "Estacionamento gratuito"
       ],
-      "pontos_negativos": [
-        "Mobiliário de jantar plástico e acabamento simples"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria: guarda-roupa, fogão, bancada, banheiro e mesa"
+        "Descrição integral: Coroados, 400 m da praia, mercados, lojas, panificadoras e farmácia",
+        "Comodidades: acesso à praia e estacionamento"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4,
       "confianca": "medio",
       "provisorio": false,
@@ -125,23 +128,20 @@
         "Galeria e descrição integral"
       ]
     },
-    "custo_beneficio": {
-      "nota": 5,
+    "conservacao_limpeza": {
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 960 (R$ 192 por pessoa) deixam apenas R$ 40 de margem. A localização declarada atende bem à rotina, mas o único quarto, a infraestrutura básica e a convivência pouco demonstrada limitam o valor da oferta.",
+      "justificativa": "Cozinha com armários de aparência razoável e quarto organizado sugerem conservação básica satisfatória. Banheiro e mobiliário de jantar são modestos, sem acabamento diferenciado.",
       "pontos_positivos": [
-        "Praia e comércio próximos segundo descrição",
-        "Churrasqueira declarada"
+        "Armários de cozinha e quarto aparentemente organizados",
+        "Banheiro revestido"
       ],
       "pontos_negativos": [
-        "Preço quase no teto",
-        "Configuração pouco privada",
-        "Desconto pode deixar de valer"
+        "Mobiliário de jantar plástico e acabamento simples"
       ],
       "evidencias": [
-        "Reserva: total de R$ 960, reduzido de R$ 1.200",
-        "Descrição, capacidade e galeria"
+        "Galeria: guarda-roupa, fogão, bancada, banheiro e mesa"
       ]
     }
   },

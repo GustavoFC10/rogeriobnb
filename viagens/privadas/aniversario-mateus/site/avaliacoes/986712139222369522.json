@@ -28,7 +28,29 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Por R$ 494 no total, a hospedagem oferece uma economia relevante de R$ 506 em relação ao teto e acomoda o grupo em dois quartos. Entretanto, o valor baixo não elimina o risco de ter de comprar refeições prontas, levar utensílios ou lidar com deslocamentos frequentes de carro, reduzindo a vantagem econômica na rotina principal.",
+      "pontos_positivos": [
+        "R$ 98,80 por pessoa pelas duas noites, cerca de metade do limite individual.",
+        "Estacionamento gratuito e acomodação inteira.",
+        "Boa margem orçamentária para alimentação e deslocamentos."
+      ],
+      "pontos_negativos": [
+        "Possíveis gastos extras com transporte e refeições se o fogão ou os utensílios forem insuficientes.",
+        "Convivência e lazer limitados em relação à rotina desejada.",
+        "Detalhamento de taxas não disponível na captura."
+      ],
+      "evidencias": [
+        "Quadro de reserva capturado: R$ 494 para cinco hóspedes e duas noites nas datas solicitadas, botão Reservar habilitado.",
+        "Orçamento máximo de R$ 1.000; diferença de R$ 506.",
+        "Avaliações 1 e 5: dificuldades de preparar refeições; avaliação 6: custo-benefício elogiado.",
+        "Descrição integral: deslocamento motorizado de 15–25 minutos até Praia de Leste."
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 4,
       "confianca": "medio",
       "provisorio": false,
@@ -51,29 +73,7 @@
         "Avaliação 4 (agosto de 2026): unidade diferente das fotos e sem ar-condicionado."
       ]
     },
-    "localizacao": {
-      "nota": 4,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A localização residencial em Paranaguá facilita compras e acesso rodoviário, mas a distância até a praia torna pouco prática a rotina de ir, voltar para almoçar e sair novamente. Os tempos declarados divergem entre si, e um hóspede confirmou deslocamento de 25 minutos à praia mais próxima, além de apontar distâncias superiores às esperadas.",
-      "pontos_positivos": [
-        "Mercado e farmácia próximos, segundo a descrição.",
-        "Vaga própria e acesso à BR-277 declarados.",
-        "Tranquilidade noturna corroborada por um hóspede."
-      ],
-      "pontos_negativos": [
-        "Dependência de transporte motorizado para a praia.",
-        "Deslocamentos repetidos reduzem a flexibilidade da rotina principal.",
-        "Tempos de acesso à Praia de Leste inconsistentes no anúncio."
-      ],
-      "evidencias": [
-        "Descrição integral: Praia de Leste a 25 minutos de carro em um trecho e a 15 minutos em outro; Gaivotas a 25 minutos e Caiobá a 30 minutos.",
-        "Texto complementar: bairro residencial com supermercado, farmácia e delivery.",
-        "Avaliação 1: praia mais próxima a 25 minutos e aquário a 34 minutos; contestação dos tempos anunciados.",
-        "Avaliação 6: local tranquilo, longe do centro e garagem perto do bloco."
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 4,
       "confianca": "medio",
       "provisorio": false,
@@ -94,7 +94,7 @@
         "Descrição integral: condomínio residencial tranquilo."
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -117,29 +117,29 @@
         "Texto complementar: 12 hóspedes anunciados, dois quartos, seis camas e um banheiro."
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5,
+    "localizacao_entorno": {
+      "nota": 4,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "As fotos mostram pisos, paredes e armários visualmente organizados, com decoração simples e mobiliário básico, sem degradação evidente nos ambientes retratados. Entretanto, relatos de maçanetas quebradas e de defeito no chuveiro indicam manutenção irregular não perceptível na galeria.",
+      "justificativa": "A localização residencial em Paranaguá facilita compras e acesso rodoviário, mas a distância até a praia torna pouco prática a rotina de ir, voltar para almoçar e sair novamente. Os tempos declarados divergem entre si, e um hóspede confirmou deslocamento de 25 minutos à praia mais próxima, além de apontar distâncias superiores às esperadas.",
       "pontos_positivos": [
-        "Piso de aparência uniforme, paredes claras e armário organizado.",
-        "Cama arrumada e toalhas apresentadas na fotografia.",
-        "Limpeza elogiada por hóspede e nota de limpeza 4,8/5."
+        "Mercado e farmácia próximos, segundo a descrição.",
+        "Vaga própria e acesso à BR-277 declarados.",
+        "Tranquilidade noturna corroborada por um hóspede."
       ],
       "pontos_negativos": [
-        "Acabamento e decoração básicos, sem diferenciais estéticos.",
-        "Relatos de maçanetas internas quebradas e chuveiro com vazamento.",
-        "Banheiro não fotografado no mosaico, impedindo verificar sua conservação."
+        "Dependência de transporte motorizado para a praia.",
+        "Deslocamentos repetidos reduzem a flexibilidade da rotina principal.",
+        "Tempos de acesso à Praia de Leste inconsistentes no anúncio."
       ],
       "evidencias": [
-        "Galeria: sala com piso claro, paredes neutras, sofá coberto e armário branco; cama com enxoval simples.",
-        "Avaliação 1: maçanetas quebradas.",
-        "Avaliação 5: vazamento no chuveiro; avaliação 6: apartamento limpo.",
-        "Texto complementar: limpeza 4,8/5."
+        "Descrição integral: Praia de Leste a 25 minutos de carro em um trecho e a 15 minutos em outro; Gaivotas a 25 minutos e Caiobá a 30 minutos.",
+        "Texto complementar: bairro residencial com supermercado, farmácia e delivery.",
+        "Avaliação 1: praia mais próxima a 25 minutos e aquário a 34 minutos; contestação dos tempos anunciados.",
+        "Avaliação 6: local tranquilo, longe do centro e garagem perto do bloco."
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -162,26 +162,26 @@
         "Galeria anuncia e mostra climatização na sala, contrastando com a experiência relatada na avaliação 4."
       ]
     },
-    "custo_beneficio": {
-      "nota": 6,
+    "conservacao_limpeza": {
+      "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Por R$ 494 no total, a hospedagem oferece uma economia relevante de R$ 506 em relação ao teto e acomoda o grupo em dois quartos. Entretanto, o valor baixo não elimina o risco de ter de comprar refeições prontas, levar utensílios ou lidar com deslocamentos frequentes de carro, reduzindo a vantagem econômica na rotina principal.",
+      "justificativa": "As fotos mostram pisos, paredes e armários visualmente organizados, com decoração simples e mobiliário básico, sem degradação evidente nos ambientes retratados. Entretanto, relatos de maçanetas quebradas e de defeito no chuveiro indicam manutenção irregular não perceptível na galeria.",
       "pontos_positivos": [
-        "R$ 98,80 por pessoa pelas duas noites, cerca de metade do limite individual.",
-        "Estacionamento gratuito e acomodação inteira.",
-        "Boa margem orçamentária para alimentação e deslocamentos."
+        "Piso de aparência uniforme, paredes claras e armário organizado.",
+        "Cama arrumada e toalhas apresentadas na fotografia.",
+        "Limpeza elogiada por hóspede e nota de limpeza 4,8/5."
       ],
       "pontos_negativos": [
-        "Possíveis gastos extras com transporte e refeições se o fogão ou os utensílios forem insuficientes.",
-        "Convivência e lazer limitados em relação à rotina desejada.",
-        "Detalhamento de taxas não disponível na captura."
+        "Acabamento e decoração básicos, sem diferenciais estéticos.",
+        "Relatos de maçanetas internas quebradas e chuveiro com vazamento.",
+        "Banheiro não fotografado no mosaico, impedindo verificar sua conservação."
       ],
       "evidencias": [
-        "Quadro de reserva capturado: R$ 494 para cinco hóspedes e duas noites nas datas solicitadas, botão Reservar habilitado.",
-        "Orçamento máximo de R$ 1.000; diferença de R$ 506.",
-        "Avaliações 1 e 5: dificuldades de preparar refeições; avaliação 6: custo-benefício elogiado.",
-        "Descrição integral: deslocamento motorizado de 15–25 minutos até Praia de Leste."
+        "Galeria: sala com piso claro, paredes neutras, sofá coberto e armário branco; cama com enxoval simples.",
+        "Avaliação 1: maçanetas quebradas.",
+        "Avaliação 5: vazamento no chuveiro; avaliação 6: apartamento limpo.",
+        "Texto complementar: limpeza 4,8/5."
       ]
     }
   },

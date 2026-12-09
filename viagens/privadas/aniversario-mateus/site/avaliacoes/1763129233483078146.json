@@ -19,7 +19,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 3.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 994, ou R$ 198,80 por pessoa, praticamente esgota o orçamento. A experiência de natureza é válida, porém a localização rural e as instalações básicas não justificam esse dispêndio para a rotina de praia, especialmente com possíveis deslocamentos adicionais.",
+      "pontos_positivos": [
+        "Cozinha e estacionamento incluídos",
+        "Quatro camas e paisagem natural"
+      ],
+      "pontos_negativos": [
+        "Apenas R$ 6 abaixo do teto",
+        "Sem acesso prático ao mar demonstrado"
+      ],
+      "evidencias": [
+        "Reserva: R$ 994 para as duas noites",
+        "Descrição: área rural, cozinha básica e acesso não pavimentado"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -38,24 +56,7 @@
         "Lista de indisponíveis e galeria parcialmente obstruída"
       ]
     },
-    "localizacao": {
-      "nota": 3,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A localização rural aos pés das montanhas é atraente para descanso e banho de rio, mas não demonstra acesso prático ao mar para saídas e retornos frequentes. O trecho não pavimentado adiciona uma concessão de deslocamento.",
-      "pontos_positivos": [
-        "Natureza, rio e cachoeira próximos",
-        "Estacionamento no local"
-      ],
-      "pontos_negativos": [
-        "Base rural em Morretes, sem acesso à praia comprovado",
-        "Trecho final não pavimentado"
-      ],
-      "evidencias": [
-        "Descrição integral: Morretes, área rural, estrada não pavimentada e rios próximos"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 5.5,
       "confianca": "baixo",
       "provisorio": true,
@@ -73,7 +74,7 @@
         "Descrição: coanfitrião no terreno, tanque comum e silêncio noturno"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -91,21 +92,24 @@
         "Galeria: quarto 1 com cama de casal e solteiro"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "O quarto visível parece simples e organizado e a paisagem é agradável. Entretanto, as janelas de tradução encobrem boa parte da galeria, não permitindo avaliar com segurança o banheiro, a cozinha e os acabamentos.",
+    "localizacao_entorno": {
+      "nota": 3,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A localização rural aos pés das montanhas é atraente para descanso e banho de rio, mas não demonstra acesso prático ao mar para saídas e retornos frequentes. O trecho não pavimentado adiciona uma concessão de deslocamento.",
       "pontos_positivos": [
-        "Quarto com roupas de cama e vista verde",
-        "Exterior arborizado"
+        "Natureza, rio e cachoeira próximos",
+        "Estacionamento no local"
       ],
-      "pontos_negativos": [],
+      "pontos_negativos": [
+        "Base rural em Morretes, sem acesso à praia comprovado",
+        "Trecho final não pavimentado"
+      ],
       "evidencias": [
-        "Galeria: quarto 1, exterior parcial e mesa de granito parcialmente visível"
+        "Descrição integral: Morretes, área rural, estrada não pavimentada e rios próximos"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -122,22 +126,18 @@
         "Descrição integral e regras de horário"
       ]
     },
-    "custo_beneficio": {
-      "nota": 3.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "R$ 994, ou R$ 198,80 por pessoa, praticamente esgota o orçamento. A experiência de natureza é válida, porém a localização rural e as instalações básicas não justificam esse dispêndio para a rotina de praia, especialmente com possíveis deslocamentos adicionais.",
+    "conservacao_limpeza": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O quarto visível parece simples e organizado e a paisagem é agradável. Entretanto, as janelas de tradução encobrem boa parte da galeria, não permitindo avaliar com segurança o banheiro, a cozinha e os acabamentos.",
       "pontos_positivos": [
-        "Cozinha e estacionamento incluídos",
-        "Quatro camas e paisagem natural"
+        "Quarto com roupas de cama e vista verde",
+        "Exterior arborizado"
       ],
-      "pontos_negativos": [
-        "Apenas R$ 6 abaixo do teto",
-        "Sem acesso prático ao mar demonstrado"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Reserva: R$ 994 para as duas noites",
-        "Descrição: área rural, cozinha básica e acesso não pavimentado"
+        "Galeria: quarto 1, exterior parcial e mesa de granito parcialmente visível"
       ]
     }
   },

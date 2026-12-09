@@ -19,7 +19,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 4,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os R$ 884 deixam somente R$ 116 do teto e pagam uma experiência mais voltada a natureza e centro histórico do que à praia. A necessidade de deslocamentos e as concessões para dormir e tomar banho enfraquecem a oferta para o cenário principal.",
+      "pontos_positivos": [
+        "Preço dentro do teto",
+        "Pátio e cozinha declarados"
+      ],
+      "pontos_negativos": [
+        "Margem de R$ 116",
+        "Logística de praia não demonstrada",
+        "Água quente não oferecida"
+      ],
+      "evidencias": [
+        "Reserva: R$ 884, R$ 176,80 por pessoa",
+        "Localização em Morretes, descrição e comodidades"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 4.5,
       "confianca": "baixo",
       "provisorio": true,
@@ -38,24 +57,7 @@
         "Comentário de julho de 2026: casa confortável"
       ]
     },
-    "localizacao": {
-      "nota": 3.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A localização em Morretes e o acesso ao centro favorecem passeio urbano e natureza, não a rotina de praia com retornos frequentes. Não há acesso a praia marítima demonstrado e seria necessário organizar deslocamentos específicos.",
-      "pontos_positivos": [
-        "Centro próximo segundo hóspede",
-        "Praça Rocha Pombo a cerca de 10 minutos a pé segundo destaque"
-      ],
-      "pontos_negativos": [
-        "Base em Morretes sem acesso prático à praia demonstrado"
-      ],
-      "evidencias": [
-        "Texto complementar: Morretes, Paraná",
-        "Destaque sobre praça e comentário de julho sobre centro"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 5.5,
       "confianca": "baixo",
       "provisorio": true,
@@ -70,7 +72,7 @@
         "Comodidades: TV e Wi-Fi"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": true,
@@ -88,22 +90,24 @@
         "Distribuição de camas no texto complementar: solteiro, casal, sofá-cama e dois colchões extras"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "Um relato descreve a casa como bonita e confortável e a nota de limpeza é 4,8. São indícios favoráveis de cuidado, mas não substituem a inspeção visual de móveis, acabamento e conservação.",
+    "localizacao_entorno": {
+      "nota": 3.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A localização em Morretes e o acesso ao centro favorecem passeio urbano e natureza, não a rotina de praia com retornos frequentes. Não há acesso a praia marítima demonstrado e seria necessário organizar deslocamentos específicos.",
       "pontos_positivos": [
-        "Relato de casa bonita e confortável",
-        "Limpeza 4,8"
+        "Centro próximo segundo hóspede",
+        "Praça Rocha Pombo a cerca de 10 minutos a pé segundo destaque"
       ],
-      "pontos_negativos": [],
+      "pontos_negativos": [
+        "Base em Morretes sem acesso prático à praia demonstrado"
+      ],
       "evidencias": [
-        "Comentário de julho de 2026",
-        "Texto complementar: limpeza 4,8"
+        "Texto complementar: Morretes, Paraná",
+        "Destaque sobre praça e comentário de julho sobre centro"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -123,23 +127,19 @@
         "Dois comentários capturados, ambos de cinco estrelas"
       ]
     },
-    "custo_beneficio": {
-      "nota": 4,
-      "confianca": "medio",
+    "conservacao_limpeza": {
+      "nota": 6,
+      "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "Os R$ 884 deixam somente R$ 116 do teto e pagam uma experiência mais voltada a natureza e centro histórico do que à praia. A necessidade de deslocamentos e as concessões para dormir e tomar banho enfraquecem a oferta para o cenário principal.",
+      "justificativa": "Um relato descreve a casa como bonita e confortável e a nota de limpeza é 4,8. São indícios favoráveis de cuidado, mas não substituem a inspeção visual de móveis, acabamento e conservação.",
       "pontos_positivos": [
-        "Preço dentro do teto",
-        "Pátio e cozinha declarados"
+        "Relato de casa bonita e confortável",
+        "Limpeza 4,8"
       ],
-      "pontos_negativos": [
-        "Margem de R$ 116",
-        "Logística de praia não demonstrada",
-        "Água quente não oferecida"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Reserva: R$ 884, R$ 176,80 por pessoa",
-        "Localização em Morretes, descrição e comodidades"
+        "Comentário de julho de 2026",
+        "Texto complementar: limpeza 4,8"
       ]
     }
   },

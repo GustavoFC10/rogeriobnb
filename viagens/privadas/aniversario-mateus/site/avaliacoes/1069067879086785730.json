@@ -19,7 +19,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 810 (R$ 162 por pessoa) deixa R$ 190 de margem e compra uma base possivelmente próxima da praia, com varanda útil. A acomodação de cinco ainda exige esclarecimento e a infraestrutura básica limita a vantagem.",
+      "pontos_positivos": [
+        "Preço dentro do teto",
+        "Acesso à praia anunciado e churrasqueira"
+      ],
+      "pontos_negativos": [
+        "Concessões de banho e camas",
+        "Histórico inexistente"
+      ],
+      "evidencias": [
+        "Total de R$ 810 no quadro de reserva",
+        "Galeria e lista de comodidades"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -38,22 +56,7 @@
         "Lista de comodidades indisponíveis"
       ]
     },
-    "localizacao": {
-      "nota": 7.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Os 200 m declarados até o mar e a estimativa de dez minutos a pé até Barra do Saí-Mirim favorecem deslocamentos repetidos. Falta confirmação do trajeto e da proximidade de comércio.",
-      "pontos_positivos": [
-        "Praia acessível a pé segundo anúncio",
-        "Garagem declarada"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Descrição: 200 metros do mar",
-        "Destaques: cerca de 10 minutos a pé até Praia da Barra do Saí-Mirim"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -72,7 +75,7 @@
         "Comodidades: churrasqueira e TV indisponível"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 4,
       "confianca": "medio",
       "provisorio": false,
@@ -91,23 +94,22 @@
         "Galeria: duas camas e colchão encostado"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5,
+    "localizacao_entorno": {
+      "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Piso e revestimentos de aparência funcional e boa abertura de luz, mas acabamentos utilitários, móveis esparsos e quartos simples reduzem a qualidade visual. Não se identifica dano grave com segurança.",
+      "justificativa": "Os 200 m declarados até o mar e a estimativa de dez minutos a pé até Barra do Saí-Mirim favorecem deslocamentos repetidos. Falta confirmação do trajeto e da proximidade de comércio.",
       "pontos_positivos": [
-        "Piso cerâmico e iluminação natural",
-        "Ambiente integrado de aparência desobstruída"
+        "Praia acessível a pé segundo anúncio",
+        "Garagem declarada"
       ],
-      "pontos_negativos": [
-        "Acabamento e mobiliário modestos"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria: revestimentos cerâmicos, bancada aberta e quartos de aparência básica"
+        "Descrição: 200 metros do mar",
+        "Destaques: cerca de 10 minutos a pé até Praia da Barra do Saí-Mirim"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -127,22 +129,20 @@
         "Descrição: 200 m do mar; destaque: cerca de 10 min a pé"
       ]
     },
-    "custo_beneficio": {
-      "nota": 5.5,
+    "conservacao_limpeza": {
+      "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 810 (R$ 162 por pessoa) deixa R$ 190 de margem e compra uma base possivelmente próxima da praia, com varanda útil. A acomodação de cinco ainda exige esclarecimento e a infraestrutura básica limita a vantagem.",
+      "justificativa": "Piso e revestimentos de aparência funcional e boa abertura de luz, mas acabamentos utilitários, móveis esparsos e quartos simples reduzem a qualidade visual. Não se identifica dano grave com segurança.",
       "pontos_positivos": [
-        "Preço dentro do teto",
-        "Acesso à praia anunciado e churrasqueira"
+        "Piso cerâmico e iluminação natural",
+        "Ambiente integrado de aparência desobstruída"
       ],
       "pontos_negativos": [
-        "Concessões de banho e camas",
-        "Histórico inexistente"
+        "Acabamento e mobiliário modestos"
       ],
       "evidencias": [
-        "Total de R$ 810 no quadro de reserva",
-        "Galeria e lista de comodidades"
+        "Galeria: revestimentos cerâmicos, bancada aberta e quartos de aparência básica"
       ]
     }
   },

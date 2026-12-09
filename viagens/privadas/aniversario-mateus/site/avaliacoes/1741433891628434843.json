@@ -19,7 +19,25 @@
     "provisorio": true
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 8,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O preço preliminar de R$ 217 (R$ 43,40 por pessoa) seria muito econômico para uma casa com cozinha e ar-condicionado, deixando R$ 783 do teto. Contudo, o acesso à praia é indefinido e esse valor não foi confirmado para as datas, que aparecem indisponíveis; nota apenas hipotética.",
+      "pontos_positivos": [
+        "Preço preliminar muito baixo",
+        "Cozinha e climatização"
+      ],
+      "pontos_negativos": [
+        "Valor não confirmado e sem oferta para as datas",
+        "Quinto leito e logística de praia indefinidos"
+      ],
+      "evidencias": [
+        "Coleta original: R$ 217",
+        "Página individual: datas indisponíveis, sem preço total"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -38,23 +56,7 @@
         "Lista de comodidades"
       ]
     },
-    "localizacao": {
-      "nota": 4.5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "A descrição situa a casa em Antonina, com natureza, córrego e linha de trem. Isso favorece descanso, mas não fornece evidência de acesso conveniente à praia para as idas e voltas da viagem; a nota é uma apreciação provisória do perfil apresentado.",
-      "pontos_positivos": [
-        "Ambiente verde e estacionamento declarado"
-      ],
-      "pontos_negativos": [
-        "A proposta anunciada privilegia natureza, sem logística de praia demonstrada"
-      ],
-      "evidencias": [
-        "Descrição integral: área verde, linha do trem e córrego",
-        "Texto complementar: Antonina, sem distâncias de praia ou comércio"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -73,7 +75,7 @@
         "Galeria: sala e vegetação pela janela"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": true,
@@ -91,23 +93,23 @@
         "Seção de dormir: duas camas de casal; galeria: cama e sofás"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Piso de madeira e paredes simples conferem caráter rústico. Móveis e cortinas são comuns e a organização parece funcional, mas a galeria não cobre banheiro e exterior completo para verificar conservação global.",
+    "localizacao_entorno": {
+      "nota": 4.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A descrição situa a casa em Antonina, com natureza, córrego e linha de trem. Isso favorece descanso, mas não fornece evidência de acesso conveniente à praia para as idas e voltas da viagem; a nota é uma apreciação provisória do perfil apresentado.",
       "pontos_positivos": [
-        "Caráter rústico e luz natural",
-        "Ambientes aparentemente organizados"
+        "Ambiente verde e estacionamento declarado"
       ],
       "pontos_negativos": [
-        "Acabamentos simples"
+        "A proposta anunciada privilegia natureza, sem logística de praia demonstrada"
       ],
       "evidencias": [
-        "Galeria: piso de madeira, armário, cortinas e cooktop"
+        "Descrição integral: área verde, linha do trem e córrego",
+        "Texto complementar: Antonina, sem distâncias de praia ou comércio"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5,
       "confianca": "baixo",
       "provisorio": false,
@@ -125,22 +127,20 @@
         "Descrição e galeria"
       ]
     },
-    "custo_beneficio": {
-      "nota": 8,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "O preço preliminar de R$ 217 (R$ 43,40 por pessoa) seria muito econômico para uma casa com cozinha e ar-condicionado, deixando R$ 783 do teto. Contudo, o acesso à praia é indefinido e esse valor não foi confirmado para as datas, que aparecem indisponíveis; nota apenas hipotética.",
+    "conservacao_limpeza": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Piso de madeira e paredes simples conferem caráter rústico. Móveis e cortinas são comuns e a organização parece funcional, mas a galeria não cobre banheiro e exterior completo para verificar conservação global.",
       "pontos_positivos": [
-        "Preço preliminar muito baixo",
-        "Cozinha e climatização"
+        "Caráter rústico e luz natural",
+        "Ambientes aparentemente organizados"
       ],
       "pontos_negativos": [
-        "Valor não confirmado e sem oferta para as datas",
-        "Quinto leito e logística de praia indefinidos"
+        "Acabamentos simples"
       ],
       "evidencias": [
-        "Coleta original: R$ 217",
-        "Página individual: datas indisponíveis, sem preço total"
+        "Galeria: piso de madeira, armário, cortinas e cooktop"
       ]
     }
   },

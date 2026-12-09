@@ -27,6 +27,7 @@ from uuid import uuid4
 
 from rpa_base import PararExecucao, aguardar
 from rpa_base.cache import carregar_cache, carregar_checkpoint, marcar_como_processado, salvar_checkpoint
+from organizar_lotes import bloquear_fila, ler_fila, lotes_legados
 from prioridade_imoveis import Prioridade, calcular_prioridade
 
 if TYPE_CHECKING:
@@ -150,14 +151,18 @@ def aguardar_sessao_chatgpt(pagina: Page) -> None:
         raise RuntimeError("O perfil está sem sessão do ChatGPT. Rode o script com --login e entre pelo navegador normal.")
 
 
-def descobrir_pares(pasta_lotes: Path, lote: str | None, airbnb_id: str | None, viagem: dict) -> list[ParAvaliacao]:
+def descobrir_pares(pasta_lotes: Path, lotes: dict[str, dict[str, str]], lote: str | None,
+                    airbnb_id: str | None, viagem: dict) -> list[ParAvaliacao]:
     pares = []
     ids_vistos = set()
-    for caminho_dados in sorted(pasta_lotes.glob("lote_*/*/dados.json")):
-        pasta = caminho_dados.parent
-        nome_lote = pasta.parent.name
-        if (lote and lote != nome_lote) or (airbnb_id and airbnb_id != pasta.name):
-            continue
+    selecionados = (
+        (nome, ident, origem)
+        for nome, itens in lotes.items() if not lote or lote == nome
+        for ident, origem in itens.items() if not airbnb_id or airbnb_id == ident
+    )
+    for nome_lote, ident, origem in selecionados:
+        pasta = pasta_lotes / origem / ident
+        caminho_dados = pasta / "dados.json"
         dados = json.loads(caminho_dados.read_text(encoding="utf-8-sig"))
         if pasta.name != str(dados.get("airbnb_id")) or not re.fullmatch(r"[A-Za-z0-9_-]+", pasta.name):
             raise ValueError(f"ID inválido ou divergente em {caminho_dados}.")
@@ -694,23 +699,8 @@ def registrar_saida_indisponivel(
         salvar_checkpoint(str(checkpoint), estado)
 
 
-@contextmanager
 def bloquear_execucao(ritmo: Path):
-    ritmo.parent.mkdir(parents=True, exist_ok=True)
-    with ritmo.with_suffix(".lock").open("a+b") as arquivo:
-        arquivo.seek(0)
-        try:
-            if os.name == "nt":
-                import msvcrt
-
-                msvcrt.locking(arquivo.fileno(), msvcrt.LK_NBLCK, 1)
-            else:
-                import fcntl
-
-                fcntl.flock(arquivo.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
-        except OSError as exc:
-            raise RuntimeError("Já existe uma execução do scraper 2 para esta pasta de avaliações.") from exc
-        yield
+    return bloquear_fila(ritmo, "Já existe uma execução do scraper 2 ou do organizador para esta pasta de avaliações.")
 
 
 def registrar_ritmo(ritmo: Path, usados: int) -> None:
@@ -805,30 +795,43 @@ def main() -> None:
     if args.login:
         abrir_login_manual(args.navegador, args.perfil)
         return
+    ritmo = args.saida / "ritmo-lotes.json"
+    with bloquear_execucao(ritmo) if args.executar else nullcontext():
+        executar_fila(args, ritmo)
+
+
+def executar_fila(args, ritmo: Path) -> None:
     viagem = json.loads(args.viagem.read_text(encoding="utf-8-sig")) if args.viagem else {}
-    pares = descobrir_pares(args.lotes, args.lote, args.airbnb_id, viagem)
+    fila = ler_fila(args.lotes)
+    lotes = fila[1] if fila is not None else lotes_legados(args.lotes)
+    if not args.lote:
+        prontos_na_fila = {ident for itens in lotes.values() for ident, origem in itens.items() if origem == "prontos"}
+        novos = (args.lotes / "prontos").glob("*/dados.json")
+        if any(p.parent.name not in prontos_na_fila and args.airbnb_id in (None, p.parent.name) for p in novos):
+            raise ValueError("Há pacotes preparados fora da fila. Execute npm run viagem -- organizar <viagem>.")
+    if args.ordem_lotes:
+        lotes = dict(sorted(lotes.items(), key=lambda grupo: int(grupo[0].split("_")[1])))
+    pares = descobrir_pares(args.lotes, lotes, args.lote, args.airbnb_id, viagem)
     if not pares:
         raise ValueError(f"Nenhum par de dados e galeria corresponde à seleção em {args.lotes}.")
     prompt, modelo = carregar_prompt(args.prompt)
-    ritmo = args.saida / "ritmo-lotes.json"
     pasta_resultados = args.saida / "rodadas" / args.rodada if args.rodada else args.saida
     checkpoint = args.checkpoint or pasta_resultados / "checkpoint.json"
     grupos: dict[str, list[ParAvaliacao]] = {}
     for par in pares:
         chave = f"{par.lote}_{par.airbnb_id}" if args.airbnb_id else par.lote
         grupos.setdefault(chave, []).append(par)
-    if not args.ordem_lotes:
+    if fila is None and not args.ordem_lotes:
         grupos = dict(sorted(grupos.items(), key=lambda grupo: -mean(par.prioridade.lote for par in grupo[1])))
         for itens in grupos.values():
             itens.sort(key=lambda par: (-par.prioridade.imovel, par.airbnb_id))
 
-    with bloquear_execucao(ritmo) if args.executar else nullcontext():
-        pendentes = selecionar_pendentes(grupos, pasta_resultados, checkpoint, modelo, args)
-        if not args.executar:
-            print(f"{len(pendentes)} lotes pendentes. Saída em {pasta_resultados}.")
-            print("Prévia concluída. Use --executar para iniciar as avaliações.")
-        elif pendentes:
-            executar_com_navegador(args, pendentes, checkpoint, ritmo, prompt, modelo)
+    pendentes = selecionar_pendentes(grupos, pasta_resultados, checkpoint, modelo, args)
+    if not args.executar:
+        print(f"{len(pendentes)} lotes pendentes. Saída em {pasta_resultados}.")
+        print("Prévia concluída. Use --executar para iniciar as avaliações.")
+    elif pendentes:
+        executar_com_navegador(args, pendentes, checkpoint, ritmo, prompt, modelo)
 
 
 def executar_com_navegador(args, pendentes, checkpoint: Path, ritmo: Path, prompt: str, modelo: dict) -> None:

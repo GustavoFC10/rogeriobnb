@@ -20,7 +20,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 800 (R$ 160 por pessoa) deixam R$ 200 de margem e oferecem camas suficientes, mercado muito próximo e cozinha útil. O padrão básico e a pouca estrutura de lazer impedem considerar a oferta excepcional.",
+      "pontos_positivos": [
+        "Preço com margem de 20%",
+        "Quatro camas e mercado perto",
+        "Cozinha corroborada por hóspedes"
+      ],
+      "pontos_negativos": [
+        "Pouco lazer demonstrado e água quente não oferecida"
+      ],
+      "evidencias": [
+        "Reserva: R$ 800",
+        "Descrição: quatro camas, mercado a 150 m",
+        "Comodidades e galeria"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": true,
@@ -42,26 +61,7 @@
         "Lista de comodidades"
       ]
     },
-    "localizacao": {
-      "nota": 7,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "Praia a 800 m e mercado a 150 m favorecem almoço em casa e deslocamentos a pé. Há relatos confirmando a caminhada, embora um hóspede considere a praia não muito próxima, indicando alguma concessão nas idas repetidas.",
-      "pontos_positivos": [
-        "Mercado a 150 m",
-        "Praia acessível a pé",
-        "Estacionamento gratuito"
-      ],
-      "pontos_negativos": [
-        "Caminhada repetida pode ser menos conveniente com equipamentos de praia"
-      ],
-      "evidencias": [
-        "Descrição: 800 m do mar e mercado a 150 m",
-        "Avaliação 2: iam a pé; avaliação 6: praia não muito próxima",
-        "Texto complementar: localização 4,6"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": true,
@@ -80,7 +80,7 @@
         "Descrição: casa básica para descanso e alimentação"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": true,
@@ -100,25 +100,26 @@
         "Galeria: camas agrupadas"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Mobiliário simples e heterogêneo, com armário de madeira e camas convencionais, indica padrão funcional sem refinamento. Hóspedes relatam limpeza e correspondência ao anúncio; o recobrimento das imagens limita a inspeção de desgaste.",
+    "localizacao_entorno": {
+      "nota": 7,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Praia a 800 m e mercado a 150 m favorecem almoço em casa e deslocamentos a pé. Há relatos confirmando a caminhada, embora um hóspede considere a praia não muito próxima, indicando alguma concessão nas idas repetidas.",
       "pontos_positivos": [
-        "Limpeza relatada",
-        "Ambientes revestidos e mobiliados"
+        "Mercado a 150 m",
+        "Praia acessível a pé",
+        "Estacionamento gratuito"
       ],
       "pontos_negativos": [
-        "Acabamento básico e decoração pouco integrada"
+        "Caminhada repetida pode ser menos conveniente com equipamentos de praia"
       ],
       "evidencias": [
-        "Galeria: armários, quartos, banheiro e sala parcialmente visíveis",
-        "Avaliações 5 e 6",
-        "Texto complementar: limpeza 4,7"
+        "Descrição: 800 m do mar e mercado a 150 m",
+        "Avaliação 2: iam a pé; avaliação 6: praia não muito próxima",
+        "Texto complementar: localização 4,6"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 8,
       "confianca": "alto",
       "provisorio": false,
@@ -138,23 +139,22 @@
         "Avaliações 1–6"
       ]
     },
-    "custo_beneficio": {
-      "nota": 7,
+    "conservacao_limpeza": {
+      "nota": 5.5,
       "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "R$ 800 (R$ 160 por pessoa) deixam R$ 200 de margem e oferecem camas suficientes, mercado muito próximo e cozinha útil. O padrão básico e a pouca estrutura de lazer impedem considerar a oferta excepcional.",
+      "provisorio": true,
+      "justificativa": "Mobiliário simples e heterogêneo, com armário de madeira e camas convencionais, indica padrão funcional sem refinamento. Hóspedes relatam limpeza e correspondência ao anúncio; o recobrimento das imagens limita a inspeção de desgaste.",
       "pontos_positivos": [
-        "Preço com margem de 20%",
-        "Quatro camas e mercado perto",
-        "Cozinha corroborada por hóspedes"
+        "Limpeza relatada",
+        "Ambientes revestidos e mobiliados"
       ],
       "pontos_negativos": [
-        "Pouco lazer demonstrado e água quente não oferecida"
+        "Acabamento básico e decoração pouco integrada"
       ],
       "evidencias": [
-        "Reserva: R$ 800",
-        "Descrição: quatro camas, mercado a 150 m",
-        "Comodidades e galeria"
+        "Galeria: armários, quartos, banheiro e sala parcialmente visíveis",
+        "Avaliações 5 e 6",
+        "Texto complementar: limpeza 4,7"
       ]
     }
   },

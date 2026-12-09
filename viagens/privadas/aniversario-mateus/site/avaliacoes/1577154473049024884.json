@@ -20,7 +20,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A proximidade da praia, cozinha completa e camas fixas justificam parte importante dos R$ 990, mas a margem de apenas R$ 10 e lazer simples não caracterizam oportunidade excepcional.",
+      "pontos_positivos": [
+        "Localização prática e conforto para dormir",
+        "Equipamentos de cozinha"
+      ],
+      "pontos_negativos": [
+        "Quase todo o orçamento comprometido",
+        "Convivência interna modesta, sem Wi-Fi"
+      ],
+      "evidencias": [
+        "Reserva: R$ 990, R$ 198 por pessoa",
+        "Galeria e comentários sobre praia e comércio"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 6.5,
       "confianca": "alto",
       "provisorio": false,
@@ -39,26 +57,7 @@
         "Lista de 29 comodidades; banheiro com box"
       ]
     },
-    "localizacao": {
-      "nota": 7.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Praia próxima e comércio referido por hóspedes favorecem idas e voltas; o centro de Matinhos fica mais distante segundo relato, mas não é necessário para a rotina básica.",
-      "pontos_positivos": [
-        "Duas quadras do mar declaradas",
-        "Comércio próximo segundo hóspede",
-        "Local tranquilo e acesso fácil relatados"
-      ],
-      "pontos_negativos": [
-        "Centro a 7 km segundo hóspede",
-        "Distância exata e percurso não verificados"
-      ],
-      "evidencias": [
-        "Título: 2 quadras do mar; destaque: Praia de Matinhos a cerca de 15 minutos a pé",
-        "Comentários de Sandro e de outros hóspedes"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -77,7 +76,7 @@
         "Comodidades: pátio, quintal, churrasqueira; TV e Wi-Fi indisponíveis"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 7,
       "confianca": "alto",
       "provisorio": false,
@@ -96,24 +95,26 @@
         "Banheiro único com box visível"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 7,
-      "confianca": "alto",
+    "localizacao_entorno": {
+      "nota": 7.5,
+      "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Pisos, paredes, cozinha e banheiro aparentam estar bem conservados; decoração simples, exterior pouco acabado, mas sem sinais importantes de desgaste interno. Limpeza muito bem avaliada.",
+      "justificativa": "Praia próxima e comércio referido por hóspedes favorecem idas e voltas; o centro de Matinhos fica mais distante segundo relato, mas não é necessário para a rotina básica.",
       "pontos_positivos": [
-        "Ambientes limpos e organizados",
-        "Pisos e banheiro aparentemente bem cuidados"
+        "Duas quadras do mar declaradas",
+        "Comércio próximo segundo hóspede",
+        "Local tranquilo e acesso fácil relatados"
       ],
       "pontos_negativos": [
-        "Exterior de terra/grama e mobiliário simples"
+        "Centro a 7 km segundo hóspede",
+        "Distância exata e percurso não verificados"
       ],
       "evidencias": [
-        "Galeria: pisos, armários, box e paredes",
-        "Texto complementar: limpeza 5,0"
+        "Título: 2 quadras do mar; destaque: Praia de Matinhos a cerca de 15 minutos a pé",
+        "Comentários de Sandro e de outros hóspedes"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 7,
       "confianca": "alto",
       "provisorio": false,
@@ -133,22 +134,21 @@
         "Texto complementar: notas por categoria e anfitrião"
       ]
     },
-    "custo_beneficio": {
-      "nota": 6,
-      "confianca": "medio",
+    "conservacao_limpeza": {
+      "nota": 7,
+      "confianca": "alto",
       "provisorio": false,
-      "justificativa": "A proximidade da praia, cozinha completa e camas fixas justificam parte importante dos R$ 990, mas a margem de apenas R$ 10 e lazer simples não caracterizam oportunidade excepcional.",
+      "justificativa": "Pisos, paredes, cozinha e banheiro aparentam estar bem conservados; decoração simples, exterior pouco acabado, mas sem sinais importantes de desgaste interno. Limpeza muito bem avaliada.",
       "pontos_positivos": [
-        "Localização prática e conforto para dormir",
-        "Equipamentos de cozinha"
+        "Ambientes limpos e organizados",
+        "Pisos e banheiro aparentemente bem cuidados"
       ],
       "pontos_negativos": [
-        "Quase todo o orçamento comprometido",
-        "Convivência interna modesta, sem Wi-Fi"
+        "Exterior de terra/grama e mobiliário simples"
       ],
       "evidencias": [
-        "Reserva: R$ 990, R$ 198 por pessoa",
-        "Galeria e comentários sobre praia e comércio"
+        "Galeria: pisos, armários, box e paredes",
+        "Texto complementar: limpeza 5,0"
       ]
     }
   },

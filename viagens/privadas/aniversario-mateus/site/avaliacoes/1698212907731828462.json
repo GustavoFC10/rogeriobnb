@@ -20,7 +20,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 746 (R$ 149,20 por pessoa) deixa R$ 254 de margem e oferece três quartos e privacidade, mas a simplicidade interna e a logística de praia indefinida limitam a vantagem.",
+      "pontos_positivos": [
+        "Boa folga orçamentária",
+        "Quintal privativo e cozinha declarada"
+      ],
+      "pontos_negativos": [
+        "Possíveis deslocamentos adicionais",
+        "Conforto simples"
+      ],
+      "evidencias": [
+        "Total confirmado R$ 746",
+        "Descrição e galeria"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": true,
@@ -39,25 +57,7 @@
         "Avaliação de novembro elogia conforto e limpeza"
       ]
     },
-    "localizacao": {
-      "nota": 5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Proximidade declarada do centro, comércio e Ponta da Pita oferece utilidade, mas não há acesso comprovado a praia adequada à rotina balneária. A localização privilegia sossego.",
-      "pontos_positivos": [
-        "Mercados, farmácia e restaurantes declarados próximos",
-        "Oito minutos do centro",
-        "Garagem"
-      ],
-      "pontos_negativos": [
-        "Acesso a praia marítima não demonstrado"
-      ],
-      "evidencias": [
-        "Descrição: Itapema, próximo à Ponta da Pita, oito minutos do centro",
-        "Hóspedes relatam tranquilidade"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -76,7 +76,7 @@
         "Galeria do quintal e sala"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": true,
@@ -95,24 +95,25 @@
         "Galeria: quartos e sofá"
       ]
     },
-    "conservacao_estetica": {
+    "localizacao_entorno": {
       "nota": 5,
       "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Acabamentos de madeira e cimento são muito simples, com iluminação e móveis desiguais. A rusticidade não equivale a sujeira: avaliação recente elogia limpeza.",
+      "provisorio": true,
+      "justificativa": "Proximidade declarada do centro, comércio e Ponta da Pita oferece utilidade, mas não há acesso comprovado a praia adequada à rotina balneária. A localização privilegia sossego.",
       "pontos_positivos": [
-        "Ambiente rústico coerente com a mata",
-        "Relato de casa limpa e cheirosa"
+        "Mercados, farmácia e restaurantes declarados próximos",
+        "Oito minutos do centro",
+        "Garagem"
       ],
       "pontos_negativos": [
-        "Acabamentos básicos e aparência pouco refinada"
+        "Acesso a praia marítima não demonstrado"
       ],
       "evidencias": [
-        "Galeria: piso de cimento, divisórias e móveis simples",
-        "Comentário de novembro de 2026"
+        "Descrição: Itapema, próximo à Ponta da Pita, oito minutos do centro",
+        "Hóspedes relatam tranquilidade"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -129,22 +130,21 @@
         "Descrição integral e quadro de camas"
       ]
     },
-    "custo_beneficio": {
-      "nota": 6,
+    "conservacao_limpeza": {
+      "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 746 (R$ 149,20 por pessoa) deixa R$ 254 de margem e oferece três quartos e privacidade, mas a simplicidade interna e a logística de praia indefinida limitam a vantagem.",
+      "justificativa": "Acabamentos de madeira e cimento são muito simples, com iluminação e móveis desiguais. A rusticidade não equivale a sujeira: avaliação recente elogia limpeza.",
       "pontos_positivos": [
-        "Boa folga orçamentária",
-        "Quintal privativo e cozinha declarada"
+        "Ambiente rústico coerente com a mata",
+        "Relato de casa limpa e cheirosa"
       ],
       "pontos_negativos": [
-        "Possíveis deslocamentos adicionais",
-        "Conforto simples"
+        "Acabamentos básicos e aparência pouco refinada"
       ],
       "evidencias": [
-        "Total confirmado R$ 746",
-        "Descrição e galeria"
+        "Galeria: piso de cimento, divisórias e móveis simples",
+        "Comentário de novembro de 2026"
       ]
     }
   },

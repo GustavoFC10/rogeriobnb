@@ -20,7 +20,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "R$ 800 (R$ 160 por pessoa) deixa R$ 200 de margem e permite uma base com cozinha e dois quartos, mas a caminhada até a praia, a ausência de confirmação visual e o conforto desconhecido impedem concluir que a oferta tenha vantagem expressiva.",
+      "pontos_positivos": [
+        "Folga de R$ 200",
+        "Cozinha, dois quartos e estacionamento declarados"
+      ],
+      "pontos_negativos": [
+        "Conforto e lazer pouco demonstrados",
+        "Possíveis necessidades de levar itens básicos"
+      ],
+      "evidencias": [
+        "Total capturado R$ 800",
+        "Descrição e comodidades",
+        "Galeria sem imagens visíveis"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5,
       "confianca": "baixo",
       "provisorio": true,
@@ -38,24 +57,7 @@
         "Texto complementar: apartamento inteiro"
       ]
     },
-    "localizacao": {
-      "nota": 6,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Cerca de 15 minutos a pé até as praias do Leme e de Ipanema permite uma rotina de praia, mas idas e voltas frequentes exigem caminhada apreciável. Não há evidência específica de comércio nem do trajeto real.",
-      "pontos_positivos": [
-        "Duas praias mencionadas como acessíveis a pé",
-        "Estacionamento gratuito"
-      ],
-      "pontos_negativos": [
-        "Caminhada de cerca de 15 minutos por trecho",
-        "Comércio e serviços não confirmados"
-      ],
-      "evidencias": [
-        "Texto complementar e destaque de localização"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 4.5,
       "confianca": "baixo",
       "provisorio": true,
@@ -71,7 +73,7 @@
         "Comodidades e descrição breve; galeria sem imagens visíveis"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 5.5,
       "confianca": "baixo",
       "provisorio": true,
@@ -89,19 +91,24 @@
         "Reserva para cinco"
       ]
     },
-    "conservacao_estetica": {
-      "nota": null,
-      "confianca": "insuficiente",
-      "provisorio": true,
-      "justificativa": "A galeria anexada não exibiu fotos e não há comentários que permitam julgar conservação, limpeza ou estética. A existência de referências de imagens no JSON não demonstra seu conteúdo.",
-      "pontos_positivos": [],
-      "pontos_negativos": [],
+    "localizacao_entorno": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Cerca de 15 minutos a pé até as praias do Leme e de Ipanema permite uma rotina de praia, mas idas e voltas frequentes exigem caminhada apreciável. Não há evidência específica de comércio nem do trajeto real.",
+      "pontos_positivos": [
+        "Duas praias mencionadas como acessíveis a pé",
+        "Estacionamento gratuito"
+      ],
+      "pontos_negativos": [
+        "Caminhada de cerca de 15 minutos por trecho",
+        "Comércio e serviços não confirmados"
+      ],
       "evidencias": [
-        "Captura visual em branco, exceto elementos de interface",
-        "Sem avaliações no texto complementar"
+        "Texto complementar e destaque de localização"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4.5,
       "confianca": "baixo",
       "provisorio": true,
@@ -120,23 +127,16 @@
         "Descrição integral"
       ]
     },
-    "custo_beneficio": {
-      "nota": 5.5,
-      "confianca": "baixo",
+    "conservacao_limpeza": {
+      "nota": null,
+      "confianca": "insuficiente",
       "provisorio": true,
-      "justificativa": "R$ 800 (R$ 160 por pessoa) deixa R$ 200 de margem e permite uma base com cozinha e dois quartos, mas a caminhada até a praia, a ausência de confirmação visual e o conforto desconhecido impedem concluir que a oferta tenha vantagem expressiva.",
-      "pontos_positivos": [
-        "Folga de R$ 200",
-        "Cozinha, dois quartos e estacionamento declarados"
-      ],
-      "pontos_negativos": [
-        "Conforto e lazer pouco demonstrados",
-        "Possíveis necessidades de levar itens básicos"
-      ],
+      "justificativa": "A galeria anexada não exibiu fotos e não há comentários que permitam julgar conservação, limpeza ou estética. A existência de referências de imagens no JSON não demonstra seu conteúdo.",
+      "pontos_positivos": [],
+      "pontos_negativos": [],
       "evidencias": [
-        "Total capturado R$ 800",
-        "Descrição e comodidades",
-        "Galeria sem imagens visíveis"
+        "Captura visual em branco, exceto elementos de interface",
+        "Sem avaliações no texto complementar"
       ]
     }
   },

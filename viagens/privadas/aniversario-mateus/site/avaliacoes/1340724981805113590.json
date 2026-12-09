@@ -21,7 +21,27 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 4,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 900 (R$ 180 por pessoa) deixam apenas R$ 100 até o teto. A localização beira-mar declarada é uma vantagem importante, mas a capacidade de descanso pouco esclarecida e a convivência limitada tornam o valor pouco atraente para cinco.",
+      "pontos_positivos": [
+        "Acesso à praia declarado como fácil",
+        "Dentro do teto"
+      ],
+      "pontos_negativos": [
+        "Preço próximo do limite",
+        "Quinto leito não explicado",
+        "Pouca estrutura coletiva demonstrada"
+      ],
+      "evidencias": [
+        "Reserva capturada: R$ 900 para as duas noites e cinco hóspedes.",
+        "Descrição: beira-mar, uma cama de casal e uma beliche.",
+        "Galeria: cozinha compacta e garagem."
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 4.5,
       "confianca": "baixo",
       "provisorio": true,
@@ -42,27 +62,7 @@
         "Comodidades: água quente indisponível."
       ]
     },
-    "localizacao": {
-      "nota": 8,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "O anúncio declara apartamento beira-mar, com vista e fácil acesso à praia, condição especialmente útil para voltar para almoço e banho. A vaga rotativa ajuda, mas não garante estacionamento; comércio e percurso exato não foram detalhados.",
-      "pontos_positivos": [
-        "Beira-mar e acesso fácil declarados",
-        "Chuveiro externo útil na volta",
-        "Vaga rotativa declarada"
-      ],
-      "pontos_negativos": [
-        "Estacionamento não garantido",
-        "Comércio e percurso exato não esclarecidos"
-      ],
-      "evidencias": [
-        "Descrição integral: beira-mar em Carmery, vista para o mar, fácil acesso à praia.",
-        "Destaques: Praia de Ipanema a cerca de 20 minutos a pé.",
-        "Galeria: fachada, sem vista marítima diretamente demonstrada."
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 4,
       "confianca": "baixo",
       "provisorio": true,
@@ -80,7 +80,7 @@
         "Comodidades: churrasqueira."
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 3.5,
       "confianca": "medio",
       "provisorio": false,
@@ -100,24 +100,27 @@
         "Galeria sem quarto fotografado."
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "Revestimentos e móveis nas cozinhas apresentam padrão simples e visualmente heterogêneo, com fachada e garagem revestidas. Não há evidência suficiente para julgar conservação dos ambientes de descanso ou limpeza geral.",
+    "localizacao_entorno": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O anúncio declara apartamento beira-mar, com vista e fácil acesso à praia, condição especialmente útil para voltar para almoço e banho. A vaga rotativa ajuda, mas não garante estacionamento; comércio e percurso exato não foram detalhados.",
       "pontos_positivos": [
-        "Revestimentos aparentemente funcionais",
-        "Garagem e fachada com acabamento regular"
+        "Beira-mar e acesso fácil declarados",
+        "Chuveiro externo útil na volta",
+        "Vaga rotativa declarada"
       ],
       "pontos_negativos": [
-        "Mobiliário básico e visual pouco integrado",
-        "Estado dos quartos e banheiro não demonstrado"
+        "Estacionamento não garantido",
+        "Comércio e percurso exato não esclarecidos"
       ],
       "evidencias": [
-        "Galeria: cozinhas com revestimentos distintos, armários e cadeiras plásticas; fachada com portões."
+        "Descrição integral: beira-mar em Carmery, vista para o mar, fácil acesso à praia.",
+        "Destaques: Praia de Ipanema a cerca de 20 minutos a pé.",
+        "Galeria: fachada, sem vista marítima diretamente demonstrada."
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -136,24 +139,21 @@
         "Descrição e galeria: uma cama de casal e uma beliche; fotos de cozinhas com acabamentos diferentes."
       ]
     },
-    "custo_beneficio": {
-      "nota": 4,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "R$ 900 (R$ 180 por pessoa) deixam apenas R$ 100 até o teto. A localização beira-mar declarada é uma vantagem importante, mas a capacidade de descanso pouco esclarecida e a convivência limitada tornam o valor pouco atraente para cinco.",
+    "conservacao_limpeza": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Revestimentos e móveis nas cozinhas apresentam padrão simples e visualmente heterogêneo, com fachada e garagem revestidas. Não há evidência suficiente para julgar conservação dos ambientes de descanso ou limpeza geral.",
       "pontos_positivos": [
-        "Acesso à praia declarado como fácil",
-        "Dentro do teto"
+        "Revestimentos aparentemente funcionais",
+        "Garagem e fachada com acabamento regular"
       ],
       "pontos_negativos": [
-        "Preço próximo do limite",
-        "Quinto leito não explicado",
-        "Pouca estrutura coletiva demonstrada"
+        "Mobiliário básico e visual pouco integrado",
+        "Estado dos quartos e banheiro não demonstrado"
       ],
       "evidencias": [
-        "Reserva capturada: R$ 900 para as duas noites e cinco hóspedes.",
-        "Descrição: beira-mar, uma cama de casal e uma beliche.",
-        "Galeria: cozinha compacta e garagem."
+        "Galeria: cozinhas com revestimentos distintos, armários e cadeiras plásticas; fachada com portões."
       ]
     }
   },

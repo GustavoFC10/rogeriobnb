@@ -19,7 +19,24 @@
     "provisorio": true
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Por R$ 750 (R$ 150 por pessoa), a ampla distribuição, cozinha equipada e quintal seriam vantagens relevantes com R$ 250 de margem. A oferta é hipotética, pois o preço não foi confirmado e a página não permite reservar.",
+      "pontos_positivos": [
+        "Boa folga orçamentária",
+        "Estrutura generosa para cinco"
+      ],
+      "pontos_negativos": [
+        "Valor não confirmado"
+      ],
+      "evidencias": [
+        "Coleta original: R$ 750",
+        "Reserva: datas indisponíveis e preço ausente"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -39,23 +56,7 @@
         "Galeria: cozinha com bancadas e eletrodomésticos, sala com sofás"
       ]
     },
-    "localizacao": {
-      "nota": 6,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "Shangri-lá e o acesso anunciado à praia são pertinentes, mas não há distância nem percurso comprovados para sustentar idas e voltas especialmente convenientes.",
-      "pontos_positivos": [
-        "Balneário litorâneo",
-        "Estacionamento no local"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Descrição: Balneário Shangri-lá",
-        "Destaque: acesso à praia",
-        "Texto complementar: localização em Pontal do Paraná"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -74,7 +75,7 @@
         "Descrição: área de churrasqueira coberta e ampla área externa"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 9,
       "confianca": "alto",
       "provisorio": false,
@@ -91,24 +92,23 @@
         "Galeria: quartos separados e dois banheiros"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Acabamentos básicos, colchões aparentes e móveis heterogêneos compõem uma casa funcional sem refinamento. Não se observam danos graves inequívocos.",
+    "localizacao_entorno": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Shangri-lá e o acesso anunciado à praia são pertinentes, mas não há distância nem percurso comprovados para sustentar idas e voltas especialmente convenientes.",
       "pontos_positivos": [
-        "Banheiros revestidos",
-        "Ambientes de aparência utilizável"
+        "Balneário litorâneo",
+        "Estacionamento no local"
       ],
-      "pontos_negativos": [
-        "Mobiliário e apresentação modestos"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria: pisos, paredes simples, sofás cobertos e colchões",
-        "Limpeza 4,7/5 no texto complementar"
+        "Descrição: Balneário Shangri-lá",
+        "Destaque: acesso à praia",
+        "Texto complementar: localização em Pontal do Paraná"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -126,21 +126,21 @@
         "Cabeçalho 15 hóspedes, descrição até 16"
       ]
     },
-    "custo_beneficio": {
-      "nota": 8,
+    "conservacao_limpeza": {
+      "nota": 5,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Por R$ 750 (R$ 150 por pessoa), a ampla distribuição, cozinha equipada e quintal seriam vantagens relevantes com R$ 250 de margem. A oferta é hipotética, pois o preço não foi confirmado e a página não permite reservar.",
+      "provisorio": false,
+      "justificativa": "Acabamentos básicos, colchões aparentes e móveis heterogêneos compõem uma casa funcional sem refinamento. Não se observam danos graves inequívocos.",
       "pontos_positivos": [
-        "Boa folga orçamentária",
-        "Estrutura generosa para cinco"
+        "Banheiros revestidos",
+        "Ambientes de aparência utilizável"
       ],
       "pontos_negativos": [
-        "Valor não confirmado"
+        "Mobiliário e apresentação modestos"
       ],
       "evidencias": [
-        "Coleta original: R$ 750",
-        "Reserva: datas indisponíveis e preço ausente"
+        "Galeria: pisos, paredes simples, sofás cobertos e colchões",
+        "Limpeza 4,7/5 no texto complementar"
       ]
     }
   },

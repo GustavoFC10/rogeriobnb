@@ -20,7 +20,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 864, ou R$ 172,80 por pessoa, deixa R$ 136 de margem e compra espaço coletivo efetivamente útil, cozinha com utensílios e camas suficientes. A caminhada até a praia e a necessidade de levar itens básicos são concessões, mas a experiência conjunta sustenta boa relação de valor.",
+      "pontos_positivos": [
+        "Sala e quintal úteis para resenha",
+        "Cozinha e camas suficientes",
+        "Acesso ao mar declarado a 900 m"
+      ],
+      "pontos_negativos": [
+        "Itens básicos não oferecidos",
+        "Histórico ainda sem avaliações"
+      ],
+      "evidencias": [
+        "Reserva: total R$ 864 para cinco nas datas",
+        "Galeria e descrição integral"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -39,24 +58,7 @@
         "Comodidades: ventiladores de teto e portáteis, chuveiro externo e equipamentos de cozinha"
       ]
     },
-    "localizacao": {
-      "nota": 7,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A descrição informa 900 metros do mar, com destaque de quinze minutos a pé até a Praia do Leste. A distância permite retornos a pé para almoço, embora exija uma caminhada perceptível e não haja confirmação do comércio próximo.",
-      "pontos_positivos": [
-        "900 m do mar declarados",
-        "Estacionamento gratuito"
-      ],
-      "pontos_negativos": [
-        "Caminhada perceptível em idas e voltas frequentes"
-      ],
-      "evidencias": [
-        "Descrição integral: 900m do mar e fácil acesso",
-        "Destaques: Praia do Leste cerca de 15 min a pé; Praia de Matinhos cerca de 20 min a pé"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
@@ -74,7 +76,7 @@
         "Comodidades: quintal e lareira externa"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
@@ -94,23 +96,24 @@
         "Comodidades: chuveiro externo"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6.5,
+    "localizacao_entorno": {
+      "nota": 7,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A casa apresenta organização visual, decoração praiana discreta e móveis de descanso aparentemente confortáveis. Acabamentos e piso são simples, e o banheiro tem padrão mais antigo; não se observa evidência suficiente de manutenção gravemente inadequada.",
+      "justificativa": "A descrição informa 900 metros do mar, com destaque de quinze minutos a pé até a Praia do Leste. A distância permite retornos a pé para almoço, embora exija uma caminhada perceptível e não haja confirmação do comércio próximo.",
       "pontos_positivos": [
-        "Composição agradável da sala e quartos",
-        "Camas arrumadas e cortinas"
+        "900 m do mar declarados",
+        "Estacionamento gratuito"
       ],
       "pontos_negativos": [
-        "Acabamentos simples e banheiro de padrão básico"
+        "Caminhada perceptível em idas e voltas frequentes"
       ],
       "evidencias": [
-        "Galeria: sofás, tapete, quartos decorados e banheiro revestido"
+        "Descrição integral: 900m do mar e fácil acesso",
+        "Destaques: Praia do Leste cerca de 15 min a pé; Praia de Matinhos cerca de 20 min a pé"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -131,23 +134,20 @@
         "Lista de comodidades sem confirmação de piscina"
       ]
     },
-    "custo_beneficio": {
-      "nota": 7,
+    "conservacao_limpeza": {
+      "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 864, ou R$ 172,80 por pessoa, deixa R$ 136 de margem e compra espaço coletivo efetivamente útil, cozinha com utensílios e camas suficientes. A caminhada até a praia e a necessidade de levar itens básicos são concessões, mas a experiência conjunta sustenta boa relação de valor.",
+      "justificativa": "A casa apresenta organização visual, decoração praiana discreta e móveis de descanso aparentemente confortáveis. Acabamentos e piso são simples, e o banheiro tem padrão mais antigo; não se observa evidência suficiente de manutenção gravemente inadequada.",
       "pontos_positivos": [
-        "Sala e quintal úteis para resenha",
-        "Cozinha e camas suficientes",
-        "Acesso ao mar declarado a 900 m"
+        "Composição agradável da sala e quartos",
+        "Camas arrumadas e cortinas"
       ],
       "pontos_negativos": [
-        "Itens básicos não oferecidos",
-        "Histórico ainda sem avaliações"
+        "Acabamentos simples e banheiro de padrão básico"
       ],
       "evidencias": [
-        "Reserva: total R$ 864 para cinco nas datas",
-        "Galeria e descrição integral"
+        "Galeria: sofás, tapete, quartos decorados e banheiro revestido"
       ]
     }
   },

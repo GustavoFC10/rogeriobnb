@@ -20,7 +20,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Por R$ 950 (R$ 190 por pessoa), oferece localização prática, churrasqueira e dois banheiros, vantagens úteis para o roteiro. A margem de apenas R$ 50 até o teto e o uso de colchão extra limitam a atratividade.",
+      "pontos_positivos": [
+        "Praia e comércio caminháveis",
+        "Churrasqueira e dois banheiros"
+      ],
+      "pontos_negativos": [
+        "Preço próximo do teto",
+        "Conforto de dormir parcialmente improvisado"
+      ],
+      "evidencias": [
+        "Reserva: total de R$ 950 para cinco e duas noites",
+        "Descrição e comentários sobre praia e quintal",
+        "Distribuição de camas"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": true,
@@ -41,25 +60,7 @@
         "Avaliações 2, 3 e 5 elogiam conforto e espaço"
       ]
     },
-    "localizacao": {
-      "nota": 8,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "Os 700 m até a praia e a proximidade do comércio de Ipanema permitem alternar praia, almoço e descanso sem depender necessariamente de carro. O caráter residencial favorece uma estadia tranquila, embora o trajeto exato não esteja documentado.",
-      "pontos_positivos": [
-        "Praia a cerca de 10 minutos a pé",
-        "Comércio e centrinho próximos",
-        "Rua residencial sem saída segundo o anúncio"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Descrição: 700 m da praia",
-        "Destaque: Praia de Ipanema a 10 minutos a pé",
-        "Avaliações 2 e 5 confirmam caminhada e comércio",
-        "Texto complementar: rua sem saída e rede de vizinhos"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": true,
@@ -79,7 +80,7 @@
         "Avaliação 3: quintal amplo e espaço para rede"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": true,
@@ -99,25 +100,25 @@
         "Galeria: quartos com cama de casal"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Acabamentos domésticos simples, revestimentos cerâmicos e mobiliário comum dão aparência funcional. Relatos de limpeza e organização sustentam uma impressão satisfatória, sem evidência de acabamento diferenciado.",
+    "localizacao_entorno": {
+      "nota": 8,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Os 700 m até a praia e a proximidade do comércio de Ipanema permitem alternar praia, almoço e descanso sem depender necessariamente de carro. O caráter residencial favorece uma estadia tranquila, embora o trajeto exato não esteja documentado.",
       "pontos_positivos": [
-        "Limpeza elogiada",
-        "Revestimentos e mobiliário aparentemente funcionais"
+        "Praia a cerca de 10 minutos a pé",
+        "Comércio e centrinho próximos",
+        "Rua residencial sem saída segundo o anúncio"
       ],
-      "pontos_negativos": [
-        "Estética simples e heterogênea"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria: churrasqueira revestida, banheiros azulejados, quartos e pátio",
-        "Avaliações 1 e 2 elogiam limpeza",
-        "Texto complementar: limpeza 4,9/5"
+        "Descrição: 700 m da praia",
+        "Destaque: Praia de Ipanema a 10 minutos a pé",
+        "Avaliações 2 e 5 confirmam caminhada e comércio",
+        "Texto complementar: rua sem saída e rede de vizinhos"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 8,
       "confianca": "alto",
       "provisorio": false,
@@ -136,23 +137,22 @@
         "Texto complementar: exatidão 4,9; resposta em até uma hora"
       ]
     },
-    "custo_beneficio": {
+    "conservacao_limpeza": {
       "nota": 6,
       "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Por R$ 950 (R$ 190 por pessoa), oferece localização prática, churrasqueira e dois banheiros, vantagens úteis para o roteiro. A margem de apenas R$ 50 até o teto e o uso de colchão extra limitam a atratividade.",
+      "provisorio": true,
+      "justificativa": "Acabamentos domésticos simples, revestimentos cerâmicos e mobiliário comum dão aparência funcional. Relatos de limpeza e organização sustentam uma impressão satisfatória, sem evidência de acabamento diferenciado.",
       "pontos_positivos": [
-        "Praia e comércio caminháveis",
-        "Churrasqueira e dois banheiros"
+        "Limpeza elogiada",
+        "Revestimentos e mobiliário aparentemente funcionais"
       ],
       "pontos_negativos": [
-        "Preço próximo do teto",
-        "Conforto de dormir parcialmente improvisado"
+        "Estética simples e heterogênea"
       ],
       "evidencias": [
-        "Reserva: total de R$ 950 para cinco e duas noites",
-        "Descrição e comentários sobre praia e quintal",
-        "Distribuição de camas"
+        "Galeria: churrasqueira revestida, banheiros azulejados, quartos e pátio",
+        "Avaliações 1 e 2 elogiam limpeza",
+        "Texto complementar: limpeza 4,9/5"
       ]
     }
   },

@@ -22,7 +22,24 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 721 (R$ 144,20 por pessoa) deixam R$ 279 de margem, porém o conforto coletivo e a conveniência de praia são pouco demonstrados; valor apenas moderadamente defensável.",
+      "pontos_positivos": [
+        "Dentro do orçamento",
+        "Varanda coberta e estacionamento"
+      ],
+      "pontos_negativos": [
+        "Estrutura básica e logística de praia incerta"
+      ],
+      "evidencias": [
+        "Reserva: R$ 721 para datas e cinco hóspedes",
+        "Galeria e descrição: estrutura simples"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 4.5,
       "confianca": "baixo",
       "provisorio": true,
@@ -40,25 +57,7 @@
         "Comodidades: água quente, cozinha, refrigerador; TV e ar-condicionado indisponíveis"
       ]
     },
-    "localizacao": {
-      "nota": 4,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "A orla e praças em Antonina são vantagens para passeio, mas estar à beira da água não comprova acesso a praia para banho. A rotina de deslocamentos à praia permanece incerta.",
-      "pontos_positivos": [
-        "Praças próximas declaradas",
-        "Estacionamento gratuito"
-      ],
-      "pontos_negativos": [
-        "Sem praia balneável ou percurso informado"
-      ],
-      "evidencias": [
-        "Destaques: beira da água e praças a curta caminhada",
-        "Localização: Antonina",
-        "Galeria: vista de montanhas"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -76,7 +75,7 @@
         "Comodidades: TV indisponível"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 5,
       "confianca": "baixo",
       "provisorio": true,
@@ -94,24 +93,25 @@
         "Galeria sem quartos ou banheiro"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 4.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Acabamento interno simples e piso aparentemente uniforme, com fachada austera e mobiliário básico. O aspecto é funcional, mas pouco acolhedor; não há prova de falha grave de manutenção.",
+    "localizacao_entorno": {
+      "nota": 4,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A orla e praças em Antonina são vantagens para passeio, mas estar à beira da água não comprova acesso a praia para banho. A rotina de deslocamentos à praia permanece incerta.",
       "pontos_positivos": [
-        "Piso cerâmico e superfícies internas claras",
-        "Varanda coberta"
+        "Praças próximas declaradas",
+        "Estacionamento gratuito"
       ],
       "pontos_negativos": [
-        "Mobiliário pouco elaborado",
-        "Ambientes esparsos e fachada pouco acolhedora"
+        "Sem praia balneável ou percurso informado"
       ],
       "evidencias": [
-        "Galeria: fachada branca com portões metálicos; mesa com bancos, paredes claras e divisória de madeira"
+        "Destaques: beira da água e praças a curta caminhada",
+        "Localização: Antonina",
+        "Galeria: vista de montanhas"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -130,21 +130,21 @@
         "Galeria: cinco fotos"
       ]
     },
-    "custo_beneficio": {
+    "conservacao_limpeza": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 721 (R$ 144,20 por pessoa) deixam R$ 279 de margem, porém o conforto coletivo e a conveniência de praia são pouco demonstrados; valor apenas moderadamente defensável.",
+      "justificativa": "Acabamento interno simples e piso aparentemente uniforme, com fachada austera e mobiliário básico. O aspecto é funcional, mas pouco acolhedor; não há prova de falha grave de manutenção.",
       "pontos_positivos": [
-        "Dentro do orçamento",
-        "Varanda coberta e estacionamento"
+        "Piso cerâmico e superfícies internas claras",
+        "Varanda coberta"
       ],
       "pontos_negativos": [
-        "Estrutura básica e logística de praia incerta"
+        "Mobiliário pouco elaborado",
+        "Ambientes esparsos e fachada pouco acolhedora"
       ],
       "evidencias": [
-        "Reserva: R$ 721 para datas e cinco hóspedes",
-        "Galeria e descrição: estrutura simples"
+        "Galeria: fachada branca com portões metálicos; mesa com bancos, paredes claras e divisória de madeira"
       ]
     }
   },

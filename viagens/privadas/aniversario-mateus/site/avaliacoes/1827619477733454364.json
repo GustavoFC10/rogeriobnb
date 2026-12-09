@@ -20,7 +20,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 688 (R$ 137,60 por pessoa) deixa R$ 312 no teto e oferece lazer externo e cozinha úteis. Para a rotina centrada no mar, a conveniência reduzida e deslocamentos não esclarecidos limitam o valor prático.",
+      "pontos_positivos": [
+        "Margem razoável no orçamento",
+        "Churrasqueira, lago e climatização parcial"
+      ],
+      "pontos_negativos": [
+        "Logística de praia não demonstrada",
+        "Um hóspede em colchão extra"
+      ],
+      "evidencias": [
+        "Total capturado de R$ 688, antes R$ 840",
+        "Descrição: Morretes, acesso ao lago e churrasqueira"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -39,23 +57,7 @@
         "Lista de comodidades: micro-ondas, freezer, ventiladores e água quente"
       ]
     },
-    "localizacao": {
-      "nota": 3.5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "O cenário verde em Morretes favorece descanso, mas o anúncio não demonstra acesso conveniente a praia marítima nem comércio próximo. Como base para retornos repetidos da praia, a localização interiorana exige uma logística não esclarecida.",
-      "pontos_positivos": [
-        "Ambiente verde e tranquilo anunciado"
-      ],
-      "pontos_negativos": [
-        "Acesso à praia marítima não demonstrado"
-      ],
-      "evidencias": [
-        "Texto complementar: Morretes",
-        "Galeria: entorno verde, lago e montanhas; nenhum acesso marítimo documentado"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
@@ -75,7 +77,7 @@
         "Galeria: lago, varanda, terreno e churrasqueira"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -93,23 +95,23 @@
         "Galeria: camas e armários"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Interiores claros, pisos e revestimentos funcionais e fachada azul bem definida oferecem aparência simples e agradável. Equipamentos e móveis são básicos, e o entorno natural é visualmente mais marcante que os acabamentos.",
+    "localizacao_entorno": {
+      "nota": 3.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O cenário verde em Morretes favorece descanso, mas o anúncio não demonstra acesso conveniente a praia marítima nem comércio próximo. Como base para retornos repetidos da praia, a localização interiorana exige uma logística não esclarecida.",
       "pontos_positivos": [
-        "Ambientes organizados",
-        "Fachada colorida e paisagem verde"
+        "Ambiente verde e tranquilo anunciado"
       ],
       "pontos_negativos": [
-        "Acabamentos e móveis simples"
+        "Acesso à praia marítima não demonstrado"
       ],
       "evidencias": [
-        "Galeria: paredes claras, armários abertos, banheiro revestido, fachada azul e gramado"
+        "Texto complementar: Morretes",
+        "Galeria: entorno verde, lago e montanhas; nenhum acesso marítimo documentado"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -127,22 +129,20 @@
         "Descrição e galeria coerentes sobre ambiente verde"
       ]
     },
-    "custo_beneficio": {
-      "nota": 6.5,
+    "conservacao_limpeza": {
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 688 (R$ 137,60 por pessoa) deixa R$ 312 no teto e oferece lazer externo e cozinha úteis. Para a rotina centrada no mar, a conveniência reduzida e deslocamentos não esclarecidos limitam o valor prático.",
+      "justificativa": "Interiores claros, pisos e revestimentos funcionais e fachada azul bem definida oferecem aparência simples e agradável. Equipamentos e móveis são básicos, e o entorno natural é visualmente mais marcante que os acabamentos.",
       "pontos_positivos": [
-        "Margem razoável no orçamento",
-        "Churrasqueira, lago e climatização parcial"
+        "Ambientes organizados",
+        "Fachada colorida e paisagem verde"
       ],
       "pontos_negativos": [
-        "Logística de praia não demonstrada",
-        "Um hóspede em colchão extra"
+        "Acabamentos e móveis simples"
       ],
       "evidencias": [
-        "Total capturado de R$ 688, antes R$ 840",
-        "Descrição: Morretes, acesso ao lago e churrasqueira"
+        "Galeria: paredes claras, armários abertos, banheiro revestido, fachada azul e gramado"
       ]
     }
   },

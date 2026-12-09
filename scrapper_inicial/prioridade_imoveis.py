@@ -77,7 +77,13 @@ def sinais(dados, viagem):
         alguma(comodidades.get("garagem"), comodidades.get("estacionamento_gratuito")),
     )
     conforto = sum(map(presenca, basicas)) / len(basicas)
-    if viagem.get("exigirChurrasqueira") or comodidades.get("churrasqueira") is True:
+    requisitos = viagem.get("requisitosPorFaixa") or {}
+    exigir_churrasqueira = any(
+        requisito.get("qualquerDe") == ["churrasqueira"]
+        for faixa in ("bronze", "prata")
+        for requisito in requisitos.get(faixa, ())
+    )
+    if exigir_churrasqueira or comodidades.get("churrasqueira") is True:
         conforto = 0.8 * conforto + 0.2 * presenca(comodidades.get("churrasqueira"))
     custo = max(0.0, 1 - preco_indicativo / teto / 2) if preco_indicativo and teto else 0.5
 

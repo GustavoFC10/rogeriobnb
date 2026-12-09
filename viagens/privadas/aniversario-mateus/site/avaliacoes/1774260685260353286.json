@@ -20,7 +20,24 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "R$ 940 (R$ 188 por pessoa) compra uma base muito conveniente para a praia, mas sobra apenas R$ 60 no teto e há limitações expressivas no conforto, no banho e na convivência. O valor é defensável pela localização, sem vantagem ampla.",
+      "pontos_positivos": [
+        "Localização prática para reduzir deslocamentos"
+      ],
+      "pontos_negativos": [
+        "Margem pequena no orçamento",
+        "Conforto e quinto leito a esclarecer"
+      ],
+      "evidencias": [
+        "Reserva: total R$ 940 para cinco e duas noites",
+        "Descrição e galeria: praia próxima, sala compacta e duas camas"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": true,
@@ -38,24 +55,7 @@
         "Lista de comodidades indisponíveis: água quente, ar-condicionado, itens básicos"
       ]
     },
-    "localizacao": {
-      "nota": 8.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A localização declarada favorece ir e voltar da praia a pé e comprar ingredientes rapidamente. A via em frente é movimentada em aparência, mas não há evidência de níveis de ruído ou do trajeto real.",
-      "pontos_positivos": [
-        "Praia próxima",
-        "Mercado, distribuidora e farmácia próximos",
-        "Estacionamento anunciado"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Descrição: 400 m da praia; mercado e distribuidora a menos de 100 m; farmácia na esquina",
-        "Destaque: Praia Brava de Caiobá a cerca de 10 minutos",
-        "Galeria: fachada voltada para via urbana"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 3.5,
       "confianca": "alto",
       "provisorio": false,
@@ -72,7 +72,7 @@
         "Galeria: sofá de poucos lugares, mesa dobrável com cadeiras e corredor externo comprido"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": true,
@@ -89,23 +89,24 @@
         "Galeria: camas de casal aparentes nos dois quartos"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5,
+    "localizacao_entorno": {
+      "nota": 8.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Acabamentos simples, pisos revestidos e móveis básicos parecem utilizáveis. A organização é razoável, embora o mobiliário e a iluminação sejam modestos; não há sinal conclusivo de deterioração grave.",
+      "justificativa": "A localização declarada favorece ir e voltar da praia a pé e comprar ingredientes rapidamente. A via em frente é movimentada em aparência, mas não há evidência de níveis de ruído ou do trajeto real.",
       "pontos_positivos": [
-        "Piso e paredes laváveis",
-        "Cozinha aparentemente organizada"
+        "Praia próxima",
+        "Mercado, distribuidora e farmácia próximos",
+        "Estacionamento anunciado"
       ],
-      "pontos_negativos": [
-        "Iluminação e acabamento básicos"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria: forro, paredes brancas, pisos cerâmicos, móveis simples e lâmpadas expostas"
+        "Descrição: 400 m da praia; mercado e distribuidora a menos de 100 m; farmácia na esquina",
+        "Destaque: Praia Brava de Caiobá a cerca de 10 minutos",
+        "Galeria: fachada voltada para via urbana"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 3.5,
       "confianca": "medio",
       "provisorio": false,
@@ -121,21 +122,20 @@
         "Texto complementar: sem avaliações; anfitrião há dois meses; 20% de resposta; alguns dias ou mais"
       ]
     },
-    "custo_beneficio": {
+    "conservacao_limpeza": {
       "nota": 5,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "R$ 940 (R$ 188 por pessoa) compra uma base muito conveniente para a praia, mas sobra apenas R$ 60 no teto e há limitações expressivas no conforto, no banho e na convivência. O valor é defensável pela localização, sem vantagem ampla.",
+      "provisorio": false,
+      "justificativa": "Acabamentos simples, pisos revestidos e móveis básicos parecem utilizáveis. A organização é razoável, embora o mobiliário e a iluminação sejam modestos; não há sinal conclusivo de deterioração grave.",
       "pontos_positivos": [
-        "Localização prática para reduzir deslocamentos"
+        "Piso e paredes laváveis",
+        "Cozinha aparentemente organizada"
       ],
       "pontos_negativos": [
-        "Margem pequena no orçamento",
-        "Conforto e quinto leito a esclarecer"
+        "Iluminação e acabamento básicos"
       ],
       "evidencias": [
-        "Reserva: total R$ 940 para cinco e duas noites",
-        "Descrição e galeria: praia próxima, sala compacta e duas camas"
+        "Galeria: forro, paredes brancas, pisos cerâmicos, móveis simples e lâmpadas expostas"
       ]
     }
   },

@@ -20,7 +20,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 4.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Por R$ 900, resta apenas R$ 100. A praia caminhável e cozinha são úteis, mas as dúvidas sobre banho e quinto lugar, somadas a lazer simples, dificultam justificar um preço tão próximo do teto.",
+      "pontos_positivos": [
+        "Cozinha e churrasqueira declaradas",
+        "Praia acessível a pé segundo anúncio"
+      ],
+      "pontos_negativos": [
+        "Margem de R$ 100",
+        "Banheiro e acomodação do quinto sem comprovação"
+      ],
+      "evidencias": [
+        "Reserva: R$ 900, R$ 180 por pessoa",
+        "Texto complementar e galeria: zero banheiros e duas camas declaradas"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 4.5,
       "confianca": "baixo",
       "provisorio": true,
@@ -41,26 +59,7 @@
         "Comentário confirma louças e algumas roupas de cama"
       ]
     },
-    "localizacao": {
-      "nota": 6.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Os 800 metros declarados e destaque de 20 minutos a pé possibilitam praia sem carro, embora retornos frequentes consumam tempo. Hóspede recomenda carro para praias mais centrais e relata vizinhança familiar.",
-      "pontos_positivos": [
-        "Praia próxima segundo título e relato",
-        "Ambiente familiar relatado",
-        "Estacionamento declarado"
-      ],
-      "pontos_negativos": [
-        "Caminhada de cerca de 20 minutos segundo destaque",
-        "Carro recomendado para praias centrais"
-      ],
-      "evidencias": [
-        "Título: 800 metros; destaque: cerca de 20 minutos a pé",
-        "Comentário de janeiro de 2026: praia próxima e praias centrais mais distantes"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -79,7 +78,7 @@
         "Lista de comodidades e indisponíveis"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 4.5,
       "confianca": "baixo",
       "provisorio": true,
@@ -98,24 +97,26 @@
         "Galeria: imagens de camas e ambientes com decoração diferente"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6,
+    "localizacao_entorno": {
+      "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Piso cerâmico, paredes, armários e sofá aparentam estar em estado razoável e organizados. A decoração é doméstica e simples, com iluminação direta e corredor externo de acabamento básico; não há deterioração grave visível.",
+      "justificativa": "Os 800 metros declarados e destaque de 20 minutos a pé possibilitam praia sem carro, embora retornos frequentes consumam tempo. Hóspede recomenda carro para praias mais centrais e relata vizinhança familiar.",
       "pontos_positivos": [
-        "Ambientes aparentemente organizados",
-        "Móveis de cozinha e sofá em condição visual razoável"
+        "Praia próxima segundo título e relato",
+        "Ambiente familiar relatado",
+        "Estacionamento declarado"
       ],
       "pontos_negativos": [
-        "Acabamento externo básico",
-        "Iluminação interna simples"
+        "Caminhada de cerca de 20 minutos segundo destaque",
+        "Carro recomendado para praias centrais"
       ],
       "evidencias": [
-        "Galeria: sala, cozinha, dormitórios e corredor"
+        "Título: 800 metros; destaque: cerca de 20 minutos a pé",
+        "Comentário de janeiro de 2026: praia próxima e praias centrais mais distantes"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -135,22 +136,21 @@
         "Galeria: possíveis quartos distintos, nenhum banheiro visível"
       ]
     },
-    "custo_beneficio": {
-      "nota": 4.5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "Por R$ 900, resta apenas R$ 100. A praia caminhável e cozinha são úteis, mas as dúvidas sobre banho e quinto lugar, somadas a lazer simples, dificultam justificar um preço tão próximo do teto.",
+    "conservacao_limpeza": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Piso cerâmico, paredes, armários e sofá aparentam estar em estado razoável e organizados. A decoração é doméstica e simples, com iluminação direta e corredor externo de acabamento básico; não há deterioração grave visível.",
       "pontos_positivos": [
-        "Cozinha e churrasqueira declaradas",
-        "Praia acessível a pé segundo anúncio"
+        "Ambientes aparentemente organizados",
+        "Móveis de cozinha e sofá em condição visual razoável"
       ],
       "pontos_negativos": [
-        "Margem de R$ 100",
-        "Banheiro e acomodação do quinto sem comprovação"
+        "Acabamento externo básico",
+        "Iluminação interna simples"
       ],
       "evidencias": [
-        "Reserva: R$ 900, R$ 180 por pessoa",
-        "Texto complementar e galeria: zero banheiros e duas camas declaradas"
+        "Galeria: sala, cozinha, dormitórios e corredor"
       ]
     }
   },

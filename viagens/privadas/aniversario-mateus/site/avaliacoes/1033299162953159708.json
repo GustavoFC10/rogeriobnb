@@ -20,7 +20,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 960 (R$ 192 por pessoa) compra localização conveniente, climatização e boa cozinha, mas deixa só R$ 40 de folga e exige compartilhar um quarto. A convivência é útil, não excepcional.",
+      "pontos_positivos": [
+        "Boa infraestrutura culinária",
+        "Praia a pé"
+      ],
+      "pontos_negativos": [
+        "Preço quase no teto",
+        "Pouca privacidade"
+      ],
+      "evidencias": [
+        "Total confirmado no anúncio: R$ 960",
+        "Galeria e descrição da suíte única e cozinha"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 7.5,
       "confianca": "alto",
       "provisorio": false,
@@ -39,7 +57,43 @@
         "Comentário de julho/2026 confirma cozinha funcional"
       ]
     },
-    "localizacao": {
+    "convivencia_lazer": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Mesa junto à cozinha e pátio coberto permitem conversar e preparar refeições mesmo com chuva. Churrasqueira, jardim e refeições externas declarados agregam utilidade, mas o espaço externo visto parece mais de circulação do que de lazer dedicado.",
+      "pontos_positivos": [
+        "Churrasqueira e quintal declarados",
+        "Área de jantar coberta",
+        "TV e mobiliário externo declarados"
+      ],
+      "pontos_negativos": [
+        "Espaços externos pouco demonstrados como área de permanência"
+      ],
+      "evidencias": [
+        "Galeria: mesa com cadeiras, pátio com fechamento em vidro",
+        "Comodidades: quintal privado, churrasqueira, jantar externo"
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Há lugares de dormir suficientes sem necessidade evidente de colchões extras, mas todos dividem uma suíte, com pouca privacidade. O segundo banheiro descrito pode reduzir a fila de banho, se realmente disponível ao grupo.",
+      "pontos_positivos": [
+        "King, duas camas de casal e uma de solteiro declaradas",
+        "Segundo banheiro descrito"
+      ],
+      "pontos_negativos": [
+        "Um único quarto para cinco"
+      ],
+      "evidencias": [
+        "Galeria: várias camas no mesmo ambiente",
+        "Texto complementar: 1 quarto, 4 camas, 1 banheiro",
+        "Descrição: banheiro adicional na entrada"
+      ]
+    },
+    "localizacao_entorno": {
       "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
@@ -58,61 +112,7 @@
         "Comentário de julho confirma proximidade"
       ]
     },
-    "lazer_convivencia": {
-      "nota": 6.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Mesa junto à cozinha e pátio coberto permitem conversar e preparar refeições mesmo com chuva. Churrasqueira, jardim e refeições externas declarados agregam utilidade, mas o espaço externo visto parece mais de circulação do que de lazer dedicado.",
-      "pontos_positivos": [
-        "Churrasqueira e quintal declarados",
-        "Área de jantar coberta",
-        "TV e mobiliário externo declarados"
-      ],
-      "pontos_negativos": [
-        "Espaços externos pouco demonstrados como área de permanência"
-      ],
-      "evidencias": [
-        "Galeria: mesa com cadeiras, pátio com fechamento em vidro",
-        "Comodidades: quintal privado, churrasqueira, jantar externo"
-      ]
-    },
-    "capacidade_distribuicao": {
-      "nota": 5.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Há lugares de dormir suficientes sem necessidade evidente de colchões extras, mas todos dividem uma suíte, com pouca privacidade. O segundo banheiro descrito pode reduzir a fila de banho, se realmente disponível ao grupo.",
-      "pontos_positivos": [
-        "King, duas camas de casal e uma de solteiro declaradas",
-        "Segundo banheiro descrito"
-      ],
-      "pontos_negativos": [
-        "Um único quarto para cinco"
-      ],
-      "evidencias": [
-        "Galeria: várias camas no mesmo ambiente",
-        "Texto complementar: 1 quarto, 4 camas, 1 banheiro",
-        "Descrição: banheiro adicional na entrada"
-      ]
-    },
-    "conservacao_estetica": {
-      "nota": 6.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Móveis e acabamentos são simples, de estilos variados, mas a cozinha e o banheiro parecem funcionais e cuidados. Os relatos recentes de limpeza sustentam a impressão sem indicar acabamento superior.",
-      "pontos_positivos": [
-        "Cozinha organizada",
-        "Banheiro revestido com box",
-        "Relatos de limpeza"
-      ],
-      "pontos_negativos": [
-        "Estética heterogênea e mobiliário mais antigo"
-      ],
-      "evidencias": [
-        "Galeria: armários amadeirados, banheiro revestido, camas simples",
-        "Comentários de julho e setembro de 2026 elogiam limpeza e cuidado"
-      ]
-    },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 7.5,
       "confianca": "alto",
       "provisorio": false,
@@ -130,22 +130,22 @@
         "Descrição versus cabeçalho de banheiros"
       ]
     },
-    "custo_beneficio": {
-      "nota": 6,
+    "conservacao_limpeza": {
+      "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 960 (R$ 192 por pessoa) compra localização conveniente, climatização e boa cozinha, mas deixa só R$ 40 de folga e exige compartilhar um quarto. A convivência é útil, não excepcional.",
+      "justificativa": "Móveis e acabamentos são simples, de estilos variados, mas a cozinha e o banheiro parecem funcionais e cuidados. Os relatos recentes de limpeza sustentam a impressão sem indicar acabamento superior.",
       "pontos_positivos": [
-        "Boa infraestrutura culinária",
-        "Praia a pé"
+        "Cozinha organizada",
+        "Banheiro revestido com box",
+        "Relatos de limpeza"
       ],
       "pontos_negativos": [
-        "Preço quase no teto",
-        "Pouca privacidade"
+        "Estética heterogênea e mobiliário mais antigo"
       ],
       "evidencias": [
-        "Total confirmado no anúncio: R$ 960",
-        "Galeria e descrição da suíte única e cozinha"
+        "Galeria: armários amadeirados, banheiro revestido, camas simples",
+        "Comentários de julho e setembro de 2026 elogiam limpeza e cuidado"
       ]
     }
   },

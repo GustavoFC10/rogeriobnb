@@ -20,7 +20,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 840 (R$ 168 por pessoa) deixam R$ 160 até o teto. O espaço externo e a cozinha justificam parte do preço, mas o foco fluvial, a privacidade reduzida e a falta de logística comprovada para praia marítima diminuem o valor para esta viagem.",
+      "pontos_positivos": [
+        "Área externa útil para refeições e convivência",
+        "Dentro do orçamento"
+      ],
+      "pontos_negativos": [
+        "Preço relativamente próximo do teto diante das concessões",
+        "Acesso à praia marítima incerto"
+      ],
+      "evidencias": [
+        "Reserva capturada: total R$ 840 para 5 hóspedes e 2 noites.",
+        "Galeria e descrição: varanda, um quarto e localização junto ao rio."
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -40,24 +58,7 @@
         "Comodidades: ventiladores, forno, utensílios, lavadora; água quente indisponível."
       ]
     },
-    "localizacao": {
-      "nota": 4.5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "A localização favorece descanso junto ao rio e oferece comércio mencionado pelo anfitrião, mas não demonstra acesso conveniente a praia marítima. Para idas e voltas frequentes ao mar, a logística permanece incerta; o rio é um atrativo distinto, não um substituto automático.",
-      "pontos_positivos": [
-        "Mercado, bares e lanchonetes mencionados",
-        "Entorno natural e passeios de caiaque próximos"
-      ],
-      "pontos_negativos": [
-        "Localização voltada ao rio, sem acesso marítimo demonstrado"
-      ],
-      "evidencias": [
-        "Descrição integral: Rio do Nunes, Antonina, próximo a comércio e caiaques.",
-        "Destaques: às margens do Rio do Nunes; nenhuma distância de praia registrada."
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -76,7 +77,7 @@
         "Comodidades: rede, área de jantar externa, churrasqueira, quintal."
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -95,24 +96,24 @@
         "Galeria: camas próximas entre si no quarto fotografado."
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Casa de campo simples, com pisos e revestimentos aparentemente funcionais, mobiliário de estilo antigo e acabamento modesto. O pátio parece útil e cuidado o suficiente, sem evidência fotográfica de deterioração grave; limpeza atual não é verificável.",
+    "localizacao_entorno": {
+      "nota": 4.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A localização favorece descanso junto ao rio e oferece comércio mencionado pelo anfitrião, mas não demonstra acesso conveniente a praia marítima. Para idas e voltas frequentes ao mar, a logística permanece incerta; o rio é um atrativo distinto, não um substituto automático.",
       "pontos_positivos": [
-        "Pisos revestidos e banheiro com box",
-        "Varanda de aparência funcional"
+        "Mercado, bares e lanchonetes mencionados",
+        "Entorno natural e passeios de caiaque próximos"
       ],
       "pontos_negativos": [
-        "Mobiliário e decoração pouco refinados"
+        "Localização voltada ao rio, sem acesso marítimo demonstrado"
       ],
       "evidencias": [
-        "Galeria: móveis tradicionais, cortinas, cozinha revestida e fachada azul.",
-        "Anúncio sem avaliações do imóvel."
+        "Descrição integral: Rio do Nunes, Antonina, próximo a comércio e caiaques.",
+        "Destaques: às margens do Rio do Nunes; nenhuma distância de praia registrada."
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -131,22 +132,21 @@
         "Galeria e descrição do pátio e entorno natural."
       ]
     },
-    "custo_beneficio": {
-      "nota": 4.5,
+    "conservacao_limpeza": {
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 840 (R$ 168 por pessoa) deixam R$ 160 até o teto. O espaço externo e a cozinha justificam parte do preço, mas o foco fluvial, a privacidade reduzida e a falta de logística comprovada para praia marítima diminuem o valor para esta viagem.",
+      "justificativa": "Casa de campo simples, com pisos e revestimentos aparentemente funcionais, mobiliário de estilo antigo e acabamento modesto. O pátio parece útil e cuidado o suficiente, sem evidência fotográfica de deterioração grave; limpeza atual não é verificável.",
       "pontos_positivos": [
-        "Área externa útil para refeições e convivência",
-        "Dentro do orçamento"
+        "Pisos revestidos e banheiro com box",
+        "Varanda de aparência funcional"
       ],
       "pontos_negativos": [
-        "Preço relativamente próximo do teto diante das concessões",
-        "Acesso à praia marítima incerto"
+        "Mobiliário e decoração pouco refinados"
       ],
       "evidencias": [
-        "Reserva capturada: total R$ 840 para 5 hóspedes e 2 noites.",
-        "Galeria e descrição: varanda, um quarto e localização junto ao rio."
+        "Galeria: móveis tradicionais, cortinas, cozinha revestida e fachada azul.",
+        "Anúncio sem avaliações do imóvel."
       ]
     }
   },

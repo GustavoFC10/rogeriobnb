@@ -23,7 +23,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 137 por pessoa oferece margem de R$ 315 no orçamento e cozinha para refeições, com estrutura funcional. O preço é razoável, mas o quinto lugar de dormir e a conveniência do acesso ao mar ainda precisam de confirmação para sustentar uma vantagem clara.",
+      "pontos_positivos": [
+        "Margem de R$ 315",
+        "Cozinha e estacionamento"
+      ],
+      "pontos_negativos": [
+        "Quinto leito indefinido",
+        "Lazer simples"
+      ],
+      "evidencias": [
+        "Preço confirmado R$ 685",
+        "Descrição integral e fotos"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -42,22 +60,7 @@
         "Descrição integral da cozinha"
       ]
     },
-    "localizacao": {
-      "nota": 5.5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "A descrição integral identifica Nereidas, Guaratuba, e duas vagas, o que facilita deslocamentos de carro. O acesso a praia próxima é anunciado, mas não há distância nem percurso para avaliar retornos frequentes.",
-      "pontos_positivos": [
-        "Bairro Nereidas identificado na descrição",
-        "Duas vagas declaradas"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Descrição integral e texto complementar",
-        "Comodidade acesso à praia"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -76,7 +79,7 @@
         "Descrição integral: área livre, outras casas no terreno"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 4,
       "confianca": "medio",
       "provisorio": false,
@@ -95,24 +98,22 @@
         "Galeria: duas camas e quartos estreitos"
       ]
     },
-    "conservacao_estetica": {
+    "localizacao_entorno": {
       "nota": 5.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Os ambientes têm piso cerâmico e paredes uniformes, com aparência funcional e relativamente organizada. O mobiliário simples e colchões sem arrumação completa reduzem a sensação de acolhimento; o banheiro é básico.",
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A descrição integral identifica Nereidas, Guaratuba, e duas vagas, o que facilita deslocamentos de carro. O acesso a praia próxima é anunciado, mas não há distância nem percurso para avaliar retornos frequentes.",
       "pontos_positivos": [
-        "Piso e revestimentos aparentemente íntegros",
-        "Ambientes sem desordem relevante visível"
+        "Bairro Nereidas identificado na descrição",
+        "Duas vagas declaradas"
       ],
-      "pontos_negativos": [
-        "Acabamentos e mobiliário elementares",
-        "Quartos pouco preparados visualmente"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria: sala, quartos, banheiro e fachada cinza"
+        "Descrição integral e texto complementar",
+        "Comodidade acesso à praia"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -131,22 +132,21 @@
         "Comodidades: itens básicos incluem toalhas; descrição: não contém toalhas e higiene"
       ]
     },
-    "custo_beneficio": {
-      "nota": 6,
+    "conservacao_limpeza": {
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 137 por pessoa oferece margem de R$ 315 no orçamento e cozinha para refeições, com estrutura funcional. O preço é razoável, mas o quinto lugar de dormir e a conveniência do acesso ao mar ainda precisam de confirmação para sustentar uma vantagem clara.",
+      "justificativa": "Os ambientes têm piso cerâmico e paredes uniformes, com aparência funcional e relativamente organizada. O mobiliário simples e colchões sem arrumação completa reduzem a sensação de acolhimento; o banheiro é básico.",
       "pontos_positivos": [
-        "Margem de R$ 315",
-        "Cozinha e estacionamento"
+        "Piso e revestimentos aparentemente íntegros",
+        "Ambientes sem desordem relevante visível"
       ],
       "pontos_negativos": [
-        "Quinto leito indefinido",
-        "Lazer simples"
+        "Acabamentos e mobiliário elementares",
+        "Quartos pouco preparados visualmente"
       ],
       "evidencias": [
-        "Preço confirmado R$ 685",
-        "Descrição integral e fotos"
+        "Galeria: sala, quartos, banheiro e fachada cinza"
       ]
     }
   },

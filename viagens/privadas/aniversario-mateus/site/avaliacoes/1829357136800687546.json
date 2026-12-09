@@ -22,7 +22,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 1.000 (R$ 200 por pessoa) consome todo o orçamento. A praia a 100 m é uma vantagem concreta, mas o quarto único e a estrutura essencial sem climatização anunciada tornam o preço pouco atraente para cinco.",
+      "pontos_positivos": [
+        "Localização muito próxima do mar",
+        "Garagem e cozinha"
+      ],
+      "pontos_negativos": [
+        "Nenhuma margem orçamentária",
+        "Privacidade limitada e sofá-cama necessário"
+      ],
+      "evidencias": [
+        "Total capturado R$ 1.000, busca anterior R$ 800",
+        "Descrição e comodidades"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5,
       "confianca": "baixo",
       "provisorio": true,
@@ -41,22 +59,7 @@
         "Comentário relata organização e produtos básicos"
       ]
     },
-    "localizacao": {
-      "nota": 8.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Distância declarada de 100 metros do mar é muito favorável à rotina de praia e almoço no apartamento; uma vaga permite chegar e deixar o carro. Comércio e características do caminho não estão documentados.",
-      "pontos_positivos": [
-        "Mar a 100 m segundo descrição",
-        "Garagem exclusiva de uma vaga"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Descrição integral: praia de Guaratuba a 100 metros do mar e uma vaga",
-        "Comodidade: acesso à praia"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 5,
       "confianca": "baixo",
       "provisorio": true,
@@ -71,7 +74,7 @@
         "Descrição integral e lista de comodidades; galeria sem conteúdo visual útil"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -89,21 +92,22 @@
         "Descrição anuncia seis acomodações"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6.5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "O único relato descreve limpeza e boa organização, o que sustenta impressão favorável de cuidado, mas não permite avaliar acabamento, mobiliário ou estética.",
+    "localizacao_entorno": {
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Distância declarada de 100 metros do mar é muito favorável à rotina de praia e almoço no apartamento; uma vaga permite chegar e deixar o carro. Comércio e características do caminho não estão documentados.",
       "pontos_positivos": [
-        "Limpeza e organização elogiadas por hóspede"
+        "Mar a 100 m segundo descrição",
+        "Garagem exclusiva de uma vaga"
       ],
       "pontos_negativos": [],
       "evidencias": [
-        "Comentário de cinco estrelas: casa limpa e muito bem organizada",
-        "Galeria anexada em branco, sem fotos interpretáveis"
+        "Descrição integral: praia de Guaratuba a 100 metros do mar e uma vaga",
+        "Comodidade: acesso à praia"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -120,22 +124,18 @@
         "Descrição detalha camas e vaga"
       ]
     },
-    "custo_beneficio": {
-      "nota": 4.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "R$ 1.000 (R$ 200 por pessoa) consome todo o orçamento. A praia a 100 m é uma vantagem concreta, mas o quarto único e a estrutura essencial sem climatização anunciada tornam o preço pouco atraente para cinco.",
+    "conservacao_limpeza": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O único relato descreve limpeza e boa organização, o que sustenta impressão favorável de cuidado, mas não permite avaliar acabamento, mobiliário ou estética.",
       "pontos_positivos": [
-        "Localização muito próxima do mar",
-        "Garagem e cozinha"
+        "Limpeza e organização elogiadas por hóspede"
       ],
-      "pontos_negativos": [
-        "Nenhuma margem orçamentária",
-        "Privacidade limitada e sofá-cama necessário"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Total capturado R$ 1.000, busca anterior R$ 800",
-        "Descrição e comodidades"
+        "Comentário de cinco estrelas: casa limpa e muito bem organizada",
+        "Galeria anexada em branco, sem fotos interpretáveis"
       ]
     }
   },

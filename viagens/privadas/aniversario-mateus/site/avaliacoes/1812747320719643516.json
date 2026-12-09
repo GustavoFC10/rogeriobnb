@@ -20,7 +20,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 960 (R$ 192 por pessoa) utiliza quase todo o teto. A piscina privativa agrega valor real, mas distância, reparos e estrutura simples tornam o preço apenas razoável para o cenário, com margem de R$ 40.",
+      "pontos_positivos": [
+        "Piscina privativa e cozinha dentro do teto capturado"
+      ],
+      "pontos_negativos": [
+        "Margem de apenas R$ 40",
+        "Reparos e acesso irregular",
+        "Itens básicos não oferecidos"
+      ],
+      "evidencias": [
+        "Reserva: R$ 960, preço anterior de R$ 1.200",
+        "Descrição de distância e reparos",
+        "Galeria da piscina"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -41,25 +60,7 @@
         "Comodidades: ventilador, chuveiro externo, máquina de lavar"
       ]
     },
-    "localizacao": {
-      "nota": 5.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Os 1,5 km declarados até a praia tornam os retornos frequentes menos espontâneos, sobretudo com pertences de praia, e o acesso tem trechos irregulares. Comércio próximo e estacionamento mitigam parte da inconveniência.",
-      "pontos_positivos": [
-        "Mercados, farmácia e posto próximos segundo anfitrião",
-        "Estacionamento gratuito declarado"
-      ],
-      "pontos_negativos": [
-        "Praia a 1,5 km declarados",
-        "Rua com trechos irregulares"
-      ],
-      "evidencias": [
-        "Descrição integral: Shangrilã, 1,5 km da praia e acesso irregular",
-        "Comodidades: estacionamento"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -77,7 +78,7 @@
         "Descrição: piscina privativa"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -96,25 +97,25 @@
         "Galeria: quarto 1 e cama de casal"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 4.5,
+    "localizacao_entorno": {
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A cozinha tem piso e forro de aparência funcional e a piscina parece atraente nas imagens. O quarto mostra marcas nas paredes e mobiliário simples; o próprio anfitrião admite reparos pendentes, sem detalhar gravidade.",
+      "justificativa": "Os 1,5 km declarados até a praia tornam os retornos frequentes menos espontâneos, sobretudo com pertences de praia, e o acesso tem trechos irregulares. Comércio próximo e estacionamento mitigam parte da inconveniência.",
       "pontos_positivos": [
-        "Cozinha visualmente organizada",
-        "Piscina com água aparentemente límpida nas fotos"
+        "Mercados, farmácia e posto próximos segundo anfitrião",
+        "Estacionamento gratuito declarado"
       ],
       "pontos_negativos": [
-        "Marcas visíveis em paredes do quarto",
-        "Reparos pendentes explicitamente informados"
+        "Praia a 1,5 km declarados",
+        "Rua com trechos irregulares"
       ],
       "evidencias": [
-        "Galeria: quarto com marcas na parede e cozinha simples",
-        "Descrição integral: casa ainda precisa de alguns reparos"
+        "Descrição integral: Shangrilã, 1,5 km da praia e acesso irregular",
+        "Comodidades: estacionamento"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -133,23 +134,22 @@
         "Descrição integral e galeria"
       ]
     },
-    "custo_beneficio": {
-      "nota": 5,
+    "conservacao_limpeza": {
+      "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 960 (R$ 192 por pessoa) utiliza quase todo o teto. A piscina privativa agrega valor real, mas distância, reparos e estrutura simples tornam o preço apenas razoável para o cenário, com margem de R$ 40.",
+      "justificativa": "A cozinha tem piso e forro de aparência funcional e a piscina parece atraente nas imagens. O quarto mostra marcas nas paredes e mobiliário simples; o próprio anfitrião admite reparos pendentes, sem detalhar gravidade.",
       "pontos_positivos": [
-        "Piscina privativa e cozinha dentro do teto capturado"
+        "Cozinha visualmente organizada",
+        "Piscina com água aparentemente límpida nas fotos"
       ],
       "pontos_negativos": [
-        "Margem de apenas R$ 40",
-        "Reparos e acesso irregular",
-        "Itens básicos não oferecidos"
+        "Marcas visíveis em paredes do quarto",
+        "Reparos pendentes explicitamente informados"
       ],
       "evidencias": [
-        "Reserva: R$ 960, preço anterior de R$ 1.200",
-        "Descrição de distância e reparos",
-        "Galeria da piscina"
+        "Galeria: quarto com marcas na parede e cozinha simples",
+        "Descrição integral: casa ainda precisa de alguns reparos"
       ]
     }
   },

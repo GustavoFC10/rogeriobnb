@@ -13,8 +13,10 @@ export function packageData(path) {
   const directory = new URL(`${path}/`, root);
   if (!existsSync(directory)) return new Map();
   const result = new Map();
-  for (const group of readdirSync(directory, { withFileTypes: true })) {
-    if (!group.isDirectory() || !/^(lote_\d+|pendentes_sem_galeria)$/.test(group.name)) continue;
+  const groups = readdirSync(directory, { withFileTypes: true })
+    .sort((a, b) => Number(b.name === 'prontos') - Number(a.name === 'prontos'));
+  for (const group of groups) {
+    if (!group.isDirectory() || !/^(lote_\d+|pendentes_sem_galeria|prontos)$/.test(group.name)) continue;
     const groupPath = new URL(`${group.name}/`, directory);
     for (const { name: id } of readdirSync(groupPath, { withFileTypes: true })) {
       if (!/^\d+$/.test(id)) continue;

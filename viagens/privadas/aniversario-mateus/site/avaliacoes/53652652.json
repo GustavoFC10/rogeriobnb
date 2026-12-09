@@ -22,7 +22,23 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "A proximidade da praia, cozinha e quintal privativo entregam boa utilidade, mas R$ 980 (R$ 196 por pessoa) praticamente esgotam o orçamento para uma casa simples e sem enxoval.",
+      "pontos_positivos": [
+        "Boa adequação à rotina de praia e almoço"
+      ],
+      "pontos_negativos": [
+        "Folga de apenas R$ 20",
+        "Transporte de enxoval"
+      ],
+      "evidencias": [
+        "Total de R$ 980 no anúncio; praia a 300 m; quintal e cozinha declarados"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 7,
       "confianca": "alto",
       "provisorio": false,
@@ -41,25 +57,7 @@
         "Descrição e lista de comodidades; comentário de dezembro de 2023: ampla e arejada"
       ]
     },
-    "localizacao": {
-      "nota": 8,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "A praia a três quadras viabiliza retornos frequentes para almoço e banho; mercados e farmácia próximos resolvem o cotidiano. O centro depende de carro.",
-      "pontos_positivos": [
-        "Praia a 300 m declarados",
-        "Comércio próximo",
-        "Bairro descrito como tranquilo"
-      ],
-      "pontos_negativos": [
-        "Centro a cerca de 15 minutos de carro"
-      ],
-      "evidencias": [
-        "Descrição integral: três quadras, mercados, farmácia e centro a 15 minutos",
-        "Comentários elogiam tranquilidade; localização 4,4 no texto complementar"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 7.5,
       "confianca": "alto",
       "provisorio": false,
@@ -77,7 +75,7 @@
         "Descrição: quintal privativo murado; churrasqueira a carvão"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 7.5,
       "confianca": "alto",
       "provisorio": false,
@@ -96,25 +94,25 @@
         "Descrição: não fornece roupas de cama, mesa e banho"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6,
+    "localizacao_entorno": {
+      "nota": 8,
       "confianca": "alto",
       "provisorio": false,
-      "justificativa": "Casa modesta com móveis de padrão básico e acabamentos simples, mas organizada e sem sinais claros de deterioração importante. A limpeza é um ponto corroborado.",
+      "justificativa": "A praia a três quadras viabiliza retornos frequentes para almoço e banho; mercados e farmácia próximos resolvem o cotidiano. O centro depende de carro.",
       "pontos_positivos": [
-        "Banheiro com box",
-        "Ambientes organizados",
-        "Relatos consistentes de limpeza"
+        "Praia a 300 m declarados",
+        "Comércio próximo",
+        "Bairro descrito como tranquilo"
       ],
       "pontos_negativos": [
-        "Mobiliário e acabamentos modestos"
+        "Centro a cerca de 15 minutos de carro"
       ],
       "evidencias": [
-        "Galeria: pisos escuros, paredes simples, cozinha e banheiro funcionais",
-        "Limpeza 4,8; comentários de janeiro de 2025 e dezembro de 2023"
+        "Descrição integral: três quadras, mercados, farmácia e centro a 15 minutos",
+        "Comentários elogiam tranquilidade; localização 4,4 no texto complementar"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
@@ -133,20 +131,22 @@
         "Cinco anos de hospedagem; resposta em até um dia"
       ]
     },
-    "custo_beneficio": {
-      "nota": 6.5,
+    "conservacao_limpeza": {
+      "nota": 6,
       "confianca": "alto",
       "provisorio": false,
-      "justificativa": "A proximidade da praia, cozinha e quintal privativo entregam boa utilidade, mas R$ 980 (R$ 196 por pessoa) praticamente esgotam o orçamento para uma casa simples e sem enxoval.",
+      "justificativa": "Casa modesta com móveis de padrão básico e acabamentos simples, mas organizada e sem sinais claros de deterioração importante. A limpeza é um ponto corroborado.",
       "pontos_positivos": [
-        "Boa adequação à rotina de praia e almoço"
+        "Banheiro com box",
+        "Ambientes organizados",
+        "Relatos consistentes de limpeza"
       ],
       "pontos_negativos": [
-        "Folga de apenas R$ 20",
-        "Transporte de enxoval"
+        "Mobiliário e acabamentos modestos"
       ],
       "evidencias": [
-        "Total de R$ 980 no anúncio; praia a 300 m; quintal e cozinha declarados"
+        "Galeria: pisos escuros, paredes simples, cozinha e banheiro funcionais",
+        "Limpeza 4,8; comentários de janeiro de 2025 e dezembro de 2023"
       ]
     }
   },

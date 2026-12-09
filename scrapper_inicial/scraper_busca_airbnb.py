@@ -6,7 +6,7 @@ import argparse
 import json
 import math
 import re
-from datetime import date, datetime, timezone
+from datetime import date
 from pathlib import Path
 from tempfile import NamedTemporaryFile
 from urllib.parse import parse_qs, quote, urlencode, urlsplit
@@ -248,6 +248,7 @@ def main() -> None:
     parser.add_argument("--substituir", action="store_true", help="Substitui um arquivo de coleta existente.")
     args = parser.parse_args()
 
+    gravada = False
     try:
         if args.timeout < 1 or args.limite_paginas is not None and args.limite_paginas < 1:
             raise ValueError("Informe valores positivos para --timeout e --limite-paginas.")
@@ -269,36 +270,35 @@ def main() -> None:
             try:
                 pagina = browser.new_page(locale="pt-BR", viewport={"width": 1440, "height": 1000})
                 pagina.set_default_timeout(args.timeout)
-                for cidade in cidades:
+                for indice, cidade in enumerate(cidades, start=1):
                     ids, paginas, limitada = buscar_cidade(pagina, cidade, parametros, args.limite_paginas)
                     fontes.append({"cidade": cidade, "paginas": paginas, "anuncios": len(ids), "limitada": limitada})
-                    coletado_em = datetime.now(timezone.utc).isoformat()
                     for id_anuncio in ids:
-                        registro = imoveis.setdefault(id_anuncio, {
+                        imoveis.setdefault(id_anuncio, {
                             "airbnb_id": id_anuncio,
                             "url": f"{AIRBNB}/rooms/{id_anuncio}?{reserva}",
-                            "checkin": contexto["checkin"],
-                            "checkout": contexto["checkout"],
-                            "hospedes_consulta": contexto["hospedes"],
-                            "origem_busca": cidade,
-                            "origens_busca": [],
-                            "coletado_em": coletado_em,
                         })
-                        registro["origens_busca"].append(cidade)
+                    gravar_coleta(args.saida, {
+                        "metadados": {
+                            "local": viagem.get("local"),
+                            **contexto,
+                            "status": "concluida" if indice == len(cidades) else "parcial",
+                            "total_buscas_planejadas": len(cidades),
+                            "total_registros_unicos": len(imoveis),
+                            "buscas": fontes,
+                        },
+                        "imoveis": list(imoveis.values()),
+                    }, args.substituir or gravada)
+                    gravada = True
+                    print(f"{cidade} · {indice}/{len(cidades)} destinos · {len(imoveis)} imóveis únicos salvos em {args.saida}.", flush=True)
             finally:
                 browser.close()
         if not imoveis:
             raise ValueError("As buscas terminaram sem links de imóveis.")
-        gravar_coleta(args.saida, {
-            "metadados": {
-                "local": viagem.get("local"),
-                **contexto,
-                "total_registros_unicos": len(imoveis),
-                "buscas": fontes,
-            },
-            "imoveis": list(imoveis.values()),
-        }, args.substituir)
-        print(f"{len(imoveis)} imóveis únicos em {args.saida}.")
+        print(f"Coleta concluída com {len(imoveis)} imóveis únicos.")
+    except KeyboardInterrupt:
+        mensagem = f" Coleta parcial disponível em {args.saida}." if gravada else ""
+        parser.exit(130, f"Coleta interrompida.{mensagem}\n")
     except (ValueError, OSError, PlaywrightError) as erro:
         parser.exit(1, f"Falha na coleta: {erro}\n")
 

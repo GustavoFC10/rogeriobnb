@@ -4,14 +4,14 @@ import { useLocation, useSearchParams } from 'react-router';
 import AmenityFilters, { amenitiesFromParams, matchingFilters } from './AmenityFilters';
 import { ListingCard, PageTitle } from './components';
 import { amenityLabels } from './data/amenities.mjs';
-import { classificationOf, sortByClassification } from './data/catalogo';
+import { costBenefitOf, sortByClassification, sortByCostBenefit } from './data/catalogo';
 import { useTrip } from './data/viagens';
 
 const PAGE_SIZE = 12;
 const catalogKeys = ['ordem', 'direcao', 'pagina', 'busca', 'cidade', 'caso-especial', ...Object.keys(amenityLabels)];
 const normalize = (text) => text.toLocaleLowerCase('pt-BR').normalize('NFD').replace(/\p{Diacritic}/gu, '');
 
-const overallOrder = { id: 'nota-geral', label: 'Nota geral', value: (item) => classificationOf(item)?.pontuacao_geral };
+const overallOrder = { id: 'nota-geral', label: 'Custo-benefício', value: costBenefitOf };
 const priceOrder = { id: 'preco', label: 'Preço total', value: (item) => item.price };
 
 const otherSorting = {
@@ -115,7 +115,8 @@ export default function Catalog() {
   const DirectionIcon = ascending ? ArrowUp : ArrowDown;
 
   const compare = activeOrder
-    ? (a, b) => compareValues(activeOrder.value(a), activeOrder.value(b), ascending) || compareValues(a.price, b.price, true)
+    ? (a, b) => compareValues(activeOrder.value(a), activeOrder.value(b), ascending) ||
+        (activeOrder === overallOrder ? sortByCostBenefit(a, b) : compareValues(a.price, b.price, true))
     : otherSorting[order];
   const filtered = matchingFilters(available, filters, activeCase).sort(compare);
   const pages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));

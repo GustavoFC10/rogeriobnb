@@ -19,7 +19,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "R$ 178,40 por pessoa e R$ 108 de margem podem ser razoáveis pela climatização, banheiros e churrasqueira declarados. A caminhada até a praia e a incerteza sobre o espaço e camas restringem a vantagem demonstrada.",
+      "pontos_positivos": [
+        "Ar-condicionado e dois banheiros",
+        "Churrasqueira declarada"
+      ],
+      "pontos_negativos": [
+        "Acesso demorado à praia",
+        "Qualidade física sem verificação"
+      ],
+      "evidencias": [
+        "Quadro de reserva R$ 892",
+        "Descrição, comodidades e destaque de praia"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 6,
       "confianca": "baixo",
       "provisorio": true,
@@ -39,7 +57,41 @@
         "Dois comentários positivos genéricos"
       ]
     },
-    "localizacao": {
+    "convivencia_lazer": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Churrasqueira e área externa declaradas dão potencial à resenha, com sala e TV para complementar. Faltam evidências sobre cobertura, assentos e dimensão que sustentem nota de espaço coletivo superior.",
+      "pontos_positivos": [
+        "Churrasqueira e área externa declaradas",
+        "Sala de estar e TV"
+      ],
+      "pontos_negativos": [
+        "Utilidade da área para cinco não verificável"
+      ],
+      "evidencias": [
+        "Descrição integral e destaque de churrasqueira",
+        "Lista de comodidades"
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Dois quartos e dois banheiros, um em suíte, favorecem privacidade e banhos simultâneos. Contudo, apenas duas camas são anunciadas e o arranjo para cinco não está descrito, impedindo assegurar descanso sem improvisação.",
+      "pontos_positivos": [
+        "Dois quartos",
+        "Dois banheiros, um em suíte"
+      ],
+      "pontos_negativos": [
+        "Tipos e capacidade das duas camas desconhecidos"
+      ],
+      "evidencias": [
+        "Cabeçalho e descrição integral",
+        "Distribuição de camas ausente"
+      ]
+    },
+    "localizacao_entorno": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -59,53 +111,7 @@
         "Avaliação 1"
       ]
     },
-    "lazer_convivencia": {
-      "nota": 6,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "Churrasqueira e área externa declaradas dão potencial à resenha, com sala e TV para complementar. Faltam evidências sobre cobertura, assentos e dimensão que sustentem nota de espaço coletivo superior.",
-      "pontos_positivos": [
-        "Churrasqueira e área externa declaradas",
-        "Sala de estar e TV"
-      ],
-      "pontos_negativos": [
-        "Utilidade da área para cinco não verificável"
-      ],
-      "evidencias": [
-        "Descrição integral e destaque de churrasqueira",
-        "Lista de comodidades"
-      ]
-    },
-    "capacidade_distribuicao": {
-      "nota": 5.5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "Dois quartos e dois banheiros, um em suíte, favorecem privacidade e banhos simultâneos. Contudo, apenas duas camas são anunciadas e o arranjo para cinco não está descrito, impedindo assegurar descanso sem improvisação.",
-      "pontos_positivos": [
-        "Dois quartos",
-        "Dois banheiros, um em suíte"
-      ],
-      "pontos_negativos": [
-        "Tipos e capacidade das duas camas desconhecidos"
-      ],
-      "evidencias": [
-        "Cabeçalho e descrição integral",
-        "Distribuição de camas ausente"
-      ]
-    },
-    "conservacao_estetica": {
-      "nota": null,
-      "confianca": "insuficiente",
-      "provisorio": true,
-      "justificativa": "A galeria fornecida está vazia de fotografias do imóvel e os dois comentários não descrevem limpeza, acabamento ou conservação. Não há base mínima para atribuir nota.",
-      "pontos_positivos": [],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Captura visual em branco com rodapé do site",
-        "Comentários genéricos"
-      ]
-    },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -125,22 +131,16 @@
         "Descrição e cabeçalho"
       ]
     },
-    "custo_beneficio": {
-      "nota": 5.5,
-      "confianca": "baixo",
+    "conservacao_limpeza": {
+      "nota": null,
+      "confianca": "insuficiente",
       "provisorio": true,
-      "justificativa": "R$ 178,40 por pessoa e R$ 108 de margem podem ser razoáveis pela climatização, banheiros e churrasqueira declarados. A caminhada até a praia e a incerteza sobre o espaço e camas restringem a vantagem demonstrada.",
-      "pontos_positivos": [
-        "Ar-condicionado e dois banheiros",
-        "Churrasqueira declarada"
-      ],
-      "pontos_negativos": [
-        "Acesso demorado à praia",
-        "Qualidade física sem verificação"
-      ],
+      "justificativa": "A galeria fornecida está vazia de fotografias do imóvel e os dois comentários não descrevem limpeza, acabamento ou conservação. Não há base mínima para atribuir nota.",
+      "pontos_positivos": [],
+      "pontos_negativos": [],
       "evidencias": [
-        "Quadro de reserva R$ 892",
-        "Descrição, comodidades e destaque de praia"
+        "Captura visual em branco com rodapé do site",
+        "Comentários genéricos"
       ]
     }
   },

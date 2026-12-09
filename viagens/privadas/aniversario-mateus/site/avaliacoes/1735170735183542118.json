@@ -20,7 +20,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 991 (R$ 198,20 por pessoa) deixam apenas R$ 9 do teto. A praia anunciada a pé, churrasqueira e três camas sustentam um preço razoável, mas a estrutura simples e as incertezas não justificam avaliação elevada de valor.",
+      "pontos_positivos": [
+        "Possibilidade de ir à praia a pé e cozinhar no local",
+        "Churrasqueira e três camas"
+      ],
+      "pontos_negativos": [
+        "Margem de R$ 9",
+        "Sem climatização anunciada e histórico próprio"
+      ],
+      "evidencias": [
+        "Reserva: R$ 991; destaque de praia a dez minutos a pé",
+        "Galeria e lista de comodidades"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -39,22 +57,7 @@
         "Lista de comodidades e capacidade"
       ]
     },
-    "localizacao": {
-      "nota": 7,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "O destaque informa Praia do Leste a cerca de dez minutos a pé, favorável a retornos para almoço e banho. A localização do anúncio é Matinhos, mas o trajeto, o balneário e os serviços não estão detalhados.",
-      "pontos_positivos": [
-        "Praia a dez minutos a pé segundo destaque",
-        "Estacionamento gratuito"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Texto complementar: destaque de dez minutos a pé da Praia do Leste",
-        "Comodidades: acesso à praia e estacionamento"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -73,7 +76,7 @@
         "Comodidades: churrasqueira, Wi-Fi; TV não inclusa"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": true,
@@ -91,23 +94,22 @@
         "Seção onde dormir: três camas de casal sob um quarto; galeria mostra três arranjos de cama"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5.5,
+    "localizacao_entorno": {
+      "nota": 7,
       "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A casa tem apresentação simples, com mobiliário heterogêneo e acabamentos básicos, sem sinais inequívocos de degradação grave nas imagens. O banheiro pequeno e alguns elementos de organização improvisada reduzem a impressão de cuidado refinado.",
+      "provisorio": true,
+      "justificativa": "O destaque informa Praia do Leste a cerca de dez minutos a pé, favorável a retornos para almoço e banho. A localização do anúncio é Matinhos, mas o trajeto, o balneário e os serviços não estão detalhados.",
       "pontos_positivos": [
-        "Pisos revestidos e fachada cercada",
-        "Ambientes aparentemente funcionais"
+        "Praia a dez minutos a pé segundo destaque",
+        "Estacionamento gratuito"
       ],
-      "pontos_negativos": [
-        "Acabamentos e mobiliário básicos"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria: paredes claras, cozinha simples, cortinas e banheiro compacto"
+        "Texto complementar: destaque de dez minutos a pé da Praia do Leste",
+        "Comodidades: acesso à praia e estacionamento"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -125,22 +127,20 @@
         "Texto complementar e lista de comodidades; galeria"
       ]
     },
-    "custo_beneficio": {
+    "conservacao_limpeza": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 991 (R$ 198,20 por pessoa) deixam apenas R$ 9 do teto. A praia anunciada a pé, churrasqueira e três camas sustentam um preço razoável, mas a estrutura simples e as incertezas não justificam avaliação elevada de valor.",
+      "justificativa": "A casa tem apresentação simples, com mobiliário heterogêneo e acabamentos básicos, sem sinais inequívocos de degradação grave nas imagens. O banheiro pequeno e alguns elementos de organização improvisada reduzem a impressão de cuidado refinado.",
       "pontos_positivos": [
-        "Possibilidade de ir à praia a pé e cozinhar no local",
-        "Churrasqueira e três camas"
+        "Pisos revestidos e fachada cercada",
+        "Ambientes aparentemente funcionais"
       ],
       "pontos_negativos": [
-        "Margem de R$ 9",
-        "Sem climatização anunciada e histórico próprio"
+        "Acabamentos e mobiliário básicos"
       ],
       "evidencias": [
-        "Reserva: R$ 991; destaque de praia a dez minutos a pé",
-        "Galeria e lista de comodidades"
+        "Galeria: paredes claras, cozinha simples, cortinas e banheiro compacto"
       ]
     }
   },

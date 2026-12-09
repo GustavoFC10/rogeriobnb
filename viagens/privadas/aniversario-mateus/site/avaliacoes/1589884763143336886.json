@@ -21,7 +21,27 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 800 (R$ 160 por pessoa) deixam R$ 200 de folga e compram sobretudo conveniência excepcional para ir à praia e adquirir ingredientes. A infraestrutura básica e a necessidade de levar roupa de cama impedem considerar a oferta extraordinária.",
+      "pontos_positivos": [
+        "Acesso muito prático à praia e comércio",
+        "Folga de R$ 200",
+        "Cozinha para economizar em refeições"
+      ],
+      "pontos_negativos": [
+        "Conforto e lazer modestos",
+        "Enxoval próprio"
+      ],
+      "evidencias": [
+        "Reserva: total R$ 800 para cinco, duas noites",
+        "Texto complementar: acesso à areia e mercado",
+        "Galeria: ambientes básicos"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -43,26 +63,7 @@
         "Texto complementar: hóspede relata casa arejada"
       ]
     },
-    "localizacao": {
-      "nota": 9,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "A distância de 50 m declarada é corroborada pelo hóspede que chegou à areia em menos de dois minutos e comprou mantimentos e gelo ao lado. Isso permite idas e voltas espontâneas, almoço em casa e pouco uso do carro. Os 20 minutos até a Praia de Guaratuba parecem referir-se a outro ponto, sem identificação conclusiva.",
-      "pontos_positivos": [
-        "Praia acessível em caminhada muito curta",
-        "Minimercado e conveniência ao lado relatados",
-        "Padaria e comércio próximos declarados",
-        "Estacionamento gratuito"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Título: 50 m da praia",
-        "Texto complementar: Cleiton relata menos de dois minutos até a areia e comércio ao lado",
-        "Descrição integral: padaria próxima",
-        "Destaque: 20 minutos até Praia de Guaratuba"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -81,7 +82,7 @@
         "Comodidades: TV e Wi-Fi"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -99,24 +100,26 @@
         "Galeria: quarto 1"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5.5,
-      "confianca": "medio",
+    "localizacao_entorno": {
+      "nota": 9,
+      "confianca": "alto",
       "provisorio": false,
-      "justificativa": "Pisos cerâmicos e mobiliário simples de aspecto usado, mas ambientes arrumados e sem sinais inequívocos de deterioração grave. Comentários de limpeza corroboram conservação funcional.",
+      "justificativa": "A distância de 50 m declarada é corroborada pelo hóspede que chegou à areia em menos de dois minutos e comprou mantimentos e gelo ao lado. Isso permite idas e voltas espontâneas, almoço em casa e pouco uso do carro. Os 20 minutos até a Praia de Guaratuba parecem referir-se a outro ponto, sem identificação conclusiva.",
       "pontos_positivos": [
-        "Ambientes organizados",
-        "Limpeza elogiada"
+        "Praia acessível em caminhada muito curta",
+        "Minimercado e conveniência ao lado relatados",
+        "Padaria e comércio próximos declarados",
+        "Estacionamento gratuito"
       ],
-      "pontos_negativos": [
-        "Acabamentos antigos e móveis simples"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria: pisos, sofá coberto, armários e camas",
-        "Texto complementar: Aline e Cleiton elogiam limpeza"
+        "Título: 50 m da praia",
+        "Texto complementar: Cleiton relata menos de dois minutos até a areia e comércio ao lado",
+        "Descrição integral: padaria próxima",
+        "Destaque: 20 minutos até Praia de Guaratuba"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -134,24 +137,21 @@
         "Anfitrião: 11 meses, responde em alguns dias ou mais"
       ]
     },
-    "custo_beneficio": {
-      "nota": 7,
+    "conservacao_limpeza": {
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 800 (R$ 160 por pessoa) deixam R$ 200 de folga e compram sobretudo conveniência excepcional para ir à praia e adquirir ingredientes. A infraestrutura básica e a necessidade de levar roupa de cama impedem considerar a oferta extraordinária.",
+      "justificativa": "Pisos cerâmicos e mobiliário simples de aspecto usado, mas ambientes arrumados e sem sinais inequívocos de deterioração grave. Comentários de limpeza corroboram conservação funcional.",
       "pontos_positivos": [
-        "Acesso muito prático à praia e comércio",
-        "Folga de R$ 200",
-        "Cozinha para economizar em refeições"
+        "Ambientes organizados",
+        "Limpeza elogiada"
       ],
       "pontos_negativos": [
-        "Conforto e lazer modestos",
-        "Enxoval próprio"
+        "Acabamentos antigos e móveis simples"
       ],
       "evidencias": [
-        "Reserva: total R$ 800 para cinco, duas noites",
-        "Texto complementar: acesso à areia e mercado",
-        "Galeria: ambientes básicos"
+        "Galeria: pisos, sofá coberto, armários e camas",
+        "Texto complementar: Aline e Cleiton elogiam limpeza"
       ]
     }
   },

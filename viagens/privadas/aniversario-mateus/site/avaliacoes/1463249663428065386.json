@@ -18,7 +18,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 810 (R$ 162 por pessoa) deixa R$ 190 de margem e oferece cozinha, estacionamento e descanso adequados; o acesso à praia e a convivência pouco diferenciada limitam o valor para este roteiro.",
+      "pontos_positivos": [
+        "Desconto confirmado de R$ 240",
+        "Margem de R$ 190"
+      ],
+      "pontos_negativos": [
+        "Pouco lazer próprio",
+        "Possíveis deslocamentos adicionais até a praia"
+      ],
+      "evidencias": [
+        "Reserva: total R$ 810 para cinco e duas noites",
+        "Descrição e galeria"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 6,
       "confianca": "alto",
       "provisorio": false,
@@ -39,24 +57,7 @@
         "Galeria: cozinha compacta, mesa e box"
       ]
     },
-    "localizacao": {
-      "nota": 5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Boa base urbana para compras e refeições, mas a conveniência para idas e voltas à praia não está demonstrada. A centralidade comercial não equivale a localização de balneário.",
-      "pontos_positivos": [
-        "Mercado, padarias e restaurantes próximos",
-        "Garagem"
-      ],
-      "pontos_negativos": [
-        "Acesso à praia não estabelecido para o roteiro"
-      ],
-      "evidencias": [
-        "Descrição: Hiper Condor próximo, centro a 1 km, Porto a 2 km, Rocio a 1,8 km",
-        "Comentário sobre proximidade do porto e centro"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 4.5,
       "confianca": "alto",
       "provisorio": false,
@@ -74,7 +75,7 @@
         "Descrição: festas proibidas"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 5.5,
       "confianca": "alto",
       "provisorio": false,
@@ -92,24 +93,24 @@
         "Galeria: dois quartos e banheiro"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6,
-      "confianca": "alto",
+    "localizacao_entorno": {
+      "nota": 5,
+      "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Interior simples, organizado e de aspecto cuidado, com acabamentos convencionais; banheiro e área de serviço têm aparência mais básica. Há ressalva concreta de limpeza.",
+      "justificativa": "Boa base urbana para compras e refeições, mas a conveniência para idas e voltas à praia não está demonstrada. A centralidade comercial não equivale a localização de balneário.",
       "pontos_positivos": [
-        "Piso e mobiliário aparentemente funcionais",
-        "Relatos de camas limpas e ambiente cuidado"
+        "Mercado, padarias e restaurantes próximos",
+        "Garagem"
       ],
       "pontos_negativos": [
-        "Hóspede sugere melhorar limpeza do banheiro e detalhes"
+        "Acesso à praia não estabelecido para o roteiro"
       ],
       "evidencias": [
-        "Galeria: piso cerâmico, mobiliário doméstico, área de serviço e banheiro",
-        "Avaliações de julho e agosto de 2026"
+        "Descrição: Hiper Condor próximo, centro a 1 km, Porto a 2 km, Rocio a 1,8 km",
+        "Comentário sobre proximidade do porto e centro"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 7.5,
       "confianca": "alto",
       "provisorio": false,
@@ -127,22 +128,21 @@
         "Quatro comentários capturados, um com ressalva de limpeza"
       ]
     },
-    "custo_beneficio": {
-      "nota": 5.5,
-      "confianca": "medio",
+    "conservacao_limpeza": {
+      "nota": 6,
+      "confianca": "alto",
       "provisorio": false,
-      "justificativa": "R$ 810 (R$ 162 por pessoa) deixa R$ 190 de margem e oferece cozinha, estacionamento e descanso adequados; o acesso à praia e a convivência pouco diferenciada limitam o valor para este roteiro.",
+      "justificativa": "Interior simples, organizado e de aspecto cuidado, com acabamentos convencionais; banheiro e área de serviço têm aparência mais básica. Há ressalva concreta de limpeza.",
       "pontos_positivos": [
-        "Desconto confirmado de R$ 240",
-        "Margem de R$ 190"
+        "Piso e mobiliário aparentemente funcionais",
+        "Relatos de camas limpas e ambiente cuidado"
       ],
       "pontos_negativos": [
-        "Pouco lazer próprio",
-        "Possíveis deslocamentos adicionais até a praia"
+        "Hóspede sugere melhorar limpeza do banheiro e detalhes"
       ],
       "evidencias": [
-        "Reserva: total R$ 810 para cinco e duas noites",
-        "Descrição e galeria"
+        "Galeria: piso cerâmico, mobiliário doméstico, área de serviço e banheiro",
+        "Avaliações de julho e agosto de 2026"
       ]
     }
   },

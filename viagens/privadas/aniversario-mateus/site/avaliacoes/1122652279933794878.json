@@ -20,7 +20,27 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 995 (R$ 199 por pessoa) consome praticamente todo o teto, deixando apenas R$ 5. A localização favorece a praia, mas o espaço básico, a distribuição de camas indefinida e a manutenção relatada não sustentam uma oferta particularmente vantajosa nesse valor.",
+      "pontos_positivos": [
+        "Acesso à praia e serviços anunciado a pé",
+        "Cozinha e estacionamento declarados"
+      ],
+      "pontos_negativos": [
+        "Margem de apenas R$ 5 no teto",
+        "Possíveis despesas com enxoval e itens básicos",
+        "Pouca estrutura de lazer documentada e risco de manutenção"
+      ],
+      "evidencias": [
+        "Reserva: total R$ 995 para cinco e duas noites",
+        "Comodidades e avaliações de hóspedes",
+        "Galeria de interior compacto"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -40,26 +60,7 @@
         "Comodidades e comentários de janeiro de 2026 e janeiro de 2025"
       ]
     },
-    "localizacao": {
-      "nota": 8,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A localização anunciada perto da praia central e de serviços, com estimativa de dez minutos a pé até a Praia Brava, favorece a rotina de retornar para almoço e banho. A nota de localização dos hóspedes é favorável; o trajeto e endereço exatos permanecem sem verificação.",
-      "pontos_positivos": [
-        "Praia e comércio próximos segundo descrição",
-        "Destaque indica cerca de dez minutos a pé até Praia Brava de Caiobá",
-        "Estacionamento declarado"
-      ],
-      "pontos_negativos": [
-        "Trajeto e endereço exatos não capturados",
-        "Descrição e destaque usam referências diferentes de praia"
-      ],
-      "evidencias": [
-        "Descrição integral e destaques",
-        "Texto complementar: localização 4,8/5 e temas de localização mencionados"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -77,7 +78,7 @@
         "Texto complementar: pousada com apartamentos e suítes; destaque de pátio"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -97,27 +98,26 @@
         "Comentário de janeiro de 2025"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 4.5,
+    "localizacao_entorno": {
+      "nota": 8,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "O piso, a bancada e a área externa parecem simples e organizados, mas o relato de cupins nas portas e sujeira recorrente durante uma estadia é uma ressalva concreta. Não há evidência de que o problema permaneça ou tenha sido reparado.",
+      "justificativa": "A localização anunciada perto da praia central e de serviços, com estimativa de dez minutos a pé até a Praia Brava, favorece a rotina de retornar para almoço e banho. A nota de localização dos hóspedes é favorável; o trajeto e endereço exatos permanecem sem verificação.",
       "pontos_positivos": [
-        "Piso e bancada aparentemente íntegros",
-        "Fachada e jardim visualmente cuidados",
-        "Relato de ambiente simples e agradável"
+        "Praia e comércio próximos segundo descrição",
+        "Destaque indica cerca de dez minutos a pé até Praia Brava de Caiobá",
+        "Estacionamento declarado"
       ],
       "pontos_negativos": [
-        "Relato de cupins danificando portas e gerando sujeira",
-        "Cobertura visual pequena para avaliar conservação geral"
+        "Trajeto e endereço exatos não capturados",
+        "Descrição e destaque usam referências diferentes de praia"
       ],
       "evidencias": [
-        "Galeria: interior, quarto e exterior",
-        "Comentário de janeiro de 2026 sobre cupins",
-        "Limpeza 4,2/5 no texto complementar"
+        "Descrição integral e destaques",
+        "Texto complementar: localização 4,8/5 e temas de localização mencionados"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -137,24 +137,24 @@
         "Comodidades e galeria"
       ]
     },
-    "custo_beneficio": {
+    "conservacao_limpeza": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 995 (R$ 199 por pessoa) consome praticamente todo o teto, deixando apenas R$ 5. A localização favorece a praia, mas o espaço básico, a distribuição de camas indefinida e a manutenção relatada não sustentam uma oferta particularmente vantajosa nesse valor.",
+      "justificativa": "O piso, a bancada e a área externa parecem simples e organizados, mas o relato de cupins nas portas e sujeira recorrente durante uma estadia é uma ressalva concreta. Não há evidência de que o problema permaneça ou tenha sido reparado.",
       "pontos_positivos": [
-        "Acesso à praia e serviços anunciado a pé",
-        "Cozinha e estacionamento declarados"
+        "Piso e bancada aparentemente íntegros",
+        "Fachada e jardim visualmente cuidados",
+        "Relato de ambiente simples e agradável"
       ],
       "pontos_negativos": [
-        "Margem de apenas R$ 5 no teto",
-        "Possíveis despesas com enxoval e itens básicos",
-        "Pouca estrutura de lazer documentada e risco de manutenção"
+        "Relato de cupins danificando portas e gerando sujeira",
+        "Cobertura visual pequena para avaliar conservação geral"
       ],
       "evidencias": [
-        "Reserva: total R$ 995 para cinco e duas noites",
-        "Comodidades e avaliações de hóspedes",
-        "Galeria de interior compacto"
+        "Galeria: interior, quarto e exterior",
+        "Comentário de janeiro de 2026 sobre cupins",
+        "Limpeza 4,2/5 no texto complementar"
       ]
     }
   },

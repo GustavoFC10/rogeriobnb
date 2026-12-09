@@ -24,7 +24,24 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 4,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 744 (R$ 148,80 por pessoa) são cobrados apenas pelo espaço, sem barracas e acessórios. A localização marítima é valiosa, mas equipamentos próprios, travessia e estrutura coletiva com ressalvas diminuem muito a vantagem.",
+      "pontos_positivos": [
+        "Localização beira-mar",
+        "R$ 256 de folga nominal na hospedagem"
+      ],
+      "pontos_negativos": [
+        "Possíveis custos de equipamento e transporte",
+        "Estrutura de camping sem leitos fornecidos"
+      ],
+      "evidencias": [
+        "Preço total capturado R$ 744; cobrança por pessoa; descrição sem barracas"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 3,
       "confianca": "medio",
       "provisorio": true,
@@ -44,25 +61,7 @@
         "Avaliação de fevereiro de 2024: manutenção e higiene inadequadas"
       ]
     },
-    "localizacao": {
-      "nota": 8.5,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "A posição à beira da Praia Grande é especialmente favorável a retornos frequentes, com outra praia acessível pela costa. A caminhada de 20 minutos aos mercados dificulta compras e o transporte de bagagem exige organização.",
-      "pontos_positivos": [
-        "Beira-mar com entrada pela praia",
-        "Praia do Miguel a cerca de dez minutos segundo destaque",
-        "Trapiche de Brasília a vinte minutos a pé"
-      ],
-      "pontos_negativos": [
-        "Mercadinhos a vinte minutos a pé",
-        "Transporte de bagagens pode exigir serviço contratado"
-      ],
-      "evidencias": [
-        "Descrição integral e galeria com entrada e praia; comentário de janeiro de 2025 confirma praia a poucos metros"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": true,
@@ -81,7 +80,7 @@
         "Comentário de fevereiro de 2024 critica mesas e cadeiras"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 2.5,
       "confianca": "alto",
       "provisorio": false,
@@ -100,25 +99,25 @@
         "Galeria: barracas de campistas; cabeçalho informa 15 hóspedes e uma cama"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 3.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "A proposta colorida e natural tem apelo, mas instalações de aparência básica e um relato específico de sujeira e desgaste comprometem a confiança na conservação. Comentários positivos não demonstram que todos os problemas foram corrigidos.",
+    "localizacao_entorno": {
+      "nota": 8.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "A posição à beira da Praia Grande é especialmente favorável a retornos frequentes, com outra praia acessível pela costa. A caminhada de 20 minutos aos mercados dificulta compras e o transporte de bagagem exige organização.",
       "pontos_positivos": [
-        "Área arborizada e ambientação colorida",
-        "Relato de janeiro de 2024 elogia limpeza"
+        "Beira-mar com entrada pela praia",
+        "Praia do Miguel a cerca de dez minutos segundo destaque",
+        "Trapiche de Brasília a vinte minutos a pé"
       ],
       "pontos_negativos": [
-        "Reclamação grave sobre geladeiras, banheiro e mesas",
-        "Acabamentos e mobiliário básicos"
+        "Mercadinhos a vinte minutos a pé",
+        "Transporte de bagagens pode exigir serviço contratado"
       ],
       "evidencias": [
-        "Galeria: cozinha coletiva, banheiro simples e mesas",
-        "Limpeza 3,8; avaliação de fevereiro de 2024 de duas estrelas; comentário favorável de julho de 2026"
+        "Descrição integral e galeria com entrada e praia; comentário de janeiro de 2025 confirma praia a poucos metros"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": true,
@@ -138,21 +137,22 @@
         "Descrição promete chuveiros quentes; lista de indisponíveis inclui água quente"
       ]
     },
-    "custo_beneficio": {
-      "nota": 4,
+    "conservacao_limpeza": {
+      "nota": 3.5,
       "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "R$ 744 (R$ 148,80 por pessoa) são cobrados apenas pelo espaço, sem barracas e acessórios. A localização marítima é valiosa, mas equipamentos próprios, travessia e estrutura coletiva com ressalvas diminuem muito a vantagem.",
+      "provisorio": true,
+      "justificativa": "A proposta colorida e natural tem apelo, mas instalações de aparência básica e um relato específico de sujeira e desgaste comprometem a confiança na conservação. Comentários positivos não demonstram que todos os problemas foram corrigidos.",
       "pontos_positivos": [
-        "Localização beira-mar",
-        "R$ 256 de folga nominal na hospedagem"
+        "Área arborizada e ambientação colorida",
+        "Relato de janeiro de 2024 elogia limpeza"
       ],
       "pontos_negativos": [
-        "Possíveis custos de equipamento e transporte",
-        "Estrutura de camping sem leitos fornecidos"
+        "Reclamação grave sobre geladeiras, banheiro e mesas",
+        "Acabamentos e mobiliário básicos"
       ],
       "evidencias": [
-        "Preço total capturado R$ 744; cobrança por pessoa; descrição sem barracas"
+        "Galeria: cozinha coletiva, banheiro simples e mesas",
+        "Limpeza 3,8; avaliação de fevereiro de 2024 de duas estrelas; comentário favorável de julho de 2026"
       ]
     }
   },

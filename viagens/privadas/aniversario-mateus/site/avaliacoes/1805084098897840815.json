@@ -20,104 +20,6 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
-      "nota": 4.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "O ambiente integrado dispõe de sofá amplo, mesa de bancos e cozinha com geladeira, adequados a refeições simples. A ausência declarada de água quente e Wi-Fi é uma concessão importante, e o conforto térmico e os banheiros não estão demonstrados.",
-      "pontos_positivos": [
-        "Sofá amplo e mesa comprida",
-        "Cozinha com geladeira e utensílios básicos declarados"
-      ],
-      "pontos_negativos": [
-        "Água quente e Wi-Fi não oferecidos",
-        "Conforto térmico sem comprovação; ar-condicionado não oferecido"
-      ],
-      "evidencias": [
-        "Galeria: sala integrada com tijolos aparentes, cozinha e mesa de bancos",
-        "Lista de indisponíveis: água quente, Wi-Fi e ar-condicionado"
-      ]
-    },
-    "localizacao": {
-      "nota": 5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "A posição à beira d’água em Paranaguá favorece contemplação e passeios, mas não comprova acesso fácil à praia de banho ou ao comércio. A utilidade para idas e voltas frequentes permanece indeterminada.",
-      "pontos_positivos": [
-        "Orla declarada e vista de água nas imagens"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Texto complementar: Paranaguá e na beira da água",
-        "Galeria: vista de água a partir de varanda"
-      ]
-    },
-    "lazer_convivencia": {
-      "nota": 6,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Sofá grande, mesa comprida e varanda com vista oferecem espaços interessantes para conversa e descanso. O quintal verde amplia a experiência visual, mas sua utilização exclusiva e a possibilidade de lazer junto à água não foram esclarecidas.",
-      "pontos_positivos": [
-        "Mesa de bancos e sofá grande",
-        "Varanda com vista de água",
-        "Móveis externos declarados"
-      ],
-      "pontos_negativos": [
-        "Equipamentos de lazer específicos pouco documentados"
-      ],
-      "evidencias": [
-        "Galeria: sala integrada, varanda e vegetação",
-        "Comodidades: TV e móveis externos"
-      ]
-    },
-    "capacidade_distribuicao": {
-      "nota": 7,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "Três quartos, seis camas e dois banheiros anunciados sugerem uma distribuição confortável para cinco, sem necessidade aparente de improvisos pelo número de camas. A falta de fotos dos dormitórios impede confirmar tipos, qualidade e circulação.",
-      "pontos_positivos": [
-        "Três quartos e seis camas declarados",
-        "Dois banheiros declarados"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Texto complementar: 8 hóspedes, 3 quartos, 6 camas, 2 banheiros",
-        "Galeria sem visão dos dormitórios e banheiros"
-      ]
-    },
-    "conservacao_estetica": {
-      "nota": 5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "O tijolo aparente e a madeira conferem aspecto rústico, com piso interno aparentemente utilizável. Há objetos dispersos e acabamento bastante simples, mas não se comprovam defeitos estruturais pelas fotos.",
-      "pontos_positivos": [
-        "Estética rústica coerente",
-        "Piso cerâmico interno"
-      ],
-      "pontos_negativos": [
-        "Organização visual irregular e acabamentos básicos"
-      ],
-      "evidencias": [
-        "Galeria: paredes de tijolo aparente, vigas expostas e objetos sobre mesa e bancada"
-      ]
-    },
-    "confiabilidade_anuncio": {
-      "nota": 4.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Descrição muito genérica e galeria que não demonstra dormitórios e banheiros reduzem a transparência. O anfitrião tem resposta de apenas 50% declarada, sem avaliações da unidade para corroborar a experiência.",
-      "pontos_positivos": [
-        "Fotos corroboram cozinha, sala e vista de água"
-      ],
-      "pontos_negativos": [
-        "Taxa de resposta de 50%",
-        "Sem avaliações e cobertura visual limitada"
-      ],
-      "evidencias": [
-        "Texto complementar: hospeda há um mês, responde em até um dia",
-        "Avaliações: zero"
-      ]
-    },
     "custo_beneficio": {
       "nota": 5.5,
       "confianca": "baixo",
@@ -135,6 +37,104 @@
         "Reserva: total R$ 764",
         "Comodidades e galeria",
         "Localização sem distância declarada"
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O ambiente integrado dispõe de sofá amplo, mesa de bancos e cozinha com geladeira, adequados a refeições simples. A ausência declarada de água quente e Wi-Fi é uma concessão importante, e o conforto térmico e os banheiros não estão demonstrados.",
+      "pontos_positivos": [
+        "Sofá amplo e mesa comprida",
+        "Cozinha com geladeira e utensílios básicos declarados"
+      ],
+      "pontos_negativos": [
+        "Água quente e Wi-Fi não oferecidos",
+        "Conforto térmico sem comprovação; ar-condicionado não oferecido"
+      ],
+      "evidencias": [
+        "Galeria: sala integrada com tijolos aparentes, cozinha e mesa de bancos",
+        "Lista de indisponíveis: água quente, Wi-Fi e ar-condicionado"
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Sofá grande, mesa comprida e varanda com vista oferecem espaços interessantes para conversa e descanso. O quintal verde amplia a experiência visual, mas sua utilização exclusiva e a possibilidade de lazer junto à água não foram esclarecidas.",
+      "pontos_positivos": [
+        "Mesa de bancos e sofá grande",
+        "Varanda com vista de água",
+        "Móveis externos declarados"
+      ],
+      "pontos_negativos": [
+        "Equipamentos de lazer específicos pouco documentados"
+      ],
+      "evidencias": [
+        "Galeria: sala integrada, varanda e vegetação",
+        "Comodidades: TV e móveis externos"
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 7,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Três quartos, seis camas e dois banheiros anunciados sugerem uma distribuição confortável para cinco, sem necessidade aparente de improvisos pelo número de camas. A falta de fotos dos dormitórios impede confirmar tipos, qualidade e circulação.",
+      "pontos_positivos": [
+        "Três quartos e seis camas declarados",
+        "Dois banheiros declarados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: 8 hóspedes, 3 quartos, 6 camas, 2 banheiros",
+        "Galeria sem visão dos dormitórios e banheiros"
+      ]
+    },
+    "localizacao_entorno": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A posição à beira d’água em Paranaguá favorece contemplação e passeios, mas não comprova acesso fácil à praia de banho ou ao comércio. A utilidade para idas e voltas frequentes permanece indeterminada.",
+      "pontos_positivos": [
+        "Orla declarada e vista de água nas imagens"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: Paranaguá e na beira da água",
+        "Galeria: vista de água a partir de varanda"
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Descrição muito genérica e galeria que não demonstra dormitórios e banheiros reduzem a transparência. O anfitrião tem resposta de apenas 50% declarada, sem avaliações da unidade para corroborar a experiência.",
+      "pontos_positivos": [
+        "Fotos corroboram cozinha, sala e vista de água"
+      ],
+      "pontos_negativos": [
+        "Taxa de resposta de 50%",
+        "Sem avaliações e cobertura visual limitada"
+      ],
+      "evidencias": [
+        "Texto complementar: hospeda há um mês, responde em até um dia",
+        "Avaliações: zero"
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O tijolo aparente e a madeira conferem aspecto rústico, com piso interno aparentemente utilizável. Há objetos dispersos e acabamento bastante simples, mas não se comprovam defeitos estruturais pelas fotos.",
+      "pontos_positivos": [
+        "Estética rústica coerente",
+        "Piso cerâmico interno"
+      ],
+      "pontos_negativos": [
+        "Organização visual irregular e acabamentos básicos"
+      ],
+      "evidencias": [
+        "Galeria: paredes de tijolo aparente, vigas expostas e objetos sobre mesa e bancada"
       ]
     }
   },

@@ -22,7 +22,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 170 por pessoa deixa R$ 150 de margem e oferece camas suficientes, áreas coletivas e localização corroborada. É uma boa relação para o roteiro, mas a necessidade de levar enxoval e as ressalvas de calor e utensílios reduzem o valor percebido.",
+      "pontos_positivos": [
+        "Espaços coletivos e camas suficientes",
+        "Acesso à praia e comércio corroborados"
+      ],
+      "pontos_negativos": [
+        "Margem de R$ 150",
+        "Enxoval e acessórios de praia por conta do grupo",
+        "Calor e utensílios relatados"
+      ],
+      "evidencias": [
+        "Reserva: total R$ 850 para cinco, duas noites",
+        "Descrição e avaliações: levar enxoval, calor e poucas louças"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "alto",
       "provisorio": false,
@@ -43,26 +62,7 @@
         "Galeria: mesa grande e cozinha"
       ]
     },
-    "localizacao": {
-      "nota": 7,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "A praia a 900 m exige caminhada para cada retorno, mas hóspedes confirmam acesso tranquilo a pé ao calçadão e comércio no caminho. O condomínio tranquilo favorece descanso, embora não comprove liberdade de ruído.",
-      "pontos_positivos": [
-        "Acesso a pé corroborado por hóspedes",
-        "Comércio, restaurantes e lanchonetes no caminho",
-        "Condomínio tranquilo segundo comentários"
-      ],
-      "pontos_negativos": [
-        "900 m para idas e voltas frequentes"
-      ],
-      "evidencias": [
-        "Descrição: 900m da praia",
-        "Comentários de fevereiro de 2026 e janeiro de 2025: calçadão acessível a pé e comércio no trajeto",
-        "Destaque: cerca de 10 minutos a pé até Praia de Ipanema"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
@@ -81,7 +81,7 @@
         "Galeria: sala com vários sofás, mesa coletiva, churrasqueira de tijolos e áreas comuns"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 7.5,
       "confianca": "alto",
       "provisorio": false,
@@ -102,26 +102,26 @@
         "Descrição: máximo 8 hóspedes; levar enxoval"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6,
-      "confianca": "medio",
+    "localizacao_entorno": {
+      "nota": 7,
+      "confianca": "alto",
       "provisorio": false,
-      "justificativa": "A casa tem aparência organizada e mobiliário funcional, com churrasqueira em alvenaria e colchões aparentemente cuidados. Há relato de limpeza e organização, mas a nota de limpeza é 4,3/5 e louças desgastadas foram mencionadas. A baixa resolução limita a inspeção fina.",
+      "justificativa": "A praia a 900 m exige caminhada para cada retorno, mas hóspedes confirmam acesso tranquilo a pé ao calçadão e comércio no caminho. O condomínio tranquilo favorece descanso, embora não comprove liberdade de ruído.",
       "pontos_positivos": [
-        "Organização e limpeza elogiadas",
-        "Colchões novos relatados"
+        "Acesso a pé corroborado por hóspedes",
+        "Comércio, restaurantes e lanchonetes no caminho",
+        "Condomínio tranquilo segundo comentários"
       ],
       "pontos_negativos": [
-        "Louças com desgaste relatado",
-        "Acabamento simples"
+        "900 m para idas e voltas frequentes"
       ],
       "evidencias": [
-        "Texto complementar: limpeza 4,3/5; comentário janeiro de 2025 elogia limpeza",
-        "Avaliação fevereiro de 2026 menciona louças em estado não muito bom",
-        "Galeria de baixa resolução"
+        "Descrição: 900m da praia",
+        "Comentários de fevereiro de 2026 e janeiro de 2025: calçadão acessível a pé e comércio no trajeto",
+        "Destaque: cerca de 10 minutos a pé até Praia de Ipanema"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -141,23 +141,23 @@
         "Anfitrião: 100%, poucas horas"
       ]
     },
-    "custo_beneficio": {
-      "nota": 7,
+    "conservacao_limpeza": {
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 170 por pessoa deixa R$ 150 de margem e oferece camas suficientes, áreas coletivas e localização corroborada. É uma boa relação para o roteiro, mas a necessidade de levar enxoval e as ressalvas de calor e utensílios reduzem o valor percebido.",
+      "justificativa": "A casa tem aparência organizada e mobiliário funcional, com churrasqueira em alvenaria e colchões aparentemente cuidados. Há relato de limpeza e organização, mas a nota de limpeza é 4,3/5 e louças desgastadas foram mencionadas. A baixa resolução limita a inspeção fina.",
       "pontos_positivos": [
-        "Espaços coletivos e camas suficientes",
-        "Acesso à praia e comércio corroborados"
+        "Organização e limpeza elogiadas",
+        "Colchões novos relatados"
       ],
       "pontos_negativos": [
-        "Margem de R$ 150",
-        "Enxoval e acessórios de praia por conta do grupo",
-        "Calor e utensílios relatados"
+        "Louças com desgaste relatado",
+        "Acabamento simples"
       ],
       "evidencias": [
-        "Reserva: total R$ 850 para cinco, duas noites",
-        "Descrição e avaliações: levar enxoval, calor e poucas louças"
+        "Texto complementar: limpeza 4,3/5; comentário janeiro de 2025 elogia limpeza",
+        "Avaliação fevereiro de 2026 menciona louças em estado não muito bom",
+        "Galeria de baixa resolução"
       ]
     }
   },

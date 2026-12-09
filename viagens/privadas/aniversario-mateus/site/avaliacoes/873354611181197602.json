@@ -22,7 +22,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "R$ 640 (R$ 128 por pessoa) deixa R$ 360 de margem e compra acesso excelente à praia, mas os riscos de manutenção e higiene podem frustrar até uma estadia econômica.",
+      "pontos_positivos": [
+        "Folga no orçamento",
+        "Boa localização e equipamentos de praia"
+      ],
+      "pontos_negativos": [
+        "Economia não compensa automaticamente possíveis falhas graves"
+      ],
+      "evidencias": [
+        "Total capturado R$ 640",
+        "Descrição de equipamentos",
+        "Avaliações 1, 2 e 4"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 3.5,
       "confianca": "medio",
       "provisorio": true,
@@ -41,27 +59,7 @@
         "Galeria dos quartos"
       ]
     },
-    "localizacao": {
-      "nota": 9,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "Os 200 m até o mar favorecem idas e voltas espontâneas, com comércio para abastecimento e arredores tranquilos corroborados por hóspedes.",
-      "pontos_positivos": [
-        "Praia a cerca de cinco minutos a pé",
-        "Mercados, padarias, bares e peixarias próximos",
-        "Estacionamento no terreno"
-      ],
-      "pontos_negativos": [
-        "Trajeto exato não verificado"
-      ],
-      "evidencias": [
-        "Descrição: 200 m do mar",
-        "Destaques: cinco minutos a pé",
-        "Texto complementar: localização 4,9/5",
-        "Avaliações 3, 7 e 10"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": true,
@@ -81,7 +79,7 @@
         "Avaliação 4"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": true,
@@ -100,25 +98,27 @@
         "Avaliações 1 e 4"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 3,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Paredes com marcas, móveis antigos e acabamento rudimentar se somam a relatos independentes de vidros faltantes, odores e manutenção deficiente. A situação atual dos defeitos antigos não foi comprovada.",
+    "localizacao_entorno": {
+      "nota": 9,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Os 200 m até o mar favorecem idas e voltas espontâneas, com comércio para abastecimento e arredores tranquilos corroborados por hóspedes.",
       "pontos_positivos": [
-        "Piso revestido e mobiliário básico"
+        "Praia a cerca de cinco minutos a pé",
+        "Mercados, padarias, bares e peixarias próximos",
+        "Estacionamento no terreno"
       ],
       "pontos_negativos": [
-        "Desgaste aparente",
-        "Relatos de mofo, sujeira e infiltrações",
-        "Vidros e portas problemáticos relatados"
+        "Trajeto exato não verificado"
       ],
       "evidencias": [
-        "Galeria: paredes, janela e porta",
-        "Avaliações 1, 2 e 4 de 2024"
+        "Descrição: 200 m do mar",
+        "Destaques: cinco minutos a pé",
+        "Texto complementar: localização 4,9/5",
+        "Avaliações 3, 7 e 10"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 3.5,
       "confianca": "alto",
       "provisorio": false,
@@ -138,22 +138,22 @@
         "Texto complementar: entre 10% menos populares"
       ]
     },
-    "custo_beneficio": {
-      "nota": 5,
+    "conservacao_limpeza": {
+      "nota": 3,
       "confianca": "medio",
       "provisorio": true,
-      "justificativa": "R$ 640 (R$ 128 por pessoa) deixa R$ 360 de margem e compra acesso excelente à praia, mas os riscos de manutenção e higiene podem frustrar até uma estadia econômica.",
+      "justificativa": "Paredes com marcas, móveis antigos e acabamento rudimentar se somam a relatos independentes de vidros faltantes, odores e manutenção deficiente. A situação atual dos defeitos antigos não foi comprovada.",
       "pontos_positivos": [
-        "Folga no orçamento",
-        "Boa localização e equipamentos de praia"
+        "Piso revestido e mobiliário básico"
       ],
       "pontos_negativos": [
-        "Economia não compensa automaticamente possíveis falhas graves"
+        "Desgaste aparente",
+        "Relatos de mofo, sujeira e infiltrações",
+        "Vidros e portas problemáticos relatados"
       ],
       "evidencias": [
-        "Total capturado R$ 640",
-        "Descrição de equipamentos",
-        "Avaliações 1, 2 e 4"
+        "Galeria: paredes, janela e porta",
+        "Avaliações 1, 2 e 4 de 2024"
       ]
     }
   },

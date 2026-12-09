@@ -21,7 +21,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 594 (R$ 118,80 por pessoa) deixam R$ 406 de margem e oferecem dois quartos, cozinha e camas declaradas suficientes. É uma boa relação para uma base simples, embora praia distante a pé e convivência pouco demonstrada impeçam nota mais alta.",
+      "pontos_positivos": [
+        "Margem de R$ 406",
+        "Cozinha e capacidade adequadas ao básico"
+      ],
+      "pontos_negativos": [
+        "Deslocamentos e enxoval podem acrescentar custos",
+        "Poucos diferenciais de lazer"
+      ],
+      "evidencias": [
+        "Reserva: desconto de R$ 742 para R$ 594, datas e cinco hóspedes confirmados",
+        "Galeria e comodidades: cozinha funcional e dois quartos"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -40,24 +58,7 @@
         "Lista de comodidades: água quente, máquina de lavar; ar-condicionado e itens básicos indisponíveis"
       ]
     },
-    "localizacao": {
-      "nota": 5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A Praia de Barrancos é indicada como a mais próxima, a cerca de 30 minutos a pé. A ida e volta para almoço ou banho implica caminhada relevante; estacionamento, comércio e alternativas de acesso não estão esclarecidos.",
-      "pontos_positivos": [
-        "Praia nomeada e caminhada estimada"
-      ],
-      "pontos_negativos": [
-        "Caminhada de cerca de 30 minutos por trecho",
-        "Estacionamento não confirmado"
-      ],
-      "evidencias": [
-        "Texto complementar: Praia de Barrancos, cerca de 30 minutos a pé",
-        "Localização: Pontal do Paraná sem bairro ou coordenadas"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -75,7 +76,7 @@
         "Galeria: cozinha, quartos e acesso externo, sem área coletiva equipada claramente visível"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -94,24 +95,24 @@
         "Galeria: duas camas de casal e parte de outra estrutura"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5.5,
+    "localizacao_entorno": {
+      "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Pisos claros e quartos com roupa de cama montada dão aspecto doméstico funcional. A cozinha tem utensílios expostos e a área de entrada é simples; não há evidência clara de deterioração relevante, mas a limpeza real não é corroborada.",
+      "justificativa": "A Praia de Barrancos é indicada como a mais próxima, a cerca de 30 minutos a pé. A ida e volta para almoço ou banho implica caminhada relevante; estacionamento, comércio e alternativas de acesso não estão esclarecidos.",
       "pontos_positivos": [
-        "Pisos e paredes revestidos",
-        "Quartos aparentemente organizados"
+        "Praia nomeada e caminhada estimada"
       ],
       "pontos_negativos": [
-        "Organização visual modesta na cozinha",
-        "Banheiro sem cobertura"
+        "Caminhada de cerca de 30 minutos por trecho",
+        "Estacionamento não confirmado"
       ],
       "evidencias": [
-        "Galeria: camas arrumadas, bancada com panelas e objetos, acesso externo"
+        "Texto complementar: Praia de Barrancos, cerca de 30 minutos a pé",
+        "Localização: Pontal do Paraná sem bairro ou coordenadas"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4.5,
       "confianca": "alto",
       "provisorio": false,
@@ -130,22 +131,21 @@
         "Descrição: frase genérica sobre tranquilidade"
       ]
     },
-    "custo_beneficio": {
-      "nota": 7,
+    "conservacao_limpeza": {
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 594 (R$ 118,80 por pessoa) deixam R$ 406 de margem e oferecem dois quartos, cozinha e camas declaradas suficientes. É uma boa relação para uma base simples, embora praia distante a pé e convivência pouco demonstrada impeçam nota mais alta.",
+      "justificativa": "Pisos claros e quartos com roupa de cama montada dão aspecto doméstico funcional. A cozinha tem utensílios expostos e a área de entrada é simples; não há evidência clara de deterioração relevante, mas a limpeza real não é corroborada.",
       "pontos_positivos": [
-        "Margem de R$ 406",
-        "Cozinha e capacidade adequadas ao básico"
+        "Pisos e paredes revestidos",
+        "Quartos aparentemente organizados"
       ],
       "pontos_negativos": [
-        "Deslocamentos e enxoval podem acrescentar custos",
-        "Poucos diferenciais de lazer"
+        "Organização visual modesta na cozinha",
+        "Banheiro sem cobertura"
       ],
       "evidencias": [
-        "Reserva: desconto de R$ 742 para R$ 594, datas e cinco hóspedes confirmados",
-        "Galeria e comodidades: cozinha funcional e dois quartos"
+        "Galeria: camas arrumadas, bancada com panelas e objetos, acesso externo"
       ]
     }
   },

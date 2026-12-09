@@ -1,8 +1,19 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
+import { validarRequisitosPorFaixa } from '../src/data/classificacao.mjs';
 
 export const validTripId = (id) => /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id ?? '');
 export const readJson = (file) => JSON.parse(readFileSync(file, 'utf8').replace(/^\uFEFF/, ''));
+
+export function renomearCriterios(criterios = {}, nomes = {}) {
+  const resultado = { ...criterios };
+  for (const [anterior, atual] of Object.entries(nomes)) {
+    if (!Object.hasOwn(resultado, anterior) || anterior === atual) continue;
+    if (!Object.hasOwn(resultado, atual)) resultado[atual] = resultado[anterior];
+    delete resultado[anterior];
+  }
+  return resultado;
+}
 
 export function discoverTrips(root = process.cwd(), groups = ['publicas', 'privadas']) {
   const trips = new Map();
@@ -17,6 +28,7 @@ export function discoverTrips(root = process.cwd(), groups = ['publicas', 'priva
       if (trips.has(entry.name)) throw new Error(`Identificador de viagem duplicado: ${entry.name}.`);
       const config = readJson(configPath);
       if (typeof config.nome !== 'string' || !config.nome.trim()) throw new Error(`Informe o nome em ${configPath}.`);
+      validarRequisitosPorFaixa(config, configPath);
       trips.set(entry.name, { id: entry.name, folder, config, isPrivate: group === 'privadas', site: join(folder, 'site') });
     }
   }

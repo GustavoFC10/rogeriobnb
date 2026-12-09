@@ -21,7 +21,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 963 (R$ 192,60 por pessoa) consomem quase todo o teto. A churrasqueira e o comércio próximo agregam utilidade, mas a estrutura básica, a caminhada até a praia e a necessidade de levar enxoval tornam a oferta apenas razoável.",
+      "pontos_positivos": [
+        "Convivência externa funcional",
+        "Comércio próximo facilita refeições econômicas"
+      ],
+      "pontos_negativos": [
+        "Apenas R$ 37 de margem",
+        "Enxoval próprio e utensílios a confirmar"
+      ],
+      "evidencias": [
+        "Quadro de reserva: total de R$ 963 para cinco nas datas solicitadas",
+        "Descrição e comodidades da casa"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -43,26 +61,7 @@
         "Comodidades: água quente e chuveiro externo"
       ]
     },
-    "localizacao": {
-      "nota": 6.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "A praia é alcançável a pé, mas a caminhada de aproximadamente 14 minutos torna idas e voltas repetidas menos espontâneas. Mercado e alimentação próximos facilitam cozinhar e reduzem a dependência do carro.",
-      "pontos_positivos": [
-        "Mercado a 250 m",
-        "Farmácia e restaurantes a distâncias caminháveis declaradas",
-        "Vaga no condomínio declarada"
-      ],
-      "pontos_negativos": [
-        "Praia a 1,2 km declarados; percurso de ida e volta relevante"
-      ],
-      "evidencias": [
-        "Descrição: Costa Azul, 1,2 km, 14 min a pé ou 4 min de carro",
-        "Lista de estabelecimentos e respectivas distâncias",
-        "Destaque do anúncio: cerca de 15 min a pé"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -82,7 +81,7 @@
         "Galeria: cadeiras externas e sala parcialmente visíveis"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -101,23 +100,26 @@
         "Galeria mostra parte de uma cama box e armário"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5,
-      "confianca": "baixo",
+    "localizacao_entorno": {
+      "nota": 6.5,
+      "confianca": "medio",
       "provisorio": true,
-      "justificativa": "Acabamento básico e mobiliário convencional parecem funcionais, sem diferencial estético demonstrado. As sobreposições da interface impedem avaliar com segurança desgaste e organização integral.",
+      "justificativa": "A praia é alcançável a pé, mas a caminhada de aproximadamente 14 minutos torna idas e voltas repetidas menos espontâneas. Mercado e alimentação próximos facilitam cozinhar e reduzem a dependência do carro.",
       "pontos_positivos": [
-        "Piso cerâmico e armários de cozinha",
-        "Mobiliário doméstico funcional"
+        "Mercado a 250 m",
+        "Farmácia e restaurantes a distâncias caminháveis declaradas",
+        "Vaga no condomínio declarada"
       ],
       "pontos_negativos": [
-        "Acabamentos simples e banheiro visualmente básico"
+        "Praia a 1,2 km declarados; percurso de ida e volta relevante"
       ],
       "evidencias": [
-        "Galeria parcialmente encoberta: piso, sofá, armários, azulejos e fachada"
+        "Descrição: Costa Azul, 1,2 km, 14 min a pé ou 4 min de carro",
+        "Lista de estabelecimentos e respectivas distâncias",
+        "Destaque do anúncio: cerca de 15 min a pé"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -136,22 +138,20 @@
         "Descrição informa ausência de enxoval e Wi-Fi e restrição após 22h"
       ]
     },
-    "custo_beneficio": {
+    "conservacao_limpeza": {
       "nota": 5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "R$ 963 (R$ 192,60 por pessoa) consomem quase todo o teto. A churrasqueira e o comércio próximo agregam utilidade, mas a estrutura básica, a caminhada até a praia e a necessidade de levar enxoval tornam a oferta apenas razoável.",
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Acabamento básico e mobiliário convencional parecem funcionais, sem diferencial estético demonstrado. As sobreposições da interface impedem avaliar com segurança desgaste e organização integral.",
       "pontos_positivos": [
-        "Convivência externa funcional",
-        "Comércio próximo facilita refeições econômicas"
+        "Piso cerâmico e armários de cozinha",
+        "Mobiliário doméstico funcional"
       ],
       "pontos_negativos": [
-        "Apenas R$ 37 de margem",
-        "Enxoval próprio e utensílios a confirmar"
+        "Acabamentos simples e banheiro visualmente básico"
       ],
       "evidencias": [
-        "Quadro de reserva: total de R$ 963 para cinco nas datas solicitadas",
-        "Descrição e comodidades da casa"
+        "Galeria parcialmente encoberta: piso, sofá, armários, azulejos e fachada"
       ]
     }
   },

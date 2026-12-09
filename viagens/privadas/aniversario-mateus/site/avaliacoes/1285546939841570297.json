@@ -19,7 +19,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 920 (R$ 184 por pessoa) deixa apenas R$ 80 de margem. Quintal, localização promissora e checkout tardio ajudam, mas acabamento, estrutura coletiva pouco equipada e acesso à praia não quantificado limitam a vantagem pelo preço.",
+      "pontos_positivos": [
+        "Checkout até 18h",
+        "Quintal e leitos suficientes declarados"
+      ],
+      "pontos_negativos": [
+        "Pouca margem no orçamento",
+        "Conservação visual abaixo do esperado",
+        "Política pouco flexível após 24h"
+      ],
+      "evidencias": [
+        "Reserva: R$ 920",
+        "Galeria, regras e comodidades"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -39,23 +58,7 @@
         "Lista de comodidades"
       ]
     },
-    "localizacao": {
-      "nota": 7,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "O acesso à praia anunciado e a Praça da Alvorada a cerca de 10 minutos a pé tornam a localização promissora para a rotina. A distância real da praia e proximidade de mercado não foram detalhadas; acesso direto no destaque não comprova pé na areia.",
-      "pontos_positivos": [
-        "Acesso à praia declarado",
-        "Praça a 10 minutos a pé segundo destaque",
-        "Estacionamento declarado"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Título: balneário Shangrilá",
-        "Destaques e comodidade acesso à praia; sem metragem ou coordenadas"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -75,7 +78,7 @@
         "Destaques e lista de comodidades"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -94,24 +97,23 @@
         "Galeria: quarto 2 e sala"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 3.5,
+    "localizacao_entorno": {
+      "nota": 7,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "As fotos mostram paredes com manchas e reparos aparentes, acabamentos irregulares e mobiliário envelhecido. São sinais de conservação visual abaixo do básico esperado, sem permitir diagnosticar umidade ou condições de higiene.",
+      "justificativa": "O acesso à praia anunciado e a Praça da Alvorada a cerca de 10 minutos a pé tornam a localização promissora para a rotina. A distância real da praia e proximidade de mercado não foram detalhadas; acesso direto no destaque não comprova pé na areia.",
       "pontos_positivos": [
-        "Quintal com vegetação",
-        "Cozinha aparentemente funcional"
+        "Acesso à praia declarado",
+        "Praça a 10 minutos a pé segundo destaque",
+        "Estacionamento declarado"
       ],
-      "pontos_negativos": [
-        "Paredes com manchas e áreas sem acabamento uniforme",
-        "Sofás e mobiliário com aspecto usado"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria: sala com áreas de reboco aparente e quarto com manchas nas paredes"
+        "Título: balneário Shangrilá",
+        "Destaques e comodidade acesso à praia; sem metragem ou coordenadas"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -130,23 +132,21 @@
         "Descrição e galeria"
       ]
     },
-    "custo_beneficio": {
-      "nota": 4.5,
+    "conservacao_limpeza": {
+      "nota": 3.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 920 (R$ 184 por pessoa) deixa apenas R$ 80 de margem. Quintal, localização promissora e checkout tardio ajudam, mas acabamento, estrutura coletiva pouco equipada e acesso à praia não quantificado limitam a vantagem pelo preço.",
+      "justificativa": "As fotos mostram paredes com manchas e reparos aparentes, acabamentos irregulares e mobiliário envelhecido. São sinais de conservação visual abaixo do básico esperado, sem permitir diagnosticar umidade ou condições de higiene.",
       "pontos_positivos": [
-        "Checkout até 18h",
-        "Quintal e leitos suficientes declarados"
+        "Quintal com vegetação",
+        "Cozinha aparentemente funcional"
       ],
       "pontos_negativos": [
-        "Pouca margem no orçamento",
-        "Conservação visual abaixo do esperado",
-        "Política pouco flexível após 24h"
+        "Paredes com manchas e áreas sem acabamento uniforme",
+        "Sofás e mobiliário com aspecto usado"
       ],
       "evidencias": [
-        "Reserva: R$ 920",
-        "Galeria, regras e comodidades"
+        "Galeria: sala com áreas de reboco aparente e quarto com manchas nas paredes"
       ]
     }
   },

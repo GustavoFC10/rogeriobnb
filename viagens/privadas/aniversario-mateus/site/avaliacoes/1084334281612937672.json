@@ -21,7 +21,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 140 por pessoa deixa R$ 300 de margem e o imóvel oferece cozinha e churrasqueira para o básico da viagem. O potencial de acesso muito próximo à praia ajuda, mas as limitações da convivência e a incerteza de localização impedem nota maior.",
+      "pontos_positivos": [
+        "Preço com margem relevante",
+        "Churrasqueira e cozinha"
+      ],
+      "pontos_negativos": [
+        "Conforto e privacidade limitados",
+        "Acesso exato não confirmado"
+      ],
+      "evidencias": [
+        "Reserva: R$ 700 para cinco hóspedes, duas noites",
+        "Galeria: cozinha compacta e churrasqueira externa"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -40,24 +58,7 @@
         "Comodidades: sem ar-condicionado e água quente"
       ]
     },
-    "localizacao": {
-      "nota": 7,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "Meia quadra do mar seria muito conveniente para repetidas idas à praia, mas o destaque menciona deslocamento curto de carro para praias de Guaratuba. Sem endereço ou rota não cabe atribuir excelência.",
-      "pontos_positivos": [
-        "Proximidade indicada no título",
-        "Acesso à praia e estacionamento declarados"
-      ],
-      "pontos_negativos": [
-        "Distância real e acesso a pé não verificados"
-      ],
-      "evidencias": [
-        "Título: apto a meia quadra do mar",
-        "Destaques: praias a curta distância de carro; acesso à praia incluído"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -75,7 +76,7 @@
         "Galeria: churrasqueiras junto às portas das unidades e varanda/circulação superior; sofá na cozinha"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -92,24 +93,24 @@
         "Galeria: quarto com cama e ventilador"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 4.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A fachada e os interiores são simples, com marcas de desgaste no guarda-corpo e mobiliário antigo. O piso e a cozinha parecem utilizáveis, sem evidência visual suficiente para concluir sobre limpeza.",
+    "localizacao_entorno": {
+      "nota": 7,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Meia quadra do mar seria muito conveniente para repetidas idas à praia, mas o destaque menciona deslocamento curto de carro para praias de Guaratuba. Sem endereço ou rota não cabe atribuir excelência.",
       "pontos_positivos": [
-        "Piso funcional",
-        "Armários e equipamentos aparentes"
+        "Proximidade indicada no título",
+        "Acesso à praia e estacionamento declarados"
       ],
       "pontos_negativos": [
-        "Guarda-corpo externo com marcas",
-        "Acabamentos básicos e mobiliário antigo"
+        "Distância real e acesso a pé não verificados"
       ],
       "evidencias": [
-        "Galeria: fachada com marcas no guarda-corpo, cozinha com móveis simples, piso cerâmico"
+        "Título: apto a meia quadra do mar",
+        "Destaques: praias a curta distância de carro; acesso à praia incluído"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4,
       "confianca": "medio",
       "provisorio": false,
@@ -127,22 +128,21 @@
         "Galeria parcial dos ambientes apesar de cinco fotos capturadas"
       ]
     },
-    "custo_beneficio": {
-      "nota": 6.5,
+    "conservacao_limpeza": {
+      "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 140 por pessoa deixa R$ 300 de margem e o imóvel oferece cozinha e churrasqueira para o básico da viagem. O potencial de acesso muito próximo à praia ajuda, mas as limitações da convivência e a incerteza de localização impedem nota maior.",
+      "justificativa": "A fachada e os interiores são simples, com marcas de desgaste no guarda-corpo e mobiliário antigo. O piso e a cozinha parecem utilizáveis, sem evidência visual suficiente para concluir sobre limpeza.",
       "pontos_positivos": [
-        "Preço com margem relevante",
-        "Churrasqueira e cozinha"
+        "Piso funcional",
+        "Armários e equipamentos aparentes"
       ],
       "pontos_negativos": [
-        "Conforto e privacidade limitados",
-        "Acesso exato não confirmado"
+        "Guarda-corpo externo com marcas",
+        "Acabamentos básicos e mobiliário antigo"
       ],
       "evidencias": [
-        "Reserva: R$ 700 para cinco hóspedes, duas noites",
-        "Galeria: cozinha compacta e churrasqueira externa"
+        "Galeria: fachada com marcas no guarda-corpo, cozinha com móveis simples, piso cerâmico"
       ]
     }
   },

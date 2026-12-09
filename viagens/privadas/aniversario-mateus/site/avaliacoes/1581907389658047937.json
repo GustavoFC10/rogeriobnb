@@ -21,7 +21,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 700 (R$ 140 por pessoa) deixam R$ 300 de margem, com bilhar, cozinha equipada declarada, proximidade do mar e dois banheiros. O preço é bom para a rotina, mas conservação e ausência anunciada de água quente impedem avaliação excepcional.",
+      "pontos_positivos": [
+        "Bilhar e churrasqueira úteis para tardes",
+        "Preço com margem",
+        "Praia a 500 m declarados"
+      ],
+      "pontos_negativos": [
+        "Conservação aparente modesta",
+        "Água quente e itens básicos não oferecidos"
+      ],
+      "evidencias": [
+        "Total de R$ 700 no quadro de reserva",
+        "Descrição, comodidades e galeria"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -43,26 +62,7 @@
         "Lista de comodidades"
       ]
     },
-    "localizacao": {
-      "nota": 7,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "A distância declarada de 500 m do mar favorece idas e voltas frequentes. O centro de Praia de Leste a 2,5 km e o de Matinhos a 12 km indicam que parte das compras e serviços pode exigir carro; não há comprovação de comércio imediato.",
-      "pontos_positivos": [
-        "Praia a 500 m declarados",
-        "Estacionamento amplo declarado",
-        "Acesso à praia anunciado"
-      ],
-      "pontos_negativos": [
-        "Centros comerciais declarados a distâncias menos convenientes a pé"
-      ],
-      "evidencias": [
-        "Descrição: 500 m do mar, 2,5 km do centro de Praia de Leste e 12 km do centro de Matinhos",
-        "Destaque: cerca de 10 min a pé da Praia do Leste",
-        "Galeria: mapa sem escala legível para conferência"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -82,7 +82,7 @@
         "Descrição e comodidades: churrasqueira e bilhar"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -101,26 +101,26 @@
         "Galeria: cama de casal, beliche e parte de outra cama"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 4,
+    "localizacao_entorno": {
+      "nota": 7,
       "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Mobiliário simples e bastante heterogêneo, acabamentos antigos e manchas visíveis nas paredes dos banheiros indicam conservação abaixo do ideal. Não é possível inferir a higiene ou funcionamento hidráulico pela fotografia.",
+      "provisorio": true,
+      "justificativa": "A distância declarada de 500 m do mar favorece idas e voltas frequentes. O centro de Praia de Leste a 2,5 km e o de Matinhos a 12 km indicam que parte das compras e serviços pode exigir carro; não há comprovação de comércio imediato.",
       "pontos_positivos": [
-        "Pisos revestidos",
-        "Mesa de bilhar aparentemente utilizável"
+        "Praia a 500 m declarados",
+        "Estacionamento amplo declarado",
+        "Acesso à praia anunciado"
       ],
       "pontos_negativos": [
-        "Manchas e escurecimento nas paredes dos banheiros",
-        "Acabamentos e mobiliário com sinais visuais de uso",
-        "Organização visual irregular"
+        "Centros comerciais declarados a distâncias menos convenientes a pé"
       ],
       "evidencias": [
-        "Galeria: banheiro 1 com manchas acima dos azulejos e rejuntes marcados; banheiro 2 com acabamento simples",
-        "Sala com mobiliário e objetos variados"
+        "Descrição: 500 m do mar, 2,5 km do centro de Praia de Leste e 12 km do centro de Matinhos",
+        "Destaque: cerca de 10 min a pé da Praia do Leste",
+        "Galeria: mapa sem escala legível para conferência"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -141,23 +141,23 @@
         "Galeria e descrição"
       ]
     },
-    "custo_beneficio": {
-      "nota": 7.5,
+    "conservacao_limpeza": {
+      "nota": 4,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 700 (R$ 140 por pessoa) deixam R$ 300 de margem, com bilhar, cozinha equipada declarada, proximidade do mar e dois banheiros. O preço é bom para a rotina, mas conservação e ausência anunciada de água quente impedem avaliação excepcional.",
+      "justificativa": "Mobiliário simples e bastante heterogêneo, acabamentos antigos e manchas visíveis nas paredes dos banheiros indicam conservação abaixo do ideal. Não é possível inferir a higiene ou funcionamento hidráulico pela fotografia.",
       "pontos_positivos": [
-        "Bilhar e churrasqueira úteis para tardes",
-        "Preço com margem",
-        "Praia a 500 m declarados"
+        "Pisos revestidos",
+        "Mesa de bilhar aparentemente utilizável"
       ],
       "pontos_negativos": [
-        "Conservação aparente modesta",
-        "Água quente e itens básicos não oferecidos"
+        "Manchas e escurecimento nas paredes dos banheiros",
+        "Acabamentos e mobiliário com sinais visuais de uso",
+        "Organização visual irregular"
       ],
       "evidencias": [
-        "Total de R$ 700 no quadro de reserva",
-        "Descrição, comodidades e galeria"
+        "Galeria: banheiro 1 com manchas acima dos azulejos e rejuntes marcados; banheiro 2 com acabamento simples",
+        "Sala com mobiliário e objetos variados"
       ]
     }
   },

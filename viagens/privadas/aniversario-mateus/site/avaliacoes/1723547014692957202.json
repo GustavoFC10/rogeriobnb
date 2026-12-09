@@ -20,7 +20,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 900 (R$ 180 por pessoa) compram conforto interno real e deixam R$ 100 do orçamento. A qualidade doméstica é boa, mas o acesso à praia não está demonstrado e o preço está próximo do teto para uma viagem centrada no mar.",
+      "pontos_positivos": [
+        "Dois banheiros e climatização pelo valor",
+        "Cozinha completa e mercado próximo"
+      ],
+      "pontos_negativos": [
+        "Folga de somente R$ 100",
+        "Possíveis despesas de deslocamento à praia"
+      ],
+      "evidencias": [
+        "Reserva: R$ 900 para cinco e duas noites",
+        "Galeria, descrição e avaliações"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 8,
       "confianca": "alto",
       "provisorio": false,
@@ -38,24 +56,7 @@
         "Comodidades; hóspedes elogiam utensílios e conforto"
       ]
     },
-    "localizacao": {
-      "nota": 5.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Mercado a uma quadra e centro histórico a cinco minutos de carro favorecem compras e passeio urbano. Para a rotina de praia, porém, não há praia balneável identificada nem acesso quantificado; proximidade do porto não demonstra facilidade de banhos de mar.",
-      "pontos_positivos": [
-        "Mercado próximo corroborado por hóspede",
-        "Centro histórico acessível de carro"
-      ],
-      "pontos_negativos": [
-        "Acesso à praia não demonstrado"
-      ],
-      "evidencias": [
-        "Descrição: Costeira, Paranaguá, porto próximo e centro histórico a cinco minutos de carro",
-        "Comentário de quatro estrelas confirma mercado e centro"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -74,7 +75,7 @@
         "Comodidades: churrasqueira privativa a carvão"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 8,
       "confianca": "alto",
       "provisorio": false,
@@ -92,25 +93,24 @@
         "Galeria: quartos espaçosos e dois banheiros"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 7.5,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "Ambientes organizados, camas bem apresentadas e móveis coerentes dão impressão de boa conservação, ainda que revestimentos de cozinha e banheiro sejam convencionais. Relatos de limpeza e enxoval corroboram as fotos.",
+    "localizacao_entorno": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Mercado a uma quadra e centro histórico a cinco minutos de carro favorecem compras e passeio urbano. Para a rotina de praia, porém, não há praia balneável identificada nem acesso quantificado; proximidade do porto não demonstra facilidade de banhos de mar.",
       "pontos_positivos": [
-        "Quartos organizados",
-        "Banheiros com box e acabamento íntegro aparente",
-        "Relatos favoráveis de limpeza"
+        "Mercado próximo corroborado por hóspede",
+        "Centro histórico acessível de carro"
       ],
       "pontos_negativos": [
-        "Acabamentos convencionais"
+        "Acesso à praia não demonstrado"
       ],
       "evidencias": [
-        "Galeria: camas arrumadas, sala decorada e banheiros revestidos",
-        "Texto complementar: limpeza 4,5/5; relato de enxoval impecável"
+        "Descrição: Costeira, Paranaguá, porto próximo e centro histórico a cinco minutos de carro",
+        "Comentário de quatro estrelas confirma mercado e centro"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 6.5,
       "confianca": "alto",
       "provisorio": false,
@@ -129,22 +129,22 @@
         "Comentários capturados e adicionais do texto complementar"
       ]
     },
-    "custo_beneficio": {
-      "nota": 6,
-      "confianca": "medio",
+    "conservacao_limpeza": {
+      "nota": 7.5,
+      "confianca": "alto",
       "provisorio": false,
-      "justificativa": "R$ 900 (R$ 180 por pessoa) compram conforto interno real e deixam R$ 100 do orçamento. A qualidade doméstica é boa, mas o acesso à praia não está demonstrado e o preço está próximo do teto para uma viagem centrada no mar.",
+      "justificativa": "Ambientes organizados, camas bem apresentadas e móveis coerentes dão impressão de boa conservação, ainda que revestimentos de cozinha e banheiro sejam convencionais. Relatos de limpeza e enxoval corroboram as fotos.",
       "pontos_positivos": [
-        "Dois banheiros e climatização pelo valor",
-        "Cozinha completa e mercado próximo"
+        "Quartos organizados",
+        "Banheiros com box e acabamento íntegro aparente",
+        "Relatos favoráveis de limpeza"
       ],
       "pontos_negativos": [
-        "Folga de somente R$ 100",
-        "Possíveis despesas de deslocamento à praia"
+        "Acabamentos convencionais"
       ],
       "evidencias": [
-        "Reserva: R$ 900 para cinco e duas noites",
-        "Galeria, descrição e avaliações"
+        "Galeria: camas arrumadas, sala decorada e banheiros revestidos",
+        "Texto complementar: limpeza 4,5/5; relato de enxoval impecável"
       ]
     }
   },

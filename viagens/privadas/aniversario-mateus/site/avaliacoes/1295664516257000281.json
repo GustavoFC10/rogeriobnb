@@ -20,7 +20,27 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 811 (R$ 162,20 por pessoa) preserva R$ 189 de folga e oferece localização prática e histórico forte. Entretanto, a distribuição improvisada e o lazer modesto reduzem a vantagem para um grupo que passará tardes no imóvel; o uso da cozinha é condição importante.",
+      "pontos_positivos": [
+        "Folga de R$ 189",
+        "Praia e mercado próximos",
+        "Histórico consistente"
+      ],
+      "pontos_negativos": [
+        "Pouca área coletiva",
+        "Cozinha e dormitório integrados",
+        "Confirmação de cozinha necessária"
+      ],
+      "evidencias": [
+        "Total capturado R$ 811",
+        "Descrição, fotos e comentários"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -42,26 +62,7 @@
         "Lista de comodidades contraditória"
       ]
     },
-    "localizacao": {
-      "nota": 7.5,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "Os 600 metros declarados e a estimativa de dez minutos a pé tornam viável voltar da praia para refeições e descanso. O supermercado próximo e os relatos de comércio e tranquilidade reforçam a conveniência, embora não seja uma localização imediatamente à beira-mar.",
-      "pontos_positivos": [
-        "Praia acessível a pé",
-        "Supermercado próximo",
-        "Quintal para estacionar"
-      ],
-      "pontos_negativos": [
-        "Caminhada de cerca de dez minutos em cada deslocamento"
-      ],
-      "evidencias": [
-        "Descrição: 600 m",
-        "Destaque: dez minutos até Praia do Leste",
-        "Comentários de agosto e outubro de 2026"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 3.5,
       "confianca": "medio",
       "provisorio": false,
@@ -82,7 +83,7 @@
         "Lista de comodidades"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 5,
       "confianca": "alto",
       "provisorio": false,
@@ -102,27 +103,26 @@
         "Comentário de abril de 2026"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6,
+    "localizacao_entorno": {
+      "nota": 7.5,
       "confianca": "alto",
       "provisorio": false,
-      "justificativa": "Acabamentos e mobiliário são modestos, mas a aparência funcional e os elogios recorrentes à limpeza e organização sustentam conservação satisfatória. O relato de colchão muito mole e chuveiro lento impede nota mais alta.",
+      "justificativa": "Os 600 metros declarados e a estimativa de dez minutos a pé tornam viável voltar da praia para refeições e descanso. O supermercado próximo e os relatos de comércio e tranquilidade reforçam a conveniência, embora não seja uma localização imediatamente à beira-mar.",
       "pontos_positivos": [
-        "Limpeza 5,0",
-        "Organização elogiada",
-        "Pisos aparentemente íntegros"
+        "Praia acessível a pé",
+        "Supermercado próximo",
+        "Quintal para estacionar"
       ],
       "pontos_negativos": [
-        "Móveis simples e colchão criticado",
-        "Chuveiro com demora relatada"
+        "Caminhada de cerca de dez minutos em cada deslocamento"
       ],
       "evidencias": [
-        "Galeria",
-        "Comentários de fevereiro a outubro de 2026",
-        "Texto complementar"
+        "Descrição: 600 m",
+        "Destaque: dez minutos até Praia do Leste",
+        "Comentários de agosto e outubro de 2026"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 8,
       "confianca": "alto",
       "provisorio": false,
@@ -142,24 +142,24 @@
         "Descrição integral e galeria"
       ]
     },
-    "custo_beneficio": {
+    "conservacao_limpeza": {
       "nota": 6,
-      "confianca": "medio",
+      "confianca": "alto",
       "provisorio": false,
-      "justificativa": "R$ 811 (R$ 162,20 por pessoa) preserva R$ 189 de folga e oferece localização prática e histórico forte. Entretanto, a distribuição improvisada e o lazer modesto reduzem a vantagem para um grupo que passará tardes no imóvel; o uso da cozinha é condição importante.",
+      "justificativa": "Acabamentos e mobiliário são modestos, mas a aparência funcional e os elogios recorrentes à limpeza e organização sustentam conservação satisfatória. O relato de colchão muito mole e chuveiro lento impede nota mais alta.",
       "pontos_positivos": [
-        "Folga de R$ 189",
-        "Praia e mercado próximos",
-        "Histórico consistente"
+        "Limpeza 5,0",
+        "Organização elogiada",
+        "Pisos aparentemente íntegros"
       ],
       "pontos_negativos": [
-        "Pouca área coletiva",
-        "Cozinha e dormitório integrados",
-        "Confirmação de cozinha necessária"
+        "Móveis simples e colchão criticado",
+        "Chuveiro com demora relatada"
       ],
       "evidencias": [
-        "Total capturado R$ 811",
-        "Descrição, fotos e comentários"
+        "Galeria",
+        "Comentários de fevereiro a outubro de 2026",
+        "Texto complementar"
       ]
     }
   },

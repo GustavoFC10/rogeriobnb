@@ -23,7 +23,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 630 (R$ 126 por pessoa) economiza R$ 370 frente ao teto, mas a experiência básica, a distância e as limitações de convivência reduzem bastante a vantagem. Funciona como base simples, não como bom espaço para tardes coletivas.",
+      "pontos_positivos": [
+        "Economia expressiva",
+        "Cozinha e estacionamento"
+      ],
+      "pontos_negativos": [
+        "Deslocamentos adicionais",
+        "Estrutura coletiva e conforto limitados"
+      ],
+      "evidencias": [
+        "Reserva: R$ 630",
+        "Descrição: 4 km da praia",
+        "Galeria: ambientes básicos"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 4,
       "confianca": "medio",
       "provisorio": false,
@@ -42,24 +61,7 @@
         "Comodidades: cozinha e estacionamento; demais itens citados como indisponíveis"
       ]
     },
-    "localizacao": {
-      "nota": 4,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "Quatro quilômetros da Praia Central e dois do centro tornam pouco convenientes os retornos frequentes para almoço e banho. Estacionamento reduz a dificuldade para quem dispõe de carro.",
-      "pontos_positivos": [
-        "Estacionamento gratuito"
-      ],
-      "pontos_negativos": [
-        "Dependência provável de veículo",
-        "Comércio imediato não documentado"
-      ],
-      "evidencias": [
-        "Título e descrição integral: 4 km da praia central e 2 km do centro",
-        "Destaque: praia a curta distância de carro"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 3,
       "confianca": "medio",
       "provisorio": false,
@@ -77,7 +79,7 @@
         "Lista de comodidades: cozinha e estacionamento"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -95,25 +97,24 @@
         "Texto complementar: 5 hóspedes, 2 quartos, 3 camas, 1 banheiro"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 3.5,
+    "localizacao_entorno": {
+      "nota": 4,
       "confianca": "alto",
       "provisorio": false,
-      "justificativa": "A aparência é bastante utilitária, com paredes de acabamento irregular, manchas na base da fachada, mobiliário simples e banheiro de acabamento desgastado. Isso não comprova falta de limpeza, mas indica cuidado visual limitado.",
+      "justificativa": "Quatro quilômetros da Praia Central e dois do centro tornam pouco convenientes os retornos frequentes para almoço e banho. Estacionamento reduz a dificuldade para quem dispõe de carro.",
       "pontos_positivos": [
-        "Pisos revestidos",
-        "Destaque menciona limpeza bem avaliada"
+        "Estacionamento gratuito"
       ],
       "pontos_negativos": [
-        "Paredes e fachada com sinais aparentes de desgaste",
-        "Banheiro e mobiliário pouco cuidados visualmente"
+        "Dependência provável de veículo",
+        "Comércio imediato não documentado"
       ],
       "evidencias": [
-        "Galeria: paredes externas manchadas, quartos com acabamento irregular e banheiro simples",
-        "Destaque do anúncio sobre limpeza"
+        "Título e descrição integral: 4 km da praia central e 2 km do centro",
+        "Destaque: praia a curta distância de carro"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4,
       "confianca": "medio",
       "provisorio": false,
@@ -133,23 +134,22 @@
         "Destaque menciona boas subnotas de limpeza e check-in sem detalhar valores"
       ]
     },
-    "custo_beneficio": {
-      "nota": 5,
-      "confianca": "medio",
+    "conservacao_limpeza": {
+      "nota": 3.5,
+      "confianca": "alto",
       "provisorio": false,
-      "justificativa": "R$ 630 (R$ 126 por pessoa) economiza R$ 370 frente ao teto, mas a experiência básica, a distância e as limitações de convivência reduzem bastante a vantagem. Funciona como base simples, não como bom espaço para tardes coletivas.",
+      "justificativa": "A aparência é bastante utilitária, com paredes de acabamento irregular, manchas na base da fachada, mobiliário simples e banheiro de acabamento desgastado. Isso não comprova falta de limpeza, mas indica cuidado visual limitado.",
       "pontos_positivos": [
-        "Economia expressiva",
-        "Cozinha e estacionamento"
+        "Pisos revestidos",
+        "Destaque menciona limpeza bem avaliada"
       ],
       "pontos_negativos": [
-        "Deslocamentos adicionais",
-        "Estrutura coletiva e conforto limitados"
+        "Paredes e fachada com sinais aparentes de desgaste",
+        "Banheiro e mobiliário pouco cuidados visualmente"
       ],
       "evidencias": [
-        "Reserva: R$ 630",
-        "Descrição: 4 km da praia",
-        "Galeria: ambientes básicos"
+        "Galeria: paredes externas manchadas, quartos com acabamento irregular e banheiro simples",
+        "Destaque do anúncio sobre limpeza"
       ]
     }
   },

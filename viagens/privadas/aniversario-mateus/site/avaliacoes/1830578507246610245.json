@@ -21,7 +21,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 950 (R$ 190 por pessoa) deixa apenas R$ 50, mas localização, cozinha equipada, dois banheiros e espaço coberto com churrasqueira justificam boa parte do valor. Incerteza sobre camas e água quente reduz a vantagem.",
+      "pontos_positivos": [
+        "Boa combinação de praia e convivência",
+        "Dois banheiros e cozinha equipada"
+      ],
+      "pontos_negativos": [
+        "Margem de R$ 50",
+        "Arranjo de camas e água quente precisam ser confirmados"
+      ],
+      "evidencias": [
+        "reserva: R$ 950 para duas noites e cinco",
+        "Descrição, galeria e comodidades"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -41,23 +59,7 @@
         "Lista de comodidades e indisponibilidades"
       ]
     },
-    "localizacao": {
-      "nota": 7.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Três quadras da praia de Guaciara favorecem a alternância entre praia e almoço em casa. Garagem/estacionamento facilita chegada; comércio e trajeto específico não documentados.",
-      "pontos_positivos": [
-        "Três quadras da praia declaradas",
-        "Balneário identificado",
-        "Estacionamento gratuito"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Descrição integral: três quadras no balneário Guaciara",
-        "Galeria: portão e área de estacionamento; lista de comodidades"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
@@ -75,7 +77,7 @@
         "Galeria: área externa coberta com bancada e estrutura de churrasqueira; sala e mesa redonda"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -93,24 +95,23 @@
         "Galeria: dois quartos rotulados e dois banheiros"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6,
+    "localizacao_entorno": {
+      "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Ambientes revestidos e mobiliados, com cozinha organizada e área externa de piso claro. Decoração doméstica carregada e mobiliário volumoso, mas sem evidência clara de abandono; resolução limita avaliação de desgaste fino.",
+      "justificativa": "Três quadras da praia de Guaciara favorecem a alternância entre praia e almoço em casa. Garagem/estacionamento facilita chegada; comércio e trajeto específico não documentados.",
       "pontos_positivos": [
-        "Cozinha abastecida e organizada",
-        "Área externa revestida e coberta"
+        "Três quadras da praia declaradas",
+        "Balneário identificado",
+        "Estacionamento gratuito"
       ],
-      "pontos_negativos": [
-        "Ambientes visualmente carregados",
-        "Mobiliário de padrão doméstico simples"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria: armários com louças, sofás estampados, pisos e banheiros revestidos"
+        "Descrição integral: três quadras no balneário Guaciara",
+        "Galeria: portão e área de estacionamento; lista de comodidades"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -129,22 +130,21 @@
         "Descrição e galeria"
       ]
     },
-    "custo_beneficio": {
-      "nota": 6.5,
+    "conservacao_limpeza": {
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 950 (R$ 190 por pessoa) deixa apenas R$ 50, mas localização, cozinha equipada, dois banheiros e espaço coberto com churrasqueira justificam boa parte do valor. Incerteza sobre camas e água quente reduz a vantagem.",
+      "justificativa": "Ambientes revestidos e mobiliados, com cozinha organizada e área externa de piso claro. Decoração doméstica carregada e mobiliário volumoso, mas sem evidência clara de abandono; resolução limita avaliação de desgaste fino.",
       "pontos_positivos": [
-        "Boa combinação de praia e convivência",
-        "Dois banheiros e cozinha equipada"
+        "Cozinha abastecida e organizada",
+        "Área externa revestida e coberta"
       ],
       "pontos_negativos": [
-        "Margem de R$ 50",
-        "Arranjo de camas e água quente precisam ser confirmados"
+        "Ambientes visualmente carregados",
+        "Mobiliário de padrão doméstico simples"
       ],
       "evidencias": [
-        "reserva: R$ 950 para duas noites e cinco",
-        "Descrição, galeria e comodidades"
+        "Galeria: armários com louças, sofás estampados, pisos e banheiros revestidos"
       ]
     }
   },

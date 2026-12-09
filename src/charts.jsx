@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { BarChart3, MapPin } from 'lucide-react';
 import { Link } from 'react-router';
-import { brl, classificationOf, mean, number, priceBuckets } from './data/catalogo';
+import { brl, costBenefitOf, mean, number, priceBuckets } from './data/catalogo';
 import { useTrip } from './data/viagens';
 
 export function Histogram({ buckets, label }) {
@@ -68,17 +68,17 @@ export function CityChart({ items }) {
 export function PriceScoreChart({ items }) {
   const trip = useTrip();
   const [selected, setSelected] = useState(null);
-  const points = items.filter((listing) => Number.isFinite(listing.price) && Number.isFinite(classificationOf(listing)?.pontuacao_geral));
+  const points = items.filter((listing) => Number.isFinite(listing.price) && Number.isFinite(costBenefitOf(listing)));
   const maxPrice = Math.max(trip.metadata.teto_total_brl ?? 1, ...points.map(({ price }) => price));
   const active = points.find(({ id }) => id === selected);
   return <section className="surface chart-panel scatter-panel">
-    <div className="chart-heading"><div><h3>Preço e pontuação geral</h3><p>{points.length} imóveis com preço da busca e pontuação da fórmula</p></div></div>
-    {points.length === 0 ? <p className="muted">Nenhum imóvel com preço e pontuação neste recorte.</p> : <>
+    <div className="chart-heading"><div><h3>Preço e custo-benefício</h3><p>{points.length} imóveis com preço da busca e custo-benefício calculado</p></div></div>
+    {points.length === 0 ? <p className="muted">Nenhum imóvel com preço e custo-benefício calculado neste recorte.</p> : <>
       <div className="scatter-wrap">
         <div className="scatter-y" aria-hidden="true">{[10, 8, 6, 4, 2, 0].map((value) => <span key={value}>{value}</span>)}</div>
-        <div className="scatter-grid" aria-label="Pontuação geral por preço" onMouseLeave={() => setSelected(null)}>
+        <div className="scatter-grid" aria-label="Custo-benefício por preço" onMouseLeave={() => setSelected(null)}>
           {points.map((listing) => {
-            const score = classificationOf(listing).pontuacao_geral;
+            const score = costBenefitOf(listing);
             const detail = `${listing.title}, ${brl(listing.price)}, nota ${number(score)} de 10`;
             return <Link
               key={listing.id}
@@ -95,7 +95,7 @@ export function PriceScoreChart({ items }) {
         </div>
         <div className="scatter-x" aria-hidden="true">{[0, 1, 2, 3, 4].map((value) => <span key={value}>{brl(value * maxPrice / 4)}</span>)}</div>
       </div>
-      <p className="scatter-caption">{active ? `${active.title} · ${brl(active.price)} · ${number(classificationOf(active).pontuacao_geral)}/10` : 'Passe o cursor ou use Tab para inspecionar um ponto. Selecione-o para abrir o imóvel.'}</p>
+      <p className="scatter-caption">{active ? `${active.title} · ${brl(active.price)} · ${number(costBenefitOf(active))}/10` : 'Passe o cursor ou use Tab para inspecionar um ponto. Selecione-o para abrir o imóvel.'}</p>
     </>}
   </section>;
 }

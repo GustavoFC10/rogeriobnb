@@ -21,7 +21,27 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Por R$ 930 (R$ 186 por pessoa), a folga é de apenas R$ 70. A proximidade da praia agrega valor, mas a acomodação compacta, o colchão extra e os espaços de convivência limitados tornam a proposta pouco vantajosa junto ao teto.",
+      "pontos_positivos": [
+        "Acesso à praia a pé",
+        "Cozinha e lavanderia"
+      ],
+      "pontos_negativos": [
+        "Pouca folga",
+        "Convivência restrita",
+        "Colchão extra"
+      ],
+      "evidencias": [
+        "Reserva: R$ 930",
+        "Galeria: sala e quarto compactos",
+        "Descrição: colchões extras"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -40,24 +60,7 @@
         "Lista integral de comodidades"
       ]
     },
-    "localizacao": {
-      "nota": 7.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "O título informa uma quadra do mar e um hóspede confirma proximidade, embora o destaque estime dez minutos até a Praia do Leste. Mesmo a estimativa mais conservadora permite retornos a pé, mas a frequência das idas e voltas e acesso a comércio precisam ser confirmados.",
-      "pontos_positivos": [
-        "Proximidade da praia corroborada",
-        "Possibilidade de deslocamento a pé"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Título: uma quadra do mar",
-        "Destaque: cerca de 10 minutos até Praia do Leste",
-        "Comentário: bem pertinho da praia",
-        "Captura registra divergência de proximidade"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 4,
       "confianca": "medio",
       "provisorio": false,
@@ -75,7 +78,7 @@
         "Descrição integral"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -95,25 +98,24 @@
         "Galeria: quarto 1"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5.5,
+    "localizacao_entorno": {
+      "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Pisos e paredes aparentam estado funcional, e um hóspede elogia limpeza e conservação. A sala tem muitos objetos e o colchão visível apresenta aspecto usado, sem que seja possível concluir falta de higiene pelas fotos.",
+      "justificativa": "O título informa uma quadra do mar e um hóspede confirma proximidade, embora o destaque estime dez minutos até a Praia do Leste. Mesmo a estimativa mais conservadora permite retornos a pé, mas a frequência das idas e voltas e acesso a comércio precisam ser confirmados.",
       "pontos_positivos": [
-        "Limpeza e conservação elogiadas",
-        "Revestimentos funcionais"
+        "Proximidade da praia corroborada",
+        "Possibilidade de deslocamento a pé"
       ],
-      "pontos_negativos": [
-        "Organização visual carregada",
-        "Colchão de aspecto usado"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria: sala, quarto e lavanderia",
-        "Comentário de fevereiro de 2026"
+        "Título: uma quadra do mar",
+        "Destaque: cerca de 10 minutos até Praia do Leste",
+        "Comentário: bem pertinho da praia",
+        "Captura registra divergência de proximidade"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -132,24 +134,22 @@
         "Captura: divergência de proximidade"
       ]
     },
-    "custo_beneficio": {
-      "nota": 4.5,
+    "conservacao_limpeza": {
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Por R$ 930 (R$ 186 por pessoa), a folga é de apenas R$ 70. A proximidade da praia agrega valor, mas a acomodação compacta, o colchão extra e os espaços de convivência limitados tornam a proposta pouco vantajosa junto ao teto.",
+      "justificativa": "Pisos e paredes aparentam estado funcional, e um hóspede elogia limpeza e conservação. A sala tem muitos objetos e o colchão visível apresenta aspecto usado, sem que seja possível concluir falta de higiene pelas fotos.",
       "pontos_positivos": [
-        "Acesso à praia a pé",
-        "Cozinha e lavanderia"
+        "Limpeza e conservação elogiadas",
+        "Revestimentos funcionais"
       ],
       "pontos_negativos": [
-        "Pouca folga",
-        "Convivência restrita",
-        "Colchão extra"
+        "Organização visual carregada",
+        "Colchão de aspecto usado"
       ],
       "evidencias": [
-        "Reserva: R$ 930",
-        "Galeria: sala e quarto compactos",
-        "Descrição: colchões extras"
+        "Galeria: sala, quarto e lavanderia",
+        "Comentário de fevereiro de 2026"
       ]
     }
   },

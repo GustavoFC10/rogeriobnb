@@ -20,7 +20,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 630 (R$ 126 por pessoa) deixam R$ 370 do teto. A praia caminhável e o espaço coberto tornam o valor atrativo para refeições e convivência, com ressalvas quanto a água quente, camas e confirmação do espaço exclusivo.",
+      "pontos_positivos": [
+        "Folga relevante no orçamento",
+        "Praia próxima e área de convívio"
+      ],
+      "pontos_negativos": [
+        "Possíveis despesas de enxoval",
+        "Conforto de dormir e banho pouco comprovados"
+      ],
+      "evidencias": [
+        "Reserva: total R$ 630 para 5 e 2 noites",
+        "Descrição: menos de 150 m do mar",
+        "Galeria: área social integrada e varanda"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -40,26 +59,7 @@
         "Comodidades: cozinha, máquina de lavar, chuveiro externo; água quente e ar indisponíveis"
       ]
     },
-    "localizacao": {
-      "nota": 7.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A rua com saída para a praia e distância declarada inferior a 150 m do mar favorecem fortemente retornos frequentes. A vista para o rio e o ambiente natural agregam interesse, mas serviços próximos e percurso exato não estão documentados.",
-      "pontos_positivos": [
-        "Acesso a pé à praia declarado",
-        "Vista para rio declarada",
-        "Contexto de vila de pescadores"
-      ],
-      "pontos_negativos": [
-        "Comércio e trajeto exato desconhecidos"
-      ],
-      "evidencias": [
-        "Descrição: menos de 150 m do mar e rua com saída para praia",
-        "Destaque: cerca de 10 min a pé da Praia da Barra do Saí-Mirim",
-        "Localização: Guaratuba"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -79,7 +79,7 @@
         "Destaque: pátio e acesso ao lago"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 5.5,
       "confianca": "baixo",
       "provisorio": true,
@@ -97,24 +97,26 @@
         "Galeria: apenas áreas sociais e coberta"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5.5,
+    "localizacao_entorno": {
+      "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A sala tem luz natural, cortinas e decoração caseira; a área coberta e os revestimentos apresentam acabamento simples. As fotografias não demonstram problemas graves, mas não permitem avaliar conservação dos quartos e banheiro.",
+      "justificativa": "A rua com saída para a praia e distância declarada inferior a 150 m do mar favorecem fortemente retornos frequentes. A vista para o rio e o ambiente natural agregam interesse, mas serviços próximos e percurso exato não estão documentados.",
       "pontos_positivos": [
-        "Ambiente social iluminado e organizado",
-        "Decoração caseira"
+        "Acesso a pé à praia declarado",
+        "Vista para rio declarada",
+        "Contexto de vila de pescadores"
       ],
       "pontos_negativos": [
-        "Acabamentos básicos",
-        "Área externa com piso bruto"
+        "Comércio e trajeto exato desconhecidos"
       ],
       "evidencias": [
-        "Galeria: revestimentos cerâmicos, tapetes, cortinas e cobertura de madeira"
+        "Descrição: menos de 150 m do mar e rua com saída para praia",
+        "Destaque: cerca de 10 min a pé da Praia da Barra do Saí-Mirim",
+        "Localização: Guaratuba"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -132,23 +134,21 @@
         "Galeria: imagens repetidas e uma não carregada"
       ]
     },
-    "custo_beneficio": {
-      "nota": 7.5,
+    "conservacao_limpeza": {
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 630 (R$ 126 por pessoa) deixam R$ 370 do teto. A praia caminhável e o espaço coberto tornam o valor atrativo para refeições e convivência, com ressalvas quanto a água quente, camas e confirmação do espaço exclusivo.",
+      "justificativa": "A sala tem luz natural, cortinas e decoração caseira; a área coberta e os revestimentos apresentam acabamento simples. As fotografias não demonstram problemas graves, mas não permitem avaliar conservação dos quartos e banheiro.",
       "pontos_positivos": [
-        "Folga relevante no orçamento",
-        "Praia próxima e área de convívio"
+        "Ambiente social iluminado e organizado",
+        "Decoração caseira"
       ],
       "pontos_negativos": [
-        "Possíveis despesas de enxoval",
-        "Conforto de dormir e banho pouco comprovados"
+        "Acabamentos básicos",
+        "Área externa com piso bruto"
       ],
       "evidencias": [
-        "Reserva: total R$ 630 para 5 e 2 noites",
-        "Descrição: menos de 150 m do mar",
-        "Galeria: área social integrada e varanda"
+        "Galeria: revestimentos cerâmicos, tapetes, cortinas e cobertura de madeira"
       ]
     }
   },

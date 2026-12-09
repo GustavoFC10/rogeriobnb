@@ -20,7 +20,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 750 (R$ 150 por pessoa) oferecem margem de R$ 250 e boa logística de praia, cozinha e churrasqueira. A necessidade de levar enxoval e a incerteza hidráulica reduzem a vantagem.",
+      "pontos_positivos": [
+        "Preço dentro do teto com margem",
+        "Cozinha e localização úteis"
+      ],
+      "pontos_negativos": [
+        "Enxoval não fornecido",
+        "Possível desconforto pós-praia"
+      ],
+      "evidencias": [
+        "Reserva: R$ 750 para cinco e duas noites",
+        "Descrição: sem lençóis, travesseiros e toalhas",
+        "Avaliação 4: falhas hidráulicas"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "alto",
       "provisorio": false,
@@ -40,26 +59,7 @@
         "Avaliação 4: problemas no chuveiro, descarga e TV; anfitriã relata melhora da vazão"
       ]
     },
-    "localizacao": {
-      "nota": 7.5,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "Os 900 metros até a praia são caminháveis conforme o anúncio, e supermercado a quatro quadras mais serviços próximos favorecem compras e retornos para almoço. Ainda há deslocamento a cada ida ao mar.",
-      "pontos_positivos": [
-        "Comércio e serviços próximos",
-        "Praia a cerca de dez minutos a pé segundo destaque",
-        "Duas vagas declaradas"
-      ],
-      "pontos_negativos": [
-        "900 m de trajeto até a praia"
-      ],
-      "evidencias": [
-        "Descrição e texto complementar: 900 m da praia e supermercado a quatro quadras",
-        "Avaliação 3 confirma farmácia, lojas, restaurante e mercado",
-        "Texto complementar: localização 4,8"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -78,7 +78,7 @@
         "Descrição: pátio compartilhado e churrasqueira"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -98,25 +98,26 @@
         "Avaliação 4: camas criticadas; anfitriã informa substituição"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5.5,
-      "confianca": "medio",
+    "localizacao_entorno": {
+      "nota": 7.5,
+      "confianca": "alto",
       "provisorio": false,
-      "justificativa": "O interior é simples, com cozinha e sala visualmente organizadas, mas mobiliário básico e histórico de reparos pendentes. A substituição das camas foi informada, não comprovada pela galeria.",
+      "justificativa": "Os 900 metros até a praia são caminháveis conforme o anúncio, e supermercado a quatro quadras mais serviços próximos favorecem compras e retornos para almoço. Ainda há deslocamento a cada ida ao mar.",
       "pontos_positivos": [
-        "Pisos e armários visualmente organizados",
-        "Ambientes com iluminação natural"
+        "Comércio e serviços próximos",
+        "Praia a cerca de dez minutos a pé segundo destaque",
+        "Duas vagas declaradas"
       ],
       "pontos_negativos": [
-        "Relato de desgaste de móveis, utensílios e descarga"
+        "900 m de trajeto até a praia"
       ],
       "evidencias": [
-        "Galeria: cozinha com armários brancos, quartos básicos, banheiro com box",
-        "Avaliação 4 e resposta da anfitriã em fevereiro de 2026",
-        "Limpeza 4,7 no texto complementar"
+        "Descrição e texto complementar: 900 m da praia e supermercado a quatro quadras",
+        "Avaliação 3 confirma farmácia, lojas, restaurante e mercado",
+        "Texto complementar: localização 4,8"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 7,
       "confianca": "alto",
       "provisorio": false,
@@ -135,23 +136,22 @@
         "Texto complementar: exatidão 4,8 e comunicação 4,9"
       ]
     },
-    "custo_beneficio": {
-      "nota": 6.5,
+    "conservacao_limpeza": {
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 750 (R$ 150 por pessoa) oferecem margem de R$ 250 e boa logística de praia, cozinha e churrasqueira. A necessidade de levar enxoval e a incerteza hidráulica reduzem a vantagem.",
+      "justificativa": "O interior é simples, com cozinha e sala visualmente organizadas, mas mobiliário básico e histórico de reparos pendentes. A substituição das camas foi informada, não comprovada pela galeria.",
       "pontos_positivos": [
-        "Preço dentro do teto com margem",
-        "Cozinha e localização úteis"
+        "Pisos e armários visualmente organizados",
+        "Ambientes com iluminação natural"
       ],
       "pontos_negativos": [
-        "Enxoval não fornecido",
-        "Possível desconforto pós-praia"
+        "Relato de desgaste de móveis, utensílios e descarga"
       ],
       "evidencias": [
-        "Reserva: R$ 750 para cinco e duas noites",
-        "Descrição: sem lençóis, travesseiros e toalhas",
-        "Avaliação 4: falhas hidráulicas"
+        "Galeria: cozinha com armários brancos, quartos básicos, banheiro com box",
+        "Avaliação 4 e resposta da anfitriã em fevereiro de 2026",
+        "Limpeza 4,7 no texto complementar"
       ]
     }
   },

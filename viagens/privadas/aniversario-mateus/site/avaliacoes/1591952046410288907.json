@@ -21,7 +21,28 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 8.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "R$ 700 (R$ 140 por pessoa) deixam R$ 300 de folga e oferecem acesso a pé, cozinha equipada, churrasqueira coberta e histórico confiável. O padrão simples, quintal compartilhado e banheiro único são concessões razoáveis pelo valor, sem tornar a experiência excepcional.",
+      "pontos_positivos": [
+        "Folga de R$ 300",
+        "Praia e comércio a pé",
+        "Cozinha equipada e churrasqueira",
+        "Histórico favorável"
+      ],
+      "pontos_negativos": [
+        "Conforto e acabamento simples",
+        "Privacidade externa parcial"
+      ],
+      "evidencias": [
+        "Reserva: R$ 700",
+        "Galeria: varanda e quartos",
+        "Comodidades e comentários sobre localização e conforto"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 6.5,
       "confianca": "alto",
       "provisorio": false,
@@ -43,25 +64,7 @@
         "Comentários: casa tem tudo e conforto"
       ]
     },
-    "localizacao": {
-      "nota": 9,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "Cinco minutos a pé até a praia, com relatos de caminhadas diárias e acesso a mercado, farmácia e duas opções de praia, sustentam excelente praticidade para almoçar em casa e ir e voltar da areia. A tranquilidade também é corroborada por hóspedes.",
-      "pontos_positivos": [
-        "Praia a cerca de cinco minutos a pé",
-        "Mercado e farmácia próximos relatados",
-        "Opções de praia a pé",
-        "Estacionamento gratuito"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Localização: 5 minutos a pé da Praia Pontal do Sul",
-        "Comentários 1, 3, 5 e 7: caminhada, comércio e tranquilidade",
-        "Comodidades: estacionamento"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -80,7 +83,7 @@
         "Comodidades: quintal compartilhado, churrasqueira e móveis externos"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -100,26 +103,25 @@
         "Comodidades: chuveiro externo"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5.5,
+    "localizacao_entorno": {
+      "nota": 9,
       "confianca": "alto",
       "provisorio": false,
-      "justificativa": "A estética é simples, com cores fortes, móveis de madeira usados e acabamento antigo no banheiro. A aparência funcional e os relatos repetidos de limpeza e organização afastam a interpretação de descuido generalizado.",
+      "justificativa": "Cinco minutos a pé até a praia, com relatos de caminhadas diárias e acesso a mercado, farmácia e duas opções de praia, sustentam excelente praticidade para almoçar em casa e ir e voltar da areia. A tranquilidade também é corroborada por hóspedes.",
       "pontos_positivos": [
-        "Limpeza fortemente corroborada",
-        "Organização elogiada",
-        "Área externa revestida"
+        "Praia a cerca de cinco minutos a pé",
+        "Mercado e farmácia próximos relatados",
+        "Opções de praia a pé",
+        "Estacionamento gratuito"
       ],
-      "pontos_negativos": [
-        "Acabamentos e móveis antigos",
-        "Banheiro visualmente básico"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria: cozinha, quartos, banheiro e varanda",
-        "Avaliações: limpeza 5,0 e relatos de organização"
+        "Localização: 5 minutos a pé da Praia Pontal do Sul",
+        "Comentários 1, 3, 5 e 7: caminhada, comércio e tranquilidade",
+        "Comodidades: estacionamento"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 8.5,
       "confianca": "alto",
       "provisorio": false,
@@ -139,25 +141,23 @@
         "Comentários 1–8"
       ]
     },
-    "custo_beneficio": {
-      "nota": 8.5,
+    "conservacao_limpeza": {
+      "nota": 5.5,
       "confianca": "alto",
       "provisorio": false,
-      "justificativa": "R$ 700 (R$ 140 por pessoa) deixam R$ 300 de folga e oferecem acesso a pé, cozinha equipada, churrasqueira coberta e histórico confiável. O padrão simples, quintal compartilhado e banheiro único são concessões razoáveis pelo valor, sem tornar a experiência excepcional.",
+      "justificativa": "A estética é simples, com cores fortes, móveis de madeira usados e acabamento antigo no banheiro. A aparência funcional e os relatos repetidos de limpeza e organização afastam a interpretação de descuido generalizado.",
       "pontos_positivos": [
-        "Folga de R$ 300",
-        "Praia e comércio a pé",
-        "Cozinha equipada e churrasqueira",
-        "Histórico favorável"
+        "Limpeza fortemente corroborada",
+        "Organização elogiada",
+        "Área externa revestida"
       ],
       "pontos_negativos": [
-        "Conforto e acabamento simples",
-        "Privacidade externa parcial"
+        "Acabamentos e móveis antigos",
+        "Banheiro visualmente básico"
       ],
       "evidencias": [
-        "Reserva: R$ 700",
-        "Galeria: varanda e quartos",
-        "Comodidades e comentários sobre localização e conforto"
+        "Galeria: cozinha, quartos, banheiro e varanda",
+        "Avaliações: limpeza 5,0 e relatos de organização"
       ]
     }
   },

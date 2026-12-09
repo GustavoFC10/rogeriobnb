@@ -20,7 +20,24 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 940 (R$ 188 por pessoa) consome 94% do teto para uma casa funcional mas com lazer limitado, caminhada de 20 minutos até a praia e concessões de banho.",
+      "pontos_positivos": [
+        "Cozinha e horários de estadia favoráveis"
+      ],
+      "pontos_negativos": [
+        "Somente R$ 60 de margem",
+        "Estrutura coletiva pouco diferenciada"
+      ],
+      "evidencias": [
+        "Total confirmado R$ 940",
+        "Praia a 20 minutos a pé; checkout 14h"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -39,24 +56,7 @@
         "Comodidades integrais e descrição"
       ]
     },
-    "localizacao": {
-      "nota": 6,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Vinte minutos a pé da Praia do Leste é distância utilizável, mas torna retornos frequentes para almoço e banho menos espontâneos. Comércio não localizado.",
-      "pontos_positivos": [
-        "Praia acessível a pé",
-        "Vizinhança tranquila segundo descrição"
-      ],
-      "pontos_negativos": [
-        "Caminhada de ida e volta relevante para a rotina"
-      ],
-      "evidencias": [
-        "Destaque do anúncio: 20 minutos a pé da Praia do Leste",
-        "Descrição da vizinhança"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -73,7 +73,7 @@
         "Galeria: sala, cozinha e exterior pavimentado"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -91,23 +91,24 @@
         "Galeria dos quartos e banheiro"
       ]
     },
-    "conservacao_estetica": {
+    "localizacao_entorno": {
       "nota": 6,
       "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Cozinha organizada, decoração temática e quarto de casal bem apresentado; quarto de beliches tem armazenamento desordenado, reduzindo a sensação de cuidado.",
+      "provisorio": true,
+      "justificativa": "Vinte minutos a pé da Praia do Leste é distância utilizável, mas torna retornos frequentes para almoço e banho menos espontâneos. Comércio não localizado.",
       "pontos_positivos": [
-        "Acabamentos cerâmicos funcionais",
-        "Decoração de praia na cozinha"
+        "Praia acessível a pé",
+        "Vizinhança tranquila segundo descrição"
       ],
       "pontos_negativos": [
-        "Objetos acumulados no segundo quarto"
+        "Caminhada de ida e volta relevante para a rotina"
       ],
       "evidencias": [
-        "Galeria: quarto de casal, beliches, banheiro, cozinha"
+        "Destaque do anúncio: 20 minutos a pé da Praia do Leste",
+        "Descrição da vizinhança"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -123,21 +124,20 @@
         "Texto complementar: seis meses hospedando, nenhuma avaliação e resposta em alguns dias ou mais"
       ]
     },
-    "custo_beneficio": {
-      "nota": 4.5,
+    "conservacao_limpeza": {
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 940 (R$ 188 por pessoa) consome 94% do teto para uma casa funcional mas com lazer limitado, caminhada de 20 minutos até a praia e concessões de banho.",
+      "justificativa": "Cozinha organizada, decoração temática e quarto de casal bem apresentado; quarto de beliches tem armazenamento desordenado, reduzindo a sensação de cuidado.",
       "pontos_positivos": [
-        "Cozinha e horários de estadia favoráveis"
+        "Acabamentos cerâmicos funcionais",
+        "Decoração de praia na cozinha"
       ],
       "pontos_negativos": [
-        "Somente R$ 60 de margem",
-        "Estrutura coletiva pouco diferenciada"
+        "Objetos acumulados no segundo quarto"
       ],
       "evidencias": [
-        "Total confirmado R$ 940",
-        "Praia a 20 minutos a pé; checkout 14h"
+        "Galeria: quarto de casal, beliches, banheiro, cozinha"
       ]
     }
   },

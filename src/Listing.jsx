@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { ArrowLeft, Bath, BedDouble, CalendarDays, ChevronDown, ExternalLink, House, MapPin, Star, Users } from 'lucide-react';
 import { Link, useLocation, useParams } from 'react-router';
 import { EmptyPage, PageTitle, Price, SectionTitle, SpecialCaseBadge } from './components';
-import { airbnbLink, brlExact, classificationOf, eligibilityLabels, number, readableClassificationReason, readableCriterionNames, scoreTier, tierOf } from './data/catalogo';
+import { absoluteScoreOf, airbnbLink, brlExact, classificationOf, costBenefitOf, eligibilityLabels, number, readableClassificationReason, readableCriterionNames, scoreTier, tierOf } from './data/catalogo';
 import { useTrip } from './data/viagens';
 import PropertyPhotos from './PropertyPhotos';
 
@@ -49,24 +49,26 @@ function BookingSummary({ listing, summary }) {
 
 function Classification({ listing, review }) {
   const classification = classificationOf(listing);
+  const costBenefit = costBenefitOf(listing);
+  const absolute = absoluteScoreOf(listing);
   const eligibility = review.elegibilidade;
   const status = eligibilityLabels[eligibility?.status] ?? eligibility?.status;
   return <section className={`surface detail-panel classification-panel tier-${tierOf(listing)}`}>
-    <SectionTitle title="Classificação geral">{classification.provisorio && <span className="classification-provisional">Provisória</span>}</SectionTitle>
+    <SectionTitle title="Classificação geral">{classification?.provisorio && <span className="classification-provisional">Provisória</span>}</SectionTitle>
     <div className="classification-facts">
-      <div><span>Pontuação ponderada</span><strong>{classification.pontuacao_geral == null ? '—' : `${number(classification.pontuacao_geral)}/10`}</strong></div>
-      <div><span>Qualidade sem preço</span><strong>{classification.qualidade_sem_preco == null ? '—' : `${number(classification.qualidade_sem_preco)}/10`}</strong></div>
-      <div><span>Cobertura ponderada</span><strong>{number(classification.cobertura * 100)}%</strong></div>
+      <div><span>Custo-benefício</span><strong>{Number.isFinite(costBenefit) ? `${number(costBenefit)}/10` : '—'}</strong></div>
+      <div><span>Pontuação absoluta</span><strong>{Number.isFinite(absolute) ? `${number(absolute)}/10` : '—'}</strong></div>
+      {Number.isFinite(classification?.cobertura) && <div><span>Cobertura ponderada</span><strong>{number(classification.cobertura * 100)}%</strong></div>}
       {status && <div><span>Elegibilidade</span><strong>{status}</strong></div>}
     </div>
-    <TextList title="Motivos da classificação" items={classification.motivos?.map(readableClassificationReason)} />
-    <TextList title="Alertas" items={classification.alertas} tone="negative" />
-    <details className="detail-disclosure">
+    <TextList title="Motivos da classificação" items={classification?.motivos?.map(readableClassificationReason)} />
+    <TextList title="Alertas" items={classification?.alertas} tone="negative" />
+    {(classification?.pendencias?.length > 0 || eligibility?.motivos?.length > 0 || eligibility?.pendencias?.length > 0) && <details className="detail-disclosure">
       <summary className="button button-outline">Pendências e elegibilidade <ChevronDown size={18} aria-hidden="true" /></summary>
-      <TextList title="Pendências da fórmula" items={classification.pendencias} />
+      <TextList title="Pendências da fórmula" items={classification?.pendencias} />
       <TextList title="Motivos de elegibilidade" items={eligibility?.motivos} />
       <TextList title="Confirmações de elegibilidade" items={eligibility?.pendencias} />
-    </details>
+    </details>}
   </section>;
 }
 
@@ -143,7 +145,7 @@ function ListingDetail({ listing, from }) {
       {listing.specialCases.map(({ id, reason }) => <div key={id}><SpecialCaseBadge label={trip.specialCaseLabels[id]} /><p>{reason}</p></div>)}
     </section>}
     {review ? <div className="detail-sections">
-      {classificationOf(listing) && <Classification listing={listing} review={review} />}
+      {listing.evaluation?.classification && <Classification listing={listing} review={review} />}
       {(opinion || visual) && <section className="surface detail-panel listing-analysis" data-expanded={analysisOpen}>
         <SectionTitle title="Análise detalhada" />
         <h2 className="mobile-analysis-heading"><button type="button" aria-expanded={analysisOpen} aria-controls="listing-analysis-content" onClick={() => setAnalysisOpen(!analysisOpen)}>

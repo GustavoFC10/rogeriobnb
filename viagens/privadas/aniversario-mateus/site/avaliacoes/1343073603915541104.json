@@ -20,7 +20,27 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 979 (R$ 195,80 por pessoa) deixam somente R$ 21 de margem, mas a distribuição ampla, cozinha bem equipada, boa logística de praia e convivência sustentam o investimento. O preço fica sensível a qualquer acréscimo e o enxoval deve ser levado para evitar despesa extra.",
+      "pontos_positivos": [
+        "Quatro quartos e banheiros",
+        "Praia e comércio próximos declarados",
+        "Cozinha e espaço coletivo bem avaliados"
+      ],
+      "pontos_negativos": [
+        "Apenas R$ 21 de margem até o teto",
+        "Enxoval por conta dos hóspedes",
+        "Preço original excedia o teto"
+      ],
+      "evidencias": [
+        "Reserva capturada: R$ 979, antes R$ 1.026.",
+        "Descrição e comentários: cozinha completa, casa espaçosa, praia a 10 min a pé e enxoval não incluído."
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 8,
       "confianca": "medio",
       "provisorio": false,
@@ -43,25 +63,7 @@
         "Comentários de janeiro/2026 e abril/2025: cozinha completa, casa arejada e escada estreita."
       ]
     },
-    "localizacao": {
-      "nota": 8.5,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "Dez minutos a pé até o mar, mercados e serviços próximos favorecem diretamente as idas e voltas e o preparo de almoço. O estacionamento amplo oferece flexibilidade; relatos de praia tranquila e bom comércio corroboram a descrição, embora o trajeto exato não esteja verificado.",
-      "pontos_positivos": [
-        "Praia a 10 minutos a pé e 3 minutos de carro declarados",
-        "Mercados, farmácia e comércio próximos",
-        "Estacionamento para cinco carros declarado",
-        "Relato favorável sobre tranquilidade e comércio"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Descrição integral: avenida principal de Shangrila, praia a 10 min caminhando/3 min de carro, mercados a 5 min e UPA a 7 min.",
-        "Texto complementar, março/2025: praia tranquila e comércio muito bom.",
-        "Localização: Pontal do Paraná, Shangrila."
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
@@ -81,7 +83,7 @@
         "Comodidades: churrasqueira, quintal, pátio, jogos de tabuleiro; TV indisponível."
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 8.5,
       "confianca": "medio",
       "provisorio": false,
@@ -101,25 +103,25 @@
         "Comentário de abril/2025: escada estreita e sala espaçosa; galeria confirma escada em espiral."
       ]
     },
-    "conservacao_estetica": {
-      "nota": 7,
-      "confianca": "medio",
+    "localizacao_entorno": {
+      "nota": 8.5,
+      "confianca": "alto",
       "provisorio": false,
-      "justificativa": "O interior fotografado é claro e organizado, com piso de aspecto bem conservado e bancada de bom tamanho. O exterior tem acabamento mais rústico, e os comentários favoráveis à limpeza e organização reforçam a impressão, apesar da cobertura visual escassa.",
+      "justificativa": "Dez minutos a pé até o mar, mercados e serviços próximos favorecem diretamente as idas e voltas e o preparo de almoço. O estacionamento amplo oferece flexibilidade; relatos de praia tranquila e bom comércio corroboram a descrição, embora o trajeto exato não esteja verificado.",
       "pontos_positivos": [
-        "Interior amplo, organizado e com acabamento agradável",
-        "Quintal arborizado",
-        "Limpeza elogiada por hóspede"
+        "Praia a 10 minutos a pé e 3 minutos de carro declarados",
+        "Mercados, farmácia e comércio próximos",
+        "Estacionamento para cinco carros declarado",
+        "Relato favorável sobre tranquilidade e comércio"
       ],
-      "pontos_negativos": [
-        "Área lateral externa rústica"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria: piso amadeirado, paredes claras, bancada e fachada branca; cobertura lateral simples.",
-        "Texto complementar: limpeza 4,8; março/2025 relata tudo limpo e organizado."
+        "Descrição integral: avenida principal de Shangrila, praia a 10 min caminhando/3 min de carro, mercados a 5 min e UPA a 7 min.",
+        "Texto complementar, março/2025: praia tranquila e comércio muito bom.",
+        "Localização: Pontal do Paraná, Shangrila."
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 7.5,
       "confianca": "alto",
       "provisorio": false,
@@ -140,24 +142,22 @@
         "Anfitrião responde em até um dia."
       ]
     },
-    "custo_beneficio": {
-      "nota": 7.5,
+    "conservacao_limpeza": {
+      "nota": 7,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 979 (R$ 195,80 por pessoa) deixam somente R$ 21 de margem, mas a distribuição ampla, cozinha bem equipada, boa logística de praia e convivência sustentam o investimento. O preço fica sensível a qualquer acréscimo e o enxoval deve ser levado para evitar despesa extra.",
+      "justificativa": "O interior fotografado é claro e organizado, com piso de aspecto bem conservado e bancada de bom tamanho. O exterior tem acabamento mais rústico, e os comentários favoráveis à limpeza e organização reforçam a impressão, apesar da cobertura visual escassa.",
       "pontos_positivos": [
-        "Quatro quartos e banheiros",
-        "Praia e comércio próximos declarados",
-        "Cozinha e espaço coletivo bem avaliados"
+        "Interior amplo, organizado e com acabamento agradável",
+        "Quintal arborizado",
+        "Limpeza elogiada por hóspede"
       ],
       "pontos_negativos": [
-        "Apenas R$ 21 de margem até o teto",
-        "Enxoval por conta dos hóspedes",
-        "Preço original excedia o teto"
+        "Área lateral externa rústica"
       ],
       "evidencias": [
-        "Reserva capturada: R$ 979, antes R$ 1.026.",
-        "Descrição e comentários: cozinha completa, casa espaçosa, praia a 10 min a pé e enxoval não incluído."
+        "Galeria: piso amadeirado, paredes claras, bancada e fachada branca; cobertura lateral simples.",
+        "Texto complementar: limpeza 4,8; março/2025 relata tudo limpo e organizado."
       ]
     }
   },

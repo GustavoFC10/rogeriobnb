@@ -18,7 +18,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 980 (R$ 196 por pessoa) é quase o teto, mas os três quartos, cozinha, ducha e opções de convivência dão valor concreto para a rotina prevista. A piscina indisponível e o acesso moderado à praia limitam a vantagem.",
+      "pontos_positivos": [
+        "Boa flexibilidade de camas e lazer compartilhado",
+        "Praia acessível a pé"
+      ],
+      "pontos_negativos": [
+        "Margem de R$ 20",
+        "Limpeza opcional R$ 180 ultrapassaria teto se contratada"
+      ],
+      "evidencias": [
+        "Reserva: R$ 980 para cinco por duas noites",
+        "Descrição integral: limpeza opcional e piscina restrita"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -38,27 +56,7 @@
         "Hóspede descreve interior confortável"
       ]
     },
-    "localizacao": {
-      "nota": 7,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Praia alcançável a pé ou de carro e comércio de fácil acesso tornam a rotina viável, embora a caminhada de até vinte minutos seja menos conveniente para retornos frequentes; relato de mosquitos no entorno merece atenção.",
-      "pontos_positivos": [
-        "Praia do Leste indicada no destaque",
-        "Comércio próximo declarado",
-        "Condomínio fechado"
-      ],
-      "pontos_negativos": [
-        "Caminhada de 15–20 minutos",
-        "Vala e mosquitos relatados"
-      ],
-      "evidencias": [
-        "Descrição: 5–7 min de carro e 15–20 min a pé",
-        "Destaque: cerca de 20 min a pé",
-        "Comentário de fevereiro de 2026"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
@@ -79,7 +77,7 @@
         "Hóspede confirma sala de jogos"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 8,
       "confianca": "medio",
       "provisorio": false,
@@ -97,24 +95,27 @@
         "Galeria parcial: três quartos e banheiro"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "Nas partes visíveis, os quartos parecem organizados e funcionais, com revestimentos e mobiliário simples. O relato de ambiente agradável ajuda a sustentar a impressão, mas as sobreposições impedem exame minucioso.",
+    "localizacao_entorno": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Praia alcançável a pé ou de carro e comércio de fácil acesso tornam a rotina viável, embora a caminhada de até vinte minutos seja menos conveniente para retornos frequentes; relato de mosquitos no entorno merece atenção.",
       "pontos_positivos": [
-        "Camas arrumadas",
-        "Interior agradável segundo hóspede"
+        "Praia do Leste indicada no destaque",
+        "Comércio próximo declarado",
+        "Condomínio fechado"
       ],
       "pontos_negativos": [
-        "Acabamentos simples nas partes visíveis"
+        "Caminhada de 15–20 minutos",
+        "Vala e mosquitos relatados"
       ],
       "evidencias": [
-        "Galeria encoberta em partes por avisos de tradução",
+        "Descrição: 5–7 min de carro e 15–20 min a pé",
+        "Destaque: cerca de 20 min a pé",
         "Comentário de fevereiro de 2026"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -135,22 +136,21 @@
         "Descrição e quadro de regras"
       ]
     },
-    "custo_beneficio": {
-      "nota": 6.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "R$ 980 (R$ 196 por pessoa) é quase o teto, mas os três quartos, cozinha, ducha e opções de convivência dão valor concreto para a rotina prevista. A piscina indisponível e o acesso moderado à praia limitam a vantagem.",
+    "conservacao_limpeza": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Nas partes visíveis, os quartos parecem organizados e funcionais, com revestimentos e mobiliário simples. O relato de ambiente agradável ajuda a sustentar a impressão, mas as sobreposições impedem exame minucioso.",
       "pontos_positivos": [
-        "Boa flexibilidade de camas e lazer compartilhado",
-        "Praia acessível a pé"
+        "Camas arrumadas",
+        "Interior agradável segundo hóspede"
       ],
       "pontos_negativos": [
-        "Margem de R$ 20",
-        "Limpeza opcional R$ 180 ultrapassaria teto se contratada"
+        "Acabamentos simples nas partes visíveis"
       ],
       "evidencias": [
-        "Reserva: R$ 980 para cinco por duas noites",
-        "Descrição integral: limpeza opcional e piscina restrita"
+        "Galeria encoberta em partes por avisos de tradução",
+        "Comentário de fevereiro de 2026"
       ]
     }
   },

@@ -1,19 +1,49 @@
 {
   "nome": "Aniversário do Mateus",
   "classificador": true,
-  "regraComodidades": "mateus",
+  "requisitosPorFaixa": {
+    "bronze": [
+      { "rotulo": "Ventilador ou ar-condicionado", "qualquerDe": ["ventilador", "ar_condicionado"] },
+      { "rotulo": "Estacionamento ou garagem", "qualquerDe": ["estacionamento", "garagem"] },
+      { "rotulo": "Cozinha", "qualquerDe": ["cozinha"] },
+      { "rotulo": "Geladeira", "qualquerDe": ["geladeira"] }
+    ],
+    "prata": [
+      { "rotulo": "Wi-Fi", "qualquerDe": ["wifi"] },
+      { "rotulo": "Água quente", "qualquerDe": ["agua_quente"] }
+    ],
+    "ouro": [
+      { "rotulo": "Televisão", "qualquerDe": ["tv"] }
+    ],
+    "diamante": [
+      { "rotulo": "Ar-condicionado", "qualquerDe": ["ar_condicionado"] },
+      { "rotulo": "Churrasqueira", "qualquerDe": ["churrasqueira"] }
+    ],
+    "colorido": [
+      { "rotulo": "Piscina", "qualquerDe": ["piscina"] }
+    ]
+  },
+  "confirmarRequisitosParaFaixa": "diamante",
   "metodologia": "mateus-1.0.0",
   "casosEspeciais": {
     "ilha-do-mel-economico": "Base econômica para a Ilha do Mel"
   },
   "pesos": {
-    "localizacao": 30,
-    "lazer_convivencia": 20,
+    "localizacao_entorno": 30,
+    "convivencia_lazer": 20,
     "custo_beneficio": 15,
-    "estrutura_conforto": 15,
-    "capacidade_distribuicao": 8,
-    "confiabilidade_anuncio": 4,
-    "conservacao_estetica": 8
+    "infraestrutura_praticidade": 15,
+    "acomodacao_descanso": 8,
+    "confiabilidade_hospedagem": 4,
+    "conservacao_limpeza": 8
+  },
+  "nomesCriteriosAnteriores": {
+    "estrutura_conforto": "infraestrutura_praticidade",
+    "lazer_convivencia": "convivencia_lazer",
+    "capacidade_distribuicao": "acomodacao_descanso",
+    "localizacao": "localizacao_entorno",
+    "confiabilidade_anuncio": "confiabilidade_hospedagem",
+    "conservacao_estetica": "conservacao_limpeza"
   },
   "local": "Litoral do Paraná",
   "checkin": "2027-01-08",

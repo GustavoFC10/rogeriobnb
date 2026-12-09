@@ -19,7 +19,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "R$ 504 (R$ 100,80 por pessoa) deixa R$ 496 de margem e oferece cozinha, praia acessível e lazer anunciado com piscina e churrasqueira. O preço é muito favorável para uma estadia simples, embora a concentração em um quarto e a incerteza sobre uso das áreas impeçam excelência.",
+      "pontos_positivos": [
+        "Quase metade do teto disponível",
+        "Piscina e churrasqueira anunciadas",
+        "Checkout tardio registrado"
+      ],
+      "pontos_negativos": [
+        "Conforto básico e pouca privacidade para dormir",
+        "Possíveis itens a levar e lazer a confirmar"
+      ],
+      "evidencias": [
+        "Reserva: total R$ 504 para cinco e duas noites",
+        "Descrição, fotos e regras: checkout antes das 18h"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -39,25 +58,7 @@
         "Descrição integral e comodidades indisponíveis"
       ]
     },
-    "localizacao": {
-      "nota": 7,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Os 600 m declarados tornam a praia plausivelmente acessível a pé para o grupo, embora o caminho e os serviços não estejam detalhados. Não se deve interpretar o destaque pé na areia literalmente.",
-      "pontos_positivos": [
-        "Praia a 600 m segundo descrição",
-        "Estacionamento gratuito declarado"
-      ],
-      "pontos_negativos": [
-        "Bairro, percurso e comércio não informados",
-        "Distância não verificada"
-      ],
-      "evidencias": [
-        "Descrição integral: 600m da praia",
-        "Comodidades: acesso à praia e estacionamento"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -76,7 +77,7 @@
         "Comodidades: piscina, churrasqueira, jantar externo"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -95,24 +96,25 @@
         "Galeria: duas camas próximas, colchões/estruturas adicionais e banheiro"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 4.5,
+    "localizacao_entorno": {
+      "nota": 7,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Ambientes mostram piso funcional e banheiro revestido, porém mobiliário escasso, colchões armazenados e cozinha de acabamento rudimentar dão aspecto pouco cuidado visualmente. As fotos não comprovam sujeira ou defeitos graves.",
+      "justificativa": "Os 600 m declarados tornam a praia plausivelmente acessível a pé para o grupo, embora o caminho e os serviços não estejam detalhados. Não se deve interpretar o destaque pé na areia literalmente.",
       "pontos_positivos": [
-        "Piso cerâmico e banheiro revestido com box",
-        "Sala com iluminação natural"
+        "Praia a 600 m segundo descrição",
+        "Estacionamento gratuito declarado"
       ],
       "pontos_negativos": [
-        "Acabamento básico e organização irregular de colchões e cozinha",
-        "Pouca composição dos ambientes"
+        "Bairro, percurso e comércio não informados",
+        "Distância não verificada"
       ],
       "evidencias": [
-        "Galeria: cozinha azul, quarto com colchões, sala com sofá, banheiro"
+        "Descrição integral: 600m da praia",
+        "Comodidades: acesso à praia e estacionamento"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -131,23 +133,21 @@
         "Descrição: 600 m; destaque: acesso direto"
       ]
     },
-    "custo_beneficio": {
-      "nota": 8,
+    "conservacao_limpeza": {
+      "nota": 4.5,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "R$ 504 (R$ 100,80 por pessoa) deixa R$ 496 de margem e oferece cozinha, praia acessível e lazer anunciado com piscina e churrasqueira. O preço é muito favorável para uma estadia simples, embora a concentração em um quarto e a incerteza sobre uso das áreas impeçam excelência.",
+      "provisorio": false,
+      "justificativa": "Ambientes mostram piso funcional e banheiro revestido, porém mobiliário escasso, colchões armazenados e cozinha de acabamento rudimentar dão aspecto pouco cuidado visualmente. As fotos não comprovam sujeira ou defeitos graves.",
       "pontos_positivos": [
-        "Quase metade do teto disponível",
-        "Piscina e churrasqueira anunciadas",
-        "Checkout tardio registrado"
+        "Piso cerâmico e banheiro revestido com box",
+        "Sala com iluminação natural"
       ],
       "pontos_negativos": [
-        "Conforto básico e pouca privacidade para dormir",
-        "Possíveis itens a levar e lazer a confirmar"
+        "Acabamento básico e organização irregular de colchões e cozinha",
+        "Pouca composição dos ambientes"
       ],
       "evidencias": [
-        "Reserva: total R$ 504 para cinco e duas noites",
-        "Descrição, fotos e regras: checkout antes das 18h"
+        "Galeria: cozinha azul, quarto com colchões, sala com sofá, banheiro"
       ]
     }
   },

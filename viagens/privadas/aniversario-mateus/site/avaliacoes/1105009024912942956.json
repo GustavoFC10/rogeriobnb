@@ -21,7 +21,27 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 704 (R$ 140,80 por pessoa) deixa R$ 296 de margem e compra um espaço privativo de convivência muito agradável. Para a rotina principal, a localização rural e os custos de lazer opcional diminuem a vantagem, pois o grupo pretende frequentar a praia em vez de passar toda a viagem na chácara.",
+      "pontos_positivos": [
+        "Preço dentro do teto",
+        "Lazer externo privativo e cozinha funcional"
+      ],
+      "pontos_negativos": [
+        "Deslocamentos potencialmente onerosos e pouco práticos",
+        "Piscina e fogueira têm preço extra não informado",
+        "Necessidade de levar enxoval"
+      ],
+      "evidencias": [
+        "Reserva: total R$ 704 para cinco e duas noites",
+        "Descrição sobre extras, acesso e enxoval",
+        "Texto complementar sobre localização rural"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -42,27 +62,7 @@
         "Comentários elogiam limpeza e tranquilidade"
       ]
     },
-    "localizacao": {
-      "nota": 3,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "O contexto rural de Morretes favorece tranquilidade, mas é pouco compatível com idas frequentes à praia. O acesso parcialmente de pedra e saibro e a dificuldade relatada de chegar tornam o deslocamento repetido menos conveniente. Não há tempo ou distância de praia informado.",
-      "pontos_positivos": [
-        "Mercado básico a 2 km segundo descrição do bairro",
-        "Tranquilidade e natureza"
-      ],
-      "pontos_negativos": [
-        "Localização rural sem acesso prático à praia demonstrado",
-        "Estrada de pedra e saibro, com dificuldade relatada",
-        "Dependência provável de carro para compras e deslocamentos"
-      ],
-      "evidencias": [
-        "Texto complementar: bairro rural e mercado a 2 km",
-        "Comentário de março de 2025 sobre estrada difícil para o carro",
-        "Descrição integral: chácara imersa na Mata Atlântica"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 8,
       "confianca": "alto",
       "provisorio": false,
@@ -83,7 +83,7 @@
         "Comodidades: pátio e quintal privativos"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 5.5,
       "confianca": "alto",
       "provisorio": false,
@@ -103,26 +103,27 @@
         "Cabeçalho: 5 hóspedes, 1 quarto, 5 camas, 1,5 banheiros"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6.5,
+    "localizacao_entorno": {
+      "nota": 3,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A arquitetura e os acabamentos são simples, mas o espaço externo integrado à vegetação é agradável. Os três comentários elogiam limpeza ou tranquilidade, sem indícios claros de desgaste grave nas imagens disponíveis.",
+      "justificativa": "O contexto rural de Morretes favorece tranquilidade, mas é pouco compatível com idas frequentes à praia. O acesso parcialmente de pedra e saibro e a dificuldade relatada de chegar tornam o deslocamento repetido menos conveniente. Não há tempo ou distância de praia informado.",
       "pontos_positivos": [
-        "Ambientes aparentemente limpos e organizados",
-        "Terraço e paisagem natural agradáveis",
-        "Relatos de limpeza favoráveis"
+        "Mercado básico a 2 km segundo descrição do bairro",
+        "Tranquilidade e natureza"
       ],
       "pontos_negativos": [
-        "Acabamentos e mobiliário básicos",
-        "Detalhes de conservação pouco legíveis na galeria"
+        "Localização rural sem acesso prático à praia demonstrado",
+        "Estrada de pedra e saibro, com dificuldade relatada",
+        "Dependência provável de carro para compras e deslocamentos"
       ],
       "evidencias": [
-        "Galeria: cozinha, quarto, banheiros, pátio e mata",
-        "Comentários capturados; limpeza 5/5 no texto complementar"
+        "Texto complementar: bairro rural e mercado a 2 km",
+        "Comentário de março de 2025 sobre estrada difícil para o carro",
+        "Descrição integral: chácara imersa na Mata Atlântica"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -143,24 +144,23 @@
         "Galeria e comentários capturados"
       ]
     },
-    "custo_beneficio": {
-      "nota": 6,
+    "conservacao_limpeza": {
+      "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 704 (R$ 140,80 por pessoa) deixa R$ 296 de margem e compra um espaço privativo de convivência muito agradável. Para a rotina principal, a localização rural e os custos de lazer opcional diminuem a vantagem, pois o grupo pretende frequentar a praia em vez de passar toda a viagem na chácara.",
+      "justificativa": "A arquitetura e os acabamentos são simples, mas o espaço externo integrado à vegetação é agradável. Os três comentários elogiam limpeza ou tranquilidade, sem indícios claros de desgaste grave nas imagens disponíveis.",
       "pontos_positivos": [
-        "Preço dentro do teto",
-        "Lazer externo privativo e cozinha funcional"
+        "Ambientes aparentemente limpos e organizados",
+        "Terraço e paisagem natural agradáveis",
+        "Relatos de limpeza favoráveis"
       ],
       "pontos_negativos": [
-        "Deslocamentos potencialmente onerosos e pouco práticos",
-        "Piscina e fogueira têm preço extra não informado",
-        "Necessidade de levar enxoval"
+        "Acabamentos e mobiliário básicos",
+        "Detalhes de conservação pouco legíveis na galeria"
       ],
       "evidencias": [
-        "Reserva: total R$ 704 para cinco e duas noites",
-        "Descrição sobre extras, acesso e enxoval",
-        "Texto complementar sobre localização rural"
+        "Galeria: cozinha, quarto, banheiros, pátio e mata",
+        "Comentários capturados; limpeza 5/5 no texto complementar"
       ]
     }
   },

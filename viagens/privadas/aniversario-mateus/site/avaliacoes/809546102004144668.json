@@ -21,7 +21,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 700 (R$ 140 por pessoa) é razoável para uma casa com deck e jardim, mas a logística rural e as concessões de banho e sono reduzem o valor para um fim de semana centrado na praia.",
+      "pontos_positivos": [
+        "R$ 300 de margem",
+        "Espaços de convivência úteis"
+      ],
+      "pontos_negativos": [
+        "Possível custo de deslocamentos adicionais",
+        "Itens básicos e água quente não oferecidos"
+      ],
+      "evidencias": [
+        "Total capturado R$ 700",
+        "Comodidades e relatos de acesso"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -41,28 +59,7 @@
         "Comodidades disponíveis e indisponíveis"
       ]
     },
-    "localizacao": {
-      "nota": 3.5,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "O entorno oferece rio e comércio básico, mas não comprova praia de fácil acesso e os relatos de estrada de chão longa tornam deslocamentos repetidos pouco convenientes para a rotina praiana.",
-      "pontos_positivos": [
-        "Mercadinho, pizzaria e restaurantes próximos",
-        "Rio e tranquilidade",
-        "Passeios de barco mencionados"
-      ],
-      "pontos_negativos": [
-        "Acesso rodoviário trabalhoso",
-        "Opções de atrações limitadas",
-        "Acesso à praia não demonstrado"
-      ],
-      "evidencias": [
-        "Texto complementar: Diego relata 35 km de estrada de chão e falta de sinal no percurso; Salete confirma estrada de chão",
-        "Localização 4,0/5",
-        "Descrição integral"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
@@ -83,7 +80,7 @@
         "Relatos de Diego e Tomás no texto complementar"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 5.5,
       "confianca": "alto",
       "provisorio": false,
@@ -102,26 +99,28 @@
         "Cabeçalho: seis hóspedes"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6,
-      "confianca": "medio",
+    "localizacao_entorno": {
+      "nota": 3.5,
+      "confianca": "alto",
       "provisorio": false,
-      "justificativa": "O estilo de madeira é coerente com a proposta rural, com espaços organizados e jardim cuidado. Móveis e acabamentos simples não aparentam padrão elevado, mas os hóspedes descrevem ambiente aconchegante.",
+      "justificativa": "O entorno oferece rio e comércio básico, mas não comprova praia de fácil acesso e os relatos de estrada de chão longa tornam deslocamentos repetidos pouco convenientes para a rotina praiana.",
       "pontos_positivos": [
-        "Jardim agradável e interior organizado",
-        "Estética rústica coerente"
+        "Mercadinho, pizzaria e restaurantes próximos",
+        "Rio e tranquilidade",
+        "Passeios de barco mencionados"
       ],
       "pontos_negativos": [
-        "Acabamentos e mobiliário antigos",
-        "Banheiro não mostrado"
+        "Acesso rodoviário trabalhoso",
+        "Opções de atrações limitadas",
+        "Acesso à praia não demonstrado"
       ],
       "evidencias": [
-        "Galeria de interiores e jardim",
-        "Comentários de Andrea e Diego",
-        "Limpeza 4,5/5 no texto complementar"
+        "Texto complementar: Diego relata 35 km de estrada de chão e falta de sinal no percurso; Salete confirma estrada de chão",
+        "Localização 4,0/5",
+        "Descrição integral"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -140,22 +139,23 @@
         "Anfitriã responde em poucas horas"
       ]
     },
-    "custo_beneficio": {
-      "nota": 5.5,
+    "conservacao_limpeza": {
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 700 (R$ 140 por pessoa) é razoável para uma casa com deck e jardim, mas a logística rural e as concessões de banho e sono reduzem o valor para um fim de semana centrado na praia.",
+      "justificativa": "O estilo de madeira é coerente com a proposta rural, com espaços organizados e jardim cuidado. Móveis e acabamentos simples não aparentam padrão elevado, mas os hóspedes descrevem ambiente aconchegante.",
       "pontos_positivos": [
-        "R$ 300 de margem",
-        "Espaços de convivência úteis"
+        "Jardim agradável e interior organizado",
+        "Estética rústica coerente"
       ],
       "pontos_negativos": [
-        "Possível custo de deslocamentos adicionais",
-        "Itens básicos e água quente não oferecidos"
+        "Acabamentos e mobiliário antigos",
+        "Banheiro não mostrado"
       ],
       "evidencias": [
-        "Total capturado R$ 700",
-        "Comodidades e relatos de acesso"
+        "Galeria de interiores e jardim",
+        "Comentários de Andrea e Diego",
+        "Limpeza 4,5/5 no texto complementar"
       ]
     }
   },

@@ -20,7 +20,27 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 3.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "R$ 902 (R$ 180,40 por pessoa) consomem quase todo o teto e não são acompanhados de conforto, localização ou privacidade suficientes para justificar o valor. A churrasqueira ajuda, mas a rotina de praia exige concessões.",
+      "pontos_positivos": [
+        "Cozinha e churrasqueira declaradas",
+        "Total dentro do teto"
+      ],
+      "pontos_negativos": [
+        "Apenas R$ 98 de margem",
+        "Praia a 20 minutos a pé e checkout às 11h",
+        "Histórico de problemas de manutenção e recepção"
+      ],
+      "evidencias": [
+        "Reserva: R$ 902 para cinco e duas noites",
+        "Galeria: ambiente social ocupado por camas",
+        "Regras: checkout antes das 11h"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 4,
       "confianca": "medio",
       "provisorio": false,
@@ -40,26 +60,7 @@
         "Comodidades: sem Wi-Fi, ar-condicionado e água quente"
       ]
     },
-    "localizacao": {
-      "nota": 5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Os 20 minutos de caminhada à praia são utilizáveis, mas reduzem a conveniência de retornar frequentemente para almoço ou descanso. Um hóspede relata acesso por trilha e afastamento da parte turística; comércio próximo não foi comprovado.",
-      "pontos_positivos": [
-        "Acesso a pé declarado",
-        "Relato de trilha até a praia",
-        "Estacionamento interno"
-      ],
-      "pontos_negativos": [
-        "20 minutos a pé por trecho",
-        "Serviços e comércio sem distâncias confirmadas"
-      ],
-      "evidencias": [
-        "Texto complementar: 20 minutos a pé da praia e localização 3,9",
-        "Avaliação 2: trilha no fim da rua e localização longe da parte turística"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -79,7 +80,7 @@
         "Descrição: somente a área externa é compartilhada"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -98,25 +99,26 @@
         "Galeria: dois beliches junto à mesa e sofá"
       ]
     },
-    "conservacao_estetica": {
+    "localizacao_entorno": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "As fotos indicam ambientes simples, com piso cerâmico e paredes relativamente organizadas, mas mobiliário básico e acabamento externo modesto. O episódio de entrega sem limpeza recomenda confirmar o preparo da casa.",
+      "justificativa": "Os 20 minutos de caminhada à praia são utilizáveis, mas reduzem a conveniência de retornar frequentemente para almoço ou descanso. Um hóspede relata acesso por trilha e afastamento da parte turística; comércio próximo não foi comprovado.",
       "pontos_positivos": [
-        "Piso cerâmico e paredes aparentemente íntegros",
-        "Área externa com churrasqueira construída"
+        "Acesso a pé declarado",
+        "Relato de trilha até a praia",
+        "Estacionamento interno"
       ],
       "pontos_negativos": [
-        "Móveis e acabamento simples",
-        "Relato de imóvel inicialmente sujo no check-in"
+        "20 minutos a pé por trecho",
+        "Serviços e comércio sem distâncias confirmadas"
       ],
       "evidencias": [
-        "Galeria: beliches de madeira, mesa e sofá verde",
-        "Avaliação 1: espera de 40 minutos pela limpeza; avaliação 4 elogia limpeza"
+        "Texto complementar: 20 minutos a pé da praia e localização 3,9",
+        "Avaliação 2: trilha no fim da rua e localização longe da parte turística"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4.5,
       "confianca": "alto",
       "provisorio": false,
@@ -136,24 +138,22 @@
         "Avaliações 2 a 4 favoráveis"
       ]
     },
-    "custo_beneficio": {
-      "nota": 3.5,
-      "confianca": "alto",
+    "conservacao_limpeza": {
+      "nota": 5,
+      "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 902 (R$ 180,40 por pessoa) consomem quase todo o teto e não são acompanhados de conforto, localização ou privacidade suficientes para justificar o valor. A churrasqueira ajuda, mas a rotina de praia exige concessões.",
+      "justificativa": "As fotos indicam ambientes simples, com piso cerâmico e paredes relativamente organizadas, mas mobiliário básico e acabamento externo modesto. O episódio de entrega sem limpeza recomenda confirmar o preparo da casa.",
       "pontos_positivos": [
-        "Cozinha e churrasqueira declaradas",
-        "Total dentro do teto"
+        "Piso cerâmico e paredes aparentemente íntegros",
+        "Área externa com churrasqueira construída"
       ],
       "pontos_negativos": [
-        "Apenas R$ 98 de margem",
-        "Praia a 20 minutos a pé e checkout às 11h",
-        "Histórico de problemas de manutenção e recepção"
+        "Móveis e acabamento simples",
+        "Relato de imóvel inicialmente sujo no check-in"
       ],
       "evidencias": [
-        "Reserva: R$ 902 para cinco e duas noites",
-        "Galeria: ambiente social ocupado por camas",
-        "Regras: checkout antes das 11h"
+        "Galeria: beliches de madeira, mesa e sofá verde",
+        "Avaliação 1: espera de 40 minutos pela limpeza; avaliação 4 elogia limpeza"
       ]
     }
   },

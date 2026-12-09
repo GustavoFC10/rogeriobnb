@@ -20,7 +20,24 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 543 (R$ 108,60 por pessoa) deixa R$ 457 de margem no teto e compra uma casa funcional para cinco, apesar do acesso à praia menos prático e do lazer limitado. A economia compensa parte das concessões.",
+      "pontos_positivos": [
+        "Margem expressiva no orçamento",
+        "Cozinha e camas suficientes declaradas"
+      ],
+      "pontos_negativos": [
+        "Deslocamentos e conforto térmico podem reduzir a vantagem"
+      ],
+      "evidencias": [
+        "Reserva: total reduzido de R$ 679 para R$ 543; datas e cinco hóspedes confirmados",
+        "Galeria e destaque de caminhada de 30 minutos"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -38,23 +55,7 @@
         "Comodidades: água quente, máquina de lavar, TV e Wi-Fi; ar-condicionado e itens básicos indisponíveis"
       ]
     },
-    "localizacao": {
-      "nota": 4.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "A caminhada anunciada de meia hora até Barrancos torna cada retorno para almoço ou descanso pouco espontâneo; não há evidência de comércio próximo ou alternativa prática de transporte.",
-      "pontos_positivos": [
-        "Praia de Barrancos identificada"
-      ],
-      "pontos_negativos": [
-        "Cerca de 30 minutos a pé da praia"
-      ],
-      "evidencias": [
-        "Destaque do anúncio: Praia de Barrancos a cerca de 30 minutos a pé",
-        "Texto complementar: Pontal do Paraná"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 3.5,
       "confianca": "medio",
       "provisorio": false,
@@ -70,7 +71,7 @@
         "Galeria: bancada, sofá e circulação integrada; nenhuma área de lazer dedicada demonstrada"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -88,22 +89,23 @@
         "Galeria: camas de casal em quartos compactos; beliche declarado"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5,
+    "localizacao_entorno": {
+      "nota": 4.5,
       "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Piso e revestimentos aparentam funcionais, com mobiliário doméstico simples e muitos objetos pessoais. O banheiro e a cozinha não mostram acabamento especial, sem evidência conclusiva de deterioração grave.",
+      "provisorio": true,
+      "justificativa": "A caminhada anunciada de meia hora até Barrancos torna cada retorno para almoço ou descanso pouco espontâneo; não há evidência de comércio próximo ou alternativa prática de transporte.",
       "pontos_positivos": [
-        "Pisos cerâmicos e paredes revestidas nas áreas molhadas"
+        "Praia de Barrancos identificada"
       ],
       "pontos_negativos": [
-        "Organização visual irregular e acabamento simples"
+        "Cerca de 30 minutos a pé da praia"
       ],
       "evidencias": [
-        "Galeria: cozinha com objetos sobre bancadas, quartos com roupas de cama estampadas, banheiro simples"
+        "Destaque do anúncio: Praia de Barrancos a cerca de 30 minutos a pé",
+        "Texto complementar: Pontal do Paraná"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -121,21 +123,19 @@
         "Descrição integral de uma frase"
       ]
     },
-    "custo_beneficio": {
-      "nota": 7,
+    "conservacao_limpeza": {
+      "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 543 (R$ 108,60 por pessoa) deixa R$ 457 de margem no teto e compra uma casa funcional para cinco, apesar do acesso à praia menos prático e do lazer limitado. A economia compensa parte das concessões.",
+      "justificativa": "Piso e revestimentos aparentam funcionais, com mobiliário doméstico simples e muitos objetos pessoais. O banheiro e a cozinha não mostram acabamento especial, sem evidência conclusiva de deterioração grave.",
       "pontos_positivos": [
-        "Margem expressiva no orçamento",
-        "Cozinha e camas suficientes declaradas"
+        "Pisos cerâmicos e paredes revestidas nas áreas molhadas"
       ],
       "pontos_negativos": [
-        "Deslocamentos e conforto térmico podem reduzir a vantagem"
+        "Organização visual irregular e acabamento simples"
       ],
       "evidencias": [
-        "Reserva: total reduzido de R$ 679 para R$ 543; datas e cinco hóspedes confirmados",
-        "Galeria e destaque de caminhada de 30 minutos"
+        "Galeria: cozinha com objetos sobre bancadas, quartos com roupas de cama estampadas, banheiro simples"
       ]
     }
   },

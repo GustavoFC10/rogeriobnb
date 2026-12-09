@@ -23,7 +23,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "R$ 770 (R$ 154 por pessoa) deixa R$ 230 de folga e oferece localização e churrasqueira úteis. O valor é atraente se os cinco tiverem leitos adequados; sem essa confirmação, o benefício é limitado.",
+      "pontos_positivos": [
+        "Boa margem no orçamento",
+        "Praia próxima e pátio com churrasqueira"
+      ],
+      "pontos_negativos": [
+        "Risco de necessidade de levar colchões",
+        "Água quente não oferecida"
+      ],
+      "evidencias": [
+        "Reserva: total R$ 770",
+        "Ficha de capacidade: uma cama",
+        "Destaque: praia a 15 minutos a pé"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -43,7 +62,44 @@
         "Comodidades: cozinha, chuveiro externo, TV e Wi-Fi; água quente não oferecida"
       ]
     },
-    "localizacao": {
+    "convivencia_lazer": {
+      "nota": 7,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "O pátio coberto tem churrasqueira de alvenaria, bancada e espaço livre para organizar uma mesa de grupo. É uma alternativa concreta para tardes de chuva, embora os assentos visíveis sejam modestos.",
+      "pontos_positivos": [
+        "Churrasqueira com bancada",
+        "Área coberta ampla",
+        "TV e Wi-Fi declarados"
+      ],
+      "pontos_negativos": [
+        "Mesa externa de capacidade limitada pelas fotos",
+        "Sala interna compacta"
+      ],
+      "evidencias": [
+        "Galeria: churrasqueira, bancada, mesa e piso amplo sob cobertura",
+        "Comodidades: churrasqueira e TV"
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 3.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Embora o anúncio aceite seis pessoas, informa somente uma cama; a galeria mostra apenas um quarto com cama de casal. Sem conhecer as demais superfícies de dormir, não há garantia de descanso confortável para cinco.",
+      "pontos_positivos": [
+        "Dois quartos declarados"
+      ],
+      "pontos_negativos": [
+        "Somente uma cama declarada",
+        "Um banheiro",
+        "Demais leitos não documentados"
+      ],
+      "evidencias": [
+        "Texto complementar: 6 hóspedes, 2 quartos, 1 cama, 1 banheiro",
+        "Galeria: quarto 2 com cama de casal"
+      ]
+    },
+    "localizacao_entorno": {
       "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
@@ -64,62 +120,7 @@
         "Comentário de Lidiane"
       ]
     },
-    "lazer_convivencia": {
-      "nota": 7,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "O pátio coberto tem churrasqueira de alvenaria, bancada e espaço livre para organizar uma mesa de grupo. É uma alternativa concreta para tardes de chuva, embora os assentos visíveis sejam modestos.",
-      "pontos_positivos": [
-        "Churrasqueira com bancada",
-        "Área coberta ampla",
-        "TV e Wi-Fi declarados"
-      ],
-      "pontos_negativos": [
-        "Mesa externa de capacidade limitada pelas fotos",
-        "Sala interna compacta"
-      ],
-      "evidencias": [
-        "Galeria: churrasqueira, bancada, mesa e piso amplo sob cobertura",
-        "Comodidades: churrasqueira e TV"
-      ]
-    },
-    "capacidade_distribuicao": {
-      "nota": 3.5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "Embora o anúncio aceite seis pessoas, informa somente uma cama; a galeria mostra apenas um quarto com cama de casal. Sem conhecer as demais superfícies de dormir, não há garantia de descanso confortável para cinco.",
-      "pontos_positivos": [
-        "Dois quartos declarados"
-      ],
-      "pontos_negativos": [
-        "Somente uma cama declarada",
-        "Um banheiro",
-        "Demais leitos não documentados"
-      ],
-      "evidencias": [
-        "Texto complementar: 6 hóspedes, 2 quartos, 1 cama, 1 banheiro",
-        "Galeria: quarto 2 com cama de casal"
-      ]
-    },
-    "conservacao_estetica": {
-      "nota": 6.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Interior com piso claro, móveis de aspecto razoavelmente recente e quarto organizado transmite cuidado. O exterior e o pátio são utilitários, com cobertura simples e estrutura aparente.",
-      "pontos_positivos": [
-        "Quarto e cozinha organizados",
-        "Hóspede descreve casa seminova"
-      ],
-      "pontos_negativos": [
-        "Acabamento externo simples",
-        "Banheiro não observado"
-      ],
-      "evidencias": [
-        "Galeria: quarto cinza, armário, piso claro e pátio coberto",
-        "Comentário de Claudinei: casa seminova"
-      ]
-    },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -139,23 +140,22 @@
         "Ficha: uma cama para seis hóspedes"
       ]
     },
-    "custo_beneficio": {
+    "conservacao_limpeza": {
       "nota": 6.5,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "R$ 770 (R$ 154 por pessoa) deixa R$ 230 de folga e oferece localização e churrasqueira úteis. O valor é atraente se os cinco tiverem leitos adequados; sem essa confirmação, o benefício é limitado.",
+      "provisorio": false,
+      "justificativa": "Interior com piso claro, móveis de aspecto razoavelmente recente e quarto organizado transmite cuidado. O exterior e o pátio são utilitários, com cobertura simples e estrutura aparente.",
       "pontos_positivos": [
-        "Boa margem no orçamento",
-        "Praia próxima e pátio com churrasqueira"
+        "Quarto e cozinha organizados",
+        "Hóspede descreve casa seminova"
       ],
       "pontos_negativos": [
-        "Risco de necessidade de levar colchões",
-        "Água quente não oferecida"
+        "Acabamento externo simples",
+        "Banheiro não observado"
       ],
       "evidencias": [
-        "Reserva: total R$ 770",
-        "Ficha de capacidade: uma cama",
-        "Destaque: praia a 15 minutos a pé"
+        "Galeria: quarto cinza, armário, piso claro e pátio coberto",
+        "Comentário de Claudinei: casa seminova"
       ]
     }
   },

@@ -21,7 +21,29 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 700 (R$ 140 por pessoa) preservam R$ 300 e oferecem praia a pé, camas suficientes e churrasqueira. O padrão compacto, o quintal compartilhado, a ressalva térmica e a água quente indisponível limitam o ganho de experiência, mas a oferta é razoavelmente atraente como base de praia.",
+      "pontos_positivos": [
+        "Folga de R$ 300",
+        "Praia a pé",
+        "Churrasqueira e dois quartos"
+      ],
+      "pontos_negativos": [
+        "Conforto térmico questionado",
+        "Banho quente não oferecido",
+        "Privacidade externa parcial"
+      ],
+      "evidencias": [
+        "Reserva: R$ 700",
+        "Descrição integral e comodidades",
+        "Comentário sobre ar-condicionado",
+        "Galeria: sala, quartos e sacada"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -44,23 +66,7 @@
         "Galeria: sala e banheiro"
       ]
     },
-    "localizacao": {
-      "nota": 7,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "O destaque situa a Praia do Leste a cerca de dez minutos a pé, uma distância razoável para alternar praia e almoço em casa. Estacionamento gratuito ajuda na chegada, mas comércio e rota efetiva não foram demonstrados.",
-      "pontos_positivos": [
-        "Acesso à praia a pé declarado",
-        "Estacionamento gratuito"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Texto complementar: 10 minutos a pé até Praia do Leste",
-        "Comodidades: estacionamento",
-        "Localização: Matinhos"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -81,7 +87,7 @@
         "Comodidades: churrasqueira e TV"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -101,25 +107,23 @@
         "Descrição integral: escada"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5.5,
+    "localizacao_entorno": {
+      "nota": 7,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Fachada cinza e paredes claras apresentam aspecto razoavelmente cuidado, com pisos cerâmicos e mobiliário modesto. O sofá aparenta uso e o banheiro é simples, mas há relato positivo de organização e não se observa dano estrutural inequívoco.",
+      "justificativa": "O destaque situa a Praia do Leste a cerca de dez minutos a pé, uma distância razoável para alternar praia e almoço em casa. Estacionamento gratuito ajuda na chegada, mas comércio e rota efetiva não foram demonstrados.",
       "pontos_positivos": [
-        "Fachada e paredes com aparência cuidada",
-        "Organização elogiada"
+        "Acesso à praia a pé declarado",
+        "Estacionamento gratuito"
       ],
-      "pontos_negativos": [
-        "Mobiliário de aspecto usado",
-        "Banheiro e acabamentos básicos"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria: fachada, sala e banheiro",
-        "Comentários e limpeza 4,7 no texto complementar"
+        "Texto complementar: 10 minutos a pé até Praia do Leste",
+        "Comodidades: estacionamento",
+        "Localização: Matinhos"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -139,26 +143,22 @@
         "Comentários de janeiro e fevereiro de 2026"
       ]
     },
-    "custo_beneficio": {
-      "nota": 6.5,
+    "conservacao_limpeza": {
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 700 (R$ 140 por pessoa) preservam R$ 300 e oferecem praia a pé, camas suficientes e churrasqueira. O padrão compacto, o quintal compartilhado, a ressalva térmica e a água quente indisponível limitam o ganho de experiência, mas a oferta é razoavelmente atraente como base de praia.",
+      "justificativa": "Fachada cinza e paredes claras apresentam aspecto razoavelmente cuidado, com pisos cerâmicos e mobiliário modesto. O sofá aparenta uso e o banheiro é simples, mas há relato positivo de organização e não se observa dano estrutural inequívoco.",
       "pontos_positivos": [
-        "Folga de R$ 300",
-        "Praia a pé",
-        "Churrasqueira e dois quartos"
+        "Fachada e paredes com aparência cuidada",
+        "Organização elogiada"
       ],
       "pontos_negativos": [
-        "Conforto térmico questionado",
-        "Banho quente não oferecido",
-        "Privacidade externa parcial"
+        "Mobiliário de aspecto usado",
+        "Banheiro e acabamentos básicos"
       ],
       "evidencias": [
-        "Reserva: R$ 700",
-        "Descrição integral e comodidades",
-        "Comentário sobre ar-condicionado",
-        "Galeria: sala, quartos e sacada"
+        "Galeria: fachada, sala e banheiro",
+        "Comentários e limpeza 4,7 no texto complementar"
       ]
     }
   },

@@ -22,7 +22,24 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "R$ 650 (R$ 130 por pessoa) deixam R$ 350 disponíveis e oferecem casa inteira, cozinha e churrasqueira. A logística de praia e o colchão extra impedem classificar a oferta como excepcional.",
+      "pontos_positivos": [
+        "Margem confortável no orçamento",
+        "Cozinha e sala úteis ao grupo"
+      ],
+      "pontos_negativos": [
+        "Distância da praia não confirmada",
+        "Concessões ao dormir e tomar banho"
+      ],
+      "evidencias": [
+        "Preço total confirmado R$ 650, reduzido de R$ 722; descrição de estrutura básica"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": true,
@@ -42,25 +59,7 @@
         "Comentário de janeiro de 2026 elogia cozinha espaçosa; lista de comodidades"
       ]
     },
-    "localizacao": {
-      "nota": 6,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Supermercado próximo e relatos de acesso fácil às praias são úteis; sem distância ou trajeto verificáveis, não é possível garantir retornos rápidos a pé.",
-      "pontos_positivos": [
-        "Supermercado Garcia próximo",
-        "Relatos de tranquilidade e acesso às praias"
-      ],
-      "pontos_negativos": [
-        "Centro a 15 minutos sem modo informado",
-        "Distância da praia desconhecida"
-      ],
-      "evidencias": [
-        "Descrição integral: 15 min do centro e próximo ao supermercado",
-        "Comentário de janeiro de 2026 menciona acesso fácil às praias"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": true,
@@ -77,7 +76,7 @@
         "Galeria de sala e cozinha; descrição integral menciona churrasqueira coberta"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": true,
@@ -95,23 +94,25 @@
         "Cabeçalho: seis hóspedes; quartos não fotografados"
       ]
     },
-    "conservacao_estetica": {
+    "localizacao_entorno": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": true,
-      "justificativa": "Piso cerâmico e móveis tradicionais parecem funcionais e organizados, com estética simples. Comentários sobre limpeza são favoráveis, porém quartos e banheiro não podem ser inspecionados.",
+      "justificativa": "Supermercado próximo e relatos de acesso fácil às praias são úteis; sem distância ou trajeto verificáveis, não é possível garantir retornos rápidos a pé.",
       "pontos_positivos": [
-        "Sala e cozinha aparentemente organizadas",
-        "Limpeza 4,7"
+        "Supermercado Garcia próximo",
+        "Relatos de tranquilidade e acesso às praias"
       ],
       "pontos_negativos": [
-        "Estética e mobiliário modestos"
+        "Centro a 15 minutos sem modo informado",
+        "Distância da praia desconhecida"
       ],
       "evidencias": [
-        "Galeria parcial de sala e cozinha; texto complementar, limpeza 4,7"
+        "Descrição integral: 15 min do centro e próximo ao supermercado",
+        "Comentário de janeiro de 2026 menciona acesso fácil às praias"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -129,21 +130,20 @@
         "Comentário de janeiro de 2025 confirma falta de internet e sinal"
       ]
     },
-    "custo_beneficio": {
-      "nota": 7,
+    "conservacao_limpeza": {
+      "nota": 6,
       "confianca": "medio",
       "provisorio": true,
-      "justificativa": "R$ 650 (R$ 130 por pessoa) deixam R$ 350 disponíveis e oferecem casa inteira, cozinha e churrasqueira. A logística de praia e o colchão extra impedem classificar a oferta como excepcional.",
+      "justificativa": "Piso cerâmico e móveis tradicionais parecem funcionais e organizados, com estética simples. Comentários sobre limpeza são favoráveis, porém quartos e banheiro não podem ser inspecionados.",
       "pontos_positivos": [
-        "Margem confortável no orçamento",
-        "Cozinha e sala úteis ao grupo"
+        "Sala e cozinha aparentemente organizadas",
+        "Limpeza 4,7"
       ],
       "pontos_negativos": [
-        "Distância da praia não confirmada",
-        "Concessões ao dormir e tomar banho"
+        "Estética e mobiliário modestos"
       ],
       "evidencias": [
-        "Preço total confirmado R$ 650, reduzido de R$ 722; descrição de estrutura básica"
+        "Galeria parcial de sala e cozinha; texto complementar, limpeza 4,7"
       ]
     }
   },

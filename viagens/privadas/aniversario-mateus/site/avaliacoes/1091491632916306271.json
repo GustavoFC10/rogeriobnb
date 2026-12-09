@@ -20,7 +20,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 692 (R$ 138,40 por pessoa) deixa R$ 308 de margem no teto. O alojamento oferece camas e equipamentos úteis, mas a dependência do carro, o lazer limitado e as ressalvas de higiene e conforto diminuem a vantagem para um fim de semana centrado na praia.",
+      "pontos_positivos": [
+        "Preço abaixo do teto",
+        "Camas suficientes declaradas e estacionamento"
+      ],
+      "pontos_negativos": [
+        "Custos de deslocamento não quantificados",
+        "Possível necessidade de levar enxoval e verificar manutenção"
+      ],
+      "evidencias": [
+        "Reserva: total confirmado na captura para cinco e duas noites",
+        "Descrição de acesso rodoviário e avaliações sobre cozinha e banho"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -41,27 +59,7 @@
         "Galeria: sala compacta, talheres e banheiro"
       ]
     },
-    "localizacao": {
-      "nota": 4.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A base urbana oferece serviços e acesso rodoviário, mas o deslocamento de carro para cada ida à praia compromete a liberdade de voltar para almoço e retornar ao mar. Adoto os tempos detalhados do anfitrião, não o resumo mais otimista.",
-      "pontos_positivos": [
-        "Supermercados e farmácias próximos segundo descrição",
-        "Vaga própria e acesso à BR277",
-        "Possibilidade de visitar mais de um balneário"
-      ],
-      "pontos_negativos": [
-        "Dependência de carro para a praia",
-        "Deslocamento repetido de 25 minutos por trecho segundo descrição"
-      ],
-      "evidencias": [
-        "Descrição: Praia de Leste e Gaivotas a 25 min de carro; Caiobá a 30 min",
-        "Destaque automático indica 15 min da praia, sem confirmar o trajeto",
-        "Texto complementar: localização 4,3/5"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 4,
       "confianca": "medio",
       "provisorio": false,
@@ -79,7 +77,7 @@
         "Descrição: condomínio tranquilo; lazer externo não documentado"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -99,26 +97,27 @@
         "Relato de dezembro de 2025 sobre portas abertas para climatização"
       ]
     },
-    "conservacao_estetica": {
+    "localizacao_entorno": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "As imagens mostram acabamento simples e banheiro aparentemente organizado. O relato específico de pragas, paredes descascadas e quadro elétrico exposto representa uma ressalva de manutenção importante, embora não demonstre o estado atual.",
+      "justificativa": "A base urbana oferece serviços e acesso rodoviário, mas o deslocamento de carro para cada ida à praia compromete a liberdade de voltar para almoço e retornar ao mar. Adoto os tempos detalhados do anfitrião, não o resumo mais otimista.",
       "pontos_positivos": [
-        "Piso claro e box de vidro aparentemente íntegro",
-        "Comentários posteriores elogiam conforto"
+        "Supermercados e farmácias próximos segundo descrição",
+        "Vaga própria e acesso à BR277",
+        "Possibilidade de visitar mais de um balneário"
       ],
       "pontos_negativos": [
-        "Relato de baratas e roupa de cama com cheiro de uso",
-        "Relato de parede suja e descascada e quadro elétrico exposto"
+        "Dependência de carro para a praia",
+        "Deslocamento repetido de 25 minutos por trecho segundo descrição"
       ],
       "evidencias": [
-        "Galeria de sala, quartos e banheiro",
-        "Comentário de abril de 2026; avaliações positivas de agosto e outubro de 2026",
-        "Limpeza 4,7/5 no texto complementar"
+        "Descrição: Praia de Leste e Gaivotas a 25 min de carro; Caiobá a 30 min",
+        "Destaque automático indica 15 min da praia, sem confirmar o trajeto",
+        "Texto complementar: localização 4,3/5"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -139,22 +138,23 @@
         "Resumo de distância difere da descrição integral"
       ]
     },
-    "custo_beneficio": {
-      "nota": 5.5,
+    "conservacao_limpeza": {
+      "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 692 (R$ 138,40 por pessoa) deixa R$ 308 de margem no teto. O alojamento oferece camas e equipamentos úteis, mas a dependência do carro, o lazer limitado e as ressalvas de higiene e conforto diminuem a vantagem para um fim de semana centrado na praia.",
+      "justificativa": "As imagens mostram acabamento simples e banheiro aparentemente organizado. O relato específico de pragas, paredes descascadas e quadro elétrico exposto representa uma ressalva de manutenção importante, embora não demonstre o estado atual.",
       "pontos_positivos": [
-        "Preço abaixo do teto",
-        "Camas suficientes declaradas e estacionamento"
+        "Piso claro e box de vidro aparentemente íntegro",
+        "Comentários posteriores elogiam conforto"
       ],
       "pontos_negativos": [
-        "Custos de deslocamento não quantificados",
-        "Possível necessidade de levar enxoval e verificar manutenção"
+        "Relato de baratas e roupa de cama com cheiro de uso",
+        "Relato de parede suja e descascada e quadro elétrico exposto"
       ],
       "evidencias": [
-        "Reserva: total confirmado na captura para cinco e duas noites",
-        "Descrição de acesso rodoviário e avaliações sobre cozinha e banho"
+        "Galeria de sala, quartos e banheiro",
+        "Comentário de abril de 2026; avaliações positivas de agosto e outubro de 2026",
+        "Limpeza 4,7/5 no texto complementar"
       ]
     }
   },

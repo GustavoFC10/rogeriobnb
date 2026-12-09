@@ -21,7 +21,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 564 (R$ 112,80 por pessoa) deixam R$ 436 do teto e compram uma base caminhável com cozinha, churrasqueira e piscina pequena. A economia é relevante, porém as concessões de conforto e risco operacional impedem nota excepcional.",
+      "pontos_positivos": [
+        "Margem financeira expressiva",
+        "Praia e comércio acessíveis; lazer simples"
+      ],
+      "pontos_negativos": [
+        "Conforto e manutenção limitados",
+        "Cancelamento não reembolsável após 24h"
+      ],
+      "evidencias": [
+        "Reserva: R$ 564 para cinco e duas noites",
+        "Galeria: instalações básicas e piscina pequena",
+        "Política de cancelamento capturada"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -42,25 +61,7 @@
         "Descrição: sala e cozinha"
       ]
     },
-    "localizacao": {
-      "nota": 7,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A distância declarada de 800 metros até a orla permite uma rotina de praia razoável, com mercados e peixarias para o almoço. A rota exata e as condições atuais dos serviços não estão documentadas.",
-      "pontos_positivos": [
-        "Orla a 800 m",
-        "Mercados, farmácia e peixarias declarados",
-        "Estacionamento gratuito"
-      ],
-      "pontos_negativos": [
-        "Caminhada repetida de 800 m por trecho"
-      ],
-      "evidencias": [
-        "Descrição integral: 800 metros da orla e comércio local",
-        "Avaliação de 2020 confirma serviços razoavelmente próximos"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -81,7 +82,7 @@
         "Avaliação de 2020 cita churrasqueira, rede e piscina"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -100,25 +101,25 @@
         "Galeria: cama de casal, beliche e cama de solteiro, banheiro com box"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 4,
+    "localizacao_entorno": {
+      "nota": 7,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A casa apresenta acabamento muito básico e indícios visuais de desgaste, como superfícies externas irregulares, móveis antigos e instalações aparentes. Relatos antigos de limpeza não asseguram o estado atual.",
+      "justificativa": "A distância declarada de 800 metros até a orla permite uma rotina de praia razoável, com mercados e peixarias para o almoço. A rota exata e as condições atuais dos serviços não estão documentadas.",
       "pontos_positivos": [
-        "Piso cerâmico em áreas internas",
-        "Relatos de organização e limpeza"
+        "Orla a 800 m",
+        "Mercados, farmácia e peixarias declarados",
+        "Estacionamento gratuito"
       ],
       "pontos_negativos": [
-        "Acabamentos pouco cuidados e mobiliário envelhecido",
-        "Entorno imediato da piscina pouco acabado"
+        "Caminhada repetida de 800 m por trecho"
       ],
       "evidencias": [
-        "Galeria: paredes com marcas, pia com cortina, TV de tubo e área da piscina junto a alvenaria aparente",
-        "Avaliação de janeiro de 2021 elogia limpeza"
+        "Descrição integral: 800 metros da orla e comércio local",
+        "Avaliação de 2020 confirma serviços razoavelmente próximos"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4.5,
       "confianca": "alto",
       "provisorio": false,
@@ -138,23 +139,22 @@
         "Anfitriã: taxa de resposta 25%"
       ]
     },
-    "custo_beneficio": {
-      "nota": 7,
+    "conservacao_limpeza": {
+      "nota": 4,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 564 (R$ 112,80 por pessoa) deixam R$ 436 do teto e compram uma base caminhável com cozinha, churrasqueira e piscina pequena. A economia é relevante, porém as concessões de conforto e risco operacional impedem nota excepcional.",
+      "justificativa": "A casa apresenta acabamento muito básico e indícios visuais de desgaste, como superfícies externas irregulares, móveis antigos e instalações aparentes. Relatos antigos de limpeza não asseguram o estado atual.",
       "pontos_positivos": [
-        "Margem financeira expressiva",
-        "Praia e comércio acessíveis; lazer simples"
+        "Piso cerâmico em áreas internas",
+        "Relatos de organização e limpeza"
       ],
       "pontos_negativos": [
-        "Conforto e manutenção limitados",
-        "Cancelamento não reembolsável após 24h"
+        "Acabamentos pouco cuidados e mobiliário envelhecido",
+        "Entorno imediato da piscina pouco acabado"
       ],
       "evidencias": [
-        "Reserva: R$ 564 para cinco e duas noites",
-        "Galeria: instalações básicas e piscina pequena",
-        "Política de cancelamento capturada"
+        "Galeria: paredes com marcas, pia com cortina, TV de tubo e área da piscina junto a alvenaria aparente",
+        "Avaliação de janeiro de 2021 elogia limpeza"
       ]
     }
   },

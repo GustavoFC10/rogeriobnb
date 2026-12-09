@@ -15,7 +15,7 @@ function createTrip() {
   const folder = join('viagens', `${visibility}s`, id);
   if (trips.has(id) || existsSync(folder)) throw new Error(`Viagem já existe: ${id}`);
   mkdirSync(folder, { recursive: true });
-  const config = { nome: name, local: null, checkin: null, checkout: null, hospedes: null, teto_total_brl: null, metodologia: '1.0.0', classificador: false, casosEspeciais: {} };
+  const config = { nome: name, local: null, checkin: null, checkout: null, hospedes: null, teto_total_brl: null, metodologia: '1.0.0', classificador: false, requisitosPorFaixa: {}, casosEspeciais: {} };
   writeFileSync(join(folder, 'viagem.json'), JSON.stringify(config, null, 2) + '\n');
   writeFileSync(join(folder, 'links.txt'), '# Cole um link direto de anúncio do Airbnb por linha.\n');
   copyFileSync('scrapper_inicial/prompt-avaliacao-modelo.md', join(folder, 'prompt-avaliacao.md'));
@@ -34,12 +34,13 @@ if (action === 'nova') {
   if (!trip) throw new Error(`Selecione uma viagem pelo ID: ${[...trips.keys()].join(', ')}.`);
   const file = (name) => join(trip.folder, name);
   const python = process.env.ROGERIO_PYTHON || 'python';
-  const prepare = ['scrapper_inicial/preparar_lotes_gpt.py', '--entrada', file('coleta.json'), '--capturas', file('capturas'), '--saida', file('pacotes'), '--indice-fotos', file('site/galerias.json'), '--viagem', file('viagem.json')];
+  const prepare = ['scrapper_inicial/preparar_lotes_gpt.py', '--entrada', file('coleta.json'), '--capturas', file('capturas'), '--saida', file('pacotes'), '--indice-fotos', file('site/galerias.json')];
   const evaluate = ['scrapper_inicial/scraper_chatgpt_avaliacao.py', '--lotes', file('pacotes'), '--saida', file('avaliacoes'), '--prompt', file('prompt-avaliacao.md'), '--viagem', file('viagem.json')];
   const actions = {
     coletar: [python, 'scrapper_inicial/scraper_busca_airbnb.py', '--viagem', file('viagem.json'), '--config', file('busca.json'), '--saida', file('coleta.json')],
     capturar: [python, 'scrapper_inicial/scraper_airbnb.py', '--entrada', file('coleta.json'), '--saida', file('capturas')],
     preparar: [python, ...prepare],
+    organizar: [python, 'scrapper_inicial/organizar_lotes.py', '--pacotes', file('pacotes'), '--avaliacoes', file('avaliacoes'), '--publicados', file('site/avaliacoes'), '--viagem', file('viagem.json')],
     'fotos-individuais': [python, ...prepare, '--somente-fotos'],
     avaliar: [python, ...evaluate, '--executar'],
     planejar: [python, ...evaluate],

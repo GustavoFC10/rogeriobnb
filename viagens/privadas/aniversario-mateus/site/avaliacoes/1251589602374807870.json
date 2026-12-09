@@ -19,7 +19,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 890 (R$ 178 por pessoa) é defensável pela localização, ar-condicionado e lazer externo, mas a pouca privacidade, condição da piscina e risco de manutenção reduzem a vantagem com apenas R$ 110 de margem.",
+      "pontos_positivos": [
+        "Lazer externo diversificado",
+        "Boa localização e climatização"
+      ],
+      "pontos_negativos": [
+        "Preço próximo do teto",
+        "Piscina condicionada a exame",
+        "Risco de desconforto interno"
+      ],
+      "evidencias": [
+        "Reserva: R$ 890 para duas noites e cinco",
+        "Galeria, descrição e comentários"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -39,24 +58,7 @@
         "Comodidades e relato de Marli no texto complementar"
       ]
     },
-    "localizacao": {
-      "nota": 8,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Praia a duas quadras segundo descrição, comércio e centro próximos, com a Praia Brava a cerca de 20 minutos a pé segundo destaque. É conveniente para alternar praia e refeições, embora não esteja demonstrado qual acesso fica a duas quadras.",
-      "pontos_positivos": [
-        "Praia e comércio próximos declarados",
-        "Praia Brava acessível a pé segundo destaque",
-        "Local tranquilo em comentários"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Descrição integral: duas quadras e comércios",
-        "Destaque: 20 minutos a pé da Praia Brava",
-        "Texto complementar: localização 4,9/5"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -77,7 +79,7 @@
         "Galeria interna compacta"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -96,25 +98,24 @@
         "Galeria: beliches e sofá"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5,
+    "localizacao_entorno": {
+      "nota": 8,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Ambientes de acabamento simples parecem organizados nas fotos, mas o relato detalhado de mofo nos colchões e armário, geladeira encardida e infiltração é relevante. Comentários posteriores favoráveis não comprovam reparos.",
+      "justificativa": "Praia a duas quadras segundo descrição, comércio e centro próximos, com a Praia Brava a cerca de 20 minutos a pé segundo destaque. É conveniente para alternar praia e refeições, embora não esteja demonstrado qual acesso fica a duas quadras.",
       "pontos_positivos": [
-        "Piso e paredes internos aparentemente organizados",
-        "Área externa visualmente cuidada"
+        "Praia e comércio próximos declarados",
+        "Praia Brava acessível a pé segundo destaque",
+        "Local tranquilo em comentários"
       ],
-      "pontos_negativos": [
-        "Relato de mofo, infiltração e problemas de limpeza/manutenção"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria",
-        "Texto complementar: avaliação de 1 estrela de janeiro de 2025; limpeza 4,6/5",
-        "Comentários favoráveis de 2025 e 2026"
+        "Descrição integral: duas quadras e comércios",
+        "Destaque: 20 minutos a pé da Praia Brava",
+        "Texto complementar: localização 4,9/5"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5.5,
       "confianca": "alto",
       "provisorio": false,
@@ -133,23 +134,22 @@
         "Comentários estruturados de 2025–2026"
       ]
     },
-    "custo_beneficio": {
-      "nota": 6,
+    "conservacao_limpeza": {
+      "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 890 (R$ 178 por pessoa) é defensável pela localização, ar-condicionado e lazer externo, mas a pouca privacidade, condição da piscina e risco de manutenção reduzem a vantagem com apenas R$ 110 de margem.",
+      "justificativa": "Ambientes de acabamento simples parecem organizados nas fotos, mas o relato detalhado de mofo nos colchões e armário, geladeira encardida e infiltração é relevante. Comentários posteriores favoráveis não comprovam reparos.",
       "pontos_positivos": [
-        "Lazer externo diversificado",
-        "Boa localização e climatização"
+        "Piso e paredes internos aparentemente organizados",
+        "Área externa visualmente cuidada"
       ],
       "pontos_negativos": [
-        "Preço próximo do teto",
-        "Piscina condicionada a exame",
-        "Risco de desconforto interno"
+        "Relato de mofo, infiltração e problemas de limpeza/manutenção"
       ],
       "evidencias": [
-        "Reserva: R$ 890 para duas noites e cinco",
-        "Galeria, descrição e comentários"
+        "Galeria",
+        "Texto complementar: avaliação de 1 estrela de janeiro de 2025; limpeza 4,6/5",
+        "Comentários favoráveis de 2025 e 2026"
       ]
     }
   },

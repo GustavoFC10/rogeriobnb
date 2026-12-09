@@ -20,7 +20,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 959 (R$ 191,80 por pessoa) consome quase todo o orçamento, mas compra uma localização muito conveniente, churrasqueira privativa e distribuição funcional. A estrutura modesta e o calor limitam o valor adicional.",
+      "pontos_positivos": [
+        "Facilidade de acesso à praia e comércio",
+        "Dois banheiros e churrasqueira"
+      ],
+      "pontos_negativos": [
+        "Folga de apenas R$ 41",
+        "Conforto térmico limitado"
+      ],
+      "evidencias": [
+        "Total capturado R$ 959",
+        "Descrição, galeria e comentários"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 6,
       "confianca": "alto",
       "provisorio": false,
@@ -41,25 +59,7 @@
         "Comentário de março de 2026 sobre calor"
       ]
     },
-    "localizacao": {
-      "nota": 9,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "Menos de 300 metros da praia, combinado com mercados, padaria e alimentação nas imediações, torna a rotina de ir e voltar e cozinhar particularmente fácil. A proximidade é corroborada por comentários.",
-      "pontos_positivos": [
-        "Praia a menos de 300 m declarados",
-        "Supermercados, padaria, restaurantes e pizzaria próximos",
-        "Uma vaga descoberta"
-      ],
-      "pontos_negativos": [
-        "Localização exata não fornecida"
-      ],
-      "evidencias": [
-        "Título e descrição integral",
-        "Comentários de novembro, maio e março de 2026"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -78,7 +78,7 @@
         "Lista de comodidades e descrição"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 7,
       "confianca": "alto",
       "provisorio": false,
@@ -96,25 +96,25 @@
         "Galeria dos quartos, escada e banheiros"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6.5,
+    "localizacao_entorno": {
+      "nota": 9,
       "confianca": "alto",
       "provisorio": false,
-      "justificativa": "Pisos e paredes parecem cuidados, com decoração simples e colorida. Banheiros têm acabamento básico e louças antigas, sem sinais claros de dano grave. A limpeza é fortemente corroborada.",
+      "justificativa": "Menos de 300 metros da praia, combinado com mercados, padaria e alimentação nas imediações, torna a rotina de ir e voltar e cozinhar particularmente fácil. A proximidade é corroborada por comentários.",
       "pontos_positivos": [
-        "Organização e limpeza",
-        "Ambientes claros e bem cuidados"
+        "Praia a menos de 300 m declarados",
+        "Supermercados, padaria, restaurantes e pizzaria próximos",
+        "Uma vaga descoberta"
       ],
       "pontos_negativos": [
-        "Acabamentos simples e louças antigas"
+        "Localização exata não fornecida"
       ],
       "evidencias": [
-        "Galeria da cozinha, quartos e banheiros",
-        "Limpeza 5,0 no texto complementar",
-        "Comentários de maio e novembro de 2026"
+        "Título e descrição integral",
+        "Comentários de novembro, maio e março de 2026"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 8.5,
       "confianca": "alto",
       "provisorio": false,
@@ -134,22 +134,22 @@
         "Perfil de Flavia: 54 avaliações, média 4,89"
       ]
     },
-    "custo_beneficio": {
+    "conservacao_limpeza": {
       "nota": 6.5,
-      "confianca": "medio",
+      "confianca": "alto",
       "provisorio": false,
-      "justificativa": "R$ 959 (R$ 191,80 por pessoa) consome quase todo o orçamento, mas compra uma localização muito conveniente, churrasqueira privativa e distribuição funcional. A estrutura modesta e o calor limitam o valor adicional.",
+      "justificativa": "Pisos e paredes parecem cuidados, com decoração simples e colorida. Banheiros têm acabamento básico e louças antigas, sem sinais claros de dano grave. A limpeza é fortemente corroborada.",
       "pontos_positivos": [
-        "Facilidade de acesso à praia e comércio",
-        "Dois banheiros e churrasqueira"
+        "Organização e limpeza",
+        "Ambientes claros e bem cuidados"
       ],
       "pontos_negativos": [
-        "Folga de apenas R$ 41",
-        "Conforto térmico limitado"
+        "Acabamentos simples e louças antigas"
       ],
       "evidencias": [
-        "Total capturado R$ 959",
-        "Descrição, galeria e comentários"
+        "Galeria da cozinha, quartos e banheiros",
+        "Limpeza 5,0 no texto complementar",
+        "Comentários de maio e novembro de 2026"
       ]
     }
   },

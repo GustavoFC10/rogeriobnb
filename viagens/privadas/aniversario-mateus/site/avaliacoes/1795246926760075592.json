@@ -19,7 +19,24 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 180 por pessoa deixa apenas R$ 100 de margem. A varanda e as camas são úteis, mas a localização voltada ao rio e possíveis deslocamentos para o mar tornam a experiência pouco vantajosa para esta viagem.",
+      "pontos_positivos": [
+        "Camas adequadas e churrasqueira"
+      ],
+      "pontos_negativos": [
+        "Logística de praia desfavorável",
+        "Conforto básico perto do teto"
+      ],
+      "evidencias": [
+        "Preço confirmado R$ 900",
+        "Descrição e galeria"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -38,7 +55,43 @@
         "Comodidades"
       ]
     },
-    "localizacao": {
+    "convivencia_lazer": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Varanda coberta com churrasqueira privativa, mesas e assentos proporciona um bom ponto de encontro para cinco e funciona também com chuva. A estrutura é simples, sem demonstração de lazer interno além da TV.",
+      "pontos_positivos": [
+        "Churrasqueira de alvenaria",
+        "Varanda coberta com móveis",
+        "Área de jantar interna"
+      ],
+      "pontos_negativos": [
+        "Entretenimento interno pouco demonstrado"
+      ],
+      "evidencias": [
+        "Galeria: varanda verde, bancada, mesas e poltronas",
+        "Comodidades: churrasqueira privativa e TV"
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Dois quartos, duas camas de casal e beliche permitem cinco sem colchões improvisados. Há algum isolamento entre grupos de descanso, porém um único banheiro e maior densidade no segundo quarto.",
+      "pontos_positivos": [
+        "Camas fixas suficientes",
+        "Dois quartos separados"
+      ],
+      "pontos_negativos": [
+        "Banheiro único",
+        "Segundo quarto concentra até quatro pessoas"
+      ],
+      "evidencias": [
+        "Cabeçalho: seis hóspedes",
+        "Distribuição de camas e galeria dos dois quartos"
+      ]
+    },
+    "localizacao_entorno": {
       "nota": 3,
       "confianca": "medio",
       "provisorio": false,
@@ -57,60 +110,7 @@
         "Avaliação sobre comércio"
       ]
     },
-    "lazer_convivencia": {
-      "nota": 7,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Varanda coberta com churrasqueira privativa, mesas e assentos proporciona um bom ponto de encontro para cinco e funciona também com chuva. A estrutura é simples, sem demonstração de lazer interno além da TV.",
-      "pontos_positivos": [
-        "Churrasqueira de alvenaria",
-        "Varanda coberta com móveis",
-        "Área de jantar interna"
-      ],
-      "pontos_negativos": [
-        "Entretenimento interno pouco demonstrado"
-      ],
-      "evidencias": [
-        "Galeria: varanda verde, bancada, mesas e poltronas",
-        "Comodidades: churrasqueira privativa e TV"
-      ]
-    },
-    "capacidade_distribuicao": {
-      "nota": 6.5,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "Dois quartos, duas camas de casal e beliche permitem cinco sem colchões improvisados. Há algum isolamento entre grupos de descanso, porém um único banheiro e maior densidade no segundo quarto.",
-      "pontos_positivos": [
-        "Camas fixas suficientes",
-        "Dois quartos separados"
-      ],
-      "pontos_negativos": [
-        "Banheiro único",
-        "Segundo quarto concentra até quatro pessoas"
-      ],
-      "evidencias": [
-        "Cabeçalho: seis hóspedes",
-        "Distribuição de camas e galeria dos dois quartos"
-      ]
-    },
-    "conservacao_estetica": {
-      "nota": 6,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "A casa tem acabamentos simples e móveis de estilos variados, porém aparece organizada e sem indícios visuais graves de deterioração. A limpeza é corroborada pelos comentários.",
-      "pontos_positivos": [
-        "Ambientes claros e organizados",
-        "Relatos específicos de banheiro e cozinha limpos"
-      ],
-      "pontos_negativos": [
-        "Acabamentos e mobiliário básicos"
-      ],
-      "evidencias": [
-        "Galeria: pisos, cozinha, quartos e banheiro",
-        "Três comentários de 5 estrelas"
-      ]
-    },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -129,21 +129,21 @@
         "Galeria coerente com descrição"
       ]
     },
-    "custo_beneficio": {
-      "nota": 4.5,
-      "confianca": "medio",
+    "conservacao_limpeza": {
+      "nota": 6,
+      "confianca": "alto",
       "provisorio": false,
-      "justificativa": "R$ 180 por pessoa deixa apenas R$ 100 de margem. A varanda e as camas são úteis, mas a localização voltada ao rio e possíveis deslocamentos para o mar tornam a experiência pouco vantajosa para esta viagem.",
+      "justificativa": "A casa tem acabamentos simples e móveis de estilos variados, porém aparece organizada e sem indícios visuais graves de deterioração. A limpeza é corroborada pelos comentários.",
       "pontos_positivos": [
-        "Camas adequadas e churrasqueira"
+        "Ambientes claros e organizados",
+        "Relatos específicos de banheiro e cozinha limpos"
       ],
       "pontos_negativos": [
-        "Logística de praia desfavorável",
-        "Conforto básico perto do teto"
+        "Acabamentos e mobiliário básicos"
       ],
       "evidencias": [
-        "Preço confirmado R$ 900",
-        "Descrição e galeria"
+        "Galeria: pisos, cozinha, quartos e banheiro",
+        "Três comentários de 5 estrelas"
       ]
     }
   },

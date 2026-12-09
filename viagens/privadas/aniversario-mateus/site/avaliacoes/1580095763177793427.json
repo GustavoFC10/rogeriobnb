@@ -21,7 +21,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Por R$ 640 (R$ 128 por pessoa), a proximidade declarada do mar e churrasqueira oferecem experiência atraente com R$ 360 de margem. O benefício depende de confirmar camas e aceitar as limitações do banho e da estrutura simples.",
+      "pontos_positivos": [
+        "Preço com margem expressiva",
+        "Localização praiana e churrasqueira"
+      ],
+      "pontos_negativos": [
+        "Água quente e itens básicos indisponíveis",
+        "Acomodação dos cinco ainda pouco detalhada"
+      ],
+      "evidencias": [
+        "Total de R$ 640 confirmado na captura",
+        "Descrição: 200 m do mar",
+        "Comodidades e galeria"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -42,26 +61,7 @@
         "Cabeçalho: dois banheiros"
       ]
     },
-    "localizacao": {
-      "nota": 8,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Os 200 m declarados até o mar são especialmente convenientes para voltar para almoço ou banho. A proximidade da rodovia e do centro pode favorecer deslocamentos, embora o trajeto real e os mercados a pé não estejam comprovados.",
-      "pontos_positivos": [
-        "Mar a 200 m declarados",
-        "Centro de Matinhos a cinco minutos declarados",
-        "Acesso à praia anunciado"
-      ],
-      "pontos_negativos": [
-        "Rodovia a 10 m declarados: eventual impacto de tráfego/ruído a verificar"
-      ],
-      "evidencias": [
-        "Título e descrição integral: 200 m do mar",
-        "Descrição: 10 m da rodovia e cinco minutos do centro",
-        "Galeria: rua residencial fotografada, sem comprovação de percurso"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -80,7 +80,7 @@
         "Comodidades: churrasqueira e monitor de ruído"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 5,
       "confianca": "baixo",
       "provisorio": true,
@@ -99,25 +99,26 @@
         "Distribuição de camas não preenchida"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5.5,
+    "localizacao_entorno": {
+      "nota": 8,
       "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Ambientes têm caráter residencial, com piso e revestimentos aparentemente funcionais e decoração pessoal. Há mobiliário de aparência usada e composição visual carregada, sem prova de problemas graves de conservação.",
+      "provisorio": true,
+      "justificativa": "Os 200 m declarados até o mar são especialmente convenientes para voltar para almoço ou banho. A proximidade da rodovia e do centro pode favorecer deslocamentos, embora o trajeto real e os mercados a pé não estejam comprovados.",
       "pontos_positivos": [
-        "Sala com sofás e decoração acolhedora",
-        "Revestimentos cerâmicos em banheiro e áreas internas",
-        "Pátio com piso revestido"
+        "Mar a 200 m declarados",
+        "Centro de Matinhos a cinco minutos declarados",
+        "Acesso à praia anunciado"
       ],
       "pontos_negativos": [
-        "Mobiliário e acabamentos heterogêneos",
-        "Pouca cobertura dos demais ambientes"
+        "Rodovia a 10 m declarados: eventual impacto de tráfego/ruído a verificar"
       ],
       "evidencias": [
-        "Galeria: sala, banheiro, quarto, pátio e churrasqueira"
+        "Título e descrição integral: 200 m do mar",
+        "Descrição: 10 m da rodovia e cinco minutos do centro",
+        "Galeria: rua residencial fotografada, sem comprovação de percurso"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -137,23 +138,22 @@
         "Galeria e comodidades"
       ]
     },
-    "custo_beneficio": {
-      "nota": 7.5,
+    "conservacao_limpeza": {
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Por R$ 640 (R$ 128 por pessoa), a proximidade declarada do mar e churrasqueira oferecem experiência atraente com R$ 360 de margem. O benefício depende de confirmar camas e aceitar as limitações do banho e da estrutura simples.",
+      "justificativa": "Ambientes têm caráter residencial, com piso e revestimentos aparentemente funcionais e decoração pessoal. Há mobiliário de aparência usada e composição visual carregada, sem prova de problemas graves de conservação.",
       "pontos_positivos": [
-        "Preço com margem expressiva",
-        "Localização praiana e churrasqueira"
+        "Sala com sofás e decoração acolhedora",
+        "Revestimentos cerâmicos em banheiro e áreas internas",
+        "Pátio com piso revestido"
       ],
       "pontos_negativos": [
-        "Água quente e itens básicos indisponíveis",
-        "Acomodação dos cinco ainda pouco detalhada"
+        "Mobiliário e acabamentos heterogêneos",
+        "Pouca cobertura dos demais ambientes"
       ],
       "evidencias": [
-        "Total de R$ 640 confirmado na captura",
-        "Descrição: 200 m do mar",
-        "Comodidades e galeria"
+        "Galeria: sala, banheiro, quarto, pátio e churrasqueira"
       ]
     }
   },

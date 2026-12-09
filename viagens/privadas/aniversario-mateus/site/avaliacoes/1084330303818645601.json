@@ -21,7 +21,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 180 por pessoa deixa só R$ 100 de margem. A proximidade anunciada e a churrasqueira podem justificar a estadia, mas a estrutura coletiva básica e a incerteza sobre o acesso e a cozinha reduzem a atratividade.",
+      "pontos_positivos": [
+        "Preço abaixo do teto",
+        "Praia próxima declarada"
+      ],
+      "pontos_negativos": [
+        "Margem pequena para uma estrutura básica",
+        "Detalhes relevantes sem confirmação"
+      ],
+      "evidencias": [
+        "Reserva: R$ 900 para 5 e 2 noites",
+        "Galeria: sala estreita e pátio sem estrutura coletiva demonstrada"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -40,25 +58,7 @@
         "Comodidades: cozinha, TV, estacionamento; sem ar-condicionado, água quente e itens básicos"
       ]
     },
-    "localizacao": {
-      "nota": 7,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "O título aponta uma quadra do mar, mas o destaque fala em cerca de 15 minutos a pé até a Praia de Guaratuba. A localização parece conveniente para praia, sem comprovação de qual acesso é mais próximo ou do comércio.",
-      "pontos_positivos": [
-        "Proximidade da praia declarada",
-        "Estacionamento gratuito"
-      ],
-      "pontos_negativos": [
-        "Distâncias divergentes; acesso exato incerto"
-      ],
-      "evidencias": [
-        "Título: casa a 1 quadra do mar",
-        "Destaques: 15 minutos a pé da Praia de Guaratuba, Praia Central acessível a pé",
-        "Captura registra divergência de proximidade"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -77,7 +77,7 @@
         "Comodidades: churrasqueira e TV"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -95,23 +95,25 @@
         "Galeria: uma cama isolada e outro dormitório com beliche e cama adjacente"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Imóvel de aparência simples, com pisos e paredes aparentemente utilizáveis, mobiliário comum e colchões expostos. Não há evidências suficientes para afirmar limpeza inadequada.",
+    "localizacao_entorno": {
+      "nota": 7,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O título aponta uma quadra do mar, mas o destaque fala em cerca de 15 minutos a pé até a Praia de Guaratuba. A localização parece conveniente para praia, sem comprovação de qual acesso é mais próximo ou do comércio.",
       "pontos_positivos": [
-        "Pisos e paredes de aspecto funcional",
-        "Banheiro revestido"
+        "Proximidade da praia declarada",
+        "Estacionamento gratuito"
       ],
       "pontos_negativos": [
-        "Acabamento e mobiliário básicos"
+        "Distâncias divergentes; acesso exato incerto"
       ],
       "evidencias": [
-        "Galeria: fachada simples, sofás, colchões sem roupa de cama e banheiro com box"
+        "Título: casa a 1 quadra do mar",
+        "Destaques: 15 minutos a pé da Praia de Guaratuba, Praia Central acessível a pé",
+        "Captura registra divergência de proximidade"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4,
       "confianca": "medio",
       "provisorio": false,
@@ -130,22 +132,20 @@
         "Título e destaque indicam acessos diferentes"
       ]
     },
-    "custo_beneficio": {
+    "conservacao_limpeza": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 180 por pessoa deixa só R$ 100 de margem. A proximidade anunciada e a churrasqueira podem justificar a estadia, mas a estrutura coletiva básica e a incerteza sobre o acesso e a cozinha reduzem a atratividade.",
+      "justificativa": "Imóvel de aparência simples, com pisos e paredes aparentemente utilizáveis, mobiliário comum e colchões expostos. Não há evidências suficientes para afirmar limpeza inadequada.",
       "pontos_positivos": [
-        "Preço abaixo do teto",
-        "Praia próxima declarada"
+        "Pisos e paredes de aspecto funcional",
+        "Banheiro revestido"
       ],
       "pontos_negativos": [
-        "Margem pequena para uma estrutura básica",
-        "Detalhes relevantes sem confirmação"
+        "Acabamento e mobiliário básicos"
       ],
       "evidencias": [
-        "Reserva: R$ 900 para 5 e 2 noites",
-        "Galeria: sala estreita e pátio sem estrutura coletiva demonstrada"
+        "Galeria: fachada simples, sofás, colchões sem roupa de cama e banheiro com box"
       ]
     }
   },

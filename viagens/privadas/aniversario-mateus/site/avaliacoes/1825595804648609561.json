@@ -20,7 +20,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 920 (R$ 184 por pessoa) compra conveniência expressiva para as idas à praia e uma varanda agradável, mas deixa só R$ 80 de margem e a estrutura interna é básica. O acesso é a principal justificativa do valor.",
+      "pontos_positivos": [
+        "Praia próxima favorece refeições e retornos",
+        "Varanda e gramado"
+      ],
+      "pontos_negativos": [
+        "Margem pequena no teto",
+        "Climatização e capacidade coletiva limitadas"
+      ],
+      "evidencias": [
+        "Total capturado R$ 920, antes R$ 1.120",
+        "Descrição: 300 m da praia"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -39,25 +57,7 @@
         "Lista de comodidades: ar-condicionado indisponível"
       ]
     },
-    "localizacao": {
-      "nota": 8.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Os 300 m declarados até o mar permitem alternar praia, almoço e descanso com facilidade; mercados menores a 650 m ajudam nas compras. Os supermercados maiores ficam mais distantes, exigindo planejamento.",
-      "pontos_positivos": [
-        "Praia a 300 m declarados",
-        "Mercados menores a 650 m",
-        "Balneário Barrancos identificado"
-      ],
-      "pontos_negativos": [
-        "Supermercados maiores a 3,7 e 4,1 km"
-      ],
-      "evidencias": [
-        "Descrição integral: 300 m do mar, mercados menores a 650 m e maiores a 3,7 e 4,1 km",
-        "Destaque: curta caminhada até Praia de Barrancos"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -76,7 +76,7 @@
         "Comodidades: móveis na área externa e TV"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -94,24 +94,25 @@
         "Texto complementar: dois quartos, três camas"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6,
+    "localizacao_entorno": {
+      "nota": 8.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Ambientes simples e visualmente desimpedidos, piso cerâmico e área externa verde dão aparência razoavelmente cuidada. Móveis e banheiro são básicos; não há evidência de acabamento diferenciado.",
+      "justificativa": "Os 300 m declarados até o mar permitem alternar praia, almoço e descanso com facilidade; mercados menores a 650 m ajudam nas compras. Os supermercados maiores ficam mais distantes, exigindo planejamento.",
       "pontos_positivos": [
-        "Gramado e jardim",
-        "Sala e quartos visualmente organizados",
-        "Banheiro com box"
+        "Praia a 300 m declarados",
+        "Mercados menores a 650 m",
+        "Balneário Barrancos identificado"
       ],
       "pontos_negativos": [
-        "Acabamento básico e mobiliário pouco elaborado"
+        "Supermercados maiores a 3,7 e 4,1 km"
       ],
       "evidencias": [
-        "Galeria: quartos com camas sem roupa montada, sala cinza, cozinha estreita e banheiro escuro"
+        "Descrição integral: 300 m do mar, mercados menores a 650 m e maiores a 3,7 e 4,1 km",
+        "Destaque: curta caminhada até Praia de Barrancos"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -128,22 +129,21 @@
         "Descrição com distâncias e galeria de dois quartos"
       ]
     },
-    "custo_beneficio": {
-      "nota": 6.5,
+    "conservacao_limpeza": {
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 920 (R$ 184 por pessoa) compra conveniência expressiva para as idas à praia e uma varanda agradável, mas deixa só R$ 80 de margem e a estrutura interna é básica. O acesso é a principal justificativa do valor.",
+      "justificativa": "Ambientes simples e visualmente desimpedidos, piso cerâmico e área externa verde dão aparência razoavelmente cuidada. Móveis e banheiro são básicos; não há evidência de acabamento diferenciado.",
       "pontos_positivos": [
-        "Praia próxima favorece refeições e retornos",
-        "Varanda e gramado"
+        "Gramado e jardim",
+        "Sala e quartos visualmente organizados",
+        "Banheiro com box"
       ],
       "pontos_negativos": [
-        "Margem pequena no teto",
-        "Climatização e capacidade coletiva limitadas"
+        "Acabamento básico e mobiliário pouco elaborado"
       ],
       "evidencias": [
-        "Total capturado R$ 920, antes R$ 1.120",
-        "Descrição: 300 m da praia"
+        "Galeria: quartos com camas sem roupa montada, sala cinza, cozinha estreita e banheiro escuro"
       ]
     }
   },

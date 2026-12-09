@@ -20,7 +20,27 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "R$ 630 (R$ 126 por pessoa) deixa R$ 370 de margem e oferece espaços de convivência e cozinha superiores ao mínimo funcional. A logística marítima incerta, ausência de água quente e quinto leito indefinido reduzem o ganho para a viagem.",
+      "pontos_positivos": [
+        "Margem de R$ 370",
+        "Cozinha e área coletiva interessantes"
+      ],
+      "pontos_negativos": [
+        "Acesso à praia não demonstrado",
+        "Água quente não oferecida",
+        "Arranjo de sono indefinido"
+      ],
+      "evidencias": [
+        "Reserva capturada: R$ 630",
+        "Galeria e descrição integral",
+        "Comodidades indisponíveis"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -41,24 +61,7 @@
         "Lista de indisponíveis"
       ]
     },
-    "localizacao": {
-      "nota": 4.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "A proximidade do Rio Tagacaba e de comércio declarado permite uma estadia rural com refeições práticas. Não há praia marítima identificada nem trajeto demonstrado, limitando a conveniência da rotina principal apesar da localização no município litorâneo.",
-      "pontos_positivos": [
-        "Rio a 50 m segundo descrição",
-        "Supermercado, restaurantes e pizzaria próximos"
-      ],
-      "pontos_negativos": [
-        "Acesso à praia marítima não demonstrado"
-      ],
-      "evidencias": [
-        "Descrição integral: região de Tagacaba, rio a 50 m e comércio",
-        "Texto complementar: Guaraqueçaba"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
@@ -77,7 +80,7 @@
         "Descrição e comodidades: churrasqueira e TV"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": true,
@@ -95,24 +98,24 @@
         "Galeria: cama de casal e beliche; superfície semelhante a cama na sala sem função confirmada"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6.5,
+    "localizacao_entorno": {
+      "nota": 4.5,
       "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A cabana tem identidade rústica coerente, piso de madeira, fachada agradável e gramado aparentemente cuidado. Móveis simples e banheiro de acabamento modesto reduzem o refinamento sem indicar por si só má conservação.",
+      "provisorio": true,
+      "justificativa": "A proximidade do Rio Tagacaba e de comércio declarado permite uma estadia rural com refeições práticas. Não há praia marítima identificada nem trajeto demonstrado, limitando a conveniência da rotina principal apesar da localização no município litorâneo.",
       "pontos_positivos": [
-        "Fachada e varanda agradáveis",
-        "Piso de madeira e ambientes organizados"
+        "Rio a 50 m segundo descrição",
+        "Supermercado, restaurantes e pizzaria próximos"
       ],
       "pontos_negativos": [
-        "Acabamentos e mobiliário simples"
+        "Acesso à praia marítima não demonstrado"
       ],
       "evidencias": [
-        "Galeria: exterior azul, gramado, cozinha e dormitórios",
-        "Banheiro com revestimento estampado"
+        "Descrição integral: região de Tagacaba, rio a 50 m e comércio",
+        "Texto complementar: Guaraqueçaba"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": true,
@@ -129,24 +132,21 @@
         "Galeria e descrição integral"
       ]
     },
-    "custo_beneficio": {
+    "conservacao_limpeza": {
       "nota": 6.5,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "R$ 630 (R$ 126 por pessoa) deixa R$ 370 de margem e oferece espaços de convivência e cozinha superiores ao mínimo funcional. A logística marítima incerta, ausência de água quente e quinto leito indefinido reduzem o ganho para a viagem.",
+      "provisorio": false,
+      "justificativa": "A cabana tem identidade rústica coerente, piso de madeira, fachada agradável e gramado aparentemente cuidado. Móveis simples e banheiro de acabamento modesto reduzem o refinamento sem indicar por si só má conservação.",
       "pontos_positivos": [
-        "Margem de R$ 370",
-        "Cozinha e área coletiva interessantes"
+        "Fachada e varanda agradáveis",
+        "Piso de madeira e ambientes organizados"
       ],
       "pontos_negativos": [
-        "Acesso à praia não demonstrado",
-        "Água quente não oferecida",
-        "Arranjo de sono indefinido"
+        "Acabamentos e mobiliário simples"
       ],
       "evidencias": [
-        "Reserva capturada: R$ 630",
-        "Galeria e descrição integral",
-        "Comodidades indisponíveis"
+        "Galeria: exterior azul, gramado, cozinha e dormitórios",
+        "Banheiro com revestimento estampado"
       ]
     }
   },

@@ -21,7 +21,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 730 (R$ 146 por pessoa) deixa R$ 270 de margem e oferece lazer privativo, mas o benefício é reduzido pelo provável deslocamento para praia e pelo enxoval a transportar.",
+      "pontos_positivos": [
+        "Margem de R$ 270",
+        "Boa estrutura externa para tardes"
+      ],
+      "pontos_negativos": [
+        "Logística de praia pouco conveniente",
+        "Colchões extras e enxoval por conta do grupo"
+      ],
+      "evidencias": [
+        "reserva: total R$ 730 para cinco e duas noites",
+        "Descrição rural e distribuição de camas"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -40,23 +58,7 @@
         "Descrição integral exclui enxoval; lista de comodidades confirma climatização"
       ]
     },
-    "localizacao": {
-      "nota": 3.5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "O retiro rural em Morretes favorece tranquilidade, mas não é apresentado como base de praia. A rotina de retornar frequentemente para almoço e descanso fica pouco sustentada e tende a exigir deslocamentos; acesso exato desconhecido.",
-      "pontos_positivos": [
-        "Ambiente rural tranquilo declarado"
-      ],
-      "pontos_negativos": [
-        "Localização não caracterizada como próxima à praia"
-      ],
-      "evidencias": [
-        "Descrição: chácara em Morretes, retiro no campo",
-        "Galeria: vegetação e amplo gramado; nenhuma informação de rota ou distância à praia"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 8,
       "confianca": "medio",
       "provisorio": false,
@@ -75,7 +77,7 @@
         "Comodidades: quintal cercado, churrasqueira privativa, utensílios e bicicletas"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -93,21 +95,23 @@
         "Cabeçalho anuncia seis hóspedes e dois banheiros"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 7,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Fachada, jardim e pisos aparentam cuidado; interiores simples, coerentes e organizados, sem acabamento de luxo. Cobertura não permite avaliar dormitórios e sanitários.",
+    "localizacao_entorno": {
+      "nota": 3.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O retiro rural em Morretes favorece tranquilidade, mas não é apresentado como base de praia. A rotina de retornar frequentemente para almoço e descanso fica pouco sustentada e tende a exigir deslocamentos; acesso exato desconhecido.",
       "pontos_positivos": [
-        "Gramado bem cuidado e fachada pintada",
-        "Cozinha e sala visualmente organizadas"
+        "Ambiente rural tranquilo declarado"
       ],
-      "pontos_negativos": [],
+      "pontos_negativos": [
+        "Localização não caracterizada como próxima à praia"
+      ],
       "evidencias": [
-        "Cinco imagens de fachada, varanda, sala, cozinha e bicicletas"
+        "Descrição: chácara em Morretes, retiro no campo",
+        "Galeria: vegetação e amplo gramado; nenhuma informação de rota ou distância à praia"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -125,22 +129,18 @@
         "Galeria consistente com proposta rural"
       ]
     },
-    "custo_beneficio": {
-      "nota": 5.5,
+    "conservacao_limpeza": {
+      "nota": 7,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 730 (R$ 146 por pessoa) deixa R$ 270 de margem e oferece lazer privativo, mas o benefício é reduzido pelo provável deslocamento para praia e pelo enxoval a transportar.",
+      "justificativa": "Fachada, jardim e pisos aparentam cuidado; interiores simples, coerentes e organizados, sem acabamento de luxo. Cobertura não permite avaliar dormitórios e sanitários.",
       "pontos_positivos": [
-        "Margem de R$ 270",
-        "Boa estrutura externa para tardes"
+        "Gramado bem cuidado e fachada pintada",
+        "Cozinha e sala visualmente organizadas"
       ],
-      "pontos_negativos": [
-        "Logística de praia pouco conveniente",
-        "Colchões extras e enxoval por conta do grupo"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "reserva: total R$ 730 para cinco e duas noites",
-        "Descrição rural e distribuição de camas"
+        "Cinco imagens de fachada, varanda, sala, cozinha e bicicletas"
       ]
     }
   },

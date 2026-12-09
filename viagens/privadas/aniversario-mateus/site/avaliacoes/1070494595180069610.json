@@ -20,7 +20,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Por R$ 978 (R$ 195,60 por pessoa), a estrutura e o rio exclusivo são diferenciais reais, mas sobram apenas R$ 22 e a localização não atende bem à prioridade de praia. O valor é defensável para a experiência de natureza, com concessão relevante no roteiro pretendido.",
+      "pontos_positivos": [
+        "Lazer diferenciado e estrutura completa",
+        "Desconto confirmado de R$ 57"
+      ],
+      "pontos_negativos": [
+        "Margem mínima no orçamento",
+        "Logística de praia não demonstrada"
+      ],
+      "evidencias": [
+        "Quadro de reserva: R$ 978, antes R$ 1.035",
+        "Descrição e comentários sobre rio e localização"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 8,
       "confianca": "alto",
       "provisorio": false,
@@ -40,26 +58,7 @@
         "Avaliação 5: casa completa, organizada e confortável"
       ]
     },
-    "localizacao": {
-      "nota": 3.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A localização em meio à mata em Morretes oferece mercearia a pé e comércio a poucos minutos de carro, mas não demonstra acesso prático ao litoral para as repetidas idas e voltas da rotina principal. O contexto rural é uma concessão importante para uma viagem centrada na praia; o rio não substitui automaticamente o mar.",
-      "pontos_positivos": [
-        "Mercearia acessível a pé segundo descrição",
-        "Acesso rodoviário descrito como fácil",
-        "Centro histórico a 15 km/17 min de carro"
-      ],
-      "pontos_negativos": [
-        "Localização de campo, sem acesso à praia comprovado",
-        "Deslocamento ao litoral não documentado"
-      ],
-      "evidencias": [
-        "Descrição integral: Morretes, mercearia, centro a 15 km e 17 min",
-        "Texto complementar: localização exata após reserva"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 9,
       "confianca": "alto",
       "provisorio": false,
@@ -78,7 +77,7 @@
         "Comentários confirmam facilidade de acesso ao rio e qualidade da experiência"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 8,
       "confianca": "alto",
       "provisorio": false,
@@ -96,24 +95,26 @@
         "Galeria: quartos e banheiros separados"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 8.5,
-      "confianca": "alto",
+    "localizacao_entorno": {
+      "nota": 3.5,
+      "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Madeira, vegetação integrada, varanda aconchegante e banheiros claros criam estética rústica coerente e agradável. Relatos de cuidado e limpeza sustentam a impressão, sem depender apenas da apresentação fotográfica.",
+      "justificativa": "A localização em meio à mata em Morretes oferece mercearia a pé e comércio a poucos minutos de carro, mas não demonstra acesso prático ao litoral para as repetidas idas e voltas da rotina principal. O contexto rural é uma concessão importante para uma viagem centrada na praia; o rio não substitui automaticamente o mar.",
       "pontos_positivos": [
-        "Ambientes claros e organizados",
-        "Varanda de madeira com integração à natureza",
-        "Limpeza muito bem corroborada"
+        "Mercearia acessível a pé segundo descrição",
+        "Acesso rodoviário descrito como fácil",
+        "Centro histórico a 15 km/17 min de carro"
       ],
-      "pontos_negativos": [],
+      "pontos_negativos": [
+        "Localização de campo, sem acesso à praia comprovado",
+        "Deslocamento ao litoral não documentado"
+      ],
       "evidencias": [
-        "Galeria: madeira, redes, quartos e banheiros organizados",
-        "Texto complementar: limpeza 5/5",
-        "Comentário 4: lugar charmoso e bem cuidado"
+        "Descrição integral: Morretes, mercearia, centro a 15 km e 17 min",
+        "Texto complementar: localização exata após reserva"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 9,
       "confianca": "alto",
       "provisorio": false,
@@ -130,22 +131,21 @@
         "Seis comentários capturados com nota 5"
       ]
     },
-    "custo_beneficio": {
-      "nota": 6,
-      "confianca": "medio",
+    "conservacao_limpeza": {
+      "nota": 8.5,
+      "confianca": "alto",
       "provisorio": false,
-      "justificativa": "Por R$ 978 (R$ 195,60 por pessoa), a estrutura e o rio exclusivo são diferenciais reais, mas sobram apenas R$ 22 e a localização não atende bem à prioridade de praia. O valor é defensável para a experiência de natureza, com concessão relevante no roteiro pretendido.",
+      "justificativa": "Madeira, vegetação integrada, varanda aconchegante e banheiros claros criam estética rústica coerente e agradável. Relatos de cuidado e limpeza sustentam a impressão, sem depender apenas da apresentação fotográfica.",
       "pontos_positivos": [
-        "Lazer diferenciado e estrutura completa",
-        "Desconto confirmado de R$ 57"
+        "Ambientes claros e organizados",
+        "Varanda de madeira com integração à natureza",
+        "Limpeza muito bem corroborada"
       ],
-      "pontos_negativos": [
-        "Margem mínima no orçamento",
-        "Logística de praia não demonstrada"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Quadro de reserva: R$ 978, antes R$ 1.035",
-        "Descrição e comentários sobre rio e localização"
+        "Galeria: madeira, redes, quartos e banheiros organizados",
+        "Texto complementar: limpeza 5/5",
+        "Comentário 4: lugar charmoso e bem cuidado"
       ]
     }
   },

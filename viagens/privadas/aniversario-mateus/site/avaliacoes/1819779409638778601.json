@@ -21,7 +21,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 786 (R$ 157,20 por pessoa) deixam R$ 214 de margem e oferecem camas para cinco, dois banheiros e churrasqueira declarada. É valor satisfatório, mas a caminhada e os espaços coletivos modestos reduzem a vantagem.",
+      "pontos_positivos": [
+        "Margem de R$ 214",
+        "Distribuição funcional"
+      ],
+      "pontos_negativos": [
+        "Praia não imediatamente próxima",
+        "Convivência interna limitada"
+      ],
+      "evidencias": [
+        "Reserva: R$ 786 para duas noites",
+        "Descrição e galeria: dois quartos e dois banheiros"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -39,24 +57,7 @@
         "Comodidades: água quente; ar-condicionado indisponível"
       ]
     },
-    "localizacao": {
-      "nota": 5.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A Praia Brava de Caiobá fica a cerca de 25 minutos a pé, acesso possível mas cansativo em retornos repetidos para almoço e banho. Garagem declarada oferece alternativa de carro; comércio e estacionamento na praia não foram demonstrados.",
-      "pontos_positivos": [
-        "Praia acessível a pé",
-        "Garagem declarada"
-      ],
-      "pontos_negativos": [
-        "Caminhada de 25 minutos por trecho"
-      ],
-      "evidencias": [
-        "Destaques: Praia Brava de Caiobá, 25 minutos a pé",
-        "Descrição: garagem"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -75,7 +76,7 @@
         "Lista de comodidades: TV indisponível"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -93,24 +94,24 @@
         "Galeria: beliche e estrado visível; dois sanitários fotografados"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 4.5,
+    "localizacao_entorno": {
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "O sobrado parece utilizável, mas há móveis simples, paredes e revestimentos pouco harmonizados e um sanitário usado também para guardar objetos. Não há evidência suficiente de manutenção grave ou limpeza inadequada.",
+      "justificativa": "A Praia Brava de Caiobá fica a cerca de 25 minutos a pé, acesso possível mas cansativo em retornos repetidos para almoço e banho. Garagem declarada oferece alternativa de carro; comércio e estacionamento na praia não foram demonstrados.",
       "pontos_positivos": [
-        "Pisos revestidos",
-        "Cozinha com armários"
+        "Praia acessível a pé",
+        "Garagem declarada"
       ],
       "pontos_negativos": [
-        "Organização limitada no sanitário",
-        "Acabamentos e mobiliário modestos"
+        "Caminhada de 25 minutos por trecho"
       ],
       "evidencias": [
-        "Galeria: banheiro com objetos, cama com estrado exposto e cozinha revestida"
+        "Destaques: Praia Brava de Caiobá, 25 minutos a pé",
+        "Descrição: garagem"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5.5,
       "confianca": "alto",
       "provisorio": false,
@@ -128,22 +129,21 @@
         "Descrição integral"
       ]
     },
-    "custo_beneficio": {
-      "nota": 6,
+    "conservacao_limpeza": {
+      "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 786 (R$ 157,20 por pessoa) deixam R$ 214 de margem e oferecem camas para cinco, dois banheiros e churrasqueira declarada. É valor satisfatório, mas a caminhada e os espaços coletivos modestos reduzem a vantagem.",
+      "justificativa": "O sobrado parece utilizável, mas há móveis simples, paredes e revestimentos pouco harmonizados e um sanitário usado também para guardar objetos. Não há evidência suficiente de manutenção grave ou limpeza inadequada.",
       "pontos_positivos": [
-        "Margem de R$ 214",
-        "Distribuição funcional"
+        "Pisos revestidos",
+        "Cozinha com armários"
       ],
       "pontos_negativos": [
-        "Praia não imediatamente próxima",
-        "Convivência interna limitada"
+        "Organização limitada no sanitário",
+        "Acabamentos e mobiliário modestos"
       ],
       "evidencias": [
-        "Reserva: R$ 786 para duas noites",
-        "Descrição e galeria: dois quartos e dois banheiros"
+        "Galeria: banheiro com objetos, cama com estrado exposto e cozinha revestida"
       ]
     }
   },

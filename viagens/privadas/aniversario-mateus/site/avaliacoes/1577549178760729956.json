@@ -19,7 +19,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 720 preservam R$ 280 do orçamento, vantagem real para o grupo. No entanto, banho sem água quente, colchão extra, lazer pouco demonstrado e distância à praia indefinida limitam a atratividade.",
+      "pontos_positivos": [
+        "R$ 144 por pessoa",
+        "Cozinha e churrasqueira declaradas",
+        "Margem de R$ 280"
+      ],
+      "pontos_negativos": [
+        "Concessões de conforto e evidência limitada de lazer",
+        "Distância à praia não esclarecida"
+      ],
+      "evidencias": [
+        "Reserva: desconto de R$ 880 para R$ 720",
+        "Comodidades e distribuição de camas"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 4,
       "confianca": "medio",
       "provisorio": false,
@@ -38,22 +57,7 @@
         "Descrição: acomodação pequena; lista de indisponíveis"
       ]
     },
-    "localizacao": {
-      "nota": 6,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "O destaque situa a casa perto da Praia do Leste, potencialmente útil para o roteiro, mas não há distância, tempo ou caminho que sustente a conveniência de repetidas idas e voltas.",
-      "pontos_positivos": [
-        "Proximidade da Praia do Leste indicada",
-        "Estacionamento declarado"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Destaque do anúncio: perto da Praia do Leste",
-        "Localização estruturada: Matinhos, sem distância ou serviços identificados"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 4,
       "confianca": "baixo",
       "provisorio": true,
@@ -71,7 +75,7 @@
         "Galeria: cozinha com mesa parcialmente visível; nenhum espaço de lazer demonstrado"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -90,23 +94,22 @@
         "Galeria: rótulo colchão no chão e repetição de imagens de quartos"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 4.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Móveis e acabamentos básicos, algumas superfícies com marcas aparentes e banheiro pouco organizado na imagem. O conjunto é funcional, sem evidência de acabamento superior ou problemas graves comprovados.",
+    "localizacao_entorno": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O destaque situa a casa perto da Praia do Leste, potencialmente útil para o roteiro, mas não há distância, tempo ou caminho que sustente a conveniência de repetidas idas e voltas.",
       "pontos_positivos": [
-        "Piso cerâmico e armários funcionais"
+        "Proximidade da Praia do Leste indicada",
+        "Estacionamento declarado"
       ],
-      "pontos_negativos": [
-        "Marcas no piso e organização visual limitada",
-        "Mobiliário simples"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria: piso da cozinha, armários de madeira, prateleiras e banheiro com balde e utensílios"
+        "Destaque do anúncio: perto da Praia do Leste",
+        "Localização estruturada: Matinhos, sem distância ou serviços identificados"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -125,23 +128,20 @@
         "Descrição integral e galeria com imagens repetidas"
       ]
     },
-    "custo_beneficio": {
-      "nota": 5.5,
+    "conservacao_limpeza": {
+      "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 720 preservam R$ 280 do orçamento, vantagem real para o grupo. No entanto, banho sem água quente, colchão extra, lazer pouco demonstrado e distância à praia indefinida limitam a atratividade.",
+      "justificativa": "Móveis e acabamentos básicos, algumas superfícies com marcas aparentes e banheiro pouco organizado na imagem. O conjunto é funcional, sem evidência de acabamento superior ou problemas graves comprovados.",
       "pontos_positivos": [
-        "R$ 144 por pessoa",
-        "Cozinha e churrasqueira declaradas",
-        "Margem de R$ 280"
+        "Piso cerâmico e armários funcionais"
       ],
       "pontos_negativos": [
-        "Concessões de conforto e evidência limitada de lazer",
-        "Distância à praia não esclarecida"
+        "Marcas no piso e organização visual limitada",
+        "Mobiliário simples"
       ],
       "evidencias": [
-        "Reserva: desconto de R$ 880 para R$ 720",
-        "Comodidades e distribuição de camas"
+        "Galeria: piso da cozinha, armários de madeira, prateleiras e banheiro com balde e utensílios"
       ]
     }
   },

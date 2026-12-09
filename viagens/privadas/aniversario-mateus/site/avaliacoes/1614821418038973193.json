@@ -20,7 +20,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 848 (R$ 169,60 por pessoa) deixa R$ 152 de margem. A cozinha e o comércio em frente são úteis, mas o padrão básico de conforto, banheiro único, água quente não oferecida e acesso à praia impreciso tornam o valor apenas razoável.",
+      "pontos_positivos": [
+        "Margem de R$ 152 no orçamento",
+        "Cozinha e mercearia próxima"
+      ],
+      "pontos_negativos": [
+        "Conforto básico e conservação modesta",
+        "Logística de praia ainda incerta"
+      ],
+      "evidencias": [
+        "Reserva: R$ 848 para cinco e duas noites.",
+        "Galeria dos quartos, sala e banheiro; lista de comodidades indisponíveis."
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -40,23 +58,7 @@
         "Comodidades: chuveiro externo, TV e cozinha; água quente, Wi-Fi e ar-condicionado indisponíveis."
       ]
     },
-    "localizacao": {
-      "nota": 6,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "Mercearia em frente, rua asfaltada e estacionamento declarado ajudam na compra de ingredientes. O acesso à praia é descrito como fácil, porém não há distância, percurso nem meio de transporte indicados para avaliar as idas frequentes.",
-      "pontos_positivos": [
-        "Mercearia em frente segundo descrição",
-        "Rua asfaltada",
-        "Estacionamento gratuito anunciado"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Descrição integral: rua asfaltada, em frente a mercearia, fácil acesso à praia.",
-        "Localização: Guaratuba, sem distância declarada."
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -76,7 +78,7 @@
         "Comodidades: TV disponível, Wi-Fi indisponível."
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -95,24 +97,23 @@
         "Texto complementar: seis hóspedes, dois quartos, cinco camas e um banheiro."
       ]
     },
-    "conservacao_estetica": {
-      "nota": 4,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A casa de madeira apresenta aspecto envelhecido, com acabamentos rústicos, mobiliário antigo e desgaste aparente no muro e piso. A simplicidade por si só não é problema, mas o conjunto visual mostra sinais moderados de idade e manutenção pouco diferenciada.",
+    "localizacao_entorno": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Mercearia em frente, rua asfaltada e estacionamento declarado ajudam na compra de ingredientes. O acesso à praia é descrito como fácil, porém não há distância, percurso nem meio de transporte indicados para avaliar as idas frequentes.",
       "pontos_positivos": [
-        "Árvore de grande porte e sombra",
-        "Ambientes com mobília funcional"
+        "Mercearia em frente segundo descrição",
+        "Rua asfaltada",
+        "Estacionamento gratuito anunciado"
       ],
-      "pontos_negativos": [
-        "Muro com manchas e desgaste",
-        "Acabamentos internos heterogêneos e móveis antigos"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria: fachada azul de madeira, muro manchado, pisos de tábuas, louças e acabamentos antigos."
+        "Descrição integral: rua asfaltada, em frente a mercearia, fácil acesso à praia.",
+        "Localização: Guaratuba, sem distância declarada."
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -131,22 +132,21 @@
         "Descrição integral: duas frases sobre tranquilidade, rua e acesso."
       ]
     },
-    "custo_beneficio": {
-      "nota": 5,
+    "conservacao_limpeza": {
+      "nota": 4,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 848 (R$ 169,60 por pessoa) deixa R$ 152 de margem. A cozinha e o comércio em frente são úteis, mas o padrão básico de conforto, banheiro único, água quente não oferecida e acesso à praia impreciso tornam o valor apenas razoável.",
+      "justificativa": "A casa de madeira apresenta aspecto envelhecido, com acabamentos rústicos, mobiliário antigo e desgaste aparente no muro e piso. A simplicidade por si só não é problema, mas o conjunto visual mostra sinais moderados de idade e manutenção pouco diferenciada.",
       "pontos_positivos": [
-        "Margem de R$ 152 no orçamento",
-        "Cozinha e mercearia próxima"
+        "Árvore de grande porte e sombra",
+        "Ambientes com mobília funcional"
       ],
       "pontos_negativos": [
-        "Conforto básico e conservação modesta",
-        "Logística de praia ainda incerta"
+        "Muro com manchas e desgaste",
+        "Acabamentos internos heterogêneos e móveis antigos"
       ],
       "evidencias": [
-        "Reserva: R$ 848 para cinco e duas noites.",
-        "Galeria dos quartos, sala e banheiro; lista de comodidades indisponíveis."
+        "Galeria: fachada azul de madeira, muro manchado, pisos de tábuas, louças e acabamentos antigos."
       ]
     }
   },

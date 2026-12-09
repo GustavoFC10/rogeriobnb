@@ -21,7 +21,24 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 3.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 940 (R$ 188 por pessoa) deixam somente R$ 60 de margem para uma casa básica, com acesso difícil à praia e acomodação do quinto incerta. As concessões são grandes para um preço próximo do teto.",
+      "pontos_positivos": [
+        "Dentro do teto"
+      ],
+      "pontos_negativos": [
+        "Margem pequena",
+        "Pouca conveniência para a rotina"
+      ],
+      "evidencias": [
+        "Reserva capturada: R$ 940, 5 hóspedes, 2 noites",
+        "Destaques: 75 minutos a pé; galeria simples"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -40,23 +57,7 @@
         "Comodidades: água quente, ar-condicionado indisponível"
       ]
     },
-    "localizacao": {
-      "nota": 3,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Os cerca de 75 minutos a pé até as praias mencionadas tornam as idas e voltas muito pouco práticas. O estacionamento ajuda a depender de carro, mas acesso rodoviário e comércio não foram detalhados.",
-      "pontos_positivos": [
-        "Estacionamento gratuito"
-      ],
-      "pontos_negativos": [
-        "Longa caminhada até a praia"
-      ],
-      "evidencias": [
-        "Destaques e texto complementar: cerca de 75 minutos a pé",
-        "Localização: Guaratuba; sem bairro ou coordenadas"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -74,7 +75,7 @@
         "Lista de comodidades: TV indisponível"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -91,23 +92,23 @@
         "Galeria: camas e sofá com extensão aparente"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 4.5,
+    "localizacao_entorno": {
+      "nota": 3,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Pisos internos revestidos e paredes coloridas parecem funcionais, mas o acabamento externo bruto, a iluminação simples e os móveis básicos reduzem o apelo. Não há prova de sujeira ou infiltração.",
+      "justificativa": "Os cerca de 75 minutos a pé até as praias mencionadas tornam as idas e voltas muito pouco práticas. O estacionamento ajuda a depender de carro, mas acesso rodoviário e comércio não foram detalhados.",
       "pontos_positivos": [
-        "Pisos internos revestidos"
+        "Estacionamento gratuito"
       ],
       "pontos_negativos": [
-        "Acabamento externo pouco elaborado",
-        "Organização e acabamento modestos"
+        "Longa caminhada até a praia"
       ],
       "evidencias": [
-        "Galeria: pisos amadeirados, cortinas, piso externo irregular e molhado"
+        "Destaques e texto complementar: cerca de 75 minutos a pé",
+        "Localização: Guaratuba; sem bairro ou coordenadas"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4,
       "confianca": "alto",
       "provisorio": false,
@@ -125,21 +126,20 @@
         "Galeria coerente com descrição"
       ]
     },
-    "custo_beneficio": {
-      "nota": 3.5,
+    "conservacao_limpeza": {
+      "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 940 (R$ 188 por pessoa) deixam somente R$ 60 de margem para uma casa básica, com acesso difícil à praia e acomodação do quinto incerta. As concessões são grandes para um preço próximo do teto.",
+      "justificativa": "Pisos internos revestidos e paredes coloridas parecem funcionais, mas o acabamento externo bruto, a iluminação simples e os móveis básicos reduzem o apelo. Não há prova de sujeira ou infiltração.",
       "pontos_positivos": [
-        "Dentro do teto"
+        "Pisos internos revestidos"
       ],
       "pontos_negativos": [
-        "Margem pequena",
-        "Pouca conveniência para a rotina"
+        "Acabamento externo pouco elaborado",
+        "Organização e acabamento modestos"
       ],
       "evidencias": [
-        "Reserva capturada: R$ 940, 5 hóspedes, 2 noites",
-        "Destaques: 75 minutos a pé; galeria simples"
+        "Galeria: pisos amadeirados, cortinas, piso externo irregular e molhado"
       ]
     }
   },

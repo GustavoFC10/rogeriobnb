@@ -20,7 +20,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 749 (R$ 149,80 por pessoa) oferece combinação útil de cozinha, praia declarada próxima, piscina e churrasqueira, com margem de R$ 251. Banheiro único, lazer compartilhado e necessidade de levar itens básicos limitam uma nota superior.",
+      "pontos_positivos": [
+        "Margem de R$ 251",
+        "Piscina e churrasqueira por valor moderado",
+        "Camas suficientes"
+      ],
+      "pontos_negativos": [
+        "Itens básicos não incluídos",
+        "Piscina compartilhada e conforto modesto"
+      ],
+      "evidencias": [
+        "Reserva: R$ 749 para cinco",
+        "Comodidades, distribuição de camas e descrição de localização"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -40,23 +59,7 @@
         "Lista de comodidades e indisponíveis"
       ]
     },
-    "localizacao": {
-      "nota": 7,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A descrição detalha serviços, alimentação, vias pavimentadas e transporte no Balneário Eliane, em Guaratuba. O acesso à praia é descrito como fácil, mas a distância efetiva da unidade não foi informada; a inconsistência do resumo automático exige confirmação.",
-      "pontos_positivos": [
-        "Comércio diversificado declarado nas proximidades",
-        "Endereço fornecido e centro a cerca de sete minutos de carro segundo anfitrião",
-        "Uma vaga e transporte local declarado"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Descrição integral: Rua João Batista de Miranda, 396, Balneário Eliane, Guaratuba",
-        "Texto complementar: cidade Guaratuba; resumo menciona Balneário Camboriú, Eliane"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -75,7 +78,7 @@
         "Comodidades: piscina e pátio compartilhados, churrasqueira privativa"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -95,24 +98,23 @@
         "Galeria: beliche e superfícies de dormir simples"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5,
+    "localizacao_entorno": {
+      "nota": 7,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A unidade apresenta cozinha e revestimentos funcionais, porém mobiliário básico e acabamento exterior simples. A piscina aparece em condição visual utilizável nas imagens, sem comprovação de manutenção contínua.",
+      "justificativa": "A descrição detalha serviços, alimentação, vias pavimentadas e transporte no Balneário Eliane, em Guaratuba. O acesso à praia é descrito como fácil, mas a distância efetiva da unidade não foi informada; a inconsistência do resumo automático exige confirmação.",
       "pontos_positivos": [
-        "Piso interno revestido",
-        "Piscina visualmente convidativa"
+        "Comércio diversificado declarado nas proximidades",
+        "Endereço fornecido e centro a cerca de sete minutos de carro segundo anfitrião",
+        "Uma vaga e transporte local declarado"
       ],
-      "pontos_negativos": [
-        "Móveis e fachada de padrão básico",
-        "Pouca diferenciação estética"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria: cozinha, beliche, fachada e piscina; fotos de arredores excluídas da análise de conservação"
+        "Descrição integral: Rua João Batista de Miranda, 396, Balneário Eliane, Guaratuba",
+        "Texto complementar: cidade Guaratuba; resumo menciona Balneário Camboriú, Eliane"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -130,23 +132,21 @@
         "Descrição e cabeçalho: Guaratuba; destaque: Balneário Camboriú, Eliane"
       ]
     },
-    "custo_beneficio": {
-      "nota": 7,
+    "conservacao_limpeza": {
+      "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 749 (R$ 149,80 por pessoa) oferece combinação útil de cozinha, praia declarada próxima, piscina e churrasqueira, com margem de R$ 251. Banheiro único, lazer compartilhado e necessidade de levar itens básicos limitam uma nota superior.",
+      "justificativa": "A unidade apresenta cozinha e revestimentos funcionais, porém mobiliário básico e acabamento exterior simples. A piscina aparece em condição visual utilizável nas imagens, sem comprovação de manutenção contínua.",
       "pontos_positivos": [
-        "Margem de R$ 251",
-        "Piscina e churrasqueira por valor moderado",
-        "Camas suficientes"
+        "Piso interno revestido",
+        "Piscina visualmente convidativa"
       ],
       "pontos_negativos": [
-        "Itens básicos não incluídos",
-        "Piscina compartilhada e conforto modesto"
+        "Móveis e fachada de padrão básico",
+        "Pouca diferenciação estética"
       ],
       "evidencias": [
-        "Reserva: R$ 749 para cinco",
-        "Comodidades, distribuição de camas e descrição de localização"
+        "Galeria: cozinha, beliche, fachada e piscina; fotos de arredores excluídas da análise de conservação"
       ]
     }
   },

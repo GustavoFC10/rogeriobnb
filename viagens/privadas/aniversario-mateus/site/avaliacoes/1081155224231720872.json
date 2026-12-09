@@ -19,7 +19,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 900 (R$ 180 por pessoa) deixa apenas R$ 100 de margem. A praia, a varanda e o freezer de apoio podem tornar a estadia funcional, mas a infraestrutura de banho, os assentos e o descanso ainda exigem concessões ou confirmação.",
+      "pontos_positivos": [
+        "Dentro do teto",
+        "Churrasqueira, TV e estacionamento declarados"
+      ],
+      "pontos_negativos": [
+        "Margem limitada para uma casa básica",
+        "Conforto dos cinco pouco comprovado"
+      ],
+      "evidencias": [
+        "Total de R$ 900 na reserva",
+        "Galeria, descrição e comodidades"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -39,24 +57,7 @@
         "Lista de comodidades"
       ]
     },
-    "localizacao": {
-      "nota": 7,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A descrição de Barra do Saí e aproximadamente 200 m do mar é favorável à rotina, mas o destaque indica cerca de 20 minutos a pé à Praia de Guaratuba, possivelmente outra referência de praia. A conveniência efetiva das idas e voltas não está plenamente demonstrada.",
-      "pontos_positivos": [
-        "Acesso à praia anunciado",
-        "Garagem para dois carros"
-      ],
-      "pontos_negativos": [
-        "Percurso até a praia de interesse não esclarecido"
-      ],
-      "evidencias": [
-        "Descrição: Barra do Saí, aproximadamente 200 m do mar",
-        "Destaque: Praia de Guaratuba a cerca de 20 minutos a pé"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -74,7 +75,7 @@
         "Descrição: freezer ao lado da churrasqueira"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -92,23 +93,24 @@
         "Galeria: duas camas e colchão encostado"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5,
+    "localizacao_entorno": {
+      "nota": 7,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Ambientes revestidos, janelas grandes e sala aparentemente funcional, com mobiliário e acabamentos simples. Não há indício visual inequívoco de dano importante; o banheiro não pode ser inspecionado.",
+      "justificativa": "A descrição de Barra do Saí e aproximadamente 200 m do mar é favorável à rotina, mas o destaque indica cerca de 20 minutos a pé à Praia de Guaratuba, possivelmente outra referência de praia. A conveniência efetiva das idas e voltas não está plenamente demonstrada.",
       "pontos_positivos": [
-        "Piso cerâmico e entrada de luz",
-        "Sala de aparência funcional"
+        "Acesso à praia anunciado",
+        "Garagem para dois carros"
       ],
       "pontos_negativos": [
-        "Apresentação modesta e móveis esparsos"
+        "Percurso até a praia de interesse não esclarecido"
       ],
       "evidencias": [
-        "Galeria: paredes revestidas, sofá e quartos simples"
+        "Descrição: Barra do Saí, aproximadamente 200 m do mar",
+        "Destaque: Praia de Guaratuba a cerca de 20 minutos a pé"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -128,22 +130,20 @@
         "Destaque de 20 min a pé versus descrição de 200 m do mar"
       ]
     },
-    "custo_beneficio": {
+    "conservacao_limpeza": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 900 (R$ 180 por pessoa) deixa apenas R$ 100 de margem. A praia, a varanda e o freezer de apoio podem tornar a estadia funcional, mas a infraestrutura de banho, os assentos e o descanso ainda exigem concessões ou confirmação.",
+      "justificativa": "Ambientes revestidos, janelas grandes e sala aparentemente funcional, com mobiliário e acabamentos simples. Não há indício visual inequívoco de dano importante; o banheiro não pode ser inspecionado.",
       "pontos_positivos": [
-        "Dentro do teto",
-        "Churrasqueira, TV e estacionamento declarados"
+        "Piso cerâmico e entrada de luz",
+        "Sala de aparência funcional"
       ],
       "pontos_negativos": [
-        "Margem limitada para uma casa básica",
-        "Conforto dos cinco pouco comprovado"
+        "Apresentação modesta e móveis esparsos"
       ],
       "evidencias": [
-        "Total de R$ 900 na reserva",
-        "Galeria, descrição e comodidades"
+        "Galeria: paredes revestidas, sofá e quartos simples"
       ]
     }
   },

@@ -20,7 +20,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 4,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 900 (R$ 180 por pessoa) deixa apenas R$ 100 de margem. A proximidade declarada da praia e os dois banheiros são úteis, mas não compensam plenamente as concessões de conforto, quinto leito e convivência.",
+      "pontos_positivos": [
+        "Acesso à praia declarado",
+        "Dois banheiros"
+      ],
+      "pontos_negativos": [
+        "Preço próximo do teto para estrutura modesta",
+        "Possível necessidade de levar itens básicos"
+      ],
+      "evidencias": [
+        "Reserva e texto complementar: Total R$ 900 para cinco e duas noites",
+        "Galeria e descrição"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -40,23 +58,7 @@
         "Descrição integral e lista de comodidades"
       ]
     },
-    "localizacao": {
-      "nota": 7,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Os 500 m declarados tornam plausíveis idas e voltas a pé à praia. A conveniência comercial e o percurso real não estão demonstrados.",
-      "pontos_positivos": [
-        "Praia a 500 m declarados",
-        "Garagem",
-        "Local tranquilo segundo descrição"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Descrição integral: 500 metros da praia",
-        "Localização: Matinhos; sem coordenadas ou comércio específico"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 4,
       "confianca": "medio",
       "provisorio": false,
@@ -74,7 +76,7 @@
         "Descrição: quarto com varanda, televisão"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -93,23 +95,23 @@
         "Galeria: colchões empilhados no quarto 2"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 4,
+    "localizacao_entorno": {
+      "nota": 7,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "O chalé tem arquitetura característica, mas interiores com muitos objetos, acabamentos simples e colchões com aspecto usado não transmitem cuidado visual consistente. Não é possível julgar higiene pelas fotos.",
+      "justificativa": "Os 500 m declarados tornam plausíveis idas e voltas a pé à praia. A conveniência comercial e o percurso real não estão demonstrados.",
       "pontos_positivos": [
-        "Fachada de chalé com identidade visual"
+        "Praia a 500 m declarados",
+        "Garagem",
+        "Local tranquilo segundo descrição"
       ],
-      "pontos_negativos": [
-        "Colchões com aparência desgastada",
-        "Cozinha visualmente carregada"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria: camas, cozinha, banheiros e fachada"
+        "Descrição integral: 500 metros da praia",
+        "Localização: Matinhos; sem coordenadas ou comércio específico"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -128,22 +130,20 @@
         "Descrição integral e comodidades.indisponiveis"
       ]
     },
-    "custo_beneficio": {
+    "conservacao_limpeza": {
       "nota": 4,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 900 (R$ 180 por pessoa) deixa apenas R$ 100 de margem. A proximidade declarada da praia e os dois banheiros são úteis, mas não compensam plenamente as concessões de conforto, quinto leito e convivência.",
+      "justificativa": "O chalé tem arquitetura característica, mas interiores com muitos objetos, acabamentos simples e colchões com aspecto usado não transmitem cuidado visual consistente. Não é possível julgar higiene pelas fotos.",
       "pontos_positivos": [
-        "Acesso à praia declarado",
-        "Dois banheiros"
+        "Fachada de chalé com identidade visual"
       ],
       "pontos_negativos": [
-        "Preço próximo do teto para estrutura modesta",
-        "Possível necessidade de levar itens básicos"
+        "Colchões com aparência desgastada",
+        "Cozinha visualmente carregada"
       ],
       "evidencias": [
-        "Reserva e texto complementar: Total R$ 900 para cinco e duas noites",
-        "Galeria e descrição"
+        "Galeria: camas, cozinha, banheiros e fachada"
       ]
     }
   },

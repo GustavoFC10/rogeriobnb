@@ -20,7 +20,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Por R$ 426 (R$ 85,20 por pessoa), há uma margem expressiva de R$ 574 para alimentação e deslocamentos. A casa tem histórico favorável e quintal, mas não é possível assegurar que a logística de praia e as camas correspondam à rotina; isso impede considerar a oferta excepcional.",
+      "pontos_positivos": [
+        "Grande folga no orçamento",
+        "Casa inteira com quintal e cozinha"
+      ],
+      "pontos_negativos": [
+        "Logística de praia não esclarecida",
+        "Possíveis concessões no banho e no sono"
+      ],
+      "evidencias": [
+        "Total de R$ 426 confirmado",
+        "Comentários favoráveis à utilidade e ao valor",
+        "Localização em Antonina e duas camas anunciadas"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -40,24 +59,7 @@
         "Lista de indisponíveis: água quente"
       ]
     },
-    "localizacao": {
-      "nota": 4.5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "A localização residencial perto do centro histórico de Antonina é útil para serviços e descanso, com relato de fácil acesso. Entretanto, as evidências disponíveis sustentam uma base urbana, não um acesso comprovadamente prático à praia para os deslocamentos frequentes planejados; a nota é provisória.",
-      "pontos_positivos": [
-        "Rua tranquila e proximidade do centro histórico declaradas",
-        "Estacionamento no local",
-        "Relato de fácil acesso"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Destaque: perto do centro histórico de Antonina",
-        "Comentário 2: rua tranquila e fácil acesso",
-        "Sem distância ou praia identificada no material"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -74,7 +76,7 @@
         "Comentário 2: crianças gostaram do espaço"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 4.5,
       "confianca": "baixo",
       "provisorio": true,
@@ -92,24 +94,24 @@
         "Galeria parcialmente encoberta: cama de casal e estrado com colchão"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Os trechos visíveis sugerem casa simples, com pisos e banheiro de acabamento convencional e alguns objetos dispersos. Relatos específicos de limpeza e organização corroboram cuidado, mas a sobreposição da interface impede examinar grande parte das superfícies.",
+    "localizacao_entorno": {
+      "nota": 4.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A localização residencial perto do centro histórico de Antonina é útil para serviços e descanso, com relato de fácil acesso. Entretanto, as evidências disponíveis sustentam uma base urbana, não um acesso comprovadamente prático à praia para os deslocamentos frequentes planejados; a nota é provisória.",
       "pontos_positivos": [
-        "Dois relatos específicos de limpeza e organização",
-        "Pisos e banheiro aparentemente funcionais"
+        "Rua tranquila e proximidade do centro histórico declaradas",
+        "Estacionamento no local",
+        "Relato de fácil acesso"
       ],
-      "pontos_negativos": [
-        "Organização visual irregular nos trechos visíveis"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Comentários 2 e 4 elogiam limpeza e organização",
-        "Galeria: piso cerâmico, móveis simples, colchão levantado e objetos dispersos"
+        "Destaque: perto do centro histórico de Antonina",
+        "Comentário 2: rua tranquila e fácil acesso",
+        "Sem distância ou praia identificada no material"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -126,23 +128,21 @@
         "Anfitriã: 10 meses, 100% de resposta"
       ]
     },
-    "custo_beneficio": {
-      "nota": 7,
+    "conservacao_limpeza": {
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Por R$ 426 (R$ 85,20 por pessoa), há uma margem expressiva de R$ 574 para alimentação e deslocamentos. A casa tem histórico favorável e quintal, mas não é possível assegurar que a logística de praia e as camas correspondam à rotina; isso impede considerar a oferta excepcional.",
+      "justificativa": "Os trechos visíveis sugerem casa simples, com pisos e banheiro de acabamento convencional e alguns objetos dispersos. Relatos específicos de limpeza e organização corroboram cuidado, mas a sobreposição da interface impede examinar grande parte das superfícies.",
       "pontos_positivos": [
-        "Grande folga no orçamento",
-        "Casa inteira com quintal e cozinha"
+        "Dois relatos específicos de limpeza e organização",
+        "Pisos e banheiro aparentemente funcionais"
       ],
       "pontos_negativos": [
-        "Logística de praia não esclarecida",
-        "Possíveis concessões no banho e no sono"
+        "Organização visual irregular nos trechos visíveis"
       ],
       "evidencias": [
-        "Total de R$ 426 confirmado",
-        "Comentários favoráveis à utilidade e ao valor",
-        "Localização em Antonina e duas camas anunciadas"
+        "Comentários 2 e 4 elogiam limpeza e organização",
+        "Galeria: piso cerâmico, móveis simples, colchão levantado e objetos dispersos"
       ]
     }
   },

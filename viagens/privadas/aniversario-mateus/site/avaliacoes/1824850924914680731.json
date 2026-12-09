@@ -21,7 +21,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 944 (R$ 188,80 por pessoa) remunera uma estrutura interna muito boa, porém deixa apenas R$ 56 de margem e não garante a churrasqueira. Para uma viagem centrada na praia, a logística urbana enfraquece a vantagem.",
+      "pontos_positivos": [
+        "Conforto interno e distribuição de qualidade"
+      ],
+      "pontos_negativos": [
+        "Preço quase no teto",
+        "Churrasqueira e lavanderia têm custo adicional",
+        "Acesso à praia não demonstrado"
+      ],
+      "evidencias": [
+        "Total de R$ 944 no quadro de reserva",
+        "Descrição: serviços opcionais cobrados à parte"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 8.5,
       "confianca": "alto",
       "provisorio": false,
@@ -40,24 +58,7 @@
         "Galeria mostra bancadas, utensílios, sala, mesa e banheiros com box"
       ]
     },
-    "localizacao": {
-      "nota": 3.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "A localização urbana no Palmital favorece uma base em Paranaguá e passeio à praça, mas não há acesso de praia demonstrado; a rotina de múltiplos retornos da praia ao sobrado tende a depender de deslocamentos externos.",
-      "pontos_positivos": [
-        "Praça da Paz a cerca de 10 minutos a pé",
-        "Garagem privativa de um carro"
-      ],
-      "pontos_negativos": [
-        "Acesso prático à praia não demonstrado; localização urbana voltada ao centro"
-      ],
-      "evidencias": [
-        "Descrição: Palmital, Paranaguá",
-        "Destaque: Praça da Paz a 10 minutos a pé"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -76,7 +77,7 @@
         "Galeria: sala e mesa posta"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 9,
       "confianca": "alto",
       "provisorio": false,
@@ -92,25 +93,24 @@
         "Descrição e galeria dos quartos e banheiros"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 7.5,
+    "localizacao_entorno": {
+      "nota": 3.5,
       "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Interiores organizados, mobiliário coerente e banheiros revestidos com box sugerem cuidado e manutenção. O acabamento é funcional, sem luxo comprovado, e a galeria reduzida dificulta inspecionar detalhes.",
+      "provisorio": true,
+      "justificativa": "A localização urbana no Palmital favorece uma base em Paranaguá e passeio à praça, mas não há acesso de praia demonstrado; a rotina de múltiplos retornos da praia ao sobrado tende a depender de deslocamentos externos.",
       "pontos_positivos": [
-        "Cozinha organizada",
-        "Banheiros com box",
-        "Quartos e sala bem apresentados"
+        "Praça da Paz a cerca de 10 minutos a pé",
+        "Garagem privativa de um carro"
       ],
       "pontos_negativos": [
-        "Banheira desativada"
+        "Acesso prático à praia não demonstrado; localização urbana voltada ao centro"
       ],
       "evidencias": [
-        "Galeria: sala mobiliada, cozinha com armários e utensílios, quartos organizados",
-        "Descrição informa banheira fora de uso"
+        "Descrição: Palmital, Paranaguá",
+        "Destaque: Praça da Paz a 10 minutos a pé"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 7.5,
       "confianca": "alto",
       "provisorio": false,
@@ -128,22 +128,22 @@
         "Descrição e galeria concordam sobre cobrança separada"
       ]
     },
-    "custo_beneficio": {
-      "nota": 4.5,
+    "conservacao_limpeza": {
+      "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 944 (R$ 188,80 por pessoa) remunera uma estrutura interna muito boa, porém deixa apenas R$ 56 de margem e não garante a churrasqueira. Para uma viagem centrada na praia, a logística urbana enfraquece a vantagem.",
+      "justificativa": "Interiores organizados, mobiliário coerente e banheiros revestidos com box sugerem cuidado e manutenção. O acabamento é funcional, sem luxo comprovado, e a galeria reduzida dificulta inspecionar detalhes.",
       "pontos_positivos": [
-        "Conforto interno e distribuição de qualidade"
+        "Cozinha organizada",
+        "Banheiros com box",
+        "Quartos e sala bem apresentados"
       ],
       "pontos_negativos": [
-        "Preço quase no teto",
-        "Churrasqueira e lavanderia têm custo adicional",
-        "Acesso à praia não demonstrado"
+        "Banheira desativada"
       ],
       "evidencias": [
-        "Total de R$ 944 no quadro de reserva",
-        "Descrição: serviços opcionais cobrados à parte"
+        "Galeria: sala mobiliada, cozinha com armários e utensílios, quartos organizados",
+        "Descrição informa banheira fora de uso"
       ]
     }
   },

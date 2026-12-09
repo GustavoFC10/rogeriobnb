@@ -8,6 +8,7 @@ from pathlib import Path
 from statistics import mean
 
 from prioridade_imoveis import ALGORITMO_PROVISORIO, calcular_prioridade, comparar_algoritmos
+from organizar_lotes import ler_fila, lotes_legados, pacotes_individuais
 
 
 @dataclass
@@ -36,7 +37,11 @@ def ler_viagens(raiz):
         }
         viagem = ler_json(config)
         registros = []
-        for arquivo in sorted((config.parent / "pacotes").glob("lote_*/*/dados.json")):
+        pacotes = config.parent / "pacotes"
+        origens = pacotes_individuais(pacotes, lotes_legados(pacotes))
+        fila = ler_fila(pacotes)
+        for ident, origem in origens.items():
+            arquivo = pacotes / origem / ident / "dados.json"
             dados = ler_json(arquivo)
             airbnb_id = str(dados["airbnb_id"])
             notas, _ = comparar_algoritmos(dados, viagem)
@@ -47,11 +52,14 @@ def ler_viagens(raiz):
                 ranks.get(airbnb_id), notas, prioridade.lote,
             ))
         if any(item.rank for item in registros):
-            viagens[config.parent.name] = registros
+            viagens[config.parent.name] = registros, fila[1] if fila else None
     return viagens
 
 
-def ordenar_lotes(imoveis):
+def ordenar_lotes(imoveis, fila):
+    if fila is not None:
+        por_id = {item.id: item for item in imoveis}
+        return [por_id[ident] for itens in fila.values() for ident in itens]
     lotes = {}
     for imovel in imoveis:
         lotes.setdefault(imovel.lote, []).append(imovel)
@@ -86,17 +94,17 @@ def main():
     viagens = ler_viagens(Path(__file__).resolve().parents[1])
     if not viagens:
         raise SystemExit("Nenhuma viagem com pacotes preparados e classificação publicada.")
-    contagem = Counter(item.id for registros in viagens.values() for item in registros if item.rank)
+    contagem = Counter(item.id for registros, _ in viagens.values() for item in registros if item.rank)
     compartilhados = {ident for ident, n in contagem.items() if n > 1}
     print(f"Algoritmo provisório: {ALGORITMO_PROVISORIO}. {len(contagem)} IDs com rótulo em {len(viagens)} viagens.")
-    for nome, registros in viagens.items():
+    for nome, (registros, lotes) in viagens.items():
         print(f"\n{nome} · {len(registros)} imóveis preparados")
         print("Regra                      Pares†  Início     Fim     Verm.  Avaliados")
         exibir("Ordem original dos lotes", metrica(registros))
         for algoritmo in registros[0].notas:
             fila = sorted(registros, key=lambda item: (-item.notas[algoritmo], item.id))
             exibir(algoritmo, metrica(fila))
-        fila_lotes = ordenar_lotes(registros)
+        fila_lotes = ordenar_lotes(registros, lotes)
         exibir("Fila de lotes provisória", metrica(fila_lotes))
         fila = sorted(registros, key=lambda item: (-item.notas[ALGORITMO_PROVISORIO], item.id))
         if compartilhados:

@@ -23,7 +23,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 530 (R$ 106 por pessoa) deixam R$ 470 de margem, oferecendo casa inteira, cozinha e espaço externo útil para churrasco. Distância a pé da praia e necessidade de resolver o quinto lugar reduzem a vantagem.",
+      "pontos_positivos": [
+        "Economia expressiva",
+        "Quintal e cozinha para rotina coletiva"
+      ],
+      "pontos_negativos": [
+        "Deslocamentos de praia podem exigir carro",
+        "Possível colchão próprio"
+      ],
+      "evidencias": [
+        "Reserva: R$ 530 para cinco e duas noites",
+        "Descrição: quintal e churrasco",
+        "Destaque: 55 min a pé das praias"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -43,25 +62,7 @@
         "Lista de comodidades: ar-condicionado indisponível, água quente e cozinha"
       ]
     },
-    "localizacao": {
-      "nota": 4.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A caminhada indicada de cerca de 55 minutos até praias torna as idas e voltas pouco práticas a pé. Estacionamento permite considerar carro, mas trajeto de carro, comércio e condições de chegada não estão documentados.",
-      "pontos_positivos": [
-        "Estacionamento gratuito declarado",
-        "Localidade Guaratuba"
-      ],
-      "pontos_negativos": [
-        "Praias a cerca de 55 min a pé segundo destaque",
-        "Acesso a serviços não demonstrado"
-      ],
-      "evidencias": [
-        "Texto complementar: praias a cerca de 55 minutos a pé",
-        "Comodidades: estacionamento gratuito"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -80,7 +81,7 @@
         "Descrição integral: fazer churrasco, costela de chão, quintal grande e livre"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -100,24 +101,25 @@
         "Galeria: duas camas em quartos distintos; terceiro leito não confirmado"
       ]
     },
-    "conservacao_estetica": {
+    "localizacao_entorno": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A casa apresenta caráter rústico, porém algumas frestas visíveis no revestimento de madeira, mobiliário simples e acabamento desigual reduzem a impressão de conservação. Banheiro com bancada e espelho oferece contraponto funcional.",
+      "justificativa": "A caminhada indicada de cerca de 55 minutos até praias torna as idas e voltas pouco práticas a pé. Estacionamento permite considerar carro, mas trajeto de carro, comércio e condições de chegada não estão documentados.",
       "pontos_positivos": [
-        "Banheiro com bancada e espelho",
-        "Gramado e varanda"
+        "Estacionamento gratuito declarado",
+        "Localidade Guaratuba"
       ],
       "pontos_negativos": [
-        "Frestas visíveis em paredes de madeira",
-        "Mobiliário e acabamento modestos"
+        "Praias a cerca de 55 min a pé segundo destaque",
+        "Acesso a serviços não demonstrado"
       ],
       "evidencias": [
-        "Galeria: quartos azuis com pontos de luz entre tábuas, fachada e banheiro"
+        "Texto complementar: praias a cerca de 55 minutos a pé",
+        "Comodidades: estacionamento gratuito"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -137,23 +139,21 @@
         "Anfitrião: responde em até um dia"
       ]
     },
-    "custo_beneficio": {
-      "nota": 7,
+    "conservacao_limpeza": {
+      "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 530 (R$ 106 por pessoa) deixam R$ 470 de margem, oferecendo casa inteira, cozinha e espaço externo útil para churrasco. Distância a pé da praia e necessidade de resolver o quinto lugar reduzem a vantagem.",
+      "justificativa": "A casa apresenta caráter rústico, porém algumas frestas visíveis no revestimento de madeira, mobiliário simples e acabamento desigual reduzem a impressão de conservação. Banheiro com bancada e espelho oferece contraponto funcional.",
       "pontos_positivos": [
-        "Economia expressiva",
-        "Quintal e cozinha para rotina coletiva"
+        "Banheiro com bancada e espelho",
+        "Gramado e varanda"
       ],
       "pontos_negativos": [
-        "Deslocamentos de praia podem exigir carro",
-        "Possível colchão próprio"
+        "Frestas visíveis em paredes de madeira",
+        "Mobiliário e acabamento modestos"
       ],
       "evidencias": [
-        "Reserva: R$ 530 para cinco e duas noites",
-        "Descrição: quintal e churrasco",
-        "Destaque: 55 min a pé das praias"
+        "Galeria: quartos azuis com pontos de luz entre tábuas, fachada e banheiro"
       ]
     }
   },

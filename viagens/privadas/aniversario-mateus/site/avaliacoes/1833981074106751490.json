@@ -22,7 +22,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 167 por pessoa é razoável para a proximidade da praia e cozinha funcional, mas sobram somente R$ 165 do teto. A necessidade de colchonete e a estrutura coletiva simples impedem considerar a oferta especialmente vantajosa.",
+      "pontos_positivos": [
+        "Proximidade declarada do mar",
+        "Cozinha equipada"
+      ],
+      "pontos_negativos": [
+        "Colchonete necessário para o quinto",
+        "Margem de R$ 165"
+      ],
+      "evidencias": [
+        "Preço capturado de R$ 835",
+        "Descrição de camas e três quadras; fotos da cozinha"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
@@ -41,22 +59,7 @@
         "Descrição integral e comodidades"
       ]
     },
-    "localizacao": {
-      "nota": 7.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "As três quadras declaradas favorecem saídas a pé e retornos para almoço e banho, sem exigir carro para cada ida se o trajeto for direto. A vaga ajuda nos deslocamentos maiores; comércio não está documentado.",
-      "pontos_positivos": [
-        "Três quadras do mar",
-        "Uma vaga em frente à casa"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Descrição integral: condomínio a três quadras do mar",
-        "Texto complementar: Matinhos e acesso à praia"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -73,7 +76,7 @@
         "Descrição: condomínio"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 5,
       "confianca": "alto",
       "provisorio": false,
@@ -91,24 +94,22 @@
         "Galeria: camas e colchão apoiado; banheiro"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 5,
+    "localizacao_entorno": {
+      "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Interior e cozinha são funcionais, com revestimentos e móveis simples. A fachada mostra marcas na base da parede e portões com aspecto envelhecido, sem evidência suficiente de problema estrutural.",
+      "justificativa": "As três quadras declaradas favorecem saídas a pé e retornos para almoço e banho, sem exigir carro para cada ida se o trajeto for direto. A vaga ajuda nos deslocamentos maiores; comércio não está documentado.",
       "pontos_positivos": [
-        "Cozinha organizada",
-        "Banheiro revestido"
+        "Três quadras do mar",
+        "Uma vaga em frente à casa"
       ],
-      "pontos_negativos": [
-        "Desgaste aparente na fachada",
-        "Mobiliário heterogêneo e simples"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria: manchas na fachada, portão, banheiro e cozinha"
+        "Descrição integral: condomínio a três quadras do mar",
+        "Texto complementar: Matinhos e acesso à praia"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -125,22 +126,21 @@
         "Descrição e galeria"
       ]
     },
-    "custo_beneficio": {
-      "nota": 6,
+    "conservacao_limpeza": {
+      "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 167 por pessoa é razoável para a proximidade da praia e cozinha funcional, mas sobram somente R$ 165 do teto. A necessidade de colchonete e a estrutura coletiva simples impedem considerar a oferta especialmente vantajosa.",
+      "justificativa": "Interior e cozinha são funcionais, com revestimentos e móveis simples. A fachada mostra marcas na base da parede e portões com aspecto envelhecido, sem evidência suficiente de problema estrutural.",
       "pontos_positivos": [
-        "Proximidade declarada do mar",
-        "Cozinha equipada"
+        "Cozinha organizada",
+        "Banheiro revestido"
       ],
       "pontos_negativos": [
-        "Colchonete necessário para o quinto",
-        "Margem de R$ 165"
+        "Desgaste aparente na fachada",
+        "Mobiliário heterogêneo e simples"
       ],
       "evidencias": [
-        "Preço capturado de R$ 835",
-        "Descrição de camas e três quadras; fotos da cozinha"
+        "Galeria: manchas na fachada, portão, banheiro e cozinha"
       ]
     }
   },

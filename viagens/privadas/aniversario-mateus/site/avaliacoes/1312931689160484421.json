@@ -20,7 +20,27 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 880 (R$ 176 por pessoa) compram uma casa com cozinha equipada e varanda agradável para reunir o grupo. A margem de R$ 120 é útil, mas o único banheiro, a falta de água quente e a distância não quantificada da praia limitam a vantagem.",
+      "pontos_positivos": [
+        "Cozinha funcional",
+        "Varanda, redes e churrasqueira",
+        "Ar-condicionado anunciado"
+      ],
+      "pontos_negativos": [
+        "Margem de orçamento moderada",
+        "Água quente não oferecida"
+      ],
+      "evidencias": [
+        "Reserva: total de R$ 880",
+        "Galeria e comentários sobre utensílios e redes",
+        "Lista de comodidades"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -40,24 +60,7 @@
         "Avaliações 1 e 4 confirmam utensílios"
       ]
     },
-    "localizacao": {
-      "nota": 6.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Há evidência de praia próxima e acesso fácil em área residencial de Pontal do Paraná. A distância não é quantificada e não há confirmação de comércio caminhável, o que deixa a frequência de idas e voltas menos previsível.",
-      "pontos_positivos": [
-        "Acesso à praia declarado",
-        "Proximidade da praia relatada por hóspedes",
-        "Estacionamento gratuito"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Destaque: área residencial tranquila perto de Pontal do Sul",
-        "Avaliações 2 e 3: fácil acesso e praia próxima",
-        "Texto complementar: localização 4,7/5"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -78,7 +81,7 @@
         "TV e Wi-Fi anunciados"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": true,
@@ -97,25 +100,24 @@
         "Galeria: duas superfícies de dormir no quarto 1, cama de casal no quarto 2"
       ]
     },
-    "conservacao_estetica": {
+    "localizacao_entorno": {
       "nota": 6.5,
       "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Casa de estilo tradicional com mobiliário de madeira e decoração doméstica coerente. A aparência é cuidada, ainda que acabamentos e móveis sejam antigos e simples; relatos confirmam limpeza.",
+      "provisorio": true,
+      "justificativa": "Há evidência de praia próxima e acesso fácil em área residencial de Pontal do Paraná. A distância não é quantificada e não há confirmação de comércio caminhável, o que deixa a frequência de idas e voltas menos previsível.",
       "pontos_positivos": [
-        "Organização e limpeza corroboradas",
-        "Jardim decorado e varanda acolhedora"
+        "Acesso à praia declarado",
+        "Proximidade da praia relatada por hóspedes",
+        "Estacionamento gratuito"
       ],
-      "pontos_negativos": [
-        "Acabamentos e mobiliário sem diferenciação de qualidade"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Galeria: móveis de madeira, estofados, jardim e banheiro com box",
-        "Avaliações 2 e 4 elogiam limpeza",
-        "Texto complementar: limpeza 5,0"
+        "Destaque: área residencial tranquila perto de Pontal do Sul",
+        "Avaliações 2 e 3: fácil acesso e praia próxima",
+        "Texto complementar: localização 4,7/5"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
@@ -135,24 +137,22 @@
         "Texto complementar: exatidão 5,0"
       ]
     },
-    "custo_beneficio": {
+    "conservacao_limpeza": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 880 (R$ 176 por pessoa) compram uma casa com cozinha equipada e varanda agradável para reunir o grupo. A margem de R$ 120 é útil, mas o único banheiro, a falta de água quente e a distância não quantificada da praia limitam a vantagem.",
+      "justificativa": "Casa de estilo tradicional com mobiliário de madeira e decoração doméstica coerente. A aparência é cuidada, ainda que acabamentos e móveis sejam antigos e simples; relatos confirmam limpeza.",
       "pontos_positivos": [
-        "Cozinha funcional",
-        "Varanda, redes e churrasqueira",
-        "Ar-condicionado anunciado"
+        "Organização e limpeza corroboradas",
+        "Jardim decorado e varanda acolhedora"
       ],
       "pontos_negativos": [
-        "Margem de orçamento moderada",
-        "Água quente não oferecida"
+        "Acabamentos e mobiliário sem diferenciação de qualidade"
       ],
       "evidencias": [
-        "Reserva: total de R$ 880",
-        "Galeria e comentários sobre utensílios e redes",
-        "Lista de comodidades"
+        "Galeria: móveis de madeira, estofados, jardim e banheiro com box",
+        "Avaliações 2 e 4 elogiam limpeza",
+        "Texto complementar: limpeza 5,0"
       ]
     }
   },

@@ -20,7 +20,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 500 (R$ 100 por pessoa) preservam metade do teto e dão acesso potencial a uma piscina e churrasqueira. Entretanto, a experiência relatada de não conseguir dormir e usar a piscina pode anular essa vantagem; o preço baixo não compensa automaticamente o risco.",
+      "pontos_positivos": [
+        "Grande margem de R$ 500 até o teto",
+        "Potencial de lazer em casa e praia caminhável"
+      ],
+      "pontos_negativos": [
+        "Risco concreto de perda de funcionalidade e necessidade de hospedagem alternativa"
+      ],
+      "evidencias": [
+        "Reserva capturada: R$ 500, duas noites, cinco hóspedes.",
+        "Galeria: piscina e área coberta.",
+        "Única avaliação: mofo, colchões com odor, piscina suja e saída antecipada."
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 3.5,
       "confianca": "medio",
       "provisorio": false,
@@ -40,26 +58,7 @@
         "Comodidades: água quente e ar-condicionado indisponíveis."
       ]
     },
-    "localizacao": {
-      "nota": 6.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A praia fica a 1 km segundo a descrição, distância caminhável para uma saída, porém a repetição de idas e voltas para almoço e banho pode tornar o trajeto cansativo. Estacionamento ajuda caso o grupo prefira carro; comércio não está detalhado.",
-      "pontos_positivos": [
-        "Praia a 1 km declarado",
-        "Estacionamento gratuito"
-      ],
-      "pontos_negativos": [
-        "Caminhadas repetidas de aproximadamente 20 minutos por trecho segundo destaque",
-        "Acesso a comércio não esclarecido"
-      ],
-      "evidencias": [
-        "Descrição integral: 1 km da praia.",
-        "Destaque: Praia de Matinhos a cerca de 20 minutos a pé.",
-        "Comodidades: acesso à praia e estacionamento."
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -79,7 +78,7 @@
         "Comentário de março/2025: piscina não estava limpa."
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 4,
       "confianca": "medio",
       "provisorio": false,
@@ -99,25 +98,26 @@
         "Comentário de março/2025 sobre odor nos colchões."
       ]
     },
-    "conservacao_estetica": {
-      "nota": 3,
+    "localizacao_entorno": {
+      "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Os ambientes apresentam acabamento simples, áreas externas com manchas e mobiliário modesto. O relato de sujeira, mofo e piscina mal limpa é muito mais preocupante que a estética básica. Não há comprovação de que os problemas persistam.",
+      "justificativa": "A praia fica a 1 km segundo a descrição, distância caminhável para uma saída, porém a repetição de idas e voltas para almoço e banho pode tornar o trajeto cansativo. Estacionamento ajuda caso o grupo prefira carro; comércio não está detalhado.",
       "pontos_positivos": [
-        "Piso revestido e piscina construída"
+        "Praia a 1 km declarado",
+        "Estacionamento gratuito"
       ],
       "pontos_negativos": [
-        "Relato de mofo e sujeira extensa",
-        "Relato de piscina suja",
-        "Marcas e aspecto pouco cuidado em partes da área externa"
+        "Caminhadas repetidas de aproximadamente 20 minutos por trecho segundo destaque",
+        "Acesso a comércio não esclarecido"
       ],
       "evidencias": [
-        "Galeria: paredes externas manchadas, banheiro simples, bancada de cozinha e piscina.",
-        "Única avaliação, março/2025, 2 estrelas: sujeira, mofo, colchões com odor."
+        "Descrição integral: 1 km da praia.",
+        "Destaque: Praia de Matinhos a cerca de 20 minutos a pé.",
+        "Comodidades: acesso à praia e estacionamento."
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 3,
       "confianca": "medio",
       "provisorio": false,
@@ -136,22 +136,22 @@
         "Anfitrião: 2 anos, resposta em alguns dias ou mais."
       ]
     },
-    "custo_beneficio": {
-      "nota": 5,
+    "conservacao_limpeza": {
+      "nota": 3,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 500 (R$ 100 por pessoa) preservam metade do teto e dão acesso potencial a uma piscina e churrasqueira. Entretanto, a experiência relatada de não conseguir dormir e usar a piscina pode anular essa vantagem; o preço baixo não compensa automaticamente o risco.",
+      "justificativa": "Os ambientes apresentam acabamento simples, áreas externas com manchas e mobiliário modesto. O relato de sujeira, mofo e piscina mal limpa é muito mais preocupante que a estética básica. Não há comprovação de que os problemas persistam.",
       "pontos_positivos": [
-        "Grande margem de R$ 500 até o teto",
-        "Potencial de lazer em casa e praia caminhável"
+        "Piso revestido e piscina construída"
       ],
       "pontos_negativos": [
-        "Risco concreto de perda de funcionalidade e necessidade de hospedagem alternativa"
+        "Relato de mofo e sujeira extensa",
+        "Relato de piscina suja",
+        "Marcas e aspecto pouco cuidado em partes da área externa"
       ],
       "evidencias": [
-        "Reserva capturada: R$ 500, duas noites, cinco hóspedes.",
-        "Galeria: piscina e área coberta.",
-        "Única avaliação: mofo, colchões com odor, piscina suja e saída antecipada."
+        "Galeria: paredes externas manchadas, banheiro simples, bancada de cozinha e piscina.",
+        "Única avaliação, março/2025, 2 estrelas: sujeira, mofo, colchões com odor."
       ]
     }
   },

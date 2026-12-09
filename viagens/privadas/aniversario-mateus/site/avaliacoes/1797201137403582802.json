@@ -19,7 +19,25 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 183,60 por pessoa, com apenas R$ 82 de margem, é justificável pela proximidade declarada da praia, três quartos e varanda útil. A baixa responsividade e a verificação incompleta impedem caracterizar oportunidade excepcional.",
+      "pontos_positivos": [
+        "Acesso rápido à praia declarado",
+        "Boa estrutura coletiva e de descanso"
+      ],
+      "pontos_negativos": [
+        "Margem curta no orçamento",
+        "Incertezas relevantes de anúncio novo"
+      ],
+      "evidencias": [
+        "Preço confirmado R$ 918",
+        "Destaques e galeria"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -39,25 +57,7 @@
         "Lista de comodidades"
       ]
     },
-    "localizacao": {
-      "nota": 8,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "O destaque informa cinco minutos a pé da Praia do Leste, distância bastante adequada à alternância entre praia e almoço. Há estacionamento declarado, mas acesso ao comércio e localização precisa permanecem incertos.",
-      "pontos_positivos": [
-        "Praia a cinco minutos a pé, segundo anúncio",
-        "Estacionamento declarado"
-      ],
-      "pontos_negativos": [
-        "Serviços e rota não corroborados",
-        "Endereço exato não disponível"
-      ],
-      "evidencias": [
-        "Destaque Near Praia do Leste",
-        "Texto complementar e descrição"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -76,7 +76,7 @@
         "Descrição"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
@@ -94,25 +94,25 @@
         "Galeria de um quarto"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 6.5,
+    "localizacao_entorno": {
+      "nota": 8,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Cozinha com armários planejados e bancada bem apresentada, pisos e varanda aparentemente cuidados. Mobiliário simples e cobertura fotográfica restrita impedem verificar o estado completo.",
+      "justificativa": "O destaque informa cinco minutos a pé da Praia do Leste, distância bastante adequada à alternância entre praia e almoço. Há estacionamento declarado, mas acesso ao comércio e localização precisa permanecem incertos.",
       "pontos_positivos": [
-        "Cozinha organizada",
-        "Acabamentos funcionais e iluminação interna"
+        "Praia a cinco minutos a pé, segundo anúncio",
+        "Estacionamento declarado"
       ],
       "pontos_negativos": [
-        "Banheiro e demais quartos não fotografados",
-        "Sem relatos de limpeza"
+        "Serviços e rota não corroborados",
+        "Endereço exato não disponível"
       ],
       "evidencias": [
-        "Cinco fotos da galeria",
-        "Anúncio sem avaliações"
+        "Destaque Near Praia do Leste",
+        "Texto complementar e descrição"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
@@ -130,22 +130,22 @@
         "Galeria"
       ]
     },
-    "custo_beneficio": {
-      "nota": 7,
+    "conservacao_limpeza": {
+      "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 183,60 por pessoa, com apenas R$ 82 de margem, é justificável pela proximidade declarada da praia, três quartos e varanda útil. A baixa responsividade e a verificação incompleta impedem caracterizar oportunidade excepcional.",
+      "justificativa": "Cozinha com armários planejados e bancada bem apresentada, pisos e varanda aparentemente cuidados. Mobiliário simples e cobertura fotográfica restrita impedem verificar o estado completo.",
       "pontos_positivos": [
-        "Acesso rápido à praia declarado",
-        "Boa estrutura coletiva e de descanso"
+        "Cozinha organizada",
+        "Acabamentos funcionais e iluminação interna"
       ],
       "pontos_negativos": [
-        "Margem curta no orçamento",
-        "Incertezas relevantes de anúncio novo"
+        "Banheiro e demais quartos não fotografados",
+        "Sem relatos de limpeza"
       ],
       "evidencias": [
-        "Preço confirmado R$ 918",
-        "Destaques e galeria"
+        "Cinco fotos da galeria",
+        "Anúncio sem avaliações"
       ]
     }
   },

@@ -1,4 +1,4 @@
-import { PESOS, RANKS } from './classificacao.mjs';
+import { LIMITES, PESOS, RANKS } from './classificacao.mjs';
 
 const labels = {
   estrutura_conforto: 'Estrutura e conforto',
@@ -8,14 +8,23 @@ const labels = {
   custo_beneficio: 'Custo-benefício',
   confiabilidade_anuncio: 'Confiabilidade do anúncio',
   conservacao_estetica: 'Conservação e estética',
+  localizacao_entorno: 'Localização e entorno',
+  acomodacao_descanso: 'Acomodação e descanso',
+  infraestrutura_praticidade: 'Infraestrutura e praticidade',
+  convivencia_lazer: 'Convivência e lazer',
+  conservacao_limpeza: 'Conservação e limpeza',
+  confiabilidade_hospedagem: 'Confiabilidade da hospedagem',
 };
 
-export const criteria = Object.entries(PESOS).map(([id, weight]) => ({ id, label: labels[id], weight }));
-
 export function criteriaByWeight(weights = {}) {
-  const order = new Map(Object.keys(weights).map((id, index) => [id, index]));
-  return criteria.map((criterion) => ({ ...criterion, weight: weights[criterion.id] ?? criterion.weight }))
-    .sort((a, b) => b.weight - a.weight || (order.get(a.id) ?? order.size) - (order.get(b.id) ?? order.size));
+  const entries = Object.entries(Object.keys(weights).length ? weights : PESOS)
+    .filter(([id]) => id !== 'custo_beneficio');
+  const total = entries.reduce((sum, [, weight]) => sum + weight, 0);
+  return entries.map(([id, weight]) => ({
+    id,
+    label: labels[id] ?? id,
+    weight: total ? Math.round(weight / total * 10000) / 100 : 0,
+  })).sort((a, b) => b.weight - a.weight);
 }
 
 export const tiers = [...RANKS, 'sem-classificacao'];
@@ -35,8 +44,20 @@ export const eligibilityLabels = {
   inelegivel: 'Inelegível',
 };
 
-export const classificationOf = (listing) => listing.evaluation?.classification;
+export function classificationOf(listing) {
+  const classification = listing.evaluation?.classification;
+  return classification && Object.hasOwn(classification, 'custo_beneficio_calculado') ? classification : null;
+}
+
+export const costBenefitOf = (listing) => classificationOf(listing)?.custo_beneficio_calculado ?? null;
 export const tierOf = (listing) => classificationOf(listing)?.rank ?? 'sem-classificacao';
+
+export function absoluteScoreOf(listing) {
+  const classification = listing.evaluation?.classification;
+  if (classification && Object.hasOwn(classification, 'pontuacao_absoluta')) return classification.pontuacao_absoluta;
+  if (!Number.isFinite(classification?.qualidade_sem_preco)) return null;
+  return classification.cobertura_qualidade >= LIMITES.coberturaMinima ? classification.qualidade_sem_preco : 0;
+}
 
 const money = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
 const preciseMoney = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' });
@@ -93,16 +114,19 @@ export function scoreBuckets(items, criterion) {
   });
 }
 
-export function sortByClassification(left, right) {
-  const a = classificationOf(left);
-  const b = classificationOf(right);
-  return RANKS.indexOf(b?.rank) - RANKS.indexOf(a?.rank)
-    || (b?.pontuacao_geral ?? -1) - (a?.pontuacao_geral ?? -1)
+export function sortByCostBenefit(left, right) {
+  return (costBenefitOf(right) ?? -1) - (costBenefitOf(left) ?? -1)
+    || (absoluteScoreOf(right) ?? -1) - (absoluteScoreOf(left) ?? -1)
     || (left.price ?? Infinity) - (right.price ?? Infinity);
 }
 
+export function sortByClassification(left, right) {
+  return RANKS.indexOf(tierOf(right)) - RANKS.indexOf(tierOf(left))
+    || sortByCostBenefit(left, right);
+}
+
 export function readableCriterionNames(text) {
-  return criteria.reduce((message, { id, label }) => message.replaceAll(id, label.toLocaleLowerCase('pt-BR')), text);
+  return text.replace(/\b[a-z]+(?:_[a-z]+)*\b/g, id => Object.hasOwn(labels, id) ? labels[id].toLocaleLowerCase('pt-BR') : id);
 }
 
 export function readableClassificationReason(text) {

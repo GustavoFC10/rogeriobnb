@@ -20,7 +20,26 @@
     "provisorio": false
   },
   "criterios": {
-    "estrutura_conforto": {
+    "custo_beneficio": {
+      "nota": 3.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "R$ 984 (R$ 196,80 por pessoa) consome quase todo o teto e compra ambiente agradável, mas não a conveniência de praia pretendida. O transporte obrigatório por barco tem custo não informado e pode elevar o gasto necessário.",
+      "pontos_positivos": [
+        "Estética e contato com natureza diferenciados",
+        "Acolhimento relatado"
+      ],
+      "pontos_negativos": [
+        "Margem de apenas R$ 16",
+        "Transporte obrigatório com custo não informado",
+        "Cozinha compartilhada e logística de suprimentos"
+      ],
+      "evidencias": [
+        "Reserva: R$ 984 para cinco e duas noites",
+        "Descrição: barco agendado e ausência de comércio"
+      ]
+    },
+    "infraestrutura_praticidade": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
@@ -40,26 +59,7 @@
         "Galeria: quartos com ventiladores, sala e sofás"
       ]
     },
-    "localizacao": {
-      "nota": 2.5,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "A chegada exclusivamente por barco agendado e a ausência de mercados, farmácias e restaurantes comprometem a rotina de idas e voltas à praia e compras para almoços. A natureza é atraente, mas não há praia de banho acessível a pé comprovada.",
-      "pontos_positivos": [
-        "Ambiente tranquilo junto à natureza e baía",
-        "Passeios de barco relatados"
-      ],
-      "pontos_negativos": [
-        "Acesso exclusivamente por barco",
-        "Ausência de mercados, farmácias e restaurantes",
-        "Praia próxima para retornos frequentes não demonstrada"
-      ],
-      "evidencias": [
-        "Descrição: barco desde proximidades do Mercado Municipal, agendamento prévio e ausência de serviços",
-        "Comentário jan/2026: praia visitada em Amparo por passeio"
-      ]
-    },
-    "lazer_convivencia": {
+    "convivencia_lazer": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
@@ -79,7 +79,7 @@
         "Descrição: varandas e cozinha compartilhada; comodidades"
       ]
     },
-    "capacidade_distribuicao": {
+    "acomodacao_descanso": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
@@ -99,24 +99,26 @@
         "Galeria: duas camas de casal e sofá-cama aberto"
       ]
     },
-    "conservacao_estetica": {
-      "nota": 8,
-      "confianca": "medio",
+    "localizacao_entorno": {
+      "nota": 2.5,
+      "confianca": "alto",
       "provisorio": false,
-      "justificativa": "Revestimento de madeira, decoração pessoal, mobiliário coordenado e jardim bem composto conferem identidade e aparência acolhedora. Os espaços fotografados parecem bem cuidados, mas não há imagens de banheiro e cozinha para confirmar o padrão integral.",
+      "justificativa": "A chegada exclusivamente por barco agendado e a ausência de mercados, farmácias e restaurantes comprometem a rotina de idas e voltas à praia e compras para almoços. A natureza é atraente, mas não há praia de banho acessível a pé comprovada.",
       "pontos_positivos": [
-        "Arquitetura e decoração rústica diferenciadas",
-        "Quartos organizados e jardim arborizado",
-        "Iluminação natural e composição visual coerente"
+        "Ambiente tranquilo junto à natureza e baía",
+        "Passeios de barco relatados"
       ],
       "pontos_negativos": [
-        "Cozinha e banheiro sem cobertura visual"
+        "Acesso exclusivamente por barco",
+        "Ausência de mercados, farmácias e restaurantes",
+        "Praia próxima para retornos frequentes não demonstrada"
       ],
       "evidencias": [
-        "Galeria: teto e paredes de madeira, tapetes, estante, quartos, jardim"
+        "Descrição: barco desde proximidades do Mercado Municipal, agendamento prévio e ausência de serviços",
+        "Comentário jan/2026: praia visitada em Amparo por passeio"
       ]
     },
-    "confiabilidade_anuncio": {
+    "confiabilidade_hospedagem": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
@@ -135,23 +137,21 @@
         "Comentário jan/2026 e descrição integral"
       ]
     },
-    "custo_beneficio": {
-      "nota": 3.5,
+    "conservacao_limpeza": {
+      "nota": 8,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "R$ 984 (R$ 196,80 por pessoa) consome quase todo o teto e compra ambiente agradável, mas não a conveniência de praia pretendida. O transporte obrigatório por barco tem custo não informado e pode elevar o gasto necessário.",
+      "provisorio": false,
+      "justificativa": "Revestimento de madeira, decoração pessoal, mobiliário coordenado e jardim bem composto conferem identidade e aparência acolhedora. Os espaços fotografados parecem bem cuidados, mas não há imagens de banheiro e cozinha para confirmar o padrão integral.",
       "pontos_positivos": [
-        "Estética e contato com natureza diferenciados",
-        "Acolhimento relatado"
+        "Arquitetura e decoração rústica diferenciadas",
+        "Quartos organizados e jardim arborizado",
+        "Iluminação natural e composição visual coerente"
       ],
       "pontos_negativos": [
-        "Margem de apenas R$ 16",
-        "Transporte obrigatório com custo não informado",
-        "Cozinha compartilhada e logística de suprimentos"
+        "Cozinha e banheiro sem cobertura visual"
       ],
       "evidencias": [
-        "Reserva: R$ 984 para cinco e duas noites",
-        "Descrição: barco agendado e ausência de comércio"
+        "Galeria: teto e paredes de madeira, tapetes, estante, quartos, jardim"
       ]
     }
   },
