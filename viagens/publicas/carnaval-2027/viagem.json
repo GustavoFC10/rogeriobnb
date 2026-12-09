@@ -11,6 +11,10 @@
   "classificador": true,
   "metodologia": "carnaval-2027-1.0.0",
   "considerarRiscos": false,
+  "ajustePreco": {
+    "r0": 0.60,
+    "k": 2.5
+  },
   "requisitosPorFaixa": {
     "prata": [
       { "rotulo": "Churrasqueira", "qualquerDe": ["churrasqueira"], "motivo": "Sem churrasqueira utilizável." },
@@ -24,11 +28,11 @@
   },
   "pesos": {
     "infraestrutura_praticidade": 25,
-    "convivencia_lazer": 22,
-    "acomodacao_descanso": 18,
-    "localizacao_entorno": 12,
-    "confiabilidade_hospedagem": 8,
-    "conservacao_limpeza": 5
+    "convivencia_lazer": 25,
+    "acomodacao_descanso": 20,
+    "localizacao_entorno": 15,
+    "conservacao_limpeza": 10,
+    "confiabilidade_hospedagem": 5
   },
   "nomesCriteriosAnteriores": {
     "estrutura_conforto": "infraestrutura_praticidade",

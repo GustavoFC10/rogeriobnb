@@ -89,11 +89,11 @@ export default function PropertyViewer({ listings, initialIndex, previewPath, on
                 {listing.evaluation && <ul className="explore-scores" aria-label="Notas da avaliação">
                   <li className={`explore-overall tier-${Number.isFinite(costBenefit) ? tierOf(listing) : 'sem-classificacao'}`}>
                     <strong>{number(costBenefit)}{Number.isFinite(costBenefit) && <small>/10</small>}</strong>
-                    <span>Custo-benefício</span>
+                    <span>Pontuação considerando preço</span>
                   </li>
                   <li className="explore-absolute">
                     <strong>{number(absolute)}{Number.isFinite(absolute) && <small>/10</small>}</strong>
-                    <span>Pontuação absoluta</span>
+                    <span>Pontuação de qualidade</span>
                   </li>
                   {trip.criteria.map(({ id, label }) => <li key={id} className={`tier-${scoreTier(scores[id])}`} title={label}>
                     <strong>{number(scores[id])}</strong><span aria-hidden="true">{shortCriteria[id] ?? label}</span><span className="visually-hidden">{label}</span>

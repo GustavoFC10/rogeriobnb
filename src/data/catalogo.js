@@ -46,14 +46,22 @@ export const eligibilityLabels = {
 
 export function classificationOf(listing) {
   const classification = listing.evaluation?.classification;
-  return classification && Object.hasOwn(classification, 'custo_beneficio_calculado') ? classification : null;
+  return classification && (
+    Object.hasOwn(classification, 'pontuacao_considerando_preco')
+    || Object.hasOwn(classification, 'custo_beneficio_calculado')
+  ) ? classification : null;
 }
 
-export const costBenefitOf = (listing) => classificationOf(listing)?.custo_beneficio_calculado ?? null;
+export const costBenefitOf = (listing) => {
+  const classification = classificationOf(listing);
+  return classification?.pontuacao_considerando_preco ?? classification?.custo_beneficio_calculado ?? null;
+};
 export const tierOf = (listing) => classificationOf(listing)?.rank ?? 'sem-classificacao';
+export const qualityTierOf = (listing) => classificationOf(listing)?.rank_qualitativo ?? 'sem-classificacao';
 
 export function absoluteScoreOf(listing) {
   const classification = listing.evaluation?.classification;
+  if (Number.isFinite(classification?.pontuacao_qualidade)) return classification.pontuacao_qualidade;
   if (classification && Object.hasOwn(classification, 'pontuacao_absoluta')) return classification.pontuacao_absoluta;
   if (!Number.isFinite(classification?.qualidade_sem_preco)) return null;
   return classification.cobertura_qualidade >= LIMITES.coberturaMinima ? classification.qualidade_sem_preco : 0;

@@ -24,6 +24,10 @@
     ]
   },
   "confirmarRequisitosParaFaixa": "diamante",
+  "ajustePreco": {
+    "r0": 0.8,
+    "k": 2
+  },
   "metodologia": "mateus-1.0.0",
   "casosEspeciais": {
     "ilha-do-mel-economico": "Base econômica para a Ilha do Mel"
@@ -31,7 +35,6 @@
   "pesos": {
     "localizacao_entorno": 30,
     "convivencia_lazer": 20,
-    "custo_beneficio": 15,
     "infraestrutura_praticidade": 15,
     "acomodacao_descanso": 8,
     "confiabilidade_hospedagem": 4,

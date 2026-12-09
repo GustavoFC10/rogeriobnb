@@ -11,7 +11,7 @@ const PAGE_SIZE = 12;
 const catalogKeys = ['ordem', 'direcao', 'pagina', 'busca', 'cidade', 'caso-especial', ...Object.keys(amenityLabels)];
 const normalize = (text) => text.toLocaleLowerCase('pt-BR').normalize('NFD').replace(/\p{Diacritic}/gu, '');
 
-const overallOrder = { id: 'nota-geral', label: 'Custo-benefício', value: costBenefitOf };
+const overallOrder = { id: 'nota-geral', label: 'Pontuação considerando preço', value: costBenefitOf };
 const priceOrder = { id: 'preco', label: 'Preço total', value: (item) => item.price };
 
 const otherSorting = {

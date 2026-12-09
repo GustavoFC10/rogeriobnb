@@ -65,7 +65,7 @@ export default function Dashboard() {
                 <strong>{listing.title}</strong>
                 <span className="home-listing-meta">
                   <span>{listing.price == null ? 'Preço a confirmar' : <Price value={listing.price} />}</span>
-                  {Number.isFinite(score) && <span className="home-listing-score" aria-label={`Custo-benefício ${number(score)} de 10`}>{number(score)}/10</span>}
+                  {Number.isFinite(score) && <span className="home-listing-score" aria-label={`Pontuação considerando preço ${number(score)} de 10`}>{number(score)}/10</span>}
                 </span>
               </span>
               <ChevronRight className="home-listing-arrow" size={16} aria-hidden="true" />

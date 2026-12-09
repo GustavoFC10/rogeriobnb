@@ -1,12 +1,11 @@
 
 export const PESOS = {
-  estrutura_conforto: 25,
-  lazer_convivencia: 22,
-  capacidade_distribuicao: 18,
-  localizacao: 12,
-  custo_beneficio: 10,
-  confiabilidade_anuncio: 8,
-  conservacao_estetica: 5,
+  infraestrutura_praticidade: 25,
+  convivencia_lazer: 25,
+  acomodacao_descanso: 20,
+  localizacao_entorno: 15,
+  conservacao_limpeza: 10,
+  confiabilidade_hospedagem: 5,
 };
 
 export const RANKS = [
@@ -22,7 +21,7 @@ export const LIMITES = {
   prata: 6.4,
   ouro: 7.6,
   diamante: 8.8,
-  coberturaMinima: 0.7,
+  coberturaMinima: 0.8,
 };
 
 function mediaPonderada(notas, pesos) {
@@ -98,7 +97,16 @@ function estadoRequisito({ qualquerDe }, extras) {
   return valores.every(valor => valor === false) ? false : null;
 }
 
-export function validarRequisitosPorFaixa({ requisitosPorFaixa = {}, confirmarRequisitosParaFaixa }, caminho) {
+export function validarRequisitosPorFaixa({
+  requisitosPorFaixa = {}, confirmarRequisitosParaFaixa, classificador, ajustePreco,
+}, caminho) {
+  if (classificador) {
+    if (!ajustePreco || typeof ajustePreco !== "object" || Array.isArray(ajustePreco)
+        || !Number.isFinite(ajustePreco.r0) || ajustePreco.r0 < 0 || ajustePreco.r0 > 1
+        || !Number.isFinite(ajustePreco.k) || ajustePreco.k < 0) {
+      throw new Error(`ajustePreco deve conter r0 entre 0 e 1 e k não negativo em ${caminho}.`);
+    }
+  }
   const faixas = RANKS.slice(1);
   if (!requisitosPorFaixa || typeof requisitosPorFaixa !== "object" || Array.isArray(requisitosPorFaixa)) {
     throw new Error(`requisitosPorFaixa deve ser um objeto em ${caminho}.`);
@@ -122,18 +130,24 @@ export function validarRequisitosPorFaixa({ requisitosPorFaixa = {}, confirmarRe
 }
 
 export function classificarImovel(avaliacao, extras = {}, {
-  pesos = PESOS, hospedes, tetoTotal, requisitosPorFaixa = {}, confirmarRequisitosParaFaixa,
+  pesos = PESOS, hospedes, tetoTotal, ajustePreco, requisitosPorFaixa = {}, confirmarRequisitosParaFaixa,
   nomesCriteriosAnteriores = {}, considerarRiscos = true,
 }) {
+  if (!Number.isFinite(ajustePreco?.r0) || ajustePreco.r0 < 0 || ajustePreco.r0 > 1
+      || !Number.isFinite(ajustePreco?.k) || ajustePreco.k < 0) {
+    throw new Error("ajustePreco deve conter r0 entre 0 e 1 e k não negativo.");
+  }
+  if (!Number.isFinite(tetoTotal) || tetoTotal <= 0) {
+    throw new Error("tetoTotal deve ser um valor positivo para calcular a pontuação considerando preço.");
+  }
+
   const motivos = [];
   const pendencias = [];
   const alertas = [];
-
   const notas = {};
 
   for (const criterio of Object.keys(pesos)) {
     const nota = avaliacao.criterios?.[criterio]?.nota;
-
     notas[criterio] =
       typeof nota === "number" &&
       Number.isFinite(nota) &&
@@ -143,221 +157,132 @@ export function classificarImovel(avaliacao, extras = {}, {
         : null;
   }
 
-  const nomeCriterio = nome => nomesCriteriosAnteriores[nome] ?? nome;
+  const aliasesCriterios = {
+    estrutura_conforto: "infraestrutura_praticidade",
+    lazer_convivencia: "convivencia_lazer",
+    capacidade_distribuicao: "acomodacao_descanso",
+    localizacao: "localizacao_entorno",
+    confiabilidade_anuncio: "confiabilidade_hospedagem",
+    conservacao_estetica: "conservacao_limpeza",
+  };
+  const nomeCriterio = nome => nomesCriteriosAnteriores[nome]
+    ?? (Object.hasOwn(pesos, nome) ? nome : aliasesCriterios[nome] ?? nome);
   const fundamentais = ["estrutura_conforto", "lazer_convivencia", "capacidade_distribuicao"].map(nomeCriterio);
   const confiabilidadeId = nomeCriterio("confiabilidade_anuncio");
   const [estrutura, lazer, capacidade] = fundamentais.map(id => notas[id]);
   const confiabilidade = notas[confiabilidadeId];
-  const temCustoBeneficio = Object.hasOwn(pesos, "custo_beneficio");
-  const custoBeneficio = notas.custo_beneficio;
-
-  const criteriosFundamentais = [
-    estrutura,
-    lazer,
-    capacidade,
-  ];
-
-  const geral = mediaPonderada(notas, pesos);
-
-  const {
-    custo_beneficio: _,
-    ...pesosQualidade
-  } = pesos;
-
-  const qualidade = mediaPonderada(
-    notas,
-    pesosQualidade
-  );
-
-  const S = geral.nota;
+  const pesosQualidade = Object.fromEntries(Object.entries(pesos)
+    .filter(([criterio]) => criterio !== "custo_beneficio"));
+  const qualidade = mediaPonderada(notas, pesosQualidade);
   const Q = qualidade.nota;
-
   const preco = avaliacao.preco_considerado ?? {};
-
   const total =
     typeof preco.total_brl === "number" &&
     Number.isFinite(preco.total_brl) &&
     preco.total_brl > 0
       ? preco.total_brl
       : null;
-
-  const P = total == null ? null : total / hospedes;
-  const tetoIndividual = tetoTotal / hospedes;
-
+  const P = total == null || !Number.isFinite(hospedes) || hospedes <= 0
+    ? null
+    : total / hospedes;
+  const tetoIndividual = Number.isFinite(tetoTotal) && Number.isFinite(hospedes) && hospedes > 0
+    ? tetoTotal / hospedes
+    : null;
   const precoProvisorio =
     preco.provisorio !== false ||
     preco.origem === "coleta_original" ||
     preco.origem === "desconhecido" ||
-    P == null;
-
-  const elegibilidade =
-    avaliacao.elegibilidade?.status;
-
-  const excecaoHistorico =
-    extras.historicoLimitadoSemAlertas === true;
-
-  // 1. Exigência progressiva conforme o preço.
-
-  const t = P == null
-    ? 0
-    : Math.max(0, Math.min(1, (P / tetoIndividual - 0.75) / 0.25));
-
-  const minQualidadePrata = 6.5 + 1.5 * t;
-  const minQualidadeOuro = 7.6 + 1.4 * t;
-
-  // 2. Impedimentos críticos.
+    total == null;
+  const elegibilidade = avaliacao.elegibilidade?.status;
+  const excecaoHistorico = extras.historicoLimitadoSemAlertas === true;
+  const criteriosFundamentais = [estrutura, lazer, capacidade];
+  const coberturaSuficiente = qualidade.cobertura >= LIMITES.coberturaMinima;
+  const fundamentaisConhecidos = criteriosFundamentais.every(nota => nota != null);
+  const classificavel = Q != null && coberturaSuficiente && fundamentaisConhecidos;
+  const rankPorNota = nota => {
+    if (!classificavel || nota == null) return null;
+    if (nota < 5) return 0;
+    if (nota < LIMITES.prata) return 1;
+    if (nota < LIMITES.ouro) return 2;
+    if (nota < LIMITES.diamante) return 3;
+    return 4;
+  };
+  const rankBase = rankPorNota(Q);
+  let rankQualitativo = rankBase;
+  let rank = null;
+  const motivosRestricao = [];
+  const limitarRank = (indice, maximo, motivo) => {
+    if (indice != null && indice > maximo) {
+        motivosRestricao.push(motivo);
+        return maximo;
+    }
+    return indice;
+  };
+  const atendeMinimo = (valores, minimo) => valores.every(v => v != null && v >= minimo);
 
   if (elegibilidade === "inelegivel") {
     motivos.push("Imóvel inelegível para a viagem.");
   }
 
-  if (total != null && total > tetoTotal && !precoProvisorio) {
+  const precoAcimaTeto = total != null && total > tetoTotal;
+  if (precoAcimaTeto && !precoProvisorio) {
     motivos.push("Preço confirmado acima do orçamento.");
   }
-
   if (estrutura != null && estrutura <= 4) {
     motivos.push("Estrutura e conforto insuficientes.");
   }
-
   if (capacidade != null && capacidade < 4.5) {
     motivos.push("Acomodação inadequada para o grupo.");
   }
-
-  if (
-    confiabilidade != null &&
-    confiabilidade <= 4 &&
-    !excecaoHistorico
-  ) {
+  if (confiabilidade != null && confiabilidade <= 4 && !excecaoHistorico) {
     motivos.push("Confiabilidade muito baixa.");
   }
-
   if (considerarRiscos && extras.riscoEssencial === "grave") {
     motivos.push("Risco grave em aspecto essencial.");
   }
-
-  const impedimentoCritico = motivos.length > 0;
-
-  // 3. Rank inicial pela pontuação ponderada.
-
-  let rankBase = null;
-
-  if (
-    S != null &&
-    geral.cobertura >= LIMITES.coberturaMinima &&
-    qualidade.cobertura >= LIMITES.coberturaMinima
-  ) {
-    if (S < 5) rankBase = 0;
-    else if (S < LIMITES.prata) rankBase = 1;
-    else if (S < LIMITES.ouro) rankBase = 2;
-    else if (S < LIMITES.diamante) rankBase = 3;
-    else rankBase = 4;
+  const impedimentoQualidade =
+    (estrutura != null && estrutura <= 4) ||
+    (capacidade != null && capacidade < 4.5) ||
+    (confiabilidade != null && confiabilidade <= 4 && !excecaoHistorico) ||
+    (considerarRiscos && extras.riscoEssencial === "grave");
+  if (!fundamentaisConhecidos) {
+    pendencias.push("Falta avaliação em acomodação, infraestrutura ou convivência.");
+  }
+  if (!coberturaSuficiente) {
+    pendencias.push("Cobertura ponderada inferior a 80%.");
   }
 
-  let rank = rankBase;
+  const precoInvalido = elegibilidade === "inelegivel" || (precoAcimaTeto && !precoProvisorio);
+  const ajustePrecoAplicado = total != null && !precoInvalido
+    ? ajustePreco.k * (ajustePreco.r0 - total / tetoTotal)
+    : null;
+  const V = ajustePrecoAplicado == null || Q == null
+    ? null
+    : Math.max(0, Math.min(10, Q + ajustePrecoAplicado));
+  rank = rankPorNota(V);
 
-  function limitarRank(maximo, motivo) {
-    if (rank != null && rank > maximo) {
-      rank = maximo;
-      motivos.push(motivo);
-    }
+  if (impedimentoQualidade) {
+    rankQualitativo = rankQualitativo == null ? null : 0;
+    rank = rank == null ? null : 0;
   }
 
-  if (impedimentoCritico) rank = 0;
-
-  // 4. Condições mínimas do Prata.
-
-  if (rank != null && rank > 1) {
-    const falhasPrata = [];
-
-    const exigidos = temCustoBeneficio ? [...fundamentais, "custo_beneficio"] : fundamentais;
-    for (const criterio of exigidos) {
-      if (
-        notas[criterio] == null ||
-        notas[criterio] < 5.5
-      ) {
-        falhasPrata.push(criterio);
-      }
-    }
-
-    if (
-      !excecaoHistorico &&
-      (confiabilidade == null || confiabilidade < 5.5)
-    ) {
-      falhasPrata.push(confiabilidadeId);
-    }
-
-    if (falhasPrata.length) {
-      limitarRank(
-        1,
-        `Condições mínimas do Prata não atendidas: ${
-          falhasPrata.join(", ")
-        }.`
-      );
-    }
-
-    if (Q == null || Q < minQualidadePrata) {
-      limitarRank(
-        1,
-        "Qualidade insuficiente para o preço cobrado."
-      );
-    }
+  const categoriasPrata = [...fundamentais, ...(!excecaoHistorico ? [confiabilidadeId] : [])];
+  const falhasPrata = categoriasPrata.filter(criterio => notas[criterio] == null || notas[criterio] < 5.5);
+  if (falhasPrata.length) {
+    const motivo = `Condições mínimas do Prata não atendidas: ${falhasPrata.join(", ")}.`;
+    rankQualitativo = limitarRank(rankQualitativo, 1, motivo);
+    rank = limitarRank(rank, 1, motivo);
   }
-
-  // 5. Comodidades e necessidades do grupo.
-
-  const comodidades = { ...extras, estacionamento: extras.estacionamento ?? extras.estacionamento_gratuito };
-  const confirmar = RANKS.indexOf(confirmarRequisitosParaFaixa);
-  const incertos = [];
-  for (const faixa of RANKS.slice(1, -1)) {
-    const nivel = RANKS.indexOf(faixa);
-    for (const requisito of requisitosPorFaixa[faixa] ?? []) {
-      const estado = estadoRequisito(requisito, comodidades);
-      if (estado === false) limitarRank(nivel - 1, requisito.motivo ?? `Sem o requisito: ${requisito.rotulo}.`);
-      if (estado == null && nivel <= confirmar) incertos.push(requisito.rotulo);
-    }
-  }
-  if (incertos.length) {
-    const faixa = confirmarRequisitosParaFaixa;
-    limitarRank(confirmar - 1, `Requisitos do ${faixa[0].toUpperCase()}${faixa.slice(1)} sem confirmação: ${incertos.join(", ")}.`);
-  }
-
-  if (considerarRiscos && extras.riscoEssencial === "relevante") {
-    limitarRank(1, "Risco relevante ainda não resolvido.");
-  }
-
-  if (P == null) {
-    limitarRank(1, "Preço desconhecido.");
-  }
-
-  if (total != null && total > tetoTotal && precoProvisorio) {
-    limitarRank(1, "Possível preço acima do orçamento.");
-  }
-
-  // 6. Condições mínimas do Ouro.
-
-  const atendeMinimo = (valores, minimo) =>
-    valores.every(v => v != null && v >= minimo);
 
   const ouroValido =
     atendeMinimo(criteriosFundamentais, 7) &&
-    (
-      excecaoHistorico ||
-      (confiabilidade != null && confiabilidade >= 6.5)
-    ) &&
-    (!temCustoBeneficio || (custoBeneficio != null && custoBeneficio >= 7)) &&
-    Q != null &&
-    Q >= minQualidadeOuro;
-
+    (excecaoHistorico || (confiabilidade != null && confiabilidade >= 6.5));
   if (!ouroValido) {
-    limitarRank(2, "Não atende à exigência do Ouro.");
+    rankQualitativo = limitarRank(rankQualitativo, 2, "Não atende aos requisitos de qualidade do Ouro.");
+    rank = limitarRank(rank, 2, "Não atende aos requisitos de qualidade do Ouro.");
   }
 
-  // 7. Condições excepcionais do Diamante.
-
-  const confiancaFundamentalSuficiente = [
-    ...fundamentais,
-    ...(temCustoBeneficio ? ["custo_beneficio"] : []),
-  ].every(criterio =>
+  const confiancaFundamentalSuficiente = fundamentais.every(criterio =>
     ["medio", "alto"].includes(
       avaliacao.criterios?.[criterio]?.confianca
     )
@@ -370,56 +295,63 @@ export function classificarImovel(avaliacao, extras = {}, {
       excecaoHistorico ||
       (confiabilidade != null && confiabilidade >= 7)
     ) &&
-    (!temCustoBeneficio || custoBeneficio >= 9) &&
-    Q >= 8.5 &&
     confiancaFundamentalSuficiente;
-
   if (!diamanteValido) {
-    limitarRank(
-      3,
-      "Não atende às condições excepcionais do Diamante."
-    );
+    rankQualitativo = limitarRank(rankQualitativo, 3, "Não atende às condições de qualidade do Diamante.");
+    rank = limitarRank(rank, 3, "Não atende às condições de qualidade do Diamante.");
   }
 
-  // 8. Detecção de ofertas extraordinárias.
+  const comodidades = { ...extras, estacionamento: extras.estacionamento ?? extras.estacionamento_gratuito };
+  const confirmar = RANKS.indexOf(confirmarRequisitosParaFaixa);
+  const incertos = [];
+  for (const faixa of RANKS.slice(1, -1)) {
+    const nivel = RANKS.indexOf(faixa);
+    for (const requisito of requisitosPorFaixa[faixa] ?? []) {
+      const estado = estadoRequisito(requisito, comodidades);
+      const motivo = requisito.motivo ?? `Sem o requisito: ${requisito.rotulo}.`;
+      if (estado === false) {
+        rankQualitativo = limitarRank(rankQualitativo, nivel - 1, motivo);
+        rank = limitarRank(rank, nivel - 1, motivo);
+      }
+      if (estado == null && nivel <= confirmar) incertos.push(requisito.rotulo);
+    }
+  }
+  if (incertos.length) {
+    const faixa = confirmarRequisitosParaFaixa;
+    const motivo = `Requisitos do ${faixa[0].toUpperCase()}${faixa.slice(1)} sem confirmação: ${incertos.join(", ")}.`;
+    rankQualitativo = limitarRank(rankQualitativo, confirmar - 1, motivo);
+    rank = limitarRank(rank, confirmar - 1, motivo);
+  }
+  if (considerarRiscos && extras.riscoEssencial === "relevante") {
+    rankQualitativo = limitarRank(rankQualitativo, 1, "Risco relevante ainda não resolvido.");
+    rank = limitarRank(rank, 1, "Risco relevante ainda não resolvido.");
+  }
 
-  const ofertaAnomala =
-    rank === 4 &&
-    (requisitosPorFaixa.colorido ?? []).every(requisito => estadoRequisito(requisito, comodidades) === true) &&
-    P != null &&
-    (!temCustoBeneficio || custoBeneficio >= 9.5) &&
-    (
-      (P <= tetoIndividual / 3 && Q >= 9) ||
-      (P <= tetoIndividual / 2 && Q >= 9.5)
-    );
-
+  const requisitosColoridoAtendidos = (requisitosPorFaixa.colorido ?? [])
+    .every(requisito => estadoRequisito(requisito, comodidades) === true);
+  const ofertaAnomala = total != null && requisitosColoridoAtendidos && Q != null
+    && ((total <= tetoTotal / 3 && Q >= 9) || (total <= tetoTotal / 2 && Q >= 9.5));
   if (ofertaAnomala) {
-    alertas.push(
-      "Oferta extraordinária: verificar manualmente " +
-      "preço, taxas, datas e condições."
-    );
+    alertas.push("Oferta extraordinária: verificar manualmente preço, taxas, datas e condições.");
   }
-
+  if (precoAcimaTeto && precoProvisorio) {
+    alertas.push("Preço preliminar acima do teto da viagem.");
+  }
   if (excecaoHistorico) {
     pendencias.push("Anúncio com histórico limitado.");
   }
-
   if (elegibilidade !== "elegivel_na_captura") {
     pendencias.push("Confirmar condições de elegibilidade.");
   }
-
   if (precoProvisorio) {
     pendencias.push("Confirmar preço da estadia.");
   }
-
-  if (rankBase == null) {
-    pendencias.push("Cobertura insuficiente para classificação.");
+  if (!classificavel) {
+    pendencias.push("Pontuação não apta à classificação: cobertura inferior a 80% ou notas fundamentais ausentes.");
   }
-
-  if (geral.cobertura < 1) {
+  if (qualidade.cobertura < 1) {
     pendencias.push("Existem critérios sem avaliação.");
   }
-
   const avaliacaoProvisoria = Object.values(
     avaliacao.criterios ?? {}
   ).some(c =>
@@ -427,45 +359,30 @@ export function classificarImovel(avaliacao, extras = {}, {
     c.confianca === "baixo" ||
     c.confianca === "insuficiente"
   );
-
   const provisorio =
     precoProvisorio ||
     avaliacaoProvisoria ||
     pendencias.length > 0;
-
-  const arredondar = n =>
-    n == null ? null : Number(n.toFixed(2));
+  const arredondar = n => n == null ? null : Number(n.toFixed(2));
 
   return {
-    algoritmo_version: "1.0.0",
+    algoritmo_version: "2.0.0",
     airbnb_id: avaliacao.airbnb_id,
-
-    rank_base:
-      rankBase == null ? null : RANKS[rankBase],
-
-    rank:
-      ofertaAnomala
-        ? "colorido"
-        : rank == null
-          ? null
-          : RANKS[rank],
-
-    rank_qualitativo:
-      rank == null ? null : RANKS[rank],
-
-    pontuacao_geral: rank == null ? 0 : arredondar(S),
+    rank_base: rankBase == null ? null : RANKS[rankBase],
+    rank: rank == null ? null : RANKS[rank],
+    rank_qualitativo: rankQualitativo == null ? null : RANKS[rankQualitativo],
+    pontuacao_geral: arredondar(V),
+    pontuacao_considerando_preco: arredondar(V),
+    pontuacao_qualidade: arredondar(Q),
     qualidade_sem_preco: arredondar(Q),
-
     preco_por_pessoa: arredondar(P),
-    qualidade_minima_prata: arredondar(minQualidadePrata),
-    qualidade_minima_ouro: arredondar(minQualidadeOuro),
-
-    cobertura: geral.cobertura,
+    ajuste_preco_aplicado: arredondar(ajustePrecoAplicado),
+    cobertura: qualidade.cobertura,
     cobertura_qualidade: qualidade.cobertura,
-
+    qualidade_classificavel: classificavel,
     oferta_anomala: ofertaAnomala,
     provisorio,
-    motivos,
+    motivos: [...new Set([...motivos, ...motivosRestricao])],
     pendencias,
     alertas,
   };

@@ -205,6 +205,7 @@ const listings = source.imoveis.map((record) => {
         pesos: trip.pesos,
         hospedes,
         tetoTotal,
+        ajustePreco: trip.ajustePreco,
         requisitosPorFaixa: trip.requisitosPorFaixa,
         confirmarRequisitosParaFaixa: trip.confirmarRequisitosParaFaixa,
         nomesCriteriosAnteriores: trip.nomesCriteriosAnteriores,
