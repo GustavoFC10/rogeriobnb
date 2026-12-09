@@ -39,6 +39,11 @@ from uuid import uuid4
 
 from PIL import Image
 
+if __package__:
+    from .prioridade_imoveis import calcular_prioridade
+else:
+    from prioridade_imoveis import calcular_prioridade
+
 
 RAIZ = Path(__file__).resolve().parent
 MODELO_PADRAO = RAIZ / "modelo_dados.json"
@@ -145,6 +150,7 @@ def argumentos() -> argparse.Namespace:
     parser.add_argument("--modelo", type=Path, default=MODELO_PADRAO)
     parser.add_argument("--schema", type=Path, default=SCHEMA_PADRAO)
     parser.add_argument("--saida", type=Path, required=True)
+    parser.add_argument("--viagem", type=Path, help="Configuração da viagem para priorizar imóveis novos.")
     parser.add_argument(
         "--por-lote", type=int, default=5,
         help="Quantidade máxima de imóveis por lote (padrão: 5).",
@@ -1504,6 +1510,37 @@ def aplicar_contexto_coleta(modelo: dict[str, Any], contexto: dict[str, Any]) ->
         reserva["noites"] = None
 
 
+def organizar_lotes(prontos, pasta_saida: Path, por_lote: int, viagem: dict):
+    lotes_existentes = {}
+    ultimo_numero = 0
+    for pasta in sorted(pasta_saida.glob("lote_*")):
+        nome = re.fullmatch(r"lote_(\d+)", pasta.name)
+        if not nome or not pasta.is_dir():
+            continue
+        ultimo_numero = max(ultimo_numero, int(nome[1]))
+        for arquivo in pasta.glob("*/dados.json"):
+            airbnb_id = arquivo.parent.name
+            if airbnb_id in lotes_existentes:
+                raise ValueError(f"O imóvel {airbnb_id} aparece em mais de um lote de {pasta_saida}.")
+            lotes_existentes[airbnb_id] = pasta.name
+
+    grupos = {}
+    novos = []
+    for item in prontos:
+        airbnb_id, dados, _ = item
+        lote = lotes_existentes.get(airbnb_id)
+        if lote:
+            grupos.setdefault(lote, []).append(item)
+        else:
+            prioridade = calcular_prioridade(dados, viagem)
+            novos.append((-prioridade.imovel, airbnb_id, item))
+    novos.sort(key=lambda novo: novo[:2])
+    for inicio in range(0, len(novos), por_lote):
+        ultimo_numero += 1
+        grupos[f"lote_{ultimo_numero:02d}"] = [item for _, _, item in novos[inicio:inicio + por_lote]]
+    return sorted(grupos.items(), key=lambda grupo: int(grupo[0].split("_")[1]))
+
+
 def main() -> None:
     args = argumentos()
     if args.por_lote < 1:
@@ -1518,11 +1555,13 @@ def main() -> None:
     if not arquivos_captura:
         raise ValueError(f"Nenhum captura.json encontrado em {args.capturas}.")
 
+    viagem = {}
     if not args.somente_fotos:
         modelos = ler_json(args.modelo)
         schema = ler_json(args.schema)
         coleta = ler_json(args.entrada)
         originais = {str(item.get("airbnb_id")): item for item in coleta.get("imoveis", [])}
+        viagem = ler_json(args.viagem) if args.viagem else {}
         aplicar_contexto_coleta(modelos, coleta.get("metadados") or {})
         args.saida.mkdir(parents=True, exist_ok=True)
     prontos: list[tuple[str, dict[str, Any], Path]] = []
@@ -1585,12 +1624,10 @@ def main() -> None:
         return
 
     lotes: list[dict[str, Any]] = []
-    for inicio in range(0, len(prontos), args.por_lote):
-        numero_lote = inicio // args.por_lote + 1
-        pasta_lote = args.saida / f"lote_{numero_lote:02d}"
+    for nome_lote, itens in organizar_lotes(prontos, args.saida, args.por_lote, viagem):
+        pasta_lote = args.saida / nome_lote
         pasta_lote.mkdir(parents=True, exist_ok=True)
-        itens_lote = []
-        for airbnb_id, dados, imagem_origem in prontos[inicio:inicio + args.por_lote]:
+        for airbnb_id, dados, imagem_origem in itens:
             pasta_item = pasta_lote / airbnb_id
             pasta_item.mkdir(parents=True, exist_ok=True)
             nome_imagem = dados["galeria"]["mosaicos"][0]["arquivo"]
@@ -1600,12 +1637,20 @@ def main() -> None:
             (pasta_item / "dados.json").write_text(
                 json.dumps(dados, ensure_ascii=False, indent=2), encoding="utf-8"
             )
+        itens_lote = []
+        for arquivo in sorted(pasta_lote.glob("*/dados.json")):
+            airbnb_id = arquivo.parent.name
+            mosaicos = (ler_json(arquivo).get("galeria") or {}).get("mosaicos") or []
+            nomes = [mosaico["arquivo"] for mosaico in mosaicos] or [
+                nome for nome in ("galeria_completa.png", "galeria_completa.webp")
+                if (arquivo.parent / nome).is_file()
+            ]
             itens_lote.append({
                 "airbnb_id": airbnb_id,
-                "arquivos": [f"{airbnb_id}/dados.json", f"{airbnb_id}/{nome_imagem}"],
+                "arquivos": [f"{airbnb_id}/dados.json", *(f"{airbnb_id}/{nome}" for nome in nomes)],
             })
         manifesto_lote = {
-            "lote": f"lote_{numero_lote:02d}",
+            "lote": nome_lote,
             "total_pares": len(itens_lote),
             "itens": itens_lote,
         }

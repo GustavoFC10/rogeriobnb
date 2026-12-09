@@ -9,6 +9,7 @@ viagens/
   publicas/<id>/
   privadas/<id>/
     viagem.json
+    busca.json
     links.txt ou coleta.json
     prompt-avaliacao.md
     capturas/
@@ -30,7 +31,31 @@ Preencha `viagem.json` e cole os links em `links.txt`, um por linha. Se você j�
 
 Use a seção **Casos especiais** do prompt para descrever roteiros alternativos. Cadastre o mesmo ID e o texto da etiqueta em `casosEspeciais` no `viagem.json`. Cada avaliação pode retornar `casos_especiais` com pares de `id` e `justificativa`. O catálogo exibe essas etiquetas nos cards, com a justificativa na página do imóvel. A nota geral usa os critérios da rotina principal.
 
-## Coleta e avaliação
+## Busca de imóveis no Airbnb (scraper 0)
+
+Copie [busca-modelo.json](scrapper_inicial/busca-modelo.json) para `busca.json` na pasta da viagem. Preencha `cidades` com os destinos, incluindo estado e país quando necessário, e ajuste os filtros.
+
+| Campo em `filtros` | Valor |
+| --- | --- |
+| `checkin`, `checkout`, `hospedes` | Datas `AAAA-MM-DD` e quantidade de adultos. Quando omitidos, vêm de `viagem.json`. |
+| `tipos_espaco` | Lista com `inteiro`, `privativo`, `compartilhado` ou `hotel`. |
+| `quartos_min`, `camas_min`, `banheiros_min` | Quantidades mínimas. |
+| `preco_min_brl`, `preco_max_brl` | Faixa usada no filtro do Airbnb. O teto de `viagem.json` continua sendo o orçamento da viagem. |
+| `comodidades_ids` | Lista opcional dos IDs numéricos presentes em `amenities[]` na URL de uma busca filtrada no Airbnb. |
+
+Para filtros extras, copie os parâmetros da URL de uma busca já filtrada no Airbnb para o objeto `parametros_airbnb`, ao lado de `filtros`. Use uma lista quando um parâmetro tiver vários valores.
+
+```powershell
+npm run viagem -- coletar aniversario-mateus --listar
+npm run viagem -- coletar aniversario-mateus
+npm run viagem -- capturar aniversario-mateus --listar
+```
+
+`coletar` usa o mesmo Playwright e Chromium de `capturar`. Use `--visivel` para acompanhar o navegador e `--limite-paginas 1` para uma primeira amostra de cada cidade. O scraper segue as páginas de resultados e grava `coleta.json` com os links em `imoveis`. Cada imóvel aparece uma vez e registra as cidades cujas buscas o encontraram. O Airbnb pode mostrar imóveis de cidades vizinhas. Um link na busca fica disponível para a etapa de captura, que confere os detalhes do anúncio.
+
+Para comparar com uma coleta existente, use `--saida caminho/alternativo.json` em `coletar` e `--entrada caminho/alternativo.json` em `capturar`. Use `--substituir` para trocar explicitamente o arquivo anterior depois de concluir a busca. Deixe `links.txt` sem links ativos se for usar o JSON como fonte do catálogo.
+
+## Captura e avaliação
 
 Rode os comandos na raiz. Substitua `aniversario-mateus` pelo identificador da viagem que deseja processar.
 
@@ -44,6 +69,16 @@ npm run viagem -- atualizar aniversario-mateus
 ```
 
 `capturar` sem `--limite` processa a coleta toda. Use `capturar <viagem> --sem-galeria` para repetir só as capturas cuja galeria ainda não foi validada. Acrescente `--listar` para conferir a seleção. `planejar` lista a fila local. `avaliar` abre o fluxo de avaliação no ChatGPT. Use `ROGERIO_PYTHON` se precisar apontar para outro executável Python.
+
+Depois do parser, a triagem provisória usa os dados de `dados.json` para dar prioridade a imóveis com estrutura para o grupo, bom histórico e itens básicos. Disponibilidade, preço confirmado, capacidade e ausência explícita de cozinha ajudam a adiar casos com impedimentos. A triagem define a ordem de envio para avaliação. O catálogo recebe a classificação a partir dos pareceres.
+
+```powershell
+npm run viagem -- planejar carnaval-2027 --limite-lotes 5
+npm run viagem -- avaliar carnaval-2027
+npm run viagem -- validar-prioridade
+```
+
+`preparar` agrupa imóveis novos por prioridade e reaproveita a composição dos lotes existentes. `--por-lote` define o tamanho dos lotes novos. `planejar` e `avaliar` priorizam os lotes pendentes e os imóveis dentro de cada lote. Use `--ordem-lotes` para seguir a ordem dos lotes no disco. A validação compara as regras com os rótulos do catálogo para cada viagem com pacotes e pareceres. O último terço da fila de imóveis avaliados mede a concentração dos vermelhos.
 
 O scraper 2 conta até oito lotes enviados por ciclo, aguarda 3h15 e retoma enquanto houver pendências. A contagem e o horário de retomada são preservados ao fechar o script. Use `--sem-pausa` para seguir sem a pausa local naquela execução quando o ChatGPT aceitar novos lotes. `--limite-lotes` define o máximo total da execução. No modo GUI, mantenha a janela do Edge ativa na hora da retomada. Use `Ctrl+C` para encerrar durante a pausa.
 

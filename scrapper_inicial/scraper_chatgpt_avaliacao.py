@@ -20,12 +20,14 @@ from contextlib import contextmanager, nullcontext
 from dataclasses import dataclass
 from datetime import datetime
 from pathlib import Path
+from statistics import mean
 from tempfile import TemporaryDirectory
 from typing import TYPE_CHECKING
 from uuid import uuid4
 
 from rpa_base import PararExecucao, aguardar
 from rpa_base.cache import carregar_cache, carregar_checkpoint, marcar_como_processado, salvar_checkpoint
+from prioridade_imoveis import Prioridade, calcular_prioridade
 
 if TYPE_CHECKING:
     from playwright.sync_api import Locator, Page
@@ -64,6 +66,7 @@ class ParAvaliacao:
     lote: str
     dados_json: Path
     imagem_galeria: Path
+    prioridade: Prioridade
 
 
 def argumentos() -> argparse.Namespace:
@@ -71,6 +74,8 @@ def argumentos() -> argparse.Namespace:
     parser.add_argument("--lotes", type=Path, required=True)
     parser.add_argument("--saida", type=Path, required=True)
     parser.add_argument("--prompt", type=Path, required=True)
+    parser.add_argument("--viagem", type=Path, help="Configuração da viagem para priorizar a fila.")
+    parser.add_argument("--ordem-lotes", action="store_true", help="Segue a ordem numérica dos lotes preparados.")
     parser.add_argument("--checkpoint", type=Path, help="Padrão: checkpoint.json na pasta de saída.")
     parser.add_argument("--navegador", choices=("msedge", "chrome", "chromium"), default=NAVEGADOR_PADRAO,
                         help=f"Navegador usado para o ChatGPT (padrão: {NAVEGADOR_PADRAO}).")
@@ -145,7 +150,7 @@ def aguardar_sessao_chatgpt(pagina: Page) -> None:
         raise RuntimeError("O perfil está sem sessão do ChatGPT. Rode o script com --login e entre pelo navegador normal.")
 
 
-def descobrir_pares(pasta_lotes: Path, lote: str | None, airbnb_id: str | None) -> list[ParAvaliacao]:
+def descobrir_pares(pasta_lotes: Path, lote: str | None, airbnb_id: str | None, viagem: dict) -> list[ParAvaliacao]:
     pares = []
     ids_vistos = set()
     for caminho_dados in sorted(pasta_lotes.glob("lote_*/*/dados.json")):
@@ -169,7 +174,7 @@ def descobrir_pares(pasta_lotes: Path, lote: str | None, airbnb_id: str | None) 
         imagem = pasta / nomes[0]
         if not imagem.is_file():
             raise FileNotFoundError(f"Galeria indicada no JSON ausente: {imagem}")
-        pares.append(ParAvaliacao(pasta.name, nome_lote, caminho_dados, imagem))
+        pares.append(ParAvaliacao(pasta.name, nome_lote, caminho_dados, imagem, calcular_prioridade(dados, viagem)))
     return pares
 
 
@@ -785,6 +790,10 @@ def selecionar_pendentes(grupos, pasta_resultados: Path, checkpoint: Path, model
                     marcar_como_processado(str(checkpoint), chave)
                 continue
         print(f"{saida.name}: {len(itens)} imóveis e {2 * len(itens)} anexos.")
+        if not args.executar and not args.ordem_lotes:
+            for item in itens:
+                alertas = " · " + "; ".join(item.prioridade.alertas) if item.prioridade.alertas else ""
+                print(f"  {item.airbnb_id} · prioridade {item.prioridade.imovel:+.3f}{alertas}")
         pendentes.append((chave, itens, saida))
         if len(pendentes) == args.limite_lotes:
             break
@@ -796,7 +805,8 @@ def main() -> None:
     if args.login:
         abrir_login_manual(args.navegador, args.perfil)
         return
-    pares = descobrir_pares(args.lotes, args.lote, args.airbnb_id)
+    viagem = json.loads(args.viagem.read_text(encoding="utf-8-sig")) if args.viagem else {}
+    pares = descobrir_pares(args.lotes, args.lote, args.airbnb_id, viagem)
     if not pares:
         raise ValueError(f"Nenhum par de dados e galeria corresponde à seleção em {args.lotes}.")
     prompt, modelo = carregar_prompt(args.prompt)
@@ -807,6 +817,10 @@ def main() -> None:
     for par in pares:
         chave = f"{par.lote}_{par.airbnb_id}" if args.airbnb_id else par.lote
         grupos.setdefault(chave, []).append(par)
+    if not args.ordem_lotes:
+        grupos = dict(sorted(grupos.items(), key=lambda grupo: -mean(par.prioridade.lote for par in grupo[1])))
+        for itens in grupos.values():
+            itens.sort(key=lambda par: (-par.prioridade.imovel, par.airbnb_id))
 
     with bloquear_execucao(ritmo) if args.executar else nullcontext():
         pendentes = selecionar_pendentes(grupos, pasta_resultados, checkpoint, modelo, args)

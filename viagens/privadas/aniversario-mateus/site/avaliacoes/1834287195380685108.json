@@ -1,0 +1,203 @@
+{
+  "airbnb_id": "1834287195380685108",
+  "titulo": "Casa na praia litoral do PR",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Anúncio informa capacidade de 6 hóspedes; consulta para cinco pessoas.",
+      "Oferta com botão Reservar para 08–10/01/2027 na captura.",
+      "Total capturado de R$ 685.00; dentro do teto de R$ 1.000.",
+      "Nenhuma restrição capturada comprova incompatibilidade com a convivência casual dos cinco."
+    ],
+    "pendencias": [
+      "Revalidar disponibilidade e total final com taxas.",
+      "Confirmar regras integrais, silêncio e horários de entrada e saída."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 685,
+    "por_pessoa_brl": 137,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "estrutura_conforto": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A cozinha declarada tem os equipamentos essenciais para preparar almoço, mas é integrada a uma sala compacta, com mesa e sofá próximos. O padrão é básico, exigindo organização para cinco pessoas; não há ar-condicionado e a ventilação não está demonstrada.",
+      "pontos_positivos": [
+        "Fogão, geladeira, armários e utensílios declarados",
+        "Água quente"
+      ],
+      "pontos_negativos": [
+        "Área interna de circulação limitada",
+        "Itens básicos não oferecidos"
+      ],
+      "evidencias": [
+        "Descrição integral da cozinha",
+        "Galeria: sala estreita com mesa e sofá, geladeira e cozinha ao fundo"
+      ]
+    },
+    "localizacao": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A identificação do bairro Nereidas e a declaração de acesso à praia fornecem alguma orientação, e duas vagas facilitam deslocamentos. Sem distância ou comércio informado, não é possível assegurar idas e voltas rápidas a pé.",
+      "pontos_positivos": [
+        "Bairro identificado",
+        "Duas vagas declaradas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: Guaratuba, Nereidas, duas vagas",
+        "Comodidade acesso à praia"
+      ]
+    },
+    "lazer_convivencia": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A varanda declarada para churrasco e rede favorece tardes de conversa, e a sala com mesa de bancos e sofá serve de apoio em tempo ruim. O terreno abriga outras casas e o pátio de brita é sobretudo espaço de circulação, sem área gourmet equipada demonstrada.",
+      "pontos_positivos": [
+        "Varanda ampla declarada",
+        "Possibilidade de churrasco e rede mencionada",
+        "TV e Wi-Fi declarados"
+      ],
+      "pontos_negativos": [
+        "Sala compacta",
+        "Privacidade externa limitada pelo terreno com outras casas"
+      ],
+      "evidencias": [
+        "Descrição integral: varanda para churrasco e rede",
+        "Galeria: mesa de bancos, sofá, varanda e pátio"
+      ]
+    },
+    "capacidade_distribuicao": {
+      "nota": 4.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "A distribuição oferece dois quartos, mas três pessoas precisam utilizar colchões, se o casal for compartilhado, ou recorrer ao sofá-cama. Os quartos fotografados têm colchões apoiados nas paredes e pouco espaço livre quando montados; um banheiro atende todos.",
+      "pontos_positivos": [
+        "Dois quartos",
+        "Sofá-cama declarado como alternativa"
+      ],
+      "pontos_negativos": [
+        "Três colchões sem camas convencionais demonstradas",
+        "Possível comprometimento da circulação com colchões no piso",
+        "Um banheiro"
+      ],
+      "evidencias": [
+        "Descrição: três colchões no quarto 1, box de casal no quarto 2, sofá-cama",
+        "Galeria: colchões apoiados nas paredes"
+      ]
+    },
+    "conservacao_estetica": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A construção de madeira tem caráter rústico e o piso parece funcional; o mobiliário e os acabamentos são modestos. Colchões guardados verticalmente e banheiro básico dão aparência pouco preparada para chegada, sem comprovar falta de higiene.",
+      "pontos_positivos": [
+        "Piso revestido e madeira de aparência razoavelmente íntegra",
+        "Estética rústica coerente"
+      ],
+      "pontos_negativos": [
+        "Apresentação básica dos quartos",
+        "Acabamentos simples"
+      ],
+      "evidencias": [
+        "Galeria: paredes de madeira, colchões apoiados, banheiro e fachada"
+      ]
+    },
+    "confiabilidade_anuncio": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A descrição é detalhada e transparente sobre colchões, toalhas e múltiplas casas no terreno. A galeria sustenta parte dessas informações, mas não existem avaliações de hóspedes para confirmar a experiência.",
+      "pontos_positivos": [
+        "Descrição específica sobre acomodação e compartilhamento",
+        "Fotos dos ambientes principais"
+      ],
+      "pontos_negativos": [
+        "Anúncio e anfitrião novos",
+        "Ausência de histórico de hóspedes"
+      ],
+      "evidencias": [
+        "Texto complementar: novo, ainda não tem avaliações",
+        "Descrição e galeria"
+      ]
+    },
+    "custo_beneficio": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O total de R$ 685 deixa R$ 315 de margem e viabiliza refeições no imóvel e convivência na varanda. A economia é relevante, embora colchões, necessidade de levar itens pessoais e acesso ao mar indefinido limitem a experiência.",
+      "pontos_positivos": [
+        "R$ 137 por pessoa",
+        "Cozinha e varanda declaradas"
+      ],
+      "pontos_negativos": [
+        "Descanso com colchões",
+        "Logística da praia não confirmada"
+      ],
+      "evidencias": [
+        "Preço capturado R$ 685",
+        "Descrição e galeria"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala com mesa e sofá",
+      "Dois quartos",
+      "Banheiro",
+      "Varanda",
+      "Pátio de brita",
+      "Cozinha parcialmente visível"
+    ],
+    "observacoes": [
+      "Mesa com bancos e sofá ocupam boa parte da sala de madeira.",
+      "Colchões aparecem apoiados nas paredes nos dois quartos, sem configuração pronta de dormir.",
+      "Varanda e pátio dão espaço externo, mas não demonstram churrasqueira instalada."
+    ],
+    "limitacoes": [
+      "Fogão e utensílios não aparecem claramente; foram declarados.",
+      "Não se comprova exclusividade da varanda nem qualidade dos colchões."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa rústica econômica com cozinha e varanda promissora para resenha, mas descanso com concessões importantes.",
+    "experiencia_esperada": "Permite almoço e conversa na varanda, com necessidade de acomodar colchões e respeitar a proximidade de outras unidades.",
+    "principais_pontos_positivos": [
+      "Cozinha declarada completa",
+      "Varanda para convivência",
+      "Duas vagas"
+    ],
+    "principais_pontos_negativos": [
+      "Colchões e banheiro único",
+      "Sem itens básicos",
+      "Distância ao mar desconhecida"
+    ],
+    "diferenciais": [
+      "Varanda ampla declarada para churrasco e rede"
+    ],
+    "riscos": [
+      "Calor interno sem ventilação comprovada",
+      "Privacidade limitada em terreno compartilhado"
+    ],
+    "divergencias": [
+      "Campo hospedes_max registra cinco; texto declara seis. A capacidade permitida atende ao grupo."
+    ],
+    "pendencias": [
+      "Confirmar distância da praia e comércio.",
+      "Confirmar montagem e qualidade das camas/colchões, ventiladores, churrasqueira e exclusividade da varanda.",
+      "Levar toalhas e itens de higiene.",
+      "Confirmar regras de silêncio e horários de check-in/checkout, não capturados.",
+      "Revalidar oferta e taxas finais antes da reserva.",
+      "Confirmar equipamentos de segurança: detectores de fumaça e CO não informados."
+    ]
+  },
+  "metodologia_version": "mateus-1.0.0"
+}

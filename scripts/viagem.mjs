@@ -24,14 +24,20 @@ function createTrip() {
 
 if (action === 'nova') {
   createTrip();
+} else if (action === 'validar-prioridade') {
+  const python = process.env.ROGERIO_PYTHON || 'python';
+  const result = spawnSync(python, ['scrapper_inicial/validar_prioridade.py'], { stdio: 'inherit' });
+  if (result.error) throw result.error;
+  process.exitCode = result.status ?? 1;
 } else {
   const trip = trips.get(id);
   if (!trip) throw new Error(`Selecione uma viagem pelo ID: ${[...trips.keys()].join(', ')}.`);
   const file = (name) => join(trip.folder, name);
   const python = process.env.ROGERIO_PYTHON || 'python';
-  const prepare = ['scrapper_inicial/preparar_lotes_gpt.py', '--entrada', file('coleta.json'), '--capturas', file('capturas'), '--saida', file('pacotes'), '--indice-fotos', file('site/galerias.json')];
-  const evaluate = ['scrapper_inicial/scraper_chatgpt_avaliacao.py', '--lotes', file('pacotes'), '--saida', file('avaliacoes'), '--prompt', file('prompt-avaliacao.md')];
+  const prepare = ['scrapper_inicial/preparar_lotes_gpt.py', '--entrada', file('coleta.json'), '--capturas', file('capturas'), '--saida', file('pacotes'), '--indice-fotos', file('site/galerias.json'), '--viagem', file('viagem.json')];
+  const evaluate = ['scrapper_inicial/scraper_chatgpt_avaliacao.py', '--lotes', file('pacotes'), '--saida', file('avaliacoes'), '--prompt', file('prompt-avaliacao.md'), '--viagem', file('viagem.json')];
   const actions = {
+    coletar: [python, 'scrapper_inicial/scraper_busca_airbnb.py', '--viagem', file('viagem.json'), '--config', file('busca.json'), '--saida', file('coleta.json')],
     capturar: [python, 'scrapper_inicial/scraper_airbnb.py', '--entrada', file('coleta.json'), '--saida', file('capturas')],
     preparar: [python, ...prepare],
     'fotos-individuais': [python, ...prepare, '--somente-fotos'],

@@ -1,0 +1,208 @@
+{
+  "airbnb_id": "1834299348313023904",
+  "titulo": "Casa no litoral do PR",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Anúncio informa capacidade de 6 hóspedes; consulta para cinco pessoas.",
+      "Oferta com botão Reservar para 08–10/01/2027 na captura.",
+      "Total capturado de R$ 685.00; dentro do teto de R$ 1.000.",
+      "Nenhuma restrição capturada comprova incompatibilidade com a convivência casual dos cinco."
+    ],
+    "pendencias": [
+      "Revalidar disponibilidade e total final com taxas.",
+      "Confirmar regras integrais, silêncio e horários de entrada e saída.",
+      "Confirmar o quinto lugar para dormir."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 685,
+    "por_pessoa_brl": 137,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "estrutura_conforto": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A sala conjugada dispõe de sofá, mesa e geladeira visíveis, com cozinha equipada declarada para preparar refeições. O corredor e os quartos são estreitos, e a falta de ar-condicionado torna relevante confirmar ventiladores; há um ventilador visível na sala.",
+      "pontos_positivos": [
+        "Cozinha com fogão e utensílios declarados",
+        "Sofá e mesa",
+        "Ventilador visível na sala"
+      ],
+      "pontos_negativos": [
+        "Circulação estreita",
+        "Descrição não inclui toalhas e higiene pessoal"
+      ],
+      "evidencias": [
+        "Galeria: sala, refrigerador, mesa, ventilador e corredor",
+        "Descrição integral da cozinha"
+      ]
+    },
+    "localizacao": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A descrição integral identifica Nereidas, Guaratuba, e duas vagas, o que facilita deslocamentos de carro. O acesso a praia próxima é anunciado, mas não há distância nem percurso para avaliar retornos frequentes.",
+      "pontos_positivos": [
+        "Bairro Nereidas identificado na descrição",
+        "Duas vagas declaradas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral e texto complementar",
+        "Comodidade acesso à praia"
+      ]
+    },
+    "lazer_convivencia": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Sala integrada com sofá, mesa e TV declarada permite convivência básica, e há varanda coberta e pátio. A área livre tem pouca estrutura de permanência demonstrada e é próxima de outras casas no mesmo terreno.",
+      "pontos_positivos": [
+        "Sofá, mesa, TV e Wi-Fi",
+        "Varanda coberta visível"
+      ],
+      "pontos_negativos": [
+        "Assentos e mesa de porte modesto",
+        "Pouco mobiliário externo demonstrado",
+        "Terreno com múltiplas casas"
+      ],
+      "evidencias": [
+        "Galeria: sala conjugada, varanda e pátio",
+        "Descrição integral: área livre, outras casas no terreno"
+      ]
+    },
+    "capacidade_distribuicao": {
+      "nota": 4,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Os dois quartos têm camas de casal, suficientes para quatro pessoas compartilhando. O quinto lugar não é explicado apesar da capacidade anunciada de seis; o sofá não é declarado sofá-cama. Quartos compactos tornam uma eventual solução extra menos conveniente.",
+      "pontos_positivos": [
+        "Dois quartos separados",
+        "Duas camas de casal"
+      ],
+      "pontos_negativos": [
+        "Quinto lugar não esclarecido",
+        "Um banheiro",
+        "Quartos com circulação reduzida"
+      ],
+      "evidencias": [
+        "Descrição: dois boxes de casal e sofá",
+        "Galeria: duas camas e quartos estreitos"
+      ]
+    },
+    "conservacao_estetica": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Os ambientes têm piso cerâmico e paredes uniformes, com aparência funcional e relativamente organizada. O mobiliário simples e colchões sem arrumação completa reduzem a sensação de acolhimento; o banheiro é básico.",
+      "pontos_positivos": [
+        "Piso e revestimentos aparentemente íntegros",
+        "Ambientes sem desordem relevante visível"
+      ],
+      "pontos_negativos": [
+        "Acabamentos e mobiliário elementares",
+        "Quartos pouco preparados visualmente"
+      ],
+      "evidencias": [
+        "Galeria: sala, quartos, banheiro e fachada cinza"
+      ]
+    },
+    "confiabilidade_anuncio": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O anúncio novo apresenta descrição específica e fotos coerentes com a estrutura básica, mas há lacunas relevantes sobre a quinta acomodação e uma contradição quanto aos itens básicos: a lista os inclui e a descrição exclui toalhas e higiene.",
+      "pontos_positivos": [
+        "Fotos dos ambientes principais",
+        "Transparência sobre terreno com outras casas"
+      ],
+      "pontos_negativos": [
+        "Sem avaliações de hóspedes",
+        "Distribuição para cinco não esclarecida",
+        "Conflito sobre fornecimento de itens básicos"
+      ],
+      "evidencias": [
+        "Texto complementar: seis hóspedes, duas camas e nenhuma avaliação",
+        "Comodidades: itens básicos incluem toalhas; descrição: não contém toalhas e higiene"
+      ]
+    },
+    "custo_beneficio": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 137 por pessoa oferece margem de R$ 315 no orçamento e cozinha para refeições, com estrutura funcional. O preço é razoável, mas o quinto lugar de dormir e a conveniência do acesso ao mar ainda precisam de confirmação para sustentar uma vantagem clara.",
+      "pontos_positivos": [
+        "Margem de R$ 315",
+        "Cozinha e estacionamento"
+      ],
+      "pontos_negativos": [
+        "Quinto leito indefinido",
+        "Lazer simples"
+      ],
+      "evidencias": [
+        "Preço confirmado R$ 685",
+        "Descrição integral e fotos"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha conjugada",
+      "Dois quartos",
+      "Banheiro",
+      "Corredor",
+      "Varanda",
+      "Pátio"
+    ],
+    "observacoes": [
+      "Sala com sofá de tamanho modesto e mesa ao fundo, integrada à cozinha.",
+      "Camas de casal ocupam boa parte da área dos quartos.",
+      "Varanda coberta se abre para pátio de brita e outras casas."
+    ],
+    "limitacoes": [
+      "Galeria não esclarece o quinto leito, total de assentos ou equipamentos de cozinha em detalhe.",
+      "Privacidade e ventilação dos quartos não comprovadas."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa simples para refeições e descanso, com preço acessível, mas acomodação do quinto hóspede ainda indefinida.",
+    "experiencia_esperada": "Pode servir de base para praia e almoço em grupo, com resenha modesta na sala ou varanda e necessidade de confirmar onde todos dormirão.",
+    "principais_pontos_positivos": [
+      "Cozinha conjugada",
+      "Duas vagas declaradas",
+      "Preço dentro do teto"
+    ],
+    "principais_pontos_negativos": [
+      "Quinto leito indefinido",
+      "Um banheiro",
+      "Pouca estrutura de lazer"
+    ],
+    "diferenciais": [
+      "Varanda coberta e pátio"
+    ],
+    "riscos": [
+      "Improvizações para dormir",
+      "Terreno com várias casas e regras de convivência não capturadas"
+    ],
+    "divergencias": [
+      "Lista de comodidades inclui itens básicos e toalhas, mas descrição os exclui.",
+      "Campo bairro_balneario vazio apesar de Nereidas constar na descrição.",
+      "Campo hospedes_max registra cinco, mas anúncio declara seis; a oferta é para cinco, embora a distribuição de camas não esteja esclarecida."
+    ],
+    "pendencias": [
+      "Confirmar quinto leito e roupa de cama/toalhas.",
+      "Confirmar distância do mar, ventilação e uso da varanda.",
+      "Confirmar regras de silêncio e horários de check-in/checkout, não capturados.",
+      "Revalidar oferta e taxas finais antes da reserva.",
+      "Confirmar equipamentos de segurança: detectores de fumaça e CO não informados."
+    ]
+  },
+  "metodologia_version": "mateus-1.0.0"
+}
