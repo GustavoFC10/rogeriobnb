@@ -72,11 +72,11 @@ export function PriceScoreChart({ items }) {
   const maxPrice = Math.max(trip.metadata.teto_total_brl ?? 1, ...points.map(({ price }) => price));
   const active = points.find(({ id }) => id === selected);
   return <section className="surface chart-panel scatter-panel">
-    <div className="chart-heading"><div><h3>Preço e pontuação considerando preço</h3><p>{points.length} imóveis com preço da busca e pontuação calculada</p></div></div>
+    <div className="chart-heading"><div><h3>Preço e Nota Final</h3><p>{points.length} imóveis com preço da busca e Nota Final calculada</p></div></div>
     {points.length === 0 ? <p className="muted">Nenhum imóvel com preço e pontuação calculada neste recorte.</p> : <>
       <div className="scatter-wrap">
         <div className="scatter-y" aria-hidden="true">{[10, 8, 6, 4, 2, 0].map((value) => <span key={value}>{value}</span>)}</div>
-        <div className="scatter-grid" aria-label="Pontuação considerando preço por preço total" onMouseLeave={() => setSelected(null)}>
+        <div className="scatter-grid" aria-label="Nota Final por preço total" onMouseLeave={() => setSelected(null)}>
           {points.map((listing) => {
             const score = costBenefitOf(listing);
             const detail = `${listing.title}, ${brl(listing.price)}, nota ${number(score)} de 10`;

@@ -9,6 +9,7 @@ export default function usePagedMotion(viewport, { axis, count, initial = 0, mou
   const coordinate = horizontal ? 'clientX' : 'clientY';
   const crossCoordinate = horizontal ? 'clientY' : 'clientX';
   const scrollOffset = horizontal ? 'scrollLeft' : 'scrollTop';
+  const pageOffset = horizontal ? 'offsetLeft' : 'offsetTop';
   const dimension = horizontal ? 'clientWidth' : 'clientHeight';
   const [page, setPage] = useState(initial);
   const position = useRef(initial);
@@ -25,7 +26,8 @@ export default function usePagedMotion(viewport, { axis, count, initial = 0, mou
     setPage(index);
     const from = element[scrollOffset];
     const size = element[dimension];
-    const to = index * size;
+    // The viewport's integer dimensions lose fractional pixels on every page.
+    const to = element.children[index]?.[pageOffset] ?? 0;
     if (!animate || Math.abs(to - from) < 1 || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
       element[scrollOffset] = to;
       return;
@@ -38,7 +40,7 @@ export default function usePagedMotion(viewport, { axis, count, initial = 0, mou
       if (t < 1) frame.current = requestAnimationFrame(step);
     };
     frame.current = requestAnimationFrame(step);
-  }, [dimension, scrollOffset, viewport]);
+  }, [dimension, pageOffset, scrollOffset, viewport]);
 
   useLayoutEffect(() => {
     last.current = Math.max(0, count - 1);
@@ -116,8 +118,9 @@ export default function usePagedMotion(viewport, { axis, count, initial = 0, mou
       event.currentTarget.setPointerCapture(event.pointerId);
     }
     const element = event.currentTarget;
-    const size = element[dimension];
-    element[scrollOffset] = clamp(current.origin + distance, Math.max(0, current.page - 1) * size, Math.min(last.current, current.page + 1) * size);
+    const previous = element.children[Math.max(0, current.page - 1)]?.[pageOffset] ?? 0;
+    const next = element.children[Math.min(last.current, current.page + 1)]?.[pageOffset] ?? previous;
+    element[scrollOffset] = clamp(current.origin + distance, previous, next);
   }
 
   function endDrag(event, cancel = false) {

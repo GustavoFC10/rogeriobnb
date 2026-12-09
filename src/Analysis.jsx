@@ -38,7 +38,7 @@ export default function Analysis() {
       <Stat icon={House} label="Imóveis no recorte" value={items.length} detail={city || `${cities.length} cidades pesquisadas`} />
       <Stat icon={Wallet} tone="amber" label="Preço mediano" value={brl(median)} detail={median == null ? 'Nenhum preço registrado' : `50% centrais entre ${brl(lowerQuartile)} e ${brl(upperQuartile)}`} />
       <Stat icon={ClipboardCheck} tone="lavender" label="Cobertura GPT" value={`${coverage}%`} detail={`${evaluated.length} de ${items.length} imóveis`} />
-      {hasClassification && <Stat icon={ChartNoAxesColumn} tone="blue" label="Pontuação média considerando preço" value={average == null ? '—' : `${number(average)}/10`} detail={`${scored.length} imóveis com pontuação calculada`} />}
+      {hasClassification && <Stat icon={ChartNoAxesColumn} tone="blue" label="Nota Final média" value={average == null ? '—' : `${number(average)}/10`} detail={`${scored.length} imóveis com nota calculada`} />}
     </div>
 
     <section className="page-section">
@@ -85,7 +85,7 @@ export default function Analysis() {
       <SectionTitle title="Escopo e metodologia" />
       {metadata.cobertura && <p>{metadata.cobertura}</p>}
       <p>{metadata.disponibilidade ?? 'A análise usa os imóveis vinculados a esta viagem.'} {metadata.precos}</p>
-      {hasClassification && <p>A pontuação de qualidade combina as notas por critério. A pontuação considerando preço aplica o ajuste definido para a viagem; requisitos de comodidades e elegibilidade são tratados separadamente.</p>}
+      {hasClassification && <p>A nota de Qualidade combina as notas por critério. A Nota Final inclui o ajuste de preço definido para a viagem.</p>}
       <Link className="text-link" to={catalogLink()}>Ver imóveis <ArrowRight size={16} aria-hidden="true" /></Link>
     </section>
   </>;

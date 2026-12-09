@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { ArrowLeft, Bath, BedDouble, CalendarDays, ChevronDown, ExternalLink, House, MapPin, Star, Users } from 'lucide-react';
 import { Link, useLocation, useParams } from 'react-router';
 import { EmptyPage, PageTitle, Price, SectionTitle, SpecialCaseBadge } from './components';
-import { absoluteScoreOf, airbnbLink, brlExact, classificationOf, costBenefitOf, eligibilityLabels, number, qualityTierOf, readableClassificationReason, readableCriterionNames, scoreTier, tierOf } from './data/catalogo';
+import { absoluteScoreOf, airbnbLink, brlExact, classificationOf, costBenefitOf, eligibilityLabels, number, readableClassificationReason, readableCriterionNames, scoreTier, tierOf } from './data/catalogo';
 import { useTrip } from './data/viagens';
 import PropertyPhotos from './PropertyPhotos';
 
@@ -56,9 +56,8 @@ function Classification({ listing, review }) {
   return <section className={`surface detail-panel classification-panel tier-${tierOf(listing)}`}>
     <SectionTitle title="Classificação geral">{classification?.provisorio && <span className="classification-provisional">Provisória</span>}</SectionTitle>
     <div className="classification-facts">
-      <div><span>Pontuação considerando preço</span><strong>{Number.isFinite(costBenefit) ? `${number(costBenefit)}/10` : '—'}</strong></div>
-      <div><span>Pontuação de qualidade</span><strong>{Number.isFinite(absolute) ? `${number(absolute)}/10` : '—'}</strong></div>
-      <div><span>Faixa de qualidade</span><strong>{qualityTierOf(listing)}</strong></div>
+      <div><span>Nota Final</span><strong>{Number.isFinite(costBenefit) ? `${number(costBenefit)}/10` : '—'}</strong></div>
+      <div><span>Qualidade</span><strong>{Number.isFinite(absolute) ? `${number(absolute)}/10` : '—'}</strong></div>
       {Number.isFinite(classification?.cobertura) && <div><span>Cobertura ponderada</span><strong>{number(classification.cobertura * 100)}%</strong></div>}
       {status && <div><span>Elegibilidade</span><strong>{status}</strong></div>}
     </div>
