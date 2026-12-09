@@ -5,12 +5,13 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Oferta para cinco hóspedes, 08–10/01/2027, por R$ 700, com botão Reservar habilitado.",
-      "Nenhuma restrição comprovadamente incompatível com a convivência casual dos cinco."
+      "Cabeçalho e descrição anunciam 12 hóspedes e oferta aceita cinco.",
+      "Total de R$ 700 exibido para cinco hóspedes e duas noites, de 08 a 10/01/2027.",
+      "Botão Reservar habilitado na captura; nenhuma restrição comprovadamente incompatível com a convivência casual dos cinco."
     ],
     "pendencias": [
-      "Revalidar disponibilidade, preço final com taxas e regras integrais antes de reservar.",
-      "Confirmar regras integrais e horário de saída."
+      "Confirmar horário de checkout, condições dos banheiros, enxoval e regras.",
+      "Reconfirmar disponibilidade, preço final com eventuais taxas e regras integrais antes de reservar."
     ]
   },
   "preco_considerado": {
@@ -21,193 +22,198 @@
   },
   "criterios": {
     "estrutura_conforto": {
-      "nota": 6.5,
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Dois refrigeradores e fogão de cinco bocas declarados facilitam o preparo de almoço para cinco; dois banheiros e climatização da sala são úteis. O mobiliário e as instalações visíveis são antigos, e a água quente está marcada como indisponível.",
+      "justificativa": "A cozinha declarada com duas geladeiras duplex e fogão de cinco bocas favorece almoços para cinco. Split na sala e ventiladores nos quartos ajudam no verão. As fotos mostram mobiliário básico e banheiros com acabamento antigo; água quente consta indisponível.",
       "pontos_positivos": [
         "Duas geladeiras e fogão de cinco bocas declarados",
-        "Ar-condicionado na sala e ventiladores nos quartos",
-        "Dois banheiros e garagem"
+        "Split na sala e ventiladores nos quartos",
+        "Dois banheiros e ducha externa",
+        "Wi-Fi e estacionamento"
       ],
       "pontos_negativos": [
-        "Água quente e itens básicos indisponíveis no anúncio",
-        "Sala concentra diversos usos",
-        "Cozinha não demonstrada integralmente"
+        "Água quente e itens básicos indisponíveis",
+        "Cozinha não demonstrada integralmente nas fotos",
+        "Sala com mesa de bilhar ocupando parte da circulação"
       ],
       "evidencias": [
-        "Descrição integral: equipamentos, ventiladores e split",
-        "Texto complementar: água quente indisponível",
-        "Galeria: sala multifuncional e banheiros"
+        "Descrição integral dos equipamentos",
+        "Galeria: sala, camas, banheiros e área coberta",
+        "Lista de comodidades"
       ]
     },
     "localizacao": {
-      "nota": 7.5,
+      "nota": 7,
       "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Os 500 m declarados até o mar e a estimativa de dez minutos a pé favorecem a rotina de praia, inclusive retornos para almoço e descanso. A distância dos centros limita a conveniência de serviços mais variados.",
+      "provisorio": true,
+      "justificativa": "A distância declarada de 500 m do mar favorece idas e voltas frequentes. O centro de Praia de Leste a 2,5 km e o de Matinhos a 12 km indicam que parte das compras e serviços pode exigir carro; não há comprovação de comércio imediato.",
       "pontos_positivos": [
-        "Praia a distância caminhável declarada",
-        "Garagem para deslocamentos adicionais"
+        "Praia a 500 m declarados",
+        "Estacionamento amplo declarado",
+        "Acesso à praia anunciado"
       ],
       "pontos_negativos": [
-        "Centro de Praia de Leste a 2,5 km e de Matinhos a 12 km declarados"
+        "Centros comerciais declarados a distâncias menos convenientes a pé"
       ],
       "evidencias": [
-        "Descrição integral: 500 m do mar, 2,5 km e 12 km dos centros",
-        "Destaque: cerca de 10 min a pé",
-        "Galeria: mapa ilustrativo sem escala de rota verificável"
+        "Descrição: 500 m do mar, 2,5 km do centro de Praia de Leste e 12 km do centro de Matinhos",
+        "Destaque: cerca de 10 min a pé da Praia do Leste",
+        "Galeria: mapa sem escala legível para conferência"
       ]
     },
     "lazer_convivencia": {
-      "nota": 7.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A mesa de bilhar efetivamente fotografada oferece entretenimento para tardes e dias chuvosos. A churrasqueira declarada e a varanda coberta ampliam as opções de convivência. A sala multifuncional, entretanto, pode ficar congestionada com a mesa de jogos em uso.",
-      "pontos_positivos": [
-        "Bilhar demonstrado e mesa conversível para refeições",
-        "Churrasqueira declarada",
-        "Varanda e área coberta visíveis",
-        "TV e climatização da sala declaradas"
-      ],
-      "pontos_negativos": [
-        "Sala ocupada pela mesa de bilhar",
-        "Churrasqueira não demonstrada com clareza"
-      ],
-      "evidencias": [
-        "Galeria: mesa de bilhar, mesa com tampo e varanda",
-        "Descrição integral: churrasqueira e ar-condicionado na sala"
-      ]
-    },
-    "capacidade_distribuicao": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Seis camas declaradas em dois quartos, incluindo beliche fotografado, tornam plausível acomodar cinco sem improviso; dois banheiros favorecem o banho pós-praia. A distribuição exata das camas precisa ser confirmada e os quartos parecem modestos.",
+      "justificativa": "Mesa de bilhar conversível em mesa de refeições oferece entretenimento concreto para tardes ou chuva, além de churrasqueira declarada e varanda coberta. A sala parece bastante ocupada pela mesa, limitando usos simultâneos.",
+      "pontos_positivos": [
+        "Mesa de bilhar com tampo de jantar",
+        "Churrasqueira declarada",
+        "Varanda e área coberta",
+        "TV e Wi-Fi"
+      ],
+      "pontos_negativos": [
+        "Sala com circulação reduzida em torno da mesa",
+        "Detalhes da churrasqueira não claros na galeria"
+      ],
+      "evidencias": [
+        "Galeria: mesa de bilhar e tampo, varanda e área coberta",
+        "Descrição e comodidades: churrasqueira e bilhar"
+      ]
+    },
+    "capacidade_distribuicao": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Seis camas e dois banheiros anunciados dão margem para cinco, com cama de casal e beliche visíveis. A ocupação em apenas dois quartos restringe privacidade, mas não há evidência de necessidade de dormir na sala.",
       "pontos_positivos": [
         "Seis camas declaradas",
         "Dois banheiros",
-        "Cama de casal aparente e beliche fotografados"
+        "Cama de casal e beliche visíveis"
       ],
       "pontos_negativos": [
-        "Privacidade limitada a dois quartos",
-        "Distribuição completa dos leitos não demonstrada"
+        "Dois quartos compartilhados",
+        "Distribuição integral dos leitos não comprovada"
       ],
       "evidencias": [
-        "Texto complementar: 12 hóspedes, dois quartos, seis camas e dois banheiros",
-        "Galeria: quartos e dois banheiros"
+        "Cabeçalho: 12 hóspedes, dois quartos, seis camas, dois banheiros",
+        "Galeria: cama de casal, beliche e parte de outra cama"
       ]
     },
     "conservacao_estetica": {
-      "nota": 3.5,
+      "nota": 4,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Os ambientes mostram acabamento datado e sinais perceptíveis de desgaste, especialmente manchas ou descoloração acima dos revestimentos de um banheiro, rejuntes escurecidos e mobiliário de aparência antiga. A condição funcional real não pode ser diagnosticada por fotos.",
+      "justificativa": "Mobiliário simples e bastante heterogêneo, acabamentos antigos e manchas visíveis nas paredes dos banheiros indicam conservação abaixo do ideal. Não é possível inferir a higiene ou funcionamento hidráulico pela fotografia.",
       "pontos_positivos": [
-        "Revestimentos laváveis e espaços utilizáveis"
+        "Pisos revestidos",
+        "Mesa de bilhar aparentemente utilizável"
       ],
       "pontos_negativos": [
-        "Banheiro com manchas visíveis e acabamento irregular",
-        "Organização visual pouco cuidada",
-        "Mobiliário antigo"
+        "Manchas e escurecimento nas paredes dos banheiros",
+        "Acabamentos e mobiliário com sinais visuais de uso",
+        "Organização visual irregular"
       ],
       "evidencias": [
-        "Galeria: banheiros, sala, quartos e exterior"
+        "Galeria: banheiro 1 com manchas acima dos azulejos e rejuntes marcados; banheiro 2 com acabamento simples",
+        "Sala com mobiliário e objetos variados"
       ]
     },
     "confiabilidade_anuncio": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A descrição é relativamente detalhada e o bilhar e os dois banheiros são corroborados visualmente. O anfitrião tem experiência, mas sua média geral é moderada e a única avaliação deste imóvel é breve.",
+      "justificativa": "A descrição é relativamente detalhada e o bilhar é corroborado pelas fotos. O único comentário do imóvel é positivo, porém genérico; o histórico mais amplo do anfitrião, de 4,15 em 13 avaliações, e a resposta de 80% recomendam cautela.",
       "pontos_positivos": [
-        "Oito anos hospedando",
-        "Uma avaliação de cinco estrelas",
-        "Descrição com equipamentos e distâncias"
+        "Oito anos de hospedagem",
+        "Comentário de cinco estrelas do imóvel",
+        "Equipamentos de lazer parcialmente corroborados"
       ],
       "pontos_negativos": [
-        "Média geral do anfitrião de 4,15/5 em 13 avaliações",
-        "Avaliação do imóvel pouco detalhada",
-        "Horário de checkout não capturado"
+        "Apenas uma avaliação do imóvel",
+        "Histórico geral do anfitrião de 4,15/5",
+        "Checkout e regras integrais não informados"
       ],
       "evidencias": [
-        "Texto complementar: histórico e comentário de dezembro de 2025",
-        "Galeria: bilhar e dois banheiros"
+        "Comentário de dezembro de 2025: ótimo lugar para hospedagem",
+        "Texto complementar: anfitrião com 13 avaliações e média 4,15, resposta em até um dia",
+        "Galeria e descrição"
       ]
     },
     "custo_beneficio": {
-      "nota": 8,
+      "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 140 por pessoa, com R$ 300 de margem, oferecem acesso caminhável à praia, bilhar, cozinha declaradamente bem equipada e dois banheiros. A conservação modesta e a falta declarada de água quente impedem uma avaliação de excelência.",
+      "justificativa": "R$ 700 (R$ 140 por pessoa) deixam R$ 300 de margem, com bilhar, cozinha equipada declarada, proximidade do mar e dois banheiros. O preço é bom para a rotina, mas conservação e ausência anunciada de água quente impedem avaliação excepcional.",
       "pontos_positivos": [
-        "Preço de R$ 700 confirmado",
-        "Bilhar, dois banheiros e acesso caminhável à praia",
-        "Margem de R$ 300"
+        "Bilhar e churrasqueira úteis para tardes",
+        "Preço com margem",
+        "Praia a 500 m declarados"
       ],
       "pontos_negativos": [
-        "Conservação aparente inferior e água quente indisponível",
-        "Possível necessidade de levar itens básicos"
+        "Conservação aparente modesta",
+        "Água quente e itens básicos não oferecidos"
       ],
       "evidencias": [
-        "Reserva: R$ 700 para cinco hóspedes e duas noites",
-        "Descrição integral e galeria"
+        "Total de R$ 700 no quadro de reserva",
+        "Descrição, comodidades e galeria"
       ]
     }
   },
   "analise_visual": {
     "galeria_analisada": true,
     "ambientes_identificados": [
-      "Sala de estar e bilhar",
+      "Sala com bilhar",
       "Área de jantar",
-      "Dois quartos",
-      "Dois banheiros",
-      "Varanda e área externa coberta"
+      "Quartos 1 e 2",
+      "Banheiros 1 e 2",
+      "Fachada e varanda",
+      "Área coberta externa"
     ],
     "observacoes": [
-      "A mesa de bilhar ocupa a parte central da sala, mas tem tampo que aparenta permitir uso como mesa de jantar.",
-      "Um quarto mostra cama de casal aparente e beliche; outro mostra parte de outra cama.",
-      "Banheiros têm revestimentos antigos; há manchas ou descoloração visível acima dos azulejos de um deles.",
-      "Varanda frontal e área coberta lateral oferecem espaço de circulação e potencial de uso coletivo."
+      "Mesa de bilhar com tampo permite alternar jogo e refeições, embora ocupe espaço central.",
+      "Camas e beliche aparentam configuração básica.",
+      "Banheiros apresentam manchas e acabamento envelhecido.",
+      "Varanda e área coberta podem servir de apoio nos retornos da praia."
     ],
     "limitacoes": [
-      "Mosaico estreito e algumas fotos inclinadas ou parciais.",
-      "Cozinha, churrasqueira e distribuição integral dos leitos não são suficientemente demonstradas.",
-      "Mapa da galeria não permite aferir distância ou tempo de caminhada."
+      "Cozinha e churrasqueira não estão claramente documentadas visualmente.",
+      "Mapa fotografado não permite medir a distância com segurança."
     ]
   },
   "parecer": {
-    "resumo": "Casa de praia simples e desgastada, com diferenciais funcionais para a resenha e boa proximidade declarada do mar.",
-    "experiencia_esperada": "Almoço no imóvel, retornos da praia e partidas de bilhar são plausíveis; os dois banheiros facilitam a rotina, mas o grupo deve aceitar instalações antigas e confirmar condições de banho.",
+    "resumo": "Casa funcional para praia e resenha casual com bilhar, equipamentos declarados úteis e conservação modesta.",
+    "experiencia_esperada": "Pode sustentar almoços em grupo e tardes de jogos, com retornos à praia relativamente práticos; exige tolerância a acabamentos antigos e banhos sem água quente anunciada.",
     "principais_pontos_positivos": [
-      "Praia a 500 m declarados",
-      "Mesa de bilhar",
-      "Dois banheiros e cozinha equipada declarada"
+      "Bilhar conversível em mesa",
+      "500 m do mar declarados",
+      "Dois banheiros e seis camas",
+      "Preço abaixo do teto"
     ],
     "principais_pontos_negativos": [
-      "Conservação aparente modesta",
-      "Água quente e itens básicos indisponíveis",
-      "Serviços centrais mais distantes"
+      "Banheiros visualmente desgastados",
+      "Água quente não oferecida",
+      "Pouco histórico específico"
     ],
     "diferenciais": [
-      "Mesa de bilhar utilizável como mesa de refeições aparente",
-      "Ar-condicionado na sala",
-      "Duas geladeiras declaradas"
+      "Bilhar para dias chuvosos",
+      "Duas geladeiras duplex e split na sala declarados"
     ],
     "riscos": [
-      "Média geral do anfitrião moderada",
-      "Detectores de fumaça e CO não informados; câmeras externas declaradas",
-      "Checkout desconhecido"
+      "Confirmar conservação e funcionamento dos banheiros",
+      "Média geral do anfitrião 4,15/5",
+      "Horário de saída desconhecido"
     ],
     "divergencias": [
-      "Capacidade normalizada de cinco corresponde à consulta; cabeçalho e descrição anunciam 12 hóspedes.",
-      "Resumo menciona acesso direto à praia, enquanto descrição declara 500 m até o mar; não interpretar como imóvel pé na areia.",
-      "Descrição menciona diárias médias negociáveis de R$ 200–300; foi usado o total efetivamente exibido de R$ 700 para as datas."
+      "Campo normalizado de hóspedes registra cinco, mas anúncio declara 12.",
+      "Destaque descreve bilhar ao ar livre; galeria mostra mesa dentro da sala.",
+      "Diárias genéricas da descrição não substituem o total confirmado de R$ 700."
     ],
     "pendencias": [
-      "Confirmar horário de checkout, água quente, enxoval, distribuição dos leitos e manutenção dos banheiros.",
-      "Confirmar churrasqueira, cozinha e funcionamento do split e dos ventiladores.",
-      "Confirmar trajeto efetivo até a praia e serviços próximos."
+      "Confirmar checkout, regras, enxoval, cozinha e churrasqueira.",
+      "Confirmar água quente, tipos de camas e condições dos banheiros.",
+      "Verificar caminho até praia e comércio."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

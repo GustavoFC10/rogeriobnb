@@ -5,13 +5,12 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Oferta exibida com botão de reserva para 08–10/01/2027, cinco hóspedes e total de R$ 848.00.",
-      "Capacidade anunciada comporta cinco hóspedes; não há restrição comprovadamente incompatível com a convivência casual."
+      "Oferta de R$ 848.00 para cinco hóspedes, de 08 a 10/01/2027, com botão Reservar habilitado.",
+      "Capacidade anunciada comporta cinco; nenhuma restrição conhecida impede a convivência casual do grupo."
     ],
     "pendencias": [
-      "Revalidar disponibilidade, total final e regras integrais antes da reserva.",
-      "Confirmar percurso a pé, camas, ventilação e horários.",
-      "Confirmar regras de convivência e disponibilidade de utensílios."
+      "Reconfirmar disponibilidade, total final e regras integrais antes de reservar.",
+      "Confirmar horários de entrada e saída."
     ]
   },
   "preco_considerado": {
@@ -25,120 +24,121 @@
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A cozinha tem utensílios e equipamentos visíveis, e a lavanderia declarada ajuda com roupas de praia. As áreas de preparo são estreitas, a mesa tem assentos limitados e o banheiro é simples.",
+      "justificativa": "A cozinha reúne recursos para preparar almoço, inclusive forno de bancada e micro-ondas visíveis, mas as bancadas e a circulação são apertadas. Água quente, lavanderia e itens básicos são úteis; o ambiente não oferece ar-condicionado.",
       "pontos_positivos": [
         "Cozinha com fogão, micro-ondas e forno de bancada",
-        "Lavanderia e estacionamento anunciados"
+        "Água quente, máquina de lavar e itens básicos anunciados"
       ],
       "pontos_negativos": [
-        "Bancadas e circulação compactas",
-        "Banheiro único pequeno"
+        "Circulação estreita na cozinha",
+        "Banheiro compacto; conforto térmico não corroborado"
       ],
       "evidencias": [
-        "Galeria: cozinha, mesa plástica e banheiro",
-        "Texto complementar: máquina de lavar, cozinha, refrigerador"
+        "Galeria: cozinha em múltiplos ângulos, banheiro e sala",
+        "Comodidades: água quente, geladeira e itens básicos; ar-condicionado indisponível"
       ]
     },
     "localizacao": {
-      "nota": 8,
+      "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A caminhada anunciada de dez minutos até Praia do Leste permite idas e retornos relativamente fáceis, sem depender do carro para o banho de mar. O estacionamento facilita outros deslocamentos; comércio e caminho exato não foram demonstrados.",
+      "justificativa": "Os dez minutos a pé declarados até a Praia do Leste permitem ir e voltar para almoçar ou descansar, com menor dependência do carro. Comércio e trajeto preciso não estão documentados.",
       "pontos_positivos": [
         "Praia a cerca de dez minutos a pé",
         "Estacionamento gratuito"
       ],
       "pontos_negativos": [],
       "evidencias": [
-        "Destaque e campo de localização: 10 minutos a pé até Praia do Leste",
-        "Texto complementar: Pontal do Paraná"
+        "localizacao.distancia_praia_texto: 10 minutos a pé até a Praia do Leste",
+        "Texto complementar: Pontal do Paraná e estacionamento"
       ]
     },
     "lazer_convivencia": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Sala e mesa permitem resenha básica, e a frente coberta pode servir de apoio. Os espaços de reunião mostrados são modestos e não há equipamento recreativo ou área externa de convivência ampla comprovada.",
+      "justificativa": "Sala com sofás e mesa de jantar permitem conversas e refeições, mas o espaço coletivo parece apertado para cinco reunidos por uma tarde. A frente coberta acrescenta alguma possibilidade de permanência externa, sem estrutura de lazer claramente demonstrada.",
       "pontos_positivos": [
-        "Sala com sofás",
-        "TV e Wi-Fi declarados",
-        "Frente coberta visível"
+        "Sofás, TV anunciada e mesa de jantar",
+        "Área frontal coberta visível"
       ],
       "pontos_negativos": [
-        "Mesa e sala compactas para cinco"
+        "Área coletiva compacta e mobiliário básico",
+        "Poucas evidências de lazer estruturado"
       ],
       "evidencias": [
-        "Galeria: sofá, mesa com cadeiras plásticas, frente coberta",
-        "Anúncio: TV e Wi-Fi"
+        "Galeria: sala, mesa com cadeiras plásticas e fachada coberta"
       ]
     },
     "capacidade_distribuicao": {
-      "nota": 6.5,
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "O beliche e as camas largas visíveis indicam distribuição plausível para cinco em dois quartos. A concentração de leitos em um quarto e o banheiro único reduzem a privacidade e a fluidez após a praia.",
+      "justificativa": "Dois quartos, quatro camas anunciadas e beliche visível sugerem acomodação suficiente sem depender da sala. O quarto com múltiplas camas tem circulação limitada, e o banheiro único é um gargalo.",
       "pontos_positivos": [
-        "Quatro camas anunciadas",
-        "Dois quartos; beliche e camas largas visíveis"
+        "Quartos separados",
+        "Beliche e camas maiores visíveis"
       ],
       "pontos_negativos": [
-        "Quarto com vários leitos",
-        "Banheiro único"
+        "Banheiro único",
+        "Quarto com mobiliário concentrado"
       ],
       "evidencias": [
-        "Cabeçalho: 8 hóspedes, 2 quartos, 4 camas, 1 banheiro",
+        "Texto complementar: 8 hóspedes, 2 quartos, 4 camas, 1 banheiro",
         "Galeria: beliche e cama no quarto 1, cama no quarto 2"
       ]
     },
     "conservacao_estetica": {
-      "nota": 5.5,
+      "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "O imóvel aparenta uso doméstico simples, com decoração heterogênea, cozinha de acabamento básico e banheiro funcional. Não há dano grave demonstrado; a organização visual é modesta.",
+      "justificativa": "Ambientes de padrão simples, com piso revestido e móveis funcionais. A cozinha possui prateleiras abertas e objetos expostos, e a composição visual é pouco uniforme, sem comprovação de problemas graves de conservação.",
       "pontos_positivos": [
-        "Ambientes mobiliados e revestidos",
-        "Frente pintada"
+        "Revestimentos laváveis",
+        "Sala com cortina e plantas"
       ],
       "pontos_negativos": [
-        "Acabamento e organização visual básicos"
+        "Acabamentos e mobiliário heterogêneos",
+        "Cozinha visualmente carregada"
       ],
       "evidencias": [
-        "Galeria: cozinha com prateleiras abertas, banheiro decorado e sala simples"
+        "Galeria: cozinha, banheiro com adesivos, quartos e fachada azul"
       ]
     },
     "confiabilidade_anuncio": {
-      "nota": 4.5,
+      "nota": 4,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "As fotos sustentam as funções básicas, mas a descrição é genérica, não há avaliações e a taxa de resposta de 30% com demora de dias torna difícil resolver pendências.",
+      "justificativa": "O anúncio tem descrição pouco informativa e ainda não possui avaliações. A baixa taxa de resposta dificulta obter esclarecimentos sobre as condições de hospedagem, embora as fotos sustentem a estrutura essencial.",
       "pontos_positivos": [
-        "Fotos cobrem os principais ambientes"
+        "Fotos de todos os principais ambientes",
+        "Oferta de reserva clara"
       ],
       "pontos_negativos": [
-        "Resposta lenta e pouco frequente",
-        "Sem histórico próprio",
-        "Descrição pouco detalhada"
+        "Taxa de resposta de 30% e demora de dias",
+        "Descrição genérica e sem avaliações"
       ],
       "evidencias": [
-        "Texto complementar: 2 meses hospedando, 30% de resposta, alguns dias ou mais",
-        "Descrição: apenas convite genérico para relaxar"
+        "Texto complementar: dois meses de hospedagem, 30% de resposta, sem avaliações",
+        "Descrição integral: apenas convite a relaxar com a família"
       ]
     },
     "custo_beneficio": {
-      "nota": 6,
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 848 oferecem uma base funcional com acesso à praia anunciado a pé. A vantagem logística ajuda a justificar o valor, mas a convivência modesta e a comunicação fraca tornam a oferta apenas satisfatória.",
+      "justificativa": "R$ 848, ou R$ 169,60 por pessoa, preserva R$ 152 do teto e oferece acesso a pé à praia e cozinha funcional. Contudo, o nível básico de conforto e convivência e a dificuldade de esclarecer detalhes reduzem a vantagem do preço.",
       "pontos_positivos": [
-        "R$ 169,60 por pessoa",
-        "Praia anunciada a dez minutos a pé"
+        "Distância a pé favorável",
+        "Cozinha e itens básicos incluídos"
       ],
       "pontos_negativos": [
-        "Estrutura coletiva simples para o preço"
+        "Estrutura coletiva limitada",
+        "Comunicação pouco confiável"
       ],
       "evidencias": [
-        "Quadro de reserva: R$ 848 com desconto",
-        "Galeria: áreas coletivas compactas; anúncio: dez minutos a pé"
+        "Reserva: R$ 848 para cinco hóspedes nas datas",
+        "Distância declarada e galeria"
       ]
     }
   },
@@ -151,44 +151,47 @@
       "Quarto 1",
       "Quarto 2",
       "Banheiro",
-      "Exterior"
+      "Frente coberta"
     ],
     "observacoes": [
-      "Cozinha estreita com equipamentos de bancada e fogão em outra seção.",
-      "Mesa com cadeiras plásticas e banco próximo à bancada.",
-      "Quarto 1 contém beliche e cama larga; quarto 2 mostra cama larga.",
-      "Frente coberta com portão baixo; não demonstra área recreativa ampla."
+      "Cozinha com bancada estreita, prateleiras e equipamentos de preparo; uso simultâneo pode ser difícil.",
+      "Sala com sofás e mesa separada com cadeiras plásticas.",
+      "Quarto 1 com beliche e outra cama; quarto 2 mostrado principalmente pela cama.",
+      "Banheiro pequeno e frente coberta junto a cerca."
     ],
     "limitacoes": [
-      "Climatização, dimensões do pátio, chuveiro e composição precisa dos leitos não totalmente demonstrados."
+      "Distribuição completa das quatro camas não fica perfeitamente clara.",
+      "Área frontal sem panorama suficiente para determinar exclusividade ou capacidade de reunião.",
+      "Não se comprova funcionamento de eletrodomésticos ou qualidade da ventilação."
     ]
   },
   "parecer": {
-    "resumo": "Casa simples com boa conveniência de praia anunciada, adequada como apoio para refeições e descanso, sem lazer interno expressivo.",
-    "experiencia_esperada": "As idas a pé à praia favorecem a rotina; no imóvel, a convivência tende a se concentrar na mesa e sala compactas.",
+    "resumo": "Casa de praia básica e funcional, com localização favorável às idas e voltas, mas poucos diferenciais para passar tardes no imóvel.",
+    "experiencia_esperada": "O grupo tende a aproveitar mais a praia que a hospedagem; almoços e conversas são viáveis, com concessões de circulação e conforto.",
     "principais_pontos_positivos": [
-      "Praia a dez minutos a pé segundo anúncio",
-      "Estacionamento e lavanderia",
-      "Dois quartos"
+      "Dez minutos a pé da praia declarados",
+      "Cozinha e estacionamento",
+      "Água quente e itens básicos anunciados"
     ],
     "principais_pontos_negativos": [
-      "Convivência limitada",
-      "Resposta de 30%",
-      "Banheiro único"
+      "Áreas coletivas compactas",
+      "Banheiro único",
+      "Resposta lenta do anfitrião"
     ],
     "diferenciais": [
-      "Acesso pedonal à praia declarado"
+      "Possibilidade de dispensar carro nas idas à praia"
     ],
     "riscos": [
-      "Dificuldade de contato",
-      "Detectores de fumaça e CO não informados"
+      "Sem histórico de hóspedes",
+      "Detectores não informados",
+      "Conforto térmico no verão não demonstrado"
     ],
     "divergencias": [
-      "Campo hospedes_max indica 5, mas cabeçalho anuncia 8; reserva é para cinco."
+      "Campo hospedes_max = 5, enquanto o cabeçalho público informa 8; a oferta aceita cinco."
     ],
     "pendencias": [
-      "Confirmar percurso a pé, camas, ventilação e horários.",
-      "Confirmar regras de convivência e disponibilidade de utensílios."
+      "Confirmar distribuição de camas, ventiladores, estacionamento e acesso a mercados.",
+      "Confirmar horários, regras de ruído e disponibilidade dos equipamentos."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

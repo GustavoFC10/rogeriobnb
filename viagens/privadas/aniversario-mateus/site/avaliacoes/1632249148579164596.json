@@ -3,14 +3,14 @@
   "titulo": "a casa fica situada no litoral paranaense",
   "casos_especiais": [],
   "elegibilidade": {
-    "status": "elegivel_na_captura",
+    "status": "potencialmente_elegivel",
     "motivos": [
-      "Oferta para cinco hóspedes de 08 a 10/01/2027, com botão Reservar habilitado e total de R$ 896.00.",
-      "Capacidade anunciada suficiente para cinco; nenhuma restrição comprovadamente incompatível com a convivência casual dos hóspedes registrados."
+      "Oferta de reserva para cinco hóspedes, 08–10/01, por R$ 896; cabe no teto.",
+      "O texto anuncia capacidade para sete pessoas."
     ],
     "pendencias": [
-      "Reconfirmar disponibilidade, preço final e eventuais taxas.",
-      "Consultar regras integrais de ruído, horários e uso dos espaços."
+      "Confirmar acesso efetivo a uma cozinha utilizável para preparar almoço; a lista completa a marca como indisponível.",
+      "Confirmar regras integrais, banho e total final."
     ]
   },
   "preco_considerado": {
@@ -21,132 +21,123 @@
   },
   "criterios": {
     "estrutura_conforto": {
-      "nota": 4.5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "Os quartos e banheiro parecem funcionais, com Wi-Fi, TV e lavanderia anunciados, mas a área de refeições é vista somente em miniatura e não há confirmação suficiente de fogão, geladeira, utensílios e superfície de preparo para cinco.",
+      "nota": 3.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A casa fornece recursos de apoio à praia, mas a cozinha consta como indisponível apesar de aparecer parcialmente nas fotos. Sem confirmação de uso, o almoço cotidiano fica comprometido; os quartos são apertados e água quente e ar-condicionado constam como indisponíveis.",
       "pontos_positivos": [
-        "Ventilador visível na montagem",
-        "TV e máquina de lavar declaradas",
-        "Armário no quarto"
+        "Lavadora, Wi-Fi, chuveiro externo e itens básicos declarados"
       ],
       "pontos_negativos": [
-        "Circulação apertada nos dormitórios",
-        "Cozinha e conforto térmico insuficientemente demonstrados"
+        "Cozinha marcada indisponível",
+        "Circulação restrita nos quartos; água quente não oferecida",
+        "Conforto térmico não demonstrado"
       ],
       "evidencias": [
-        "Galeria: dormitórios, banheiro, montagem com mesa, sofá e ventilador",
-        "Comodidades: Wi-Fi, TV e máquina de lavar"
+        "comodidades.disponiveis e indisponiveis",
+        "Galeria: quartos e pequeno mosaico de cozinha/sala"
       ]
     },
     "localizacao": {
-      "nota": 8,
-      "confianca": "baixo",
+      "nota": 7.5,
+      "confianca": "medio",
       "provisorio": true,
-      "justificativa": "O destaque afirma acesso à Praia do Leste a poucos passos, o que seria excelente para idas e voltas. Contudo, o endereço é apresentado apenas como Matinhos, sem rota, distância ou comércio confirmado; a vantagem permanece condicionada à verificação.",
+      "justificativa": "O destaque de praia a poucos passos favorece idas e voltas frequentes e o estacionamento facilita a chegada. Não há distância medida nem confirmação de comércio a pé.",
       "pontos_positivos": [
-        "Acesso à praia listado",
-        "Destaque de praia a poucos passos"
+        "Acesso próximo à Praia do Leste declarado",
+        "Estacionamento gratuito"
       ],
-      "pontos_negativos": [
-        "Localização exata e comércio não demonstrados"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Texto complementar: Matinhos; destaque menciona Praia do Leste a poucos passos",
-        "Lista de comodidades: acesso à praia"
+        "anuncio.destaques: Praia do Leste a poucos passos",
+        "texto_complementar: Matinhos"
       ]
     },
     "lazer_convivencia": {
       "nota": 5,
       "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "A churrasqueira e ducha externa anunciadas são úteis para resenha e retorno da praia, e a montagem indica sala e mesa. Não se vê a área de churrasco nem sua integração, e os assentos internos parecem modestos.",
+      "justificativa": "Churrasqueira e chuveiro externo favorecem encontros simples após a praia, mas não se vê a área de churrasco nem assentos externos; a sala mostrada no mosaico parece limitada para cinco.",
       "pontos_positivos": [
-        "Churrasqueira e ducha externa declaradas",
-        "Sala, mesa e TV indicadas"
+        "Churrasqueira declarada",
+        "TV e mesa na área interna"
       ],
       "pontos_negativos": [
-        "Espaço coletivo aparentemente compacto",
-        "Qualidade e privacidade da churrasqueira não demonstradas"
+        "Área coletiva aparentemente compacta"
       ],
       "evidencias": [
-        "Destaques do anúncio: área de churrasco e chuveiro externo",
-        "Galeria: montagem com sala e mesa"
+        "comodidades: churrasqueira e TV",
+        "Galeria: mosaico de sala com mesa e sofá"
       ]
     },
     "capacidade_distribuicao": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Dois dormitórios com quatro superfícies de dormir aparentes tornam plausível acomodar cinco compartilhando camas, mas há camas encostadas e pouco espaço lateral. O banheiro único é um gargalo após a praia.",
+      "justificativa": "Dois quartos e quatro camas anunciadas permitem dividir o grupo, mas as camas quase ocupam toda a largura dos dormitórios e um único banheiro concentra os banhos.",
       "pontos_positivos": [
-        "Dois quartos",
-        "Cama de casal e leito estreito no quarto 1, dois leitos justapostos no quarto 2"
+        "Dois dormitórios separados",
+        "Camas de casal e superfícies adicionais visíveis"
       ],
       "pontos_negativos": [
-        "Pouca circulação entre camas",
-        "Banheiro único",
-        "Tipos e dimensões de camas não especificados"
+        "Pouco espaço de circulação",
+        "Um banheiro"
       ],
       "evidencias": [
-        "Galeria: quartos 1 e 2, banheiro",
-        "Cabeçalho do anúncio: sete hóspedes, quatro camas e um banheiro"
+        "texto_complementar: sete hóspedes, quatro camas e dois quartos",
+        "Galeria: quartos 1 e 2"
       ]
     },
     "conservacao_estetica": {
-      "nota": 5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Os quartos têm roupas de cama e mobiliário simples, com revestimento de banheiro aparentemente funcional. A disposição apertada e acabamentos modestos não apresentam diferenciais estéticos, mas não comprovam falta de limpeza.",
-      "pontos_positivos": [
-        "Camas arrumadas",
-        "Armário e banheiro revestido"
-      ],
-      "pontos_negativos": [
-        "Acabamento modesto e organização apertada"
-      ],
-      "evidencias": [
-        "Galeria: cabeceira estofada, armário, camas lado a lado e banheiro azulejado"
-      ]
-    },
-    "confiabilidade_anuncio": {
-      "nota": 4,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Descrição genérica, galeria restrita e ausência de avaliações dificultam verificar as principais vantagens. Taxa de resposta de 20% e demora de dias aumentam a dificuldade de esclarecer localização, cozinha e checkout.",
-      "pontos_positivos": [
-        "Fotos de dois quartos e banheiro",
-        "Preço e horários explicitados"
-      ],
-      "pontos_negativos": [
-        "Sem avaliações próprias",
-        "Comunicação lenta",
-        "Descrição pouco informativa"
-      ],
-      "evidencias": [
-        "Texto complementar: sem avaliações, 20% de resposta em alguns dias ou mais",
-        "Descrição integral genérica",
-        "Galeria de quatro seções"
-      ]
-    },
-    "custo_beneficio": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 896 (R$ 179,20 por pessoa) deixam R$ 104 de margem. A praia supostamente próxima seria valiosa, mas o checkout antes das 8h reduz substancialmente o domingo, e cozinha e lazer não estão bem comprovados.",
+      "justificativa": "Acabamentos domésticos simples, móveis de estilos diversos e banheiro básico; a janela com tijolos visíveis e a organização apertada reduzem a sensação de cuidado visual, sem comprovar problemas estruturais.",
       "pontos_positivos": [
-        "Acesso à praia declarado",
-        "Churrasqueira declarada"
+        "Banheiro revestido",
+        "Camas com roupa de cama nas fotos"
       ],
       "pontos_negativos": [
-        "Checkout antes das 8h",
-        "Pouca margem",
-        "Estrutura de almoço e lazer incerta"
+        "Visual pouco elaborado e ambientes congestionados"
       ],
       "evidencias": [
-        "Reserva capturada: R$ 896",
-        "Regras: checkout antes das 08:00",
-        "Destaques de praia e churrasqueira"
+        "Galeria: quartos, banheiro e fotos adicionais"
+      ]
+    },
+    "confiabilidade_anuncio": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Não há avaliações, o texto é genérico e a anfitriã responde a apenas 20% das consultas, o que dificulta esclarecer a cozinha e outras condições essenciais. A ausência de histórico não demonstra má hospedagem.",
+      "pontos_positivos": [
+        "Preço e horários capturados de forma clara"
+      ],
+      "pontos_negativos": [
+        "Baixa taxa de resposta e descrição pouco informativa",
+        "Cozinha visível parcialmente mas marcada indisponível"
+      ],
+      "evidencias": [
+        "texto_complementar: sem avaliações, resposta em alguns dias ou mais",
+        "comodidades.indisponiveis: Cozinha"
+      ]
+    },
+    "custo_beneficio": {
+      "nota": 4,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "R$ 896 (R$ 179,20 por pessoa) deixa somente R$ 104 de margem. A proximidade anunciada da praia agrega valor, mas a incerteza sobre o preparo de refeições, os quartos compactos e a saída às 8h limitam a experiência por esse valor.",
+      "pontos_positivos": [
+        "Praia próxima declarada",
+        "Churrasqueira e estacionamento"
+      ],
+      "pontos_negativos": [
+        "Pouca margem; possível necessidade de refeições fora",
+        "Checkout às 08h"
+      ],
+      "evidencias": [
+        "reserva.preco_total_brl: 896",
+        "regras.checkout_ate: 08:00",
+        "Lista de comodidades marca cozinha indisponível"
       ]
     }
   },
@@ -156,51 +147,47 @@
       "Quarto 1",
       "Quarto 2",
       "Banheiro",
-      "Sala e jantar em montagem",
-      "Exterior em montagem"
+      "Sala/jantar (mosaico)",
+      "Cozinha (mosaico)",
+      "Fachada (mosaico)"
     ],
     "observacoes": [
-      "Quarto 1 tem cama de casal com cabeceira e leito estreito junto ao armário.",
-      "Quarto 2 apresenta duas superfícies de dormir lado a lado, ocupando quase todo o espaço visível.",
-      "Banheiro revestido com nicho e janela; enquadramento não mostra todo o conjunto sanitário.",
-      "Montagem indica mesa, sofá, ventilador e fachada, sem vista detalhada da cozinha ou churrasqueira."
+      "Camas muito próximas entre si e dos móveis; pouca circulação.",
+      "Banheiro revestido com janela, sem visão integral.",
+      "Mosaico mostra mesa, sofá, ventilador e indícios de cozinha, mas não prova acesso."
     ],
     "limitacoes": [
-      "A montagem adicional tem imagens pequenas e repetidas.",
-      "Não se confirma cozinha equipada, área de churrasco, ducha, estacionamento ou distância real da praia.",
-      "Fotos não demonstram conforto de todos os colchões."
+      "Área de churrasco e chuveiro externo não documentados visualmente.",
+      "Fotos adicionais pequenas; equipamentos da cozinha não verificáveis."
     ]
   },
   "parecer": {
-    "resumo": "Casa simples com promessa de acesso muito próximo à praia, mas com evidência limitada para almoço e convivência e checkout especialmente cedo.",
-    "experiencia_esperada": "A estadia pode funcionar na sexta e sábado se a cozinha e a churrasqueira forem confirmadas; no domingo, a saída antes das 8h impede voltar para banho ou almoço sem acordo adicional.",
+    "resumo": "Casa de praia básica com acesso à praia promissor, mas o uso culinário é uma pendência decisiva.",
+    "experiencia_esperada": "Pode funcionar para dormir e voltar da praia, porém o almoço no imóvel e as tardes coletivas dependem de confirmar a cozinha e o espaço de churrasco.",
     "principais_pontos_positivos": [
-      "Praia a poucos passos segundo destaque",
-      "Dois quartos",
-      "Churrasqueira e ducha declaradas"
+      "Praia próxima segundo anúncio",
+      "Churrasqueira e chuveiro externo",
+      "Estacionamento"
     ],
     "principais_pontos_negativos": [
-      "Checkout antes das 8h",
-      "Cozinha pouco demonstrada",
-      "Anfitriã com baixa resposta",
-      "Banheiro único"
+      "Cozinha indicada como indisponível",
+      "Checkout às 08h",
+      "Dormitórios apertados e um banheiro"
     ],
     "diferenciais": [
-      "Acesso à praia anunciado e possibilidade de ducha externa"
+      "Check-in a partir das 08h declarado"
     ],
     "riscos": [
-      "Localização imprecisa",
-      "Ausência de avaliações",
-      "Detectores não informados",
-      "Perda da manhã de domingo no imóvel"
+      "Resposta lenta da anfitriã; necessidade de alimentação fora se a cozinha não estiver acessível",
+      "Disponibilidade não garantida após a captura"
     ],
     "divergencias": [
-      "Campo hóspedes_max=5 reflete consulta; cabeçalho anuncia sete.",
-      "Cabeçalho situa o imóvel em Matinhos e destaque cita Praia do Leste; não se confirma endereço ou trajeto pelos anexos."
+      "Capacidade normalizada 5 versus 7 no texto do anúncio; ambas comportam o grupo.",
+      "Cozinha aparece parcialmente na galeria, mas consta indisponível; uso não confirmado."
     ],
     "pendencias": [
-      "Confirmar endereço e acesso à praia, comércio, cozinha e utensílios, churrasqueira e ducha, camas e regras.",
-      "Consultar possibilidade de checkout mais tarde; não presumir que seja permitido."
+      "Confirmar acesso, equipamentos e autorização de uso da cozinha, água quente, ventilação e regras de convivência.",
+      "Confirmar acesso à praia, comércio e preço final."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

@@ -5,12 +5,10 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Preço exibido no anúncio de R$ 840 para cinco pessoas, dentro do teto.",
-      "Oferta de reserva exibida para 08–10/01/2027 e cinco hóspedes.",
-      "Capacidade anunciada suficiente para cinco; nenhuma restrição conhecida incompatível com convivência casual entre os cadastrados."
+      "Oferta exibida para 08–10/01/2027, cinco hóspedes, dentro do teto; nenhuma regra capturada impede a convivência casual dos cinco."
     ],
     "pendencias": [
-      "Reconfirmar disponibilidade, total final e regras integrais antes de reservar."
+      "Confirmar regras completas, taxas e disponibilidade atual."
     ]
   },
   "preco_considerado": {
@@ -24,127 +22,129 @@
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Cozinha completa declarada e áreas internas simples oferecem base para refeições, com geladeira e bancada visíveis; banheiro único e equipamentos de conforto térmico não detalhados limitam a certeza.",
+      "justificativa": "Cozinha declarada com utensílios, fogão e forno permite preparar refeições; varanda complementa o espaço. Ventiladores estão previstos, mas água quente e itens básicos não são oferecidos, e a galeria parcial impede avaliar a funcionalidade integral.",
       "pontos_positivos": [
-        "Cozinha, TV e Wi-Fi declarados",
-        "Estacionamento no local"
+        "Cozinha com itens básicos de preparo",
+        "Ventiladores de teto e portáteis",
+        "Estacionamento"
       ],
       "pontos_negativos": [
-        "Um banheiro para o grupo",
-        "Poucos detalhes funcionais da cozinha"
+        "Água quente e ar-condicionado não oferecidos",
+        "Banheiro único",
+        "Itens básicos de hospedagem não inclusos"
       ],
       "evidencias": [
-        "Descrição e comodidades",
-        "Galeria parcialmente visível: cozinha com geladeira e banheiro revestido"
+        "Comodidades completas: fogão, forno, ventiladores e indisponibilidades",
+        "Galeria parcialmente visível: cozinha e banheiro"
       ]
     },
     "localizacao": {
       "nota": 4.5,
       "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "A localização favorece natureza e descanso em Antonina, mas não demonstra ligação prática com praia marítima ou serviços para os deslocamentos repetidos do roteiro principal.",
+      "justificativa": "A natureza e acesso à água oferecem tranquilidade, mas a localização declarada em Antonina é orientada ao lago/rio e não demonstra acesso conveniente à praia marítima ou aos serviços para as idas e voltas previstas.",
       "pontos_positivos": [
-        "Ambiente junto à natureza e acesso à água declarado",
-        "Estacionamento gratuito"
+        "Acesso ao lago declarado",
+        "Entorno de natureza"
       ],
       "pontos_negativos": [
-        "Praia e comércio sem acesso prático demonstrado"
+        "Conveniência praiana e comércio não demonstrados"
       ],
       "evidencias": [
-        "Título e descrição",
-        "Destaques: acesso ao lago e jardim",
-        "Texto complementar: endereço exato após reserva"
+        "Descrição: natureza e tranquilidade",
+        "Destaque e comodidades: acesso ao lago",
+        "Texto complementar: Antonina"
       ]
     },
     "lazer_convivencia": {
       "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Pátio coberto com churrasqueira, jardim e contato com água oferecem boa convivência ao ar livre e refeições prolongadas; área interna coletiva parece simples e condições de uso da água não estão comprovadas.",
+      "justificativa": "A varanda coberta, churrasqueira, jardim e rede permitem que as tardes no imóvel sejam parte relevante da viagem. A estrutura é rústica, mas favorece refeições e conversa; não se comprova possibilidade segura de banho no rio/lago.",
       "pontos_positivos": [
-        "Churrasqueira e pátio coberto",
-        "Quintal arborizado",
-        "Acesso ao lago declarado"
+        "Pátio coberto e móveis externos",
+        "Churrasqueira e área de jantar externa",
+        "Quintal e rede"
       ],
       "pontos_negativos": [
-        "Sala interna de aparência básica",
-        "Uso recreativo seguro da água não confirmado"
+        "Área coberta de dimensões não verificadas",
+        "Uso recreativo da água não confirmado"
       ],
       "evidencias": [
-        "Destaques do anúncio",
-        "Galeria: varanda, churrasqueira, gramado e imagens de água"
+        "Lista de comodidades: churrasqueira, rede, quintal, varanda",
+        "Galeria parcialmente visível: pátio, churrasqueira e vegetação"
       ]
     },
     "capacidade_distribuicao": {
-      "nota": 6,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Dois quartos e quatro camas declaradas podem atender cinco, com menos privacidade e um banheiro; galeria não permite conferir toda a distribuição.",
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Dois quartos e quatro camas declaradas podem atender cinco se houver leitos duplos suficientes; fotos mostram arranjos parcialmente visíveis, sem permitir confirmar todas as superfícies. Banheiro único e divisão em dois quartos implicam compartilhamento.",
       "pontos_positivos": [
-        "Dois dormitórios e quatro camas anunciadas",
-        "Cama de casal visível"
+        "Dois quartos",
+        "Quatro camas anunciadas"
       ],
       "pontos_negativos": [
-        "Banheiro único",
-        "Distribuição completa das camas não verificada"
+        "Distribuição exata dos leitos não informada",
+        "Banheiro único"
       ],
       "evidencias": [
-        "Texto complementar: sete hóspedes, dois quartos, quatro camas",
-        "Galeria: camas nos dois quartos parcialmente visíveis"
+        "Texto complementar: sete hóspedes, dois quartos e quatro camas",
+        "Galeria parcialmente visível: camas nos dois quartos"
       ]
     },
     "conservacao_estetica": {
-      "nota": 6,
+      "nota": 5.5,
       "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "Trechos dos interiores apresentam acabamento simples e aparência funcional; jardim e varanda acrescentam interesse visual, mas avisos sobrepostos impedem exame detalhado.",
+      "justificativa": "Partes observáveis indicam casa simples, de estética rural, com varanda e vegetação agradáveis. O único hóspede relata imóvel impecável, mas as sobreposições impedem verificar detalhes de manutenção.",
       "pontos_positivos": [
-        "Vegetação e jardim",
-        "Relato de imóvel impecável"
+        "Entorno verde e pátio de aspecto acolhedor",
+        "Comentário positivo de conservação/limpeza geral"
       ],
       "pontos_negativos": [
-        "Mobiliário e acabamentos internos simples"
+        "Acabamentos simples visíveis"
       ],
       "evidencias": [
         "Galeria parcialmente encoberta",
-        "Comentário de dezembro de 2025"
+        "Comentário de dezembro de 2025: lugar impecável"
       ]
     },
     "confiabilidade_anuncio": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Único comentário positivo, anfitriã responsiva e fotos parcialmente coerentes com a proposta; descrição curta não explica distribuição, limites de uso da água ou regras.",
+      "justificativa": "Anfitriã com dois anos e comunicação anunciada ágil, além de uma avaliação muito positiva. A descrição é curta e não esclarece leitos, acesso à água ou regras; não há histórico suficiente para confiança elevada.",
       "pontos_positivos": [
-        "Uma avaliação de cinco estrelas",
-        "Anfitriã responde em até uma hora, taxa 100%"
+        "Resposta anunciada de 100% em até uma hora",
+        "Uma avaliação positiva"
       ],
       "pontos_negativos": [
-        "Histórico específico de apenas uma avaliação",
+        "Apenas uma avaliação do imóvel",
         "Descrição pouco detalhada"
       ],
       "evidencias": [
         "Texto complementar: anfitriã com seis avaliações e média 4,67",
-        "Comentário: lugar impecável",
+        "Comentário do imóvel de dezembro de 2025",
         "Descrição integral"
       ]
     },
     "custo_beneficio": {
-      "nota": 6,
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 840 (R$ 168 por pessoa) deixam R$ 160 de margem e compram uma área externa interessante, mas a ausência de acesso comprovado à praia reduz o valor para esta viagem.",
+      "justificativa": "R$ 840 (R$ 168 por pessoa) deixa R$ 160 de margem. O pátio e a churrasqueira acrescentam valor para a resenha, mas a adequação ao objetivo praia e a distribuição dos leitos permanecem pouco demonstradas.",
       "pontos_positivos": [
-        "Churrasqueira e natureza",
-        "Cozinha e estacionamento"
+        "Área externa útil e churrasqueira",
+        "Margem de R$ 160"
       ],
       "pontos_negativos": [
-        "Logística de praia incerta",
-        "Conforto interno e camas pouco detalhados"
+        "Acesso praiano não comprovado",
+        "Conforto básico e possíveis gastos com deslocamento"
       ],
       "evidencias": [
-        "Total de R$ 840 para datas e grupo",
-        "Descrição e galeria"
+        "Reserva: R$ 840 para cinco e duas noites",
+        "Comodidades e galeria"
       ]
     }
   },
@@ -157,46 +157,45 @@
       "Banheiro",
       "Pátio",
       "Exterior",
-      "Paisagens com água"
+      "Imagens de natureza e água"
     ],
     "observacoes": [
-      "Pátio comprido e coberto com mesa e estrutura de churrasqueira visível.",
-      "Gramado, vegetação e imagens de água sugerem ambiente voltado à natureza.",
-      "Quartos e sala aparentam mobiliário doméstico básico."
+      "Varanda coberta com área de mesa e estrutura de churrasqueira visíveis em partes; potencial de convivência ao ar livre.",
+      "Interior de estilo doméstico simples e jardim gramado.",
+      "Fotos adicionais mostram paisagem de rio/lago, pedras e vegetação, sem comprovar que todos os pontos pertencem à propriedade."
     ],
     "limitacoes": [
-      "Avisos de tradução ocultam grande parte das fotos.",
-      "Não é possível confirmar se todas as paisagens são internas à propriedade, nem a segurança ou possibilidade de banho na água."
+      "Avisos de tradução ocultam extensas regiões, reduzindo a avaliação dos interiores.",
+      "Não é possível verificar todos os leitos, a disposição do banheiro ou limites da propriedade."
     ]
   },
   "parecer": {
-    "resumo": "Casa voltada ao descanso na natureza, com área externa atraente, mas sem logística de praia demonstrada.",
-    "experiencia_esperada": "Boa para preparar almoço e permanecer no pátio conversando; a rotina de ir e voltar da praia precisa ser esclarecida antes da escolha.",
+    "resumo": "Casa de natureza com espaço externo convidativo para a resenha, mas com conforto interno básico e logística de praia marítima não esclarecida.",
+    "experiencia_esperada": "Almoços e tardes na varanda são plausíveis; o roteiro de idas frequentes à praia depende de esclarecimento sobre deslocamentos.",
     "principais_pontos_positivos": [
-      "Pátio coberto e churrasqueira",
-      "Quintal e contato com natureza",
-      "Preço com margem"
+      "Churrasqueira",
+      "Pátio coberto",
+      "Quintal e natureza"
     ],
     "principais_pontos_negativos": [
-      "Acesso à praia não informado",
-      "Banheiro único",
-      "Histórico escasso"
+      "Água quente não oferecida",
+      "Leitos e acesso à praia não detalhados",
+      "Histórico muito curto"
     ],
     "diferenciais": [
-      "Acesso à água e jardim anunciados"
+      "Convívio externo junto à natureza"
     ],
     "riscos": [
-      "Condições de acesso e segurança junto à água desconhecidas.",
-      "Detectores não informados; câmeras externas declaradas."
+      "Confirmar condições de acesso e segurança junto à água",
+      "Detectores não informados",
+      "Checkout indefinido"
     ],
     "divergencias": [
-      "Título menciona rio, enquanto o destaque descreve lago; natureza do corpo d’água não confirmada.",
-      "Campo estruturado indica cinco hóspedes, texto complementar informa sete."
+      "Cabeçalho declara sete hóspedes, campo estruturado cinco.",
+      "Título menciona rio, destaque e comodidades mencionam lago; natureza exata do acesso não confirmada."
     ],
     "pendencias": [
-      "Confirmar praia marítima, percurso, comércio, camas, climatização, equipamentos da cozinha e horários.",
-      "Check-in flexível; checkout não capturado.",
-      "Confirmar limites da propriedade e uso das áreas junto à água."
+      "Confirmar leitos, acesso à água, praia marítima, comércio, horário de checkout e regras."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

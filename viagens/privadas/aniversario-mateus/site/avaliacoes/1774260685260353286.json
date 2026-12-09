@@ -1,0 +1,193 @@
+{
+  "airbnb_id": "1774260685260353286",
+  "titulo": "Apartamento aconchegante em Matinhos",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta exibida com botão Reservar para 08–10/01/2027, cinco hóspedes e total de R$ 940.",
+      "Capacidade anunciada comporta cinco hóspedes.",
+      "Nenhuma restrição comprovadamente incompatível com a convivência casual foi identificada."
+    ],
+    "pendencias": [
+      "Revalidar disponibilidade, total final e regras integrais de ruído e convivência."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 940,
+    "por_pessoa_brl": 188,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "estrutura_conforto": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha compacta, mas utilizável para almoço; sala estreita e um banheiro limitam o uso simultâneo. A água quente consta como indisponível e não há climatização confirmada, o que reduz o conforto após a praia e nas tardes de verão.",
+      "pontos_positivos": [
+        "Fogão, micro-ondas, geladeira e utensílios visíveis",
+        "TV e Wi-Fi"
+      ],
+      "pontos_negativos": [
+        "Água quente e ar-condicionado não oferecidos",
+        "Pouca superfície de apoio e circulação"
+      ],
+      "evidencias": [
+        "Galeria: bancada com cooktop, gavetas de utensílios, geladeira, sala conjugada e banheiro estreito",
+        "Lista de comodidades indisponíveis: água quente, ar-condicionado, itens básicos"
+      ]
+    },
+    "localizacao": {
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A localização declarada favorece ir e voltar da praia a pé e comprar ingredientes rapidamente. A via em frente é movimentada em aparência, mas não há evidência de níveis de ruído ou do trajeto real.",
+      "pontos_positivos": [
+        "Praia próxima",
+        "Mercado, distribuidora e farmácia próximos",
+        "Estacionamento anunciado"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: 400 m da praia; mercado e distribuidora a menos de 100 m; farmácia na esquina",
+        "Destaque: Praia Brava de Caiobá a cerca de 10 minutos",
+        "Galeria: fachada voltada para via urbana"
+      ]
+    },
+    "lazer_convivencia": {
+      "nota": 3.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "A sala oferece TV e pequena mesa, mas não parece permitir que cinco fiquem confortavelmente reunidos por longas tardes. A varanda funciona sobretudo como circulação, sem mobiliário coletivo visível.",
+      "pontos_positivos": [
+        "Sofá e TV",
+        "Varanda coberta"
+      ],
+      "pontos_negativos": [
+        "Área social estreita",
+        "Mesa pequena e varanda sem configuração de lazer demonstrada"
+      ],
+      "evidencias": [
+        "Galeria: sofá de poucos lugares, mesa dobrável com cadeiras e corredor externo comprido"
+      ]
+    },
+    "capacidade_distribuicao": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Dois quartos oferecem separação básica, mas as duas camas de casal aparentes não explicam a acomodação do quinto hóspede. Um único banheiro e pouca circulação nos quartos também impõem concessões.",
+      "pontos_positivos": [
+        "Dois quartos separados"
+      ],
+      "pontos_negativos": [
+        "Quinto lugar para dormir não demonstrado",
+        "Banheiro único"
+      ],
+      "evidencias": [
+        "Cabeçalho: cinco hóspedes, dois quartos, duas camas",
+        "Galeria: camas de casal aparentes nos dois quartos"
+      ]
+    },
+    "conservacao_estetica": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Acabamentos simples, pisos revestidos e móveis básicos parecem utilizáveis. A organização é razoável, embora o mobiliário e a iluminação sejam modestos; não há sinal conclusivo de deterioração grave.",
+      "pontos_positivos": [
+        "Piso e paredes laváveis",
+        "Cozinha aparentemente organizada"
+      ],
+      "pontos_negativos": [
+        "Iluminação e acabamento básicos"
+      ],
+      "evidencias": [
+        "Galeria: forro, paredes brancas, pisos cerâmicos, móveis simples e lâmpadas expostas"
+      ]
+    },
+    "confiabilidade_anuncio": {
+      "nota": 3.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A oferta tem fotografias detalhadas e descrição coerente com a cozinha, mas não há histórico de hóspedes e a taxa de resposta de 20% com demora de dias é uma fragilidade concreta para resolver dúvidas antes da viagem.",
+      "pontos_positivos": [
+        "Fotos de utensílios e ambientes"
+      ],
+      "pontos_negativos": [
+        "Anfitrião responde pouco e lentamente",
+        "Acomodação do quinto hóspede pouco esclarecida"
+      ],
+      "evidencias": [
+        "Texto complementar: sem avaliações; anfitrião há dois meses; 20% de resposta; alguns dias ou mais"
+      ]
+    },
+    "custo_beneficio": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "R$ 940 (R$ 188 por pessoa) compra uma base muito conveniente para a praia, mas sobra apenas R$ 60 no teto e há limitações expressivas no conforto, no banho e na convivência. O valor é defensável pela localização, sem vantagem ampla.",
+      "pontos_positivos": [
+        "Localização prática para reduzir deslocamentos"
+      ],
+      "pontos_negativos": [
+        "Margem pequena no orçamento",
+        "Conforto e quinto leito a esclarecer"
+      ],
+      "evidencias": [
+        "Reserva: total R$ 940 para cinco e duas noites",
+        "Descrição e galeria: praia próxima, sala compacta e duas camas"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar/jantar",
+      "Cozinha",
+      "Dois quartos aparentes",
+      "Banheiro",
+      "Varanda de circulação",
+      "Fachada"
+    ],
+    "observacoes": [
+      "Cozinha com vários utensílios fotografados e bancada curta.",
+      "Mesa e sofá ocupam boa parte da sala conjugada.",
+      "Varanda estreita voltada à rua; pouco potencial demonstrado para reuniões."
+    ],
+    "limitacoes": [
+      "Captura reduzida dificulta verificar ventilação, condição fina dos móveis e eventual cama extra.",
+      "Fotos repetem ângulos; não permitem contar lugares de dormir além dos visíveis."
+    ]
+  },
+  "parecer": {
+    "resumo": "Base de praia muito prática, com estrutura doméstica limitada e pouca área de resenha.",
+    "experiencia_esperada": "Facilita comprar alimentos, preparar almoço e retornar da praia a pé; tardes no apartamento tendem a ser apertadas e a acomodação do quinto hóspede precisa ser esclarecida.",
+    "principais_pontos_positivos": [
+      "Proximidade declarada do mar e comércio",
+      "Cozinha equipada nas fotos",
+      "Dois quartos"
+    ],
+    "principais_pontos_negativos": [
+      "Sala pequena",
+      "Água quente não oferecida",
+      "Quinto leito não demonstrado",
+      "Comunicação do anfitrião fraca"
+    ],
+    "diferenciais": [
+      "Comércio a menos de 100 m segundo a descrição"
+    ],
+    "riscos": [
+      "Demora em obter suporte",
+      "Detectores de fumaça e CO não informados",
+      "Possível desconforto térmico"
+    ],
+    "divergencias": [
+      "Capacidade anunciada de cinco, mas duas camas de casal aparentes; quinto lugar não esclarecido."
+    ],
+    "pendencias": [
+      "Confirmar quinto leito, ventilação, banho quente, roupa de cama e ruído da rua.",
+      "Confirmar regras integrais, taxas e disponibilidade."
+    ]
+  },
+  "metodologia_version": "mateus-1.0.0"
+}

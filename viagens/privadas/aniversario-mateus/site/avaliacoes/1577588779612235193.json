@@ -1,0 +1,188 @@
+{
+  "airbnb_id": "1577588779612235193",
+  "titulo": "casa de 4 patas. Tradução ativada",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta de duas noites para cinco hóspedes, de 08/01 a 10/01/2027, exibida com botão Reservar e total de R$ 884.",
+      "Nenhuma restrição de uso casual comprovadamente incompatível nas informações capturadas."
+    ],
+    "pendencias": [
+      "Reconfirmar disponibilidade e total final; regras integrais de ruído e utilização não capturadas."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 884,
+    "por_pessoa_brl": 176.8,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "estrutura_conforto": {
+      "nota": 4.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Cozinha, refrigerador e Wi-Fi oferecem base funcional, e um hóspede descreve a casa como confortável. Entretanto, água quente e itens básicos não são oferecidos e a configuração de cozinha, mobiliário e ventilação é impossível de verificar.",
+      "pontos_positivos": [
+        "Cozinha e refrigerador declarados",
+        "Relato de conforto",
+        "Wi-Fi"
+      ],
+      "pontos_negativos": [
+        "Água quente e itens básicos indisponíveis",
+        "Ar-condicionado não oferecido, alternativas térmicas desconhecidas"
+      ],
+      "evidencias": [
+        "Lista de comodidades e indisponíveis",
+        "Comentário de julho de 2026: casa confortável"
+      ]
+    },
+    "localizacao": {
+      "nota": 3.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A localização em Morretes e o acesso ao centro favorecem passeio urbano e natureza, não a rotina de praia com retornos frequentes. Não há acesso a praia marítima demonstrado e seria necessário organizar deslocamentos específicos.",
+      "pontos_positivos": [
+        "Centro próximo segundo hóspede",
+        "Praça Rocha Pombo a cerca de 10 minutos a pé segundo destaque"
+      ],
+      "pontos_negativos": [
+        "Base em Morretes sem acesso prático à praia demonstrado"
+      ],
+      "evidencias": [
+        "Texto complementar: Morretes, Paraná",
+        "Destaque sobre praça e comentário de julho sobre centro"
+      ]
+    },
+    "lazer_convivencia": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Pátio junto ao riacho, TV e Wi-Fi sugerem alternativas de convivência e descanso. Não há como verificar assentos, cobertura, privacidade ou espaço suficiente para os cinco.",
+      "pontos_positivos": [
+        "Pátio junto ao riacho descrito",
+        "TV e Wi-Fi declarados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral e destaque: café junto ao riacho",
+        "Comodidades: TV e Wi-Fi"
+      ]
+    },
+    "capacidade_distribuicao": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Duas camas fixas abrigam três pessoas; os outros dois precisam de colchões extras e/ou sofá-cama. Há dois quartos, mas o uso da sala para dormir pode restringir a convivência e um banheiro concentra os banhos.",
+      "pontos_positivos": [
+        "Dois quartos",
+        "Sofá-cama e colchões extras declarados"
+      ],
+      "pontos_negativos": [
+        "Apenas três lugares fixos em camas convencionais",
+        "Possível uso da sala como dormitório",
+        "Um banheiro"
+      ],
+      "evidencias": [
+        "Distribuição de camas no texto complementar: solteiro, casal, sofá-cama e dois colchões extras"
+      ]
+    },
+    "conservacao_estetica": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Um relato descreve a casa como bonita e confortável e a nota de limpeza é 4,8. São indícios favoráveis de cuidado, mas não substituem a inspeção visual de móveis, acabamento e conservação.",
+      "pontos_positivos": [
+        "Relato de casa bonita e confortável",
+        "Limpeza 4,8"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentário de julho de 2026",
+        "Texto complementar: limpeza 4,8"
+      ]
+    },
+    "confiabilidade_anuncio": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A anfitriã Superhost possui histórico amplo e comentários elogiosos sobre atendimento, porém o imóvel tem apenas quatro avaliações, uma delas de três estrelas sem texto disponível. A galeria vazia é falha da captura, não evidência contra o anúncio.",
+      "pontos_positivos": [
+        "Superhost há quatro anos",
+        "106 avaliações da anfitriã, média 4,89",
+        "Resposta 100% em até uma hora"
+      ],
+      "pontos_negativos": [
+        "Imóvel com quatro avaliações e média 4,5",
+        "Uma avaliação de três estrelas sem comentário capturado",
+        "Exatidão 4,5"
+      ],
+      "evidencias": [
+        "Texto complementar: distribuição 75% cinco estrelas e 25% três estrelas, notas por categoria",
+        "Dois comentários capturados, ambos de cinco estrelas"
+      ]
+    },
+    "custo_beneficio": {
+      "nota": 4,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os R$ 884 deixam somente R$ 116 do teto e pagam uma experiência mais voltada a natureza e centro histórico do que à praia. A necessidade de deslocamentos e as concessões para dormir e tomar banho enfraquecem a oferta para o cenário principal.",
+      "pontos_positivos": [
+        "Preço dentro do teto",
+        "Pátio e cozinha declarados"
+      ],
+      "pontos_negativos": [
+        "Margem de R$ 116",
+        "Logística de praia não demonstrada",
+        "Água quente não oferecida"
+      ],
+      "evidencias": [
+        "Reserva: R$ 884, R$ 176,80 por pessoa",
+        "Localização em Morretes, descrição e comodidades"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": false,
+    "ambientes_identificados": [],
+    "observacoes": [
+      "Captura examinada: página vazia, com botão de reserva e rodapé, sem fotografias do imóvel."
+    ],
+    "limitacoes": [
+      "Embora o JSON registre sete fotos, nenhuma imagem do imóvel está visível na galeria anexada.",
+      "Não foi possível realizar inspeção visual dos ambientes."
+    ]
+  },
+  "parecer": {
+    "resumo": "Base de natureza em Morretes, pouco alinhada à rotina de praia frequente.",
+    "experiencia_esperada": "Pode proporcionar descanso e convivência tranquila junto ao riacho, mas não há evidência de logística conveniente para alternar praia e almoço no imóvel.",
+    "principais_pontos_positivos": [
+      "Anfitriã experiente",
+      "Pátio junto ao riacho declarado",
+      "Proximidade do centro de Morretes"
+    ],
+    "principais_pontos_negativos": [
+      "Acesso à praia não demonstrado",
+      "Colchões extras ou sofá-cama",
+      "Água quente indisponível"
+    ],
+    "diferenciais": [
+      "Cenário de natureza e riacho declarado"
+    ],
+    "riscos": [
+      "Corpo d’água próximo e ausência declarada de alarme de fumaça",
+      "Deslocamentos para praia potencialmente onerosos em tempo",
+      "Incerteza sobre estrutura visual"
+    ],
+    "divergencias": [
+      "JSON informa sete fotos capturadas, mas a galeria fornecida está vazia; falha de extração sem penalização direta na confiabilidade."
+    ],
+    "pendencias": [
+      "Obter galeria funcional",
+      "Confirmar distância e acesso à praia marítima, assentos, equipamentos de cozinha, ventilação, banho e roupa de cama",
+      "Confirmar regras integrais e disponibilidade atual."
+    ]
+  },
+  "metodologia_version": "mateus-1.0.0"
+}

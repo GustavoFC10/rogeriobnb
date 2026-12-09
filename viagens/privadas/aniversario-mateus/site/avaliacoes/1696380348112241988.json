@@ -5,13 +5,12 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Total de R$ 940.00 para cinco hóspedes e duas noites exibido na página individual; dentro do teto.",
-      "Oferta de reserva exibida para 08–10/01/2027; capacidade anunciada comporta cinco.",
-      "Não há restrição comprovadamente incompatível com a convivência casual."
+      "Oferta de reserva para cinco hóspedes, 08/01 a 10/01/2027, total de R$ 940 confirmado na página.",
+      "Nenhuma restrição capturada comprova incompatibilidade com almoço e convivência casual dos cinco."
     ],
     "pendencias": [
-      "Revalidar oferta e preço final",
-      "Confirmar regras integrais e condições de banho/itens básicos"
+      "Reconfirmar disponibilidade e total final antes de reservar.",
+      "Consultar regras integrais e horários de silêncio não capturados."
     ]
   },
   "preco_considerado": {
@@ -25,186 +24,171 @@
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Cozinha organizada e equipada visualmente, com bancada útil ao preparo de refeições. Sala tem assentos limitados e há apenas um banheiro; ausência declarada de água quente e itens básicos reduz a praticidade.",
+      "justificativa": "Cozinha com bancada e armários aproveita bem o espaço, mas a sala e o balcão têm poucos lugares para cinco. Chuveiro externo ajuda após a praia; água quente não consta como oferecida.",
       "pontos_positivos": [
-        "Cozinha com armários, pia, fogão e bancada",
-        "Wi-Fi e TV",
-        "Chuveiro externo declarado"
+        "Cozinha funcional visível, fogão e geladeira aparentes",
+        "Chuveiro externo e TV"
       ],
       "pontos_negativos": [
-        "Água quente e itens básicos indisponíveis",
-        "Poucos assentos confortáveis na sala",
-        "Climatização não esclarecida"
+        "Água quente não inclusa",
+        "Sem ar-condicionado; conforto térmico não comprovado",
+        "Balcão com poucos assentos"
       ],
       "evidencias": [
-        "Galeria: cozinha com bancada e banquetas, sala com poltronas, banheiro",
-        "Texto complementar: cozinha completa, água quente e itens básicos indisponíveis"
+        "Galeria: cozinha em L, banquetas, banheiro e sala",
+        "Comodidades integrais e descrição"
       ]
     },
     "localizacao": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": true,
-      "justificativa": "Caminhada declarada de vinte minutos até a Praia do Leste permite ir a pé, mas repetidas idas e voltas são menos espontâneas, especialmente com sol e pertences. Serviços próximos não foram detalhados.",
+      "justificativa": "Vinte minutos a pé da Praia do Leste é distância utilizável, mas torna retornos frequentes para almoço e banho menos espontâneos. Comércio não localizado.",
       "pontos_positivos": [
-        "Acesso caminhável declarado",
-        "Vizinhança tranquila segundo anfitriã"
+        "Praia acessível a pé",
+        "Vizinhança tranquila segundo descrição"
       ],
       "pontos_negativos": [
-        "Vinte minutos por trecho até a praia",
-        "Comércio e trajeto exato não verificados"
+        "Caminhada de ida e volta relevante para a rotina"
       ],
       "evidencias": [
-        "Texto complementar e destaque: 20 minutos a pé da Praia do Leste",
-        "Descrição integral: vizinhança calma"
+        "Destaque do anúncio: 20 minutos a pé da Praia do Leste",
+        "Descrição da vizinhança"
       ]
     },
     "lazer_convivencia": {
-      "nota": 5,
+      "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Cozinha com bancada integra parte da convivência e a TV e Wi-Fi permitem descanso. A sala parece pouco equipada para cinco reunidos e o exterior pavimentado não demonstra área de lazer dedicada.",
+      "justificativa": "Sala, TV e cozinha integrada permitem convivência casual, porém a mobília coletiva é modesta e a área externa mostrada não está configurada como lazer.",
       "pontos_positivos": [
-        "Bancada com banquetas",
         "TV e Wi-Fi",
-        "Pátio pavimentado"
+        "Balcão integrado à cozinha"
       ],
       "pontos_negativos": [
-        "Assentos de sala limitados",
-        "Área externa pouco equipada nas imagens"
+        "Assentos coletivos limitados",
+        "Pátio frontal predominantemente de circulação"
       ],
       "evidencias": [
-        "Galeria: cozinha, sala com poltronas e pátio frontal",
-        "Texto complementar: Wi-Fi e TV"
+        "Galeria: sala, cozinha e exterior pavimentado"
       ]
     },
     "capacidade_distribuicao": {
-      "nota": 6.5,
-      "confianca": "alto",
+      "nota": 6,
+      "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Casal e dois beliches acomodam cinco sem colchão extra obrigatório. O quarto de beliches concentra pessoas e objetos, com circulação restrita; banheiro único limita o uso simultâneo.",
+      "justificativa": "Cama de casal e dois beliches oferecem seis lugares sem colchão extra se houver compartilhamento; o dormitório coletivo apertado e o único banheiro restringem privacidade e circulação.",
       "pontos_positivos": [
         "Dois quartos",
-        "Cama de casal e quatro lugares em beliches",
-        "Colchão extra declarado"
+        "Leitos fixos suficientes"
       ],
       "pontos_negativos": [
-        "Quarto de beliches com objetos armazenados",
-        "Banheiro único"
+        "Beliches concentram pessoas num quarto com objetos armazenados",
+        "Um banheiro"
       ],
       "evidencias": [
-        "Galeria: casal e dois beliches, objetos de praia guardados no quarto",
-        "Texto complementar: casal e colchão extra no quarto 1, dois beliches no quarto 2"
+        "Texto complementar: casal, colchão extra e dois beliches",
+        "Galeria dos quartos e banheiro"
       ]
     },
     "conservacao_estetica": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Cozinha e quarto de casal têm decoração doméstica agradável e organização razoável. O segundo quarto tem objetos acumulados e aparência utilitária, mas não demonstra deterioração generalizada.",
+      "justificativa": "Cozinha organizada, decoração temática e quarto de casal bem apresentado; quarto de beliches tem armazenamento desordenado, reduzindo a sensação de cuidado.",
       "pontos_positivos": [
-        "Cozinha visualmente organizada",
-        "Quarto de casal decorado",
-        "Banheiro revestido"
+        "Acabamentos cerâmicos funcionais",
+        "Decoração de praia na cozinha"
       ],
       "pontos_negativos": [
-        "Quarto de beliches parcialmente usado para armazenamento",
-        "Acabamentos simples"
+        "Objetos acumulados no segundo quarto"
       ],
       "evidencias": [
-        "Galeria: cozinha com decoração, quarto de casal, beliches e banheiro"
+        "Galeria: quarto de casal, beliches, banheiro, cozinha"
       ]
     },
     "confiabilidade_anuncio": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Fotos corroboram boa parte da descrição e horários são claros, mas não há avaliações e a resposta pode levar vários dias. A falta de histórico não comprova problemas, porém dificulta resolver dúvidas antes da reserva.",
+      "justificativa": "Fotos sustentam a descrição básica, mas não há avaliações e a anfitriã costuma responder em alguns dias ou mais, dificultando esclarecer dúvidas.",
       "pontos_positivos": [
-        "Fotos corroboram cozinha e camas",
-        "Horários definidos"
+        "Galeria mostra cozinha, camas e banheiro"
       ],
       "pontos_negativos": [
-        "Sem avaliações da unidade",
-        "Tempo de resposta de alguns dias ou mais",
-        "Regras integrais não capturadas"
+        "Sem avaliações",
+        "Resposta potencialmente demorada"
       ],
       "evidencias": [
-        "Texto complementar: ainda não tem avaliações; anfitriã há seis meses e resposta em alguns dias ou mais",
-        "Galeria: cozinha e distribuição de camas"
+        "Texto complementar: seis meses hospedando, nenhuma avaliação e resposta em alguns dias ou mais"
       ]
     },
     "custo_beneficio": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Por R$ 940 a cozinha e o checkout tardio são convenientes, porém o grupo recebe estrutura social básica, caminhada de vinte minutos e falta de água quente e itens essenciais. A pequena folga não compensa claramente essas concessões.",
+      "justificativa": "R$ 940 (R$ 188 por pessoa) consome 94% do teto para uma casa funcional mas com lazer limitado, caminhada de 20 minutos até a praia e concessões de banho.",
       "pontos_positivos": [
-        "Cozinha adequada",
-        "Check-in 10h e checkout 14h",
-        "Camas suficientes"
+        "Cozinha e horários de estadia favoráveis"
       ],
       "pontos_negativos": [
-        "Apenas R$ 60 de folga",
-        "Itens básicos e água quente não oferecidos",
-        "Lazer pouco estruturado"
+        "Somente R$ 60 de margem",
+        "Estrutura coletiva pouco diferenciada"
       ],
       "evidencias": [
-        "Reserva: R$ 940 e R$ 188 por pessoa",
-        "Texto complementar: horários, indisponibilidades e praia a 20 minutos"
+        "Total confirmado R$ 940",
+        "Praia a 20 minutos a pé; checkout 14h"
       ]
     }
   },
   "analise_visual": {
     "galeria_analisada": true,
     "ambientes_identificados": [
-      "Dois quartos",
+      "Quarto de casal",
+      "Quarto com beliches",
       "Banheiro",
-      "Exterior e pátio",
-      "Sala de estar",
-      "Cozinha e bancada"
+      "Sala",
+      "Cozinha",
+      "Pátio frontal"
     ],
     "observacoes": [
-      "Quarto de casal com decoração doméstica",
-      "Segundo quarto com beliches e objetos de praia guardados",
-      "Cozinha compacta com boa organização e bancada de refeições",
-      "Sala com TV e poucas poltronas visíveis"
+      "Cozinha compacta com armários, bancada e banquetas; não se vê mesa para cinco.",
+      "Quarto coletivo concentra camas e objetos; quarto de casal parece mais organizado.",
+      "Pátio pavimentado e fachada simples."
     ],
     "limitacoes": [
-      "Mosaico longo com detalhes reduzidos",
-      "Não se verifica funcionamento dos equipamentos, chuveiro externo ou conforto térmico",
-      "Foto de placa/caminho não comprova trajeto de praia"
+      "Mosaico longo de resolução limitada e alguns botões sobrepostos.",
+      "Chuveiro externo, ventilação efetiva e estacionamento autorizado não verificados."
     ]
   },
   "parecer": {
-    "resumo": "Casa funcional para refeições e descanso, com horários favoráveis, mas pouco lazer próprio e valor próximo do teto.",
-    "experiencia_esperada": "Permite almoço e retorno para banho e arrumação no domingo graças ao checkout até 14h, embora a caminhada à praia e o banho sem água quente declarada sejam concessões.",
+    "resumo": "Casa básica para praia, com cozinha aproveitável e horários generosos, mas pouca folga financeira.",
+    "experiencia_esperada": "Almoços possíveis e descanso simples; idas e voltas a pé exigem organização.",
     "principais_pontos_positivos": [
-      "Cozinha organizada",
-      "Leitos suficientes",
-      "Check-in cedo e checkout tarde"
+      "Cozinha equipada",
+      "Chuveiro externo",
+      "Checkout até 14h"
     ],
     "principais_pontos_negativos": [
-      "Ausência declarada de água quente e itens básicos",
-      "Pouco espaço coletivo confortável",
-      "Sem avaliações"
+      "Água quente não oferecida",
+      "Um banheiro e beliches",
+      "Pouco lazer estruturado"
     ],
     "diferenciais": [
-      "Janela de permanência ampla, das 10h de sexta até 14h de domingo conforme anúncio"
+      "Check-in após 10h e checkout até 14h"
     ],
     "riscos": [
-      "Resposta lenta da anfitriã pode dificultar confirmação de detalhes",
-      "Detectores não informados",
-      "Conforto térmico desconhecido"
+      "Anúncio sem avaliações e resposta demorada.",
+      "Detectores não informados."
     ],
     "divergencias": [
-      "Campo normalizado registra uma cama e cinco hóspedes, mas cabeçalho informa cinco camas e seis hóspedes; descrição, distribuição detalhada e fotos corroboram casal e dois beliches"
+      "Campo camas_total=1 diverge do texto de cinco camas e da distribuição/fotos; foram priorizados os leitos descritos.",
+      "Capacidade normalizada cinco refere-se à consulta; texto anuncia seis."
     ],
     "pendencias": [
-      "Confirmar condição de banho e itens a levar",
-      "Confirmar trajeto até Praia do Leste e estacionamento",
-      "Confirmar ventilação e regras de convivência",
-      "Revalidar oferta e total final"
+      "Confirmar água quente, ventilação, estacionamento, mercado e percurso à praia.",
+      "Confirmar assentos para cinco e regras de ruído.",
+      "Não há dados de acesso a embarque da Ilha do Mel que sustentem a etiqueta de base econômica; cenário especial não aplicado."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

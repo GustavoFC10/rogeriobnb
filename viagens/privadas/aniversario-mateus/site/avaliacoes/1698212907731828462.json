@@ -5,13 +5,12 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Oferta de reserva habilitada para 08–10/01/2027, cinco hóspedes e duas noites.",
-      "Total exibido de R$ 746, abaixo do teto de R$ 1.000.",
-      "Capacidade anunciada permite cinco pessoas; nenhuma restrição capturada comprova incompatibilidade com convivência casual."
+      "Oferta de reserva para cinco hóspedes, 08/01 a 10/01/2027, total de R$ 746 confirmado na página.",
+      "Nenhuma restrição capturada comprova incompatibilidade com almoço e convivência casual dos cinco."
     ],
     "pendencias": [
-      "Confirmar configuração das camas.",
-      "Confirmar preço final, disponibilidade atual e regras integrais de ruído e visitantes."
+      "Reconfirmar disponibilidade e total final antes de reservar.",
+      "Consultar regras integrais e horários de silêncio não capturados."
     ]
   },
   "preco_considerado": {
@@ -22,174 +21,179 @@
   },
   "criterios": {
     "estrutura_conforto": {
-      "nota": 5,
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": true,
-      "justificativa": "A cabana oferece o essencial para uma estadia simples, mas a sala estreita, o mobiliário básico e o banheiro único limitam o uso simultâneo. Ventiladores ajudam; a cozinha completa é declarada, sem demonstração visual.",
+      "justificativa": "Cabana de construção simples com ventiladores, cozinha completa declarada e água quente. A sala é modesta e os pisos e divisórias rústicos sugerem conforto funcional, não sofisticado.",
       "pontos_positivos": [
-        "Cozinha declarada, Wi-Fi e lavanderia",
-        "Ventiladores visíveis",
-        "Garagem declarada"
+        "Cozinha com fogão, forno e utensílios",
+        "Ventiladores, mosquiteiro e água quente"
       ],
       "pontos_negativos": [
-        "Sala compacta para cinco",
-        "Um banheiro"
+        "Sala com pouco mobiliário coletivo",
+        "Sem TV e sem ar-condicionado"
       ],
       "evidencias": [
-        "Descrição integral; galeria da sala e dos quartos; texto complementar"
+        "Galeria: sofá, divisórias de madeira e piso de cimento",
+        "Comodidades e descrição",
+        "Avaliação de novembro elogia conforto e limpeza"
       ]
     },
     "localizacao": {
-      "nota": 4.5,
-      "confianca": "baixo",
+      "nota": 5,
+      "confianca": "medio",
       "provisorio": true,
-      "justificativa": "O acesso declarado ao centro e a serviços favorece compras, mas não demonstra facilidade de ir e voltar de uma praia de banho. O contexto de mata favorece descanso, não necessariamente a rotina costeira pretendida.",
+      "justificativa": "Proximidade declarada do centro, comércio e Ponta da Pita oferece utilidade, mas não há acesso comprovado a praia adequada à rotina balneária. A localização privilegia sossego.",
       "pontos_positivos": [
-        "Oito minutos do centro, segundo anfitrião",
-        "Mercados e restaurantes declarados nas proximidades",
-        "Ponta da Pita nas proximidades"
+        "Mercados, farmácia e restaurantes declarados próximos",
+        "Oito minutos do centro",
+        "Garagem"
       ],
       "pontos_negativos": [
-        "Acesso prático a praia de banho não demonstrado"
+        "Acesso a praia marítima não demonstrado"
       ],
       "evidencias": [
-        "Descrição: Itapema, próximo à Ponta da Pita; oito minutos do centro, sem modalidade especificada"
+        "Descrição: Itapema, próximo à Ponta da Pita, oito minutos do centro",
+        "Hóspedes relatam tranquilidade"
       ]
     },
     "lazer_convivencia": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "O quintal privativo arborizado proporciona espaço e privacidade para conversa ao ar livre, mas a galeria não mostra uma área mobiliada capaz de reunir cinco pessoas confortavelmente, e a sala é pequena.",
+      "justificativa": "Quintal privativo arborizado e varanda permitem conversar e descansar ao ar livre. A sala pequena e a ausência de TV reduzem opções de convivência interna em chuva.",
       "pontos_positivos": [
-        "Quintal privativo amplo",
-        "Pátio ou varanda privativa declarada",
-        "Contato com a natureza"
+        "Quintal privativo e mata preservada",
+        "Varanda privativa"
       ],
       "pontos_negativos": [
-        "Poucos assentos internos visíveis",
-        "Área externa de convivência equipada não demonstrada"
+        "Sala com sofá de capacidade limitada",
+        "Sem TV"
       ],
       "evidencias": [
-        "Fotos externas com gramado e árvores; descrição de mais de 2 mil m² de mata; sala com sofá"
+        "Descrição: mais de 2 mil m² de mata preservada",
+        "Comodidades: varanda privativa",
+        "Galeria do quintal e sala"
       ]
     },
     "capacidade_distribuicao": {
-      "nota": 5.5,
+      "nota": 6,
       "confianca": "medio",
       "provisorio": true,
-      "justificativa": "Três dormitórios permitem separar o grupo, mas a configuração fotografada e a listagem de camas deixam incerto se o quinto precisa ocupar o sofá-cama. Um banheiro e divisórias aparentemente leves reduzem a praticidade e privacidade.",
+      "justificativa": "Três quartos são uma vantagem de privacidade, mas há divergência na quantidade de camas de solteiro: seguindo o quadro de camas, a quinta pessoa usa a sala. Um banheiro atende todo o grupo.",
       "pontos_positivos": [
-        "Três dormitórios",
+        "Três quartos",
         "Sofá-cama declarado"
       ],
       "pontos_negativos": [
-        "Um banheiro",
         "Possível uso da sala para dormir",
-        "Isolamento entre quartos não demonstrado"
+        "Banheiro único"
       ],
       "evidencias": [
-        "Tour: dois quartos com cama de solteiro, um de casal; descrição menciona uma cama de solteiro adicional"
+        "Quadro: duas camas de solteiro no total e uma de casal",
+        "Descrição: três camas de solteiro no total",
+        "Galeria: quartos e sofá"
       ]
     },
     "conservacao_estetica": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "O acabamento rústico em madeira e piso de cimento é simples, com iluminação básica e mobiliário heterogêneo. As imagens não comprovam deterioração grave e um hóspede elogia a limpeza.",
+      "justificativa": "Acabamentos de madeira e cimento são muito simples, com iluminação e móveis desiguais. A rusticidade não equivale a sujeira: avaliação recente elogia limpeza.",
       "pontos_positivos": [
-        "Estética de cabana coerente",
-        "Limpeza elogiada"
+        "Ambiente rústico coerente com a mata",
+        "Relato de casa limpa e cheirosa"
       ],
       "pontos_negativos": [
-        "Acabamento e iluminação modestos"
+        "Acabamentos básicos e aparência pouco refinada"
       ],
       "evidencias": [
-        "Galeria: paredes de madeira, piso de cimento, móveis simples; avaliação de novembro elogia limpeza"
+        "Galeria: piso de cimento, divisórias e móveis simples",
+        "Comentário de novembro de 2026"
       ]
     },
     "confiabilidade_anuncio": {
       "nota": 6.5,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "O histórico pequeno é favorável, com limpeza e atendimento bem avaliados. A divergência na descrição das camas e a falta de visão da cozinha e banheiro reduzem a precisão sobre o uso por cinco.",
+      "provisorio": false,
+      "justificativa": "Cinco avaliações positivas sobre descanso e limpeza, com anfitrião responsivo. A inconsistência na distribuição das camas exige confirmação, mas não prova má-fé.",
       "pontos_positivos": [
         "4,8/5 em cinco avaliações",
-        "Preferido dos hóspedes",
-        "Dois relatos positivos; resposta em até uma hora"
+        "Resposta em até uma hora"
       ],
       "pontos_negativos": [
-        "Histórico curto",
-        "Distribuição de camas inconsistente"
+        "Distribuição de camas divergente"
       ],
       "evidencias": [
-        "Texto complementar: 80% cinco estrelas, 20% quatro; comentários de setembro e novembro; descrição e tour"
+        "Cinco comentários capturados",
+        "Descrição integral e quadro de camas"
       ]
     },
     "custo_beneficio": {
-      "nota": 5.5,
+      "nota": 6,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "R$ 746 (R$ 149,20 por pessoa) deixa R$ 254 de margem, mas a estrutura simples e a logística de praia indefinida limitam o benefício para esta viagem. O quintal e a privacidade sustentam algum valor.",
+      "provisorio": false,
+      "justificativa": "R$ 746 (R$ 149,20 por pessoa) deixa R$ 254 de margem e oferece três quartos e privacidade, mas a simplicidade interna e a logística de praia indefinida limitam a vantagem.",
       "pontos_positivos": [
-        "Margem orçamentária de R$ 254",
-        "Quintal privativo"
+        "Boa folga orçamentária",
+        "Quintal privativo e cozinha declarada"
       ],
       "pontos_negativos": [
         "Possíveis deslocamentos adicionais",
-        "Conforto coletivo básico"
+        "Conforto simples"
       ],
       "evidencias": [
-        "Total capturado de R$ 746; galeria e descrição de localização"
+        "Total confirmado R$ 746",
+        "Descrição e galeria"
       ]
     }
   },
   "analise_visual": {
     "galeria_analisada": true,
     "ambientes_identificados": [
-      "Sala de estar",
-      "Quarto 1",
-      "Quarto 2",
-      "Quarto 3",
-      "Exterior e quintal"
+      "Sala",
+      "Três quartos",
+      "Exterior arborizado",
+      "Área de acesso e estacionamento aparente"
     ],
     "observacoes": [
-      "Sofá e ventilador na sala de circulação limitada.",
-      "Quartos com piso de cimento, divisórias de madeira e iluminação simples.",
-      "Quintal arborizado com áreas de gramado e acesso de veículo."
+      "Piso de cimento, paredes de madeira e ventiladores portáteis caracterizam hospedagem simples.",
+      "Quartos de solteiro compactos; quarto de casal com bancada junto à janela.",
+      "Exterior amplo e vegetado, sem mobiliário coletivo relevante claramente visível."
     ],
     "limitacoes": [
-      "Cozinha e banheiro não fotografados.",
-      "Não é possível confirmar isolamento acústico, condição dos colchões ou a cama adicional."
+      "Cozinha e banheiro não mostrados; sofá-cama não aparece aberto.",
+      "Fotos de quartos repetidas ou associadas a mais de uma seção dificultam confirmar número exato de leitos."
     ]
   },
   "parecer": {
-    "resumo": "Cabana rústica e reservada, mais convincente para descanso na natureza do que para uma rotina de idas frequentes à praia.",
-    "experiencia_esperada": "Almoços podem ser preparados na cozinha anunciada, e tardes tranquilas no quintal são plausíveis; a sala e o banheiro único exigem organização do grupo.",
+    "resumo": "Cabana econômica e reservada para descanso, com logística de praia incerta.",
+    "experiencia_esperada": "Boa para conversas tranquilas no quintal e repouso, com concessões de conforto interno.",
     "principais_pontos_positivos": [
-      "Privacidade e natureza",
       "Três quartos",
-      "Boa recepção nos relatos"
+      "Privacidade e natureza",
+      "Cozinha completa declarada"
     ],
     "principais_pontos_negativos": [
-      "Acesso à praia não demonstrado",
-      "Área coletiva interna pequena",
-      "Banheiro único"
+      "Possível hóspede dormindo na sala",
+      "Banheiro único",
+      "Praia não comprovada"
     ],
     "diferenciais": [
-      "Quintal privativo ligado a mata preservada"
+      "Mata privativa e localização próxima ao centro de Antonina"
     ],
     "riscos": [
-      "Quinto lugar de dormir incerto",
-      "Calor de verão não avaliado diretamente",
-      "Detectores não informados no anúncio"
+      "Detectores não informados.",
+      "Possível dependência de carro para praia."
     ],
     "divergencias": [
-      "Descrição menciona três camas de solteiro no total, mas a listagem apresenta duas; texto público informa seis hóspedes e campo normalizado cinco (consulta)."
+      "Descrição indica três camas de solteiro, quadro indica duas; não foi assumido o leito adicional.",
+      "Texto anuncia seis hóspedes, campo normalizado cinco."
     ],
     "pendencias": [
-      "Confirmar camas, cozinha, banheiro, acesso à praia e regras de silêncio.",
-      "Check-in após 14h e checkout antes de 13h; flexibilidade anunciada depende de acordo."
+      "Confirmar camas, cozinha, banheiro, praia de banho e percurso.",
+      "Confirmar horários flexíveis anunciados; checkout padrão antes das 13h.",
+      "Não há dados de acesso a embarque da Ilha do Mel que sustentem a etiqueta de base econômica; cenário especial não aplicado."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

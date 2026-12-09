@@ -5,13 +5,12 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Total de R$ 928.00 para cinco hóspedes e duas noites exibido na página individual; dentro do teto.",
-      "Oferta de reserva exibida para 08–10/01/2027; capacidade anunciada comporta cinco.",
-      "Não há restrição comprovadamente incompatível com a convivência casual."
+      "Oferta de reserva para cinco hóspedes, 08/01 a 10/01/2027, total de R$ 928 confirmado na página.",
+      "Nenhuma restrição capturada comprova incompatibilidade com almoço e convivência casual dos cinco."
     ],
     "pendencias": [
-      "Revalidar oferta e preço final",
-      "Confirmar regras integrais e horários das áreas compartilhadas"
+      "Reconfirmar disponibilidade e total final antes de reservar.",
+      "Consultar regras integrais e horários de silêncio não capturados."
     ]
   },
   "preco_considerado": {
@@ -23,138 +22,122 @@
   "criterios": {
     "estrutura_conforto": {
       "nota": 5.5,
-      "confianca": "baixo",
+      "confianca": "medio",
       "provisorio": true,
-      "justificativa": "Chalé com infraestrutura doméstica declarada e sala de madeira acolhedora, suficiente em princípio para estadia curta. Mesa de quatro lugares aparentes e falta de imagens de cozinha e banheiro impedem confirmar conforto coletivo.",
+      "justificativa": "Cozinha declarada bem equipada permite almoços, mas a sala compacta e os assentos limitam o conforto simultâneo. Ventilador e sombra ajudam; água quente consta como não inclusa.",
       "pontos_positivos": [
-        "Cozinha e refrigerador declarados",
-        "Wi-Fi e TV",
-        "Estacionamento gratuito"
+        "Fogão, forno, micro-ondas e utensílios",
+        "Ventilador de teto e Wi-Fi"
       ],
       "pontos_negativos": [
-        "Mesa aparenta quatro assentos",
-        "Conforto térmico e equipamentos da cozinha não verificados"
+        "Mesa aparentemente para quatro",
+        "Água quente não oferecida; sem ar-condicionado"
       ],
       "evidencias": [
-        "Galeria: sala com mesa, cadeiras e assentos de madeira estofados",
-        "Descrição: sala, cozinha e banheiro próprios",
-        "Comodidades: refrigerador e Wi-Fi"
+        "Comodidades integrais",
+        "Galeria: sala de madeira com mesa e poltronas"
       ]
     },
     "localizacao": {
       "nota": 3.5,
       "confianca": "medio",
       "provisorio": true,
-      "justificativa": "O cenário de floresta aos pés do Marumbi favorece descanso, mas não há acesso à praia documentado e a proposta é distinta de uma base para ir e voltar do mar várias vezes. Serviços e deslocamentos também não estão detalhados.",
+      "justificativa": "Refúgio aos pés do Marumbi favorece natureza, não a rotina de idas e voltas frequentes à praia. Não há acesso litorâneo ou comércio próximo demonstrado.",
       "pontos_positivos": [
-        "Ambiente natural e tranquilo corroborado por hóspede",
-        "Estacionamento gratuito"
+        "Ambiente tranquilo e arborizado",
+        "Estacionamento no local"
       ],
       "pontos_negativos": [
-        "Sem rota de praia documentada",
-        "Comércio e conveniência dos deslocamentos não esclarecidos"
+        "Implantação florestal pouco alinhada à praia marítima"
       ],
       "evidencias": [
-        "Descrição: floresta tropical próxima à cidade colonial de Morretes, aos pés do Marumbi",
-        "Galeria: chalé em ambiente arborizado",
-        "Comentário elogia natureza"
+        "Descrição: Brisa da Mata Ecolodges, Morretes, aos pés do Marumbi",
+        "Localização exata e distância à praia não informadas"
       ]
     },
     "lazer_convivencia": {
       "nota": 8,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Rio, trilhas, piscina compartilhada e churrasqueira declarados criam alternativas substanciais de lazer e tardes fora do chalé. A sala é pequena e a piscina tem horários específicos, limitando autonomia e convivência em caso de chuva.",
+      "justificativa": "Rio, trilhas, piscina e churrasqueira dão alternativas reais de tardes no imóvel, mesmo com sala modesta. A piscina compartilhada e os horários limitam a autonomia.",
       "pontos_positivos": [
-        "Rio e trilhas em ambiente de floresta",
-        "Piscina compartilhada",
-        "Área de churrasco declarada",
-        "Quintal arborizado"
+        "Rio e trilhas",
+        "Piscina externa compartilhada",
+        "Churrasqueira, jogos de tabuleiro e refeições externas"
       ],
       "pontos_negativos": [
-        "Piscina compartilhada com horários",
-        "Sala pequena para reunir cinco",
-        "Área de churrasco não fotografada"
+        "Piscina disponível das 09h às 18h",
+        "Sala pequena para cinco"
       ],
       "evidencias": [
-        "Galeria: rio, caminho arborizado e sala",
-        "Descrição: trilha de fadas, caminhada da floresta, rio e churrasqueira",
-        "Texto complementar: piscina externa compartilhada com horários específicos"
+        "Descrição de acesso às trilhas e rio",
+        "Comodidades: piscina compartilhada e jogos",
+        "Galeria: água corrente e jardins"
       ]
     },
     "capacidade_distribuicao": {
-      "nota": 6,
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": true,
-      "justificativa": "Cama de casal, solteiro e beliche somam cinco lugares fixos nos dois quartos. A divisão é funcional, embora o quarto triplo e banheiro único reduzam privacidade; o aspecto das camas não foi fotografado.",
+      "justificativa": "Cinco lugares de dormir sem improvisar na sala, mas três pessoas ficam juntas em quarto com beliche e há só um banheiro.",
       "pontos_positivos": [
-        "Cinco lugares fixos declarados",
-        "Dois quartos"
+        "Dois quartos; casal, solteiro e beliche"
       ],
       "pontos_negativos": [
-        "Quarto triplo e banheiro único",
-        "Conforto e circulação nos quartos não verificados"
+        "Banheiro único",
+        "Ocupação completa dos leitos para cinco"
       ],
       "evidencias": [
-        "Texto complementar: casal no quarto 1; solteiro e beliche no quarto 2",
-        "Cabeçalho: cinco hóspedes e um banheiro"
+        "Distribuição declarada dos quartos",
+        "Texto complementar: cinco hóspedes e um banheiro"
       ]
     },
     "conservacao_estetica": {
       "nota": 6.5,
-      "confianca": "baixo",
+      "confianca": "medio",
       "provisorio": true,
-      "justificativa": "Sala rústica e fachada de madeira apresentam caráter coerente com a floresta, com piso aparentemente cuidado. A cobertura fotográfica não demonstra o estado dos demais ambientes internos.",
+      "justificativa": "Madeira, janelas arqueadas e entorno vegetal compõem ambiente rústico agradável; mobiliário básico mas aparentemente cuidado. Não se pode verificar conservação dos quartos.",
       "pontos_positivos": [
-        "Estética rústica coerente",
-        "Ambiente arborizado agradável",
-        "Sala aparentemente organizada"
+        "Identidade de chalé",
+        "Piso e sala aparentemente organizados"
       ],
       "pontos_negativos": [
-        "Conservação de cozinha, quartos e banheiro não verificada"
+        "Mobiliário simples"
       ],
       "evidencias": [
-        "Galeria: sala com revestimento de madeira e fachada",
-        "Comentário de agosto de 2026 elogia ambiente exuberante"
+        "Galeria: sala, fachada e jardim"
       ]
     },
     "confiabilidade_anuncio": {
-      "nota": 7.5,
+      "nota": 7,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Anfitrião experiente com histórico muito favorável e comentário específico sobre o ambiente sustentam a proposta. A unidade tem apenas uma avaliação e poucas imagens internas, o que limita a confirmação independente.",
+      "justificativa": "Anfitrião com histórico amplo e elogio específico à natureza e hospitalidade; a única avaliação do chalé limita a certeza sobre a infraestrutura.",
       "pontos_positivos": [
-        "Superhost há oito anos de hospedagem",
-        "Perfil com 165 avaliações e média 4,99",
-        "Avaliação da unidade positiva"
+        "Superhost, 165 avaliações do perfil, média 4,99",
+        "Resposta em até uma hora"
       ],
-      "pontos_negativos": [
-        "Uma única avaliação da unidade",
-        "Galeria interna incompleta"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Texto complementar: perfil 4,99/165; resposta em até uma hora",
-        "Comentário de agosto de 2026: natureza e hospitalidade",
-        "Galeria"
+        "Texto complementar: histórico do anfitrião",
+        "Uma avaliação de 5 estrelas em agosto de 2026"
       ]
     },
     "custo_beneficio": {
-      "nota": 4.5,
+      "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 928 compram uma experiência de natureza diferenciada, mas a localização não sustenta a rotina de praia e o chalé tem conforto interno parcialmente demonstrado. O valor seria mais justificável para uma viagem focada em floresta.",
+      "justificativa": "R$ 928 (R$ 185,60 por pessoa) deixa apenas R$ 72 de folga. As atrações naturais agregam valor, mas não compensam plenamente a logística pouco alinhada à praia e a estrutura interna básica.",
       "pontos_positivos": [
-        "Lazer natural diversificado",
-        "Cinco lugares fixos declarados"
+        "Lazer natural diversificado incluído"
       ],
       "pontos_negativos": [
-        "Folga de apenas R$ 72",
-        "Proposta pouco alinhada ao objetivo de praia",
+        "Margem pequena no orçamento",
         "Possíveis deslocamentos adicionais"
       ],
       "evidencias": [
-        "Reserva: R$ 928 e R$ 185,60 por pessoa",
-        "Descrição de ecolodge e galeria"
+        "Total confirmado de R$ 928",
+        "Descrição e galeria do ecolodge"
       ]
     }
   },
@@ -162,51 +145,44 @@
     "galeria_analisada": true,
     "ambientes_identificados": [
       "Sala de estar e jantar",
-      "Fachada do chalé",
-      "Jardim e caminhos",
+      "Fachada",
+      "Jardim arborizado",
       "Rio"
     ],
     "observacoes": [
-      "Sala com mesa compacta e assentos de madeira estofados",
-      "Exterior sombreado e integrado à vegetação",
-      "Rio e trilha aparecem como experiências naturais"
+      "Mesa compacta, poltronas e banco com almofadas; circulação interna aparentemente limitada.",
+      "Exterior oferece sombra e contato direto com vegetação."
     ],
     "limitacoes": [
-      "Quartos, cozinha, banheiro, piscina e churrasqueira não aparecem",
-      "Galeria fornecida mostra mais vistas que o único registro de foto normalizado; avaliação baseada no anexo visual",
-      "Não se verifica exclusividade ou segurança do acesso ao rio"
+      "Quartos, cozinha, banheiro, piscina e churrasqueira não aparecem claramente; sua configuração não foi verificada.",
+      "Metadados indicam uma foto, mas o mosaico contém outras vistas; foi analisado o mosaico efetivo."
     ]
   },
   "parecer": {
-    "resumo": "Chalé com lazer de natureza muito interessante, mas pouco alinhado à rotina central de praia.",
-    "experiencia_esperada": "O imóvel favorece tardes de trilhas, banho de rio e piscina, enquanto a conveniência de voltar da praia para almoço não está demonstrada.",
+    "resumo": "Chalé agradável para natureza, porém pouco adequado como base de praia frequente.",
+    "experiencia_esperada": "Tardes de rio, piscina e conversa em clima rural; refeições internas mais apertadas e deslocamento à praia não demonstrado.",
     "principais_pontos_positivos": [
-      "Rio e trilhas",
-      "Piscina e churrasqueira declaradas",
+      "Piscina, rio e trilhas",
+      "Cozinha equipada declarada",
       "Anfitrião experiente"
     ],
     "principais_pontos_negativos": [
-      "Localização sem acesso à praia documentado",
-      "Poucas imagens internas",
-      "Piscina compartilhada"
+      "Água quente não inclusa",
+      "Sala pequena",
+      "Localização fora do contexto de praia marítima"
     ],
     "diferenciais": [
-      "Imersão em floresta tropical aos pés do Marumbi"
+      "Ecolodge em mata tropical"
     ],
     "riscos": [
-      "Horários e regras das áreas compartilhadas",
-      "Anfitrião recomenda repelente e lanterna",
-      "Prazo de cancelamento gratuito muito anterior à viagem",
-      "Detectores não informados"
+      "Insetos mencionados pelo anfitrião; levar repelente.",
+      "Detectores de fumaça e CO não informados."
     ],
-    "divergencias": [
-      "Coleta original não trazia avaliação, texto complementar registra uma",
-      "Galeria normalizada registra uma foto, mas imagem anexada mostra várias vistas"
-    ],
+    "divergencias": [],
     "pendencias": [
-      "Confirmar rota até a praia e comércio",
-      "Solicitar imagens e equipamentos da cozinha e quartos",
-      "Confirmar horários da piscina e churrasqueira, regras de silêncio e segurança do rio"
+      "Confirmar acesso à praia e comércio, água quente, assentos para cinco, regras de uso das áreas comuns e roupas de banho.",
+      "Checkout até 11h; confirmar logística de domingo.",
+      "Não há dados de acesso a embarque da Ilha do Mel que sustentem a etiqueta de base econômica; cenário especial não aplicado."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

@@ -131,15 +131,15 @@
       "collectedAt": "2026-12-07T16:47:20.121Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Refúgio rural com boa distribuição de camas e natureza, pouco alinhado às idas e voltas à praia.",
+        "summary": "Refúgio rural com acomodações básicas e paisagem atraente, mas pouco alinhado ao aniversário centrado em praia.",
         "scores": {
-          "estrutura_conforto": 6,
+          "estrutura_conforto": 5.5,
           "localizacao": 3,
           "lazer_convivencia": 5.5,
-          "capacidade_distribuicao": 7,
+          "capacidade_distribuicao": 6.5,
           "conservacao_estetica": 6,
           "confiabilidade_anuncio": 6.5,
-          "custo_beneficio": 4
+          "custo_beneficio": 3.5
         },
         "classification": {
           "algoritmo_version": "1.0.0",
@@ -147,8 +147,8 @@
           "rank_base": "vermelho",
           "rank": "vermelho",
           "rank_qualitativo": "vermelho",
-          "pontuacao_geral": 4.8,
-          "qualidade_sem_preco": 4.94,
+          "pontuacao_geral": 4.61,
+          "qualidade_sem_preco": 4.81,
           "preco_por_pessoa": 198.8,
           "qualidade_minima_prata": 7.96,
           "qualidade_minima_ouro": 8.97,
@@ -191,7 +191,7 @@
       "collectedAt": "2026-12-07T16:42:41.534Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Casa próxima à praia com piscina, mas com concessões importantes de acomodação e manutenção.",
+        "summary": "Casa compacta com piscina e acesso à praia promissor, mas com risco concreto de manutenção e dúvida sobre o quinto leito.",
         "scores": {
           "estrutura_conforto": 4.5,
           "localizacao": 7.5,
@@ -253,7 +253,38 @@
       },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:38.625Z",
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa de praia simples, com churrasco e acesso a pé anunciado, mas com pouca margem no orçamento.",
+        "scores": {
+          "estrutura_conforto": 5.5,
+          "localizacao": 7,
+          "lazer_convivencia": 6.5,
+          "capacidade_distribuicao": 7,
+          "conservacao_estetica": 5.5,
+          "confiabilidade_anuncio": 5,
+          "custo_beneficio": 5.5
+        },
+        "classification": {
+          "algoritmo_version": "1.0.0",
+          "airbnb_id": "1735170735183542118",
+          "rank_base": "bronze",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 6.25,
+          "qualidade_sem_preco": 6.38,
+          "preco_por_pessoa": 198.2,
+          "qualidade_minima_prata": 7.95,
+          "qualidade_minima_ouro": 8.95,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1577154473049024884",
@@ -288,15 +319,15 @@
       "collectedAt": "2026-12-07T16:42:41.534Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Casa aparentemente bem cuidada e funcional perto do mar, com espaço externo simples e valor no limite do orçamento.",
+        "summary": "Casa térrea funcional para praia e almoço, com boa acomodação e lazer simples.",
         "scores": {
           "estrutura_conforto": 6.5,
-          "localizacao": 7,
-          "lazer_convivencia": 6,
+          "localizacao": 7.5,
+          "lazer_convivencia": 5.5,
           "capacidade_distribuicao": 7,
           "conservacao_estetica": 7,
           "confiabilidade_anuncio": 7,
-          "custo_beneficio": 5.5
+          "custo_beneficio": 6
         },
         "classification": {
           "algoritmo_version": "1.0.0",
@@ -304,8 +335,8 @@
           "rank_base": "prata",
           "rank": "bronze",
           "rank_qualitativo": "bronze",
-          "pontuacao_geral": 6.5,
-          "qualidade_sem_preco": 6.68,
+          "pontuacao_geral": 6.63,
+          "qualidade_sem_preco": 6.74,
           "preco_por_pessoa": 198,
           "qualidade_minima_prata": 7.94,
           "qualidade_minima_ouro": 8.94,
@@ -383,15 +414,15 @@
       "collectedAt": "2026-12-07T16:42:55.005Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Chácara acolhedora para descanso e convivência, mas com acomodação noturna mal esclarecida e acesso à praia incerto.",
+        "summary": "Chácara agradável para convivência e descanso, mas com forte incerteza sobre acomodação de cinco e conveniência de praia.",
         "scores": {
           "estrutura_conforto": 5.5,
-          "localizacao": 4.5,
-          "lazer_convivencia": 6.5,
+          "localizacao": 5,
+          "lazer_convivencia": 7,
           "capacidade_distribuicao": 3.5,
-          "conservacao_estetica": 6,
+          "conservacao_estetica": 6.5,
           "confiabilidade_anuncio": 5.5,
-          "custo_beneficio": 4
+          "custo_beneficio": 4.5
         },
         "classification": {
           "algoritmo_version": "1.0.0",
@@ -399,8 +430,8 @@
           "rank_base": "bronze",
           "rank": "vermelho",
           "rank_qualitativo": "vermelho",
-          "pontuacao_geral": 5.05,
-          "qualidade_sem_preco": 5.24,
+          "pontuacao_geral": 5.42,
+          "qualidade_sem_preco": 5.58,
           "preco_por_pessoa": 197,
           "qualidade_minima_prata": 7.91,
           "qualidade_minima_ouro": 8.92,
@@ -566,12 +597,12 @@
       "collectedAt": "2026-12-07T16:42:35.861Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Casa em condomínio com boa combinação de praia, preparo de refeições e convivência, sujeita a regras de uso compartilhado.",
+        "summary": "Casa em condomínio com arranjo flexível de camas e alternativas de lazer úteis, além de acesso razoável à praia, mas com regras e preço próximos ao limite.",
         "scores": {
           "estrutura_conforto": 7,
           "localizacao": 7,
           "lazer_convivencia": 7.5,
-          "capacidade_distribuicao": 7.5,
+          "capacidade_distribuicao": 8,
           "conservacao_estetica": 6,
           "confiabilidade_anuncio": 6,
           "custo_beneficio": 6.5
@@ -582,8 +613,8 @@
           "rank_base": "prata",
           "rank": "bronze",
           "rank_qualitativo": "bronze",
-          "pontuacao_geral": 6.95,
-          "qualidade_sem_preco": 7.02,
+          "pontuacao_geral": 6.99,
+          "qualidade_sem_preco": 7.07,
           "preco_por_pessoa": 196,
           "qualidade_minima_prata": 7.88,
           "qualidade_minima_ouro": 8.89,
@@ -795,24 +826,24 @@
       "collectedAt": "2026-12-07T16:42:35.861Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Casa espaçosa com ótima convivência privativa e acomodação folgada, mas distante da praia para a rotina de idas e voltas.",
+        "summary": "Casa espaçosa e social, mas distante da praia para o roteiro de idas e voltas.",
         "scores": {
           "estrutura_conforto": 7.5,
-          "localizacao": 4.5,
+          "localizacao": 4,
           "lazer_convivencia": 8,
-          "capacidade_distribuicao": 8.5,
-          "conservacao_estetica": 6.5,
+          "capacidade_distribuicao": 8,
+          "conservacao_estetica": 6,
           "confiabilidade_anuncio": 6.5,
-          "custo_beneficio": 6.5
+          "custo_beneficio": 5.5
         },
         "classification": {
           "algoritmo_version": "1.0.0",
           "airbnb_id": "1531887175463005594",
-          "rank_base": "prata",
+          "rank_base": "bronze",
           "rank": "bronze",
           "rank_qualitativo": "bronze",
-          "pontuacao_geral": 6.51,
-          "qualidade_sem_preco": 6.51,
+          "pontuacao_geral": 6.13,
+          "qualidade_sem_preco": 6.24,
           "preco_por_pessoa": 195,
           "qualidade_minima_prata": 7.85,
           "qualidade_minima_ouro": 8.86,
@@ -820,9 +851,7 @@
           "cobertura_qualidade": 1,
           "oferta_anomala": false,
           "provisorio": false,
-          "motivos": [
-            "Qualidade insuficiente para o preço cobrado."
-          ],
+          "motivos": [],
           "pendencias": [],
           "alertas": []
         }
@@ -917,15 +946,15 @@
       "collectedAt": "2026-12-07T16:42:52.386Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Casa de praia funcional para amigos, com boa proposta de churrasqueira e refeições coletivas, comércio próximo e acesso à praia que exige caminhada.",
+        "summary": "Casa de praia básica com boa proposta de refeições coletivas e comércio próximo, mas com preço quase no teto.",
         "scores": {
-          "estrutura_conforto": 6,
+          "estrutura_conforto": 5.5,
           "localizacao": 6.5,
           "lazer_convivencia": 7,
-          "capacidade_distribuicao": 7,
+          "capacidade_distribuicao": 6.5,
           "conservacao_estetica": 5,
-          "confiabilidade_anuncio": 6,
-          "custo_beneficio": 6
+          "confiabilidade_anuncio": 5.5,
+          "custo_beneficio": 5
         },
         "classification": {
           "algoritmo_version": "1.0.0",
@@ -933,8 +962,8 @@
           "rank_base": "bronze",
           "rank": "bronze",
           "rank_qualitativo": "bronze",
-          "pontuacao_geral": 6.35,
-          "qualidade_sem_preco": 6.41,
+          "pontuacao_geral": 6.07,
+          "qualidade_sem_preco": 6.25,
           "preco_por_pessoa": 192.6,
           "qualidade_minima_prata": 7.78,
           "qualidade_minima_ouro": 8.79,
@@ -1135,7 +1164,38 @@
       },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:44:01.149Z",
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Sobrado bem distribuído e visualmente agradável, mas sem logística de praia comprovada e com ressalva elétrica relevante.",
+        "scores": {
+          "estrutura_conforto": 6.5,
+          "localizacao": 4.5,
+          "lazer_convivencia": 6.5,
+          "capacidade_distribuicao": 9,
+          "conservacao_estetica": 8,
+          "confiabilidade_anuncio": 5.5,
+          "custo_beneficio": 5.5
+        },
+        "classification": {
+          "algoritmo_version": "1.0.0",
+          "airbnb_id": "1790003258420792351",
+          "rank_base": "bronze",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 6.03,
+          "qualidade_sem_preco": 6.12,
+          "preco_por_pessoa": 192,
+          "qualidade_minima_prata": 7.76,
+          "qualidade_minima_ouro": 8.78,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1812747320719643516",
@@ -1166,7 +1226,38 @@
       },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:38.625Z",
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa simples com piscina privativa e acesso à praia que exige planejamento.",
+        "scores": {
+          "estrutura_conforto": 5.5,
+          "localizacao": 5.5,
+          "lazer_convivencia": 7,
+          "capacidade_distribuicao": 6,
+          "conservacao_estetica": 4.5,
+          "confiabilidade_anuncio": 5.5,
+          "custo_beneficio": 5
+        },
+        "classification": {
+          "algoritmo_version": "1.0.0",
+          "airbnb_id": "1812747320719643516",
+          "rank_base": "bronze",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 5.68,
+          "qualidade_sem_preco": 5.81,
+          "preco_por_pessoa": 192,
+          "qualidade_minima_prata": 7.76,
+          "qualidade_minima_ouro": 8.78,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "oferta_anomala": false,
+          "provisorio": false,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1295158696270308966",
@@ -1326,7 +1417,41 @@
       },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:57.823Z",
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "potencialmente_elegivel",
+        "summary": "Apartamento com piscina compartilhada e churrasqueira, mas oferta próxima ao teto, qualidade visual desconhecida e regra de duração ambígua.",
+        "scores": {
+          "estrutura_conforto": 4.5,
+          "localizacao": 5.5,
+          "lazer_convivencia": 6.5,
+          "capacidade_distribuicao": 6,
+          "conservacao_estetica": null,
+          "confiabilidade_anuncio": 4.5,
+          "custo_beneficio": 5
+        },
+        "classification": {
+          "algoritmo_version": "1.0.0",
+          "airbnb_id": "1606664452605743700",
+          "rank_base": "bronze",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 5.47,
+          "qualidade_sem_preco": 5.56,
+          "preco_por_pessoa": 191.6,
+          "qualidade_minima_prata": 7.75,
+          "qualidade_minima_ouro": 8.76,
+          "cobertura": 0.92,
+          "cobertura_qualidade": 0.9058823529411765,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [
+            "Confirmar condições de elegibilidade.",
+            "Existem critérios sem avaliação."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1312214923724517609",
@@ -1484,12 +1609,12 @@
       "collectedAt": "2026-12-07T16:42:55.005Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Casa funcional para refeições e descanso, com horários favoráveis, mas pouco lazer próprio e valor próximo do teto.",
+        "summary": "Casa básica para praia, com cozinha aproveitável e horários generosos, mas pouca folga financeira.",
         "scores": {
           "estrutura_conforto": 5.5,
           "localizacao": 6,
-          "lazer_convivencia": 5,
-          "capacidade_distribuicao": 6.5,
+          "lazer_convivencia": 4.5,
+          "capacidade_distribuicao": 6,
           "conservacao_estetica": 6,
           "confiabilidade_anuncio": 5,
           "custo_beneficio": 4.5
@@ -1500,8 +1625,8 @@
           "rank_base": "bronze",
           "rank": "bronze",
           "rank_qualitativo": "bronze",
-          "pontuacao_geral": 5.5,
-          "qualidade_sem_preco": 5.68,
+          "pontuacao_geral": 5.36,
+          "qualidade_sem_preco": 5.51,
           "preco_por_pessoa": 188,
           "qualidade_minima_prata": 7.64,
           "qualidade_minima_ouro": 8.66,
@@ -1542,7 +1667,40 @@
       },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:55.005Z",
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Base de praia muito prática, com estrutura doméstica limitada e pouca área de resenha.",
+        "scores": {
+          "estrutura_conforto": 4.5,
+          "localizacao": 8.5,
+          "lazer_convivencia": 3.5,
+          "capacidade_distribuicao": 4.5,
+          "conservacao_estetica": 5,
+          "confiabilidade_anuncio": 3.5,
+          "custo_beneficio": 5
+        },
+        "classification": {
+          "algoritmo_version": "1.0.0",
+          "airbnb_id": "1774260685260353286",
+          "rank_base": "bronze",
+          "rank": "vermelho",
+          "rank_qualitativo": "vermelho",
+          "pontuacao_geral": 5.58,
+          "qualidade_sem_preco": 5.68,
+          "preco_por_pessoa": 188,
+          "qualidade_minima_prata": 7.64,
+          "qualidade_minima_ouro": 8.66,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [
+            "Confiabilidade muito baixa."
+          ],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1819564400878448352",
@@ -1634,15 +1792,15 @@
       "collectedAt": "2026-12-07T16:43:56.067Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Apartamento urbano renovado e funcional, com poucos diferenciais para um fim de semana de praia.",
+        "summary": "Apartamento urbano com boa separação para dormir e cozinha prática, mas pouco voltado à praia e às tardes de convivência.",
         "scores": {
           "estrutura_conforto": 6,
           "localizacao": 4.5,
           "lazer_convivencia": 4.5,
-          "capacidade_distribuicao": 6,
-          "conservacao_estetica": 7,
+          "capacidade_distribuicao": 7,
+          "conservacao_estetica": 6.5,
           "confiabilidade_anuncio": 7.5,
-          "custo_beneficio": 4.5
+          "custo_beneficio": 4
         },
         "classification": {
           "algoritmo_version": "1.0.0",
@@ -1650,8 +1808,8 @@
           "rank_base": "bronze",
           "rank": "bronze",
           "rank_qualitativo": "bronze",
-          "pontuacao_geral": 5.17,
-          "qualidade_sem_preco": 5.28,
+          "pontuacao_geral": 5.13,
+          "qualidade_sem_preco": 5.33,
           "preco_por_pessoa": 187.6,
           "qualidade_minima_prata": 7.63,
           "qualidade_minima_ouro": 8.65,
@@ -1757,7 +1915,38 @@
       },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:57.823Z",
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Base simples com piscina e jardim como principal atrativo, mas logística de praia e privacidade precisam ser esclarecidas.",
+        "scores": {
+          "estrutura_conforto": 5,
+          "localizacao": 5,
+          "lazer_convivencia": 7.5,
+          "capacidade_distribuicao": 5.5,
+          "conservacao_estetica": 5,
+          "confiabilidade_anuncio": 5.5,
+          "custo_beneficio": 5.5
+        },
+        "classification": {
+          "algoritmo_version": "1.0.0",
+          "airbnb_id": "1606726115068712709",
+          "rank_base": "bronze",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 5.63,
+          "qualidade_sem_preco": 5.66,
+          "preco_por_pessoa": 186.4,
+          "qualidade_minima_prata": 7.59,
+          "qualidade_minima_ouro": 8.62,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1610985121187043845",
@@ -1792,15 +1981,15 @@
       "collectedAt": "2026-12-07T16:42:52.386Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Casa funcional para cinco, mas com localização de praia pouco demonstrada e condições comerciais e de comunicação desfavoráveis.",
+        "summary": "Casa funcional para refeições e descanso, com dois banheiros e churrasqueira declarada, mas comunicação e logística merecem atenção.",
         "scores": {
           "estrutura_conforto": 6,
-          "localizacao": 5.5,
+          "localizacao": 6,
           "lazer_convivencia": 6,
           "capacidade_distribuicao": 6.5,
           "conservacao_estetica": 5,
           "confiabilidade_anuncio": 4.5,
-          "custo_beneficio": 4.5
+          "custo_beneficio": 5.5
         },
         "classification": {
           "algoritmo_version": "1.0.0",
@@ -1808,8 +1997,8 @@
           "rank_base": "bronze",
           "rank": "bronze",
           "rank_qualitativo": "bronze",
-          "pontuacao_geral": 5.53,
-          "qualidade_sem_preco": 5.71,
+          "pontuacao_geral": 5.83,
+          "qualidade_sem_preco": 5.88,
           "preco_por_pessoa": 186.4,
           "qualidade_minima_prata": 7.59,
           "qualidade_minima_ouro": 8.62,
@@ -1851,15 +2040,15 @@
       "collectedAt": "2026-12-07T16:42:52.386Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Apartamento próximo à praia, porém pouco atraente para tardes em grupo e com concessões de conforto relevantes.",
+        "summary": "Apartamento de praia compacto, mais adequado como apoio entre saídas que para tardes prolongadas em grupo.",
         "scores": {
           "estrutura_conforto": 4.5,
-          "localizacao": 7,
+          "localizacao": 7.5,
           "lazer_convivencia": 4,
           "capacidade_distribuicao": 4.5,
-          "conservacao_estetica": 5,
-          "confiabilidade_anuncio": 5,
-          "custo_beneficio": 4
+          "conservacao_estetica": 5.5,
+          "confiabilidade_anuncio": 5.5,
+          "custo_beneficio": 4.5
         },
         "classification": {
           "algoritmo_version": "1.0.0",
@@ -1867,8 +2056,8 @@
           "rank_base": "bronze",
           "rank": "bronze",
           "rank_qualitativo": "bronze",
-          "pontuacao_geral": 5.13,
-          "qualidade_sem_preco": 5.34,
+          "pontuacao_geral": 5.42,
+          "qualidade_sem_preco": 5.58,
           "preco_por_pessoa": 186,
           "qualidade_minima_prata": 7.58,
           "qualidade_minima_ouro": 8.61,
@@ -1916,15 +2105,15 @@
       "collectedAt": "2026-12-07T16:47:09.398Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Chalé com lazer de natureza muito interessante, mas pouco alinhado à rotina central de praia.",
+        "summary": "Chalé agradável para natureza, porém pouco adequado como base de praia frequente.",
         "scores": {
           "estrutura_conforto": 5.5,
           "localizacao": 3.5,
           "lazer_convivencia": 8,
-          "capacidade_distribuicao": 6,
+          "capacidade_distribuicao": 5.5,
           "conservacao_estetica": 6.5,
-          "confiabilidade_anuncio": 7.5,
-          "custo_beneficio": 4.5
+          "confiabilidade_anuncio": 7,
+          "custo_beneficio": 5
         },
         "classification": {
           "algoritmo_version": "1.0.0",
@@ -1932,8 +2121,8 @@
           "rank_base": "bronze",
           "rank": "bronze",
           "rank_qualitativo": "bronze",
-          "pontuacao_geral": 5.45,
-          "qualidade_sem_preco": 5.62,
+          "pontuacao_geral": 5.46,
+          "qualidade_sem_preco": 5.55,
           "preco_por_pessoa": 185.6,
           "qualidade_minima_prata": 7.57,
           "qualidade_minima_ouro": 8.6,
@@ -1975,7 +2164,44 @@
       },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:06.992Z",
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa básica com limitações importantes de conforto e relatos preocupantes de conservação e segurança.",
+        "scores": {
+          "estrutura_conforto": 3.5,
+          "localizacao": null,
+          "lazer_convivencia": 4,
+          "capacidade_distribuicao": 4.5,
+          "conservacao_estetica": 3.5,
+          "confiabilidade_anuncio": 3.5,
+          "custo_beneficio": 3
+        },
+        "classification": {
+          "algoritmo_version": "1.0.0",
+          "airbnb_id": "1590136300287511449",
+          "rank_base": null,
+          "rank": "vermelho",
+          "rank_qualitativo": "vermelho",
+          "pontuacao_geral": 3.65,
+          "qualidade_sem_preco": 3.83,
+          "preco_por_pessoa": 184.2,
+          "qualidade_minima_prata": 7.53,
+          "qualidade_minima_ouro": 8.56,
+          "cobertura": 0.7,
+          "cobertura_qualidade": 0.6470588235294118,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [
+            "Estrutura e conforto insuficientes.",
+            "Confiabilidade muito baixa."
+          ],
+          "pendencias": [
+            "Cobertura insuficiente para classificação.",
+            "Existem critérios sem avaliação."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1285546939841570297",
@@ -2095,7 +2321,40 @@
       },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:52.386Z",
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa com boa proposta de praia e resenha, mas com risco operacional pela baixa taxa de resposta do anfitrião.",
+        "scores": {
+          "estrutura_conforto": 7,
+          "localizacao": 8,
+          "lazer_convivencia": 7,
+          "capacidade_distribuicao": 7.5,
+          "conservacao_estetica": 6.5,
+          "confiabilidade_anuncio": 4.5,
+          "custo_beneficio": 7
+        },
+        "classification": {
+          "algoritmo_version": "1.0.0",
+          "airbnb_id": "1797201137403582802",
+          "rank_base": "prata",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 7.2,
+          "qualidade_sem_preco": 7.24,
+          "preco_por_pessoa": 183.6,
+          "qualidade_minima_prata": 7.51,
+          "qualidade_minima_ouro": 8.54,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "oferta_anomala": false,
+          "provisorio": false,
+          "motivos": [
+            "Condições mínimas do Prata não atendidas: confiabilidade_anuncio."
+          ],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1558162758880636769",
@@ -2128,14 +2387,14 @@
       "collectedAt": "2026-12-07T16:42:35.861Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Casa com varanda adequada à resenha e boa distribuição de camas, mas praia a uma caminhada considerável.",
+        "summary": "Casa funcional para convivência casual, com varanda útil, mas praia moderadamente distante e conforto básico.",
         "scores": {
-          "estrutura_conforto": 6,
-          "localizacao": 5.5,
-          "lazer_convivencia": 7,
-          "capacidade_distribuicao": 7,
+          "estrutura_conforto": 5.5,
+          "localizacao": 6,
+          "lazer_convivencia": 7.5,
+          "capacidade_distribuicao": 6.5,
           "conservacao_estetica": 5.5,
-          "confiabilidade_anuncio": 7,
+          "confiabilidade_anuncio": 6.5,
           "custo_beneficio": 5.5
         },
         "classification": {
@@ -2144,8 +2403,8 @@
           "rank_base": "bronze",
           "rank": "bronze",
           "rank_qualitativo": "bronze",
-          "pontuacao_geral": 6.05,
-          "qualidade_sem_preco": 6.15,
+          "pontuacao_geral": 6.17,
+          "qualidade_sem_preco": 6.29,
           "preco_por_pessoa": 182,
           "qualidade_minima_prata": 7.46,
           "qualidade_minima_ouro": 8.5,
@@ -2189,24 +2448,24 @@
       "collectedAt": "2026-12-07T16:43:06.992Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Casa simples com localização prática para praia e compras, mas distribuição de leitos pouco transparente para cinco pessoas.",
+        "summary": "Casa básica e aparentemente arejada, bem posicionada para praia e compras, com pendência importante de camas.",
         "scores": {
           "estrutura_conforto": 5.5,
           "localizacao": 7,
           "lazer_convivencia": 5.5,
-          "capacidade_distribuicao": 4.5,
+          "capacidade_distribuicao": 4,
           "conservacao_estetica": 6,
-          "confiabilidade_anuncio": 4.5,
+          "confiabilidade_anuncio": 4,
           "custo_beneficio": 5
         },
         "classification": {
           "algoritmo_version": "1.0.0",
           "airbnb_id": "1584748572614932259",
           "rank_base": "bronze",
-          "rank": "bronze",
-          "rank_qualitativo": "bronze",
-          "pontuacao_geral": 5.79,
-          "qualidade_sem_preco": 5.94,
+          "rank": "vermelho",
+          "rank_qualitativo": "vermelho",
+          "pontuacao_geral": 5.74,
+          "qualidade_sem_preco": 5.86,
           "preco_por_pessoa": 182,
           "qualidade_minima_prata": 7.46,
           "qualidade_minima_ouro": 8.5,
@@ -2214,7 +2473,10 @@
           "cobertura_qualidade": 1,
           "oferta_anomala": false,
           "provisorio": true,
-          "motivos": [],
+          "motivos": [
+            "Acomodação inadequada para o grupo.",
+            "Confiabilidade muito baixa."
+          ],
           "pendencias": [],
           "alertas": []
         }
@@ -2252,11 +2514,11 @@
       "collectedAt": "2026-12-07T16:43:35.865Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Casa urbana confortável para cozinhar e descansar, mas com conveniência de praia insuficientemente documentada.",
+        "summary": "Casa funcional para refeições e convivência, com boa credibilidade, mas sem evidência de acesso rápido ao mar.",
         "scores": {
           "estrutura_conforto": 7,
           "localizacao": 5,
-          "lazer_convivencia": 6.5,
+          "lazer_convivencia": 7,
           "capacidade_distribuicao": 7.5,
           "conservacao_estetica": 6.5,
           "confiabilidade_anuncio": 8,
@@ -2268,8 +2530,8 @@
           "rank_base": "bronze",
           "rank": "bronze",
           "rank_qualitativo": "bronze",
-          "pontuacao_geral": 6.12,
-          "qualidade_sem_preco": 6.22,
+          "pontuacao_geral": 6.21,
+          "qualidade_sem_preco": 6.34,
           "preco_por_pessoa": 182,
           "qualidade_minima_prata": 7.46,
           "qualidade_minima_ouro": 8.5,
@@ -2312,12 +2574,12 @@
       "collectedAt": "2026-12-07T16:42:55.005Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Sobrado com vista e espaços coletivos interessantes, condicionado à confirmação do acesso à praia e da estrutura anunciada.",
+        "summary": "Sobrado com potencial de boa convivência e vista diferenciada, mas logística de praia e configuração completa ainda precisam de confirmação.",
         "scores": {
-          "estrutura_conforto": 6,
-          "localizacao": 6.5,
+          "estrutura_conforto": 6.5,
+          "localizacao": 7,
           "lazer_convivencia": 7,
-          "capacidade_distribuicao": 7,
+          "capacidade_distribuicao": 6.5,
           "conservacao_estetica": 6.5,
           "confiabilidade_anuncio": 5.5,
           "custo_beneficio": 6.5
@@ -2328,8 +2590,8 @@
           "rank_base": "prata",
           "rank": "bronze",
           "rank_qualitativo": "bronze",
-          "pontuacao_geral": 6.53,
-          "qualidade_sem_preco": 6.53,
+          "pontuacao_geral": 6.71,
+          "qualidade_sem_preco": 6.75,
           "preco_por_pessoa": 181.2,
           "qualidade_minima_prata": 7.44,
           "qualidade_minima_ouro": 8.47,
@@ -2377,24 +2639,24 @@
       "collectedAt": "2026-12-07T16:43:06.992Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Casa com boa distribuição de camas e possibilidades de convivência, mas manutenção aparente e baixa responsividade exigem cautela.",
+        "summary": "Casa econômica em estrutura, com acesso conveniente à praia, mas conservação e comunicação preocupantes.",
         "scores": {
           "estrutura_conforto": 5,
-          "localizacao": 7,
-          "lazer_convivencia": 7,
-          "capacidade_distribuicao": 7,
+          "localizacao": 7.5,
+          "lazer_convivencia": 5.5,
+          "capacidade_distribuicao": 6,
           "conservacao_estetica": 3.5,
-          "confiabilidade_anuncio": 4.5,
-          "custo_beneficio": 5.5
+          "confiabilidade_anuncio": 4,
+          "custo_beneficio": 4.5
         },
         "classification": {
           "algoritmo_version": "1.0.0",
           "airbnb_id": "1598562704069932759",
           "rank_base": "bronze",
-          "rank": "bronze",
-          "rank_qualitativo": "bronze",
-          "pontuacao_geral": 6.09,
-          "qualidade_sem_preco": 6.2,
+          "rank": "vermelho",
+          "rank_qualitativo": "vermelho",
+          "pontuacao_geral": 5.7,
+          "qualidade_sem_preco": 5.91,
           "preco_por_pessoa": 180.8,
           "qualidade_minima_prata": 7.42,
           "qualidade_minima_ouro": 8.46,
@@ -2402,7 +2664,9 @@
           "cobertura_qualidade": 1,
           "oferta_anomala": false,
           "provisorio": false,
-          "motivos": [],
+          "motivos": [
+            "Confiabilidade muito baixa."
+          ],
           "pendencias": [],
           "alertas": []
         }
@@ -2904,7 +3168,38 @@
       },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:35.861Z",
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Loft básico com cozinha utilizável e lazer doméstico limitado.",
+        "scores": {
+          "estrutura_conforto": 5.5,
+          "localizacao": 6.5,
+          "lazer_convivencia": 5,
+          "capacidade_distribuicao": 4.5,
+          "conservacao_estetica": 5,
+          "confiabilidade_anuncio": 5.5,
+          "custo_beneficio": 4.5
+        },
+        "classification": {
+          "algoritmo_version": "1.0.0",
+          "airbnb_id": "1572035032767750269",
+          "rank_base": "bronze",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 5.43,
+          "qualidade_sem_preco": 5.59,
+          "preco_por_pessoa": 180,
+          "qualidade_minima_prata": 7.4,
+          "qualidade_minima_ouro": 8.44,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "oferta_anomala": false,
+          "provisorio": false,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1578526222429081642",
@@ -2935,15 +3230,15 @@
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:52.386Z",
       "evaluation": {
-        "eligibility": "elegivel_na_captura",
-        "summary": "Casa simples com praia acessível a pé e bom relato de atendimento, mas com pendências essenciais de acomodação.",
+        "eligibility": "potencialmente_elegivel",
+        "summary": "Casa simples com praia caminhável e cozinha utilizável, mas com pendência crítica de banheiro e distribuição.",
         "scores": {
-          "estrutura_conforto": 5.5,
+          "estrutura_conforto": 4.5,
           "localizacao": 6.5,
-          "lazer_convivencia": 5.5,
+          "lazer_convivencia": 5,
           "capacidade_distribuicao": 4.5,
           "conservacao_estetica": 6,
-          "confiabilidade_anuncio": 5.5,
+          "confiabilidade_anuncio": 4.5,
           "custo_beneficio": 4.5
         },
         "classification": {
@@ -2952,8 +3247,8 @@
           "rank_base": "bronze",
           "rank": "bronze",
           "rank_qualitativo": "bronze",
-          "pontuacao_geral": 5.61,
-          "qualidade_sem_preco": 5.81,
+          "pontuacao_geral": 5.32,
+          "qualidade_sem_preco": 5.46,
           "preco_por_pessoa": 180,
           "qualidade_minima_prata": 7.4,
           "qualidade_minima_ouro": 8.44,
@@ -2962,7 +3257,9 @@
           "oferta_anomala": false,
           "provisorio": true,
           "motivos": [],
-          "pendencias": [],
+          "pendencias": [
+            "Confirmar condições de elegibilidade."
+          ],
           "alertas": []
         }
       }
@@ -2995,7 +3292,40 @@
       },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:18.676Z",
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa de praia simples e funcional, com distribuição adequada para cinco e churrasqueira, mas exige preparação do enxoval e confirmação do trajeto.",
+        "scores": {
+          "estrutura_conforto": 6,
+          "localizacao": 7.5,
+          "lazer_convivencia": 6,
+          "capacidade_distribuicao": 7.5,
+          "conservacao_estetica": 6,
+          "confiabilidade_anuncio": 7,
+          "custo_beneficio": 6.5
+        },
+        "classification": {
+          "algoritmo_version": "1.0.0",
+          "airbnb_id": "1603615183643046662",
+          "rank_base": "prata",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 6.68,
+          "qualidade_sem_preco": 6.72,
+          "preco_por_pessoa": 180,
+          "qualidade_minima_prata": 7.4,
+          "qualidade_minima_ouro": 8.44,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "oferta_anomala": false,
+          "provisorio": false,
+          "motivos": [
+            "Qualidade insuficiente para o preço cobrado."
+          ],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1614115008794152906",
@@ -3028,11 +3358,11 @@
       "collectedAt": "2026-12-07T16:42:38.625Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Sobrado funcional para dormir, cozinhar e tomar banho, com estrutura logística útil, porém pouco demonstrado como espaço de convivência.",
+        "summary": "Sobrado funcional para cinco, com cozinha declaradamente equipada e dois banheiros, mas lazer próprio básico e praia a 1,5 km segundo descrição.",
         "scores": {
-          "estrutura_conforto": 6,
-          "localizacao": 6.5,
-          "lazer_convivencia": 4.5,
+          "estrutura_conforto": 6.5,
+          "localizacao": 6,
+          "lazer_convivencia": 5,
           "capacidade_distribuicao": 7,
           "conservacao_estetica": 5.5,
           "confiabilidade_anuncio": 5,
@@ -3044,15 +3374,15 @@
           "rank_base": "bronze",
           "rank": "bronze",
           "rank_qualitativo": "bronze",
-          "pontuacao_geral": 5.78,
-          "qualidade_sem_preco": 5.82,
+          "pontuacao_geral": 5.8,
+          "qualidade_sem_preco": 5.85,
           "preco_por_pessoa": 180,
           "qualidade_minima_prata": 7.4,
           "qualidade_minima_ouro": 8.44,
           "cobertura": 1,
           "cobertura_qualidade": 1,
           "oferta_anomala": false,
-          "provisorio": false,
+          "provisorio": true,
           "motivos": [],
           "pendencias": [],
           "alertas": []
@@ -3091,24 +3421,24 @@
       "collectedAt": "2026-12-07T16:43:35.865Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Casa urbana bem equipada para refeições, descanso e convivência interna, mas com acesso a praias de banho indefinido e uma ressalva relevante no histórico de avaliações.",
+        "summary": "Casa confortável e bem equipada, mais comprovada como base urbana do que como base de praia.",
         "scores": {
           "estrutura_conforto": 8,
-          "localizacao": 5,
-          "lazer_convivencia": 6.5,
+          "localizacao": 5.5,
+          "lazer_convivencia": 7,
           "capacidade_distribuicao": 8,
           "conservacao_estetica": 7.5,
-          "confiabilidade_anuncio": 6,
-          "custo_beneficio": 5.5
+          "confiabilidade_anuncio": 6.5,
+          "custo_beneficio": 6
         },
         "classification": {
           "algoritmo_version": "1.0.0",
           "airbnb_id": "1723547014692957202",
-          "rank_base": "bronze",
+          "rank_base": "prata",
           "rank": "bronze",
           "rank_qualitativo": "bronze",
-          "pontuacao_geral": 6.3,
-          "qualidade_sem_preco": 6.45,
+          "pontuacao_geral": 6.65,
+          "qualidade_sem_preco": 6.76,
           "preco_por_pessoa": 180,
           "qualidade_minima_prata": 7.4,
           "qualidade_minima_ouro": 8.44,
@@ -3116,7 +3446,9 @@
           "cobertura_qualidade": 1,
           "oferta_anomala": false,
           "provisorio": true,
-          "motivos": [],
+          "motivos": [
+            "Qualidade insuficiente para o preço cobrado."
+          ],
           "pendencias": [],
           "alertas": []
         }
@@ -3151,7 +3483,38 @@
       },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:47:09.398Z",
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa funcional e boa para resenha em varanda, mas voltada a um roteiro de rio e natureza, não de praia marítima.",
+        "scores": {
+          "estrutura_conforto": 5.5,
+          "localizacao": 3,
+          "lazer_convivencia": 7,
+          "capacidade_distribuicao": 6.5,
+          "conservacao_estetica": 6,
+          "confiabilidade_anuncio": 6.5,
+          "custo_beneficio": 4.5
+        },
+        "classification": {
+          "algoritmo_version": "1.0.0",
+          "airbnb_id": "1795246926760075592",
+          "rank_base": "bronze",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 5.06,
+          "qualidade_sem_preco": 5.16,
+          "preco_por_pessoa": 180,
+          "qualidade_minima_prata": 7.4,
+          "qualidade_minima_ouro": 8.44,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "oferta_anomala": false,
+          "provisorio": false,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "916123012487114092",
@@ -3216,16 +3579,16 @@
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:55.005Z",
       "evaluation": {
-        "eligibility": "elegivel_na_captura",
-        "summary": "Casa simples com promessa de acesso muito próximo à praia, mas com evidência limitada para almoço e convivência e checkout especialmente cedo.",
+        "eligibility": "potencialmente_elegivel",
+        "summary": "Casa de praia básica com acesso à praia promissor, mas o uso culinário é uma pendência decisiva.",
         "scores": {
-          "estrutura_conforto": 4.5,
-          "localizacao": 8,
+          "estrutura_conforto": 3.5,
+          "localizacao": 7.5,
           "lazer_convivencia": 5,
           "capacidade_distribuicao": 5.5,
-          "conservacao_estetica": 5,
-          "confiabilidade_anuncio": 4,
-          "custo_beneficio": 4.5
+          "conservacao_estetica": 4.5,
+          "confiabilidade_anuncio": 4.5,
+          "custo_beneficio": 4
         },
         "classification": {
           "algoritmo_version": "1.0.0",
@@ -3233,8 +3596,8 @@
           "rank_base": "bronze",
           "rank": "vermelho",
           "rank_qualitativo": "vermelho",
-          "pontuacao_geral": 5.75,
-          "qualidade_sem_preco": 5.97,
+          "pontuacao_geral": 5.36,
+          "qualidade_sem_preco": 5.59,
           "preco_por_pessoa": 179.2,
           "qualidade_minima_prata": 7.38,
           "qualidade_minima_ouro": 8.42,
@@ -3243,9 +3606,11 @@
           "oferta_anomala": false,
           "provisorio": true,
           "motivos": [
-            "Confiabilidade muito baixa."
+            "Estrutura e conforto insuficientes."
           ],
-          "pendencias": [],
+          "pendencias": [
+            "Confirmar condições de elegibilidade."
+          ],
           "alertas": []
         }
       }
@@ -3313,24 +3678,24 @@
       "collectedAt": "2026-12-07T16:47:09.398Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Casa de natureza muito favorável à convivência, com churrasqueira e ambientes agradáveis, mas pouco alinhada à rotina principal de praia.",
+        "summary": "Casa confortável e diferenciada para convívio na natureza, mas com localização pouco alinhada à praia frequente.",
         "scores": {
-          "estrutura_conforto": 7.5,
-          "localizacao": 3.5,
+          "estrutura_conforto": 8,
+          "localizacao": 4,
           "lazer_convivencia": 8.5,
           "capacidade_distribuicao": 7,
           "conservacao_estetica": 8,
           "confiabilidade_anuncio": 7.5,
-          "custo_beneficio": 6
+          "custo_beneficio": 6.5
         },
         "classification": {
           "algoritmo_version": "1.0.0",
           "airbnb_id": "1712595181395031460",
-          "rank_base": "bronze",
+          "rank_base": "prata",
           "rank": "bronze",
           "rank_qualitativo": "bronze",
-          "pontuacao_geral": 6.28,
-          "qualidade_sem_preco": 6.32,
+          "pontuacao_geral": 6.58,
+          "qualidade_sem_preco": 6.59,
           "preco_por_pessoa": 178.8,
           "qualidade_minima_prata": 7.36,
           "qualidade_minima_ouro": 8.41,
@@ -3338,7 +3703,9 @@
           "cobertura_qualidade": 1,
           "oferta_anomala": false,
           "provisorio": true,
-          "motivos": [],
+          "motivos": [
+            "Qualidade insuficiente para o preço cobrado."
+          ],
           "pendencias": [],
           "alertas": []
         }
@@ -3374,7 +3741,40 @@
       },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:18.676Z",
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa com potencial funcional para cinco, mas sem validação visual e com acesso à praia relativamente demorado.",
+        "scores": {
+          "estrutura_conforto": 6,
+          "localizacao": 5,
+          "lazer_convivencia": 6,
+          "capacidade_distribuicao": 5.5,
+          "conservacao_estetica": null,
+          "confiabilidade_anuncio": 6.5,
+          "custo_beneficio": 5.5
+        },
+        "classification": {
+          "algoritmo_version": "1.0.0",
+          "airbnb_id": "1796636914511062458",
+          "rank_base": "bronze",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 5.57,
+          "qualidade_sem_preco": 5.58,
+          "preco_por_pessoa": 178.4,
+          "qualidade_minima_prata": 7.35,
+          "qualidade_minima_ouro": 8.4,
+          "cobertura": 0.92,
+          "cobertura_qualidade": 0.9058823529411765,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [
+            "Existem critérios sem avaliação."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1251589602374807870",
@@ -3472,15 +3872,15 @@
       "collectedAt": "2026-12-07T16:42:38.625Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Base simples de praia com localização declarada muito conveniente e boa distribuição de camas, mas com poucos diferenciais de convivência e sem histórico de hóspedes.",
+        "summary": "Base simples, com forte vantagem de proximidade à praia, mas sem grande estrutura própria de lazer.",
         "scores": {
           "estrutura_conforto": 5.5,
           "localizacao": 8,
           "lazer_convivencia": 4.5,
-          "capacidade_distribuicao": 7.5,
+          "capacidade_distribuicao": 7,
           "conservacao_estetica": 5,
-          "confiabilidade_anuncio": 5,
-          "custo_beneficio": 6
+          "confiabilidade_anuncio": 5.5,
+          "custo_beneficio": 7
         },
         "classification": {
           "algoritmo_version": "1.0.0",
@@ -3488,8 +3888,8 @@
           "rank_base": "bronze",
           "rank": "bronze",
           "rank_qualitativo": "bronze",
-          "pontuacao_geral": 6.22,
-          "qualidade_sem_preco": 6.26,
+          "pontuacao_geral": 6.36,
+          "qualidade_sem_preco": 6.24,
           "preco_por_pessoa": 178,
           "qualidade_minima_prata": 7.34,
           "qualidade_minima_ouro": 8.38,
@@ -3531,7 +3931,38 @@
       },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:47:09.398Z",
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Base de natureza em Morretes, pouco alinhada à rotina de praia frequente.",
+        "scores": {
+          "estrutura_conforto": 4.5,
+          "localizacao": 3.5,
+          "lazer_convivencia": 5.5,
+          "capacidade_distribuicao": 4.5,
+          "conservacao_estetica": 6,
+          "confiabilidade_anuncio": 6.5,
+          "custo_beneficio": 4
+        },
+        "classification": {
+          "algoritmo_version": "1.0.0",
+          "airbnb_id": "1577588779612235193",
+          "rank_base": "vermelho",
+          "rank": "vermelho",
+          "rank_qualitativo": "vermelho",
+          "pontuacao_geral": 4.53,
+          "qualidade_sem_preco": 4.62,
+          "preco_por_pessoa": 176.8,
+          "qualidade_minima_prata": 7.3,
+          "qualidade_minima_ouro": 8.35,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1312931689160484421",
@@ -3721,7 +4152,38 @@
       },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:41.534Z",
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa simples nos fundos, com boa distribuição de camas e convivência externa útil para o grupo.",
+        "scores": {
+          "estrutura_conforto": 6,
+          "localizacao": 6.5,
+          "lazer_convivencia": 6.5,
+          "capacidade_distribuicao": 7,
+          "conservacao_estetica": 5.5,
+          "confiabilidade_anuncio": 6.5,
+          "custo_beneficio": 6.5
+        },
+        "classification": {
+          "algoritmo_version": "1.0.0",
+          "airbnb_id": "1776988493319419525",
+          "rank_base": "bronze",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 6.38,
+          "qualidade_sem_preco": 6.36,
+          "preco_por_pessoa": 174.6,
+          "qualidade_minima_prata": 7.24,
+          "qualidade_minima_ouro": 8.29,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "oferta_anomala": false,
+          "provisorio": false,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1828343970497339022",
@@ -3843,7 +4305,42 @@
       },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:38.625Z",
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "potencialmente_elegivel",
+        "summary": "Estúdio com acesso à praia promissor e churrasqueira privativa anunciada, mas acomodação apertada e condição de reserva a esclarecer.",
+        "scores": {
+          "estrutura_conforto": 4.5,
+          "localizacao": 7.5,
+          "lazer_convivencia": 6,
+          "capacidade_distribuicao": 3.5,
+          "conservacao_estetica": 5.5,
+          "confiabilidade_anuncio": 6,
+          "custo_beneficio": 5.5
+        },
+        "classification": {
+          "algoritmo_version": "1.0.0",
+          "airbnb_id": "1791601564631755700",
+          "rank_base": "bronze",
+          "rank": "vermelho",
+          "rank_qualitativo": "vermelho",
+          "pontuacao_geral": 5.91,
+          "qualidade_sem_preco": 5.98,
+          "preco_por_pessoa": 174,
+          "qualidade_minima_prata": 7.22,
+          "qualidade_minima_ouro": 8.27,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [
+            "Acomodação inadequada para o grupo."
+          ],
+          "pendencias": [
+            "Confirmar condições de elegibilidade."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1769504304250000379",
@@ -3874,7 +4371,40 @@
       },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:35.861Z",
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa com espaço interno coletivo favorável ao aniversário, boa distribuição para cinco e acesso à praia a uma distância declarada de 900 m.",
+        "scores": {
+          "estrutura_conforto": 7,
+          "localizacao": 7,
+          "lazer_convivencia": 7.5,
+          "capacidade_distribuicao": 7.5,
+          "conservacao_estetica": 6.5,
+          "confiabilidade_anuncio": 5,
+          "custo_beneficio": 7
+        },
+        "classification": {
+          "algoritmo_version": "1.0.0",
+          "airbnb_id": "1769504304250000379",
+          "rank_base": "prata",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 7.02,
+          "qualidade_sem_preco": 7.02,
+          "preco_por_pessoa": 172.8,
+          "qualidade_minima_prata": 7.18,
+          "qualidade_minima_ouro": 8.24,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "oferta_anomala": false,
+          "provisorio": false,
+          "motivos": [
+            "Condições mínimas do Prata não atendidas: confiabilidade_anuncio."
+          ],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1323798936820792768",
@@ -3965,7 +4495,40 @@
       },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:35.861Z",
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "potencialmente_elegivel",
+        "summary": "Estúdio básico com churrasqueira e localização bem avaliada, mas apertado para cinco e com ressalva concreta de higiene.",
+        "scores": {
+          "estrutura_conforto": 4.5,
+          "localizacao": 6.5,
+          "lazer_convivencia": 5.5,
+          "capacidade_distribuicao": 4.5,
+          "conservacao_estetica": 4.5,
+          "confiabilidade_anuncio": 6,
+          "custo_beneficio": 5
+        },
+        "classification": {
+          "algoritmo_version": "1.0.0",
+          "airbnb_id": "1791964388672224959",
+          "rank_base": "bronze",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 5.43,
+          "qualidade_sem_preco": 5.51,
+          "preco_por_pessoa": 172,
+          "qualidade_minima_prata": 7.16,
+          "qualidade_minima_ouro": 8.22,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [
+            "Confirmar condições de elegibilidade."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1344216330535054343",
@@ -4147,14 +4710,14 @@
       "collectedAt": "2026-12-07T16:42:18.676Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Casa de praia simples, com localização muito conveniente declarada e área de churrasco concreta, mas com concessões em serviços básicos.",
+        "summary": "Casa de praia básica com localização declarada muito conveniente e churrasqueira; confirmar a cozinha é essencial para a rotina proposta.",
         "scores": {
           "estrutura_conforto": 5.5,
           "localizacao": 8.5,
           "lazer_convivencia": 6.5,
           "capacidade_distribuicao": 6.5,
           "conservacao_estetica": 5.5,
-          "confiabilidade_anuncio": 6.5,
+          "confiabilidade_anuncio": 6,
           "custo_beneficio": 7.5
         },
         "classification": {
@@ -4163,15 +4726,15 @@
           "rank_base": "prata",
           "rank": "vermelho",
           "rank_qualitativo": "vermelho",
-          "pontuacao_geral": 7.02,
-          "qualidade_sem_preco": 6.94,
+          "pontuacao_geral": 7,
+          "qualidade_sem_preco": 6.91,
           "preco_por_pessoa": 170,
           "qualidade_minima_prata": 7.1,
           "qualidade_minima_ouro": 8.16,
           "cobertura": 1,
           "cobertura_qualidade": 1,
           "oferta_anomala": false,
-          "provisorio": false,
+          "provisorio": true,
           "motivos": [
             "Qualidade insuficiente para o preço cobrado.",
             "Sem o requisito: Cozinha."
@@ -4208,7 +4771,38 @@
       },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:55.005Z",
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa de praia rústica e elementar, funcional para dormir e cozinhar, com comércio em frente declarado, mas conforto limitado e distância à praia desconhecida.",
+        "scores": {
+          "estrutura_conforto": 4.5,
+          "localizacao": 6,
+          "lazer_convivencia": 5,
+          "capacidade_distribuicao": 5.5,
+          "conservacao_estetica": 4,
+          "confiabilidade_anuncio": 4.5,
+          "custo_beneficio": 5
+        },
+        "classification": {
+          "algoritmo_version": "1.0.0",
+          "airbnb_id": "1614821418038973193",
+          "rank_base": "bronze",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 5.17,
+          "qualidade_sem_preco": 5.19,
+          "preco_por_pessoa": 169.6,
+          "qualidade_minima_prata": 7.09,
+          "qualidade_minima_ouro": 8.15,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1759595162855039077",
@@ -4239,24 +4833,24 @@
       "collectedAt": "2026-12-07T16:42:52.386Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Casa de praia simples com piscina e climatização declarada, promissora para tardes de descanso, mas com comunicação e localização a verificar.",
+        "summary": "Casa litorânea simples com piscina compacta e climatização, interessante para alternar praia e descanso, sujeita a confirmações operacionais.",
         "scores": {
           "estrutura_conforto": 6,
           "localizacao": 7.5,
           "lazer_convivencia": 6,
           "capacidade_distribuicao": 5.5,
-          "conservacao_estetica": 6.5,
-          "confiabilidade_anuncio": 4.5,
-          "custo_beneficio": 6.5
+          "conservacao_estetica": 6,
+          "confiabilidade_anuncio": 4,
+          "custo_beneficio": 6
         },
         "classification": {
           "algoritmo_version": "1.0.0",
           "airbnb_id": "1759595162855039077",
-          "rank_base": "prata",
-          "rank": "bronze",
-          "rank_qualitativo": "bronze",
-          "pontuacao_geral": 6.46,
-          "qualidade_sem_preco": 6.46,
+          "rank_base": "bronze",
+          "rank": "vermelho",
+          "rank_qualitativo": "vermelho",
+          "pontuacao_geral": 6.33,
+          "qualidade_sem_preco": 6.39,
           "preco_por_pessoa": 169.6,
           "qualidade_minima_prata": 7.09,
           "qualidade_minima_ouro": 8.15,
@@ -4265,7 +4859,7 @@
           "oferta_anomala": false,
           "provisorio": true,
           "motivos": [
-            "Condições mínimas do Prata não atendidas: confiabilidade_anuncio."
+            "Confiabilidade muito baixa."
           ],
           "pendencias": [],
           "alertas": []
@@ -4301,24 +4895,24 @@
       "collectedAt": "2026-12-07T16:42:52.386Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Casa simples com boa conveniência de praia anunciada, adequada como apoio para refeições e descanso, sem lazer interno expressivo.",
+        "summary": "Casa de praia básica e funcional, com localização favorável às idas e voltas, mas poucos diferenciais para passar tardes no imóvel.",
         "scores": {
           "estrutura_conforto": 5.5,
-          "localizacao": 8,
+          "localizacao": 7.5,
           "lazer_convivencia": 4.5,
-          "capacidade_distribuicao": 6.5,
-          "conservacao_estetica": 5.5,
-          "confiabilidade_anuncio": 4.5,
-          "custo_beneficio": 6
+          "capacidade_distribuicao": 6,
+          "conservacao_estetica": 5,
+          "confiabilidade_anuncio": 4,
+          "custo_beneficio": 5.5
         },
         "classification": {
           "algoritmo_version": "1.0.0",
           "airbnb_id": "1765937323395411960",
           "rank_base": "bronze",
-          "rank": "bronze",
-          "rank_qualitativo": "bronze",
-          "pontuacao_geral": 6.17,
-          "qualidade_sem_preco": 6.19,
+          "rank": "vermelho",
+          "rank_qualitativo": "vermelho",
+          "pontuacao_geral": 5.84,
+          "qualidade_sem_preco": 5.9,
           "preco_por_pessoa": 169.6,
           "qualidade_minima_prata": 7.09,
           "qualidade_minima_ouro": 8.15,
@@ -4326,7 +4920,9 @@
           "cobertura_qualidade": 1,
           "oferta_anomala": false,
           "provisorio": false,
-          "motivos": [],
+          "motivos": [
+            "Confiabilidade muito baixa."
+          ],
           "pendencias": [],
           "alertas": []
         }
@@ -4488,15 +5084,15 @@
       "collectedAt": "2026-12-07T16:47:09.398Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Casa voltada ao descanso na natureza, com área externa atraente, mas sem logística de praia demonstrada.",
+        "summary": "Casa de natureza com espaço externo convidativo para a resenha, mas com conforto interno básico e logística de praia marítima não esclarecida.",
         "scores": {
           "estrutura_conforto": 5.5,
           "localizacao": 4.5,
           "lazer_convivencia": 7.5,
-          "capacidade_distribuicao": 6,
-          "conservacao_estetica": 6,
+          "capacidade_distribuicao": 5.5,
+          "conservacao_estetica": 5.5,
           "confiabilidade_anuncio": 5.5,
-          "custo_beneficio": 6
+          "custo_beneficio": 5.5
         },
         "classification": {
           "algoritmo_version": "1.0.0",
@@ -4504,8 +5100,8 @@
           "rank_base": "bronze",
           "rank": "bronze",
           "rank_qualitativo": "bronze",
-          "pontuacao_geral": 5.75,
-          "qualidade_sem_preco": 5.71,
+          "pontuacao_geral": 5.6,
+          "qualidade_sem_preco": 5.62,
           "preco_por_pessoa": 168,
           "qualidade_minima_prata": 7.04,
           "qualidade_minima_ouro": 8.1,
@@ -4609,7 +5205,38 @@
       },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:55.005Z",
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa básica com logística de praia conveniente e espaço coberto para refeições.",
+        "scores": {
+          "estrutura_conforto": 5.5,
+          "localizacao": 7,
+          "lazer_convivencia": 6,
+          "capacidade_distribuicao": 6.5,
+          "conservacao_estetica": 4.5,
+          "confiabilidade_anuncio": 5,
+          "custo_beneficio": 6
+        },
+        "classification": {
+          "algoritmo_version": "1.0.0",
+          "airbnb_id": "1800844349274283959",
+          "rank_base": "bronze",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 6.11,
+          "qualidade_sem_preco": 6.12,
+          "preco_por_pessoa": 165.6,
+          "qualidade_minima_prata": 6.97,
+          "qualidade_minima_ouro": 8.04,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "oferta_anomala": false,
+          "provisorio": false,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1307036130234909127",
@@ -4957,15 +5584,15 @@
       "collectedAt": "2026-12-07T16:43:38.733Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Casa urbana confortável para preparar refeições e descansar, mas sem demonstração de conveniência para praia frequente.",
+        "summary": "Casa urbana funcional, mais adequada ao descanso e às refeições do que a tardes de lazer ou à rotina de praia repetida.",
         "scores": {
-          "estrutura_conforto": 7,
+          "estrutura_conforto": 6,
           "localizacao": 5,
-          "lazer_convivencia": 5,
-          "capacidade_distribuicao": 6.5,
-          "conservacao_estetica": 7,
+          "lazer_convivencia": 4.5,
+          "capacidade_distribuicao": 5.5,
+          "conservacao_estetica": 6,
           "confiabilidade_anuncio": 7.5,
-          "custo_beneficio": 6
+          "custo_beneficio": 5.5
         },
         "classification": {
           "algoritmo_version": "1.0.0",
@@ -4973,15 +5600,15 @@
           "rank_base": "bronze",
           "rank": "bronze",
           "rank_qualitativo": "bronze",
-          "pontuacao_geral": 5.83,
-          "qualidade_sem_preco": 5.8,
+          "pontuacao_geral": 5.34,
+          "qualidade_sem_preco": 5.32,
           "preco_por_pessoa": 162,
           "qualidade_minima_prata": 6.86,
           "qualidade_minima_ouro": 7.94,
           "cobertura": 1,
           "cobertura_qualidade": 1,
           "oferta_anomala": false,
-          "provisorio": true,
+          "provisorio": false,
           "motivos": [],
           "pendencias": [],
           "alertas": []
@@ -5388,15 +6015,15 @@
       "collectedAt": "2026-12-07T16:42:18.676Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Base de praia particularmente prática, simples e bem corroborada por hóspedes.",
+        "summary": "Apartamento simples com localização muito favorável ao vai e vem da praia.",
         "scores": {
-          "estrutura_conforto": 6,
+          "estrutura_conforto": 5.5,
           "localizacao": 9,
           "lazer_convivencia": 5.5,
-          "capacidade_distribuicao": 6.5,
-          "conservacao_estetica": 6,
-          "confiabilidade_anuncio": 7.5,
-          "custo_beneficio": 7.5
+          "capacidade_distribuicao": 6,
+          "conservacao_estetica": 5.5,
+          "confiabilidade_anuncio": 7,
+          "custo_beneficio": 7
         },
         "classification": {
           "algoritmo_version": "1.0.0",
@@ -5404,8 +6031,8 @@
           "rank_base": "prata",
           "rank": "prata",
           "rank_qualitativo": "prata",
-          "pontuacao_geral": 7.13,
-          "qualidade_sem_preco": 7.06,
+          "pontuacao_geral": 6.88,
+          "qualidade_sem_preco": 6.85,
           "preco_por_pessoa": 160,
           "qualidade_minima_prata": 6.8,
           "qualidade_minima_ouro": 7.88,
@@ -5636,7 +6263,38 @@
       },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:18.676Z",
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Unidade de pousada com lazer compartilhado e preço com margem, mas com distribuição pouco documentada e uma ressalva de manutenção.",
+        "scores": {
+          "estrutura_conforto": 6,
+          "localizacao": 6,
+          "lazer_convivencia": 7,
+          "capacidade_distribuicao": 5,
+          "conservacao_estetica": 5.5,
+          "confiabilidade_anuncio": 7,
+          "custo_beneficio": 7
+        },
+        "classification": {
+          "algoritmo_version": "1.0.0",
+          "airbnb_id": "1679143735823386969",
+          "rank_base": "bronze",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 6.27,
+          "qualidade_sem_preco": 6.14,
+          "preco_por_pessoa": 156,
+          "qualidade_minima_prata": 6.68,
+          "qualidade_minima_ouro": 7.77,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1800207650213039957",
@@ -5667,7 +6325,42 @@
       },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:18.676Z",
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "potencialmente_elegivel",
+        "summary": "Estúdio econômico e próximo à praia, com boa reputação, mas espaço e camas insuficientemente demonstrados para cinco.",
+        "scores": {
+          "estrutura_conforto": 5.5,
+          "localizacao": 7.5,
+          "lazer_convivencia": 5,
+          "capacidade_distribuicao": 3.5,
+          "conservacao_estetica": 6.5,
+          "confiabilidade_anuncio": 7,
+          "custo_beneficio": 6.5
+        },
+        "classification": {
+          "algoritmo_version": "1.0.0",
+          "airbnb_id": "1800207650213039957",
+          "rank_base": "bronze",
+          "rank": "vermelho",
+          "rank_qualitativo": "vermelho",
+          "pontuacao_geral": 6.13,
+          "qualidade_sem_preco": 6.06,
+          "preco_por_pessoa": 156,
+          "qualidade_minima_prata": 6.68,
+          "qualidade_minima_ouro": 7.77,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [
+            "Acomodação inadequada para o grupo."
+          ],
+          "pendencias": [
+            "Confirmar condições de elegibilidade."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1344454043533221970",
@@ -5762,24 +6455,24 @@
       "collectedAt": "2026-12-07T16:42:35.861Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Casa simples com pátio de churrasco funcional e praia a distância caminhável; dormir cinco é a maior incerteza.",
+        "summary": "Casa prática pela praia e pela churrasqueira, condicionada à confirmação das camas.",
         "scores": {
-          "estrutura_conforto": 5,
-          "localizacao": 7,
+          "estrutura_conforto": 5.5,
+          "localizacao": 7.5,
           "lazer_convivencia": 7,
-          "capacidade_distribuicao": 4,
-          "conservacao_estetica": 6,
+          "capacidade_distribuicao": 3.5,
+          "conservacao_estetica": 6.5,
           "confiabilidade_anuncio": 6.5,
-          "custo_beneficio": 7
+          "custo_beneficio": 6.5
         },
         "classification": {
           "algoritmo_version": "1.0.0",
           "airbnb_id": "1540851462319198917",
-          "rank_base": "bronze",
+          "rank_base": "prata",
           "rank": "vermelho",
           "rank_qualitativo": "vermelho",
-          "pontuacao_geral": 6.36,
-          "qualidade_sem_preco": 6.25,
+          "pontuacao_geral": 6.51,
+          "qualidade_sem_preco": 6.51,
           "preco_por_pessoa": 154,
           "qualidade_minima_prata": 6.62,
           "qualidade_minima_ouro": 7.71,
@@ -5822,7 +6515,38 @@
       },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:45:19.899Z",
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa rústica à beira d’água com espaço coletivo interessante, mas logística de praia incerta.",
+        "scores": {
+          "estrutura_conforto": 4.5,
+          "localizacao": 5,
+          "lazer_convivencia": 6,
+          "capacidade_distribuicao": 7,
+          "conservacao_estetica": 5,
+          "confiabilidade_anuncio": 4.5,
+          "custo_beneficio": 5.5
+        },
+        "classification": {
+          "algoritmo_version": "1.0.0",
+          "airbnb_id": "1805084098897840815",
+          "rank_base": "bronze",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 5.34,
+          "qualidade_sem_preco": 5.31,
+          "preco_por_pessoa": 152.8,
+          "qualidade_minima_prata": 6.58,
+          "qualidade_minima_ouro": 7.68,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1067376613000032179",
@@ -5986,7 +6710,38 @@
       },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:41.534Z",
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Unidade compacta de condomínio com lazer útil e comércio declarado próximo.",
+        "scores": {
+          "estrutura_conforto": 5,
+          "localizacao": 7,
+          "lazer_convivencia": 6.5,
+          "capacidade_distribuicao": 5.5,
+          "conservacao_estetica": 5,
+          "confiabilidade_anuncio": 5.5,
+          "custo_beneficio": 7
+        },
+        "classification": {
+          "algoritmo_version": "1.0.0",
+          "airbnb_id": "1805839797337727812",
+          "rank_base": "bronze",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 6.26,
+          "qualidade_sem_preco": 6.13,
+          "preco_por_pessoa": 149.8,
+          "qualidade_minima_prata": 6.5,
+          "qualidade_minima_ouro": 7.6,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "oferta_anomala": false,
+          "provisorio": false,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1698212907731828462",
@@ -6019,15 +6774,15 @@
       "collectedAt": "2026-12-07T16:47:09.398Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Cabana rústica e reservada, mais convincente para descanso na natureza do que para uma rotina de idas frequentes à praia.",
+        "summary": "Cabana econômica e reservada para descanso, com logística de praia incerta.",
         "scores": {
-          "estrutura_conforto": 5,
-          "localizacao": 4.5,
+          "estrutura_conforto": 5.5,
+          "localizacao": 5,
           "lazer_convivencia": 6,
-          "capacidade_distribuicao": 5.5,
+          "capacidade_distribuicao": 6,
           "conservacao_estetica": 5,
           "confiabilidade_anuncio": 6.5,
-          "custo_beneficio": 5.5
+          "custo_beneficio": 6
         },
         "classification": {
           "algoritmo_version": "1.0.0",
@@ -6035,8 +6790,8 @@
           "rank_base": "bronze",
           "rank": "bronze",
           "rank_qualitativo": "bronze",
-          "pontuacao_geral": 5.22,
-          "qualidade_sem_preco": 5.18,
+          "pontuacao_geral": 5.57,
+          "qualidade_sem_preco": 5.49,
           "preco_por_pessoa": 149.2,
           "qualidade_minima_prata": 6.5,
           "qualidade_minima_ouro": 7.6,
@@ -6258,11 +7013,11 @@
       "collectedAt": "2026-12-07T16:42:57.823Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Casa econômica e pequena, mais adequada como apoio básico à praia do que como destino de convivência prolongada.",
+        "summary": "Hospedagem econômica e básica, com concessões relevantes para descanso e convivência.",
         "scores": {
-          "estrutura_conforto": 4.5,
-          "localizacao": 5.5,
-          "lazer_convivencia": 4.5,
+          "estrutura_conforto": 4,
+          "localizacao": 6,
+          "lazer_convivencia": 4,
           "capacidade_distribuicao": 4.5,
           "conservacao_estetica": 4.5,
           "confiabilidade_anuncio": 4.5,
@@ -6274,8 +7029,8 @@
           "rank_base": "vermelho",
           "rank": "vermelho",
           "rank_qualitativo": "vermelho",
-          "pontuacao_geral": 4.95,
-          "qualidade_sem_preco": 4.85,
+          "pontuacao_geral": 4.92,
+          "qualidade_sem_preco": 4.82,
           "preco_por_pessoa": 144,
           "qualidade_minima_prata": 6.5,
           "qualidade_minima_ouro": 7.6,
@@ -6283,7 +7038,9 @@
           "cobertura_qualidade": 1,
           "oferta_anomala": false,
           "provisorio": true,
-          "motivos": [],
+          "motivos": [
+            "Estrutura e conforto insuficientes."
+          ],
           "pendencias": [],
           "alertas": []
         }
@@ -6321,13 +7078,13 @@
       "collectedAt": "2026-12-07T16:42:35.861Z",
       "evaluation": {
         "eligibility": "inelegivel",
-        "summary": "Casa de praia básica e funcional, indisponível para as datas na captura individual.",
+        "summary": "Casa simples e funcional para a rotina de praia, mas indisponível nas datas solicitadas.",
         "scores": {
           "estrutura_conforto": 5.5,
-          "localizacao": 7,
-          "lazer_convivencia": 5.5,
-          "capacidade_distribuicao": 6,
-          "conservacao_estetica": 5,
+          "localizacao": 6.5,
+          "lazer_convivencia": 6,
+          "capacidade_distribuicao": 6.5,
+          "conservacao_estetica": 5.5,
           "confiabilidade_anuncio": 7,
           "custo_beneficio": 7
         },
@@ -6337,8 +7094,8 @@
           "rank_base": "bronze",
           "rank": "vermelho",
           "rank_qualitativo": "vermelho",
-          "pontuacao_geral": 6.24,
-          "qualidade_sem_preco": 6.1,
+          "pontuacao_geral": 6.26,
+          "qualidade_sem_preco": 6.14,
           "preco_por_pessoa": 144,
           "qualidade_minima_prata": 6.5,
           "qualidade_minima_ouro": 7.6,
@@ -6699,32 +7456,34 @@
       "collectedAt": "2026-12-07T16:42:41.534Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Casa de praia simples e desgastada, com diferenciais funcionais para a resenha e boa proximidade declarada do mar.",
+        "summary": "Casa funcional para praia e resenha casual com bilhar, equipamentos declarados úteis e conservação modesta.",
         "scores": {
-          "estrutura_conforto": 6.5,
-          "localizacao": 7.5,
-          "lazer_convivencia": 7.5,
-          "capacidade_distribuicao": 7,
-          "conservacao_estetica": 3.5,
+          "estrutura_conforto": 6,
+          "localizacao": 7,
+          "lazer_convivencia": 7,
+          "capacidade_distribuicao": 6.5,
+          "conservacao_estetica": 4,
           "confiabilidade_anuncio": 5.5,
-          "custo_beneficio": 8
+          "custo_beneficio": 7.5
         },
         "classification": {
           "algoritmo_version": "1.0.0",
           "airbnb_id": "1581907389658047937",
           "rank_base": "prata",
-          "rank": "prata",
-          "rank_qualitativo": "prata",
-          "pontuacao_geral": 6.99,
-          "qualidade_sem_preco": 6.81,
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 6.58,
+          "qualidade_sem_preco": 6.42,
           "preco_por_pessoa": 140,
           "qualidade_minima_prata": 6.5,
           "qualidade_minima_ouro": 7.6,
           "cobertura": 1,
           "cobertura_qualidade": 1,
           "oferta_anomala": false,
-          "provisorio": false,
-          "motivos": [],
+          "provisorio": true,
+          "motivos": [
+            "Qualidade insuficiente para o preço cobrado."
+          ],
           "pendencias": [],
           "alertas": []
         }
@@ -6763,15 +7522,15 @@
       "collectedAt": "2026-12-07T16:43:33.867Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Casa simples e funcional para praia, com área coberta de convivência e histórico favorável de atendimento.",
+        "summary": "Casa simples de praia com boa infraestrutura para almoço, convivência e retornos frequentes da areia.",
         "scores": {
-          "estrutura_conforto": 5.5,
-          "localizacao": 8,
+          "estrutura_conforto": 6.5,
+          "localizacao": 9,
           "lazer_convivencia": 6.5,
           "capacidade_distribuicao": 6,
-          "conservacao_estetica": 4.5,
-          "confiabilidade_anuncio": 8,
-          "custo_beneficio": 8
+          "conservacao_estetica": 5.5,
+          "confiabilidade_anuncio": 8.5,
+          "custo_beneficio": 8.5
         },
         "classification": {
           "algoritmo_version": "1.0.0",
@@ -6779,8 +7538,8 @@
           "rank_base": "prata",
           "rank": "prata",
           "rank_qualitativo": "prata",
-          "pontuacao_geral": 6.88,
-          "qualidade_sem_preco": 6.69,
+          "pontuacao_geral": 7.51,
+          "qualidade_sem_preco": 7.34,
           "preco_por_pessoa": 140,
           "qualidade_minima_prata": 6.5,
           "qualidade_minima_ouro": 7.6,
@@ -6822,7 +7581,38 @@
       },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:42:38.625Z",
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Microcasa funcional para praia, com concessões de conforto e privacidade.",
+        "scores": {
+          "estrutura_conforto": 4.5,
+          "localizacao": 7,
+          "lazer_convivencia": 5.5,
+          "capacidade_distribuicao": 6,
+          "conservacao_estetica": 5.5,
+          "confiabilidade_anuncio": 6,
+          "custo_beneficio": 6.5
+        },
+        "classification": {
+          "algoritmo_version": "1.0.0",
+          "airbnb_id": "1594496772605385336",
+          "rank_base": "bronze",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 6.01,
+          "qualidade_sem_preco": 5.92,
+          "preco_por_pessoa": 140,
+          "qualidade_minima_prata": 6.5,
+          "qualidade_minima_ouro": 7.6,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "oferta_anomala": false,
+          "provisorio": false,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "809546102004144668",
@@ -7137,15 +7927,15 @@
       "collectedAt": "2026-12-07T16:42:38.625Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Studio econômico com espaço externo promissor, mas privacidade limitada e praia distante para a rotina pretendida.",
+        "summary": "Studio funcional e econômico com quintal, porém pouco privado e relativamente distante da praia central.",
         "scores": {
           "estrutura_conforto": 5,
-          "localizacao": 4.5,
-          "lazer_convivencia": 5.5,
+          "localizacao": 5,
+          "lazer_convivencia": 6,
           "capacidade_distribuicao": 4.5,
-          "conservacao_estetica": 4.5,
+          "conservacao_estetica": 5,
           "confiabilidade_anuncio": 5.5,
-          "custo_beneficio": 6.5
+          "custo_beneficio": 6
         },
         "classification": {
           "algoritmo_version": "1.0.0",
@@ -7153,8 +7943,8 @@
           "rank_base": "bronze",
           "rank": "bronze",
           "rank_qualitativo": "bronze",
-          "pontuacao_geral": 5.12,
-          "qualidade_sem_preco": 4.87,
+          "pontuacao_geral": 5.33,
+          "qualidade_sem_preco": 5.21,
           "preco_por_pessoa": 130.4,
           "qualidade_minima_prata": 6.5,
           "qualidade_minima_ouro": 7.6,
@@ -7351,7 +8141,40 @@
       },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:43:00.584Z",
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Opção econômica com acesso ao mar promissor e convivência doméstica, mas anúncio pouco detalhado.",
+        "scores": {
+          "estrutura_conforto": 5,
+          "localizacao": 8,
+          "lazer_convivencia": 6,
+          "capacidade_distribuicao": 5,
+          "conservacao_estetica": 5.5,
+          "confiabilidade_anuncio": 4.5,
+          "custo_beneficio": 7.5
+        },
+        "classification": {
+          "algoritmo_version": "1.0.0",
+          "airbnb_id": "1580095763177793427",
+          "rank_base": "prata",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 6.5,
+          "qualidade_sem_preco": 6.32,
+          "preco_por_pessoa": 128,
+          "qualidade_minima_prata": 6.5,
+          "qualidade_minima_ouro": 7.6,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [
+            "Condições mínimas do Prata não atendidas: estrutura_conforto, capacidade_distribuicao, confiabilidade_anuncio."
+          ],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1587671659978848099",
@@ -7383,7 +8206,40 @@
       },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:47:09.398Z",
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Chácara com proposta de convivência e descanso rural, mas pouco sustentada como base para a rotina principal de praia.",
+        "scores": {
+          "estrutura_conforto": 5.5,
+          "localizacao": 3.5,
+          "lazer_convivencia": 8,
+          "capacidade_distribuicao": 5.5,
+          "conservacao_estetica": null,
+          "confiabilidade_anuncio": 6.5,
+          "custo_beneficio": 6
+        },
+        "classification": {
+          "algoritmo_version": "1.0.0",
+          "airbnb_id": "1587671659978848099",
+          "rank_base": "bronze",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 5.52,
+          "qualidade_sem_preco": 5.42,
+          "preco_por_pessoa": 128,
+          "qualidade_minima_prata": 6.5,
+          "qualidade_minima_ouro": 7.6,
+          "cobertura": 0.92,
+          "cobertura_qualidade": 0.9058823529411765,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [
+            "Existem critérios sem avaliação."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "873354611181197602",
@@ -7447,29 +8303,29 @@
       "collectedAt": "2026-12-07T16:47:20.121Z",
       "evaluation": {
         "eligibility": "potencialmente_elegivel",
-        "summary": "Casa de proposta básica e preço preliminar atrativo, mas com incertezas substanciais de reserva, capacidade real e rotina de praia.",
+        "summary": "Hospedagem de natureza com infraestrutura básica declarada, mas reserva condicionada e falta de evidência sobre o quinto leito, conservação e rotina praiana.",
         "scores": {
           "estrutura_conforto": 5,
           "localizacao": 4.5,
-          "lazer_convivencia": 4.5,
-          "capacidade_distribuicao": 4,
+          "lazer_convivencia": null,
+          "capacidade_distribuicao": 3.5,
           "conservacao_estetica": null,
-          "confiabilidade_anuncio": 5,
-          "custo_beneficio": 5.5
+          "confiabilidade_anuncio": 4.5,
+          "custo_beneficio": 5
         },
         "classification": {
           "algoritmo_version": "1.0.0",
           "airbnb_id": "1510984797923732083",
-          "rank_base": "vermelho",
+          "rank_base": null,
           "rank": "vermelho",
           "rank_qualitativo": "vermelho",
-          "pontuacao_geral": 4.72,
-          "qualidade_sem_preco": 4.57,
+          "pontuacao_geral": 4.6,
+          "qualidade_sem_preco": 4.49,
           "preco_por_pessoa": 127.8,
           "qualidade_minima_prata": 6.5,
           "qualidade_minima_ouro": 7.6,
-          "cobertura": 0.92,
-          "cobertura_qualidade": 0.9058823529411765,
+          "cobertura": 0.72,
+          "cobertura_qualidade": 0.6705882352941176,
           "oferta_anomala": false,
           "provisorio": true,
           "motivos": [
@@ -7478,6 +8334,7 @@
           "pendencias": [
             "Confirmar condições de elegibilidade.",
             "Confirmar preço da estadia.",
+            "Cobertura insuficiente para classificação.",
             "Existem critérios sem avaliação."
           ],
           "alertas": []
@@ -7581,7 +8438,43 @@
       },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:47:20.121Z",
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa de campo econômica na captura, de proposta rural, com piscina simples e adequação à praia indeterminada.",
+        "scores": {
+          "estrutura_conforto": 5,
+          "localizacao": null,
+          "lazer_convivencia": 6,
+          "capacidade_distribuicao": 4,
+          "conservacao_estetica": 4.5,
+          "confiabilidade_anuncio": 4.5,
+          "custo_beneficio": 5.5
+        },
+        "classification": {
+          "algoritmo_version": "1.0.0",
+          "airbnb_id": "1805847029394939476",
+          "rank_base": null,
+          "rank": "vermelho",
+          "rank_qualitativo": "vermelho",
+          "pontuacao_geral": 5.19,
+          "qualidade_sem_preco": 5.11,
+          "preco_por_pessoa": 127.2,
+          "qualidade_minima_prata": 6.5,
+          "qualidade_minima_ouro": 7.6,
+          "cobertura": 0.7,
+          "cobertura_qualidade": 0.6470588235294118,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [
+            "Acomodação inadequada para o grupo."
+          ],
+          "pendencias": [
+            "Cobertura insuficiente para classificação.",
+            "Existem critérios sem avaliação."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1061004289079638596",
@@ -7737,15 +8630,15 @@
       "collectedAt": "2026-12-07T16:43:06.992Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Base de pernoite econômica, mas com estrutura coletiva e localização pouco adequadas à rotina de praia e tardes no imóvel.",
+        "summary": "Base econômica e funcional apenas para uma estadia bastante simples, com localização pouco conveniente para a rotina de praia.",
         "scores": {
           "estrutura_conforto": 4,
-          "localizacao": 3.5,
+          "localizacao": 4,
           "lazer_convivencia": 3,
-          "capacidade_distribuicao": 5.5,
+          "capacidade_distribuicao": 5,
           "conservacao_estetica": 3.5,
           "confiabilidade_anuncio": 4,
-          "custo_beneficio": 4.5
+          "custo_beneficio": 5
         },
         "classification": {
           "algoritmo_version": "1.0.0",
@@ -7753,8 +8646,8 @@
           "rank_base": "vermelho",
           "rank": "vermelho",
           "rank_qualitativo": "vermelho",
-          "pontuacao_geral": 3.81,
-          "qualidade_sem_preco": 3.68,
+          "pontuacao_geral": 3.99,
+          "qualidade_sem_preco": 3.81,
           "preco_por_pessoa": 126,
           "qualidade_minima_prata": 6.5,
           "qualidade_minima_ouro": 7.6,
@@ -8112,12 +9005,12 @@
       "collectedAt": "2026-12-07T16:42:41.534Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Casa econômica com cozinha e churrasqueira úteis para a resenha, mas com incerteza importante sobre onde os cinco dormirão e quão fácil será ir à praia.",
+        "summary": "Casa econômica e funcional para cozinhar e conversar, com concessões no descanso e acesso à praia.",
         "scores": {
-          "estrutura_conforto": 6.5,
+          "estrutura_conforto": 6,
           "localizacao": 6,
           "lazer_convivencia": 6.5,
-          "capacidade_distribuicao": 4,
+          "capacidade_distribuicao": 4.5,
           "conservacao_estetica": 6,
           "confiabilidade_anuncio": 5,
           "custo_beneficio": 8
@@ -8126,10 +9019,10 @@
           "algoritmo_version": "1.0.0",
           "airbnb_id": "1721006739631750263",
           "rank_base": "bronze",
-          "rank": "vermelho",
-          "rank_qualitativo": "vermelho",
-          "pontuacao_geral": 6.28,
-          "qualidade_sem_preco": 5.97,
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 6.24,
+          "qualidade_sem_preco": 5.93,
           "preco_por_pessoa": 112,
           "qualidade_minima_prata": 6.5,
           "qualidade_minima_ouro": 7.6,
@@ -8137,9 +9030,7 @@
           "cobertura_qualidade": 1,
           "oferta_anomala": false,
           "provisorio": true,
-          "motivos": [
-            "Acomodação inadequada para o grupo."
-          ],
+          "motivos": [],
           "pendencias": [],
           "alertas": []
         }
@@ -8297,7 +9188,38 @@
       },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:47:09.398Z",
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Chalé rústico com apelo de natureza e hospedagem básica, mas pouco alinhamento demonstrado com a logística de praia.",
+        "scores": {
+          "estrutura_conforto": 5,
+          "localizacao": 4,
+          "lazer_convivencia": 5,
+          "capacidade_distribuicao": 6,
+          "conservacao_estetica": 5.5,
+          "confiabilidade_anuncio": 5,
+          "custo_beneficio": 6.5
+        },
+        "classification": {
+          "algoritmo_version": "1.0.0",
+          "airbnb_id": "1790555121459625424",
+          "rank_base": "bronze",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 5.04,
+          "qualidade_sem_preco": 4.79,
+          "preco_por_pessoa": 104,
+          "qualidade_minima_prata": 6.5,
+          "qualidade_minima_ouro": 7.6,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1329734048522972460",
@@ -8490,15 +9412,15 @@
       "collectedAt": "2026-12-07T16:43:38.733Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Base econômica e utilitária em Paranaguá, com boa margem financeira e anfitrião responsivo, mas distante da dinâmica de praia frequente.",
+        "summary": "Apartamento econômico e essencialmente funcional em Paranaguá, com pouco apelo como espaço de lazer e deslocamento de carro até as praias.",
         "scores": {
-          "estrutura_conforto": 5.5,
+          "estrutura_conforto": 5,
           "localizacao": 4.5,
           "lazer_convivencia": 3.5,
-          "capacidade_distribuicao": 6.5,
+          "capacidade_distribuicao": 6,
           "conservacao_estetica": 6,
-          "confiabilidade_anuncio": 7,
-          "custo_beneficio": 7
+          "confiabilidade_anuncio": 6.5,
+          "custo_beneficio": 7.5
         },
         "classification": {
           "algoritmo_version": "1.0.0",
@@ -8506,8 +9428,8 @@
           "rank_base": "bronze",
           "rank": "bronze",
           "rank_qualitativo": "bronze",
-          "pontuacao_geral": 5.21,
-          "qualidade_sem_preco": 4.89,
+          "pontuacao_geral": 5.14,
+          "qualidade_sem_preco": 4.73,
           "preco_por_pessoa": 96.8,
           "qualidade_minima_prata": 6.5,
           "qualidade_minima_ouro": 7.6,
@@ -8671,36 +9593,33 @@
       "collectedAt": "2026-12-07T16:47:09.398Z",
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Casa econômica com potencial para convivência doméstica, mas adequação ao foco de praia e acomodação real dos cinco não demonstradas.",
+        "summary": "Casa de baixo custo com histórico favorável, mais bem documentada como base residencial do que como hospedagem de praia.",
         "scores": {
-          "estrutura_conforto": 5,
-          "localizacao": null,
-          "lazer_convivencia": 6,
+          "estrutura_conforto": 5.5,
+          "localizacao": 4.5,
+          "lazer_convivencia": 5.5,
           "capacidade_distribuicao": 4.5,
-          "conservacao_estetica": 5,
-          "confiabilidade_anuncio": 6.5,
-          "custo_beneficio": 6
+          "conservacao_estetica": 5.5,
+          "confiabilidade_anuncio": 7,
+          "custo_beneficio": 7
         },
         "classification": {
           "algoritmo_version": "1.0.0",
           "airbnb_id": "1598927705168909577",
-          "rank_base": null,
-          "rank": null,
-          "rank_qualitativo": null,
-          "pontuacao_geral": 5.53,
-          "qualidade_sem_preco": 5.4,
+          "rank_base": "bronze",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 5.41,
+          "qualidade_sem_preco": 5.12,
           "preco_por_pessoa": 85.2,
           "qualidade_minima_prata": 6.5,
           "qualidade_minima_ouro": 7.6,
-          "cobertura": 0.7,
-          "cobertura_qualidade": 0.6470588235294118,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
           "oferta_anomala": false,
           "provisorio": true,
           "motivos": [],
-          "pendencias": [
-            "Cobertura insuficiente para classificação.",
-            "Existem critérios sem avaliação."
-          ],
+          "pendencias": [],
           "alertas": []
         }
       }
@@ -8798,7 +9717,43 @@
       },
       "specialCases": [],
       "collectedAt": "2026-12-07T16:47:09.398Z",
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "inelegivel",
+        "summary": "Refúgio rústico para descanso, com preço preliminar muito baixo, mas indisponível na captura.",
+        "scores": {
+          "estrutura_conforto": 6,
+          "localizacao": 4.5,
+          "lazer_convivencia": 6.5,
+          "capacidade_distribuicao": 4.5,
+          "conservacao_estetica": 5.5,
+          "confiabilidade_anuncio": 5,
+          "custo_beneficio": 8
+        },
+        "classification": {
+          "algoritmo_version": "1.0.0",
+          "airbnb_id": "1741433891628434843",
+          "rank_base": "bronze",
+          "rank": "vermelho",
+          "rank_qualitativo": "vermelho",
+          "pontuacao_geral": 5.75,
+          "qualidade_sem_preco": 5.35,
+          "preco_por_pessoa": 43.4,
+          "qualidade_minima_prata": 6.5,
+          "qualidade_minima_ouro": 7.6,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [
+            "Imóvel inelegível para a viagem."
+          ],
+          "pendencias": [
+            "Confirmar condições de elegibilidade.",
+            "Confirmar preço da estadia."
+          ],
+          "alertas": []
+        }
+      }
     }
   ]
 }

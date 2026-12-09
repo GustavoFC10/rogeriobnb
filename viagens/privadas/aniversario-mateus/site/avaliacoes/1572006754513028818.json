@@ -5,11 +5,15 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Oferta de R$ 906 para cinco hóspedes, de 08 a 10/01/2027, com botão Reservar habilitado.",
-      "Capacidade anunciada admite cinco pessoas; nenhuma restrição capturada comprova incompatibilidade com a rotina casual."
+      "Oferta de reserva habilitada para cinco hóspedes e duas noites nas datas solicitadas.",
+      "Total exibido de R$ 906.00 dentro do teto de R$ 1.000.",
+      "Nenhuma restrição capturada comprova incompatibilidade com a convivência casual."
     ],
     "pendencias": [
-      "Reconfirmar preço final, disponibilidade e regras integrais de ruído e convivência."
+      "Reconfirmar preço final com taxas e disponibilidade para 08–10/01/2027, cinco hóspedes.",
+      "Consultar regras integrais de ruído, horários e visitantes; a rotina pretendida não envolve festa nem convidados.",
+      "Confirmar localização e acesso a praia balneável, estacionamento, segundo quarto, banheiro e churrasqueira.",
+      "Confirmar possibilidade de chegada entre 09h e 11h e condições do chuveiro."
     ]
   },
   "preco_considerado": {
@@ -20,131 +24,140 @@
   },
   "criterios": {
     "estrutura_conforto": {
-      "nota": 6,
+      "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A cozinha tem bancada longa, utensílios e micro-ondas visíveis, e a sala com janelas amplas favorece refeições. A indisponibilidade anunciada de água quente e itens básicos limita a praticidade pós-praia.",
+      "justificativa": "A cozinha tem bancada, fogão, micro-ondas e louças visíveis; a área de jantar comporta uma mesa de grupo e recebe luz pelas janelas. O único banheiro e as ausências declaradas de água quente e ar-condicionado limitam o conforto, apesar da ventilação alegada.",
       "pontos_positivos": [
-        "Cozinha equipada e bancada útil",
-        "Sala com janelas amplas e TV"
+        "Cozinha equipada para refeições",
+        "Mesa coletiva e TV",
+        "Janelas amplas"
       ],
       "pontos_negativos": [
-        "Água quente e itens básicos listados como indisponíveis",
-        "Conforto térmico não confirmado"
+        "Um banheiro não fotografado",
+        "Água quente e ar-condicionado não oferecidos",
+        "Wi-Fi não oferecido"
       ],
       "evidencias": [
-        "Galeria: fogão, micro-ondas, utensílios, mesa e TV",
-        "Texto complementar: água quente indisponível",
-        "Descrição: sobrado arejado"
+        "Galeria: bancada com micro-ondas, fogão e louças; sala com janelas",
+        "Descrição: geladeira e ambiente arejado",
+        "Lista de itens indisponíveis"
       ]
     },
     "localizacao": {
-      "nota": 6.5,
+      "nota": 7,
       "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "O destaque indica dez minutos a pé até a Praia do Leste, favorável à rotina se correto. A descrição enfatiza canal para a Ilha do Mel e frente para praia, mas não confirma o acesso específico à praia de banho nem comércio próximo.",
+      "justificativa": "A captura informa dez minutos a pé até a Praia do Leste e acesso à praia, o que favoreceria a rotina. A descrição também destaca canal para a Ilha do Mel e frente para praia, mas não identifica o trecho exato nem permite verificar se o acesso é à praia balneável pretendida.",
       "pontos_positivos": [
-        "Acesso pedonal à praia declarado",
-        "Vista para canal"
+        "Praia declarada a curta caminhada",
+        "Vista e ambiente junto ao canal"
       ],
       "pontos_negativos": [
-        "Rota real até praia de banho não estabelecida"
+        "Praia efetivamente acessível não corroborada",
+        "Comércio e estacionamento não confirmados"
       ],
       "evidencias": [
-        "Destaque: 10 min a pé até Praia do Leste",
-        "Descrição integral: vista do canal para Ilha do Mel e frente para praia",
-        "Galeria: foto de canal com embarcação"
+        "Texto complementar: 10 minutos a pé até Praia do Leste",
+        "Descrição: vista do canal para Ilha do Mel e frente para praia",
+        "Galeria: fotografia noturna de canal com barco"
       ]
     },
     "lazer_convivencia": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Sala de jantar ampla, TV e terraço com vista oferecem espaços complementares para conversar; a churrasqueira declarada acrescenta possibilidade de refeições externas, embora sua configuração não seja visível.",
+      "justificativa": "A mesa de jantar junto às janelas e a varanda com vista para o canal oferecem um cenário interessante para refeições e conversas. A churrasqueira declarada complementa a proposta, mas sua estrutura e os assentos externos não estão demonstrados.",
       "pontos_positivos": [
+        "Vista para o canal",
         "Mesa coletiva e TV",
-        "Terraço e vista do canal",
-        "Churrasqueira declarada"
+        "Varanda e churrasqueira declarada"
       ],
       "pontos_negativos": [
-        "Terraço sem mobiliário coletivo visível",
-        "Churrasqueira não verificada visualmente"
+        "Poucos assentos de descanso visíveis",
+        "Churrasqueira não fotografada",
+        "Varanda sem mesa coletiva visível"
       ],
       "evidencias": [
-        "Galeria: sala com mesa e varanda aberta; imagem do canal",
-        "Descrição: área externa e churrasqueira"
+        "Galeria: sala/jantar com mesa e cadeiras, varanda e vista noturna do canal",
+        "Descrição e comodidades: churrasqueira"
       ]
     },
     "capacidade_distribuicao": {
-      "nota": 7,
+      "nota": 6.5,
       "confianca": "medio",
       "provisorio": true,
-      "justificativa": "A descrição detalha dois quartos, duas camas de casal e dois beliches, suficientes para cinco sem usar a sala. Um único banheiro e concentração de camas no segundo quarto limitam privacidade e banho simultâneo.",
+      "justificativa": "A descrição oferece duas camas de casal e dois beliches, com capacidade física suficiente sem depender da sala, caso estejam montados. Dois quartos e um único banheiro ainda limitam a privacidade e a fluidez.",
       "pontos_positivos": [
-        "Lugares de dormir excedem a necessidade segundo descrição",
-        "Dois quartos"
+        "Dois quartos",
+        "Leitos declarados para até oito"
       ],
       "pontos_negativos": [
         "Um banheiro",
-        "Segundo quarto com várias camas"
+        "Segundo quarto e beliches não fotografados",
+        "Contagem de camas divergente"
       ],
       "evidencias": [
-        "Descrição: um quarto com casal, outro com casal e dois beliches",
-        "Texto complementar: oito hóspedes, dois quartos, três camas, um banheiro",
-        "Galeria: quarto 1 com cama e armário"
+        "Descrição: um quarto de casal e outro com dois beliches e cama de casal",
+        "Texto complementar: 8 hóspedes, 2 quartos, 3 camas, 1 banheiro",
+        "Galeria: quarto 1 com cama de casal"
       ]
     },
     "conservacao_estetica": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Pisos cerâmicos, bancada de granito, armários e sala parecem organizados e funcionais; acabamentos simples e fios aparentes da TV reduzem o refinamento.",
+      "justificativa": "Os ambientes visíveis parecem organizados, com piso claro, cozinha revestida e quarto com painel de TV e armário espelhado. O conjunto é agradável e simples, sem comprovação do estado do banheiro e segundo quarto.",
       "pontos_positivos": [
-        "Cozinha organizada e bancada de granito",
-        "Quarto com armário e painel de TV"
+        "Interior visualmente organizado",
+        "Mobiliário de quarto de aspecto cuidado",
+        "Janelas e varanda"
       ],
       "pontos_negativos": [
-        "Fiação aparente na sala"
+        "Acabamento predominantemente simples",
+        "Cobertura limitada de ambientes"
       ],
       "evidencias": [
-        "Galeria: cozinha, quarto, sala e terraço"
+        "Galeria: cozinha revestida, quarto com armário e sala de piso cerâmico"
       ]
     },
     "confiabilidade_anuncio": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "O anúncio é novo e não tem avaliações próprias, mas a anfitriã possui histórico em outros imóveis. A descrição de camas diverge do resumo e faltam imagens do segundo quarto e banheiro, reduzindo a verificabilidade sem comprovar falha real.",
+      "justificativa": "Não há avaliações específicas, mas o perfil da anfitriã tem cinco anos de experiência e 15 avaliações em outras acomodações. A descrição detalhada ajuda, porém a cobertura visual parcial e a inconsistência de leitos e acesso à praia exigem confirmação.",
       "pontos_positivos": [
-        "Anfitriã com cinco anos de experiência",
-        "Fotos corroboram parte da descrição"
+        "Perfil com média 4,67 e 15 avaliações",
+        "Descrição detalha equipamentos e distribuição"
       ],
       "pontos_negativos": [
-        "Sem avaliações deste imóvel",
-        "Configuração de camas a confirmar"
+        "Sem avaliações do imóvel",
+        "Resposta de 75% em até um dia",
+        "Configuração de camas não totalmente demonstrada"
       ],
       "evidencias": [
-        "Texto complementar: 15 avaliações de outros imóveis, média 4,67; resposta 75% em até um dia",
-        "Descrição e resumo divergem na contagem de camas"
+        "Texto complementar: 15 avaliações em outras acomodações, 4,67/5",
+        "Anfitriã: 75% de resposta",
+        "Galeria: apenas um quarto visível"
       ]
     },
     "custo_beneficio": {
       "nota": 6.5,
       "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "O total descontado de R$ 906 (R$ 181,20 por pessoa) deixa R$ 94. A vista, a cozinha e a capacidade anunciada são vantagens concretas ou plausíveis, mas o acesso à praia, a churrasqueira e o banho ainda precisam de confirmação para justificar o valor próximo do teto.",
+      "provisorio": true,
+      "justificativa": "A tarifa promocional de R$ 906 (R$ 181,20 por pessoa) é defensável pela vista, cozinha e praia alegadamente próxima, mas deixa só R$ 94 de margem. O benefício depende da confirmação do acesso e dos leitos; o preço original de R$ 1.080 excede o teto.",
       "pontos_positivos": [
-        "Vista e sala coletiva",
-        "Desconto capturado de R$ 174"
+        "Vista e área social agradáveis",
+        "Desconto de R$ 174"
       ],
       "pontos_negativos": [
-        "Margem estreita",
-        "Preço anterior acima do teto e ausência anunciada de água quente"
+        "Margem limitada",
+        "Preço sem desconto fora do teto",
+        "Condições do acesso ainda incertas"
       ],
       "evidencias": [
-        "Reserva: R$ 906, antes R$ 1.080",
-        "Galeria: sala, cozinha e vista",
-        "Descrição: churrasqueira e camas"
+        "Quadro de reserva: novo total R$ 906, original R$ 1.080",
+        "Descrição e galeria: cozinha, vista e varanda"
       ]
     }
   },
@@ -154,48 +167,53 @@
       "Cozinha",
       "Sala de jantar/estar",
       "Quarto 1",
-      "Terraço",
-      "Vista de canal (foto adicional)"
+      "Varanda",
+      "Vista noturna para canal"
     ],
     "observacoes": [
-      "Cozinha de bancada comprida com utensílios; mesa interna com vários assentos.",
-      "Sala com grandes janelas, TV e acesso ao exterior.",
-      "Terraço aberto com guarda-corpo e pia; foto noturna de canal."
+      "Cozinha com fogão, micro-ondas, bancada e louças acessíveis.",
+      "Sala com mesa e várias cadeiras junto a janelas, TV na parede e assentos de descanso.",
+      "Quarto com cama de casal, painel de TV e armário espelhado.",
+      "Varanda com guarda-corpo e fotografia noturna do canal."
     ],
     "limitacoes": [
-      "Segundo quarto, banheiro e churrasqueira não visíveis; acesso exato ao canal e praia não verificável.",
-      "Foto do canal isolada não estabelece distância do embarque nem percurso até a praia."
+      "Cinco fotos: segundo quarto, banheiro e churrasqueira não aparecem claramente.",
+      "Foto do canal não comprova que o ponto de embarque ou uma praia balneável esteja próximo.",
+      "Não há confirmação visual do estacionamento."
     ]
   },
   "parecer": {
-    "resumo": "Sobrado com vista e espaços coletivos interessantes, condicionado à confirmação do acesso à praia e da estrutura anunciada.",
-    "experiencia_esperada": "Refeições em grupo e tardes na sala ou terraço parecem agradáveis; o acesso para banhos de mar precisa ser esclarecido.",
+    "resumo": "Sobrado com potencial de boa convivência e vista diferenciada, mas logística de praia e configuração completa ainda precisam de confirmação.",
+    "experiencia_esperada": "Se o acesso a pé declarado for correto, o grupo poderá alternar praia, almoço e tardes com vista para o canal; o único banheiro concentra os banhos.",
     "principais_pontos_positivos": [
-      "Vista do canal",
-      "Cozinha bem equipada visualmente",
-      "Sala de jantar e terraço"
+      "Vista para canal",
+      "Cozinha equipada",
+      "Mesa coletiva",
+      "Entrada cedo e saída ao meio-dia"
     ],
     "principais_pontos_negativos": [
-      "Água quente indisponível no anúncio",
-      "Sem avaliações próprias",
-      "Acesso à praia não comprovado além do texto"
+      "Sem avaliações específicas",
+      "Água quente e Wi-Fi não oferecidos",
+      "Acesso à praia e leitos precisam ser confirmados"
     ],
     "diferenciais": [
-      "Vista de canal e varanda"
+      "Vista para o canal e varanda"
     ],
     "riscos": [
-      "Check-in restrito a 09h–11h",
-      "Desconto pode deixar de existir",
+      "Tarifa original supera o teto",
+      "Janela de check-in estreita, 09h–11h",
       "Detectores não informados"
     ],
     "divergencias": [
-      "Descrição enumera duas camas de casal e dois beliches, mas resumo anuncia três camas.",
-      "Destaque cita Praia do Leste a dez minutos; descrição enfatiza canal para Ilha do Mel, sem confirmar percurso.",
-      "Campo hospedes_max registra cinco, enquanto anúncio declara oito."
+      "Texto complementar anuncia oito hóspedes; normalização registra cinco da consulta.",
+      "Ficha informa três camas, descrição menciona duas de casal e dois beliches.",
+      "Destaque indica Praia do Leste a dez minutos a pé, descrição refere canal para Ilha do Mel e frente para praia; a localização exata não foi comprovada."
     ],
     "pendencias": [
-      "Confirmar rota e praia de banho, camas, banheiro, churrasqueira, estacionamento e regras.",
-      "Confirmar preço com desconto e janela de chegada."
+      "Reconfirmar preço final com taxas e disponibilidade para 08–10/01/2027, cinco hóspedes.",
+      "Consultar regras integrais de ruído, horários e visitantes; a rotina pretendida não envolve festa nem convidados.",
+      "Confirmar localização e acesso a praia balneável, estacionamento, segundo quarto, banheiro e churrasqueira.",
+      "Confirmar possibilidade de chegada entre 09h e 11h e condições do chuveiro."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

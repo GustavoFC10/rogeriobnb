@@ -1,0 +1,217 @@
+{
+  "airbnb_id": "1580095763177793427",
+  "titulo": "locação por dia praia matinhos 200 mtrs",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Cabeçalho anuncia oito hóspedes e oferta aceita cinco.",
+      "Total de R$ 640 exibido para cinco hóspedes e duas noites, de 08 a 10/01/2027.",
+      "Botão Reservar habilitado na captura; nenhuma restrição comprovadamente incompatível com a convivência casual dos cinco."
+    ],
+    "pendencias": [
+      "Confirmar distribuição de camas, horários e regras do monitor de ruído.",
+      "Reconfirmar disponibilidade, preço final com eventuais taxas e regras integrais antes de reservar."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 640,
+    "por_pessoa_brl": 128,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "estrutura_conforto": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A sala com sofás e a cozinha declarada oferecem base funcional; Wi-Fi e lavanderia ajudam. A imagem da cozinha é incompleta, e a ausência anunciada de água quente e itens básicos traz concessões no banho e preparo da estadia.",
+      "pontos_positivos": [
+        "Sofás, TV e Wi-Fi",
+        "Máquina de lavar",
+        "Dois banheiros anunciados",
+        "Cozinha declarada"
+      ],
+      "pontos_negativos": [
+        "Água quente e itens básicos marcados indisponíveis",
+        "Equipamento da cozinha e ventilação dos quartos não detalhados"
+      ],
+      "evidencias": [
+        "Galeria: sofás, mesa, fogão a lenha e máquina de lavar",
+        "Lista de comodidades e indisponibilidades",
+        "Cabeçalho: dois banheiros"
+      ]
+    },
+    "localizacao": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os 200 m declarados até o mar são especialmente convenientes para voltar para almoço ou banho. A proximidade da rodovia e do centro pode favorecer deslocamentos, embora o trajeto real e os mercados a pé não estejam comprovados.",
+      "pontos_positivos": [
+        "Mar a 200 m declarados",
+        "Centro de Matinhos a cinco minutos declarados",
+        "Acesso à praia anunciado"
+      ],
+      "pontos_negativos": [
+        "Rodovia a 10 m declarados: eventual impacto de tráfego/ruído a verificar"
+      ],
+      "evidencias": [
+        "Título e descrição integral: 200 m do mar",
+        "Descrição: 10 m da rodovia e cinco minutos do centro",
+        "Galeria: rua residencial fotografada, sem comprovação de percurso"
+      ]
+    },
+    "lazer_convivencia": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A churrasqueira de alvenaria, mesa interna e sofás permitem encontros informais inclusive quando chove. A área visível é doméstica e compacta, sem evidência de um espaço gourmet amplo ou de assentos externos preparados para cinco.",
+      "pontos_positivos": [
+        "Churrasqueira de alvenaria junto a fogão a lenha",
+        "Mesa de refeições e banco",
+        "Dois sofás e TV"
+      ],
+      "pontos_negativos": [
+        "Área coletiva externa pouco equipada nas imagens",
+        "Monitor de ruído declarado exige atenção às regras"
+      ],
+      "evidencias": [
+        "Galeria: churrasqueira, fogão a lenha, mesa, sofás e pátio",
+        "Comodidades: churrasqueira e monitor de ruído"
+      ]
+    },
+    "capacidade_distribuicao": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Três camas anunciadas para até oito pessoas podem acomodar cinco, mas apenas uma cama de casal é identificável com segurança. Sem tipos das outras camas, não é possível estabelecer se todos dormirão sem improvisação. Dois banheiros favorecem a rotina.",
+      "pontos_positivos": [
+        "Dois quartos e dois banheiros anunciados",
+        "Cama de casal visível"
+      ],
+      "pontos_negativos": [
+        "Distribuição dos três leitos não demonstrada",
+        "Privacidade restrita a dois quartos"
+      ],
+      "evidencias": [
+        "Cabeçalho: oito hóspedes, dois quartos, três camas e dois banheiros",
+        "Galeria: um quarto com cama de casal fotografado de ângulos diferentes",
+        "Distribuição de camas não preenchida"
+      ]
+    },
+    "conservacao_estetica": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Ambientes têm caráter residencial, com piso e revestimentos aparentemente funcionais e decoração pessoal. Há mobiliário de aparência usada e composição visual carregada, sem prova de problemas graves de conservação.",
+      "pontos_positivos": [
+        "Sala com sofás e decoração acolhedora",
+        "Revestimentos cerâmicos em banheiro e áreas internas",
+        "Pátio com piso revestido"
+      ],
+      "pontos_negativos": [
+        "Mobiliário e acabamentos heterogêneos",
+        "Pouca cobertura dos demais ambientes"
+      ],
+      "evidencias": [
+        "Galeria: sala, banheiro, quarto, pátio e churrasqueira"
+      ]
+    },
+    "confiabilidade_anuncio": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O anúncio tem descrição muito breve, sem avaliações e com resposta declarada lenta. As fotos corroboram parte das comodidades, mas não esclarecem a capacidade real, os horários ou o equipamento da cozinha.",
+      "pontos_positivos": [
+        "Fotos mostram churrasqueira, sala e lavadora",
+        "Preço e consulta explicitados"
+      ],
+      "pontos_negativos": [
+        "Nenhuma avaliação",
+        "Resposta em alguns dias ou mais",
+        "Poucos detalhes de camas e horários"
+      ],
+      "evidencias": [
+        "Texto complementar e descrição integral",
+        "Anfitrião: 11 meses; resposta em alguns dias ou mais",
+        "Galeria e comodidades"
+      ]
+    },
+    "custo_beneficio": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Por R$ 640 (R$ 128 por pessoa), a proximidade declarada do mar e churrasqueira oferecem experiência atraente com R$ 360 de margem. O benefício depende de confirmar camas e aceitar as limitações do banho e da estrutura simples.",
+      "pontos_positivos": [
+        "Preço com margem expressiva",
+        "Localização praiana e churrasqueira"
+      ],
+      "pontos_negativos": [
+        "Água quente e itens básicos indisponíveis",
+        "Acomodação dos cinco ainda pouco detalhada"
+      ],
+      "evidencias": [
+        "Total de R$ 640 confirmado na captura",
+        "Descrição: 200 m do mar",
+        "Comodidades e galeria"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Área de churrasqueira e fogão a lenha",
+      "Área de refeições",
+      "Quarto",
+      "Banheiro",
+      "Lavanderia",
+      "Pátio",
+      "Fachada e rua"
+    ],
+    "observacoes": [
+      "Sofás e mesa sugerem convivência doméstica, sem grande área social demonstrada.",
+      "Churrasqueira de alvenaria integrada ao ambiente de refeições é útil para almoço coletivo.",
+      "Pátio revestido aparece sem conjunto de mesa e cadeiras claramente preparado."
+    ],
+    "limitacoes": [
+      "Não há cobertura visual suficiente de todos os quartos, camas e banheiros.",
+      "Equipamentos da cozinha convencional e conforto térmico não podem ser conferidos."
+    ]
+  },
+  "parecer": {
+    "resumo": "Opção econômica com acesso ao mar promissor e convivência doméstica, mas anúncio pouco detalhado.",
+    "experiencia_esperada": "A localização declarada favorece praia e retorno para almoço; a churrasqueira e a sala sustentam tardes simples, desde que os cinco tenham lugares adequados para dormir.",
+    "principais_pontos_positivos": [
+      "200 m do mar declarados",
+      "Churrasqueira de alvenaria",
+      "Wi-Fi e lavanderia",
+      "Preço com folga"
+    ],
+    "principais_pontos_negativos": [
+      "Água quente não oferecida",
+      "Três camas sem distribuição detalhada",
+      "Sem avaliações",
+      "Resposta lenta"
+    ],
+    "diferenciais": [
+      "Fogão a lenha junto à churrasqueira",
+      "Proximidade declarada do mar"
+    ],
+    "riscos": [
+      "Monitor de ruído; conferir limites",
+      "Proximidade da rodovia pode afetar descanso, sem confirmação",
+      "Dificuldade de obter esclarecimentos a tempo"
+    ],
+    "divergencias": [
+      "Campo normalizado de hóspedes registra cinco; cabeçalho anuncia oito.",
+      "Distância estruturada vazia, mas título e descrição informam 200 m."
+    ],
+    "pendencias": [
+      "Confirmar tipos das três camas, enxoval, chuveiros e cozinha.",
+      "Confirmar horários de entrada e saída, estacionamento e percurso à praia.",
+      "Conferir regras de ruído e preço final."
+    ]
+  },
+  "metodologia_version": "mateus-1.0.0"
+}

@@ -5,12 +5,15 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Oferta de R$ 770 para cinco hóspedes, de 08 a 10/01/2027, com botão Reservar habilitado.",
-      "Capacidade anunciada admite cinco pessoas; nenhuma restrição capturada comprova incompatibilidade com a rotina casual."
+      "Oferta de reserva habilitada para cinco hóspedes e duas noites nas datas solicitadas.",
+      "Total exibido de R$ 770.00 dentro do teto de R$ 1.000.",
+      "Nenhuma restrição capturada comprova incompatibilidade com a convivência casual."
     ],
     "pendencias": [
-      "Reconfirmar preço final, disponibilidade e regras integrais de ruído e convivência.",
-      "Confirmar configuração de descanso dos cinco; uma cama anunciada não esclarece os demais lugares."
+      "Reconfirmar preço final com taxas e disponibilidade para 08–10/01/2027, cinco hóspedes.",
+      "Consultar regras integrais de ruído, horários e visitantes; a rotina pretendida não envolve festa nem convidados.",
+      "Confirmar distribuição de todos os leitos, roupa de cama/banho, chuveiro e exclusividade do pátio.",
+      "Confirmar trajeto a pé e estacionamento."
     ]
   },
   "preco_considerado": {
@@ -21,131 +24,138 @@
   },
   "criterios": {
     "estrutura_conforto": {
-      "nota": 5,
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A cozinha permite preparar almoço, mas a circulação estreita e a pequena sala limitam o uso simultâneo. A indisponibilidade anunciada de água quente e itens básicos reduz a praticidade pós-praia.",
+      "justificativa": "Cozinha estreita mas equipada com fogão e geladeira, sala pequena e pátio amplo dão suporte ao básico. Para cinco, o preparo simultâneo e o único banheiro podem limitar a fluidez.",
       "pontos_positivos": [
-        "Fogão, geladeira e armários visíveis",
-        "Wi-Fi e TV declarados"
+        "Cozinha com fogão e geladeira visíveis",
+        "Chuveiro externo declarado",
+        "Pátio coberto"
       ],
       "pontos_negativos": [
-        "Cozinha de passagem",
-        "Água quente e itens básicos listados como indisponíveis"
+        "Cozinha e sala em corredor estreito",
+        "Água quente e ar-condicionado não oferecidos",
+        "Banheiro não fotografado"
       ],
       "evidencias": [
-        "Galeria: cozinha linear e sala compacta",
-        "Texto complementar: cozinha, TV, Wi-Fi e indisponibilidade de água quente"
+        "Galeria: cozinha longitudinal, sofá e mesa pequena",
+        "Comodidades: cozinha, chuveiro externo, TV e Wi-Fi; água quente não oferecida"
       ]
     },
     "localizacao": {
-      "nota": 7,
+      "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Os 800 m declarados permitem voltar da praia a pé sem depender necessariamente de carro; comércio a cerca de 1 km ajuda no almoço, embora não seja imediatamente ao lado.",
+      "justificativa": "A distância declarada de 800 m e cerca de 15 minutos a pé da Praia do Leste permite alternar praia e casa sem depender necessariamente de carro. Comércio próximo é corroborado por hóspede.",
       "pontos_positivos": [
-        "Praia e comércio acessíveis a pé",
-        "Estacionamento declarado"
+        "Praia acessível a pé",
+        "Comércios próximos",
+        "Estacionamento no local"
       ],
       "pontos_negativos": [
-        "Caminhadas repetidas com pertences de praia"
+        "Comércios e bares principais declarados a cerca de 1 km",
+        "Trajeto exato não verificado"
       ],
       "evidencias": [
-        "Título: 800 m do mar",
-        "Descrição: comércio a aproximadamente 1.000 m e 10 min do mar",
-        "Destaque: 15 min a pé da Praia do Leste",
-        "Avaliação de janeiro de 2026 confirma comércio próximo"
+        "Título: 800 metros do mar",
+        "Descrição: cerca de 10 minutos do mar e 1.000 m de comércio",
+        "Destaque: 15 minutos a pé",
+        "Comentário de Lidiane"
       ]
     },
     "lazer_convivencia": {
       "nota": 7,
       "confianca": "alto",
       "provisorio": false,
-      "justificativa": "O pátio coberto com churrasqueira de alvenaria é um espaço coletivo efetivo, com área livre e mesa; favorece tardes de conversa mesmo com chuva, embora a mesa pareça pequena para cinco.",
+      "justificativa": "O pátio coberto tem churrasqueira de alvenaria, bancada e espaço livre para organizar uma mesa de grupo. É uma alternativa concreta para tardes de chuva, embora os assentos visíveis sejam modestos.",
       "pontos_positivos": [
-        "Churrasqueira de alvenaria",
-        "Área coberta com espaço livre",
-        "Chuveiro externo declarado"
+        "Churrasqueira com bancada",
+        "Área coberta ampla",
+        "TV e Wi-Fi declarados"
       ],
       "pontos_negativos": [
-        "Sala interna pequena",
-        "Mesa externa com poucos assentos visíveis"
+        "Mesa externa de capacidade limitada pelas fotos",
+        "Sala interna compacta"
       ],
       "evidencias": [
-        "Galeria: pátio coberto, churrasqueira, bancada e mesa",
-        "Destaque do anúncio: chuveiro externo"
+        "Galeria: churrasqueira, bancada, mesa e piso amplo sob cobertura",
+        "Comodidades: churrasqueira e TV"
       ]
     },
     "capacidade_distribuicao": {
-      "nota": 4,
+      "nota": 3.5,
       "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "A capacidade formal não resolve a acomodação: somente uma cama de casal é anunciada e fotografada. Os dois quartos e um banheiro podem funcionar, mas os três lugares restantes precisam ser esclarecidos antes de contar com conforto.",
+      "justificativa": "Embora o anúncio aceite seis pessoas, informa somente uma cama; a galeria mostra apenas um quarto com cama de casal. Sem conhecer as demais superfícies de dormir, não há garantia de descanso confortável para cinco.",
       "pontos_positivos": [
-        "Dois quartos anunciados",
-        "Quarto fotografado com janela e armário"
+        "Dois quartos declarados"
       ],
       "pontos_negativos": [
-        "Apenas uma cama informada",
-        "Um banheiro para cinco"
+        "Somente uma cama declarada",
+        "Um banheiro",
+        "Demais leitos não documentados"
       ],
       "evidencias": [
-        "Texto complementar: seis hóspedes, dois quartos, uma cama, um banheiro",
-        "Galeria: apenas quarto 2 com cama de casal"
+        "Texto complementar: 6 hóspedes, 2 quartos, 1 cama, 1 banheiro",
+        "Galeria: quarto 2 com cama de casal"
       ]
     },
     "conservacao_estetica": {
-      "nota": 6,
+      "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Interiores organizados, piso cerâmico e mobiliário simples parecem razoavelmente cuidados. A área externa tem acabamento utilitário e estrutura de cobertura aparente.",
+      "justificativa": "Interior com piso claro, móveis de aspecto razoavelmente recente e quarto organizado transmite cuidado. O exterior e o pátio são utilitários, com cobertura simples e estrutura aparente.",
       "pontos_positivos": [
-        "Quarto organizado",
-        "Pisos aparentemente íntegros"
+        "Quarto e cozinha organizados",
+        "Hóspede descreve casa seminova"
       ],
       "pontos_negativos": [
-        "Acabamento externo simples"
+        "Acabamento externo simples",
+        "Banheiro não observado"
       ],
       "evidencias": [
-        "Galeria: quarto cinza, cozinha e fachada",
-        "Hóspede descreve casa como seminova"
+        "Galeria: quarto cinza, armário, piso claro e pátio coberto",
+        "Comentário de Claudinei: casa seminova"
       ]
     },
     "confiabilidade_anuncio": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Dois comentários favoráveis corroboram recepção e localização, e o anfitrião tem histórico mais amplo. A configuração de camas pouco esclarecida impede maior segurança.",
+      "justificativa": "Dois relatos positivos sobre recepção, tranquilidade e comércio somam-se ao histórico do anfitrião. A grande lacuna na configuração dos leitos exige esclarecimento, sem presumir falsidade.",
       "pontos_positivos": [
-        "Dois relatos favoráveis",
-        "Anfitrião experiente e responsivo"
+        "Anfitrião com sete anos e 35 avaliações",
+        "Dois comentários favoráveis",
+        "Resposta de 100%"
       ],
       "pontos_negativos": [
-        "Apenas duas avaliações do imóvel",
-        "Distribuição de camas não esclarecida"
+        "Apenas duas avaliações específicas",
+        "Capacidade anunciada pouco explicada"
       ],
       "evidencias": [
-        "Nota 4,5 em duas avaliações",
-        "Texto complementar: anfitrião 4,77 em 35 avaliações, sete anos, resposta 100% em até uma hora"
+        "Texto complementar: anfitrião 4,77/5, 35 avaliações",
+        "Imóvel 4,5/5, duas avaliações",
+        "Ficha: uma cama para seis hóspedes"
       ]
     },
     "custo_beneficio": {
-      "nota": 7,
+      "nota": 6.5,
       "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Por R$ 770 (R$ 154 por pessoa), sobra R$ 230 do teto e há churrasqueira e acesso pedonal à praia. A boa relação depende de confirmar os lugares para dormir e os itens que será necessário levar.",
+      "provisorio": true,
+      "justificativa": "R$ 770 (R$ 154 por pessoa) deixa R$ 230 de folga e oferece localização e churrasqueira úteis. O valor é atraente se os cinco tiverem leitos adequados; sem essa confirmação, o benefício é limitado.",
       "pontos_positivos": [
-        "Margem de R$ 230",
-        "Área de convivência e praia a pé"
+        "Boa margem no orçamento",
+        "Praia próxima e pátio com churrasqueira"
       ],
       "pontos_negativos": [
-        "Possível necessidade de levar roupa de cama ou colchões",
-        "Banho quente não oferecido segundo anúncio"
+        "Risco de necessidade de levar colchões",
+        "Água quente não oferecida"
       ],
       "evidencias": [
-        "Reserva capturada: R$ 770",
-        "Galeria e descrição: churrasqueira e cozinha",
-        "Capacidade: uma cama declarada"
+        "Reserva: total R$ 770",
+        "Ficha de capacidade: uma cama",
+        "Destaque: praia a 15 minutos a pé"
       ]
     }
   },
@@ -154,47 +164,48 @@
     "ambientes_identificados": [
       "Cozinha",
       "Sala de jantar/estar",
-      "Quarto 2",
       "Pátio coberto com churrasqueira",
+      "Quarto 2",
       "Entrada/garagem"
     ],
     "observacoes": [
-      "Cozinha comprida de passagem; mesa interna pequena e sofá compacto.",
-      "Pátio com churrasqueira e bancada oferece circulação livre; entrada com cobertura parcial/translúcida.",
-      "Quarto fotografado tem cama de casal, escrivaninha e janela."
+      "Cozinha comprida e estreita, com geladeira e fogão.",
+      "Pátio coberto com churrasqueira de alvenaria, bancada e espaço livre.",
+      "Sala pequena com sofá e mesa redonda.",
+      "Quarto com cama de casal, mesa de trabalho e armário."
     ],
     "limitacoes": [
-      "Quarto 1 e banheiro não mostrados; demais camas e conforto térmico não verificáveis.",
-      "Chuveiro externo não identificado com segurança nas imagens."
+      "Cinco fotos: quarto 1 e banheiro não aparecem; configuração de camas não verificável.",
+      "Não é possível verificar exclusividade do pátio ou número de vagas."
     ]
   },
   "parecer": {
-    "resumo": "Casa simples com pátio de churrasco funcional e praia a distância caminhável; dormir cinco é a maior incerteza.",
-    "experiencia_esperada": "Almoços e tardes de conversa no pátio são plausíveis, com retorno a pé da praia; a sala é menos adequada a reunir todos.",
+    "resumo": "Casa prática pela praia e pela churrasqueira, condicionada à confirmação das camas.",
+    "experiencia_esperada": "Permite almoçar em casa e voltar da praia com facilidade; o pátio é o melhor ponto de encontro, mas o descanso dos cinco permanece incerto.",
     "principais_pontos_positivos": [
-      "Pátio coberto",
-      "Praia e comércio caminháveis",
-      "Anfitrião bem avaliado"
+      "Praia e comércio próximos",
+      "Churrasqueira coberta",
+      "Preço com margem"
     ],
     "principais_pontos_negativos": [
-      "Camas insuficientemente descritas",
-      "Água quente indisponível no anúncio",
-      "Sala estreita"
+      "Uma única cama declarada",
+      "Sala interna pequena"
     ],
     "diferenciais": [
-      "Churrasqueira e chuveiro externo declarado"
+      "Pátio com bancada e chuveiro externo declarado"
     ],
     "riscos": [
-      "Possível improvisação para dormir",
-      "Detectores não informados",
-      "Checkout antes das 11h"
+      "Leitos insuficientemente documentados",
+      "Detectores não informados"
     ],
     "divergencias": [
-      "Campo hospedes_max registra 5, mas texto do anúncio permite 6; ambos comportam o grupo."
+      "Capacidade normalizada de cinco é a consulta; texto complementar anuncia seis hóspedes, mas somente uma cama."
     ],
     "pendencias": [
-      "Confirmar camas, ventilação, itens básicos e banho.",
-      "Confirmar regras integrais e taxas."
+      "Reconfirmar preço final com taxas e disponibilidade para 08–10/01/2027, cinco hóspedes.",
+      "Consultar regras integrais de ruído, horários e visitantes; a rotina pretendida não envolve festa nem convidados.",
+      "Confirmar distribuição de todos os leitos, roupa de cama/banho, chuveiro e exclusividade do pátio.",
+      "Confirmar trajeto a pé e estacionamento."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

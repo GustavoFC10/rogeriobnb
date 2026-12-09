@@ -5,11 +5,15 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Oferta de R$ 910 para cinco hóspedes, de 08 a 10/01/2027, com botão Reservar habilitado.",
-      "Capacidade anunciada admite cinco pessoas; nenhuma restrição capturada comprova incompatibilidade com a rotina casual."
+      "Oferta de reserva habilitada para cinco hóspedes e duas noites nas datas solicitadas.",
+      "Total exibido de R$ 910.00 dentro do teto de R$ 1.000.",
+      "Nenhuma restrição capturada comprova incompatibilidade com a convivência casual."
     ],
     "pendencias": [
-      "Reconfirmar preço final, disponibilidade e regras integrais de ruído e convivência."
+      "Reconfirmar preço final com taxas e disponibilidade para 08–10/01/2027, cinco hóspedes.",
+      "Consultar regras integrais de ruído, horários e visitantes; a rotina pretendida não envolve festa nem convidados.",
+      "Confirmar quais peças de enxoval são fornecidas, condições do chuveiro, equipamentos da cozinha e área da churrasqueira.",
+      "Confirmar trajeto até Ipanema e comércio."
     ]
   },
   "preco_considerado": {
@@ -20,181 +24,189 @@
   },
   "criterios": {
     "estrutura_conforto": {
-      "nota": 6,
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": true,
-      "justificativa": "A cozinha básica declarada, sala conjugada, lavanderia e banheiro mais lavabo oferecem funcionalidade razoável. O relato de ambiente arejado favorece o verão, mas a galeria encoberta impede verificar cozinha e conforto interno em detalhe.",
+      "justificativa": "Cozinha básica declarada, máquina de lavar e sala conjugada dão suporte às refeições. A varanda amplia a área útil e o relato de casa arejada favorece o verão, mas o único chuveiro e a ausência de itens básicos limitam o conforto.",
       "pontos_positivos": [
-        "Cozinha com utensílios básicos declarados",
-        "Máquina de lavar, Wi-Fi e TV",
-        "Relato de casa arejada"
+        "Cozinha com fogão e geladeira declarados",
+        "Máquina de lavar",
+        "Relato de boa ventilação"
       ],
       "pontos_negativos": [
-        "Levar toalhas e parte da roupa de cama",
-        "Um único chuveiro"
+        "Apenas um chuveiro",
+        "Água quente e ar-condicionado não oferecidos",
+        "Roupas de banho não fornecidas"
       ],
       "evidencias": [
-        "Descrição integral e texto complementar",
-        "Avaliação de dezembro de 2025 relata casa arejada",
-        "Galeria: banheiro e lavabo parcialmente visíveis"
+        "Descrição integral: utensílios básicos e sala/cozinha conjugadas",
+        "Comodidades: máquina de lavar, geladeira e fogão",
+        "Comentário de Bruna: casa arejada"
       ]
     },
     "localizacao": {
-      "nota": 5.5,
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Os 1.600 m e cerca de 20 minutos a pé até Ipanema permitem ir à praia, mas repetidos retornos para almoçar e descansar tornam-se menos espontâneos. Não há evidência concreta de comércio próximo.",
+      "justificativa": "O acesso a Ipanema é possível a pé, mas 1,6 km e cerca de 20 minutos por trecho tornam os retornos frequentes menos espontâneos. Estacionamento favorece deslocamentos de carro quando necessário.",
       "pontos_positivos": [
-        "Praia de Ipanema identificada",
-        "Estacionamento gratuito"
+        "Praia acessível a pé",
+        "Estacionamento no local e na rua"
       ],
       "pontos_negativos": [
-        "Caminhada relevante para retornos frequentes"
+        "Caminhada relativamente longa para repetidas idas e voltas",
+        "Comércio próximo não documentado"
       ],
       "evidencias": [
         "Descrição: 1.600 metros da praia",
-        "Destaque: cerca de 20 min a pé de Ipanema"
+        "Destaque: Ipanema a cerca de 20 minutos a pé",
+        "Comodidades: estacionamento"
       ]
     },
     "lazer_convivencia": {
-      "nota": 7,
+      "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A varanda coberta com mesa comprida, bancos e sofá cria ambiente coletivo adequado a cinco, inclusive com chuva. A churrasqueira é declarada e corroborada por hóspede, embora não esteja claramente visível.",
+      "justificativa": "Varanda coberta com mesa longa, banco e sofá forma um ambiente de resenha convincente para cinco, respaldado pelo elogio de hóspede ao churrasco. A área protege da chuva e estende o espaço social.",
       "pontos_positivos": [
-        "Mesa longa com bancos",
-        "Sofá na varanda coberta",
-        "Churrasqueira elogiada por hóspede"
+        "Mesa comprida com banco",
+        "Varanda coberta com sofá",
+        "Churrasqueira, TV e Wi-Fi declarados"
       ],
       "pontos_negativos": [
-        "Outros recursos de entretenimento não demonstrados"
+        "Churrasqueira não aparece claramente na captura",
+        "Área interna pouco documentada"
       ],
       "evidencias": [
-        "Galeria: varanda gradeada com mesa e sofá",
-        "Descrição: ambiente externo com mesa e churrasqueira",
-        "Comentário: ótimo ambiente para churrasco"
+        "Galeria: varanda com mesa, banco e sofá junto ao portão",
+        "Comentário de dezembro de 2025 elogia ambiente para churrasco",
+        "Descrição: ambiente externo com mesa e churrasqueira"
       ]
     },
     "capacidade_distribuicao": {
-      "nota": 7,
+      "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Duas camas de casal e uma de solteiro acomodam exatamente cinco em dois quartos; o lavabo adicional ajuda a evitar filas, mas há um único chuveiro.",
+      "justificativa": "Duas camas de casal e uma de solteiro acomodam exatamente cinco sem improvisar leitos, desde que aceitem compartilhamento. O lavabo melhora o uso simultâneo, embora haja apenas um chuveiro.",
       "pontos_positivos": [
-        "Cinco lugares fixos declarados",
+        "Dois quartos",
+        "Três camas com distribuição explícita",
         "Lavabo adicional"
       ],
       "pontos_negativos": [
-        "Três pessoas compartilham um quarto",
-        "Um chuveiro"
+        "Um único chuveiro",
+        "Quarto de três pessoas compartilha privacidade"
       ],
       "evidencias": [
-        "Distribuição no anúncio: casal e solteiro no quarto 1, casal no quarto 2",
-        "Galeria parcial de quarto 2, banheiro e lavabo"
+        "Texto complementar: quarto 1 com casal e solteiro, quarto 2 com casal",
+        "Descrição: dois banheiros, um chuveiro",
+        "Galeria: lavabo e quarto 2"
       ]
     },
     "conservacao_estetica": {
       "nota": 5.5,
       "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "As áreas visíveis têm piso cerâmico, pintura colorida e mobiliário simples aparentemente funcional; não há sinais graves demonstrados, mas as sobreposições da interface impedem julgar o conjunto.",
+      "justificativa": "Os trechos visíveis mostram piso cerâmico, paredes de cores fortes e mobiliário simples, com organização razoável. As sobreposições da interface impedem exame mais detalhado da conservação.",
       "pontos_positivos": [
-        "Varanda com piso e mobiliário utilizáveis",
-        "Quarto com cama arrumada parcialmente visível"
+        "Varanda aparentemente organizada",
+        "Ambientes revestidos"
       ],
       "pontos_negativos": [
-        "Acabamentos simples"
+        "Acabamentos básicos",
+        "Cobertura visual insuficiente para julgar cozinha e quarto 1"
       ],
       "evidencias": [
-        "Galeria: paredes amarelas, varanda, lavabo e cama parcialmente visíveis"
+        "Galeria parcialmente coberta por avisos de tradução; banheiro, lavabo e varanda visíveis"
       ]
     },
     "confiabilidade_anuncio": {
-      "nota": 7,
+      "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "O único comentário é específico e favorável ao churrasco, ventilação e atendimento; o selo Superhost e seis avaliações do anfitrião reforçam a confiança, mas o histórico do imóvel permanece pequeno.",
+      "justificativa": "O Superhost tem histórico favorável e o único comentário do imóvel sustenta ventilação, recepção e churrasqueira. A descrição precisa sobre leitos e chuveiro é útil; resta esclarecer a roupa de cama.",
       "pontos_positivos": [
-        "Superhost",
-        "Comentário específico e positivo"
+        "Superhost com seis avaliações no perfil e média 5,0",
+        "Comentário específico de cinco estrelas",
+        "Descrição da distribuição clara"
       ],
       "pontos_negativos": [
-        "Apenas uma avaliação do imóvel",
-        "Fornecimento de roupa de cama descrito de modo ambíguo"
+        "Apenas um comentário específico",
+        "Instruções ambíguas sobre roupas de cama"
       ],
       "evidencias": [
-        "Texto complementar: Superhost, seis avaliações do anfitrião, média 5,0",
-        "Uma avaliação de cinco estrelas",
-        "Descrição sobre lençóis e travesseiros"
+        "Texto complementar: perfil com seis avaliações, 5,0; imóvel com uma avaliação",
+        "Descrição: não fornece roupas de cama, mas menciona lençóis e travesseiros"
       ]
     },
     "custo_beneficio": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 910 (R$ 182 por pessoa) deixam R$ 90 de margem. A varanda e distribuição são boas, porém a distância da praia e a necessidade de levar itens pessoais tornam o valor apenas razoável para o roteiro.",
+      "justificativa": "R$ 910 (R$ 182 por pessoa) deixa apenas R$ 90 de margem. A varanda e a distribuição sem improvisos ajudam, mas o trajeto de 1,6 km, o único chuveiro e a necessidade de levar itens pessoais tornam a oferta apenas razoável.",
       "pontos_positivos": [
-        "Varanda e churrasqueira úteis",
-        "Cinco lugares fixos e lavabo"
+        "Boa área de convivência",
+        "Leitos definidos"
       ],
       "pontos_negativos": [
-        "Margem de apenas R$ 90",
-        "Distância de 1,6 km e itens a levar"
+        "Margem pequena",
+        "Concessões de banho e enxoval",
+        "Praia não imediata"
       ],
       "evidencias": [
-        "Reserva capturada: R$ 910",
-        "Descrição e comentário sobre churrasco",
-        "Descrição: 1.600 m da praia"
+        "Reserva: R$ 910",
+        "Descrição: 1.600 m da praia, um chuveiro e restrição de enxoval"
       ]
     }
   },
   "analise_visual": {
     "galeria_analisada": true,
     "ambientes_identificados": [
-      "Quarto 2 (parcial)",
-      "Banheiro completo (parcial)",
-      "Lavabo (parcial)",
-      "Varanda coberta com mesa, bancos e sofá"
+      "Quarto 2",
+      "Banheiro completo",
+      "Lavabo",
+      "Varanda/pátio coberto"
     ],
     "observacoes": [
-      "A varanda visível tem mesa comprida e sofá, com abertura gradeada.",
-      "Banheiro e lavabo parecem separados; quarto mostra parte da cama de casal."
+      "Varanda com mesa comprida, banco e sofá junto ao portão, adequada a refeições e conversas.",
+      "Banheiro e lavabo distintos, de acabamento básico.",
+      "Quarto 2 com cama de casal parcialmente visível."
     ],
     "limitacoes": [
-      "Janelas de tradução ocultam grande parte das fotografias; cozinha, quarto 1 e churrasqueira não puderam ser examinados diretamente.",
-      "A baixa visibilidade impede verificar acabamentos e equipamentos por inteiro."
+      "Avisos de tradução encobrem partes importantes da galeria.",
+      "Cozinha, sala interna e quarto 1 não estão demonstrados nas imagens disponíveis; churrasqueira não claramente visível."
     ]
   },
   "parecer": {
-    "resumo": "Casa com varanda adequada à resenha e boa distribuição de camas, mas praia a uma caminhada considerável.",
-    "experiencia_esperada": "Almoçar e passar tardes na varanda parece confortável; retornos frequentes da praia exigirão planejamento.",
+    "resumo": "Casa funcional para convivência casual, com varanda útil, mas praia moderadamente distante e conforto básico.",
+    "experiencia_esperada": "Almoços e tardes na varanda tendem a ser agradáveis; a caminhada até a praia requer algum planejamento e os cinco dividirão um chuveiro.",
     "principais_pontos_positivos": [
-      "Varanda coletiva",
-      "Cinco lugares declarados",
-      "Lavabo adicional e relato de ventilação"
+      "Varanda social",
+      "Leitos suficientes declarados",
+      "Relato de ventilação e churrasqueira"
     ],
     "principais_pontos_negativos": [
-      "Distância de 1,6 km",
-      "Roupa de banho não fornecida",
-      "Galeria parcialmente obstruída"
+      "Um chuveiro",
+      "1,6 km da praia",
+      "Enxoval limitado"
     ],
     "diferenciais": [
-      "Mesa longa e sofá na varanda coberta"
+      "Mesa comprida, banco e sofá em área coberta"
     ],
     "riscos": [
-      "Cancelamento não reembolsável após 24h",
-      "Detectores não informados",
-      "Checkout antes das 11h"
+      "Cancelamento não reembolsável após 24 horas",
+      "Detectores não informados"
     ],
     "divergencias": [
-      "Título capturado inclui texto da interface Tradução ativada; utilizado título original limpo.",
-      "Campo numérico 1,6 m está incorreto: descrição declara 1.600 metros.",
-      "Dois banheiros e um chuveiro na descrição equivalem ao banheiro e lavabo anunciados.",
-      "Descrição diz não fornecer roupa de cama, mas ressalva lençóis e travesseiros."
+      "Distância normalizada de 1,6 m é erro de interpretação do separador; descrição indica 1.600 m.",
+      "Título capturado inclui aviso de tradução, removido do título de saída por ser interface.",
+      "Descrição exclui roupa de cama, mas cita lençóis e travesseiros."
     ],
     "pendencias": [
-      "Confirmar toalhas, lençóis e cobertores efetivamente fornecidos.",
-      "Confirmar cozinha, quarto 1, churrasqueira, regras e preço final."
+      "Reconfirmar preço final com taxas e disponibilidade para 08–10/01/2027, cinco hóspedes.",
+      "Consultar regras integrais de ruído, horários e visitantes; a rotina pretendida não envolve festa nem convidados.",
+      "Confirmar quais peças de enxoval são fornecidas, condições do chuveiro, equipamentos da cozinha e área da churrasqueira.",
+      "Confirmar trajeto até Ipanema e comércio."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

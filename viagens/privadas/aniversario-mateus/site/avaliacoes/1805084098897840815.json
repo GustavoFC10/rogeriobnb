@@ -1,0 +1,188 @@
+{
+  "airbnb_id": "1805084098897840815",
+  "titulo": "Para curtir a natureza",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta de reserva para 5 hóspedes de 08 a 10/01/2027, com total de R$ 764.",
+      "Capacidade publicada permite cinco hóspedes; não foi identificada restrição comprovadamente incompatível com a rotina casual."
+    ],
+    "pendencias": [
+      "Confirmar horário de checkout e regras de utilização.",
+      "Reconfirmar disponibilidade, total final e regras integrais de silêncio e visitantes antes da reserva."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 764,
+    "por_pessoa_brl": 152.8,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "estrutura_conforto": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O ambiente integrado dispõe de sofá amplo, mesa de bancos e cozinha com geladeira, adequados a refeições simples. A ausência declarada de água quente e Wi-Fi é uma concessão importante, e o conforto térmico e os banheiros não estão demonstrados.",
+      "pontos_positivos": [
+        "Sofá amplo e mesa comprida",
+        "Cozinha com geladeira e utensílios básicos declarados"
+      ],
+      "pontos_negativos": [
+        "Água quente e Wi-Fi não oferecidos",
+        "Conforto térmico sem comprovação; ar-condicionado não oferecido"
+      ],
+      "evidencias": [
+        "Galeria: sala integrada com tijolos aparentes, cozinha e mesa de bancos",
+        "Lista de indisponíveis: água quente, Wi-Fi e ar-condicionado"
+      ]
+    },
+    "localizacao": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A posição à beira d’água em Paranaguá favorece contemplação e passeios, mas não comprova acesso fácil à praia de banho ou ao comércio. A utilidade para idas e voltas frequentes permanece indeterminada.",
+      "pontos_positivos": [
+        "Orla declarada e vista de água nas imagens"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: Paranaguá e na beira da água",
+        "Galeria: vista de água a partir de varanda"
+      ]
+    },
+    "lazer_convivencia": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Sofá grande, mesa comprida e varanda com vista oferecem espaços interessantes para conversa e descanso. O quintal verde amplia a experiência visual, mas sua utilização exclusiva e a possibilidade de lazer junto à água não foram esclarecidas.",
+      "pontos_positivos": [
+        "Mesa de bancos e sofá grande",
+        "Varanda com vista de água",
+        "Móveis externos declarados"
+      ],
+      "pontos_negativos": [
+        "Equipamentos de lazer específicos pouco documentados"
+      ],
+      "evidencias": [
+        "Galeria: sala integrada, varanda e vegetação",
+        "Comodidades: TV e móveis externos"
+      ]
+    },
+    "capacidade_distribuicao": {
+      "nota": 7,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Três quartos, seis camas e dois banheiros anunciados sugerem uma distribuição confortável para cinco, sem necessidade aparente de improvisos pelo número de camas. A falta de fotos dos dormitórios impede confirmar tipos, qualidade e circulação.",
+      "pontos_positivos": [
+        "Três quartos e seis camas declarados",
+        "Dois banheiros declarados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: 8 hóspedes, 3 quartos, 6 camas, 2 banheiros",
+        "Galeria sem visão dos dormitórios e banheiros"
+      ]
+    },
+    "conservacao_estetica": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O tijolo aparente e a madeira conferem aspecto rústico, com piso interno aparentemente utilizável. Há objetos dispersos e acabamento bastante simples, mas não se comprovam defeitos estruturais pelas fotos.",
+      "pontos_positivos": [
+        "Estética rústica coerente",
+        "Piso cerâmico interno"
+      ],
+      "pontos_negativos": [
+        "Organização visual irregular e acabamentos básicos"
+      ],
+      "evidencias": [
+        "Galeria: paredes de tijolo aparente, vigas expostas e objetos sobre mesa e bancada"
+      ]
+    },
+    "confiabilidade_anuncio": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Descrição muito genérica e galeria que não demonstra dormitórios e banheiros reduzem a transparência. O anfitrião tem resposta de apenas 50% declarada, sem avaliações da unidade para corroborar a experiência.",
+      "pontos_positivos": [
+        "Fotos corroboram cozinha, sala e vista de água"
+      ],
+      "pontos_negativos": [
+        "Taxa de resposta de 50%",
+        "Sem avaliações e cobertura visual limitada"
+      ],
+      "evidencias": [
+        "Texto complementar: hospeda há um mês, responde em até um dia",
+        "Avaliações: zero"
+      ]
+    },
+    "custo_beneficio": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "R$ 764 (R$ 152,80 por pessoa) deixa margem no orçamento e oferece espaço declarado para o grupo, mas a falta de água quente e a logística de praia desconhecida comprometem a vantagem para este roteiro.",
+      "pontos_positivos": [
+        "Margem de R$ 236",
+        "Capacidade declarada folgada e espaços comuns"
+      ],
+      "pontos_negativos": [
+        "Água quente não oferecida",
+        "Acesso à praia sem confirmação"
+      ],
+      "evidencias": [
+        "Reserva: total R$ 764",
+        "Comodidades e galeria",
+        "Localização sem distância declarada"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala integrada",
+      "Área de jantar",
+      "Cozinha",
+      "Fachada",
+      "Varanda com vista de água"
+    ],
+    "observacoes": [
+      "Sofá amplo e bancos compridos permitem reunir o grupo.",
+      "Cozinha e área social no mesmo pavimento fotografado favorecem interação.",
+      "Fachada de dois níveis, vegetação e varanda com vista de água."
+    ],
+    "limitacoes": [
+      "Cinco imagens sem quartos nem banheiros.",
+      "Não se vê acesso efetivo à água, nem se identifica praia de banho."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa rústica à beira d’água com espaço coletivo interessante, mas logística de praia incerta.",
+    "experiencia_esperada": "Tende a servir melhor ao descanso e às refeições do grupo do que à rotina de praia frequente, enquanto o acesso não for confirmado.",
+    "principais_pontos_positivos": [
+      "Sofá e mesa grandes",
+      "Três quartos e dois banheiros anunciados",
+      "Vista de água"
+    ],
+    "principais_pontos_negativos": [
+      "Água quente e Wi-Fi não oferecidos",
+      "Sem distância à praia",
+      "Comunicação do anfitrião menos consistente"
+    ],
+    "diferenciais": [
+      "Varanda com vista da água"
+    ],
+    "riscos": [
+      "Banhos sem água quente declarada; confirmar condição real.",
+      "Anúncio novo sem avaliações; detectores não informados."
+    ],
+    "divergencias": [],
+    "pendencias": [
+      "Confirmar praia de banho, trajeto, estacionamento, acesso ao comércio e eventual embarque para Ilha do Mel.",
+      "Solicitar fotos dos quartos, banheiros e condições de ventilação.",
+      "Confirmar checkout e regras."
+    ]
+  },
+  "metodologia_version": "mateus-1.0.0"
+}

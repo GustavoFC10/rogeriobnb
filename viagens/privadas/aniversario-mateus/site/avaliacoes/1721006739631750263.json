@@ -5,13 +5,12 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Oferta de reserva habilitada para 08–10/01/2027, cinco hóspedes e duas noites.",
-      "Total exibido de R$ 560, abaixo do teto de R$ 1.000.",
-      "Capacidade anunciada permite cinco pessoas; nenhuma restrição capturada comprova incompatibilidade com convivência casual."
+      "Oferta de reserva capturada para cinco hóspedes, 08–10/01/2027, por R$ 560, dentro do teto.",
+      "Capacidade anunciada contempla cinco pessoas; nenhuma restrição incompatível com a convivência casual foi comprovada."
     ],
     "pendencias": [
-      "Confirmar acomodação efetiva de cinco e horários de entrada e saída.",
-      "Confirmar preço final, disponibilidade atual e regras integrais de ruído e visitantes."
+      "Revalidar preço, taxas e disponibilidade.",
+      "Confirmar regras completas, horários e arranjo para cinco."
     ]
   },
   "preco_considerado": {
@@ -22,126 +21,126 @@
   },
   "criterios": {
     "estrutura_conforto": {
-      "nota": 6.5,
+      "nota": 6,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "A cozinha com bancadas extensas, armários e eletrodomésticos visíveis é adequada ao preparo coletivo de almoços. O sofá é comprido, mas a sala estreita e o banheiro único limitam a circulação simultânea; climatização não confirmada.",
+      "provisorio": false,
+      "justificativa": "A cozinha é o ponto forte, com bancada extensa e armários suficientes para preparar almoço coletivo. A sala estreita, um único banheiro e ausência declarada de climatização e água quente reduzem a comodidade para cinco no verão.",
       "pontos_positivos": [
-        "Cozinha planejada com ampla superfície de trabalho",
-        "Geladeira e micro-ondas visíveis",
-        "Lavanderia declarada"
+        "Cozinha bem organizada e equipada",
+        "Máquina de lavar e TV"
       ],
       "pontos_negativos": [
-        "Sala estreita",
-        "Um banheiro"
+        "Sala de circulação estreita",
+        "Ar-condicionado e água quente não inclusos; ventilação alternativa não confirmada",
+        "Itens básicos de hospedagem não inclusos"
       ],
       "evidencias": [
-        "Galeria de cozinha, sala e banheiro; descrição integral"
+        "Galeria: cozinha em U com geladeira, micro-ondas e bancada",
+        "Lista de comodidades e não inclusos; um banheiro"
       ]
     },
     "localizacao": {
       "nota": 6,
-      "confianca": "baixo",
+      "confianca": "medio",
       "provisorio": true,
-      "justificativa": "Acesso à praia e referência de vinte minutos até a Praia do Leste são úteis, mas a modalidade desse trajeto não é informada. A distância efetiva e os serviços próximos precisam ser esclarecidos para avaliar as idas e voltas frequentes.",
+      "justificativa": "O acesso anunciado à Praia do Leste em 20 minutos é utilizável, mas pode pesar nas idas e voltas se for a pé. Não há comprovação de comércio próximo nem do modo de deslocamento.",
       "pontos_positivos": [
         "Acesso à praia declarado",
-        "Região costeira, vizinhança descrita como tranquila"
+        "Vizinhança tranquila segundo descrição"
       ],
       "pontos_negativos": [
-        "Tempo de acesso à Praia do Leste pode exigir concessões",
-        "Comércio próximo não demonstrado"
+        "Tempo de 20 minutos para praia, com modo não esclarecido"
       ],
       "evidencias": [
-        "Texto complementar: 20 minutos da Praia do Leste; descrição diz poucos minutos da praia"
+        "Destaques: 20 minutos da Praia do Leste e cerca de 15 minutos a pé do Parque Nacional Marinho das Ilhas dos Currais",
+        "Texto complementar: localização exata após reserva"
       ]
     },
     "lazer_convivencia": {
       "nota": 6.5,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "A cozinha integrada à área gourmet com churrasqueira embutida é o melhor ponto de reunião. Os assentos próximos e o sofá oferecem alternativas em dias de chuva, mas a planta estreita e a ausência de uma área externa equipada demonstrada limitam a convivência mais ampla.",
+      "provisorio": false,
+      "justificativa": "A integração da cozinha com a churrasqueira declarada e os assentos próximos favorece almoço e conversa. O corredor da sala limita a reunião simultânea e não há área externa de lazer bem demonstrada.",
       "pontos_positivos": [
-        "Churrasqueira integrada à cozinha",
-        "Bancada e área de preparo",
-        "Sofá e TV"
+        "Churrasqueira integrada segundo descrição",
+        "Sofá, TV e assentos junto à cozinha"
       ],
       "pontos_negativos": [
-        "Sala de passagem estreita",
-        "Área externa de lazer não demonstrada"
+        "Sala estreita",
+        "Área externa de convivência não demonstrada"
       ],
       "evidencias": [
-        "Descrição integral; fotos da cozinha, bancada e conjunto de cadeiras; sala"
+        "Descrição integral: cozinha integrada à área gourmet com churrasqueira",
+        "Galeria: cozinha e bancos, sala longitudinal e fachada com carro"
       ]
     },
     "capacidade_distribuicao": {
-      "nota": 4,
-      "confianca": "baixo",
+      "nota": 4.5,
+      "confianca": "medio",
       "provisorio": true,
-      "justificativa": "O anúncio permite cinco, mas informa apenas duas camas. Uma cama de casal e colchões guardados aparecem nas fotos; sem confirmação de sua quantidade, tipo e preparo, há risco de improvisação significativa. O banheiro único agrava o gargalo.",
+      "justificativa": "Dois quartos ajudam na separação, mas apenas duas camas são anunciadas. Uma cama de casal é visível e há colchões encostados no segundo quarto, sem comprovação de arranjo confortável para o quinto hóspede. Um banheiro concentra os banhos.",
       "pontos_positivos": [
-        "Dois dormitórios",
-        "Colchões adicionais aparentes nas fotos"
+        "Dois quartos separados"
       ],
       "pontos_negativos": [
-        "Apenas duas camas anunciadas para cinco",
-        "Quinto lugar de dormir não confirmado",
-        "Um banheiro"
+        "Quinto lugar de dormir indefinido",
+        "Um banheiro para cinco"
       ],
       "evidencias": [
-        "Texto complementar: cinco hóspedes, dois quartos, duas camas; galeria com cama e colchões na vertical"
+        "Capacidade: cinco hóspedes, dois quartos, duas camas, um banheiro",
+        "Galeria: cama de casal no quarto 1 e colchões no quarto 2"
       ]
     },
     "conservacao_estetica": {
       "nota": 6,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Cozinha planejada, revestimentos e pisos apresentam acabamento funcional e relativamente uniforme. A decoração é simples, e a iluminação verde do banheiro impede verificar adequadamente seu estado; não há sinal inequívoco de deterioração grave.",
+      "provisorio": false,
+      "justificativa": "A cozinha apresenta acabamento coerente e pisos aparentemente íntegros; quartos e sala têm mobiliário simples. O banheiro aparece sob forte iluminação verde, o que limita verificar limpeza e acabamentos.",
       "pontos_positivos": [
-        "Cozinha com acabamento coerente",
-        "Piso cerâmico e armários"
+        "Cozinha com móveis planejados",
+        "Piso e paredes aparentam conservação razoável"
       ],
       "pontos_negativos": [
-        "Quartos pouco apresentados",
-        "Conservação do banheiro difícil de avaliar"
+        "Acabamentos e mobiliário dos quartos básicos"
       ],
       "evidencias": [
-        "Galeria: cozinha, armários, colchões, banheiro com iluminação verde e fachada"
+        "Galeria: bancada escura e armários de madeira clara, sofá, banheiro com box e luz verde"
       ]
     },
     "confiabilidade_anuncio": {
       "nota": 5,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "A descrição da cozinha gourmet encontra respaldo nas imagens, mas não há avaliações e a distribuição de camas não está esclarecida. A promessa de acomodar cinco precisa de confirmação prática, sem que isso comprove falsidade do anúncio.",
+      "provisorio": false,
+      "justificativa": "As fotos sustentam a cozinha e os ambientes principais, mas não há avaliações para validar a experiência. A descrição promete churrasqueira, cuja configuração não fica inequívoca, e faltam regras completas.",
       "pontos_positivos": [
-        "Galeria confirma estrutura de cozinha",
-        "Taxa de resposta de 100%"
+        "Anfitrião com resposta de 100% em poucas horas",
+        "Fotos de vários ambientes"
       ],
       "pontos_negativos": [
-        "Sem avaliações",
-        "Anfitrião com cinco meses de atividade",
-        "Configuração de dormir pouco transparente"
+        "Nenhuma avaliação do imóvel",
+        "Arranjo de camas e churrasqueira pouco documentados"
       ],
       "evidencias": [
-        "Texto complementar e galeria; perfil do anfitrião"
+        "Texto complementar: sem avaliações, anfitrião há cinco meses",
+        "Descrição e lista de comodidades; galeria"
       ]
     },
     "custo_beneficio": {
       "nota": 8,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "R$ 560 (R$ 112 por pessoa) deixa R$ 440 de margem e oferece cozinha gourmet efetivamente útil para o grupo. A vantagem é relevante mesmo com limitações, mas depende de confirmar camas e deslocamento à praia.",
+      "provisorio": false,
+      "justificativa": "R$ 560 (R$ 112 por pessoa) deixam R$ 440 do teto e oferecem cozinha funcional e possibilidade de churrasco. É uma boa economia para a rotina proposta, embora a acomodação do quinto, a climatização e a logística da praia impeçam excelência.",
       "pontos_positivos": [
-        "Margem de R$ 440",
-        "Churrasqueira e cozinha funcional pelo valor"
+        "Folga de 44% do teto",
+        "Cozinha adequada para economizar com almoço"
       ],
       "pontos_negativos": [
-        "Possível necessidade de providenciar acomodação adicional",
-        "Acesso à praia pouco detalhado"
+        "Possível necessidade de levar itens de cama e banho",
+        "Acesso à praia e quinto leito ainda precisam ser esclarecidos"
       ],
       "evidencias": [
-        "Total confirmado de R$ 560; fotos da cozinha; capacidade e localização declaradas"
+        "Reserva: total de R$ 560 para cinco e duas noites",
+        "Galeria e descrição; lista de itens não inclusos"
       ]
     }
   },
@@ -149,52 +148,47 @@
     "galeria_analisada": true,
     "ambientes_identificados": [
       "Sala de estar",
-      "Cozinha completa e área gourmet",
-      "Quarto 1",
-      "Quarto 2",
-      "Banheiro completo",
-      "Exterior"
+      "Cozinha integrada",
+      "Dois quartos",
+      "Banheiro",
+      "Fachada/entrada",
+      "Painel de TV"
     ],
     "observacoes": [
-      "Sala comprida com sofá lateral e passagem para os dormitórios e cozinha.",
-      "Cozinha em U com armários, bancadas, eletrodomésticos e nicho de churrasqueira aparente; assentos próximos favorecem refeições e conversa.",
-      "Primeiro quarto com cama de casal aparente; segundo mostra armário e colchões na vertical, sem configuração pronta.",
-      "Fachada com área de acesso e veículo visível."
+      "Sala comprida com sofá junto à parede, circulação compartilhada com acesso aos quartos.",
+      "Cozinha com ampla bancada e armários; assentos próximos favorecem refeições informais.",
+      "Segundo quarto mostra armário e colchões encostados, não um leito montado."
     ],
     "limitacoes": [
-      "Resolução reduzida; não há visão suficiente das camas montadas.",
-      "Banheiro fotografado sob iluminação verde, dificultando avaliar superfícies.",
-      "Não se confirma capacidade da área de refeições nem a climatização."
+      "Iluminação verde dificulta avaliar banheiro.",
+      "Não é possível confirmar a configuração da churrasqueira, ventiladores ou número de lugares à mesa."
     ]
   },
   "parecer": {
-    "resumo": "Casa econômica com cozinha e churrasqueira úteis para a resenha, mas com incerteza importante sobre onde os cinco dormirão e quão fácil será ir à praia.",
-    "experiencia_esperada": "O preparo de almoço e a convivência junto à cozinha devem funcionar bem. A experiência depende de confirmar os cinco lugares para dormir e a modalidade do trajeto até a praia.",
+    "resumo": "Casa econômica e funcional para cozinhar e conversar, com concessões no descanso e acesso à praia.",
+    "experiencia_esperada": "Almoços em casa e resenha na cozinha/sala são plausíveis; as saídas à praia exigem organizar o deslocamento e os banhos.",
     "principais_pontos_positivos": [
-      "Cozinha bem equipada visualmente",
-      "Churrasqueira integrada",
-      "Boa margem no orçamento"
+      "Cozinha funcional",
+      "Churrasqueira declarada",
+      "Preço baixo"
     ],
     "principais_pontos_negativos": [
-      "Distribuição de camas incerta",
+      "Quinto leito indefinido",
       "Banheiro único",
-      "Anúncio sem avaliações"
+      "Sem ar-condicionado anunciado"
     ],
     "diferenciais": [
-      "Área de preparo e churrasqueira integradas ao interior"
+      "Integração gourmet declarada e grande folga orçamentária"
     ],
     "riscos": [
-      "Possível necessidade de colchão extra",
-      "Detectores não informados",
-      "Prazo de cancelamento gratuito curto: antes das 15h de 9/12/2026"
+      "Conforto térmico e roupa de cama não confirmados",
+      "Detectores de fumaça e CO não informados"
     ],
     "divergencias": [
-      "Cinco hóspedes anunciados, porém apenas duas camas declaradas; fotos não esclarecem completamente os lugares adicionais.",
-      "Descrição diz poucos minutos da praia, enquanto destaque indica 20 minutos da Praia do Leste sem informar modalidade; não necessariamente se referem ao mesmo acesso."
+      "O título e a descrição mencionam churrasqueira, mas a lista detalhada não a inclui e a galeria não a demonstra inequivocamente."
     ],
     "pendencias": [
-      "Confirmar os cinco lugares de dormir, ventilação, estacionamento, acesso e horários de praia.",
-      "Confirmar check-in, checkout e regras integrais."
+      "Confirmar quinto leito, churrasqueira, ventilação, água quente, acesso à praia, horários e regras de ruído."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

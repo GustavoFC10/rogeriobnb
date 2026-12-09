@@ -5,13 +5,12 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Cabeçalho do anúncio: 6 hóspedes · 2 quartos · 2 camas · 1 banheiro.",
-      "Total de R$ 930 exibido para cinco hóspedes de 08 a 10/01/2027, com botão Reservar habilitado.",
-      "Nenhuma restrição capturada demonstra incompatibilidade com a convivência casual dos cinco hóspedes."
+      "Oferta de reserva habilitada para 08/01/2027 a 10/01/2027, cinco hóspedes, total de R$ 930.00.",
+      "Capacidade anunciada comporta cinco pessoas; nenhuma restrição comprovadamente incompatível com a rotina casual."
     ],
     "pendencias": [
-      "Reconferir disponibilidade, total final e taxas antes de reservar.",
-      "Confirmar regras integrais de silêncio, convivência e horários.",
+      "Reconfirmar disponibilidade e total antes de reservar; detalhamento de taxas não capturado.",
+      "Confirmar regras integrais, horários de silêncio e uso das áreas coletivas.",
       "Confirmar horários de entrada e saída."
     ]
   },
@@ -26,176 +25,184 @@
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Cozinha e lavanderia dão autonomia, mas o espaço interno parece apertado para cinco e água quente e itens básicos estão explicitamente indisponíveis. A cozinha só aparece parcialmente, dificultando aferir o preparo simultâneo.",
+      "justificativa": "Há cozinha com geladeira, micro-ondas, fogão parcialmente visível e lavanderia, suficientes para tarefas simples. A sala estreita, o mobiliário concentrado e a água quente não oferecida limitam a utilização coletiva; não há evidência suficiente de ventilação para cinco no verão.",
       "pontos_positivos": [
-        "Geladeira, micro-ondas e máquina de lavar visíveis",
+        "Cozinha e lavanderia",
+        "Geladeira e micro-ondas visíveis",
         "TV e Wi-Fi"
       ],
       "pontos_negativos": [
-        "Água quente e itens básicos não oferecidos",
-        "Sala estreita e circulação limitada"
+        "Circulação estreita na sala",
+        "Água quente e itens básicos não oferecidos"
       ],
       "evidencias": [
         "Galeria: sala, cozinha e lavanderia",
-        "Texto complementar: itens básicos e água quente indisponíveis"
+        "Lista integral de comodidades"
       ]
     },
     "localizacao": {
-      "nota": 7,
+      "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Título indica uma quadra do mar e hóspede confirma proximidade; destaque informa cerca de dez minutos a pé até Praia do Leste. A caminhada é compatível com o roteiro, mas o trecho exato e o comércio não estão esclarecidos.",
+      "justificativa": "O título informa uma quadra do mar e um hóspede confirma proximidade, embora o destaque estime dez minutos até a Praia do Leste. Mesmo a estimativa mais conservadora permite retornos a pé, mas a frequência das idas e voltas e acesso a comércio precisam ser confirmados.",
       "pontos_positivos": [
-        "Proximidade da praia corroborada por hóspede",
-        "Ambiente tranquilo segundo descrição"
+        "Proximidade da praia corroborada",
+        "Possibilidade de deslocamento a pé"
       ],
       "pontos_negativos": [],
       "evidencias": [
         "Título: uma quadra do mar",
-        "Avaliação 2: bem pertinho da praia",
-        "Destaque: 10 minutos a pé até Praia do Leste"
+        "Destaque: cerca de 10 minutos até Praia do Leste",
+        "Comentário: bem pertinho da praia",
+        "Captura registra divergência de proximidade"
       ]
     },
     "lazer_convivencia": {
       "nota": 4,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A sala comporta conversa em pequeno grupo, porém a mesa parcialmente visível e a passagem apertada sugerem limitações para cinco reunidos. Sacada estreita serve mais como circulação ou apoio do que como área de permanência.",
+      "justificativa": "A sala com sofá e TV permite descanso, mas é estreita, e a sacada é praticamente um corredor. O grupo não tem espaço coletivo amplo demonstrado para passar tardes juntos; a TV e o Wi-Fi são alternativas básicas.",
       "pontos_positivos": [
         "TV e Wi-Fi",
         "Sacada"
       ],
       "pontos_negativos": [
-        "Sala com pouco espaço coletivo",
+        "Poucos assentos e circulação apertada",
         "Sacada estreita"
       ],
       "evidencias": [
-        "Galeria: sofá, mesa parcial, TV e sacada estreita"
+        "Galeria: sala e sacada",
+        "Descrição integral"
       ]
     },
     "capacidade_distribuicao": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Dois quartos com camas de casal e colchões de solteiro descritos acomodam cinco com concessão de colchão extra. O quarto mostrado tem circulação apertada e colchão com sinais de uso; um banheiro concentra os banhos.",
+      "justificativa": "Dois quartos e duas camas de casal com colchões individuais declarados atendem à lotação, mas pelo menos um dos cinco dependerá de colchão extra na configuração descrita. O quarto visto tem circulação mínima junto à cama e o banheiro único concentra o uso.",
       "pontos_positivos": [
         "Dois quartos",
-        "Colchões adicionais declarados"
+        "Colchões extras declarados"
       ],
       "pontos_negativos": [
-        "Ao menos um colchão extra para cinco",
-        "Um banheiro",
-        "Quarto fotografado apertado"
+        "Uso de colchão extra para o quinto hóspede",
+        "Quarto compacto",
+        "Um banheiro"
       ],
       "evidencias": [
-        "Descrição: cada quarto com cama de casal (redação ambígua) e colchão de solteiro",
-        "Cabeçalho: 6 hóspedes, 2 camas, 1 banheiro",
-        "Galeria: cama de casal"
+        "Descrição integral: cama de casal e colchão de solteiro por quarto (erro textual aparente)",
+        "Texto complementar: 6 hóspedes, 2 quartos, 2 camas, 1 banheiro",
+        "Galeria: quarto 1"
       ]
     },
     "conservacao_estetica": {
-      "nota": 5,
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A aparência é básica e predominantemente funcional, com algum desgaste visual no colchão e sala ocupada por equipamentos. Um hóspede relata limpeza e boa conservação, sem sinais claros de deterioração generalizada.",
+      "justificativa": "Pisos e paredes aparentam estado funcional, e um hóspede elogia limpeza e conservação. A sala tem muitos objetos e o colchão visível apresenta aspecto usado, sem que seja possível concluir falta de higiene pelas fotos.",
       "pontos_positivos": [
-        "Relato de limpeza e conservação",
-        "Pisos e paredes aparentemente funcionais"
+        "Limpeza e conservação elogiadas",
+        "Revestimentos funcionais"
       ],
       "pontos_negativos": [
-        "Colchão com marcas aparentes",
-        "Organização visual simples"
+        "Organização visual carregada",
+        "Colchão de aspecto usado"
       ],
       "evidencias": [
-        "Galeria: quarto, sala, lavanderia",
-        "Avaliação 1: apartamento limpo e bem conservado"
+        "Galeria: sala, quarto e lavanderia",
+        "Comentário de fevereiro de 2026"
       ]
     },
     "confiabilidade_anuncio": {
-      "nota": 5,
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Dois comentários positivos apoiam limpeza e proximidade da praia, mas são poucos. A média do perfil do anfitrião de 4,13 em oito avaliações, taxa de resposta de 40% e demora de dias exigem cautela.",
+      "justificativa": "Dois relatos máximos sustentam limpeza e proximidade, mas a experiência específica é pouco documentada. O anfitrião tem média global 4,13 em oito avaliações, taxa de resposta de 40% e demora de dias; há também duas referências diferentes de acesso à praia.",
       "pontos_positivos": [
         "Dois comentários de cinco estrelas",
         "Três anos de hospedagem"
       ],
       "pontos_negativos": [
-        "Baixa taxa de resposta",
-        "Média do perfil do anfitrião inferior à dos dois comentários do imóvel"
+        "Histórico específico curto",
+        "Baixa taxa de resposta e demora",
+        "Proximidade exata incerta"
       ],
       "evidencias": [
-        "Texto complementar: 2 avaliações; média do anúncio só aparece após 3",
-        "Perfil: 4,13, 8 avaliações, resposta 40%"
+        "Texto complementar: 2 avaliações e perfil global do anfitrião",
+        "Captura: divergência de proximidade"
       ]
     },
     "custo_beneficio": {
-      "nota": 4,
-      "confianca": "alto",
+      "nota": 4.5,
+      "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 930 (R$ 186 por pessoa) consome quase todo o teto, apesar de oferecer uma localização útil. A sala apertada, colchão adicional e ausência declarada de água quente e itens básicos tornam as concessões relevantes pelo valor.",
+      "justificativa": "Por R$ 930 (R$ 186 por pessoa), a folga é de apenas R$ 70. A proximidade da praia agrega valor, mas a acomodação compacta, o colchão extra e os espaços de convivência limitados tornam a proposta pouco vantajosa junto ao teto.",
       "pontos_positivos": [
-        "Localização próxima à praia",
+        "Acesso à praia a pé",
         "Cozinha e lavanderia"
       ],
       "pontos_negativos": [
-        "Margem de apenas R$ 70",
-        "Concessões de conforto e convivência"
+        "Pouca folga",
+        "Convivência restrita",
+        "Colchão extra"
       ],
       "evidencias": [
-        "Quadro de reserva: R$ 930",
-        "Galeria e lista de itens indisponíveis"
+        "Reserva: R$ 930",
+        "Galeria: sala e quarto compactos",
+        "Descrição: colchões extras"
       ]
     }
   },
   "analise_visual": {
     "galeria_analisada": true,
     "ambientes_identificados": [
-      "Sala de estar",
+      "Sala",
       "Cozinha",
       "Quarto 1",
       "Lavanderia",
       "Sacada"
     ],
     "observacoes": [
-      "Sala estreita com sofá, TV, equipamentos e mesa parcialmente visível.",
-      "Geladeira e micro-ondas aparecem, mas área de preparo não é mostrada integralmente.",
-      "Cama de casal ocupa boa parte do quarto fotografado.",
-      "Sacada estreita, voltada a área residencial."
+      "Sofá, mesa e equipamentos da sala competem pela mesma passagem.",
+      "Cozinha e lavanderia oferecem infraestrutura básica, mas a área de preparo aparece só parcialmente.",
+      "Quarto fotografado tem cama de casal ocupando grande parte do espaço.",
+      "Sacada estreita favorece ventilação e passagem, não reunião dos cinco."
     ],
     "limitacoes": [
-      "Segundo quarto, banheiro e fogão não aparecem claramente.",
-      "Cinco fotos não permitem avaliar todos os colchões ou ventilação."
+      "Segundo quarto, colchões extras, banheiro e bancada completa não visíveis.",
+      "Conforto térmico e estacionamento não confirmados."
     ]
   },
   "parecer": {
-    "resumo": "Apartamento próximo à praia, porém pouco atraente para tardes em grupo e com concessões de conforto relevantes.",
-    "experiencia_esperada": "Funciona como apoio para dormir e ir à praia; refeições e banhos demandam organização e a sala pode ficar apertada.",
+    "resumo": "Apartamento de praia compacto, mais adequado como apoio entre saídas que para tardes prolongadas em grupo.",
+    "experiencia_esperada": "A praia aparentemente próxima facilita retornar para almoço; dentro do imóvel o grupo terá convivência limitada e precisará organizar os colchões extras e o uso do banheiro.",
     "principais_pontos_positivos": [
       "Proximidade da praia",
-      "Cozinha e lavanderia"
+      "Cozinha",
+      "Lavanderia",
+      "Comentários positivos"
     ],
     "principais_pontos_negativos": [
-      "Água quente e itens básicos indisponíveis",
-      "Pouco espaço coletivo",
-      "Colchão extra necessário"
+      "Sala apertada",
+      "Colchão extra",
+      "Resposta do anfitrião lenta",
+      "Água quente não oferecida"
     ],
     "diferenciais": [
-      "Sacada e máquina de lavar"
+      "Sacada e lavanderia"
     ],
     "riscos": [
-      "Resposta lenta e pouco frequente do anfitrião",
-      "Detectores não informados",
-      "Pouca margem financeira"
+      "Dificuldade de resolver dúvidas com anfitrião",
+      "Gargalo de banho e circulação",
+      "Detectores não informados"
     ],
     "divergencias": [
-      "Campo estruturado de capacidade registra cinco, mas cabeçalho permite seis; cinco é a consulta.",
-      "Título menciona uma quadra e destaque informa dez minutos até Praia do Leste.",
-      "Média 5,0 capturada em resumo, mas o anúncio informa que a média oficial aparecerá após três avaliações."
+      "Título: uma quadra; destaque: cerca de dez minutos até Praia do Leste, sem rota comprovada.",
+      "Capacidade estruturada de cinco corresponde à consulta; texto anuncia seis.",
+      "Coleta original sem nota, anúncio mostra dois relatos máximos."
     ],
     "pendencias": [
-      "Confirmar água quente, roupa de cama, ventilação e equipamentos de cozinha.",
-      "Confirmar horários, estacionamento e distribuição das camas."
+      "Confirmar rota da praia, mercados, estacionamento, colchões, ventilação, banho quente e horários."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

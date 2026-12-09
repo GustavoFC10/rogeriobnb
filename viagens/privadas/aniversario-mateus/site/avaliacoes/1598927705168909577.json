@@ -5,13 +5,12 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Cabeçalho do anúncio: 8 hóspedes · 2 quartos · 2 camas · 1 banheiro.",
-      "Total de R$ 426 exibido para cinco hóspedes de 08 a 10/01/2027, com botão Reservar habilitado.",
-      "Nenhuma restrição capturada demonstra incompatibilidade com a convivência casual dos cinco hóspedes."
+      "Oferta de duas noites de 08/01/2027 a 10/01/2027 para cinco pessoas exibida, com botão Reservar habilitado e total de R$ 426.",
+      "Capacidade para cinco corroborada pelo texto do anúncio."
     ],
     "pendencias": [
-      "Reconferir disponibilidade, total final e taxas antes de reservar.",
-      "Confirmar regras integrais de silêncio, convivência e horários."
+      "Reconfirmar disponibilidade e valor.",
+      "Confirmar regras integrais e arranjo de camas para cinco."
     ]
   },
   "preco_considerado": {
@@ -22,134 +21,128 @@
   },
   "criterios": {
     "estrutura_conforto": {
-      "nota": 5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "A cozinha e a sala parecem equipadas para uso doméstico e há lavanderia declarada. Contudo, a captura está parcialmente encoberta, e a ausência declarada de água quente e itens básicos reduz a praticidade dos banhos e da estadia.",
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A cozinha e sala parecem utilizáveis, com TV e máquina de lavar, e hóspedes relatam que a casa atende às necessidades. A falta declarada de água quente e a cobertura visual parcial limitam a segurança quanto ao banho e à utilização simultânea.",
       "pontos_positivos": [
-        "Fogão e geladeira parcialmente visíveis",
-        "TV, Wi-Fi e máquina de lavar declarados",
-        "Estacionamento gratuito"
+        "Cozinha, TV e Wi-Fi",
+        "Máquina de lavar",
+        "Relatos de funcionalidade"
       ],
       "pontos_negativos": [
-        "Água quente e itens básicos indisponíveis"
+        "Água quente e itens básicos não inclusos",
+        "Um banheiro"
       ],
       "evidencias": [
-        "Galeria parcialmente visível: cozinha, sala e banheiro",
-        "Texto complementar: água quente e itens básicos indisponíveis",
-        "Avaliação 2: casa equipada"
+        "Galeria parcialmente encoberta: fogão, bancada, sofá, TV, banheiro azulejado",
+        "Comentários 1 e 2: tinha o necessário; casa equipada",
+        "Lista de indisponíveis: água quente"
       ]
     },
     "localizacao": {
-      "nota": null,
-      "confianca": "insuficiente",
+      "nota": 4.5,
+      "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "A localização residencial perto do centro histórico de Antonina pode ser agradável para passeio urbano, mas não há evidência suficiente sobre acesso a praia para banhos e retornos frequentes. Não é possível atribuir nota fundamentada para a rotina principal sem conhecer o trajeto.",
+      "justificativa": "A localização residencial perto do centro histórico de Antonina é útil para serviços e descanso, com relato de fácil acesso. Entretanto, as evidências disponíveis sustentam uma base urbana, não um acesso comprovadamente prático à praia para os deslocamentos frequentes planejados; a nota é provisória.",
       "pontos_positivos": [
-        "Rua tranquila e acesso fácil relatados",
-        "Proximidade declarada do centro histórico"
+        "Rua tranquila e proximidade do centro histórico declaradas",
+        "Estacionamento no local",
+        "Relato de fácil acesso"
       ],
       "pontos_negativos": [],
       "evidencias": [
         "Destaque: perto do centro histórico de Antonina",
-        "Avaliação 2: rua tranquila e fácil acesso",
-        "Nenhuma distância ou praia identificada na captura"
+        "Comentário 2: rua tranquila e fácil acesso",
+        "Sem distância ou praia identificada no material"
       ]
     },
     "lazer_convivencia": {
-      "nota": 6,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "Quintal amplo e pátio declarados, com parte de varanda e área verde visíveis, favorecem conversa ao ar livre. Sala com sofá e TV oferece alternativa interna, mas não é possível confirmar a capacidade da mesa ou equipamentos de lazer.",
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O quintal amplo e a sala com TV proporcionam alternativas de convivência simples. As imagens mostram vegetação e área coberta, mas não permitem verificar uma configuração confortável para cinco sentados ou uma estrutura específica de lazer.",
       "pontos_positivos": [
         "Quintal e pátio declarados",
-        "Sala com sofá e TV",
-        "Área externa parcialmente coberta"
+        "TV e Wi-Fi",
+        "Ambiente residencial tranquilo segundo hóspedes"
       ],
-      "pontos_negativos": [
-        "Configuração dos espaços coletivos pouco verificável"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Destaque: casa espaçosa com grande quintal",
-        "Galeria parcialmente visível: sala, varanda e jardim",
-        "Avaliação 2: crianças aproveitaram o espaço"
+        "Destaques: casa espaçosa e grande quintal",
+        "Galeria parcial: área externa verde, sofá e TV",
+        "Comentário 2: crianças gostaram do espaço"
       ]
     },
     "capacidade_distribuicao": {
       "nota": 4.5,
       "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "O anúncio aceita oito, mas só informa duas camas para dois quartos; uma cama de casal e uma estrutura com colchão apoiado aparecem nas fotos. Para cinco, a configuração efetiva e o quinto lugar de dormir precisam ser comprovados. Um banheiro é compartilhado por todo o grupo.",
+      "justificativa": "Dois quartos permitem alguma separação, mas apenas duas camas são anunciadas; uma cama de casal e uma estrutura de cama com colchão levantado aparecem parcialmente. A acomodação do quinto hóspede não está esclarecida e o banheiro é único.",
       "pontos_positivos": [
-        "Dois quartos declarados",
-        "Cama de casal visível"
+        "Dois quartos",
+        "Uma cama de casal visível"
       ],
       "pontos_negativos": [
-        "Apenas duas camas anunciadas",
-        "Quinto lugar de dormir não esclarecido",
+        "Distribuição do quinto lugar para dormir não demonstrada",
         "Um banheiro"
       ],
       "evidencias": [
-        "Cabeçalho: 8 hóspedes, 2 quartos, 2 camas, 1 banheiro",
-        "Galeria: cama de casal e estrado com colchão separado"
+        "Texto complementar: 8 hóspedes, 2 quartos, 2 camas, 1 banheiro",
+        "Galeria parcialmente encoberta: cama de casal e estrado com colchão"
       ]
     },
     "conservacao_estetica": {
-      "nota": 5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "O que é visível sugere casa doméstica simples, com pisos revestidos e móveis de diferentes estilos. Há relatos favoráveis de limpeza, mas o modal repetido escurece e cobre grande parte da imagem, impedindo avaliação segura de manutenção.",
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Os trechos visíveis sugerem casa simples, com pisos e banheiro de acabamento convencional e alguns objetos dispersos. Relatos específicos de limpeza e organização corroboram cuidado, mas a sobreposição da interface impede examinar grande parte das superfícies.",
       "pontos_positivos": [
-        "Relato recente de limpeza e organização",
-        "Pisos revestidos visíveis"
+        "Dois relatos específicos de limpeza e organização",
+        "Pisos e banheiro aparentemente funcionais"
       ],
       "pontos_negativos": [
-        "Mobiliário e organização visual simples nas áreas visíveis"
+        "Organização visual irregular nos trechos visíveis"
       ],
       "evidencias": [
-        "Galeria encoberta por modal de tradução",
-        "Avaliação 2: casa limpa e organizada",
-        "Categoria limpeza 4,6 no texto"
+        "Comentários 2 e 4 elogiam limpeza e organização",
+        "Galeria: piso cerâmico, móveis simples, colchão levantado e objetos dispersos"
       ]
     },
     "confiabilidade_anuncio": {
-      "nota": 6.5,
+      "nota": 7,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "As 16 avaliações, média 4,56 e resposta de 100% em até uma hora fornecem base razoável. Dois relatos positivos foram capturados, mas há registros de duas estrelas sem texto correspondente e a distribuição de camas permanece pouco clara. O modal é falha da captura, não do anfitrião.",
+      "justificativa": "Há 16 avaliações e quatro comentários capturados favoráveis à correspondência do anúncio, limpeza e atendimento. A nota média de 4,56 indica histórico geralmente positivo, mas a amostra parcial não permite identificar as razões de todas as avaliações inferiores.",
       "pontos_positivos": [
-        "Histórico de 16 avaliações",
-        "Comunicação 4,9 e resposta rápida",
-        "Relatos de estadia funcional"
+        "Comentários corroboram funcionalidade e limpeza",
+        "100% de resposta em até uma hora"
       ],
       "pontos_negativos": [
-        "6% das avaliações com duas estrelas, sem conteúdo capturado",
-        "Configuração de camas pouco esclarecida"
+        "Amostra de apenas quatro dos 16 comentários"
       ],
       "evidencias": [
-        "Texto complementar: 4,56 em 16 avaliações, 69% cinco estrelas, 25% quatro, 6% duas",
-        "Anfitrião: 100% de resposta em até uma hora",
-        "Dois comentários capturados"
+        "Avaliações: 4,56/5, 16 registros; amostra de 4, 5, 4 e 5 estrelas",
+        "Anfitriã: 10 meses, 100% de resposta"
       ]
     },
     "custo_beneficio": {
-      "nota": 6,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "R$ 426 (R$ 85,20 por pessoa) deixa R$ 574 de margem e oferece casa com cozinha e quintal, mas a adequação à praia não está comprovada e pode demandar deslocamentos. Camas e banhos também exigem esclarecimento; preço baixo não garante boa experiência no roteiro.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Por R$ 426 (R$ 85,20 por pessoa), há uma margem expressiva de R$ 574 para alimentação e deslocamentos. A casa tem histórico favorável e quintal, mas não é possível assegurar que a logística de praia e as camas correspondam à rotina; isso impede considerar a oferta excepcional.",
       "pontos_positivos": [
-        "Grande margem abaixo do teto",
-        "Cozinha e espaço externo declarados",
-        "Checkout antes das 17h"
+        "Grande folga no orçamento",
+        "Casa inteira com quintal e cozinha"
       ],
       "pontos_negativos": [
-        "Acesso à praia não demonstrado",
-        "Possíveis gastos de deslocamento e concessões nos banhos e camas"
+        "Logística de praia não esclarecida",
+        "Possíveis concessões no banho e no sono"
       ],
       "evidencias": [
-        "Quadro de reserva: R$ 426 para cinco e duas noites",
-        "Destaques de localização e quintal",
-        "Itens indisponíveis: água quente"
+        "Total de R$ 426 confirmado",
+        "Comentários favoráveis à utilidade e ao valor",
+        "Localização em Antonina e duas camas anunciadas"
       ]
     }
   },
@@ -161,52 +154,49 @@
       "Área de jantar",
       "Quarto",
       "Banheiro",
-      "Varanda e exterior",
-      "Ambiente adicional com estrutura de cama"
+      "Exterior",
+      "Ambiente com estrado e colchão"
     ],
     "observacoes": [
-      "Modal de tradução cobre repetidamente o centro da galeria e escurece o restante.",
-      "Trechos visíveis mostram sofá, TV, ventilador, fogão, geladeira, cama de casal e banheiro revestido.",
-      "Há estrutura de cama com colchão apoiado, sem comprovação de que esteja preparada para uso.",
-      "Trechos do exterior mostram varanda e vegetação."
+      "TV, sofá, ventilador e piso aparecem em trechos da sala.",
+      "Cozinha tem fogão e bancada; banheiro azulejado com vaso e lavatório.",
+      "Quintal verde e área coberta parcialmente visíveis.",
+      "Uma cama de casal e outra estrutura de cama aparecem, sem permitir verificar todas as acomodações."
     ],
     "limitacoes": [
-      "Modal impede inspeção integral de todos os ambientes.",
-      "Metadados registram zero fotos extraídas, embora o mosaico anexo contenha imagens parcialmente visíveis.",
-      "Não é possível aferir a distribuição de camas, capacidade da mesa ou conservação detalhada."
+      "Modal Tradução ativada encobre grande parte das fotografias; falha de captura, não do anúncio.",
+      "Contagem de fotos estruturada igual a zero apesar de haver imagens parcialmente visíveis."
     ]
   },
   "parecer": {
-    "resumo": "Casa econômica com potencial para convivência doméstica, mas adequação ao foco de praia e acomodação real dos cinco não demonstradas.",
-    "experiencia_esperada": "Pode funcionar como estadia tranquila com refeições e quintal; para o roteiro principal, retornos da praia, banhos e descanso exigem confirmação antes da reserva.",
+    "resumo": "Casa de baixo custo com histórico favorável, mais bem documentada como base residencial do que como hospedagem de praia.",
+    "experiencia_esperada": "Pode funcionar para cozinhar e conviver no quintal, mas é necessário confirmar o acesso a uma praia adequada e a acomodação do quinto integrante antes de contar com a rotina proposta.",
     "principais_pontos_positivos": [
-      "Preço bastante abaixo do teto",
-      "Quintal e cozinha declarados",
-      "Checkout antes das 17h e anfitrião responsivo"
+      "Preço com ampla margem",
+      "Quintal",
+      "Relatos de limpeza e atendimento",
+      "Checkout antes das 17h"
     ],
     "principais_pontos_negativos": [
-      "Acesso à praia não comprovado",
-      "Água quente e itens básicos indisponíveis",
-      "Distribuição de camas incerta"
+      "Duas camas sem distribuição clara",
+      "Água quente não inclusa",
+      "Acesso à praia indefinido"
     ],
     "diferenciais": [
-      "Quintal amplo declarado e margem financeira"
+      "Economia significativa e saída tardia"
     ],
     "riscos": [
-      "Galeria parcialmente obstruída",
-      "Uma avaliação de duas estrelas é indicada na distribuição percentual, sem relato disponível",
-      "Detectores não informados; câmeras externas declaradas",
-      "Check-in entre 13h e 18h"
+      "Deslocamentos de praia podem consumir parte da economia",
+      "Possível improviso para dormir",
+      "Galeria parcialmente obstruída"
     ],
     "divergencias": [
-      "Título extraído inclui texto da interface Tradução ativada; título original utilizado sem esse sufixo.",
-      "Capacidade estruturada de cinco corresponde à consulta; cabeçalho anuncia oito.",
-      "Metadados de galeria registram zero fotos, apesar de haver imagens visíveis."
+      "Título capturado inclui texto da interface Tradução ativada; utilizado o título original lar doce lar.",
+      "Campo hospedes_max registra 5, texto complementar anuncia 8."
     ],
     "pendencias": [
-      "Confirmar praia própria para banho, distância, trajeto e eventual dependência de carro.",
-      "Confirmar quinto lugar para dormir, água quente e equipamentos de cozinha.",
-      "Obter galeria sem modal e regras integrais."
+      "Confirmar praia e trajeto, arranjo das camas, água quente, itens básicos, regras de ruído e preço final.",
+      "Sem evidência de embarque para Ilha do Mel; sem etiqueta especial."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

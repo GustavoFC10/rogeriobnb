@@ -5,14 +5,10 @@
   "elegibilidade": {
     "status": "potencialmente_elegivel",
     "motivos": [
-      "Preço preliminar de R$ 639 para cinco pessoas, dentro do teto.",
-      "Capacidade anunciada de seis pessoas, mas somente quatro lugares em camas descritas.",
-      "Página individual restringia a reserva a hóspedes elegíveis/experientes; perfil do responsável não verificado."
+      "Capacidade nominal de seis; preço preliminar abaixo do teto, mas reserva restrita a hóspedes experientes."
     ],
     "pendencias": [
-      "Verificar se o responsável pela reserva atende à restrição de hóspedes experientes.",
-      "Confirmar preço final e quinto lugar de dormir.",
-      "Reconfirmar disponibilidade, total final e regras integrais antes de reservar."
+      "Verificar requisito de hóspede experiente, reserva para datas exatas, preço total e capacidade real de dormir; não há prova de incompatibilidade definitiva."
     ]
   },
   "preco_considerado": {
@@ -26,155 +22,156 @@
       "nota": 5,
       "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "Cozinha, lavadora e ar-condicionado anunciados permitem esperar estrutura básica, mas não há imagens utilizáveis para confirmar funcionalidade; água quente e itens básicos marcados indisponíveis são concessões concretas.",
+      "justificativa": "Cozinha, lavadora e ar-condicionado declarados fornecem infraestrutura básica promissora, mas sem fotografias úteis nem detalhamento dos equipamentos ou climatização. Água quente e itens básicos constam como não oferecidos.",
       "pontos_positivos": [
-        "Cozinha e lavadora declaradas",
-        "Ar-condicionado e estacionamento declarados"
+        "Cozinha declarada",
+        "Lavadora, TV, Wi-Fi e ar-condicionado",
+        "Estacionamento"
       ],
       "pontos_negativos": [
-        "Água quente e itens básicos não oferecidos na captura",
-        "Um banheiro"
+        "Água quente e itens básicos não oferecidos",
+        "Banheiro único"
       ],
       "evidencias": [
-        "Lista integral das seis comodidades",
-        "Texto complementar",
-        "Galeria sem fotos renderizadas"
+        "Descrição, destaques e lista de comodidades"
       ]
     },
     "localizacao": {
       "nota": 4.5,
       "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "Morretes é apresentada como base tranquila com natureza e referências genéricas a restaurantes e transporte, mas não há evidência de acesso conveniente à praia para a rotina proposta.",
+      "justificativa": "Morretes é a localidade indicada e o anúncio enfatiza natureza e tranquilidade, mas não apresenta praia, trajeto ou comércio próximo suficientemente detalhados para a rotina de balneário.",
       "pontos_positivos": [
-        "Localidade descrita como tranquila",
-        "Estacionamento declarado"
+        "Ambiente tranquilo declarado",
+        "Atividades urbanas sugeridas no texto complementar"
       ],
       "pontos_negativos": [
-        "Logística de praia não demonstrada"
+        "Acesso à praia e serviços próximos não demonstrados"
       ],
       "evidencias": [
-        "Texto complementar: Morretes, referências genéricas a cafés, restaurantes e transporte",
-        "Descrição integral"
+        "Texto complementar: Morretes",
+        "Destaque: natureza e tranquilidade"
       ]
     },
     "lazer_convivencia": {
-      "nota": 4.5,
-      "confianca": "baixo",
+      "nota": null,
+      "confianca": "insuficiente",
       "provisorio": true,
-      "justificativa": "TV, Wi-Fi e cozinha são evidências de convivência doméstica básica. Não há comprovação do tamanho ou qualidade da área coletiva nem de lazer externo, sem presumir que tais espaços não existam.",
+      "justificativa": "TV e Wi-Fi indicam alguma opção de entretenimento, mas não há evidência útil do espaço coletivo, assentos ou lazer externo para avaliar a convivência dos cinco.",
       "pontos_positivos": [
-        "TV e Wi-Fi anunciados",
-        "Cozinha disponível"
+        "TV e Wi-Fi declarados"
       ],
       "pontos_negativos": [],
       "evidencias": [
-        "Lista de comodidades e descrição breve",
-        "Galeria sem conteúdo útil"
+        "Comodidades anunciadas",
+        "Galeria sem fotos visíveis"
       ]
     },
     "capacidade_distribuicao": {
-      "nota": 4,
+      "nota": 3.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Apesar de anunciar seis hóspedes, as duas camas descritas acomodam quatro. O quinto precisaria de solução adicional não demonstrada; banheiro único limita simultaneidade.",
+      "justificativa": "Apesar da capacidade nominal de seis, as duas camas declaradas acomodam apenas quatro pessoas em arranjo convencional. O quinto lugar não está documentado, de modo que a distribuição exige esclarecimento relevante.",
       "pontos_positivos": [
-        "Dois quartos, cama queen e cama de casal"
+        "Dois quartos separados",
+        "Uma cama queen e uma de casal"
       ],
       "pontos_negativos": [
         "Quinto lugar para dormir não demonstrado",
-        "Um banheiro"
+        "Banheiro único"
       ],
       "evidencias": [
-        "Distribuição de camas e texto complementar: seis hóspedes e duas camas"
+        "Texto complementar: seis hóspedes e duas camas",
+        "Distribuição explícita dos quartos"
       ]
     },
     "conservacao_estetica": {
       "nota": null,
       "confianca": "insuficiente",
       "provisorio": true,
-      "justificativa": "A captura da galeria está vazia e não há comentários de hóspedes ou descrição de acabamentos que permitam avaliar a conservação.",
+      "justificativa": "A galeria enviada não exibe imagens do imóvel e não existem avaliações de hóspedes para sustentar julgamento de conservação e estética.",
       "pontos_positivos": [],
       "pontos_negativos": [],
       "evidencias": [
-        "Galeria: página branca e rodapé",
+        "Captura da galeria em branco",
         "Anúncio sem avaliações"
       ]
     },
     "confiabilidade_anuncio": {
-      "nota": 5,
+      "nota": 4.5,
       "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "Anúncio novo sem avaliações, descrição genérica e distribuição incompleta para a lotação; não há prova de má qualidade, mas a sustentação das informações é limitada.",
+      "justificativa": "Anúncio novo sem comentários, com anfitriã que responde em alguns dias ou mais e descrição bastante genérica. A discrepância entre capacidade e camas reduz a segurança da reserva, sem provar má qualidade.",
       "pontos_positivos": [
-        "Comodidades e dois tipos de cama explicitados"
+        "Lista de comodidades e distribuição parcial declaradas"
       ],
       "pontos_negativos": [
         "Sem avaliações",
-        "Anfitriã responde em alguns dias ou mais",
-        "Capacidade anunciada não explicada pelas camas descritas"
+        "Resposta lenta anunciada",
+        "Capacidade de dormir não esclarecida"
       ],
       "evidencias": [
-        "Texto complementar: sem avaliações, resposta em alguns dias ou mais",
-        "Descrição e distribuição de camas"
+        "Texto complementar: ainda não tem avaliações, resposta em alguns dias ou mais",
+        "Duas camas para seis hóspedes anunciados"
       ]
     },
     "custo_beneficio": {
-      "nota": 5.5,
+      "nota": 5,
       "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "O preço preliminar de R$ 639 (R$ 127,80 por pessoa) deixa margem relevante, mas a estrutura pouco verificada, quinto lugar de dormir indefinido e acesso à praia incerto impedem considerar uma oportunidade forte.",
+      "justificativa": "O preço preliminar de R$ 639 (R$ 127,80 por pessoa) deixa R$ 361 de margem e seria razoável para uma base simples, mas as incertezas sobre o quinto leito, a praia e o próprio preço impedem uma nota de vantagem elevada.",
       "pontos_positivos": [
-        "Margem preliminar de R$ 361",
-        "Cozinha e ar-condicionado declarados"
+        "Preço preliminar bem abaixo do teto",
+        "Cozinha e climatização declaradas"
       ],
       "pontos_negativos": [
-        "Preço não confirmado na página individual",
-        "Concessões de acomodação e logística"
+        "Preço não confirmado",
+        "Quinto leito não demonstrado",
+        "Conveniência para praia indefinida"
       ],
       "evidencias": [
         "Coleta original: R$ 639",
-        "Página individual sem total, reserva restrita"
+        "Texto complementar: reserva não disponível para todos os hóspedes"
       ]
     }
   },
   "analise_visual": {
     "galeria_analisada": false,
     "ambientes_identificados": [],
-    "observacoes": [
-      "A captura foi examinada: mostra somente área branca e rodapé da interface, sem fotografias de ambientes."
-    ],
+    "observacoes": [],
     "limitacoes": [
-      "Nenhuma evidência visual utilizável, apesar de metadados indicarem cinco fotos capturadas.",
-      "Estrutura, mobiliário, conservação e lazer não puderam ser conferidos visualmente."
+      "Captura da galeria examinada, porém totalmente em branco na área de fotografias; somente elementos da interface e rodapé aparecem.",
+      "Metadados mencionam cinco fotos de sala e exterior, mas elas não estão visíveis no anexo e não foram usadas como prova visual."
     ]
   },
   "parecer": {
-    "resumo": "Casa de proposta básica e preço preliminar atrativo, mas com incertezas substanciais de reserva, capacidade real e rotina de praia.",
-    "experiencia_esperada": "Pode servir para refeições e descanso se houver acomodação adequada para o quinto hóspede e acesso aceitável à praia; a experiência coletiva não está demonstrada.",
+    "resumo": "Hospedagem de natureza com infraestrutura básica declarada, mas reserva condicionada e falta de evidência sobre o quinto leito, conservação e rotina praiana.",
+    "experiencia_esperada": "Pode servir para refeições e descanso se cozinha e leitos forem confirmados; não há base visual para antecipar a qualidade das tardes no imóvel.",
     "principais_pontos_positivos": [
+      "Cozinha e ar-condicionado declarados",
       "Preço preliminar abaixo do teto",
-      "Ar-condicionado e cozinha declarados"
+      "Dois quartos"
     ],
     "principais_pontos_negativos": [
-      "Quinto lugar de dormir não comprovado",
-      "Água quente e itens básicos indisponíveis",
-      "Sem fotos úteis nem avaliações"
+      "Reserva restrita",
+      "Quinto leito indefinido",
+      "Galeria sem fotos",
+      "Sem avaliações"
     ],
     "diferenciais": [],
     "riscos": [
-      "Reserva restrita a hóspedes experientes na captura; perfil do responsável desconhecido.",
-      "Resposta do anfitrião lenta.",
-      "Detectores não informados."
+      "Reserva pode depender da elegibilidade da conta",
+      "Preço não confirmado",
+      "Água quente não oferecida",
+      "Detectores não informados",
+      "Resposta lenta do anfitrião"
     ],
     "divergencias": [
-      "Seis hóspedes anunciados, mas somente duas camas para quatro descritas.",
-      "Metadados indicam galeria completa, porém imagem não renderizou fotos."
+      "Capacidade nominal de seis versus duas camas com quatro lugares convencionais.",
+      "Metadados da galeria registram cinco fotos, mas a captura anexada está em branco; falha de captura não imputada ao anúncio."
     ],
     "pendencias": [
-      "Confirmar acesso à reserva pelo perfil responsável, preço total e datas.",
-      "Solicitar fotos, confirmar cama adicional, água quente, itens básicos, cozinha e localização.",
-      "Check-in após 15h; checkout não informado."
+      "Confirmar aceitação da conta, preço final, cinco lugares para dormir, cozinha, fotos, acesso à praia, checkout e regras completas."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

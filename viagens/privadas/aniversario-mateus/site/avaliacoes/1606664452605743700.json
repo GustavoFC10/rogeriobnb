@@ -1,0 +1,191 @@
+{
+  "airbnb_id": "1606664452605743700",
+  "titulo": "ap disponível para ano novo, mín de 5 noites",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Oferta de duas noites de 08/01/2027 a 10/01/2027 para cinco pessoas exibida, com botão Reservar habilitado e total de R$ 958.",
+      "Capacidade para cinco corroborada pelo texto do anúncio.",
+      "Título cita mínimo de cinco noites para ano novo, mas não comprova aplicação ao período solicitado; a oferta de duas noites conflita com essa possível restrição."
+    ],
+    "pendencias": [
+      "Confirmar se o mínimo de cinco noites se limita ao réveillon ou também vale em 08–10/01.",
+      "Confirmar oferta atual, preço final, horários e regras integrais."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 958,
+    "por_pessoa_brl": 191.6,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "estrutura_conforto": {
+      "nota": 4.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Cozinha, TV, Wi-Fi e ducha externa são declarados e dão base à rotina, mas água quente e itens básicos constam como indisponíveis. Sem fotos úteis, não é possível avaliar mobiliário, ventilação ou equipamentos de cozinha para cinco.",
+      "pontos_positivos": [
+        "Cozinha, Wi-Fi e TV declarados",
+        "Ducha externa declarada"
+      ],
+      "pontos_negativos": [
+        "Água quente e itens básicos não inclusos"
+      ],
+      "evidencias": [
+        "Descrição e lista de nove comodidades disponíveis",
+        "Lista de indisponíveis: água quente, itens básicos, ar-condicionado",
+        "Galeria em branco"
+      ]
+    },
+    "localizacao": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A caminhada declarada de cerca de 25 minutos até a Praia do Leste é utilizável, mas pouco prática para repetidos retornos durante o dia. Estacionamento no local pode facilitar deslocamentos; não há informação específica de comércio próximo.",
+      "pontos_positivos": [
+        "Acesso à praia declarado",
+        "Estacionamento gratuito no local"
+      ],
+      "pontos_negativos": [
+        "Caminhada de cerca de 25 minutos até a praia indicada"
+      ],
+      "evidencias": [
+        "Destaque: Praia do Leste a cerca de 25 minutos a pé",
+        "Comodidades: acesso à praia e estacionamento"
+      ]
+    },
+    "lazer_convivencia": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Piscina compartilhada e churrasqueira pequena podem tornar as tardes mais agradáveis, com TV como alternativa interna. A piscina não é privativa, a churrasqueira tem porte limitado declarado e nenhuma foto permite verificar assentos, dimensões ou regras de uso.",
+      "pontos_positivos": [
+        "Piscina compartilhada",
+        "Churrasqueira",
+        "TV e Wi-Fi"
+      ],
+      "pontos_negativos": [
+        "Piscina compartilhada restringe exclusividade",
+        "Churrasqueira pequena declarada"
+      ],
+      "evidencias": [
+        "Descrição integral: piscina compartilhada e churrasqueira pequena",
+        "Lista de comodidades confirma piscina e churrasqueira"
+      ]
+    },
+    "capacidade_distribuicao": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Dois quartos e cinco camas anunciados sugerem uma distribuição potencialmente suficiente, mas tipos de camas, localização e espaço de circulação são desconhecidos. Um banheiro cria gargalo provável após a praia.",
+      "pontos_positivos": [
+        "Dois quartos e cinco camas declarados"
+      ],
+      "pontos_negativos": [
+        "Um banheiro"
+      ],
+      "evidencias": [
+        "Texto complementar: 6 hóspedes, 2 quartos, 5 camas, 1 banheiro",
+        "Sem distribuição detalhada ou imagens utilizáveis"
+      ]
+    },
+    "conservacao_estetica": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "A captura da galeria está em branco, sem imagens úteis do imóvel, e não há relatos de hóspedes. Não há base para julgar conservação ou estética; a falha de captura não constitui defeito do imóvel.",
+      "pontos_positivos": [],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Imagem anexada: interface sem fotos carregadas",
+        "Anúncio sem avaliações"
+      ]
+    },
+    "confiabilidade_anuncio": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O título anuncia mínimo de cinco noites para o ano novo enquanto a captura oferece duas noites nas datas da viagem; o alcance temporal dessa regra precisa ser confirmado. A ausência de avaliações limita a corroboração; a falha da galeria não foi usada como demérito do anúncio.",
+      "pontos_positivos": [
+        "Oferta com parâmetros explícitos",
+        "Anfitriã responde em até um dia"
+      ],
+      "pontos_negativos": [
+        "Regra de estadia mínima ambígua para as datas",
+        "Sem avaliações do imóvel"
+      ],
+      "evidencias": [
+        "Título: mín de 5 noites",
+        "Texto complementar: duas noites de 8 a 10/01, R$ 958, botão Reservar",
+        "Anfitriã: 83% de resposta, 10 meses"
+      ]
+    },
+    "custo_beneficio": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "R$ 958 (R$ 191,60 por pessoa) deixa somente R$ 42 de margem. Piscina e churrasqueira agregam potencial, mas o acesso a pé é menos conveniente e faltam evidências sobre conforto e qualidade. O valor seria apenas razoável se a oferta de duas noites for realmente aceita.",
+      "pontos_positivos": [
+        "Piscina e churrasqueira declaradas",
+        "Valor capturado dentro do teto"
+      ],
+      "pontos_negativos": [
+        "Margem de R$ 42",
+        "Água quente e itens básicos não inclusos",
+        "Qualidade física não verificável"
+      ],
+      "evidencias": [
+        "Total confirmado na página: R$ 958",
+        "Título menciona cinco noites para ano novo; oferta de duas noites exibida",
+        "Descrição e comodidades"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": false,
+    "ambientes_identificados": [],
+    "observacoes": [
+      "A captura foi examinada, mas contém somente interface branca e rodapé, sem fotografias do imóvel."
+    ],
+    "limitacoes": [
+      "O JSON registra cinco fotos capturadas, mas nenhuma aparece na imagem anexada.",
+      "Não foi possível avaliar visualmente qualquer ambiente; notas dependem de informações textuais."
+    ]
+  },
+  "parecer": {
+    "resumo": "Apartamento com piscina compartilhada e churrasqueira, mas oferta próxima ao teto, qualidade visual desconhecida e regra de duração ambígua.",
+    "experiencia_esperada": "Pode permitir cozinhar e passar tardes na piscina, mas o retorno frequente da praia exigiria organização e não há confirmação das condições reais do apartamento.",
+    "principais_pontos_positivos": [
+      "Piscina compartilhada",
+      "Cinco camas declaradas",
+      "Cozinha e estacionamento"
+    ],
+    "principais_pontos_negativos": [
+      "Preço próximo ao teto",
+      "Churrasqueira pequena",
+      "Água quente não inclusa",
+      "Praia indicada a 25 minutos a pé"
+    ],
+    "diferenciais": [
+      "Piscina como alternativa às tardes de praia"
+    ],
+    "riscos": [
+      "Possível exigência de cinco noites",
+      "Sem avaliações",
+      "Qualidade física não verificável",
+      "Cancelamento não reembolsável após 24h"
+    ],
+    "divergencias": [
+      "Título menciona mínimo de cinco noites para ano novo; página oferece duas noites em 08–10/01. Não é possível determinar se a regra vale nessas datas.",
+      "Campo hospedes_max registra 5, texto complementar anuncia 6.",
+      "Galeria estruturada registra cinco fotos, mas captura visual não carregou."
+    ],
+    "pendencias": [
+      "Confirmar aceitação das duas noites, preço final, horários, fotos dos ambientes, tipo de camas, água quente, ventilação e regras de uso da piscina e churrasqueira.",
+      "Embarque para Ilha do Mel não documentado; sem etiqueta especial."
+    ]
+  },
+  "metodologia_version": "mateus-1.0.0"
+}

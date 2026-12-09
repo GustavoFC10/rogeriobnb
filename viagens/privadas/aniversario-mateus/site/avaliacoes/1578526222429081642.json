@@ -3,14 +3,14 @@
   "titulo": "casa simples e aconchegante 800 metros da praia!",
   "casos_especiais": [],
   "elegibilidade": {
-    "status": "elegivel_na_captura",
+    "status": "potencialmente_elegivel",
     "motivos": [
-      "Oferta para cinco hóspedes, 08–10/01/2027, por R$ 900, com botão Reservar habilitado.",
-      "Nenhuma restrição comprovadamente incompatível com a convivência casual dos cinco."
+      "Oferta de duas noites para cinco hóspedes, de 08/01 a 10/01/2027, exibida com botão Reservar e total de R$ 900.",
+      "Nenhuma restrição de uso casual comprovadamente incompatível nas informações capturadas."
     ],
     "pendencias": [
-      "Revalidar disponibilidade, preço final com taxas e regras integrais antes de reservar.",
-      "Confirmar existência de banheiro funcional e distribuição de leitos; capacidade formal para cinco está anunciada."
+      "Reconfirmar disponibilidade e total final; regras integrais de ruído e utilização não capturadas.",
+      "Esclarecer o registro de zero banheiros, pois banho e higiene são essenciais à rotina de praia; confirmar acomodação efetiva de cinco."
     ]
   },
   "preco_considerado": {
@@ -21,181 +21,185 @@
   },
   "criterios": {
     "estrutura_conforto": {
-      "nota": 5.5,
+      "nota": 4.5,
       "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "A cozinha e sala integradas parecem funcionais para preparar refeições, com ventilação por ventilador visível e mobiliário simples. A circulação é estreita e não há demonstração de banheiro, o que impede confirmar conforto básico para cinco.",
+      "justificativa": "Cozinha com bancada, mesa e sofá visíveis favorece refeições e descanso, mas o anúncio registra zero banheiros e não oferece água quente. Sem comprovação do banho, a funcionalidade para retornar da praia fica seriamente incerta.",
       "pontos_positivos": [
-        "Cozinha com bancada e mesa",
-        "Wi-Fi e máquina de lavar declarados",
-        "Ventilador de teto visível"
+        "Cozinha e bancada visíveis",
+        "Ventilador de teto observado",
+        "Máquina de lavar e Wi-Fi declarados"
       ],
       "pontos_negativos": [
-        "Sala estreita",
-        "Anúncio apresenta zero banheiros, condição a esclarecer"
+        "Zero banheiros informado, sem esclarecimento",
+        "Água quente e itens básicos não oferecidos",
+        "Circulação estreita na sala"
       ],
       "evidencias": [
-        "Galeria: sala, cozinha e quarto",
-        "Texto complementar: 0 banheiros e cozinha",
-        "Avaliação: louças e alguns itens de cama"
+        "Texto complementar: estúdio, 0 banheiros",
+        "Galeria: cozinha, sofá, ventilador de teto; nenhum banheiro",
+        "Comentário confirma louças e algumas roupas de cama"
       ]
     },
     "localizacao": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A praia a 800 m declarados permite deslocamento a pé, embora a estimativa de cerca de 20 minutos indique algum esforço para retornos frequentes. A avaliação confirma praia próxima e recomenda carro para praias centrais.",
+      "justificativa": "Os 800 metros declarados e destaque de 20 minutos a pé possibilitam praia sem carro, embora retornos frequentes consumam tempo. Hóspede recomenda carro para praias mais centrais e relata vizinhança familiar.",
       "pontos_positivos": [
-        "Praia acessível a pé segundo anúncio e avaliação",
+        "Praia próxima segundo título e relato",
+        "Ambiente familiar relatado",
         "Estacionamento declarado"
       ],
       "pontos_negativos": [
-        "Praias centrais menos práticas sem carro"
+        "Caminhada de cerca de 20 minutos segundo destaque",
+        "Carro recomendado para praias centrais"
       ],
       "evidencias": [
-        "Título: 800 metros da praia",
-        "Destaque: cerca de 20 minutos a pé",
-        "Avaliação de janeiro de 2026: recomenda carro para praias centrais"
+        "Título: 800 metros; destaque: cerca de 20 minutos a pé",
+        "Comentário de janeiro de 2026: praia próxima e praias centrais mais distantes"
       ]
     },
     "lazer_convivencia": {
-      "nota": 5.5,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "A sala com sofá e cozinha integrada favorece conversas informais, mas o espaço parece linear e pouco generoso para cinco. A churrasqueira anunciada amplia as possibilidades, sem confirmação da área de uso coletivo.",
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Sofá amplo e cozinha integrada ajudam a conversar e comer; churrasqueira declarada oferece potencial, mas o corredor externo estreito não demonstra espaço coletivo de lazer confortável. TV não é oferecida.",
       "pontos_positivos": [
-        "Churrasqueira declarada",
-        "Sofá e bancada integrada"
+        "Sofá amplo e bancada com bancos",
+        "Churrasqueira e Wi-Fi declarados"
       ],
       "pontos_negativos": [
-        "Sala estreita e poucos assentos demonstrados",
-        "Área de churrasqueira não fotografada"
+        "Sem TV oferecida",
+        "Área externa visível é predominantemente corredor",
+        "Poucos assentos de mesa visíveis"
       ],
       "evidencias": [
-        "Galeria: sofá vermelho e cozinha integrada; corredor externo",
-        "Destaque: área de churrasqueira"
+        "Galeria: sofá vermelho, bancada, corredor lateral",
+        "Lista de comodidades e indisponíveis"
       ]
     },
     "capacidade_distribuicao": {
       "nota": 4.5,
       "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "As imagens sugerem mais superfícies de descanso que as duas camas do cadastro, porém não permitem atribuir com segurança quartos separados ou cinco lugares confortáveis. O registro de zero banheiros é uma pendência essencial.",
+      "justificativa": "As fotos sugerem dois ambientes de dormir e pelo menos duas camas, mas a descrição registra estúdio e duas camas sem distribuição. A acomodação do quinto e a existência de banheiro funcional não são esclarecidas.",
       "pontos_positivos": [
-        "Mais de uma cama aparente nas fotos",
-        "Capacidade anunciada de seis pessoas"
+        "Camas convencionais visíveis",
+        "Possível separação de dormitórios"
       ],
       "pontos_negativos": [
-        "Distribuição de camas e privacidade incertas",
-        "Banheiro não demonstrado"
+        "Quinto lugar não confirmado",
+        "Zero banheiros no anúncio",
+        "Privacidade e distribuição desconhecidas"
       ],
       "evidencias": [
-        "Texto complementar: estúdio, 2 camas, 0 banheiros, 6 hóspedes",
-        "Galeria: imagens de camas em ambientes com móveis e cortinas distintos"
+        "Texto complementar: seis hóspedes, estúdio, duas camas, zero banheiros",
+        "Galeria: imagens de camas e ambientes com decoração diferente"
       ]
     },
     "conservacao_estetica": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Pisos, paredes, forro e armários parecem relativamente bem mantidos; a decoração é básica, com iluminação direta. A galeria não permite julgar conservação do banheiro.",
+      "justificativa": "Piso cerâmico, paredes, armários e sofá aparentam estar em estado razoável e organizados. A decoração é doméstica e simples, com iluminação direta e corredor externo de acabamento básico; não há deterioração grave visível.",
       "pontos_positivos": [
-        "Ambientes organizados e superfícies aparentemente conservadas"
+        "Ambientes aparentemente organizados",
+        "Móveis de cozinha e sofá em condição visual razoável"
       ],
       "pontos_negativos": [
-        "Acabamentos e iluminação simples"
+        "Acabamento externo básico",
+        "Iluminação interna simples"
       ],
       "evidencias": [
-        "Galeria: armários brancos, revestimento cerâmico e sofá com capa"
+        "Galeria: sala, cozinha, dormitórios e corredor"
       ]
     },
     "confiabilidade_anuncio": {
-      "nota": 5.5,
+      "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "O relato favorável de uma estadia e a resposta rápida são sinais úteis, mas a inconsistência do cadastro sobre estúdio e banheiros exige esclarecimento antes de confiar plenamente na descrição.",
+      "justificativa": "O único hóspede confirma que a casa é simples e funcional e elogia o suporte, mas a descrição curta e a informação de zero banheiros deixam uma dúvida essencial. A possível divergência entre estúdio e fotos requer esclarecimento, sem atribuir intenção ao anunciante.",
       "pontos_positivos": [
-        "Uma avaliação de 5 estrelas com relato detalhado",
-        "100% de resposta, até uma hora"
+        "Uma avaliação de cinco estrelas",
+        "Resposta declarada em até uma hora e 100%",
+        "Relato detalhado sobre utensílios e localização"
       ],
       "pontos_negativos": [
-        "Histórico de apenas uma estadia avaliada",
-        "Cadastro de zero banheiros não esclarecido"
+        "Histórico de um único hóspede",
+        "Banheiro e distribuição de camas pouco transparentes",
+        "Horários não capturados"
       ],
       "evidencias": [
-        "Texto complementar: estúdio, 2 camas e 0 banheiros",
-        "Avaliação: suporte rápido e casa funcional",
-        "Galeria: nenhum banheiro mostrado"
+        "Texto complementar: estúdio, duas camas, 0 banheiros e uma avaliação",
+        "Galeria: possíveis quartos distintos, nenhum banheiro visível"
       ]
     },
     "custo_beneficio": {
       "nota": 4.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "R$ 180 por pessoa consomem 90% do teto. A praia próxima, churrasqueira e atendimento elogiado são úteis, mas não justificam plenamente esse valor enquanto banheiro, leitos e área coletiva estiverem indefinidos.",
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Por R$ 900, resta apenas R$ 100. A praia caminhável e cozinha são úteis, mas as dúvidas sobre banho e quinto lugar, somadas a lazer simples, dificultam justificar um preço tão próximo do teto.",
       "pontos_positivos": [
-        "Praia acessível a pé e cozinha",
-        "Preço confirmado dentro do teto"
+        "Cozinha e churrasqueira declaradas",
+        "Praia acessível a pé segundo anúncio"
       ],
       "pontos_negativos": [
-        "Apenas R$ 100 de margem",
-        "Incerteza relevante sobre banho e camas"
+        "Margem de R$ 100",
+        "Banheiro e acomodação do quinto sem comprovação"
       ],
       "evidencias": [
-        "Reserva: R$ 900 para duas noites",
-        "Texto complementar e galeria"
+        "Reserva: R$ 900, R$ 180 por pessoa",
+        "Texto complementar e galeria: zero banheiros e duas camas declaradas"
       ]
     }
   },
   "analise_visual": {
     "galeria_analisada": true,
     "ambientes_identificados": [
-      "Sala de estar",
-      "Cozinha integrada",
-      "Áreas de dormir",
+      "Sala integrada à cozinha",
+      "Ambientes de dormir",
       "Corredor externo"
     ],
     "observacoes": [
-      "Sofá amplo em comprimento, mas sala estreita, sem assentos suficientes claramente demonstrados.",
-      "Cozinha com mesa, bancada e bancos; integração útil para conversas.",
-      "Fotos mostram camas e guarda-roupas, mas não delimitam quantos quartos independentes existem.",
-      "Corredor externo cimentado não demonstra área recreativa."
+      "Sofá longo, bancada com bancos e mesa compacta oferecem uso coletivo básico.",
+      "Fotografias de camas com decorações distintas sugerem separação de ambientes, sem confirmação de planta.",
+      "Corredor externo estreito parece servir principalmente à circulação."
     ],
     "limitacoes": [
-      "Galeria contém colagem e repetição de imagens.",
-      "Banheiro e churrasqueira não estão visíveis.",
-      "Não é possível confirmar quantidade, tipos e distribuição dos leitos."
+      "Não há foto de banheiro, churrasqueira ou lavanderia.",
+      "Fotos não permitem confirmar quantos quartos ou lugares de dormir existem; composição de imagens contém repetições."
     ]
   },
   "parecer": {
-    "resumo": "Casa simples com praia acessível a pé e bom relato de atendimento, mas com pendências essenciais de acomodação.",
-    "experiencia_esperada": "A rotina de refeições e conversas é plausível; retornos da praia dependem de confirmação do banheiro e os cinco podem ter pouca privacidade.",
+    "resumo": "Casa simples com praia caminhável e cozinha utilizável, mas com pendência crítica de banheiro e distribuição.",
+    "experiencia_esperada": "Pode atender a refeições e descanso casual, porém as idas e voltas da praia dependem de banho funcional e do esclarecimento do quinto lugar para dormir.",
     "principais_pontos_positivos": [
-      "Praia a 800 m declarados",
-      "Cozinha integrada",
-      "Atendimento elogiado"
+      "Praia a 800 metros declarados",
+      "Cozinha e sofá",
+      "Relato de atendimento ágil"
     ],
     "principais_pontos_negativos": [
-      "Cadastro registra zero banheiros",
-      "Distribuição de descanso incerta",
-      "Lazer externo pouco demonstrado"
+      "Zero banheiros informado",
+      "Distribuição de camas indefinida",
+      "Checkout não capturado"
     ],
     "diferenciais": [
-      "Relato concreto de suporte rápido e cozinha com louças"
+      "Máquina de lavar e churrasqueira declaradas"
     ],
     "riscos": [
-      "Banheiro e acomodação real precisam ser confirmados antes de pagamento",
-      "Detectores de fumaça e CO não informados",
-      "Horários de entrada e saída desconhecidos"
+      "Possível ausência de banheiro privativo ou erro no anúncio, não resolvido",
+      "Água quente não oferecida",
+      "Detectores não informados"
     ],
     "divergencias": [
-      "Texto renderizado anuncia estúdio, duas camas e zero banheiros; imagens mostram diferentes áreas de dormir, sem esclarecer a planta.",
-      "Campo hospedes_max normalizado indica cinco, cabeçalho renderizado indica seis; ambos permitem o grupo."
+      "Texto complementar indica estúdio com duas camas e zero banheiros; fotos sugerem ambientes de dormir distintos, mas não comprovam banheiro nem a configuração completa.",
+      "Campo normalizado indica cinco hóspedes, texto anuncia seis; ambos abrangem o grupo."
     ],
     "pendencias": [
-      "Confirmar banheiro privativo funcional e chuveiro, cinco lugares de dormir e quartos independentes.",
-      "Solicitar imagem da churrasqueira e confirmar assentos.",
-      "Confirmar check-in, checkout e regras integrais."
+      "Confirmar existência, privacidade e funcionamento de banheiro e chuveiro antes de qualquer decisão",
+      "Confirmar camas para cinco, número de quartos, horários, ventilação, churrasqueira e roupa de cama",
+      "Confirmar regras integrais e disponibilidade atual."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

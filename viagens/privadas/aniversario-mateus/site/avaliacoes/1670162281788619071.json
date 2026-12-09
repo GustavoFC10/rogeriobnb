@@ -5,14 +5,11 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Total de R$ 991.00 para cinco hóspedes e duas noites exibido na página individual; dentro do teto.",
-      "Oferta de reserva exibida para 08–10/01/2027; capacidade anunciada comporta cinco.",
-      "Não há restrição comprovadamente incompatível com a convivência casual."
+      "Oferta de reserva habilitada para cinco hóspedes nas datas solicitadas por R$ 991.",
+      "Texto anuncia seis hóspedes; não há regra capturada incompatível."
     ],
     "pendencias": [
-      "Confirmar acomodação efetiva do quinto hóspede antes de reservar",
-      "Confirmar funcionamento da água e piscina, horários e regras integrais",
-      "Revalidar oferta e preço final"
+      "Confirmar quinto lugar para dormir, manutenção da piscina e caixa d’água, regras, horários e total final."
     ]
   },
   "preco_considerado": {
@@ -25,189 +22,177 @@
     "estrutura_conforto": {
       "nota": 4.5,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Ar-condicionado e cozinha declarados ajudam no verão, mas a área interna é compacta para cinco e a reclamação sobre caixa de água traz risco funcional relevante. Itens básicos não são oferecidos.",
+      "provisorio": false,
+      "justificativa": "Ar-condicionado, cozinha anunciada e chuveiro externo ajudam na rotina de verão, mas a sala integrada é compacta e o preparo de almoço para cinco depende de equipamentos não documentados. Há relato recente de problemas de manutenção da caixa d’água, além de falta de itens básicos.",
       "pontos_positivos": [
-        "Climatização declarada",
-        "Cozinha e mesa de refeições",
-        "TV a cabo"
+        "Ar-condicionado e água quente anunciados",
+        "Cozinha, TV e chuveiro externo"
       ],
       "pontos_negativos": [
-        "Itens básicos e Wi-Fi indisponíveis",
-        "Possível problema de abastecimento de água",
-        "Banheiro único"
+        "Sala e circulação compactas",
+        "Relato de necessidade de trocar caixa d’água",
+        "Itens básicos e Wi-Fi indisponíveis"
       ],
       "evidencias": [
-        "Galeria: sala estreita integrada à cozinha, mesa e banheiro parcialmente fotografado",
-        "Comentário de outubro de 2026 pede troca da caixa de água",
-        "Texto complementar: itens básicos e Wi-Fi indisponíveis"
+        "Galeria: sala integrada, banheiro e quartos",
+        "Comodidades disponíveis/indisponíveis",
+        "Avaliação 1 de outubro de 2026"
       ]
     },
     "localizacao": {
       "nota": 7.5,
       "confianca": "medio",
       "provisorio": true,
-      "justificativa": "O destaque indica cinco minutos a pé da praia, algo muito favorável às idas e voltas. A falta de informações sobre comércio e estacionamento impede confirmar conveniência mais ampla.",
+      "justificativa": "O destaque informa cinco minutos a pé até a Praia de Matinhos, o que favoreceria retornos para almoço e banho. A falta de rota ou distância confirmada e de informações comerciais limita a segurança dessa vantagem.",
       "pontos_positivos": [
-        "Acesso à praia declarado",
-        "Caminhada curta segundo destaque"
+        "Praia a cerca de cinco minutos a pé segundo destaque",
+        "Localidade litorânea indicada"
       ],
-      "pontos_negativos": [
-        "Comércio e rota exata não documentados",
-        "Estacionamento não esclarecido"
-      ],
+      "pontos_negativos": [],
       "evidencias": [
-        "Título: balneário Albatroz, Matinhos",
-        "Destaque do anúncio: Praia de Matinhos a cerca de 5 minutos a pé",
-        "Comentário solicita lugar para guardar carro"
+        "anuncio.destaques: Short walk to Praia de Matinhos",
+        "Título: Balneário Albatroz; texto_complementar: Matinhos"
       ]
     },
     "lazer_convivencia": {
       "nota": 6,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Piscina visível oferece uma alternativa de tarde no imóvel, mas é pequena e não há evidência de uma área externa preparada para reunir cinco. A reclamação de manutenção reduz a segurança de uso.",
+      "provisorio": false,
+      "justificativa": "A piscina de chão é um diferencial para tardes de descanso e a mesa interna permite refeições e conversa. O deck é compacto, sem área sombreada ou mobiliário coletivo claramente documentados, e há relato específico de necessidade de manutenção da piscina.",
       "pontos_positivos": [
-        "Piscina de chão com deck",
-        "Mesa de refeições",
-        "TV"
+        "Piscina visível",
+        "Mesa coletiva e TV anunciada"
       ],
       "pontos_negativos": [
-        "Piscina com manutenção questionada",
-        "Área de estar compacta",
-        "Wi-Fi indisponível"
+        "Piscina pequena, com manutenção questionada por hóspede",
+        "Área externa de convivência pouco documentada"
       ],
       "evidencias": [
-        "Galeria: piscina azul e deck estreito, sala com sofá e mesa",
-        "Comentário de outubro de 2026 solicita manutenção da piscina"
+        "Galeria: piscina e sala",
+        "Avaliação 1: pedido de manutenção na piscina"
       ]
     },
     "capacidade_distribuicao": {
       "nota": 4,
       "confianca": "alto",
-      "provisorio": true,
-      "justificativa": "A cama de casal e o beliche documentam apenas quatro lugares fixos; o quinto hóspede depende de uma solução não descrita. Quartos compactos e um banheiro aumentam as concessões.",
+      "provisorio": false,
+      "justificativa": "O beliche e a cama de casal demonstram quatro lugares, apesar de o anúncio aceitar seis hóspedes. O quinto lugar não foi identificado; o sofá visto não está descrito como sofá-cama, e o banheiro único aumenta o gargalo.",
       "pontos_positivos": [
         "Dois quartos separados",
-        "Cama de casal e beliche"
+        "Cama de casal e beliche visíveis"
       ],
       "pontos_negativos": [
-        "Quinto lugar de dormir não esclarecido",
-        "Banheiro único"
+        "Quinto lugar sem confirmação",
+        "Um banheiro e sala compacta"
       ],
       "evidencias": [
-        "Texto complementar: capacidade anunciada seis, mas distribuição de um beliche e uma cama de casal",
-        "Galeria: duas camas do beliche e cama de casal; sofá sem função cama comprovada"
+        "Distribuição de camas no texto e galeria",
+        "Texto: seis hóspedes, três camas"
       ]
     },
     "conservacao_estetica": {
       "nota": 4.5,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Pisos e revestimento do banheiro parecem relativamente cuidados, mas relato específico aponta necessidade de reforma nas paredes e manutenção da piscina e caixa de água. Não há comprovação de reparo posterior.",
+      "provisorio": false,
+      "justificativa": "Piso e revestimento do banheiro parecem simples e relativamente recentes; dormitórios pouco mobiliados e objetos pessoais à mostra. Um hóspede menciona reformas nas paredes e manutenção da piscina, impedindo inferir conservação plenamente satisfatória pelas fotos.",
       "pontos_positivos": [
-        "Revestimentos de aparência razoável",
-        "Piscina com acabamento ao redor"
+        "Banheiro revestido e piscina com deck",
+        "Paredes internas de aparência simples"
       ],
       "pontos_negativos": [
-        "Relato recente de manutenção pendente",
-        "Galeria pouco abrangente"
+        "Relato recente de manutenção de paredes e piscina"
       ],
       "evidencias": [
-        "Galeria: cinco imagens, banheiro com revestimento e piscina",
-        "Avaliação de duas estrelas de outubro de 2026 cita paredes, caixa de água e piscina"
+        "Galeria: banheiro, quartos e piscina",
+        "Avaliação 1: duas estrelas em outubro"
       ]
     },
     "confiabilidade_anuncio": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Anfitriões são elogiados nas duas avaliações, porém uma delas relata problemas materiais importantes. A descrição breve e a distribuição de camas incompleta deixam questões centrais sem resposta.",
+      "justificativa": "O atendimento é elogiado nos dois comentários, mas a média 3,5 e o relato de duas estrelas sobre manutenção são relevantes. A distribuição de camas não explica a capacidade declarada, e o histórico é muito pequeno para assegurar resolução.",
       "pontos_positivos": [
-        "Atendimento elogiado por ambos os hóspedes",
-        "Resposta em poucas horas"
+        "Resposta 100% em poucas horas",
+        "Ambos os comentários elogiam atendimento"
       ],
       "pontos_negativos": [
-        "Uma de duas avaliações é de duas estrelas",
-        "Descrição pouco detalhada",
-        "Quinto lugar de dormir indefinido"
+        "Reclamação sobre paredes, água e piscina",
+        "Quinto leito não demonstrado",
+        "Histórico de duas avaliações"
       ],
       "evidencias": [
-        "Texto complementar: 3,5/5 em duas avaliações, notas individuais 2 e 5",
-        "Avaliação de outubro: problemas de paredes, água e piscina",
-        "Anfitriã com sete meses de hospedagem"
+        "avaliacoes: 3,5 e comentários de 2 e 5 estrelas",
+        "Descrição, distribuição e galeria"
       ]
     },
     "custo_beneficio": {
       "nota": 4,
       "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "R$ 991 consomem praticamente todo o teto. Praia próxima e piscina são atrativos, mas a incerteza de acomodação, os problemas relatados e a falta de itens básicos tornam o valor pouco convincente.",
+      "provisorio": true,
+      "justificativa": "R$ 991 (R$ 198,20 por pessoa) praticamente esgota o orçamento. Piscina, ar-condicionado e praia próxima ajudam a justificar parte do valor, mas manutenção questionada, acomodação incompleta e estrutura básica deixam pouca vantagem.",
       "pontos_positivos": [
-        "Praia próxima declarada",
-        "Piscina e ar-condicionado"
+        "Piscina e climatização anunciadas",
+        "Praia próxima segundo destaque"
       ],
       "pontos_negativos": [
-        "Folga de apenas R$ 9",
-        "Possíveis gastos com itens básicos",
-        "Manutenção e quinto leito a confirmar"
+        "Margem de apenas R$ 9",
+        "Risco de manutenção e necessidade de confirmar cama adicional"
       ],
       "evidencias": [
-        "Reserva: R$ 991 e R$ 198,20 por pessoa",
-        "Avaliações e galeria"
+        "reserva.preco_total_brl: 991",
+        "Galeria e avaliação de outubro",
+        "Comodidades"
       ]
     }
   },
   "analise_visual": {
     "galeria_analisada": true,
     "ambientes_identificados": [
-      "Sala integrada à cozinha e jantar",
-      "Dois quartos",
+      "Sala integrada à cozinha/jantar",
+      "Quarto 1",
+      "Quarto 2",
       "Banheiro",
       "Piscina e deck"
     ],
     "observacoes": [
-      "Mesa e sofá ocupam boa parte da área social",
-      "Beliche e cama de casal são os únicos leitos claramente documentados",
-      "Piscina compacta cercada de muros; não se vê área de estar externa equipada"
+      "Mesa e cadeiras ocupam parte expressiva da sala compacta, junto ao sofá.",
+      "Beliche e cama de casal confirmam quatro lugares; não se vê o quinto.",
+      "Piscina de fibra em deck elevado, com entorno murado e área limitada de circulação.",
+      "Banheiro fotografado parcialmente, com revestimentos contrastantes."
     ],
     "limitacoes": [
-      "Apenas cinco imagens, uma por ambiente",
-      "Não se verifica condição atual da piscina ou da caixa de água",
-      "Equipamentos completos de cozinha e exterior não documentados"
+      "Cinco fotografias; cozinha, garagem e equipamentos de climatização não aparecem suficientemente.",
+      "Não é possível avaliar estado da água, manutenção atual ou exclusividade da piscina pelas imagens."
     ]
   },
   "parecer": {
-    "resumo": "Casa próxima à praia com piscina, mas com concessões importantes de acomodação e manutenção.",
-    "experiencia_esperada": "O grupo poderia aproveitar a praia e a piscina se estiver em boas condições, porém o quinto lugar de dormir e o preparo de refeições exigem confirmação.",
+    "resumo": "Casa compacta com piscina e acesso à praia promissor, mas com risco concreto de manutenção e dúvida sobre o quinto leito.",
+    "experiencia_esperada": "Pode render tardes na piscina e deslocamentos curtos à praia, se manutenção e acomodação forem resolvidas; o espaço interno exige organização para cozinhar e conviver em cinco.",
     "principais_pontos_positivos": [
-      "Praia a cinco minutos a pé segundo anúncio",
       "Piscina",
-      "Ar-condicionado"
+      "Ar-condicionado anunciado",
+      "Acesso próximo à praia declarado"
     ],
     "principais_pontos_negativos": [
-      "Quinto leito indefinido",
-      "Reclamação sobre água e piscina",
-      "Itens básicos e Wi-Fi indisponíveis"
+      "Preço quase no teto",
+      "Quinto leito não comprovado",
+      "Relato de manutenção e falta de itens básicos"
     ],
     "diferenciais": [
-      "Piscina como alternativa de lazer após praia"
+      "Piscina de chão com deck",
+      "Chuveiro externo"
     ],
     "riscos": [
-      "Reparos não confirmados",
-      "Estacionamento não esclarecido",
-      "Detectores não informados",
-      "Horários de entrada e saída não capturados"
+      "Possíveis problemas de abastecimento de água e manutenção da piscina; falta de estacionamento relatada; horários não capturados"
     ],
     "divergencias": [
-      "Cabeçalho anuncia seis hóspedes, campo normalizado cinco; as camas descritas somam quatro lugares, sem comprovar os restantes",
-      "Busca original não registrava avaliações, mas texto complementar contém duas"
+      "Capacidade normalizada cinco versus seis no texto, mas camas descritas acomodam quatro.",
+      "Destaques enfatizam atendimento, enquanto avaliação de duas estrelas relata problemas materiais."
     ],
     "pendencias": [
-      "Confirmar quinto leito, abastecimento e reparos",
-      "Confirmar piscina em operação, estacionamento e equipamentos da cozinha",
-      "Obter horários de check-in/checkout e regras de silêncio",
-      "Revalidar preço final"
+      "Confirmar quinto leito, estacionamento, reparos de paredes, caixa d’água e piscina, cozinha e itens necessários.",
+      "Confirmar horários de entrada e saída, regras e total final."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

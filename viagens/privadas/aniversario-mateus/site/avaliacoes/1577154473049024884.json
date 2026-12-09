@@ -5,12 +5,12 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Oferta de R$ 990 para cinco hóspedes, de 08 a 10/01/2027, com botão Reservar habilitado.",
-      "Capacidade anunciada admite cinco pessoas; nenhuma restrição capturada comprova incompatibilidade com a rotina casual."
+      "Oferta de duas noites para cinco hóspedes, de 08/01 a 10/01/2027, exibida com botão Reservar e total de R$ 990.",
+      "Nenhuma restrição de uso casual comprovadamente incompatível nas informações capturadas."
     ],
     "pendencias": [
-      "Reconfirmar preço final, disponibilidade e regras integrais de ruído e convivência.",
-      "Confirmar que a regra de cinco noites de fim de ano não se estende às datas solicitadas; oferta de duas noites foi capturada."
+      "Reconfirmar disponibilidade e total final; regras integrais de ruído e utilização não capturadas.",
+      "Confirmar que mínimo de cinco noites para final de ano não alcança 08–10/01."
     ]
   },
   "preco_considerado": {
@@ -24,132 +24,131 @@
       "nota": 6.5,
       "confianca": "alto",
       "provisorio": false,
-      "justificativa": "Cozinha integrada com fogão, geladeira, micro-ondas e mesa oferece funcionalidade para preparar almoço. Ventiladores visíveis ajudam, embora a sala seja compacta e itens básicos precisem ser levados.",
+      "justificativa": "Cozinha bem equipada e casa térrea facilitam o almoço e a rotina de praia. Mesa pequena, sofá compacto e banheiro único limitam conforto simultâneo; ventiladores e blackout ajudam no verão.",
       "pontos_positivos": [
-        "Cozinha com equipamentos essenciais",
-        "Ventiladores visíveis",
-        "Banheiro com box e água quente declarada na galeria"
+        "Geladeira, fogão/forno, micro-ondas e freezer declarados",
+        "Chuveiro externo e água quente",
+        "Ventiladores e blackout"
       ],
       "pontos_negativos": [
-        "Mesa e sofá compactos",
-        "Wi-Fi e itens básicos indisponíveis"
+        "Mesa e sofá de capacidade visual modesta",
+        "Sem Wi-Fi e TV declarados"
       ],
       "evidencias": [
-        "Galeria: cozinha/sala, ventiladores, banheiro com box",
-        "Texto complementar: refrigerador, micro-ondas e indisponibilidade de Wi-Fi e itens básicos"
+        "Galeria: cozinha organizada, mesa, sofá e ventiladores",
+        "Lista de 29 comodidades; banheiro com box"
       ]
     },
     "localizacao": {
-      "nota": 7,
+      "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A localização anunciada a duas quadras do mar favorece idas e voltas, embora o destaque indique 15 minutos a pé até a Praia de Matinhos. Um hóspede relata 7 km do centro e locomoção fácil, sugerindo concessão para serviços centrais.",
+      "justificativa": "Praia próxima e comércio referido por hóspedes favorecem idas e voltas; o centro de Matinhos fica mais distante segundo relato, mas não é necessário para a rotina básica.",
       "pontos_positivos": [
-        "Praia próxima segundo título e relatos",
-        "Garagem gratuita",
-        "Relato de locomoção fácil"
+        "Duas quadras do mar declaradas",
+        "Comércio próximo segundo hóspede",
+        "Local tranquilo e acesso fácil relatados"
       ],
       "pontos_negativos": [
-        "Centro a 7 km segundo hóspede"
+        "Centro a 7 km segundo hóspede",
+        "Distância exata e percurso não verificados"
       ],
       "evidencias": [
-        "Título: duas quadras do mar",
-        "Destaque: 15 min a pé da Praia de Matinhos",
-        "Comentário de Sandro: praia agradável, 7 km do centro"
+        "Título: 2 quadras do mar; destaque: Praia de Matinhos a cerca de 15 minutos a pé",
+        "Comentários de Sandro e de outros hóspedes"
       ]
     },
     "lazer_convivencia": {
-      "nota": 6,
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Quintal amplo e varanda coberta oferecem espaço para tardes e churrasqueira indicada na legenda da galeria. Porém o pátio é pouco equipado visualmente e a sala interna pequena limita convivência confortável em chuva.",
+      "justificativa": "Varanda coberta e quintal oferecem alternativas de convivência, com churrasqueira declarada. A área interna tem poucos assentos e o exterior parece pouco mobiliado, sem comprovação de área gourmet.",
       "pontos_positivos": [
-        "Quintal amplo",
-        "Varanda coberta",
-        "Churrasqueira indicada na legenda da galeria"
+        "Varanda coberta e quintal",
+        "Churrasqueira declarada",
+        "Mesa para refeições"
       ],
       "pontos_negativos": [
         "Pouco mobiliário externo visível",
-        "Sala interna compacta"
+        "Sem TV e Wi-Fi declarados"
       ],
       "evidencias": [
-        "Galeria: quintal, área coberta com mesa pequena ao fundo, legenda externa menciona churrasqueira",
-        "Texto complementar: pátio ou varanda e quintal"
+        "Galeria: varanda cimentada e pátio aberto",
+        "Comodidades: pátio, quintal, churrasqueira; TV e Wi-Fi indisponíveis"
       ]
     },
     "capacidade_distribuicao": {
       "nota": 7,
       "confianca": "alto",
       "provisorio": false,
-      "justificativa": "Duas camas de casal e um beliche confirmados na descrição e fotos permitem cinco em dois quartos sem improvisação. Um banheiro único é o principal gargalo, mas o sofá-cama declarado oferece flexibilidade adicional.",
+      "justificativa": "Duas camas de casal e beliche permitem cinco pessoas sem colchões improvisados; divisão em dois quartos e acesso térreo são funcionais. Banheiro único e sala pequena são os gargalos.",
       "pontos_positivos": [
-        "Seis lugares fixos em quartos",
-        "Sofá-cama declarado",
-        "Quartos separados"
+        "Lugares fixos para seis",
+        "Dois quartos separados",
+        "Casa de um piso"
       ],
       "pontos_negativos": [
         "Um banheiro",
-        "Quarto com casal e beliche tem circulação mais limitada"
+        "Quarto com beliche e cama de casal compartilhado"
       ],
       "evidencias": [
-        "Distribuição do anúncio e galeria: duas camas de casal e beliche",
-        "Descrição: sofá-cama na sala"
+        "Descrição e galeria: duas camas de casal e beliche",
+        "Banheiro único com box visível"
       ]
     },
     "conservacao_estetica": {
       "nota": 7,
-      "confianca": "medio",
+      "confianca": "alto",
       "provisorio": false,
-      "justificativa": "Paredes claras, piso uniforme, banheiro com box e móveis simples aparentam bom estado; o quintal e a varanda têm acabamento básico, sem comprometer a organização interna.",
+      "justificativa": "Pisos, paredes, cozinha e banheiro aparentam estar bem conservados; decoração simples, exterior pouco acabado, mas sem sinais importantes de desgaste interno. Limpeza muito bem avaliada.",
       "pontos_positivos": [
-        "Interiores visualmente cuidados",
-        "Banheiro organizado",
-        "Relatos e nota de limpeza favoráveis"
+        "Ambientes limpos e organizados",
+        "Pisos e banheiro aparentemente bem cuidados"
       ],
       "pontos_negativos": [
-        "Quintal com acabamento irregular"
+        "Exterior de terra/grama e mobiliário simples"
       ],
       "evidencias": [
-        "Galeria: cozinha, quartos e banheiro",
-        "Texto complementar: limpeza 5,0; descrição de casa nova"
+        "Galeria: pisos, armários, box e paredes",
+        "Texto complementar: limpeza 5,0"
       ]
     },
     "confiabilidade_anuncio": {
       "nota": 7,
-      "confianca": "medio",
+      "confianca": "alto",
       "provisorio": false,
-      "justificativa": "Cinco avaliações de cinco estrelas e comentários sobre atendimento sustentam confiança inicial. O relato de sinal fraco e as notas 4,6 em exatidão e localização pedem atenção, assim como a regra sazonal de estadia mínima.",
+      "justificativa": "Cinco avaliações máximas corroboram hospitalidade e proximidade da praia; a queixa de internet coincide com ausência declarada, e exatidão 4,6 indica ressalva moderada. Anúncio ainda jovem.",
       "pontos_positivos": [
-        "Cinco avaliações positivas",
-        "Comentários específicos de hospitalidade e localização"
+        "Cinco comentários positivos",
+        "Limpeza e comunicação 5,0",
+        "Limitações de internet transparentes"
       ],
       "pontos_negativos": [
-        "Histórico ainda pequeno",
-        "Apenas dois comentários detalhados capturados",
-        "Regra de fim de ano sem período exato"
+        "Histórico de apenas cinco avaliações",
+        "Taxa de resposta de 75%",
+        "Exatidão 4,6"
       ],
       "evidencias": [
-        "Texto complementar: 5,0 em cinco avaliações, exatidão e localização 4,6",
-        "Elisama relata sinal fraco; Sandro elogia atendimento",
-        "Descrição: mínimo cinco noites no fim de ano"
+        "Comentários capturados: sinal móvel fraco e sugestão de Wi-Fi",
+        "Texto complementar: notas por categoria e anfitrião"
       ]
     },
     "custo_beneficio": {
-      "nota": 5.5,
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 990 (R$ 198 por pessoa) consomem praticamente todo o orçamento. A praia próxima e camas adequadas justificam parte do valor, mas o lazer simples, a ausência de Wi-Fi e a necessidade de levar itens básicos limitam a vantagem.",
+      "justificativa": "A proximidade da praia, cozinha completa e camas fixas justificam parte importante dos R$ 990, mas a margem de apenas R$ 10 e lazer simples não caracterizam oportunidade excepcional.",
       "pontos_positivos": [
-        "Praia próxima e acomodação funcional"
+        "Localização prática e conforto para dormir",
+        "Equipamentos de cozinha"
       ],
       "pontos_negativos": [
-        "Margem de apenas R$ 10",
-        "Itens básicos não fornecidos; lazer modesto"
+        "Quase todo o orçamento comprometido",
+        "Convivência interna modesta, sem Wi-Fi"
       ],
       "evidencias": [
-        "Reserva capturada: R$ 990",
-        "Galeria e descrição: cozinha, quintal e camas",
-        "Texto complementar: Wi-Fi e itens básicos indisponíveis"
+        "Reserva: R$ 990, R$ 198 por pessoa",
+        "Galeria e comentários sobre praia e comércio"
       ]
     }
   },
@@ -157,53 +156,50 @@
     "galeria_analisada": true,
     "ambientes_identificados": [
       "Cozinha/sala de jantar",
-      "Sala de estar conjugada",
-      "Quarto 1",
-      "Quarto 2",
+      "Sala com sofá",
+      "Dois quartos",
       "Banheiro completo",
-      "Quintal e varanda coberta"
+      "Varanda e quintal"
     ],
     "observacoes": [
-      "Cozinha com fogão, geladeira e micro-ondas; mesa com cadeiras plásticas e sofá pequeno.",
-      "Quarto 1 com cama de casal; quarto 2 com cama de casal e beliche.",
-      "Banheiro com box; área externa ampla, em parte coberta, com pouco mobiliário visível."
+      "Cozinha compacta porém bem distribuída, com fogão e micro-ondas.",
+      "Quartos com camas fixas e circulação suficiente aparente.",
+      "Varanda coberta longitudinal oferece abrigo, mas pouca mobília é visível."
     ],
     "limitacoes": [
-      "Churrasqueira indicada em legenda, mas não detalhada visualmente; conforto dos colchões e intensidade da ventilação não verificáveis.",
-      "Mosaico reduzido limita inspeção de pequenos detalhes."
+      "Churrasqueira e chuveiro externo não estão claramente demonstrados.",
+      "Percurso até a praia e intensidade da ventilação não verificáveis."
     ]
   },
   "parecer": {
-    "resumo": "Casa aparentemente bem cuidada e funcional perto do mar, com espaço externo simples e valor no limite do orçamento.",
-    "experiencia_esperada": "Boa base para retornar da praia, cozinhar e descansar; tardes na varanda são possíveis, mas a infraestrutura de lazer é modesta.",
+    "resumo": "Casa térrea funcional para praia e almoço, com boa acomodação e lazer simples.",
+    "experiencia_esperada": "Rotina de praia facilitada, preparo de refeições sem grandes improvisos e descanso em camas; resenha na varanda depende de assentos disponíveis.",
     "principais_pontos_positivos": [
-      "Praia próxima",
-      "Camas suficientes",
-      "Cozinha funcional",
-      "Histórico favorável"
+      "Praia e comércio próximos",
+      "Camas fixas",
+      "Cozinha equipada"
     ],
     "principais_pontos_negativos": [
-      "Preço quase no teto",
-      "Sem Wi-Fi e relato de sinal fraco",
-      "Um banheiro e sala pequena"
+      "Sem Wi-Fi e TV",
+      "Preço no limite",
+      "Um banheiro"
     ],
     "diferenciais": [
-      "Quintal e varanda com casa de aparência nova"
+      "Chuveiro externo declarado e varanda coberta"
     ],
     "riscos": [
-      "Qualquer acréscimo acima de R$ 10 ultrapassa o teto",
-      "Regra de mínimo cinco noites no fim de ano precisa ser esclarecida",
-      "Detectores não informados",
-      "Checkout antes das 11h"
+      "Sinal móvel fraco relatado",
+      "Cancelamento não reembolsável após 24 horas",
+      "Detectores não informados"
     ],
     "divergencias": [
-      "Campo camas_total registra duas, mas descrição e fotos mostram duas camas de casal e um beliche (quatro lugares de cama físicos).",
-      "Campo hospedes_max registra cinco; texto do anúncio admite seis, descrição menciona até oito com sofá-cama.",
-      "Título informa duas quadras, destaque informa 15 minutos a pé até Praia de Matinhos; podem se referir a trechos diferentes."
+      "Título informa duas quadras do mar; destaque cita 15 minutos até Praia de Matinhos, possivelmente outro ponto de acesso.",
+      "Texto anuncia seis hóspedes e descrição menciona até oito com sofá-cama; o grupo de cinco cabe sem depender dele."
     ],
     "pendencias": [
-      "Confirmar se mínimo de cinco noites se aplica a 08–10/01; a oferta capturada admite duas noites.",
-      "Confirmar preço final, churrasqueira, roupas de cama, ventilação e regras."
+      "Confirmar período abrangido pelo mínimo de cinco noites no final de ano",
+      "Confirmar assentos e churrasqueira, roupa de cama e sinal móvel",
+      "Confirmar regras integrais e disponibilidade atual."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

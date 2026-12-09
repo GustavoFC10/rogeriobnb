@@ -5,11 +5,15 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Oferta de R$ 630 para cinco hóspedes, de 08 a 10/01/2027, com botão Reservar habilitado.",
-      "Capacidade anunciada admite cinco pessoas; nenhuma restrição capturada comprova incompatibilidade com a rotina casual."
+      "Oferta de reserva habilitada para cinco hóspedes e duas noites nas datas solicitadas.",
+      "Total exibido de R$ 630.00 dentro do teto de R$ 1.000.",
+      "Nenhuma restrição capturada comprova incompatibilidade com a convivência casual."
     ],
     "pendencias": [
-      "Reconfirmar preço final, disponibilidade e regras integrais de ruído e convivência."
+      "Reconfirmar preço final com taxas e disponibilidade para 08–10/01/2027, cinco hóspedes.",
+      "Consultar regras integrais de ruído, horários e visitantes; a rotina pretendida não envolve festa nem convidados.",
+      "Confirmar horários de entrada e saída, leitos, roupa de cama, utensílios e condições do chuveiro.",
+      "Confirmar trajeto e comércio próximo."
     ]
   },
   "preco_considerado": {
@@ -23,123 +27,129 @@
       "nota": 4,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Há cozinha essencial, porém com pouca bancada, armazenamento aberto e mesa pequena. Banheiro sem separação visível do banho e mobiliário esparso tornam a rotina de cinco menos confortável.",
+      "justificativa": "A cozinha apresenta fogão, geladeira e pia, mas pouca bancada e armazenamento aberto. Com um banheiro pequeno, mobiliário escasso e conforto térmico pouco demonstrado, o uso coletivo exige concessões importantes.",
       "pontos_positivos": [
-        "Fogão e geladeira visíveis",
+        "Cozinha básica funcional em princípio",
         "Estacionamento declarado"
       ],
       "pontos_negativos": [
-        "Área de preparo reduzida",
-        "Banheiro muito simples"
+        "Bancada limitada",
+        "Banheiro pequeno",
+        "Água quente, Wi-Fi, TV e ar-condicionado não oferecidos"
       ],
       "evidencias": [
-        "Galeria: cozinha com pia de alvenaria, fogão e geladeira; banheiro compacto",
-        "Anúncio: cozinha e estacionamento"
+        "Galeria: pia aberta, fogão, geladeira e banheiro sem separação evidente do banho",
+        "Comodidades: cozinha e estacionamento; demais itens citados como indisponíveis"
       ]
     },
     "localizacao": {
-      "nota": 3.5,
-      "confianca": "medio",
+      "nota": 4,
+      "confianca": "alto",
       "provisorio": false,
-      "justificativa": "A Praia Central fica a 4 km e o centro a 2 km, distâncias que dificultam idas e voltas espontâneas entre almoço e praia. O estacionamento ajuda, mas não elimina a dependência prática de deslocamento.",
+      "justificativa": "Quatro quilômetros da Praia Central e dois do centro tornam pouco convenientes os retornos frequentes para almoço e banho. Estacionamento reduz a dificuldade para quem dispõe de carro.",
       "pontos_positivos": [
-        "Estacionamento gratuito",
-        "Centro a 2 km declarados"
+        "Estacionamento gratuito"
       ],
       "pontos_negativos": [
-        "Praia Central a 4 km",
-        "Retornos frequentes menos convenientes"
+        "Dependência provável de veículo",
+        "Comércio imediato não documentado"
       ],
       "evidencias": [
         "Título e descrição integral: 4 km da praia central e 2 km do centro",
-        "Destaque: praia acessível de carro"
+        "Destaque: praia a curta distância de carro"
       ]
     },
     "lazer_convivencia": {
       "nota": 3,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A galeria mostra sobretudo quartos e cozinha; o corredor externo coberto é estreito e pouco preparado para permanecer em grupo. Não há evidência de área coletiva confortável para cinco.",
+      "justificativa": "A área social visível resume-se a uma pequena mesa na cozinha; o exterior tem passagem coberta e gramado irregular, sem estrutura demonstrada para reunir cinco confortavelmente.",
       "pontos_positivos": [
-        "Área externa parcialmente coberta"
+        "Alguma área externa"
       ],
       "pontos_negativos": [
-        "Poucos assentos coletivos visíveis",
-        "Área externa sem mobiliário de convivência identificado"
+        "Pouco mobiliário coletivo visível",
+        "TV e Wi-Fi não oferecidos",
+        "Sem área de lazer equipada demonstrada"
       ],
       "evidencias": [
-        "Galeria: mesa pequena na cozinha e passagem lateral de brita com cobertura"
+        "Galeria: cozinha com mesa pequena, corredor lateral coberto e quintal",
+        "Lista de comodidades: cozinha e estacionamento"
       ]
     },
     "capacidade_distribuicao": {
-      "nota": 5.5,
+      "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "As duas camas de casal e uma de solteiro aparentemente observáveis permitem acomodar cinco sem improvisação evidente. Os quartos são esparsos e o banheiro único limita o uso simultâneo.",
+      "justificativa": "Dois quartos e três camas permitem acomodar cinco se forem duas de casal e uma de solteiro, como sugerem as fotos. A distribuição é básica e um banheiro concentra todos os banhos.",
       "pontos_positivos": [
-        "Dois quartos",
-        "Três camas compatíveis com cinco lugares"
+        "Dois quartos separados",
+        "Três camas declaradas"
       ],
       "pontos_negativos": [
-        "Um banheiro",
-        "Camas e mobiliário muito simples"
+        "Compartilhamento de camas e banheiro",
+        "Móveis de apoio escassos"
       ],
       "evidencias": [
-        "Anúncio: cinco hóspedes, dois quartos, três camas, um banheiro",
-        "Galeria: cama de casal no quarto 1; cama de casal e solteiro no quarto 2"
+        "Galeria: cama larga no quarto 1, cama larga e estreita no quarto 2",
+        "Texto complementar: 5 hóspedes, 2 quartos, 3 camas, 1 banheiro"
       ]
     },
     "conservacao_estetica": {
       "nota": 3.5,
-      "confianca": "medio",
+      "confianca": "alto",
       "provisorio": false,
-      "justificativa": "A fachada tem manchas e acabamento irregular, o terreno está pouco cuidado e os quartos apresentam mobiliário desgastado e paredes com marcas. Isso indica padrão utilitário com necessidade aparente de manutenção, não comprova sujeira.",
+      "justificativa": "A aparência é bastante utilitária, com paredes de acabamento irregular, manchas na base da fachada, mobiliário simples e banheiro de acabamento desgastado. Isso não comprova falta de limpeza, mas indica cuidado visual limitado.",
       "pontos_positivos": [
-        "Piso cerâmico nos interiores"
+        "Pisos revestidos",
+        "Destaque menciona limpeza bem avaliada"
       ],
       "pontos_negativos": [
-        "Marcas nas paredes e fachada",
-        "Acabamentos e móveis bastante simples"
+        "Paredes e fachada com sinais aparentes de desgaste",
+        "Banheiro e mobiliário pouco cuidados visualmente"
       ],
       "evidencias": [
-        "Galeria: fachada cinza manchada, quintal irregular e estruturas das camas"
+        "Galeria: paredes externas manchadas, quartos com acabamento irregular e banheiro simples",
+        "Destaque do anúncio sobre limpeza"
       ]
     },
     "confiabilidade_anuncio": {
       "nota": 4,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "O único hóspede deu três estrelas sem explicar os motivos. A descrição curta e a taxa de resposta de 50% deixam pouco respaldo para resolver dúvidas, apesar de destaque favorável a limpeza e check-in.",
+      "justificativa": "A única avaliação de três estrelas não explica os problemas, pois o texto é apenas reticências. Descrição muito breve e taxa de resposta de 50% dificultam esclarecer as condições da estadia.",
       "pontos_positivos": [
-        "Destaque favorável a limpeza, comunicação e check-in"
+        "Fotos de ambos os quartos e banheiro",
+        "Oferta e distância declaradas claramente"
       ],
       "pontos_negativos": [
         "Uma única avaliação de três estrelas",
-        "Taxa de resposta de 50%",
-        "Descrição pouco informativa"
+        "Comunicação do anfitrião pouco consistente",
+        "Descrição escassa"
       ],
       "evidencias": [
-        "Comentário capturado: três estrelas, texto \"...\"",
-        "Anfitriã: um ano, resposta em até um dia, 50%"
+        "Texto complementar: avaliação 3/5, comentário “...”",
+        "Anfitriã: 50% de resposta, até um dia",
+        "Destaque menciona boas subnotas de limpeza e check-in sem detalhar valores"
       ]
     },
     "custo_beneficio": {
-      "nota": 4.5,
+      "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 630 (R$ 126 por pessoa) preservam R$ 370, mas a distância e a pouca estrutura coletiva comprometem precisamente as atividades que justificam a viagem. O preço é baixo, sem representar oferta especialmente vantajosa para esse roteiro.",
+      "justificativa": "R$ 630 (R$ 126 por pessoa) economiza R$ 370 frente ao teto, mas a experiência básica, a distância e as limitações de convivência reduzem bastante a vantagem. Funciona como base simples, não como bom espaço para tardes coletivas.",
       "pontos_positivos": [
-        "Margem de R$ 370",
-        "Cozinha e camas básicas"
+        "Economia expressiva",
+        "Cozinha e estacionamento"
       ],
       "pontos_negativos": [
         "Deslocamentos adicionais",
-        "Pouco espaço para resenha"
+        "Estrutura coletiva e conforto limitados"
       ],
       "evidencias": [
         "Reserva: R$ 630",
         "Descrição: 4 km da praia",
-        "Galeria: áreas coletivas limitadas"
+        "Galeria: ambientes básicos"
       ]
     }
   },
@@ -150,43 +160,49 @@
       "Quarto 1",
       "Quarto 2",
       "Banheiro",
-      "Passagem externa coberta"
+      "Área lateral coberta e quintal"
     ],
     "observacoes": [
-      "Cozinha pequena com pia e prateleiras abertas.",
-      "Quartos com poucas peças de mobiliário e camas de estrutura simples.",
-      "Banheiro compacto, sem box visível; exterior com brita, vegetação e paredes marcadas."
+      "Cozinha com fogão e geladeira, pia de bancada aberta e pequena mesa.",
+      "Quartos pouco mobiliados, com camas de aparência simples.",
+      "Banheiro compacto sem box claramente visível.",
+      "Fachada com manchas na base e área externa pouco preparada para permanência."
     ],
     "limitacoes": [
-      "Sem imagens de sala independente ou outras estruturas de lazer; não prova inexistência.",
-      "Climatização, utensílios e qualidade dos colchões não verificáveis."
+      "Não se verifica conforto dos colchões, ventilação real ou estado funcional das instalações.",
+      "As fotos não demonstram toda a estrutura externa."
     ]
   },
   "parecer": {
-    "resumo": "Base de pernoite econômica, mas com estrutura coletiva e localização pouco adequadas à rotina de praia e tardes no imóvel.",
-    "experiencia_esperada": "O grupo provavelmente precisará concentrar o lazer fora da casa; cozinhar e voltar da praia exigem organização e deslocamento.",
+    "resumo": "Base econômica e funcional apenas para uma estadia bastante simples, com localização pouco conveniente para a rotina de praia.",
+    "experiencia_esperada": "É possível preparar refeições básicas e dormir, mas reunir cinco para passar tardes no imóvel tende a ser pouco confortável; deslocamentos devem ser planejados.",
     "principais_pontos_positivos": [
-      "Preço abaixo do teto",
-      "Três camas em dois quartos",
+      "Preço baixo",
+      "Dois quartos",
       "Estacionamento"
     ],
     "principais_pontos_negativos": [
-      "Distância da Praia Central",
-      "Pouco espaço de convivência demonstrado",
-      "Conservação visual modesta"
+      "Praia distante",
+      "Convivência e equipamentos limitados",
+      "Histórico pouco convincente"
     ],
-    "diferenciais": [],
+    "diferenciais": [
+      "Economia no custo de hospedagem"
+    ],
     "riscos": [
-      "Pouco histórico e comunicação incerta",
+      "Avaliação de três estrelas sem justificativa disponível",
       "Detectores não informados",
-      "Horários não capturados"
+      "Água quente não oferecida"
     ],
     "divergencias": [
-      "Distância estruturada ficou nula por falha de normalização; título e descrição sustentam 4 km da Praia Central e 2 km do centro."
+      "Campo de distância ficou nulo por divergência de extração; título e descrição coincidem em 4 km da Praia Central, valor utilizado.",
+      "Destaque menciona boas subnotas, mas avaliação geral é três estrelas."
     ],
     "pendencias": [
-      "Confirmar horários, utensílios, ventilação, roupas de cama e regras.",
-      "Confirmar acesso efetivo à praia e condições de reserva."
+      "Reconfirmar preço final com taxas e disponibilidade para 08–10/01/2027, cinco hóspedes.",
+      "Consultar regras integrais de ruído, horários e visitantes; a rotina pretendida não envolve festa nem convidados.",
+      "Confirmar horários de entrada e saída, leitos, roupa de cama, utensílios e condições do chuveiro.",
+      "Confirmar trajeto e comércio próximo."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

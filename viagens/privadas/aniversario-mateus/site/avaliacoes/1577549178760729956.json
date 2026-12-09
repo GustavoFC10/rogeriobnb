@@ -5,12 +5,11 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Oferta para cinco hóspedes, 08–10/01/2027, por R$ 720, com botão Reservar habilitado.",
-      "Nenhuma restrição comprovadamente incompatível com a convivência casual dos cinco."
+      "Oferta de duas noites para cinco hóspedes, de 08/01 a 10/01/2027, exibida com botão Reservar e total de R$ 720.",
+      "Nenhuma restrição de uso casual comprovadamente incompatível nas informações capturadas."
     ],
     "pendencias": [
-      "Revalidar disponibilidade, preço final com taxas e regras integrais antes de reservar.",
-      "Confirmar condições de uso da churrasqueira e distribuição do colchão extra."
+      "Reconfirmar disponibilidade e total final; regras integrais de ruído e utilização não capturadas."
     ]
   },
   "preco_considerado": {
@@ -21,171 +20,176 @@
   },
   "criterios": {
     "estrutura_conforto": {
-      "nota": 4.5,
+      "nota": 4,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Cozinha doméstica com equipamentos essenciais para o almoço, mas a casa é declaradamente pequena e a infraestrutura de banho e conforto de verão é pouco convincente. A indisponibilidade declarada de água quente é uma concessão concreta.",
+      "justificativa": "A cozinha dispõe de fogão, micro-ondas e geladeira visíveis, mas a casa é descrita como pequena, sem água quente nem itens básicos oferecidos. O banho e o conforto térmico após a praia exigem concessões.",
       "pontos_positivos": [
-        "Fogão, geladeira, micro-ondas e armários visíveis",
-        "Mesa e estacionamento"
+        "Cozinha com eletrodomésticos essenciais",
+        "Estacionamento declarado"
       ],
       "pontos_negativos": [
-        "Água quente e itens básicos marcados como indisponíveis",
-        "Conforto térmico não demonstrado"
+        "Água quente e itens básicos indisponíveis",
+        "Conforto térmico sem comprovação, ar-condicionado não oferecido",
+        "Banheiro compacto"
       ],
       "evidencias": [
-        "Galeria: cozinha com eletrodomésticos e banheiro compacto",
-        "Descrição: acomodação tranquila e pequena",
-        "Texto complementar: água quente indisponível"
+        "Galeria: fogão, micro-ondas, geladeira, banheiro estreito",
+        "Descrição: acomodação pequena; lista de indisponíveis"
       ]
     },
     "localizacao": {
-      "nota": 5.5,
+      "nota": 6,
       "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "A indicação de proximidade da Praia do Leste é favorável, mas não permite assegurar idas e voltas práticas durante o dia. A conveniência do comércio também permanece desconhecida.",
+      "justificativa": "O destaque situa a casa perto da Praia do Leste, potencialmente útil para o roteiro, mas não há distância, tempo ou caminho que sustente a conveniência de repetidas idas e voltas.",
       "pontos_positivos": [
-        "Proximidade genérica da Praia do Leste declarada"
+        "Proximidade da Praia do Leste indicada",
+        "Estacionamento declarado"
       ],
       "pontos_negativos": [],
       "evidencias": [
         "Destaque do anúncio: perto da Praia do Leste",
-        "Localização: Matinhos, sem distância ou coordenadas"
+        "Localização estruturada: Matinhos, sem distância ou serviços identificados"
       ]
     },
     "lazer_convivencia": {
-      "nota": 4.5,
+      "nota": 4,
       "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "A churrasqueira anunciada cria potencial para uma resenha simples, mas as imagens não sustentam a existência de uma área coletiva confortável para cinco permanecerem por horas. A cozinha parece concentrar a convivência demonstrada.",
+      "justificativa": "TV e churrasqueira declaradas permitem alguma convivência, mas as fotos não demonstram área própria para cinco pessoas passarem tardes; cozinha aparenta ser espaço coletivo principal.",
       "pontos_positivos": [
         "Churrasqueira e TV declaradas",
-        "Mesa na cozinha"
+        "Casa inteira"
       ],
       "pontos_negativos": [
-        "Espaço coletivo demonstrado limitado"
+        "Wi-Fi não oferecido",
+        "Casa descrita como pequena"
       ],
       "evidencias": [
-        "Destaques: churrasqueira e TV",
-        "Galeria: cozinha, quartos e banheiro; sem cobertura da churrasqueira"
+        "Comodidades: churrasqueira, TV, cozinha",
+        "Galeria: cozinha com mesa parcialmente visível; nenhum espaço de lazer demonstrado"
       ]
     },
     "capacidade_distribuicao": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Cinco pessoas podem ser distribuídas pelos dois quartos, mas uma depende de colchão extra no chão, com perda de circulação, e todos compartilham um único banheiro.",
+      "justificativa": "Há quatro lugares em camas fixas e um colchão extra para o quinto. Dois quartos ajudam, mas a distribuição visual é incerta devido a imagens repetidas e um banheiro único concentra o uso.",
       "pontos_positivos": [
-        "Dois quartos",
-        "Cama de casal e duas de solteiro declaradas"
+        "Dois quartos declarados",
+        "Três camas fixas"
       ],
       "pontos_negativos": [
-        "Colchão no chão",
-        "Banheiro único"
+        "Quinto depende de colchão no chão",
+        "Um banheiro",
+        "Fotos repetidas impedem validar a configuração"
       ],
       "evidencias": [
-        "Texto complementar: distribuição dos quartos",
-        "Galeria: indicação de colchão no chão e fotos repetidas de camas"
+        "Distribuição no texto: solteiro e colchão extra; casal e solteiro",
+        "Galeria: rótulo colchão no chão e repetição de imagens de quartos"
       ]
     },
     "conservacao_estetica": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Acabamentos e mobiliário simples, com marcas aparentes no piso e organização irregular. Não há prova de problema grave de manutenção, mas a apresentação é pouco cuidada.",
+      "justificativa": "Móveis e acabamentos básicos, algumas superfícies com marcas aparentes e banheiro pouco organizado na imagem. O conjunto é funcional, sem evidência de acabamento superior ou problemas graves comprovados.",
       "pontos_positivos": [
-        "Revestimentos cerâmicos e móveis funcionais"
+        "Piso cerâmico e armários funcionais"
       ],
       "pontos_negativos": [
-        "Marcas visíveis no piso da cozinha",
-        "Mobiliário e apresentação pouco uniformes"
+        "Marcas no piso e organização visual limitada",
+        "Mobiliário simples"
       ],
       "evidencias": [
-        "Galeria: piso da cozinha, armário aberto nos quartos e banheiro"
+        "Galeria: piso da cozinha, armários de madeira, prateleiras e banheiro com balde e utensílios"
       ]
     },
     "confiabilidade_anuncio": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "O anúncio informa a distribuição e admite limitações de comodidades, mas tem descrição curta, nenhum relato de hóspedes e baixa capacidade de resposta para esclarecer questões importantes.",
+      "justificativa": "A descrição é curta, não há avaliações e a anfitriã responde pouco e lentamente. O maior risco é a dificuldade de esclarecer questões antes da reserva; não há prova de má prestação do serviço.",
       "pontos_positivos": [
-        "Distribuição das camas e horários informados"
+        "Preço e distribuição de camas explicitados",
+        "Cancelamento gratuito antes de 7/01"
       ],
       "pontos_negativos": [
-        "Taxa de resposta de 40% e demora de dias ou mais",
-        "Nenhuma avaliação para corroborar"
+        "Sem histórico de avaliações",
+        "Taxa de resposta 40%, em alguns dias ou mais",
+        "Descrição pouco informativa"
       ],
       "evidencias": [
-        "Texto complementar: sem avaliações; anfitriã há 11 meses; 40% de resposta",
-        "Galeria de seis fotos"
+        "Texto complementar: sem avaliações; taxa de resposta e tempo",
+        "Descrição integral e galeria com imagens repetidas"
       ]
     },
     "custo_beneficio": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Por R$ 144 por pessoa há folga de R$ 280 no orçamento e uma cozinha utilizável, mas o colchão extra, banho sem água quente declarada e lazer pouco demonstrado limitam a vantagem.",
+      "justificativa": "R$ 720 preservam R$ 280 do orçamento, vantagem real para o grupo. No entanto, banho sem água quente, colchão extra, lazer pouco demonstrado e distância à praia indefinida limitam a atratividade.",
       "pontos_positivos": [
-        "R$ 720 para as duas noites",
-        "Folga de R$ 280"
+        "R$ 144 por pessoa",
+        "Cozinha e churrasqueira declaradas",
+        "Margem de R$ 280"
       ],
       "pontos_negativos": [
-        "Concessões no descanso e banho",
-        "Acesso exato à praia e área de churrasco não esclarecidos"
+        "Concessões de conforto e evidência limitada de lazer",
+        "Distância à praia não esclarecida"
       ],
       "evidencias": [
-        "Reserva: total R$ 720, cinco hóspedes, duas noites",
-        "Capacidade e comodidades do texto complementar"
+        "Reserva: desconto de R$ 880 para R$ 720",
+        "Comodidades e distribuição de camas"
       ]
     }
   },
   "analise_visual": {
     "galeria_analisada": true,
     "ambientes_identificados": [
-      "Cozinha",
-      "Quartos 1 e 2",
+      "Cozinha com mesa",
+      "Quartos/áreas de dormir",
       "Banheiro"
     ],
     "observacoes": [
-      "A cozinha tem fogão convencional, geladeira, micro-ondas e armários de madeira; a mesa aparece parcialmente.",
-      "Os quartos têm móveis simples e espaço de circulação que pode diminuir com o colchão extra.",
-      "O banheiro fotografado é compacto."
+      "Cozinha com eletrodomésticos essenciais, sem comprovação de assentos confortáveis para cinco.",
+      "Fotos de cama de solteiro aparecem em ambos os quartos; não permitem validar toda a distribuição.",
+      "Banheiro mostrado apenas em parte, com vaso e pia próximos."
     ],
     "limitacoes": [
-      "Fotos de quartos repetidas ou muito semelhantes dificultam distinguir a distribuição real.",
-      "Não há imagem esclarecedora da churrasqueira, sala ou área externa.",
-      "O chuveiro e a ventilação não são demonstrados."
+      "Sem imagens da churrasqueira, estacionamento ou espaços externos.",
+      "Não se vê chuveiro nem climatização; cobertura parcial dos dormitórios."
     ]
   },
   "parecer": {
-    "resumo": "Casa econômica e pequena, mais adequada como apoio básico à praia do que como destino de convivência prolongada.",
-    "experiencia_esperada": "É possível preparar almoço e descansar, mas as tardes em grupo dependem da churrasqueira não demonstrada; o quinto hóspede usa colchão extra.",
+    "resumo": "Hospedagem econômica e básica, com concessões relevantes para descanso e convivência.",
+    "experiencia_esperada": "Pode servir para cozinhar e dormir, mas passar tardes em casa e voltar da praia para banho tende a ser menos confortável; localização depende de esclarecimento.",
     "principais_pontos_positivos": [
-      "Cozinha funcional aparente",
-      "Casa inteira",
-      "Churrasqueira anunciada"
+      "Preço abaixo do teto",
+      "Cozinha equipada com o essencial",
+      "Dois quartos declarados"
     ],
     "principais_pontos_negativos": [
-      "Colchão no chão e banheiro único",
-      "Água quente e itens básicos indisponíveis segundo anúncio",
-      "Distância à praia indefinida"
+      "Água quente e itens básicos não oferecidos",
+      "Colchão extra",
+      "Sem avaliações e resposta lenta"
     ],
     "diferenciais": [
-      "Folga relevante no orçamento"
+      "Desconto confirmado na captura"
     ],
     "riscos": [
-      "Comunicação lenta com anfitriã",
-      "Detectores de fumaça e CO não informados na seção de segurança",
-      "Possível necessidade de levar itens básicos"
+      "Dificuldade de comunicação antes da viagem",
+      "Falta de detectores informados",
+      "Possível insuficiência de conforto térmico"
     ],
     "divergencias": [
-      "Fotos semelhantes aparecem em quartos distintos; não é possível confirmar a correspondência visual de cada cama."
+      "Repetição das imagens dos quartos impede verificar a distribuição declarada, sem provar contradição."
     ],
     "pendencias": [
-      "Confirmar distância e trajeto a pé até a praia, churrasqueira e assentos para cinco.",
-      "Confirmar roupa de cama, banho, ventilação e funcionamento do chuveiro.",
-      "Checkout antes das 11h e check-in após 15h; verificar regras de ruído."
+      "Confirmar distância e caminho até a praia, mercados, chuveiro e água quente, ventilação, assentos e churrasqueira",
+      "Confirmar roupa de cama e posição do colchão extra",
+      "Confirmar regras integrais e disponibilidade atual."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

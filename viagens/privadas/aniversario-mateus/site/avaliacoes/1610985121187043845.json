@@ -5,12 +5,12 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Oferta para cinco hóspedes de 08 a 10/01/2027, com botão Reservar habilitado e total de R$ 932.00.",
-      "Capacidade anunciada suficiente para cinco; nenhuma restrição comprovadamente incompatível com a convivência casual dos hóspedes registrados."
+      "Oferta para cinco hóspedes e duas noites, de 08/01 a 10/01/2027, com botão de reserva habilitado e total de R$ 932.00.",
+      "Capacidade anunciada comporta cinco pessoas; não há restrição comprovada incompatível com refeições e convivência casual dos hóspedes."
     ],
     "pendencias": [
-      "Reconfirmar disponibilidade, preço final e eventuais taxas.",
-      "Consultar regras integrais de ruído, horários e uso dos espaços."
+      "Reconfirmar disponibilidade, total final com taxas e regras integrais de silêncio e convivência antes de reservar.",
+      "Confirmar modalidade do estacionamento e configuração das camas; política não reembolsável após 24 horas."
     ]
   },
   "preco_considerado": {
@@ -24,180 +24,184 @@
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Cozinha aberta declarada, mesa de refeições e dois banheiros dão funcionalidade para cinco; as fotos indicam mobiliário simples e não demonstram toda a bancada ou condições térmicas.",
+      "justificativa": "A lista de equipamentos permite cozinhar com autonomia e a configuração aberta aproxima sala e refeições. Os dois banheiros ajudam no retorno da praia; mobiliário antigo e conforto térmico pouco documentado mantêm a experiência no nível satisfatório.",
       "pontos_positivos": [
-        "Dois banheiros",
-        "Fogão, geladeira, micro-ondas e máquina de lavar declarados",
-        "Mesa com vários assentos"
+        "Fogão, forno, micro-ondas, geladeira e utensílios",
+        "Dois banheiros com água quente",
+        "Máquina de lavar e Wi-Fi"
       ],
       "pontos_negativos": [
-        "Área de estar compacta",
-        "Conforto térmico não demonstrado"
+        "Mobiliário básico",
+        "Ar-condicionado não oferecido; ventilação não comprovada"
       ],
       "evidencias": [
-        "Descrição e comodidades: cozinha equipada e lavanderia",
-        "Galeria: mesa, micro-ondas, sofás e banheiros"
+        "Descrição integral: cozinha aberta, fogão e geladeira.",
+        "Comodidades: utensílios, água quente, máquina de lavar.",
+        "Galeria: mesa comprida e dois banheiros compactos."
       ]
     },
     "localizacao": {
-      "nota": 5.5,
-      "confianca": "baixo",
-      "provisorio": false,
-      "justificativa": "A proximidade declarada de supermercados e farmácia facilita o almoço no imóvel. O acesso à Praia Brava é descrito como curto de carro, sem distância ou rota que permita afirmar conveniência de retornos a pé.",
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A rua principal com supermercados, farmácia e alimentação próxima facilita comprar ingredientes. O acesso às praias é descrito como fácil, mas o destaque fala em carro e a ausência de garagem exige esclarecer onde estacionar.",
       "pontos_positivos": [
-        "Comércio cotidiano declarado próximo",
-        "Rua principal com acesso às praias declarado"
+        "Dois supermercados, farmácia e casa de assados declarados",
+        "Rua principal do bairro"
       ],
       "pontos_negativos": [
-        "Possível dependência de carro",
-        "Estacionamento e distância exata não esclarecidos"
+        "Sem garagem segundo descrição",
+        "Distância à praia não informada"
       ],
       "evidencias": [
-        "Descrição: dois supermercados, farmácia e casa de assados",
-        "Destaque: Praia Brava de Caiobá a curta distância de carro"
+        "Descrição integral: rua principal, fácil acesso às praias e comércio próximo.",
+        "Destaque: Praia Brava a curta distância de carro.",
+        "Estacionamento gratuito anunciado apesar de não haver garagem."
       ]
     },
     "lazer_convivencia": {
       "nota": 6,
       "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "A mesa comprida e os assentos de vime favorecem conversas em grupo; a churrasqueira e jantar externo declarados ampliariam as tardes, mas sua configuração não é mostrada, impedindo avaliar conforto e privacidade.",
+      "provisorio": false,
+      "justificativa": "A churrasqueira e a área de jantar externa declaradas permitem resenha durante as tardes. A mesa longa e assentos de vime vistos na galeria dão suporte às refeições, mas a sala tem capacidade coletiva aparentemente limitada e a churrasqueira não é mostrada.",
       "pontos_positivos": [
-        "Mesa coletiva",
-        "Churrasqueira e jantar externo declarados",
-        "Sala e Wi-Fi"
+        "Churrasqueira e utensílios declarados",
+        "Mesa comprida e assentos adicionais",
+        "TV e Wi-Fi"
       ],
       "pontos_negativos": [
-        "Assentos de estar distribuídos em espaços compactos"
+        "Sala compacta",
+        "Área externa não documentada visualmente"
       ],
       "evidencias": [
-        "Galeria: mesa com cadeiras e assentos de vime, sala com dois sofás",
-        "Destaques: churrasqueira com utensílios e área de jantar externa"
+        "Comodidades: churrasqueira, área de jantar externa e mesa de jantar.",
+        "Galeria: mesa com várias cadeiras, sofá de vime e assentos estofados."
       ]
     },
     "capacidade_distribuicao": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Dois dormitórios e dois banheiros são uma distribuição útil para cinco. Há lugares suficientes mesmo na descrição mais conservadora, mas as versões das camas divergem e o quarto fotografado parece apertado.",
+      "justificativa": "Dois quartos e dois banheiros favorecem cinco pessoas e permitem banho simultâneo. As descrições de camas divergem, mas ambas indicam várias superfícies para dormir; a qualidade dos colchões e a necessidade efetiva de usar a sala precisam ser confirmadas.",
       "pontos_positivos": [
         "Dois banheiros completos",
-        "Dois quartos e opções extras para dormir"
+        "Várias opções de camas declaradas"
       ],
       "pontos_negativos": [
-        "Distribuição das camas contraditória",
-        "Colchões extras podem reduzir circulação"
+        "Configuração de camas inconsistente",
+        "Possível necessidade de colchão ou sofá-cama dependendo da distribuição"
       ],
       "evidencias": [
-        "Descrição: cama de casal, beliche casal/solteiro, dois colchões e sofá-cama",
-        "Seção de camas: casal e viúva no quarto 1, casal e solteiro no quarto 2 e colchão extra",
-        "Galeria: quarto 2 compacto"
+        "Seção onde dormir: casal e viúva no quarto 1; casal, solteiro e extra no quarto 2.",
+        "Descrição: casal, beliche casal/solteiro, dois colchões e sofá-cama.",
+        "Galeria mostra quarto 2 e dois banheiros."
       ]
     },
     "conservacao_estetica": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Os ambientes parecem simples e organizados, com móveis tradicionais e revestimentos funcionais. A aparência não evidencia luxo nem deterioração grave, mas os banheiros são antigos e a cobertura parcial limita o diagnóstico.",
+      "justificativa": "O imóvel tem aparência doméstica simples, com móveis de madeira e vime e banheiros de revestimento convencional. Os ambientes parecem utilizáveis, mas sem acabamento diferenciado e com sinais visuais de idade do mobiliário.",
       "pontos_positivos": [
-        "Mesa arrumada",
-        "Estofados e revestimentos visualmente funcionais"
+        "Mesa organizada",
+        "Banheiros revestidos"
       ],
       "pontos_negativos": [
-        "Acabamentos antigos e pouco diferenciados"
+        "Móveis e louças de aspecto antigo",
+        "Iluminação e acabamento básicos"
       ],
       "evidencias": [
-        "Galeria: banheiros revestidos, móveis de vime, mesa e sofás"
+        "Galeria: sofás com bases de madeira, cadeiras e micro-ondas antigos, banheiro com louça bege."
       ]
     },
     "confiabilidade_anuncio": {
       "nota": 4.5,
-      "confianca": "alto",
+      "confianca": "medio",
       "provisorio": false,
-      "justificativa": "O único comentário é positivo, mas a taxa de resposta de 20% e demora de dias dificultam esclarecer divergências de camas e estacionamento antes de uma reserva pouco flexível.",
+      "justificativa": "O relato único é positivo, mas genérico. A resposta de apenas 20% e em alguns dias ou mais é um risco concreto para esclarecer estacionamento e camas; as versões divergentes da distribuição reduzem a segurança.",
       "pontos_positivos": [
-        "Uma avaliação de cinco estrelas relata tranquilidade e flexibilidade",
-        "Perfil com quatro avaliações e média 4,75"
+        "Uma avaliação de cinco estrelas",
+        "Horários de entrada e saída definidos"
       ],
       "pontos_negativos": [
-        "Comunicação lenta e pouco frequente",
-        "Histórico específico reduzido",
-        "Informações de camas e garagem pouco claras"
+        "Taxa de resposta de 20%",
+        "Divergência na distribuição de camas",
+        "Histórico pequeno"
       ],
       "evidencias": [
-        "Comentário de fevereiro de 2026",
-        "Texto complementar: 20% de respostas, alguns dias ou mais",
-        "Descrição e seção Onde você vai dormir"
+        "Comentário de fevereiro/2026: local agradável, check-in flexível e tranquilo.",
+        "Texto complementar: quatro avaliações do anfitrião, média 4,75; resposta em alguns dias ou mais.",
+        "Descrição e seção de camas não coincidem."
       ]
     },
     "custo_beneficio": {
-      "nota": 4.5,
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 932 (R$ 186,40 por pessoa) consomem quase todo o teto; dois banheiros e churrasqueira ajudam, mas a incerteza de acesso à praia, estrutura modesta e cancelamento restrito enfraquecem a oferta.",
+      "justificativa": "Por R$ 932 (R$ 186,40 por pessoa), os dois banheiros, cozinha equipada e churrasqueira atendem à rotina, mas a margem de R$ 68 é pequena diante da localização imprecisa, do conforto simples e da comunicação pouco responsiva.",
       "pontos_positivos": [
-        "Estrutura para refeições e dois banheiros"
+        "Infraestrutura para refeições e churrasqueira",
+        "Dois banheiros"
       ],
       "pontos_negativos": [
-        "Apenas R$ 68 de margem",
-        "Possível custo de transporte/estacionamento"
+        "Preço próximo ao teto",
+        "Logística e comunicação ainda incertas"
       ],
       "evidencias": [
-        "Reserva capturada: R$ 932",
-        "Cancelamento gratuito por 24 horas e depois não reembolsável",
-        "Destaque de acesso de carro à praia"
+        "Reserva: R$ 932 para o grupo.",
+        "Comodidades e galeria confirmam infraestrutura básica; taxa de resposta de 20%."
       ]
     }
   },
   "analise_visual": {
     "galeria_analisada": true,
     "ambientes_identificados": [
-      "Sala de estar",
+      "Sala",
       "Área de jantar",
       "Quarto 2",
-      "Banheiro 1",
-      "Banheiro 2"
+      "Banheiro completo 1",
+      "Banheiro completo 2"
     ],
     "observacoes": [
-      "Sala tem dois sofás que parecem utilizáveis também para descanso.",
-      "Mesa retangular comprida e assentos de vime favorecem refeições e conversas.",
-      "Quarto fotografado tem cama junto à parede e circulação restrita.",
-      "Banheiros simples; a galeria declara água quente em ambos."
+      "Mesa alongada e vários assentos favorecem refeições; sala com assentos de madeira estofados.",
+      "Quarto 2 mostra cama ampla e estrutura de armazenamento lateral.",
+      "Dois banheiros com acabamentos simples, um deles com área de chuveiro visível."
     ],
     "limitacoes": [
-      "Quarto 1, cozinha integral, churrasqueira e exterior não estão efetivamente visíveis na imagem anexada.",
-      "Não se confirma qualidade dos colchões, ventilação ou estacionamento."
+      "Galeria não mostra claramente quarto 1, cozinha completa, churrasqueira ou estacionamento.",
+      "Não se confirma a distribuição completa de camas apenas pelas imagens."
     ]
   },
   "parecer": {
-    "resumo": "Casa funcional para cinco, mas com localização de praia pouco demonstrada e condições comerciais e de comunicação desfavoráveis.",
-    "experiencia_esperada": "Refeições coletivas e conversas podem funcionar, com dois banheiros evitando filas, mas o roteiro depende de esclarecer a logística de praia e o espaço externo.",
+    "resumo": "Casa funcional para refeições e descanso, com dois banheiros e churrasqueira declarada, mas comunicação e logística merecem atenção.",
+    "experiencia_esperada": "O grupo tende a conseguir almoçar e conversar à mesa, alternando praia e imóvel, desde que o estacionamento e as camas sejam confirmados.",
     "principais_pontos_positivos": [
+      "Cozinha equipada",
       "Dois banheiros",
-      "Mesa coletiva e churrasqueira declarada",
-      "Comércio próximo"
+      "Comércio próximo declarado"
     ],
     "principais_pontos_negativos": [
-      "Praia sem distância definida",
-      "Anfitriã com baixa resposta",
-      "Preço próximo ao teto"
+      "Taxa de resposta muito baixa",
+      "Sem garagem",
+      "Distância à praia indefinida"
     ],
     "diferenciais": [
-      "Dois banheiros e ambiente de refeições com vários lugares"
+      "Churrasqueira e área de jantar externa anunciadas"
     ],
     "riscos": [
-      "Cancelamento não reembolsável após 24h",
-      "Dificuldade de obter esclarecimentos",
-      "Detectores de fumaça e CO não informados"
+      "Cancelamento gratuito somente por 24 horas, depois não reembolsável",
+      "Dificuldade para obter esclarecimentos do anfitrião",
+      "Eventual necessidade de estacionar sem proteção"
     ],
     "divergencias": [
-      "Descrição de camas difere da seção Onde você vai dormir.",
-      "Descrição diz sem garagem, enquanto a lista anuncia estacionamento gratuito; podem coexistir se a vaga for descoberta, mas é preciso confirmar.",
-      "Campo hóspedes_max=5 reflete a consulta; cabeçalho anuncia seis."
+      "Descrição e seção onde dormir apresentam configurações diferentes.",
+      "Estacionamento gratuito no local é anunciado, mas descrição informa sem garagem; pode ser vaga descoberta, não confirmado.",
+      "Campo de capacidade indica cinco e texto anuncia seis."
     ],
     "pendencias": [
-      "Confirmar rota e tempo até a praia, tipo de estacionamento, distribuição de camas, churrasqueira e ventilação.",
-      "Esclarecer regras e pendências antes de assumir reserva não reembolsável."
+      "Confirmar camas, estacionamento, distância e trajeto de praia, ventilação e churrasqueira.",
+      "Check-in 14h–22h; checkout antes das 11h.",
+      "Confirmar regras integrais e total final."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

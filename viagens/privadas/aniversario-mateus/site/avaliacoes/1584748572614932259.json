@@ -5,12 +5,13 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Oferta para cinco hóspedes, 08–10/01/2027, por R$ 910, com botão Reservar habilitado.",
-      "Nenhuma restrição comprovadamente incompatível com a convivência casual dos cinco."
+      "Cabeçalho anuncia seis hóspedes e oferta aceita cinco; configuração de camas precisa de confirmação.",
+      "Total de R$ 910 exibido para cinco hóspedes e duas noites, de 08 a 10/01/2027.",
+      "Botão Reservar habilitado na captura; nenhuma restrição comprovadamente incompatível com a convivência casual dos cinco."
     ],
     "pendencias": [
-      "Revalidar disponibilidade, preço final com taxas e regras integrais antes de reservar.",
-      "Confirmar leitos reais para cinco e regras integrais; capacidade formal anunciada admite o grupo."
+      "Confirmar os cinco lugares para dormir, pois os leitos explicitamente descritos comportam apenas três.",
+      "Reconfirmar disponibilidade, preço final com eventuais taxas e regras integrais antes de reservar."
     ]
   },
   "preco_considerado": {
@@ -24,132 +25,137 @@
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Sala com sofás, armários nos quartos e dois banheiros oferecem estrutura básica útil para cinco. Cozinha e máquina de lavar são declaradas, mas a cozinha aparece apenas parcialmente; a ausência declarada de água quente e itens básicos limita o conforto.",
+      "justificativa": "A casa aparenta boa circulação na sala e nos quartos, com dois banheiros e cozinha declarada. O relato de ventilação favorável ajuda no verão, mas faltam detalhes dos equipamentos para cozinhar e água quente consta indisponível.",
       "pontos_positivos": [
-        "Dois banheiros visíveis em parte",
-        "Wi-Fi, cozinha, máquina de lavar e estacionamento declarados",
-        "Ventilação elogiada por hóspede"
+        "Sala com sofás e circulação aparente",
+        "Dois banheiros e ducha externa",
+        "Wi-Fi, lavadora e estacionamento",
+        "Hóspede relata casa arejada"
       ],
       "pontos_negativos": [
         "Água quente e itens básicos indisponíveis",
-        "Cozinha pouco demonstrada",
-        "Equipamentos de climatização pouco esclarecidos"
+        "Equipamento e organização da cozinha pouco documentados"
       ],
       "evidencias": [
-        "Texto complementar: comodidades e indisponibilidades",
-        "Galeria: sofás, ventilador, armários e banheiros",
-        "Avaliação: casa bem arejada"
+        "Galeria: sala, quartos com armários, dois banheiros e trecho da cozinha",
+        "Comodidades",
+        "Comentário de janeiro de 2026"
       ]
     },
     "localizacao": {
       "nota": 7,
       "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A praia a 800 m e o supermercado Bavaresco a uma quadra, ambos declarados no título, favorecem os deslocamentos e o preparo de refeições. O relato de hóspede reforça a boa localização, embora o acesso exato e as demais opções de lazer não estejam documentados.",
+      "provisorio": true,
+      "justificativa": "Os 800 m declarados até a praia permitem deslocamentos a pé, embora retornos repetidos demandem alguma caminhada. A indicação de supermercado a uma quadra beneficia o almoço em casa e o relato de hóspede favorece a localização.",
       "pontos_positivos": [
         "Praia a 800 m declarados",
-        "Supermercado a uma quadra declarado",
-        "Localização elogiada"
+        "Bavaresco a uma quadra segundo título",
+        "Estacionamento gratuito",
+        "Localização elogiada por hóspede"
       ],
       "pontos_negativos": [
-        "Caminhada de 800 m em cada deslocamento à praia"
+        "Percurso exato e praia de referência não identificados"
       ],
       "evidencias": [
-        "Título: 800m da praia, uma quadra do Bavaresco",
-        "Avaliação de janeiro de 2026: ótima localização"
+        "Título do anúncio",
+        "Comentário: ótima localização",
+        "Comodidades: acesso à praia e estacionamento"
       ]
     },
     "lazer_convivencia": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Os sofás da sala e o quintal com vegetação e assentos rústicos permitem convivência informal. A churrasqueira e a ducha externa anunciadas são úteis, mas não há demonstração clara de área gourmet ou mesa confortável para cinco.",
+      "justificativa": "Sala com sofás, pátio de brita e área verde oferecem espaços para conversar. A churrasqueira declarada agrega uma opção de refeições, mas a galeria não mostra área gourmet equipada para cinco; ausência de TV limita uma alternativa interna.",
       "pontos_positivos": [
-        "Sala com sofás",
-        "Quintal e assentos externos visíveis",
-        "Churrasqueira e ducha externa declaradas"
+        "Churrasqueira declarada",
+        "Sofás na sala",
+        "Área externa com vegetação e assentos simples"
       ],
       "pontos_negativos": [
-        "Assentos externos rústicos e área de refeições coletivas pouco demonstrada"
+        "TV indisponível",
+        "Pátio sem conjunto social completo demonstrado",
+        "Churrasqueira pouco documentada visualmente"
       ],
       "evidencias": [
-        "Galeria: sala, pátio de brita e assentos junto à vegetação",
-        "Descrição e destaques: churrasqueira e ducha"
+        "Galeria: sala, pátio, bancos e cadeiras plásticas",
+        "Comodidades: churrasqueira e TV indisponível"
       ]
     },
     "capacidade_distribuicao": {
-      "nota": 4.5,
-      "confianca": "baixo",
+      "nota": 4,
+      "confianca": "medio",
       "provisorio": true,
-      "justificativa": "Dois banheiros ajudam, mas a distribuição oficial identifica apenas uma cama de solteiro e uma de casal, insuficientes para cinco sem leitos adicionais. As fotos sugerem outras camas ou áreas de dormir, porém não permitem confirmar quantas são independentes.",
+      "justificativa": "A oferta permite cinco, mas as camas formalmente descritas acomodam apenas três pessoas. Há imagens de outras camas ou ângulos de quartos que sugerem possibilidade adicional, sem demonstrar claramente a distribuição. Dois banheiros e espaço nos quartos ajudam, mas os leitos restantes são uma pendência crítica.",
       "pontos_positivos": [
         "Dois banheiros",
-        "Armários nos quartos",
-        "Possibilidade de leitos adicionais sugerida pelas fotos"
+        "Armários e circulação razoável nos quartos fotografados"
       ],
       "pontos_negativos": [
-        "Apenas três lugares convencionais explicitamente discriminados",
-        "Divergência entre dois e três quartos anunciados"
+        "Apenas três lugares explicitamente descritos",
+        "Título promete três quartos, mas cabeçalho declara dois",
+        "Configuração dos demais leitos não confirmada"
       ],
       "evidencias": [
-        "Cabeçalho: seis hóspedes, dois quartos e duas camas",
-        "Título: três quartos",
-        "Galeria: diversas camas, algumas em ângulos repetidos e área do quarto"
+        "Texto complementar: seis hóspedes, dois quartos, duas camas; solteiro e casal",
+        "Galeria: camas com estampas distintas e seção área do quarto, sem identificação inequívoca de dormitório independente"
       ]
     },
     "conservacao_estetica": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A casa apresenta piso amadeirado, armários amplos e um banheiro com box de vidro, transmitindo aparência funcional e relativamente conservada. A decoração é básica, com áreas externas rústicas e alguns espaços pouco organizados.",
+      "justificativa": "Pisos com padrão amadeirado, armários grandes e banheiros relativamente organizados conferem aspecto funcional e razoavelmente cuidado. A decoração é básica e algumas paredes aparentam marcas, sem evidência de deterioração grave.",
       "pontos_positivos": [
-        "Piso amadeirado e armários aparentemente conservados",
-        "Banheiro com box",
-        "Fachada e áreas externas visíveis"
+        "Piso e armários visualmente coerentes",
+        "Banheiro com box de vidro",
+        "Fachada de aparência organizada"
       ],
       "pontos_negativos": [
-        "Acabamento e mobiliário simples",
-        "Quintal com brita e organização irregular"
+        "Mobiliário simples e algumas marcas nas paredes",
+        "Área externa pouco elaborada"
       ],
       "evidencias": [
-        "Galeria: sala, quartos, banheiros e fachada"
+        "Galeria: quartos, sala, fachada, banheiros e quintal"
       ]
     },
     "confiabilidade_anuncio": {
-      "nota": 4.5,
+      "nota": 4,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "O único hóspede elogia localização e ventilação, mas o título contradiz o número de quartos do cabeçalho e a distribuição de camas não explica a lotação anunciada. A baixa taxa de resposta dificulta resolver essas dúvidas.",
+      "justificativa": "A única avaliação é favorável à ventilação e localização, mas título, cabeçalho e camas declaradas não esclarecem como cinco pessoas dormirão. A taxa de resposta de 25% e o prazo de alguns dias dificultam resolver essa dúvida fundamental.",
       "pontos_positivos": [
-        "Uma avaliação favorável quanto à ventilação e localização",
-        "Horários de entrada e saída claros"
+        "Comentário de quatro estrelas sem reclamação explícita",
+        "Fotos corroboram sala, quartos e banheiros"
       ],
       "pontos_negativos": [
-        "Taxa de resposta de 25% e demora de dias ou mais",
-        "Divergência de quartos e leitos",
-        "Histórico de apenas uma avaliação de quatro estrelas"
+        "Divergência de número de quartos",
+        "Distribuição de camas incompatível com a capacidade anunciada se não houver leitos adicionais",
+        "Taxa de resposta de 25%"
       ],
       "evidencias": [
-        "Texto complementar: 4/5 em uma avaliação; taxa de resposta de 25%",
-        "Título e seção Onde você vai dormir"
+        "Título: três quartos; cabeçalho: dois quartos e duas camas",
+        "Onde você vai dormir: solteiro e casal",
+        "Comentário de janeiro de 2026 e perfil da anfitriã"
       ]
     },
     "custo_beneficio": {
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 182 por pessoa deixam apenas R$ 90 de margem. Localização próxima de mercado e praia, dois banheiros e churrasqueira anunciada são úteis, mas a incerteza de leitos e a falta de água quente reduzem a segurança de obter boa experiência por esse valor.",
+      "justificativa": "R$ 910 (R$ 182 por pessoa) deixam somente R$ 90 de margem. Praia e supermercado próximos são vantagens reais para a rotina, mas a incerteza de acomodar cinco sem improviso, o lazer básico e as limitações de equipamentos enfraquecem a oferta.",
       "pontos_positivos": [
-        "Praia e mercado próximos declarados",
-        "Dois banheiros e churrasqueira"
+        "Localização prática para refeições em casa",
+        "Dois banheiros e churrasqueira declarada"
       ],
       "pontos_negativos": [
-        "Margem de R$ 90",
-        "Distribuição de leitos indefinida e itens básicos indisponíveis"
+        "Pouca margem no orçamento",
+        "Camas insuficientemente esclarecidas",
+        "Água quente indisponível"
       ],
       "evidencias": [
-        "Reserva: R$ 910 por duas noites",
-        "Texto complementar e galeria"
+        "Total de R$ 910 confirmado no anúncio",
+        "Título, distribuição de camas, galeria e comodidades"
       ]
     }
   },
@@ -158,55 +164,56 @@
     "ambientes_identificados": [
       "Sala de estar",
       "Quartos 1 e 2",
-      "Área de dormir adicional fotografada",
-      "Dois banheiros",
+      "Área do quarto",
+      "Banheiros 1 e 2",
       "Fachada",
-      "Quintal",
-      "Cozinha parcialmente visível"
+      "Pátio e jardim",
+      "Trecho da cozinha"
     ],
     "observacoes": [
-      "Sala com sofás escuros e espaço de circulação aparente.",
-      "Quartos mostram armários grandes e camas com diferentes colchas; alguns enquadramentos parecem repetidos.",
-      "Um banheiro apresenta box de vidro; outro é simples.",
-      "Quintal com brita, vegetação e assentos rústicos oferece possibilidade de conversa ao ar livre."
+      "Sala com sofás e piso aparentemente amplo para circulação.",
+      "Armários grandes, camas com padrões variados e acessos a portas/janelas; as imagens não identificam inequivocamente todos os quartos.",
+      "Um banheiro tem box de vidro; pátio de brita com vegetação e bancos simples."
     ],
     "limitacoes": [
-      "Mosaico estreito, miniaturas, colagens e alguns espaços vazios ou cinzentos limitam a inspeção.",
-      "Cozinha e churrasqueira não aparecem com clareza suficiente.",
-      "Não é possível comprovar três quartos independentes ou cinco lugares de dormir pelas imagens."
+      "Alguns espaços da captura são cinzentos ou brancos, sem fotografia carregada.",
+      "Cozinha e churrasqueira não podem ser examinadas integralmente.",
+      "Repetições de ângulos impedem confirmar se as camas visíveis correspondem a leitos distintos."
     ]
   },
   "parecer": {
-    "resumo": "Casa simples com localização prática para praia e compras, mas distribuição de leitos pouco transparente para cinco pessoas.",
-    "experiencia_esperada": "A rotina de almoço e resenha pode funcionar com sala e quintal; a confirmação dos leitos, churrasqueira e banho é decisiva para uma estadia confortável.",
+    "resumo": "Casa básica e aparentemente arejada, bem posicionada para praia e compras, com pendência importante de camas.",
+    "experiencia_esperada": "A rotina de praia e almoço parece viável, com espaço interno e quintal para conversas. A estadia dos cinco depende de esclarecer onde todos dormirão antes da reserva.",
     "principais_pontos_positivos": [
-      "Praia a 800 m e supermercado a uma quadra declarados",
-      "Dois banheiros",
-      "Quintal e churrasqueira anunciada"
+      "Praia a 800 m declarados",
+      "Supermercado a uma quadra segundo título",
+      "Dois banheiros e ducha externa",
+      "Ventilação elogiada"
     ],
     "principais_pontos_negativos": [
-      "Leitos explicitamente descritos não somam cinco lugares",
-      "Água quente e itens básicos indisponíveis",
-      "Anfitriã com baixa taxa de resposta"
+      "Camas formalmente descritas para apenas três",
+      "TV e água quente indisponíveis",
+      "Lazer externo simples",
+      "Preço perto do teto"
     ],
     "diferenciais": [
-      "Proximidade declarada do Bavaresco",
-      "Ducha externa anunciada"
+      "Proximidade declarada de supermercado",
+      "Quintal com vegetação"
     ],
     "riscos": [
-      "Dificuldade de obter esclarecimentos da anfitriã",
-      "Detectores não informados e câmeras externas declaradas",
-      "Possibilidade de improviso para dois hóspedes"
+      "Taxa de resposta de 25% e comunicação lenta",
+      "Possível necessidade de colchões extras não comprovada",
+      "Checkout antes das 11h reduz flexibilidade no domingo"
     ],
     "divergencias": [
-      "Título anuncia três quartos; cabeçalho e dados estruturados informam dois.",
-      "Cabeçalho anuncia seis hóspedes, mas a distribuição identificada soma apenas três lugares; fotos sugerem leitos adicionais não quantificáveis.",
-      "Campo de capacidade normalizado registra cinco, enquanto cabeçalho anuncia seis; ambos permitem o grupo."
+      "Título informa três quartos; cabeçalho informa dois.",
+      "Capacidade anunciada de seis não é explicada pelas duas camas formalmente descritas.",
+      "Campo normalizado de hóspedes registra cinco, embora o cabeçalho anuncie seis."
     ],
     "pendencias": [
-      "Confirmar número de quartos independentes e cinco lugares para dormir, sem depender de inferência visual.",
-      "Confirmar banho, enxoval, cozinha, churrasqueira, assentos e regras integrais.",
-      "Check-in após 13h e checkout antes de 11h; confirmar possibilidade de saída posterior se desejada."
+      "Confirmar número real de quartos, camas e lugares de dormir para cinco.",
+      "Confirmar utensílios, churrasqueira, chuveiros e regras.",
+      "Verificar percurso à praia e preço final."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

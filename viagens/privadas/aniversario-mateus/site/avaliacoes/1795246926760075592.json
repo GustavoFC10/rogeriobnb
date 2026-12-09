@@ -1,0 +1,199 @@
+{
+  "airbnb_id": "1795246926760075592",
+  "titulo": "Casa Verde • Morretes",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta de R$ 900 para cinco hóspedes e duas noites.",
+      "Cabeçalho anuncia seis hóspedes; distribuição permite cinco."
+    ],
+    "pendencias": [
+      "Revalidar disponibilidade, preço final e regras de convivência."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 900,
+    "por_pessoa_brl": 180,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "estrutura_conforto": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Cozinha e jantar relativamente espaçosos e equipados para almoço; mobiliário funcional, mas conforto térmico e banho pós-praia são limitados pela ausência anunciada de ar-condicionado e água quente.",
+      "pontos_positivos": [
+        "Cozinha com geladeira, fogão e utensílios visíveis",
+        "Mesa interna, ventiladores visíveis e Wi-Fi"
+      ],
+      "pontos_negativos": [
+        "Água quente listada como indisponível",
+        "Um banheiro",
+        "Sem ar-condicionado"
+      ],
+      "evidencias": [
+        "Galeria: cozinha/jantar, ventiladores nos quartos e banheiro com cortina",
+        "Comodidades"
+      ]
+    },
+    "localizacao": {
+      "nota": 3,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O centro e rio próximos favorecem turismo de natureza e compras, mas a base em Morretes, voltada ao rio, é pouco compatível com ir e voltar da praia marítima repetidamente. O percurso até o mar não está documentado.",
+      "pontos_positivos": [
+        "Centro e estação a cerca de 1 km",
+        "Rio a 200 m",
+        "Hóspede relata comércio no mesmo local"
+      ],
+      "pontos_negativos": [
+        "Acesso à praia marítima não demonstrado",
+        "Rotina centrada no rio, não no mar"
+      ],
+      "evidencias": [
+        "Descrição integral e destaque de localização",
+        "Avaliação sobre comércio"
+      ]
+    },
+    "lazer_convivencia": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Varanda coberta com churrasqueira privativa, mesas e assentos proporciona um bom ponto de encontro para cinco e funciona também com chuva. A estrutura é simples, sem demonstração de lazer interno além da TV.",
+      "pontos_positivos": [
+        "Churrasqueira de alvenaria",
+        "Varanda coberta com móveis",
+        "Área de jantar interna"
+      ],
+      "pontos_negativos": [
+        "Entretenimento interno pouco demonstrado"
+      ],
+      "evidencias": [
+        "Galeria: varanda verde, bancada, mesas e poltronas",
+        "Comodidades: churrasqueira privativa e TV"
+      ]
+    },
+    "capacidade_distribuicao": {
+      "nota": 6.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Dois quartos, duas camas de casal e beliche permitem cinco sem colchões improvisados. Há algum isolamento entre grupos de descanso, porém um único banheiro e maior densidade no segundo quarto.",
+      "pontos_positivos": [
+        "Camas fixas suficientes",
+        "Dois quartos separados"
+      ],
+      "pontos_negativos": [
+        "Banheiro único",
+        "Segundo quarto concentra até quatro pessoas"
+      ],
+      "evidencias": [
+        "Cabeçalho: seis hóspedes",
+        "Distribuição de camas e galeria dos dois quartos"
+      ]
+    },
+    "conservacao_estetica": {
+      "nota": 6,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "A casa tem acabamentos simples e móveis de estilos variados, porém aparece organizada e sem indícios visuais graves de deterioração. A limpeza é corroborada pelos comentários.",
+      "pontos_positivos": [
+        "Ambientes claros e organizados",
+        "Relatos específicos de banheiro e cozinha limpos"
+      ],
+      "pontos_negativos": [
+        "Acabamentos e mobiliário básicos"
+      ],
+      "evidencias": [
+        "Galeria: pisos, cozinha, quartos e banheiro",
+        "Três comentários de 5 estrelas"
+      ]
+    },
+    "confiabilidade_anuncio": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Anúncio recente, com fotos abrangentes, endereço verificado segundo texto e três relatos positivos específicos. A evidência é favorável, porém ainda curta.",
+      "pontos_positivos": [
+        "Três avaliações 5/5",
+        "Resposta 100%",
+        "Localização verificada segundo texto complementar"
+      ],
+      "pontos_negativos": [
+        "Só um mês de hospedagem",
+        "Regras integrais indisponíveis na captura"
+      ],
+      "evidencias": [
+        "Texto complementar e comentários",
+        "Galeria coerente com descrição"
+      ]
+    },
+    "custo_beneficio": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 180 por pessoa deixa apenas R$ 100 de margem. A varanda e as camas são úteis, mas a localização voltada ao rio e possíveis deslocamentos para o mar tornam a experiência pouco vantajosa para esta viagem.",
+      "pontos_positivos": [
+        "Camas adequadas e churrasqueira"
+      ],
+      "pontos_negativos": [
+        "Logística de praia desfavorável",
+        "Conforto básico perto do teto"
+      ],
+      "evidencias": [
+        "Preço confirmado R$ 900",
+        "Descrição e galeria"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Cozinha",
+      "Área de jantar",
+      "Quarto 1",
+      "Quarto 2",
+      "Banheiro",
+      "Varanda coberta",
+      "Foto de rio e montanhas"
+    ],
+    "observacoes": [
+      "Cozinha e mesa permitem preparar e servir almoço com organização.",
+      "Dois quartos com camas fixas; segundo concentra casal e beliche.",
+      "Varanda coberta oferece bancada com churrasqueira e mais de um tipo de assento.",
+      "Banheiro simples, com cortina na área do chuveiro."
+    ],
+    "limitacoes": [
+      "Foto de natureza não comprova acesso privativo nem distância exata.",
+      "Não se observa toda a área externa ou uma sala independente."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa funcional e boa para resenha em varanda, mas voltada a um roteiro de rio e natureza, não de praia marítima.",
+    "experiencia_esperada": "Tardes e almoços em casa seriam agradáveis, porém a rotina de idas e voltas ao mar perde conveniência.",
+    "principais_pontos_positivos": [
+      "Varanda coberta com churrasqueira",
+      "Camas suficientes",
+      "Limpeza elogiada"
+    ],
+    "principais_pontos_negativos": [
+      "Base inadequada à logística de praia frequente",
+      "Água quente indisponível no anúncio"
+    ],
+    "diferenciais": [
+      "Rio e centro próximos; área de convivência coberta"
+    ],
+    "riscos": [
+      "Deslocamentos ao mar sem rota conhecida",
+      "Detectores não informados"
+    ],
+    "divergencias": [
+      "Campo hóspedes_max indica cinco, mas cabeçalho anuncia seis; cinco estão contemplados."
+    ],
+    "pendencias": [
+      "Confirmar rota até praia marítima, funcionamento do chuveiro, ventilação e regras."
+    ]
+  },
+  "metodologia_version": "mateus-1.0.0"
+}

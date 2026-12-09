@@ -5,12 +5,13 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Oferta para cinco hóspedes, 08–10/01/2027, por R$ 963, com botão Reservar habilitado.",
-      "Nenhuma restrição comprovadamente incompatível com a convivência casual dos cinco."
+      "Cabeçalho e descrição anunciam oito hóspedes; consulta para cinco aceita.",
+      "Total de R$ 963 exibido para cinco hóspedes e duas noites, de 08 a 10/01/2027.",
+      "Botão Reservar habilitado na captura; nenhuma restrição comprovadamente incompatível com a convivência casual dos cinco."
     ],
     "pendencias": [
-      "Revalidar disponibilidade, preço final com taxas e regras integrais antes de reservar.",
-      "Respeitar proibição de som alto após 22h; a resenha casual descrita é compatível."
+      "Confirmar utensílios e regras do condomínio, inclusive silêncio após 22h.",
+      "Reconfirmar disponibilidade, preço final com eventuais taxas e regras integrais antes de reservar."
     ]
   },
   "preco_considerado": {
@@ -21,186 +22,193 @@
   },
   "criterios": {
     "estrutura_conforto": {
-      "nota": 6,
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A cozinha básica, mesa de seis lugares, ventiladores nos quartos e ducha externa compõem estrutura satisfatória para o grupo. Ausência declarada de Wi-Fi e enxoval, possível necessidade de levar utensílios e banheiro único reduzem a comodidade.",
+      "justificativa": "Casa simples com cozinha utilizável para almoços e assentos coletivos declarados. Ventiladores nos quartos e ducha externa ajudam no verão, mas um banheiro, ausência de roupa de cama e banho e utensílios sujeitos a consulta exigem preparação.",
       "pontos_positivos": [
-        "Mesa para seis e cozinha com fogão e geladeira",
-        "Ventiladores declarados nos dois quartos",
-        "Ducha externa"
+        "Cozinha com fogão, geladeira e pia",
+        "Ventiladores nos dois quartos",
+        "Mesa interna para seis declarada",
+        "Água quente e ducha externa"
       ],
       "pontos_negativos": [
-        "Sem Wi-Fi e sem roupas de cama e banho",
-        "Utensílios sujeitos a consulta",
-        "Um banheiro interno"
+        "Um banheiro interno",
+        "Sem Wi-Fi e ar-condicionado",
+        "Levar roupa de cama e banho; confirmar utensílios"
       ],
       "evidencias": [
-        "Descrição integral: equipamentos, mesa, ventiladores e ducha",
-        "Galeria parcialmente visível: bancada de cozinha, sofá, ventilador e banheiro"
+        "Descrição integral detalha equipamentos e ressalvas",
+        "Galeria: bancada, armários, fogão, sofá e ventilador parcialmente visíveis",
+        "Comodidades: água quente e chuveiro externo"
       ]
     },
     "localizacao": {
       "nota": 6.5,
       "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "O acesso à praia a 1,2 km exige alguma concessão para idas e voltas frequentes, mas a descrição oferece opções práticas de mercado, farmácia e alimentação a pé, úteis para preparar almoço e abastecer a casa.",
+      "provisorio": true,
+      "justificativa": "A praia é alcançável a pé, mas a caminhada de aproximadamente 14 minutos torna idas e voltas repetidas menos espontâneas. Mercado e alimentação próximos facilitam cozinhar e reduzem a dependência do carro.",
       "pontos_positivos": [
-        "Mercado a 250 m e comércio próximo",
-        "Praia acessível a pé ou de carro conforme declaração"
+        "Mercado a 250 m",
+        "Farmácia e restaurantes a distâncias caminháveis declaradas",
+        "Vaga no condomínio declarada"
       ],
       "pontos_negativos": [
-        "Percurso de 1,2 km para cada ida à praia"
+        "Praia a 1,2 km declarados; percurso de ida e volta relevante"
       ],
       "evidencias": [
-        "Descrição integral: Costa Azul, 1,2 km, 14 min a pé ou 4 min de carro",
-        "Lista declarada de serviços entre 250 e 1.000 m"
+        "Descrição: Costa Azul, 1,2 km, 14 min a pé ou 4 min de carro",
+        "Lista de estabelecimentos e respectivas distâncias",
+        "Destaque do anúncio: cerca de 15 min a pé"
       ]
     },
     "lazer_convivencia": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A área externa descrita com churrasqueira, pia, mesa grande, bancos e cadeiras é adequada à resenha dos cinco. Há alternativa interna com sofá e mesa; o condomínio e a regra de silêncio limitam apenas a intensidade noturna, não a convivência casual.",
+      "justificativa": "Área privativa com churrasqueira, pia e mesa grande declaradas favorece refeições e resenha dos cinco. A sala oferece alternativa interna simples; o condomínio exige atenção ao volume à noite.",
       "pontos_positivos": [
-        "Churrasqueira e mesa coletiva declaradas",
-        "Cadeiras de descanso e pátio privativo",
-        "Sala com sofá e TV"
+        "Churrasqueira privativa a carvão",
+        "Mesa externa e bancos declarados",
+        "Cadeiras de descanso, sofá e TV"
       ],
       "pontos_negativos": [
-        "Som alto proibido após 22h",
-        "Cobertura visual incompleta da churrasqueira e mesa externa"
+        "Som alto vedado após 22h",
+        "Configuração completa da churrasqueira pouco visível na captura"
       ],
       "evidencias": [
-        "Descrição integral: área externa e regra de ruído",
-        "Galeria obstruída: cadeiras de descanso e parte da sala",
-        "Destaque: pátio privativo com grelha a carvão"
+        "Descrição da área externa e da regra de silêncio",
+        "Comodidades: pátio privativo e churrasqueira",
+        "Galeria: cadeiras externas e sala parcialmente visíveis"
       ]
     },
     "capacidade_distribuicao": {
-      "nota": 7,
+      "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Dois quartos com cama box e beliche em cada permitem acomodar cinco sem colchões improvisados, embora haja compartilhamento e apenas um banheiro interno. A ducha externa alivia o retorno da praia.",
+      "justificativa": "A distribuição declarada de cama box e beliche em cada quarto oferece flexibilidade sem exigir a sala como dormitório. Dois quartos limitam a privacidade individual e o único banheiro pode gerar fila após a praia.",
       "pontos_positivos": [
-        "Seis camas declaradas, distribuídas em dois quartos",
-        "Ducha externa",
-        "Armários nos quartos"
+        "Seis camas declaradas em dois quartos",
+        "Ducha externa alivia parte da demanda de banho"
       ],
       "pontos_negativos": [
-        "Um banheiro interno",
-        "Necessidade de levar enxoval"
+        "Um banheiro interno para cinco",
+        "Compartilhamento de quartos"
       ],
       "evidencias": [
-        "Descrição integral: dois quartos, cama box e beliche em cada, até oito pessoas",
-        "Cabeçalho renderizado: seis camas e um banheiro",
-        "Galeria parcialmente visível: cama box, estrutura de beliche e armário"
+        "Texto complementar: oito hóspedes, dois quartos, seis camas, um banheiro",
+        "Descrição: uma cama box e um beliche em cada quarto",
+        "Galeria mostra parte de uma cama box e armário"
       ]
     },
     "conservacao_estetica": {
       "nota": 5,
       "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "O que está visível sugere uma casa de praia simples, com cerâmica, mobiliário básico e ambientes funcionais. Não há evidência visual suficiente de acabamento superior ou de problema grave de conservação.",
+      "justificativa": "Acabamento básico e mobiliário convencional parecem funcionais, sem diferencial estético demonstrado. As sobreposições da interface impedem avaliar com segurança desgaste e organização integral.",
       "pontos_positivos": [
-        "Pisos e paredes revestidos nas áreas visíveis",
+        "Piso cerâmico e armários de cozinha",
         "Mobiliário doméstico funcional"
       ],
-      "pontos_negativos": [],
+      "pontos_negativos": [
+        "Acabamentos simples e banheiro visualmente básico"
+      ],
       "evidencias": [
-        "Galeria com janelas de tradução sobrepostas: sala, quartos, cozinha e banheiro"
+        "Galeria parcialmente encoberta: piso, sofá, armários, azulejos e fachada"
       ]
     },
     "confiabilidade_anuncio": {
-      "nota": 6,
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A descrição é detalhada, incluindo limitações, comércio, regras e distribuição dos quartos, e a anfitriã apresenta boa resposta. Não há avaliações e a galeria obstruída reduz a possibilidade de corroborar parte da estrutura, sem configurar defeito do anúncio.",
+      "justificativa": "Descrição bastante específica e transparente sobre limitações, com boa comunicação declarada. Ainda não há avaliações de hóspedes para corroborar o conforto; a imagem encoberta limita a conferência, sem constituir defeito do anúncio.",
       "pontos_positivos": [
-        "Descrição transparente sobre enxoval, Wi-Fi e ruído",
-        "100% de resposta em poucas horas"
+        "Distâncias, camas e regras explicadas",
+        "Resposta de 100% em poucas horas declarada",
+        "Caseiro local informado"
       ],
       "pontos_negativos": [
-        "Nenhuma avaliação de hóspedes"
+        "Nenhum histórico de avaliações do imóvel"
       ],
       "evidencias": [
-        "Texto complementar: sem avaliações; resposta 100%",
-        "Descrição integral com distâncias, comodidades e restrições"
+        "Texto complementar: sem avaliações",
+        "Anfitrião: 11 meses, 100% de resposta",
+        "Descrição informa ausência de enxoval e Wi-Fi e restrição após 22h"
       ]
     },
     "custo_beneficio": {
-      "nota": 6,
+      "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "O valor de R$ 192,60 por pessoa fica muito próximo do teto. Área de convivência, leitos suficientes, comércio próximo e checkout às 16h agregam utilidade, mas a praia a 1,2 km e os itens a levar limitam a vantagem.",
+      "justificativa": "R$ 963 (R$ 192,60 por pessoa) consomem quase todo o teto. A churrasqueira e o comércio próximo agregam utilidade, mas a estrutura básica, a caminhada até a praia e a necessidade de levar enxoval tornam a oferta apenas razoável.",
       "pontos_positivos": [
-        "Área de churrasqueira e mesa coletiva",
-        "Checkout tardio e leitos suficientes"
+        "Convivência externa funcional",
+        "Comércio próximo facilita refeições econômicas"
       ],
       "pontos_negativos": [
-        "Folga de apenas R$ 37",
-        "Enxoval não fornecido e sem Wi-Fi",
-        "Cancelamento pouco flexível"
+        "Apenas R$ 37 de margem",
+        "Enxoval próprio e utensílios a confirmar"
       ],
       "evidencias": [
-        "Reserva: R$ 963 para duas noites",
-        "Descrição integral e horários do anúncio"
+        "Quadro de reserva: total de R$ 963 para cinco nas datas solicitadas",
+        "Descrição e comodidades da casa"
       ]
     }
   },
   "analise_visual": {
     "galeria_analisada": true,
     "ambientes_identificados": [
-      "Sala",
+      "Sala de estar",
       "Cozinha",
       "Quartos 1 e 2",
       "Banheiro",
-      "Fachada e área externa"
+      "Fachada",
+      "Área com cadeiras"
     ],
     "observacoes": [
-      "Sofá e poltronas simples aparecem parcialmente; há espaço para descanso informal.",
-      "Bancada e fogão visíveis indicam cozinha funcional básica.",
-      "Cama box, estrutura de beliche e ventilador aparecem parcialmente.",
-      "Cadeiras de descanso externas sustentam parte da descrição de convivência."
+      "Cozinha de porte aparentemente modesto, com bancada e fogão.",
+      "Cama box, armário e ventilador identificáveis em partes das imagens.",
+      "Fachada cercada e cadeiras externas visíveis; foto de praia não demonstra a distância real."
     ],
     "limitacoes": [
-      "Janelas de tradução cobrem grande parte das fotos e escurecem a galeria.",
-      "Não é possível avaliar integralmente churrasqueira, mesa externa, camas ou banheiro.",
-      "Foto de praia não demonstra distância ou trajeto."
+      "Modal de tradução encobre repetidamente grandes partes das fotografias.",
+      "Não é possível conferir integralmente os beliches, churrasqueira, distribuição e estado de manutenção."
     ]
   },
   "parecer": {
-    "resumo": "Casa de praia funcional para amigos, com boa proposta de churrasqueira e refeições coletivas, comércio próximo e acesso à praia que exige caminhada.",
-    "experiencia_esperada": "O grupo pode cozinhar, conversar no pátio e retornar para a ducha externa; o checkout às 16h facilita aproveitar domingo. A resenha deve respeitar o condomínio.",
+    "resumo": "Casa de praia básica com boa proposta de refeições coletivas e comércio próximo, mas com preço quase no teto.",
+    "experiencia_esperada": "Almoçar e conversar na área externa é plausível; as idas à praia demandam caminhada moderada e o banho dos cinco precisa ser organizado.",
     "principais_pontos_positivos": [
-      "Área de churrasco com mesa grande declarada",
-      "Leitos suficientes sem improviso",
-      "Comércio a pé e checkout às 16h"
+      "Churrasqueira e pátio privativos",
+      "Mercado próximo",
+      "Distribuição flexível de camas",
+      "Checkout às 16h"
     ],
     "principais_pontos_negativos": [
-      "Praia a 1,2 km",
-      "Sem Wi-Fi e enxoval",
-      "Banheiro único"
+      "Um banheiro",
+      "Sem enxoval e Wi-Fi",
+      "Praia a 1,2 km declarados",
+      "Pouca margem financeira"
     ],
     "diferenciais": [
-      "Ducha pós-praia",
-      "Checkout tardio",
-      "Caseiro local declarado"
+      "Mesa externa com pia e churrasqueira declaradas",
+      "Checkout tardio informado"
     ],
     "riscos": [
-      "Cancelamento gratuito por apenas 24 horas, depois não reembolsável",
-      "Sem histórico de hóspedes",
-      "Detectores não informados"
+      "Cancelamento gratuito por apenas 24h e depois não reembolsável",
+      "Utensílios sujeitos a consulta",
+      "Sem avaliações",
+      "Regra de silêncio após 22h"
     ],
     "divergencias": [
-      "Campo normalizado de distância está vazio por divergência de extração; descrição integral é explícita quanto a 1,2 km.",
-      "Campo normalizado de capacidade indica cinco; cabeçalho e descrição anunciam oito.",
-      "Sufixo Tradução ativada no título capturado é elemento da interface; título original preservado."
+      "Campo normalizado de hóspedes registra cinco, mas cabeçalho e descrição anunciam oito; cinco são aceitos.",
+      "Distância normalizada ausente por divergência de referências; descrição aponta 1,2 km e destaque cerca de 15 min a pé.",
+      "Título capturado contém texto da interface de tradução, omitido no título final."
     ],
     "pendencias": [
-      "Confirmar estoque de utensílios, cobertura e exclusividade da área de churrasco.",
-      "Confirmar funcionamento da ducha, rota até a praia e regras integrais do condomínio.",
-      "Levar roupa de cama e banho; observar silêncio após 22h."
+      "Confirmar disponibilidade de utensílios, vaga e estado da churrasqueira.",
+      "Confirmar regras do condomínio e acesso exato à praia.",
+      "Conferir total final e levar enxoval."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

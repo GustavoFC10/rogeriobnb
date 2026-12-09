@@ -5,12 +5,11 @@
   "elegibilidade": {
     "status": "inelegivel",
     "motivos": [
-      "Página individual informa que as datas solicitadas não estão disponíveis; a busca anterior não prevalece.",
-      "Capacidade anunciada comporta cinco; preço apenas preliminar."
+      "Página individual exibe explicitamente indisponibilidade para 08–10/01/2027 com cinco hóspedes.",
+      "Preço de R$ 720 consta apenas na busca original."
     ],
     "pendencias": [
-      "Datas indisponíveis na captura individual; revalidar somente se houver interesse futuro",
-      "Confirmar total final e regras se reabrir oferta"
+      "Reavaliar somente se surgir nova oferta para as mesmas datas e cinco pessoas."
     ]
   },
   "preco_considerado": {
@@ -24,188 +23,187 @@
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Sala confortável para descanso e cozinha básica com utensílios visíveis tornam a casa funcional. Quartos e banheiro são simples e a necessidade de trazer enxoval reduz a praticidade.",
+      "justificativa": "Sala com sofá amplo e mesa, cozinha básica com fogão e geladeira e lavanderia permitem a rotina coletiva. A ausência declarada de ar-condicionado e água quente, junto à necessidade de trazer itens pessoais, implica concessões.",
       "pontos_positivos": [
-        "Sofá amplo e mesa de refeições",
-        "Fogão, refrigerador e utensílios",
-        "Máquina de lavar e garagem coberta"
-      ],
-      "pontos_negativos": [
-        "Enxoval, toalhas e higiene não fornecidos",
-        "Banheiro único",
-        "Climatização não esclarecida"
-      ],
-      "evidencias": [
-        "Galeria: sofá, cozinha, lavanderia e banheiro com cortina",
-        "Descrição: trazer itens pessoais e roupa de cama"
-      ]
-    },
-    "localizacao": {
-      "nota": 7,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Os 900 m declarados permitem acesso a pé, embora repetidas idas e voltas demandem esforço. A conveniência em frente e estacionamento favorecem a rotina.",
-      "pontos_positivos": [
-        "Praia a aproximadamente 900 m segundo anfitrião",
-        "Conveniência em frente",
+        "Cozinha equipada com básicos, sala com sofá e TV",
+        "Ventiladores e lavadora",
         "Garagem coberta"
       ],
       "pontos_negativos": [
-        "Tempo de caminhada divergente",
-        "Serviços maiores não documentados"
+        "Sem ar-condicionado ou água quente anunciados",
+        "Sem roupas de cama, toalhas e higiene fornecidas"
       ],
       "evidencias": [
-        "Descrição integral: 900 m, continuação da rua Bélgica",
-        "Destaque: 5 minutos a pé da Praia do Leste",
-        "Comentário sobre vizinhos amigáveis"
+        "Galeria: sala, cozinha, jantar, lavanderia",
+        "Descrição integral e lista de comodidades"
+      ]
+    },
+    "localizacao": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Os 900 m declarados permitem considerar deslocamentos a pé, mas tornam retornos repetidos menos convenientes. A conveniência em frente, confirmada por hóspede, facilita compras rápidas; o destaque de cinco minutos a pé não é confirmado pelo percurso.",
+      "pontos_positivos": [
+        "Comércio de conveniência em frente",
+        "Distância declarada de 900 m",
+        "Garagem coberta"
+      ],
+      "pontos_negativos": [
+        "Acesso não imediato ao mar",
+        "Percurso e tempo de caminhada não confirmados"
+      ],
+      "evidencias": [
+        "Descrição integral: 900 metros, continuação da rua Bélgica",
+        "Destaque: cerca de 5 minutos a pé",
+        "Avaliação 3: mercadinho em frente"
       ]
     },
     "lazer_convivencia": {
-      "nota": 5.5,
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Sala com sofá e TV, mesa e pátio dão alternativas simples para resenha. Garagem coberta pode servir como apoio, mas não há área gourmet estruturada comprovada e o quintal é aberto.",
+      "justificativa": "O sofá amplo, TV e mesa de jantar favorecem resenha dentro de casa. A garagem coberta e pátio aberto ampliam as possibilidades, e há utensílios para churrasco e estrutura simples visível, mas pouca evidência de mobiliário de lazer externo ou privacidade.",
       "pontos_positivos": [
-        "Sofá amplo e TV",
-        "Pátio e garagem coberta",
-        "Churrasqueira simples aparente na galeria"
+        "Sala com sofá amplo e TV",
+        "Mesa de jantar",
+        "Garagem coberta e espaço aberto"
       ],
       "pontos_negativos": [
-        "Quintal aberto reduz privacidade",
-        "Área de churrasco visualmente rudimentar"
+        "Quintal aberto",
+        "Estrutura externa de lazer básica"
       ],
       "evidencias": [
-        "Galeria: sala, pátio, cobertura e estrutura de tijolos junto a grelha",
-        "Descrição: quintal aberto"
+        "Galeria: sala, mesa, garagem, pátio e estrutura de alvenaria",
+        "Descrição: quintal aberto; utensílios de churrasco anunciados"
       ]
     },
     "capacidade_distribuicao": {
-      "nota": 6,
-      "confianca": "alto",
+      "nota": 6.5,
+      "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Quatro camas fixas oferecem capacidade suficiente, com compartilhamento de casal e dois quartos de circulação aparentemente estreita. Banheiro único gera fila.",
+      "justificativa": "Duas divisões com três camas de casal e uma de solteiro acomodam cinco sem colchão extra, desde que haja compartilhamento. Camas justapostas diminuem circulação e há somente um banheiro.",
       "pontos_positivos": [
-        "Três camas de casal e uma de solteiro",
+        "Quatro camas com capacidade nominal para sete",
         "Dois quartos"
       ],
       "pontos_negativos": [
-        "Compartilhamento de camas",
-        "Circulação limitada e um banheiro"
+        "Camas muito próximas",
+        "Um banheiro; roupa de cama não fornecida"
       ],
       "evidencias": [
-        "Texto complementar: 7 hóspedes e distribuição das camas",
-        "Galeria: camas próximas e quartos compactos"
+        "Distribuição do anúncio e galeria de quartos",
+        "Descrição: levar roupas de cama e toalhas"
       ]
     },
     "conservacao_estetica": {
-      "nota": 5,
+      "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Interior simples, de aspecto funcional; o exterior tem alvenaria aparente e acabamento incompleto em partes, sem evidência de precariedade geral.",
+      "justificativa": "Interiores de aparência simples, com sofá confortável, paredes claras e pisos de fácil manutenção. Externamente há tijolos expostos e terreno pouco preparado; não se observa indício inequívoco de falta de limpeza, corroborada pelas avaliações.",
       "pontos_positivos": [
-        "Interior organizado",
-        "Sofá em bom aspecto aparente"
+        "Interiores relativamente organizados",
+        "Limpeza avaliada em 5,0"
       ],
       "pontos_negativos": [
         "Acabamento externo rudimentar",
-        "Quartos pouco decorados"
+        "Visual interno básico"
       ],
       "evidencias": [
-        "Galeria: pátio, fachada em tijolos, sala e quartos",
-        "Comentário: imóvel corresponde às fotos"
+        "Galeria: sala, dormitórios, fachada e quintal",
+        "texto_complementar: limpeza 5,0"
       ]
     },
     "confiabilidade_anuncio": {
       "nota": 7,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Quatro avaliações máximas e confirmação explícita de correspondência às fotos sustentam o anúncio, apesar do histórico curto. O destaque de caminhada merece confirmação.",
+      "justificativa": "Quatro avaliações máximas, incluindo relato de correspondência às fotos e anfitriã prestativa, sustentam a proposta simples. A descrição explicita limitações importantes; a diferença entre distância e tempo destacado merece esclarecimento.",
       "pontos_positivos": [
-        "5,0 em quatro avaliações",
-        "Exatidão 5,0",
-        "Anfitriã prestativa e resposta em até uma hora"
+        "Resposta 100% em até uma hora",
+        "Comentários positivos sobre exatidão e localização",
+        "Descrição transparente quanto à roupa de cama"
       ],
       "pontos_negativos": [
-        "Amostra pequena",
-        "Divergência entre distância e tempo de caminhada"
+        "Histórico reduzido",
+        "Tempo de acesso ao mar não validado"
       ],
       "evidencias": [
-        "Texto complementar: 100% cinco estrelas",
-        "Comentário de novembro de 2026: exatamente como nas fotos",
-        "Descrição e destaque de praia"
+        "avaliacoes: 5,0 em quatro comentários",
+        "texto_complementar: exatidão 5,0",
+        "Descrição e destaques de distância"
       ]
     },
     "custo_beneficio": {
       "nota": 7,
       "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "Se o preço de R$ 720 fosse praticável, seria uma boa relação para casa inteira com cozinha, garagem e praia acessível, mesmo com enxoval próprio e lazer simples. Não constitui oferta reservável.",
+      "justificativa": "Se os R$ 720 preliminares fossem novamente ofertados, R$ 144 por pessoa seria uma boa relação para casa inteira com cozinha, sala e camas suficientes, apesar da simplicidade e necessidade de levar itens. O preço não é contratável na captura.",
       "pontos_positivos": [
-        "Folga teórica de R$ 280",
-        "Estrutura suficiente para cinco"
+        "Margem teórica de R$ 280",
+        "Cozinha e sala funcionais"
       ],
       "pontos_negativos": [
-        "Preço não confirmado",
-        "Despesas ou logística de enxoval"
+        "Preço não confirmado; datas indisponíveis",
+        "Itens pessoais precisam ser levados"
       ],
       "evidencias": [
-        "Coleta original: R$ 720, R$ 144 por pessoa",
-        "Página individual: datas indisponíveis"
+        "coleta_original.preco_total_brl: 720",
+        "reserva.disponibilidade: indisponivel",
+        "Descrição e galeria"
       ]
     }
   },
   "analise_visual": {
     "galeria_analisada": true,
     "ambientes_identificados": [
-      "Sala de estar",
+      "Sala",
       "Cozinha",
       "Área de jantar",
-      "Dois quartos",
+      "Quarto 1",
+      "Quarto 2",
       "Banheiro",
       "Lavanderia",
-      "Garagem e quintal"
+      "Garagem coberta",
+      "Pátio/fachada"
     ],
     "observacoes": [
-      "Sofá de canto ocupa boa parte da sala, mas favorece descanso",
-      "Cozinha compacta com utensílios e mesa",
-      "Camas próximas entre si",
-      "Pátio aberto e cobertura para veículos"
+      "Sofá em L e TV oferecem espaço para descanso coletivo.",
+      "Cozinha simples com bancada, geladeira e fogão; mesa separada.",
+      "Camas ocupam grande parte dos dormitórios; banheiro com cortina.",
+      "Pátio aberto, áreas de tijolo aparente e cobertura de garagem; estrutura simples de alvenaria junto à área externa."
     ],
     "limitacoes": [
-      "Detalhes pequenos no mosaico",
-      "Mapa fotografado não permite validar rota ou tempo de caminhada"
+      "Galeria estreita e de baixa resolução; equipamentos e acabamentos não verificáveis em detalhe.",
+      "Mapa no mosaico não permite ler rota ou distância com segurança."
     ]
   },
   "parecer": {
-    "resumo": "Casa de praia básica e funcional, indisponível para as datas na captura individual.",
-    "experiencia_esperada": "Caso volte a ficar disponível, serviria para preparar almoço, descansar e caminhar à praia, com lazer interno simples.",
+    "resumo": "Casa simples e funcional para a rotina de praia, mas indisponível nas datas solicitadas.",
+    "experiencia_esperada": "Se voltar a ficar disponível, tende a servir para cozinhar, descansar no sofá e ir à praia com caminhada moderada, levando itens pessoais.",
     "principais_pontos_positivos": [
+      "Cozinha e sala utilizáveis",
       "Conveniência em frente",
-      "Garagem coberta",
-      "Comentários positivos"
+      "Camas suficientes e garagem"
     ],
     "principais_pontos_negativos": [
-      "Indisponibilidade confirmada",
-      "Enxoval próprio",
-      "Quintal aberto"
+      "Datas indisponíveis",
+      "Sem roupas de cama e toalhas",
+      "Quintal aberto; banho quente não anunciado"
     ],
     "diferenciais": [
-      "Sofá amplo e estacionamento coberto"
+      "Preço preliminar favorável",
+      "Loja em frente confirmada por hóspede"
     ],
     "riscos": [
-      "Preço preliminar não reservável",
-      "Cancelamento não reembolsável após 24h segundo captura",
-      "Detectores não informados"
+      "Preço e disponibilidade não confirmados; conforto térmico no verão e privacidade externa precisam de esclarecimento"
     ],
     "divergencias": [
-      "Busca inicial mostrava oferta, mas página individual informa indisponibilidade",
-      "Cabeçalho anuncia sete hóspedes e campo normalizado cinco",
-      "Destaque de cinco minutos a pé e descrição de 900 m não convergem claramente"
+      "Busca inicial exibiu R$ 720, mas página posterior indica datas indisponíveis.",
+      "900 m na descrição versus cerca de cinco minutos a pé no destaque, sem rota validada.",
+      "Capacidade normalizada cinco versus sete no texto."
     ],
     "pendencias": [
-      "Reconfirmar disponibilidade e preço apenas se houver nova oferta",
-      "Confirmar trajeto e regras integrais",
-      "Levar enxoval e higiene"
+      "Confirmar nova oferta, trajeto real, água quente e condições de uso da área de churrasco."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

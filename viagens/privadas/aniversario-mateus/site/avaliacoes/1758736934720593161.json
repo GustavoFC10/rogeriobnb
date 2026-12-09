@@ -5,14 +5,12 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Oferta exibida com botão de reserva para 08–10/01/2027, cinco hóspedes e total de R$ 985.00.",
-      "Capacidade anunciada comporta cinco hóspedes; não há restrição comprovadamente incompatível com a convivência casual."
+      "Oferta de reserva capturada para cinco hóspedes, 08–10/01/2027, por R$ 985, dentro do teto.",
+      "Capacidade anunciada contempla cinco pessoas; nenhuma restrição incompatível com a convivência casual foi comprovada."
     ],
     "pendencias": [
-      "Revalidar disponibilidade, total final e regras integrais antes da reserva.",
-      "Confirmar leitos e roupa de cama para cinco, banho quente e ventilação.",
-      "Confirmar distância e trajeto à praia e comércio.",
-      "Levar toalhas e itens de higiene; cumprir regras de lixo e louça."
+      "Revalidar preço, taxas e disponibilidade, com apenas R$ 15 de margem.",
+      "Confirmar capacidade real e regras; check-in após 14h, checkout antes das 10h."
     ]
   },
   "preco_considerado": {
@@ -26,117 +24,121 @@
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A cozinha integrada à mesa e os vários assentos favorecem o almoço e o descanso coletivo. A estrutura é doméstica, mas o banho quente e os itens básicos aparecem como indisponíveis e o conforto térmico não está demonstrado.",
+      "justificativa": "Cozinha com bancada e fogão, mesa de jantar e sala mobiliada viabilizam a rotina doméstica. A ausência anunciada de ar-condicionado, água quente e itens básicos, somada ao banheiro único, reduz a praticidade dos retornos da praia.",
       "pontos_positivos": [
-        "Mesa de jantar e bancada de cozinha",
-        "Vários sofás e poltronas",
-        "Estacionamento"
+        "Mesa coletiva e cozinha funcional",
+        "TV, Wi-Fi e estacionamento declarados"
       ],
       "pontos_negativos": [
-        "Água quente e itens básicos marcados como indisponíveis",
-        "Banheiro não mostrado"
+        "Sem ar-condicionado e água quente anunciados",
+        "É necessário levar toalhas e itens de higiene",
+        "Banheiro único"
       ],
       "evidencias": [
-        "Galeria: bancada de granito, fogão, refrigerador, mesa de madeira e sofás",
-        "Texto complementar: cozinha, TV, Wi-Fi; água quente indisponível"
+        "Galeria: cozinha/jantar e sala com sofás",
+        "Lista de comodidades e descrição integral"
       ]
     },
     "localizacao": {
-      "nota": 4.5,
+      "nota": 5,
       "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "O ambiente rural próximo da costa oferece sossego, mas não demonstra acesso fácil para repetidas idas à praia. A localização exata e o comércio não foram informados.",
+      "justificativa": "O ambiente rural perto de Pontal do Paraná favorece tranquilidade, mas o anúncio está em Paranaguá e não indica praia, trajeto ou comércio próximo. A conveniência para idas e voltas ao mar permanece incerta.",
       "pontos_positivos": [
-        "Ambiente verde",
-        "Estacionamento gratuito"
+        "Ambiente natural e estacionamento declarado"
       ],
-      "pontos_negativos": [],
+      "pontos_negativos": [
+        "Acesso à praia e aos serviços não demonstrado"
+      ],
       "evidencias": [
-        "Texto complementar: Paranaguá; chácara rural perto de Pontal do Paraná",
-        "Galeria: terreno arborizado e cercado"
+        "Destaques: chácara rural perto de Pontal do Paraná",
+        "Texto complementar: Paranaguá, sem distâncias"
       ]
     },
     "lazer_convivencia": {
-      "nota": 6.5,
+      "nota": 7,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "O jardim e a sala com múltiplos assentos proporcionam alternativas reais para conversar e passar tardes. O quintal é atraente, porém a galeria não demonstra equipamentos de lazer nem uma área externa mobiliada para refeições.",
+      "justificativa": "O quintal cercado e a vegetação oferecem potencial de tardes coletivas, e sala com vários assentos e mesa de jantar permitem conversa e jogos em caso de chuva. Não há evidência suficiente de churrasqueira ou mobiliário externo específico.",
       "pontos_positivos": [
-        "Quintal cercado com vegetação",
+        "Quintal cercado com gramado e vegetação",
         "Sala com vários assentos",
-        "Mesa coletiva"
+        "Mesa de jantar coletiva"
       ],
       "pontos_negativos": [],
       "evidencias": [
-        "Galeria: gramado, árvores, sofás e mesa",
-        "Anúncio: quintal totalmente cercado, TV e Wi-Fi"
+        "Galeria: exterior verde, sala e mesa de jantar",
+        "Comodidades: quintal totalmente cercado, TV e Wi-Fi"
       ]
     },
     "capacidade_distribuicao": {
       "nota": 3.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Apesar de aceitar seis pessoas, só existe uma cama queen identificada, deixando três dos cinco sem leito demonstrado. Os sofás não estão identificados como camas; a privacidade e o banheiro único limitam o grupo.",
+      "confianca": "alto",
+      "provisorio": true,
+      "justificativa": "Apenas uma cama queen está declarada e fotografada. Para cinco, três pessoas dependem de soluções extras não documentadas, possivelmente ocupando a sala. O único quarto e banheiro comprometem a privacidade e a rotina de banhos.",
       "pontos_positivos": [
-        "Cama queen",
-        "Ambientes de estar separados do quarto"
+        "Cama queen convencional"
       ],
       "pontos_negativos": [
-        "Apenas dois lugares de dormir demonstrados",
+        "Três lugares de dormir não demonstrados",
         "Um quarto e um banheiro"
       ],
       "evidencias": [
-        "Texto complementar: 6 hóspedes, 1 quarto, 1 cama, 1 banheiro",
-        "Galeria: cama queen e sofás convencionais"
+        "Cabeçalho: seis hóspedes, um quarto, uma cama e um banheiro",
+        "Seção de dormir e galeria: uma cama queen"
       ]
     },
     "conservacao_estetica": {
-      "nota": 6,
+      "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A madeira no teto, o piso e a decoração dão caráter acolhedor, embora o mobiliário seja simples e heterogêneo. Não se observam danos relevantes nas áreas fotografadas.",
+      "justificativa": "O interior tem acabamento rústico coerente, piso com aparência de madeira, teto de madeira e decoração colorida. A sala e a cozinha parecem organizadas, e o exterior é agradável, mas não há foto do banheiro para avaliar manutenção e limpeza.",
       "pontos_positivos": [
-        "Estética rústica acolhedora",
-        "Piso e ambientes aparentemente organizados"
+        "Interior rústico organizado",
+        "Área verde visualmente agradável"
       ],
-      "pontos_negativos": [],
+      "pontos_negativos": [
+        "Mobiliário heterogêneo e simples"
+      ],
       "evidencias": [
-        "Galeria: teto de madeira, paredes verdes, móveis tradicionais e jardim"
+        "Galeria: sala, cozinha/jantar, quarto e exterior"
       ]
     },
     "confiabilidade_anuncio": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "O histórico favorável da anfitriã em outras unidades e a comunicação rápida ajudam, mas esta casa não tem avaliações próprias e a configuração para seis não esclarece os leitos.",
+      "justificativa": "A anfitriã tem bom histórico em outras acomodações e explicita regras de limpeza. Porém, este anúncio não tem avaliações e a capacidade de seis pessoas não é explicada pela única cama declarada.",
       "pontos_positivos": [
-        "Anfitriã com 16 avaliações e média 4,94 em outras acomodações",
-        "Resposta de 100% em até uma hora"
+        "16 avaliações de outras acomodações, média 4,94",
+        "Resposta em até uma hora, taxa de 100%",
+        "Regras de saída e higiene detalhadas"
       ],
       "pontos_negativos": [
-        "Nenhuma avaliação própria",
-        "Distribuição de leitos insuficientemente esclarecida"
+        "Sem avaliação própria",
+        "Arranjo de dormir incompleto"
       ],
       "evidencias": [
-        "Texto complementar: sem avaliações; perfil da anfitriã e métricas de resposta",
-        "Descrição informa regras de limpeza e necessidade de toalhas"
+        "Texto complementar: histórico da anfitriã, anúncio sem avaliações e uma cama queen",
+        "Descrição integral: regras de limpeza"
       ]
     },
     "custo_beneficio": {
-      "nota": 4,
+      "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 985 deixam somente R$ 15 de margem. O jardim e as áreas comuns são agradáveis, mas a incerteza sobre dormir e o acesso à praia são concessões importantes para um valor praticamente no teto.",
+      "justificativa": "R$ 985 (R$ 197 por pessoa) deixam só R$ 15 de margem. O quintal e a convivência interna são atrativos, mas o sono de três hóspedes está indefinido e o acesso à praia não é comprovado, enfraquecendo o valor para este roteiro.",
       "pontos_positivos": [
-        "Quintal e cozinha para uso coletivo"
+        "Quintal e área coletiva úteis"
       ],
       "pontos_negativos": [
-        "R$ 197 por pessoa",
-        "Margem mínima diante das limitações"
+        "Quase todo o orçamento comprometido",
+        "Possíveis custos extras de enxoval e deslocamento",
+        "Três leitos não demonstrados"
       ],
       "evidencias": [
-        "Quadro de reserva: R$ 985 para cinco e duas noites",
-        "Galeria e descrição: um quarto e uma cama queen; localização rural"
+        "Reserva: total R$ 985",
+        "Galeria, descrição e distribuição de camas"
       ]
     }
   },
@@ -144,48 +146,49 @@
     "galeria_analisada": true,
     "ambientes_identificados": [
       "Sala de estar",
-      "Área de jantar/cozinha",
+      "Cozinha/área de jantar",
       "Quarto",
-      "Exterior"
+      "Exterior com vegetação"
     ],
     "observacoes": [
-      "Sala com sofás e poltronas oferece múltiplos assentos.",
-      "Mesa de madeira e cozinha próxima facilitam refeições coletivas.",
-      "Quarto mostra uma queen; exterior mostra jardim arborizado atrás de cerca."
+      "Sala com vários sofás e poltronas, adequada a conversas.",
+      "Mesa de jantar com várias cadeiras próxima à cozinha e saída externa.",
+      "Quarto mostra uma cama queen; exterior tem vegetação e gramado."
     ],
     "limitacoes": [
       "Banheiro não fotografado.",
-      "Climatização, demais leitos e equipamentos de lazer não demonstrados."
+      "Não é possível confirmar leitos extras, área de churrasco, dimensões ou uso exclusivo de todo o terreno."
     ]
   },
   "parecer": {
-    "resumo": "Chácara acolhedora para descanso e convivência, mas com acomodação noturna mal esclarecida e acesso à praia incerto.",
-    "experiencia_esperada": "Almoço e conversas no jardim ou sala podem funcionar bem; as idas à praia e o descanso dos cinco exigem esclarecimento.",
+    "resumo": "Chácara agradável para convivência e descanso, mas com forte incerteza sobre acomodação de cinco e conveniência de praia.",
+    "experiencia_esperada": "Tardes no quintal e refeições em casa podem funcionar bem; o sono, os banhos e os deslocamentos são os maiores pontos a resolver.",
     "principais_pontos_positivos": [
-      "Jardim cercado",
-      "Sala e mesa úteis",
-      "Anfitriã responsiva"
+      "Quintal cercado",
+      "Sala e mesa coletiva",
+      "Histórico positivo da anfitriã em outros imóveis"
     ],
     "principais_pontos_negativos": [
-      "Uma cama confirmada",
-      "Água quente indisponível no anúncio",
-      "Acesso à praia indefinido"
+      "Uma única cama documentada",
+      "Preço quase no teto",
+      "Acesso à praia indefinido",
+      "Checkout antes das 10h"
     ],
     "diferenciais": [
-      "Ambiente rural arborizado"
+      "Ambiente rural com vegetação e áreas coletivas"
     ],
     "riscos": [
-      "Dormida improvisada se não houver leitos adicionais",
-      "Checkout antes das 10h limita a manhã de domingo",
-      "Detectores de fumaça e CO não informados"
+      "Três hóspedes sem lugar de dormir demonstrado",
+      "Câmeras externas: confirmar localização e privacidade",
+      "Detectores não informados",
+      "Saída cedo exige organização e limpeza"
     ],
     "divergencias": [
-      "Campo hospedes_max indica 5, mas cabeçalho anuncia 6; quadro de reserva é para 5. A capacidade de dormir não está demonstrada."
+      "Cabeçalho declara seis hóspedes, mas somente uma cama queen é documentada.",
+      "Capacidade estruturada registra cinco, compatível com a consulta, mas não explica os leitos."
     ],
     "pendencias": [
-      "Confirmar leitos e roupa de cama para cinco, banho quente e ventilação.",
-      "Confirmar distância e trajeto à praia e comércio.",
-      "Levar toalhas e itens de higiene; cumprir regras de lixo e louça."
+      "Confirmar três lugares adicionais, banheiro, ventilação, água quente, uso do quintal, acesso à praia e regras de ruído."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

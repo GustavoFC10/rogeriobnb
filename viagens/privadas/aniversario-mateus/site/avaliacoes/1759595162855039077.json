@@ -5,14 +5,12 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Oferta exibida com botão de reserva para 08–10/01/2027, cinco hóspedes e total de R$ 848.00.",
-      "Capacidade anunciada comporta cinco hóspedes; não há restrição comprovadamente incompatível com a convivência casual."
+      "Oferta de R$ 848.00 para cinco hóspedes, de 08 a 10/01/2027, com botão Reservar habilitado.",
+      "Capacidade anunciada comporta cinco; nenhuma restrição conhecida impede a convivência casual do grupo."
     ],
     "pendencias": [
-      "Revalidar disponibilidade, total final e regras integrais antes da reserva.",
-      "Confirmar endereço e caminho a pé até a praia.",
-      "Confirmar leitos, climatização, água quente e itens básicos.",
-      "Confirmar horários de entrada e saída e condições de uso da piscina."
+      "Reconfirmar disponibilidade, total final e regras integrais antes de reservar.",
+      "Confirmar horários de entrada e saída."
     ]
   },
   "preco_considerado": {
@@ -26,117 +24,121 @@
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Cozinha com armários e cooktop, sofá confortável e climatização declarada atendem ao básico. A sala integrada é relativamente estreita e o banho quente e itens básicos estão marcados como indisponíveis.",
+      "justificativa": "A casa oferece cozinha com bancada, sala equipada e climatização, suficientes para refeições e descanso. A circulação estreita e o banheiro único limitam o uso simultâneo; água quente e itens básicos não são oferecidos.",
       "pontos_positivos": [
-        "Ar-condicionado declarado",
-        "Cozinha com bancada e armários",
-        "Banheiro com box de vidro"
+        "Cooktop, geladeira e armários visíveis",
+        "Ar-condicionado anunciado e aparelho visível na cozinha",
+        "Sofá amplo e TV"
       ],
       "pontos_negativos": [
-        "Ambientes compactos",
-        "Água quente e itens básicos marcados indisponíveis"
+        "Sala de jantar estreita",
+        "Água quente e itens básicos indisponíveis na lista"
       ],
       "evidencias": [
-        "Galeria: sofá, cooktop, geladeira, mesa e banheiro",
-        "Texto complementar: ar-condicionado e indisponibilidade de água quente"
+        "Galeria: cozinha, sala, banheiro com box e ventilador no quarto 2",
+        "Comodidades disponíveis e indisponíveis"
       ]
     },
     "localizacao": {
       "nota": 7.5,
       "confianca": "baixo",
       "provisorio": true,
-      "justificativa": "O resumo anuncia Praia do Leste a poucos passos, característica muito conveniente se confirmada. O município exibido é Matinhos e não há percurso, distância ou comércio comprovados, limitando a segurança da nota.",
+      "justificativa": "A proximidade anunciada da Praia do Leste favoreceria retornos para almoço e banho sem grandes deslocamentos, mas o trajeto real e a oferta de comércio não estão demonstrados.",
       "pontos_positivos": [
-        "Proximidade da praia anunciada"
+        "Praia do Leste descrita como a poucos passos"
       ],
       "pontos_negativos": [],
       "evidencias": [
-        "Destaque do anúncio: Praia do Leste bem do lado de fora",
-        "Texto complementar: Matinhos, Paraná"
+        "Destaques do anúncio: praia bem do lado de fora",
+        "Texto complementar: Matinhos; sem metragem ou coordenadas"
       ]
     },
     "lazer_convivencia": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A piscina desmontável oferece uma alternativa concreta para tardes, mas sua dimensão aparente e o espaço externo murado limitam a convivência mais ampla. A sala com TV serve para descanso e chuva.",
+      "justificativa": "A piscina de montar acrescenta uma alternativa refrescante para as tardes, mas não equivale a uma piscina ampla de lazer. Sala com sofá e TV permite convivência em dias de chuva, com espaço de reunião limitado.",
       "pontos_positivos": [
-        "Piscina externa",
+        "Piscina externa de montar",
         "Sala com sofá e TV"
       ],
       "pontos_negativos": [
-        "Piscina de porte aparentemente modesto",
-        "Área interna coletiva compacta"
+        "Piscina aparentemente pequena para cinco adultos",
+        "Sala e mesa compactas"
       ],
       "evidencias": [
-        "Galeria: piscina de armação acima do solo, muro, sofá e mesa",
+        "Galeria: piscina junto ao muro e sala integrada ao jantar",
         "Descrição: área externa com piscina"
       ]
     },
     "capacidade_distribuicao": {
       "nota": 5.5,
       "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Dois quartos e três camas anunciadas são plausíveis para cinco, mas as fotos mostram apenas duas camas aparentemente de casal. Há um banheiro para o grupo e o terceiro leito precisa ser localizado.",
+      "provisorio": true,
+      "justificativa": "Dois quartos e três camas anunciadas podem comportar cinco sem necessidade de camas individuais, mas a galeria não esclarece a terceira cama e há apenas um banheiro para os retornos da praia.",
       "pontos_positivos": [
-        "Dois quartos",
-        "Duas camas largas visíveis"
+        "Dois dormitórios separados",
+        "Capacidade pública de seis hóspedes"
       ],
       "pontos_negativos": [
-        "Terceiro leito não identificado",
-        "Banheiro único"
+        "Banheiro único",
+        "Distribuição das três camas não demonstrada"
       ],
       "evidencias": [
-        "Cabeçalho: 6 hóspedes, 2 quartos, 3 camas, 1 banheiro",
-        "Galeria: uma cama em cada quarto e ventilador"
+        "Texto complementar: 6 hóspedes, 2 quartos, 3 camas, 1 banheiro",
+        "Galeria: uma cama aparentemente de casal em cada quarto fotografado"
       ]
     },
     "conservacao_estetica": {
-      "nota": 6.5,
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Os acabamentos neutros, banheiro com box e cozinha organizada sugerem boa conservação aparente, sem luxo. A iluminação limitada por cortinas prejudica a inspeção de alguns ambientes, não a avaliação estética em si.",
+      "justificativa": "Acabamentos neutros, cozinha com armários e banheiro com box sugerem ambiente funcional e razoavelmente cuidado. A decoração é doméstica e simples, com pouca diferenciação estética.",
       "pontos_positivos": [
-        "Banheiro e cozinha aparentemente cuidados",
-        "Sofá e acabamentos coerentes"
+        "Banheiro revestido e cozinha organizada",
+        "Piso e paredes aparentemente íntegros"
       ],
-      "pontos_negativos": [],
+      "pontos_negativos": [
+        "Iluminação interna pouco valorizada pelas cortinas fechadas"
+      ],
       "evidencias": [
-        "Galeria: revestimentos claros, bancada escura, box de vidro e sofá estofado"
+        "Galeria: bancada, armários, box, sofá e fachada"
       ]
     },
     "confiabilidade_anuncio": {
-      "nota": 4.5,
+      "nota": 4,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A galeria corrobora cozinha, quartos e piscina, mas a ausência de avaliações e, principalmente, resposta de apenas 25% com demora de dias dificultam esclarecer aspectos importantes.",
+      "justificativa": "As imagens sustentam a estrutura central da descrição, mas não há avaliações e a comunicação registrada é particularmente lenta, aumentando a dificuldade de esclarecer detalhes antes da viagem.",
       "pontos_positivos": [
-        "Descrição e fotos compatíveis quanto à piscina e aos quartos"
+        "Piscina e cozinha corroboradas visualmente",
+        "Preço e datas explicitados"
       ],
       "pontos_negativos": [
-        "Comunicação pouco responsiva",
-        "Nenhuma avaliação própria"
+        "Taxa de resposta de 25% e demora de dias",
+        "Nenhuma avaliação do imóvel"
       ],
       "evidencias": [
-        "Texto complementar: 3 meses hospedando, 25% de resposta, alguns dias ou mais",
-        "Galeria mostra piscina"
+        "Texto complementar: três meses de hospedagem, sem avaliações, 25% de resposta",
+        "Galeria coerente com descrição"
       ]
     },
     "custo_beneficio": {
-      "nota": 6.5,
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Por R$ 848, a piscina, o ar-condicionado e a proximidade anunciada da praia oferecem vantagens úteis ao grupo. A relação é satisfatória a boa, mas depende da confirmação do acesso e dos leitos e do funcionamento dos equipamentos.",
+      "justificativa": "Por R$ 848, ou R$ 169,60 por pessoa, a piscina e a proximidade declarada da praia justificam um valor razoável com R$ 152 de folga. O mobiliário básico, as incertezas sobre as camas e a necessidade de levar itens essenciais reduzem a vantagem.",
       "pontos_positivos": [
-        "Piscina e ar-condicionado por R$ 169,60 por pessoa",
-        "Margem de R$ 152"
+        "Dentro do teto com R$ 152 de margem",
+        "Piscina e climatização agregam utilidade"
       ],
       "pontos_negativos": [
-        "Conforto e logística ainda com pendências"
+        "Itens básicos não oferecidos",
+        "Risco de comunicação lenta e trajeto não comprovado"
       ],
       "evidencias": [
-        "Quadro de reserva: desconto de R$ 1.060 para R$ 848",
-        "Descrição e galeria: piscina, cozinha e dois quartos"
+        "Reserva: total R$ 848, de R$ 1.060, para cinco nas datas",
+        "Galeria e lista de comodidades"
       ]
     }
   },
@@ -149,45 +151,48 @@
       "Quarto 1",
       "Quarto 2",
       "Banheiro",
-      "Exterior"
+      "Exterior com piscina"
     ],
     "observacoes": [
-      "Sofá amplo, sala e mesa integradas em ambiente estreito.",
-      "Cozinha com cooktop e armários.",
-      "Piscina desmontável junto a muro; não equivale a piscina grande com área gourmet.",
-      "Banheiro com box de vidro."
+      "Sofá de tamanho generoso, mas sala comprida e estreita com mesa na circulação.",
+      "Cozinha com bancada e armários; aparelho de ar-condicionado acima da janela na imagem adicional.",
+      "Piscina de estrutura elevada junto ao muro, sem área de descanso demonstrada.",
+      "Banheiro com box de vidro e bancada; quartos simples."
     ],
     "limitacoes": [
-      "Terceira cama, localização do ar-condicionado, extensão do pátio e estacionamento não esclarecidos."
+      "Terceira cama não identificada com segurança.",
+      "Não há panorama suficiente do pátio, da privacidade da piscina ou da circulação total.",
+      "Fotos não comprovam funcionamento dos equipamentos."
     ]
   },
   "parecer": {
-    "resumo": "Casa de praia simples com piscina e climatização declarada, promissora para tardes de descanso, mas com comunicação e localização a verificar.",
-    "experiencia_esperada": "Pode facilitar alternância entre praia, almoço e piscina, se a proximidade anunciada e a infraestrutura forem confirmadas.",
+    "resumo": "Casa litorânea simples com piscina compacta e climatização, interessante para alternar praia e descanso, sujeita a confirmações operacionais.",
+    "experiencia_esperada": "Almoços em casa e tardes entre sala e piscina seriam viáveis; o banheiro único pode gerar espera e a distância efetiva da praia precisa ser confirmada.",
     "principais_pontos_positivos": [
       "Piscina",
-      "Ar-condicionado anunciado",
-      "Praia próxima segundo destaque"
+      "Cozinha equipada visualmente",
+      "Climatização anunciada",
+      "Praia aparentemente próxima"
     ],
     "principais_pontos_negativos": [
-      "Resposta de 25%",
-      "Banho quente marcado indisponível",
-      "Terceiro leito indefinido"
+      "Banheiro único",
+      "Itens básicos e água quente não oferecidos",
+      "Comunicação lenta"
     ],
     "diferenciais": [
-      "Piscina própria da área externa, exclusividade não confirmada"
+      "Piscina de montar para refrescar entre as idas à praia"
     ],
     "riscos": [
-      "Dificuldade de contato",
-      "Detectores de fumaça e CO não informados"
+      "Ausência de histórico do imóvel",
+      "Resposta lenta do anfitrião",
+      "Detectores de fumaça e CO não informados na seção de segurança"
     ],
     "divergencias": [
-      "Campo hospedes_max indica 5; cabeçalho anuncia 6. Matinhos é a localidade exibida, enquanto o destaque menciona Praia do Leste; confirmar endereço."
+      "Campo hospedes_max = 5, enquanto texto público informa 6; cinco é aceito na oferta, provável confusão com hóspedes da consulta."
     ],
     "pendencias": [
-      "Confirmar endereço e caminho a pé até a praia.",
-      "Confirmar leitos, climatização, água quente e itens básicos.",
-      "Confirmar horários de entrada e saída e condições de uso da piscina."
+      "Confirmar trajeto à praia e mercados, terceira cama, estacionamento, exclusividade e tamanho útil da piscina, ambientes climatizados e horários.",
+      "Confirmar roupa de cama, toalhas, chuveiro e regras de ruído."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

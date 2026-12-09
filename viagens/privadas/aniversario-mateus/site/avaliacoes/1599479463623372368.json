@@ -5,12 +5,13 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Oferta para cinco hóspedes de 08 a 10/01/2027, com botão Reservar habilitado e total de R$ 652.00.",
-      "Capacidade anunciada suficiente para cinco; nenhuma restrição comprovadamente incompatível com a convivência casual dos hóspedes registrados."
+      "Oferta de duas noites de 08/01/2027 a 10/01/2027 para cinco pessoas exibida, com botão Reservar habilitado e total de R$ 652.",
+      "Capacidade para cinco corroborada pelo texto do anúncio.",
+      "A descrição aceita amigos e exige ambiente calmo; resenha casual respeitosa não é proibida."
     ],
     "pendencias": [
-      "Reconfirmar disponibilidade, preço final e eventuais taxas.",
-      "Consultar regras integrais de ruído, horários e uso dos espaços."
+      "Reconfirmar preço e disponibilidade.",
+      "Confirmar regras completas de convivência e utilização da área externa."
     ]
   },
   "preco_considerado": {
@@ -24,126 +25,130 @@
       "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "O espaço aberto tem circulação razoável e cozinha capaz de preparar refeições simples, mas mobiliário rudimentar, bancada pequena e banheiro compacto limitam o uso simultâneo. A ventilação é declarada, sem comprovação térmica no verão.",
+      "justificativa": "Studio com boa circulação aparente e cozinha básica com fogão e geladeira, suficiente para preparar refeições simples. A mesa pequena e a integração de cozinha, jantar e camas restringem o uso simultâneo; água quente não é oferecida na lista.",
       "pontos_positivos": [
-        "Fogão e geladeira visíveis",
-        "Espaço interno relativamente livre",
-        "Wi-Fi e ventilação declarada"
+        "Espaço interno livre e piso cerâmico",
+        "Fogão, geladeira e liquidificador visíveis",
+        "Ventilação elogiada na descrição"
       ],
       "pontos_negativos": [
-        "Bancada de preparo reduzida",
-        "Mobiliário básico",
-        "Banheiro compacto"
+        "Água quente e itens básicos não inclusos",
+        "Mesa plástica de capacidade limitada",
+        "Ambiente único para funções diferentes"
       ],
       "evidencias": [
-        "Galeria: cozinha com fogão, pia e geladeira, mesa plástica e banheiro com cortina",
-        "Descrição: studio bem ventilado"
+        "Galeria: cozinha linear, mesa plástica e janelas",
+        "Descrição: conceito aberto e bem ventilado",
+        "Comodidades indisponíveis: água quente"
       ]
     },
     "localizacao": {
-      "nota": 4.5,
+      "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Os 3 km declarados até a praia central dificultam idas e voltas frequentes; o comércio a 100 m facilita compras para o almoço, mas não resolve o deslocamento de praia.",
+      "justificativa": "Mercado e panificadora a 100 m ajudam muito no almoço, mas os 3 km declarados até a praia central e a estimativa de 30 minutos a pé tornam as idas e voltas repetidas menos espontâneas; carro tende a ser conveniente.",
       "pontos_positivos": [
-        "Mercado e panificadora a 100 m declarados",
-        "Estacionamento para mais de um carro declarado"
+        "Mercado e padaria próximos",
+        "Estacionamento para mais de um carro declarado",
+        "Opções de lazer na região mencionadas"
       ],
       "pontos_negativos": [
-        "Praia pouco conveniente para retornos espontâneos"
+        "Praia central a 3 km",
+        "Caminhada prolongada para retornos frequentes"
       ],
       "evidencias": [
-        "Descrição: 3 km da Praia Central, 2 km da rodoviária e Mercado de Peixes",
-        "Destaque: cerca de 30 minutos a pé até as praias"
+        "Descrição integral: 3 km da praia central, 2 km da rodoviária e mercado de peixes, mercado e padaria a 100 m",
+        "Destaque: cerca de 30 minutos a pé"
       ]
     },
     "lazer_convivencia": {
-      "nota": 5.5,
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "O gramado amplo permite convivência informal e a churrasqueira e ducha são úteis, mas a área externa não mostra mobiliário de lazer nem abrigo adequado para reunir o grupo. Dentro, a área social se confunde com o dormitório.",
+      "justificativa": "Quintal gramado amplo, churrasqueira e ducha externa declaradas dão uma alternativa de tarde fora do studio. A área interna tem poucos assentos coletivos e não se vê uma área gourmet mobiliada; a convivência depende bastante do espaço externo e de suas regras.",
       "pontos_positivos": [
-        "Quintal amplo visível",
-        "Churrasqueira e ducha declaradas"
+        "Quintal amplo",
+        "Churrasqueira e ducha externa declaradas",
+        "TV e Wi-Fi"
       ],
       "pontos_negativos": [
-        "Convivência interna invade o espaço de dormir",
-        "Mesa pequena com poucos assentos visíveis"
+        "Mesa interna pequena",
+        "Ambiente anunciado como sem barulho ou bagunça"
       ],
       "evidencias": [
-        "Galeria: gramado, mesa plástica e dormitório integrado",
-        "Descrição: acesso à churrasqueira e toda a área externa"
+        "Galeria: gramado amplo, mesa de plástico e TV pequena",
+        "Descrição: acesso à churrasqueira e toda área externa; ambiente calmo"
       ]
     },
     "capacidade_distribuicao": {
       "nota": 4.5,
       "confianca": "alto",
       "provisorio": false,
-      "justificativa": "Cinco podem se acomodar na combinação declarada de camas, mas todos compartilham o mesmo ambiente de dormir, refeições e circulação, além de um único banheiro.",
+      "justificativa": "Há lugares declarados suficientes em cama de casal, beliche e cama de viúva, com rede adicional. Porém todos dormem no mesmo ambiente integrado à cozinha e à mesa, sem privacidade entre os cinco, e usam um banheiro.",
       "pontos_positivos": [
-        "Cama de casal, beliche e cama de viúva declarados",
-        "Piso livre para circulação"
+        "Beliche e camas declaradas suficientes",
+        "Circulação aberta"
       ],
       "pontos_negativos": [
-        "Privacidade muito limitada",
-        "Um banheiro para cinco"
+        "Sem quartos separados dentro do studio",
+        "Um banheiro e pouca separação de atividades"
       ],
       "evidencias": [
-        "Galeria: cama de casal e beliche no espaço aberto",
-        "Distribuição declarada inclui rede e cama de viúva"
+        "Descrição: studio em conceito aberto",
+        "Distribuição: casal, beliche, rede e cama de viúva",
+        "Galeria mostra cama e beliche junto à mesa no mesmo cômodo"
       ]
     },
     "conservacao_estetica": {
-      "nota": 4.5,
+      "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Acabamentos e móveis simples mostram desgaste pontual; o piso interno parece íntegro, mas instalações aparentes e banheiro antigo dão impressão de manutenção básica.",
+      "justificativa": "O piso e as paredes aparentam manutenção básica, com mobiliário simples e pouca decoração. Banheiro de revestimento antigo e cozinha com acabamento modesto não sugerem uma experiência especialmente cuidada, mas tampouco demonstram precariedade generalizada.",
       "pontos_positivos": [
-        "Piso cerâmico aparentemente íntegro",
-        "Ambiente sem excesso de objetos"
+        "Piso aparentemente íntegro",
+        "Ambiente interno desobstruído"
       ],
       "pontos_negativos": [
-        "Fiação aparente",
-        "Acabamentos e mobiliário modestos com sinais de uso"
+        "Banheiro e cozinha de acabamento antigo ou básico",
+        "Mobiliário simples"
       ],
       "evidencias": [
-        "Galeria: cabo junto à parede, base de cama usada, banheiro com cortina e rejuntes escuros"
+        "Galeria: piso cerâmico claro, banheiro com cortina, paredes e móveis básicos"
       ]
     },
     "confiabilidade_anuncio": {
       "nota": 5.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A descrição de studio aberto corresponde às imagens e a anfitriã tem experiência e comunicação promissoras, mas não há avaliações deste imóvel para confirmar conforto ou funcionamento da área externa.",
+      "justificativa": "A descrição é detalhada e compatível com o studio mostrado, incluindo a distância da praia e o conceito aberto. Não há avaliações deste imóvel; a anfitriã tem histórico de quatro anos e duas avaliações positivas em seu perfil, o que ajuda sem substituir experiência comprovada no studio.",
       "pontos_positivos": [
-        "Anfitriã há quatro anos, 100% de respostas em até uma hora",
-        "Duas avaliações de outras acomodações, média 5"
+        "Descrição específica e coerente com imagens",
+        "100% de resposta em até uma hora"
       ],
       "pontos_negativos": [
-        "Sem avaliações próprias",
-        "Detalhes de uso exclusivo do exterior indefinidos"
+        "Sem avaliações do imóvel"
       ],
       "evidencias": [
-        "Texto complementar: sem avaliações deste imóvel e duas de outros anúncios",
-        "Galeria confirma conceito aberto"
+        "Texto complementar: perfil da anfitriã 5,0 em 2 avaliações; anúncio ainda sem avaliações",
+        "Descrição e galeria compatíveis"
       ]
     },
     "custo_beneficio": {
-      "nota": 6.5,
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "R$ 652 (R$ 130,40 por pessoa) deixam R$ 348 de margem. A economia compensa parte da estrutura simples e da privacidade reduzida, embora os deslocamentos frequentes à praia diminuam a vantagem.",
+      "justificativa": "R$ 652 (R$ 130,40 por pessoa) deixa R$ 348 para outros gastos. Cozinha, quintal e comércio próximo tornam a oferta razoavelmente vantajosa, mas distância da praia, ausência de privacidade e banho sem água quente anunciada reduzem o benefício para esta rotina.",
       "pontos_positivos": [
-        "Margem relevante no orçamento",
-        "Cozinha e quintal úteis para economizar nas refeições"
+        "Folga no orçamento",
+        "Quintal e comércio próximo"
       ],
       "pontos_negativos": [
-        "Possível gasto adicional com deslocamentos",
-        "Conforto coletivo básico"
+        "Deslocamentos repetidos para praia",
+        "Conforto e privacidade limitados"
       ],
       "evidencias": [
-        "Reserva capturada: total de R$ 652 para cinco e duas noites",
-        "Descrição: praia a 3 km"
+        "Total confirmado de R$ 652 (antes R$ 873)",
+        "Descrição, comodidades e galeria"
       ]
     }
   },
@@ -151,50 +156,51 @@
     "galeria_analisada": true,
     "ambientes_identificados": [
       "Cozinha",
-      "Área de jantar",
-      "Dormitório integrado",
+      "Área de jantar integrada",
+      "Área de dormir integrada",
       "Banheiro",
-      "Quintal e acesso externo"
+      "Quintal",
+      "Portão e exterior",
+      "Fotos da região"
     ],
     "observacoes": [
-      "Cozinha aberta com eletrodomésticos básicos e bancada curta.",
-      "Mesa plástica próxima às camas; não há separação visual entre refeições e descanso.",
-      "Gramado amplo, porém sem configuração de área gourmet demonstrada.",
-      "Banheiro estreito com cortina de chuveiro e instalações simples."
+      "Camas, mesa e cozinha ocupam o mesmo espaço, com área central livre.",
+      "Cozinha linear simples tem fogão e geladeira; mesa de plástico pequena.",
+      "Banheiro estreito com cortina no chuveiro.",
+      "Quintal gramado de aparência ampla, sem área gourmet claramente demonstrada."
     ],
     "limitacoes": [
-      "Churrasqueira e ducha não estão claramente enquadradas.",
-      "Uma foto adicional não carregou; fotos paisagísticas não demonstram distância ou vista do imóvel.",
-      "Não se confirma conforto térmico, exclusividade do quintal ou condição dos colchões."
+      "Uma foto não carregou e parte das fotos finais está cortada.",
+      "Churrasqueira, ducha externa e privacidade do quintal não confirmadas visualmente; paisagens não comprovam proximidade da praia."
     ]
   },
   "parecer": {
-    "resumo": "Studio econômico com espaço externo promissor, mas privacidade limitada e praia distante para a rotina pretendida.",
-    "experiencia_esperada": "Almoços simples e conversas no quintal podem funcionar; as saídas à praia exigem organização e o descanso de todos ocorre no mesmo espaço.",
+    "resumo": "Studio funcional e econômico com quintal, porém pouco privado e relativamente distante da praia central.",
+    "experiencia_esperada": "Almoço e descanso são viáveis, especialmente com comércio próximo; cinco pessoas dividiriam um ambiente único e provavelmente planejariam os retornos da praia com veículo.",
     "principais_pontos_positivos": [
-      "Preço com folga",
-      "Comércio próximo",
-      "Quintal e churrasqueira declarada"
+      "Mercado e padaria a 100 m",
+      "Quintal e estacionamento",
+      "Churrasqueira declarada"
     ],
     "principais_pontos_negativos": [
-      "Praia a 3 km",
-      "Dormitório compartilhado com a área social",
-      "Banheiro único"
+      "3 km até a praia central",
+      "Todos dormem no mesmo ambiente",
+      "Água quente não inclusa",
+      "Mesa interna pequena"
     ],
     "diferenciais": [
-      "Quintal amplo e estacionamento múltiplo declarado"
+      "Quintal amplo e ducha externa declarada"
     ],
     "riscos": [
+      "Regras de sossego exigem convivência discreta",
+      "Checkout antes do meio-dia",
       "Sem avaliações do imóvel",
-      "Ausência declarada de alarmes de fumaça e CO",
-      "Check-in limitado a 12h–16h"
+      "Detectores de fumaça e CO declaradamente ausentes"
     ],
-    "divergencias": [
-      "Nenhuma contradição material confirmada; 3 km e estimativa de 30 minutos são referências distintas."
-    ],
+    "divergencias": [],
     "pendencias": [
-      "Confirmar rota à praia, ventilação, assentos e exclusividade da churrasqueira/quintal.",
-      "Verificar regras de silêncio e chegada dentro da janela de check-in."
+      "Confirmar condições da ducha e banho, uso privativo ou compartilhado do quintal, assentos, itens de cama, regras de ruído e acesso à praia.",
+      "Embarque para Ilha do Mel não documentado; sem etiqueta especial."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

@@ -5,14 +5,12 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Oferta exibida com botão de reserva para 08–10/01/2027, cinco hóspedes e total de R$ 484.00.",
-      "Capacidade anunciada comporta cinco hóspedes; não há restrição comprovadamente incompatível com a convivência casual."
+      "Oferta de R$ 484.00 para cinco hóspedes, de 08 a 10/01/2027, com botão Reservar habilitado.",
+      "Capacidade anunciada comporta cinco; nenhuma restrição conhecida impede a convivência casual do grupo."
     ],
     "pendencias": [
-      "Revalidar disponibilidade, total final e regras integrais antes da reserva.",
-      "Confirmar leitos, garagem, climatização e horários de entrada e saída.",
-      "Confirmar trajeto até praia e comércio.",
-      "Para eventual roteiro Ilha do Mel, confirmar embarque específico, tempo de acesso, estacionamento e possibilidade de banho antes do checkout: 12 min até região portuária não comprova acesso ao embarque."
+      "Reconfirmar disponibilidade, total final e regras integrais antes de reservar.",
+      "Confirmar horários de entrada e saída."
     ]
   },
   "preco_considerado": {
@@ -23,35 +21,35 @@
   },
   "criterios": {
     "estrutura_conforto": {
-      "nota": 5.5,
+      "nota": 5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A cozinha compacta tem geladeira, micro-ondas e fogão de bancada, e há ar-condicionado e lavanderia declarados. A área de refeições e a bancada são pequenas para preparar e servir almoço para cinco com conforto.",
+      "justificativa": "O apartamento permite cozinhar refeições simples, com geladeira, micro-ondas e bancada visíveis, além de lavanderia anunciada. A cozinha e a sala são mínimas para cinco e o ar-condicionado é contraditório entre descrição e lista de comodidades; água quente e itens básicos constam como não oferecidos.",
       "pontos_positivos": [
-        "Ar-condicionado e máquina de lavar declarados",
-        "Cozinha com equipamentos essenciais",
-        "Estacionamento anunciado"
+        "Cozinha com geladeira e micro-ondas",
+        "Máquina de lavar e ventiladores portáteis anunciados"
       ],
       "pontos_negativos": [
-        "Pouca superfície de preparo",
-        "Área coletiva com assentos escassos"
+        "Espaço de preparo e mobiliário coletivo reduzidos",
+        "Água quente e itens básicos não oferecidos"
       ],
       "evidencias": [
-        "Galeria: bancada pequena, geladeira, micro-ondas, sofá e mesa compacta",
-        "Descrição: ar-condicionado, cozinha completa, lavanderia e garagem com asterisco"
+        "Galeria: cozinha compacta, sala com sofá e bancos",
+        "Descrição anuncia ar-condicionado; lista de indisponíveis o contradiz"
       ]
     },
     "localizacao": {
       "nota": 4.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A entrada de Paranaguá é funcional para deslocamentos motorizados, mas os vinte minutos estimados de carro até praias tornam as idas e voltas repetidas menos espontâneas. O centro está a dezessete minutos de carro segundo anfitrião.",
+      "justificativa": "Perto da entrada de Paranaguá, com praias a cerca de vinte minutos de carro segundo a descrição. Isso é utilizável, mas repetidas idas e voltas para almoçar e descansar demandam deslocamentos de veículo e reduzem a espontaneidade do roteiro.",
       "pontos_positivos": [
-        "Estacionamento anunciado",
-        "Acesso rodoviário descrito"
+        "Acesso viário à região litorânea declarado",
+        "Estacionamento anunciado"
       ],
       "pontos_negativos": [
-        "Dependência de carro para a praia"
+        "Dependência de carro para as praias",
+        "Centro a 17 minutos de carro segundo anfitrião"
       ],
       "evidencias": [
         "Descrição integral: 20 min das praias, 17 min do centro, 12 min da região portuária; estimativas de carro"
@@ -61,87 +59,90 @@
       "nota": 3.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "A sala compacta com sofá e TV permite descanso, mas não mostra espaço confortável para cinco reunidos por várias horas. A proposta é sobretudo alojamento funcional, não lazer.",
+      "justificativa": "A sala integrada à cozinha possui sofá e TV, porém quase não há mobiliário coletivo ou área de jantar comprovada para cinco. O perfil visual é de base para dormir e preparar refeições rápidas, não de local para passar tardes de lazer.",
       "pontos_positivos": [
-        "TV e Wi-Fi",
-        "Sofá para descanso"
+        "TV e sofá",
+        "Ambiente integrado"
       ],
       "pontos_negativos": [
-        "Área coletiva pequena e poucos assentos visíveis"
+        "Assentos coletivos limitados",
+        "Pouca estrutura de convivência demonstrada"
       ],
       "evidencias": [
-        "Galeria: sala com sofá estreito, TV e pequena mesa próxima da cozinha",
-        "Descrição voltada a empresas e famílias"
+        "Galeria: sofá estreito, bancos e TV na área integrada à cozinha"
       ]
     },
     "capacidade_distribuicao": {
-      "nota": 6.5,
+      "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Dois quartos, sete camas anunciadas e beliches visíveis indicam lugares suficientes para cinco, embora a distribuição exata seja incerta. O banheiro único e a ocupação concentrada em beliches reduzem a privacidade.",
+      "justificativa": "Sete camas anunciadas em dois quartos e dois beliches visíveis indicam boa disponibilidade de leitos, mas o padrão de dormitório compartilhado reduz privacidade. Há um único banheiro e as fotos não confirmam todos os leitos.",
       "pontos_positivos": [
-        "Sete camas anunciadas",
-        "Dois quartos e beliches visíveis"
+        "Cama de casal e beliches visíveis",
+        "Dois quartos"
       ],
       "pontos_negativos": [
         "Banheiro único",
-        "Distribuição de todos os leitos não demonstrada"
+        "Dormitório com beliches e pouca privacidade"
       ],
       "evidencias": [
-        "Cabeçalho: 11 hóspedes, 2 quartos, 7 camas, 1 banheiro",
-        "Galeria: cama de casal e dois beliches aparentes; foto do quarto de beliches repetida"
+        "Texto complementar: 11 hóspedes, 2 quartos, 7 camas, 1 banheiro",
+        "Galeria: cama de casal e quarto com beliches"
       ]
     },
     "conservacao_estetica": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Paredes claras, piso uniforme e armários modernos sugerem conservação razoavelmente boa. A mobília e decoração são esparsas e utilitárias, mas sem dano importante visível.",
+      "justificativa": "Piso claro, paredes brancas e bancada escura sugerem conservação aparente razoável e acabamentos simples. O mobiliário espartano e a ausência de maior elaboração visual limitam a nota, sem indícios evidentes de deterioração importante.",
       "pontos_positivos": [
-        "Revestimentos claros e coerentes",
-        "Cozinha aparentemente organizada"
+        "Revestimentos claros aparentemente íntegros",
+        "Ambientes visualmente desimpedidos"
       ],
       "pontos_negativos": [
-        "Apresentação bastante básica"
+        "Mobiliário muito básico",
+        "Decoração mínima"
       ],
       "evidencias": [
-        "Galeria: piso claro, armário branco, beliches de madeira e banheiro revestido"
+        "Galeria: cozinha com armário, quartos com beliches e banheiro revestido"
       ]
     },
     "confiabilidade_anuncio": {
-      "nota": 7,
+      "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "O anfitrião possui histórico amplo, resposta rápida e um relato específico favorável nesta unidade. A avaliação única não confirma a experiência completa e a vaga de garagem traz ressalva não explicada.",
+      "justificativa": "A avaliação de cinco estrelas elogia atendimento e indicações locais; o anfitrião tem histórico amplo e resposta rápida. A contradição do ar-condicionado e a amostra de apenas uma estadia exigem confirmação específica.",
       "pontos_positivos": [
-        "421 avaliações do anfitrião, média 4,73",
+        "Anfitrião com 421 avaliações e média 4,73",
         "Resposta de 100% em até uma hora",
-        "Uma avaliação própria de cinco estrelas elogia atendimento e dicas"
+        "Comentário positivo de setembro de 2026"
       ],
       "pontos_negativos": [
-        "Apenas um relato da unidade",
-        "Condição da garagem indefinida"
+        "Apenas uma avaliação do imóvel",
+        "Informação contraditória sobre ar-condicionado"
       ],
       "evidencias": [
-        "Texto complementar: histórico Png Suítes, self check-in e comentário de setembro/2026",
-        "Descrição: vaga de garagem com asterisco"
+        "Texto complementar: histórico do anfitrião",
+        "avaliacoes.comentarios: atendimento e assistência elogiados",
+        "Descrição integral versus comodidades indisponíveis"
       ]
     },
     "custo_beneficio": {
-      "nota": 7,
+      "nota": 7.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Por R$ 484, a estrutura essencial e os leitos anunciados deixam uma margem ampla para o grupo. O deslocamento de carro e as áreas sociais reduzidas limitam a experiência, mas o valor é bom para uma base funcional.",
+      "justificativa": "R$ 484, ou R$ 96,80 por pessoa, deixa R$ 516 abaixo do teto e entrega leitos e cozinha por um valor baixo. O benefício é real para quem aceita uma hospedagem espartana, embora deslocamentos à praia e pouca convivência impeçam uma nota de excelência.",
       "pontos_positivos": [
-        "R$ 96,80 por pessoa; margem de R$ 516",
-        "Cozinha, climatização anunciada e leitos suficientes em princípio"
+        "Preço bem abaixo do teto",
+        "Camas e cozinha para o grupo"
       ],
       "pontos_negativos": [
-        "Despesas de deslocamento e convivência restrita"
+        "Despesas de deslocamento potencialmente maiores",
+        "Lazer e conforto coletivo limitados"
       ],
       "evidencias": [
-        "Quadro de reserva: R$ 484",
-        "Descrição: vinte minutos de carro até praias; galeria: sala compacta"
+        "Reserva: total R$ 484 nas datas para cinco",
+        "Galeria e descrição dos deslocamentos"
       ]
     }
   },
@@ -152,47 +153,48 @@
       "Quarto 1",
       "Quarto 2",
       "Banheiro",
-      "Sala integrada"
+      "Sala integrada à cozinha"
     ],
     "observacoes": [
-      "Cozinha pequena com armário, bancada, cooktop, geladeira e micro-ondas.",
-      "Um quarto mostra cama larga e outro dois beliches aparentes; imagens se repetem entre categorias.",
-      "Sala integrada tem sofá pequeno, TV e mesa compacta.",
-      "Banheiro revestido, mas foto não abrange toda a área de banho."
+      "Bancada pequena com cooktop, geladeira e micro-ondas; pouco espaço de preparo simultâneo.",
+      "Quartos simples com cama maior e beliches; imagens do quarto de beliches parecem repetidas em categorias distintas.",
+      "Sala estreita com sofá, TV e bancos, sem mesa de refeições para cinco demonstrada.",
+      "Banheiro revestido com lavatório e vaso visíveis."
     ],
     "limitacoes": [
-      "Não demonstra todos os sete leitos, climatização, lavanderia ou garagem.",
-      "Exterior e áreas de lazer não fotografados."
+      "Chuveiro e área de estacionamento não aparecem claramente.",
+      "Nem todos os sete leitos anunciados são identificáveis; há possível repetição de fotografia.",
+      "Não se confirma ar-condicionado pela galeria."
     ]
   },
   "parecer": {
-    "resumo": "Base econômica e utilitária em Paranaguá, com boa margem financeira e anfitrião responsivo, mas distante da dinâmica de praia frequente.",
-    "experiencia_esperada": "Serve para dormir e preparar refeições simples; o grupo tende a depender do carro e a passar o lazer fora do apartamento.",
+    "resumo": "Apartamento econômico e essencialmente funcional em Paranaguá, com pouco apelo como espaço de lazer e deslocamento de carro até as praias.",
+    "experiencia_esperada": "Permite dormir e preparar refeições simples, mas tardes de resenha no imóvel seriam limitadas; a economia pode compensar parte das concessões se a rotina for predominantemente externa.",
     "principais_pontos_positivos": [
       "Preço baixo",
-      "Anfitrião experiente",
-      "Leitos e cozinha anunciados"
+      "Leitos e cozinha",
+      "Anfitrião com histórico e resposta rápida"
     ],
     "principais_pontos_negativos": [
-      "Praia a vinte minutos de carro segundo anfitrião",
-      "Sala compacta",
-      "Banheiro único"
+      "Carro necessário para a praia",
+      "Sala e cozinha compactas",
+      "Um banheiro"
     ],
     "diferenciais": [
-      "Margem orçamentária ampla e self check-in"
+      "Margem de R$ 516 no orçamento de hospedagem"
     ],
     "riscos": [
-      "Vaga de garagem com ressalva não explicada",
-      "Detectores não informados",
-      "Tempo de deslocamento estimado, não verificado"
+      "Ar-condicionado contraditório",
+      "Apenas uma avaliação própria",
+      "Água quente e itens básicos não oferecidos; detectores não informados"
     ],
     "divergencias": [
-      "Campo hospedes_max indica 5, cabeçalho anuncia 11; quadro para cinco. Sete camas anunciadas, mas nem todas distinguíveis nas fotos."
+      "Descrição e destaques anunciam ar-condicionado, mas lista integral indica indisponibilidade.",
+      "Campo hospedes_max = 5, enquanto cabeçalho informa 11; a oferta aceita cinco."
     ],
     "pendencias": [
-      "Confirmar leitos, garagem, climatização e horários de entrada e saída.",
-      "Confirmar trajeto até praia e comércio.",
-      "Para eventual roteiro Ilha do Mel, confirmar embarque específico, tempo de acesso, estacionamento e possibilidade de banho antes do checkout: 12 min até região portuária não comprova acesso ao embarque."
+      "Confirmar ar-condicionado, distribuição de leitos, vaga de garagem indicada com asterisco e utensílios para cinco.",
+      "Confirmar horários, acesso real às praias e mercados, roupa de cama e regras."
     ]
   },
   "metodologia_version": "mateus-1.0.0"

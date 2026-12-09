@@ -5,13 +5,13 @@
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Cabeçalho do anúncio: 6 hóspedes · 2 quartos · 4 camas · 1 banheiro.",
-      "Total de R$ 700 exibido para cinco hóspedes de 08 a 10/01/2027, com botão Reservar habilitado.",
-      "Nenhuma restrição capturada demonstra incompatibilidade com a convivência casual dos cinco hóspedes."
+      "Oferta de reserva habilitada para 08/01/2027 a 10/01/2027, cinco hóspedes, total de R$ 700.00.",
+      "Capacidade anunciada comporta cinco pessoas; nenhuma restrição comprovadamente incompatível com a rotina casual."
     ],
     "pendencias": [
-      "Reconferir disponibilidade, total final e taxas antes de reservar.",
-      "Confirmar regras integrais de silêncio, convivência e horários."
+      "Reconfirmar disponibilidade e total antes de reservar; detalhamento de taxas não capturado.",
+      "Confirmar regras integrais, horários de silêncio e uso das áreas coletivas.",
+      "Confirmar condições de uso do quintal e churrasqueira compartilhados ou privativos."
     ]
   },
   "preco_considerado": {
@@ -22,134 +22,142 @@
   },
   "criterios": {
     "estrutura_conforto": {
-      "nota": 5.5,
-      "confianca": "medio",
+      "nota": 6.5,
+      "confianca": "alto",
       "provisorio": false,
-      "justificativa": "Cozinha simples mas equipada para preparar almoço, com fogão de seis bocas declarado, refrigeradores e mesas. Ventilador visível ajuda pontualmente; o único banheiro é básico e a disposição interna é pouco folgada.",
+      "justificativa": "A cozinha equipada com fogão de seis bocas, forno e utensílios sustenta bem o almoço coletivo. Chuveiro externo, água quente e ventiladores tornam a rotina de praia prática, embora o banheiro único, mobiliário básico e ausência de climatização mantenham o conforto em nível simples.",
       "pontos_positivos": [
-        "Fogão de seis bocas e forno declarados",
-        "Refrigerador e micro-ondas",
-        "Ventilador visível"
+        "Cozinha equipada para refeições coletivas",
+        "Chuveiro externo e água quente",
+        "Ventiladores portáteis",
+        "Roupas de cama"
       ],
       "pontos_negativos": [
-        "Banheiro simples",
-        "Itens básicos não fornecidos"
+        "Banheiro único",
+        "Mobiliário e acabamento básicos"
       ],
       "evidencias": [
-        "Destaques do anúncio: cozinha com fogão de seis bocas",
-        "Galeria: cozinha, mesas, ventilador e banheiro",
-        "Comodidades indisponíveis: itens básicos"
+        "Comodidades integrais: fogão, forno, utensílios e ventiladores",
+        "Destaques: fogão de seis bocas",
+        "Galeria: cozinha e banheiro",
+        "Comentários: casa tem tudo e conforto"
       ]
     },
     "localizacao": {
-      "nota": 8,
+      "nota": 9,
       "confianca": "alto",
       "provisorio": false,
-      "justificativa": "Cinco minutos a pé até a praia, corroborados por hóspedes que faziam o trajeto diariamente, favorecem muito a alternância entre almoço, descanso e mar. A região é descrita como sossegada, mas não há confirmação sobre comércio próximo.",
+      "justificativa": "Cinco minutos a pé até a praia, com relatos de caminhadas diárias e acesso a mercado, farmácia e duas opções de praia, sustentam excelente praticidade para almoçar em casa e ir e voltar da areia. A tranquilidade também é corroborada por hóspedes.",
       "pontos_positivos": [
-        "Praia acessível a pé",
-        "Estacionamento gratuito",
-        "Ambiente tranquilo descrito"
+        "Praia a cerca de cinco minutos a pé",
+        "Mercado e farmácia próximos relatados",
+        "Opções de praia a pé",
+        "Estacionamento gratuito"
       ],
       "pontos_negativos": [],
       "evidencias": [
-        "Destaque: 5 minutos a pé da Praia Pontal do Sul",
-        "Avaliação 1: foi à praia a pé todos os dias",
-        "Avaliação 2: bem próximo à praia"
+        "Localização: 5 minutos a pé da Praia Pontal do Sul",
+        "Comentários 1, 3, 5 e 7: caminhada, comércio e tranquilidade",
+        "Comodidades: estacionamento"
       ]
     },
     "lazer_convivencia": {
       "nota": 6.5,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Varanda coberta com mesa comprida e churrasqueira declarada oferecem espaço útil para reunir cinco inclusive fora do sol ou sob chuva. O quintal compartilhado reduz a certeza de privacidade e os ambientes internos são modestos.",
+      "justificativa": "A varanda coberta comprida com mesas e churrasqueira oferece uma alternativa real para resenha e refeições mesmo sob chuva. A cozinha e jantar são simples e o quintal é compartilhado, o que limita a privacidade; não se demonstra sala ampla para os cinco.",
       "pontos_positivos": [
-        "Varanda coberta com mesa",
-        "Churrasqueira externa declarada",
+        "Varanda coberta com mesas",
+        "Churrasqueira e móveis externos",
         "TV e Wi-Fi"
       ],
       "pontos_negativos": [
         "Quintal compartilhado",
-        "Mobiliário coletivo simples"
+        "Área interna de jantar compacta"
       ],
       "evidencias": [
-        "Galeria: corredor coberto amplo com mesa e bancada, mesas internas e TV",
-        "Destaque: churrasqueira externa",
-        "Comodidades: quintal compartilhado"
+        "Galeria: área externa coberta, mesas e churrasqueira aparente",
+        "Comodidades: quintal compartilhado, churrasqueira e móveis externos"
       ]
     },
     "capacidade_distribuicao": {
       "nota": 6,
       "confianca": "medio",
       "provisorio": false,
-      "justificativa": "Dois quartos e quatro camas declaradas são suficientes em princípio para cinco, com compartilhamento de cama de casal. As fotos sugerem dormitórios simples com pouca circulação junto às camas e um único banheiro.",
+      "justificativa": "Quatro camas distribuídas em dois quartos permitem acomodar cinco com algum compartilhamento. As fotos revelam camas próximas, com circulação limitada, e o banheiro único pode gerar espera após a praia, parcialmente mitigada pelo chuveiro externo para retirar areia.",
       "pontos_positivos": [
         "Dois quartos",
-        "Quatro camas, incluindo cama de casal visível"
+        "Quatro camas",
+        "Chuveiro externo"
       ],
       "pontos_negativos": [
-        "Um banheiro",
-        "Distribuição exata das quatro camas não esclarecida"
+        "Pouca circulação em alguns quartos",
+        "Banheiro interno único"
       ],
       "evidencias": [
-        "Cabeçalho: 6 hóspedes, 2 quartos, 4 camas, 1 banheiro",
-        "Galeria: camas de casal e solteiro, quarto 2"
+        "Texto complementar: 6 hóspedes, 2 quartos, 4 camas, 1 banheiro",
+        "Galeria: quartos 1 e 2 e banheiro",
+        "Comodidades: chuveiro externo"
       ]
     },
     "conservacao_estetica": {
-      "nota": 4.5,
-      "confianca": "medio",
+      "nota": 5.5,
+      "confianca": "alto",
       "provisorio": false,
-      "justificativa": "A casa tem acabamentos modestos e antigos, com desgaste aparente no banheiro e organização visual irregular na cozinha. Os dois relatos de limpeza e a categoria limpeza 5,0 contrapõem a aparência simples, sem eliminar os sinais materiais.",
+      "justificativa": "A estética é simples, com cores fortes, móveis de madeira usados e acabamento antigo no banheiro. A aparência funcional e os relatos repetidos de limpeza e organização afastam a interpretação de descuido generalizado.",
       "pontos_positivos": [
-        "Relatos de limpeza e organização",
-        "Área externa coberta com piso cerâmico"
+        "Limpeza fortemente corroborada",
+        "Organização elogiada",
+        "Área externa revestida"
       ],
       "pontos_negativos": [
-        "Banheiro com acabamento desgastado",
-        "Mobiliário antigo e ambiente visualmente carregado"
+        "Acabamentos e móveis antigos",
+        "Banheiro visualmente básico"
       ],
       "evidencias": [
-        "Galeria: banheiro, cozinha, quartos e varanda",
-        "Texto complementar: limpeza 5,0; dois comentários positivos"
+        "Galeria: cozinha, quartos, banheiro e varanda",
+        "Avaliações: limpeza 5,0 e relatos de organização"
       ]
     },
     "confiabilidade_anuncio": {
-      "nota": 8,
-      "confianca": "medio",
+      "nota": 8.5,
+      "confianca": "alto",
       "provisorio": false,
-      "justificativa": "Oito avaliações com média 4,88, relatos específicos de limpeza e proximidade, selo de preferência e Superhost sustentam boa confiança. A comunicação é rápida, embora apenas dois comentários completos tenham sido capturados.",
+      "justificativa": "Oito avaliações com média 4,88, relatos específicos e convergentes de limpeza, acesso e atendimento, selo Superhost e resposta rápida sustentam elevada segurança na proposta. A estrutura simples é reconhecida por hóspede; regras completas e segurança ainda precisam de esclarecimento.",
       "pontos_positivos": [
+        "Oito avaliações favoráveis",
         "Superhost e preferido dos hóspedes",
-        "Resposta 100% em até uma hora",
-        "Comentários corroboram acesso e limpeza"
+        "Resposta de 100% em até uma hora",
+        "Relatos detalhados e convergentes"
       ],
       "pontos_negativos": [
-        "Somente dois dos oito comentários disponíveis na captura"
+        "Regras integrais não capturadas"
       ],
       "evidencias": [
-        "Texto complementar: 4,88 em oito avaliações, limpeza e comunicação 5,0",
-        "Perfil: 100% de resposta em até uma hora",
-        "Avaliações 1 e 2"
+        "Texto complementar: 4,88/8 e exatidão 4,8",
+        "Anfitriã: 100%, até uma hora",
+        "Comentários 1–8"
       ]
     },
     "custo_beneficio": {
-      "nota": 8,
-      "confianca": "medio",
+      "nota": 8.5,
+      "confianca": "alto",
       "provisorio": false,
-      "justificativa": "R$ 700 (R$ 140 por pessoa) preserva R$ 300 do teto e proporciona acesso muito conveniente à praia, cozinha e espaço coberto para convivência. Os acabamentos e o único banheiro impõem concessões, mas não comprometem o essencial do roteiro.",
+      "justificativa": "R$ 700 (R$ 140 por pessoa) deixam R$ 300 de folga e oferecem acesso a pé, cozinha equipada, churrasqueira coberta e histórico confiável. O padrão simples, quintal compartilhado e banheiro único são concessões razoáveis pelo valor, sem tornar a experiência excepcional.",
       "pontos_positivos": [
-        "Boa margem orçamentária",
-        "Praia a pé e churrasqueira",
-        "Cozinha funcional"
+        "Folga de R$ 300",
+        "Praia e comércio a pé",
+        "Cozinha equipada e churrasqueira",
+        "Histórico favorável"
       ],
       "pontos_negativos": [
-        "Acabamentos modestos",
-        "Quintal compartilhado e itens básicos não fornecidos"
+        "Conforto e acabamento simples",
+        "Privacidade externa parcial"
       ],
       "evidencias": [
-        "Quadro de reserva: total R$ 700",
-        "Galeria e destaques de cozinha, churrasqueira e praia"
+        "Reserva: R$ 700",
+        "Galeria: varanda e quartos",
+        "Comodidades e comentários sobre localização e conforto"
       ]
     }
   },
@@ -164,43 +172,43 @@
       "Varanda coberta"
     ],
     "observacoes": [
-      "Cozinha e mesas domésticas com mobiliário antigo.",
-      "Quarto azul com cama de casal e cama individual nas fotos.",
-      "Banheiro pequeno, revestimento com marcas de uso e acessórios simples.",
-      "Área coberta comprida com mesa e bancada, oferecendo permanência fora dos quartos.",
-      "Ventilador de parede e TV visíveis."
+      "Varanda comprida e coberta com mesas e espaço de circulação, adequada para conversas e refeições.",
+      "Cozinha simples com bancada metálica e equipamentos; lista de comodidades amplia a evidência funcional.",
+      "Quartos com várias camas relativamente próximas.",
+      "Banheiro tem acabamento antigo e área de banho simples.",
+      "Quintal e acesso externo não parecem demonstrar exclusividade; compartilhamento confirmado pelo anúncio."
     ],
     "limitacoes": [
-      "Resolução reduzida nos mosaicos; distribuição de todas as camas não é inequívoca.",
-      "Não é possível confirmar exclusividade da varanda ou estado da churrasqueira em detalhe."
+      "Alguns enquadramentos pequenos e resolução limitada.",
+      "Não é possível inspecionar todos os colchões, a distribuição exata dos ventiladores ou a privacidade da varanda."
     ]
   },
   "parecer": {
-    "resumo": "Casa simples e funcional para praia, com área coberta de convivência e histórico favorável de atendimento.",
-    "experiencia_esperada": "Permite ir e voltar da praia a pé, fazer almoço e reunir os cinco na varanda; privacidade externa e conforto do banheiro são concessões.",
+    "resumo": "Casa simples de praia com boa infraestrutura para almoço, convivência e retornos frequentes da areia.",
+    "experiencia_esperada": "Os cinco podem caminhar à praia, comprar mantimentos perto, cozinhar e passar tardes na varanda coberta. O padrão doméstico é funcional, com atenção ao compartilhamento de áreas e ao banheiro único.",
     "principais_pontos_positivos": [
-      "Praia a cinco minutos a pé",
-      "Varanda coberta e churrasqueira declarada",
-      "Anfitriã responsiva e avaliações positivas"
+      "Praia e serviços próximos",
+      "Varanda e churrasqueira",
+      "Cozinha equipada",
+      "Limpeza e atendimento corroborados"
     ],
     "principais_pontos_negativos": [
       "Quintal compartilhado",
-      "Acabamentos básicos e banheiro único",
-      "Checkout antes das 12h"
+      "Banheiro único",
+      "Acabamento básico"
     ],
     "diferenciais": [
-      "Área coberta para refeições e conversa, mesmo sob chuva"
+      "Varanda coberta e chuveiro externo para a rotina de praia"
     ],
     "riscos": [
-      "Confirmar uso exclusivo da área coberta e churrasqueira",
-      "Itens básicos indisponíveis; detectores não informados"
+      "Privacidade externa e ruído em área compartilhada",
+      "Detectores não informados"
     ],
     "divergencias": [
-      "Capacidade estruturada de cinco corresponde à consulta; cabeçalho anuncia seis."
+      "Capacidade estruturada de cinco coincide com consulta; texto anuncia seis."
     ],
     "pendencias": [
-      "Confirmar distribuição das quatro camas, água quente, roupa de cama e privacidade da área externa.",
-      "Confirmar regras de ruído e horários."
+      "Confirmar exclusividade da varanda/churrasqueira, regras de silêncio, disposição das camas e itens básicos a levar. Checkout antes das 12h."
     ]
   },
   "metodologia_version": "mateus-1.0.0"
