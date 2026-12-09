@@ -97,16 +97,15 @@ body:has(.explore-dialog[open]) { overflow: hidden; }
 .explore-scores .explore-score-badge > span { font-size: 11px; font-weight: 750; }
 .explore-scores .explore-final {
   border: 2px solid transparent;
-  color: #fff;
   background:
-    linear-gradient(118deg, transparent 55%, #fff2 66%, transparent 77%) padding-box,
-    linear-gradient(135deg, color-mix(in srgb, var(--note-accent) 26%, #161919), #161919) padding-box,
+    linear-gradient(118deg, transparent 52%, #fff7 64%, transparent 75%) padding-box,
+    linear-gradient(180deg, var(--note-fill), var(--note-accent) 72%) padding-box,
     linear-gradient(128deg, #fff 5%, var(--note-accent) 42%, var(--note-fill) 68%, #fff 100%) border-box;
   box-shadow: inset 0 0 0 1px #fff3, 0 0 12px color-mix(in srgb, var(--note-accent) 46%, transparent);
 }
 .explore-final strong {
   font-size: clamp(21px, 5.6vw, 26px); letter-spacing: -.045em;
-  text-shadow: 0 0 8px color-mix(in srgb, var(--note-accent) 65%, transparent);
+  text-shadow: 0 1px 1px #fff7;
 }
 .explore-final.tier-sem-classificacao { box-shadow: inset 0 0 0 1px #fff3; }
 .explore-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px; padding-top: 10px; }
