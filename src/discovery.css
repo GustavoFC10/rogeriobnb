@@ -88,21 +88,27 @@ body:has(.explore-dialog[open]) { overflow: hidden; }
 .explore-scores li > span:not(.visually-hidden) { font-size: 10px; line-height: 1.1; overflow-wrap: anywhere; }
 .explore-scores .explore-score-badge {
   grid-column: span 3; display: flex; justify-content: center; align-items: center; gap: clamp(4px, 1.2vw, 10px);
-  min-height: 38px; padding: 4px 7px; border-radius: 999px; border-color: #ffffff90;
-  background: linear-gradient(166deg, #fff9, #fff0 48%), linear-gradient(120deg, var(--note-fill), var(--note-accent));
-  box-shadow: inset 0 1px 2px #fffc;
+  min-height: 38px; padding: 4px 7px; border-color: #ffffff66;
+  background: linear-gradient(180deg, #fff5, #fff0 65%) var(--note-fill);
 }
 .explore-score-badge.tier-colorido { --note-fill: #b4e1f3; --note-accent: #e9b4f9; }
 .explore-score-badge strong { font-size: 17px; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .explore-score-badge small { margin-left: 2px; font-size: 9px; letter-spacing: 0; }
 .explore-scores .explore-score-badge > span { font-size: 11px; font-weight: 750; }
 .explore-scores .explore-final {
-  border-color: color-mix(in srgb, var(--note-accent) 38%, #fff);
-  background: radial-gradient(ellipse at 18% 0%, #fffc, #fff0 66%), linear-gradient(140deg, var(--note-fill), var(--note-accent));
-  box-shadow: inset 0 0 0 1px #fff7, 0 0 9px color-mix(in srgb, var(--note-accent) 52%, transparent);
+  border: 2px solid transparent;
+  color: #fff;
+  background:
+    linear-gradient(118deg, transparent 55%, #fff2 66%, transparent 77%) padding-box,
+    linear-gradient(135deg, color-mix(in srgb, var(--note-accent) 26%, #161919), #161919) padding-box,
+    linear-gradient(128deg, #fff 5%, var(--note-accent) 42%, var(--note-fill) 68%, #fff 100%) border-box;
+  box-shadow: inset 0 0 0 1px #fff3, 0 0 12px color-mix(in srgb, var(--note-accent) 46%, transparent);
 }
-.explore-final strong { font-size: clamp(20px, 5.6vw, 24px); letter-spacing: -.045em; }
-.explore-final.tier-sem-classificacao { box-shadow: inset 0 1px 2px #fffc; }
+.explore-final strong {
+  font-size: clamp(21px, 5.6vw, 26px); letter-spacing: -.045em;
+  text-shadow: 0 0 8px color-mix(in srgb, var(--note-accent) 65%, transparent);
+}
+.explore-final.tier-sem-classificacao { box-shadow: inset 0 0 0 1px #fff3; }
 .explore-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px; padding-top: 10px; }
 .explore-price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 5px 8px; }
 .explore-price strong { font-size: 23px; letter-spacing: -.035em; white-space: nowrap; }
