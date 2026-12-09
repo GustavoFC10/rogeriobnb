@@ -1,0 +1,472 @@
+{
+  "schema_version": "1.0.0",
+  "airbnb_id": "1819564400878448352",
+  "url": "https://www.airbnb.com.br/rooms/1819564400878448352?check_in=2027-01-08&check_out=2027-01-10&adults=5",
+  "titulo": "Alugo casa",
+  "captura": {
+    "capturado_em_utc": "2026-12-08T03:25:00.952859+00:00",
+    "url_final": "https://www.airbnb.com.br/rooms/1819564400878448352?check_in=2027-01-08&check_out=2027-01-10&adults=5&source_impression_id=p3_1796700265_P30lxaWSS2dKj5dC",
+    "status_http": 200,
+    "status": "completo",
+    "idioma": "pt",
+    "fontes": [
+      {
+        "referencia": "registro_original",
+        "tipo": "registro_original",
+        "url": "https://www.airbnb.com.br/rooms/1819564400878448352?check_in=2027-01-08&check_out=2027-01-10&adults=5",
+        "capturado_em_utc": "2026-12-07T16:42:55.005Z"
+      },
+      {
+        "referencia": "pagina_html",
+        "tipo": "pagina_anuncio",
+        "url": "pagina.html",
+        "capturado_em_utc": "2026-12-08T03:25:00.952859+00:00"
+      },
+      {
+        "referencia": "texto_renderizado",
+        "tipo": "texto_renderizado",
+        "url": "https://www.airbnb.com.br/rooms/1819564400878448352?check_in=2027-01-08&check_out=2027-01-10&adults=5",
+        "capturado_em_utc": "2026-12-08T03:25:00.952859+00:00"
+      },
+      {
+        "referencia": "dados_estruturados",
+        "tipo": "dados_estruturados",
+        "url": "https://www.airbnb.com.br/rooms/1819564400878448352?check_in=2027-01-08&check_out=2027-01-10&adults=5",
+        "capturado_em_utc": "2026-12-08T03:25:00.952859+00:00"
+      },
+      {
+        "referencia": "galeria_html",
+        "tipo": "galeria",
+        "url": "galeria.html",
+        "capturado_em_utc": "2026-12-08T03:25:00.952859+00:00"
+      },
+      {
+        "referencia": "comodidades_anuncio",
+        "tipo": "dados_estruturados",
+        "url": "comodidades-anuncio.json",
+        "capturado_em_utc": "2026-12-08T05:05:37.878467+00:00"
+      },
+      {
+        "referencia": "descricao_completa",
+        "tipo": "texto_renderizado",
+        "url": "descricao-completa.json",
+        "capturado_em_utc": "2026-12-08T05:05:33.058298+00:00"
+      },
+      {
+        "referencia": "comentarios_anuncio",
+        "tipo": "texto_renderizado",
+        "url": "comentarios-anuncio.json",
+        "capturado_em_utc": "2026-12-08T05:05:37.588017+00:00"
+      }
+    ],
+    "limitacoes": [],
+    "divergencias": [],
+    "campos_nao_capturados": [
+      "regras.regras_integral"
+    ],
+    "evidencias": [
+      {
+        "campo": "reserva.disponibilidade",
+        "fonte_ref": "texto_renderizado",
+        "trecho": "Reservar · Você ainda não será cobrado"
+      },
+      {
+        "campo": "reserva.botao_reservar_habilitado",
+        "fonte_ref": "pagina_html",
+        "trecho": "Botão Reservar exibido no quadro de reserva."
+      },
+      {
+        "campo": "anfitriao.tempo_hospedando_texto",
+        "fonte_ref": "texto_renderizado",
+        "trecho": "hospeda há 5 meses"
+      },
+      {
+        "campo": "anfitriao.taxa_resposta_pct",
+        "fonte_ref": "texto_renderizado",
+        "trecho": "Taxa de resposta: 18%"
+      },
+      {
+        "campo": "anfitriao.tempo_resposta_texto",
+        "fonte_ref": "texto_renderizado",
+        "trecho": "Responde em alguns dias ou mais"
+      },
+      {
+        "campo": "reserva.politica_cancelamento_texto",
+        "fonte_ref": "texto_renderizado",
+        "trecho": "Cancelamento gratuito antes de 7 de janeiro. Se você cancelar antes do check-in em 8 de janeiro, receberá um reembolso parcial."
+      },
+      {
+        "campo": "reserva.cancelamento_gratuito_ate",
+        "fonte_ref": "texto_renderizado",
+        "trecho": "Cancelamento gratuito antes de 7 de janeiro"
+      },
+      {
+        "campo": "titulo",
+        "fonte_ref": "pagina_html",
+        "trecho": "Alugo casa"
+      },
+      {
+        "campo": "coleta_original.preco_total_brl",
+        "fonte_ref": "registro_original",
+        "trecho": "Preço preliminar da busca: R$ 940; não confirmado no anúncio."
+      },
+      {
+        "campo": "reserva.preco_total_brl",
+        "fonte_ref": "texto_renderizado",
+        "trecho": "Total: R$ 940"
+      },
+      {
+        "campo": "capacidade.hospedes_max",
+        "fonte_ref": "texto_renderizado",
+        "trecho": "Hóspedes"
+      }
+    ]
+  },
+  "coleta_original": {
+    "coletado_em_utc": "2026-12-07T16:42:55.005Z",
+    "titulo": "Alugo casa",
+    "localidade": "Guaratuba",
+    "tipo": "Casa",
+    "preco_total_brl": 940,
+    "preco_por_pessoa_brl": 188,
+    "nota": null,
+    "numero_avaliacoes": null,
+    "quartos": 2,
+    "camas": 2,
+    "banheiros_texto": "1 banheiro",
+    "datas_exatas": null,
+    "disponibilidade_texto": "exibido_na_busca_para_datas_e_hospedes_solicitados",
+    "hospedes_consulta": 5,
+    "dentro_teto": true
+  },
+  "anuncio": {
+    "cobertura": "parcial",
+    "tipo_propriedade": "Casa",
+    "tipo_acomodacao": "inteira",
+    "descricao_integral": "Alugo casa para 6 pessoas em Guaratuba.\nCasa simples com itens do mais básicos de cozinha, ideal para tirar um descanso e curtir a praia",
+    "outras_observacoes_integral": null,
+    "destaques": [
+      "Acesso à praia anunciado — O acesso à praia está anunciado, enquanto as praias mencionadas ficam a cerca de 75 minutos a pé.",
+      "Cozinha para refeições simples — Uma casa privada com cozinha com utensílios básicos para preparar refeições simples.",
+      "Estacionamento gratuito — O estacionamento gratuito oferece aos hóspedes um lugar para deixar o carro na casa."
+    ],
+    "preferido_dos_hospedes": null,
+    "superhost": null
+  },
+  "reserva": {
+    "cobertura": "parcial",
+    "checkin": "2027-01-08",
+    "checkout": "2027-01-10",
+    "hospedes_consulta": 5,
+    "noites": 2,
+    "teto_total_brl": 1000,
+    "moeda": "BRL",
+    "parametros_confirmados_na_pagina": true,
+    "preco_total_brl": 940.0,
+    "preco_por_pessoa_brl": 188.0,
+    "preco_por_noite_brl": 470.0,
+    "preco_antes_desconto_brl": null,
+    "desconto_brl": null,
+    "taxa_limpeza_brl": null,
+    "taxa_servico_brl": null,
+    "impostos_brl": null,
+    "outras_taxas_brl": null,
+    "taxas_inclusas_no_total": null,
+    "detalhamento_preco_texto": null,
+    "disponibilidade": "oferta_exibida",
+    "botao_reservar_habilitado": true,
+    "politica_cancelamento_texto": "Cancelamento gratuito antes de 7 de janeiro. Se você cancelar antes do check-in em 8 de janeiro, receberá um reembolso parcial.",
+    "cancelamento_gratuito_ate": "2027-01-07",
+    "observacoes": []
+  },
+  "localizacao": {
+    "cobertura": "parcial",
+    "pais": "Brasil",
+    "estado": null,
+    "cidade": "Guaratuba",
+    "bairro_balneario": null,
+    "latitude": null,
+    "longitude": null,
+    "precisao_coordenadas": "nao_verificado",
+    "localizacao_verificada_pelo_airbnb": null,
+    "descricao_localizacao": null,
+    "distancia_praia_m_declarada": null,
+    "distancia_praia_texto": null,
+    "praia_nome_declarado": null,
+    "pontos_proximos_declarados": [],
+    "acesso_transporte_texto": null,
+    "observacoes": []
+  },
+  "capacidade": {
+    "cobertura": "parcial",
+    "hospedes_max": 5,
+    "quartos": 2,
+    "camas_total": 2,
+    "banheiros_total": 1,
+    "suites": null,
+    "banheiros_texto": "1 banheiro",
+    "distribuicao_camas": [],
+    "ambientes_declarados": [],
+    "descricao_distribuicao": null
+  },
+  "comodidades": {
+    "cobertura": "completo",
+    "total_disponiveis_anunciado": 8,
+    "disponiveis": [
+      {
+        "nome": "Água quente",
+        "categoria": "Banheiro",
+        "detalhes": null
+      },
+      {
+        "nome": "Itens básicos",
+        "categoria": "Quarto e lavanderia",
+        "detalhes": "Toalhas, lençóis, sabonete e papel higiênico"
+      },
+      {
+        "nome": "Câmeras de segurança na parte externa da propriedade",
+        "categoria": "Segurança doméstica",
+        "detalhes": null
+      },
+      {
+        "nome": "Wi-Fi",
+        "categoria": "Internet e escritório",
+        "detalhes": null
+      },
+      {
+        "nome": "Cozinha",
+        "categoria": "Cozinha e sala de jantar",
+        "detalhes": "Espaço onde os hóspedes podem preparar suas próprias refeições"
+      },
+      {
+        "nome": "Itens básicos de cozinha",
+        "categoria": "Cozinha e sala de jantar",
+        "detalhes": "Vasilhas, panelas, óleo, sal e pimenta"
+      },
+      {
+        "nome": "Acesso à praia",
+        "categoria": "Características da localização",
+        "detalhes": "Os hóspedes têm acesso a uma praia próxima"
+      },
+      {
+        "nome": "Estacionamento gratuito no local",
+        "categoria": "Estacionamento e instalações",
+        "detalhes": null
+      }
+    ],
+    "indisponiveis": [
+      {
+        "nome": "TV",
+        "categoria": "O que não é oferecido",
+        "detalhes": null
+      },
+      {
+        "nome": "Máquina de lavar",
+        "categoria": "O que não é oferecido",
+        "detalhes": null
+      },
+      {
+        "nome": "Secadora",
+        "categoria": "O que não é oferecido",
+        "detalhes": null
+      },
+      {
+        "nome": "Ar-condicionado",
+        "categoria": "O que não é oferecido",
+        "detalhes": null
+      },
+      {
+        "nome": "Detector de fumaça",
+        "categoria": "O que não é oferecido",
+        "detalhes": "Este lugar pode não ter um detector de fumaça. Entre em contato com o anfitrião caso tenha qualquer dúvida."
+      },
+      {
+        "nome": "Detector de monóxido de carbono",
+        "categoria": "O que não é oferecido",
+        "detalhes": "Esse lugar pode não ter um detector de monóxido de carbono. Entre em contato com o anfitrião caso tenha qualquer dúvida."
+      },
+      {
+        "nome": "Aquecedor",
+        "categoria": "O que não é oferecido",
+        "detalhes": null
+      }
+    ],
+    "destaques_normalizados": {
+      "piscina": null,
+      "piscina_privativa": null,
+      "churrasqueira": null,
+      "jacuzzi": null,
+      "ar_condicionado": false,
+      "ventilador": null,
+      "wifi": true,
+      "tv": false,
+      "cozinha": true,
+      "geladeira": null,
+      "freezer": null,
+      "micro_ondas": null,
+      "fogao": null,
+      "forno": null,
+      "utensilios_cozinha": null,
+      "mesa_jantar": null,
+      "garagem": null,
+      "estacionamento_gratuito": true,
+      "maquina_lavar": false,
+      "roupas_cama": null,
+      "roupas_banho": null,
+      "agua_quente": null,
+      "quintal": null,
+      "varanda": null,
+      "area_gourmet": null,
+      "vista_mar": null,
+      "jogos": null,
+      "alarme": null,
+      "detector_fumaca": false,
+      "detector_monoxido_carbono": false,
+      "cameras_externas": null
+    },
+    "detalhes": {
+      "ambientes_climatizados": [],
+      "vagas_estacionamento": null,
+      "vagas_cobertas": null,
+      "capacidade_mesa_jantar": null,
+      "piscina_tipo": null,
+      "observacoes": []
+    }
+  },
+  "avaliacoes": {
+    "cobertura": "completo",
+    "nota_geral": null,
+    "total_anunciado": 0,
+    "total_capturado": 0,
+    "notas_categorias": {
+      "limpeza": null,
+      "exatidao": null,
+      "checkin": null,
+      "comunicacao": null,
+      "localizacao": null,
+      "custo_beneficio": null
+    },
+    "distribuicao_estrelas_pct": {
+      "1": null,
+      "2": null,
+      "3": null,
+      "4": null,
+      "5": null
+    },
+    "resumo_airbnb": null,
+    "temas_airbnb": [],
+    "comentarios": [],
+    "observacoes": []
+  },
+  "anfitriao": {
+    "cobertura": "parcial",
+    "superhost": null,
+    "tempo_hospedando_texto": "5 meses",
+    "nota_media": null,
+    "total_avaliacoes": null,
+    "taxa_resposta_pct": 18,
+    "tempo_resposta_texto": "Responde em alguns dias ou mais",
+    "idiomas": [],
+    "informacoes_relevantes": null
+  },
+  "regras": {
+    "cobertura": "parcial",
+    "checkin_a_partir": null,
+    "checkin_ate": null,
+    "checkout_ate": null,
+    "limite_hospedes": null,
+    "festas_eventos_permitidos": null,
+    "visitantes_permitidos": null,
+    "animais_permitidos": null,
+    "fumar_permitido": null,
+    "horario_silencio_texto": null,
+    "regras_integral": null,
+    "seguranca_propriedade_texto": null,
+    "outras_restricoes": []
+  },
+  "galeria": {
+    "cobertura": "completo",
+    "total_fotos_anunciado": null,
+    "total_fotos_capturado": 7,
+    "total_fotos_nos_mosaicos": 7,
+    "foto_capa_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1819564400878448352/original/d88cd1b7-7b16-49e0-83e2-272f9ff6ed46.jpeg?im_w=480",
+    "mosaicos": [
+      {
+        "arquivo": "galeria_completa.png",
+        "largura_px": 1440,
+        "altura_px": 1932,
+        "numeros_fotos": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    "fotos": [
+      {
+        "numero": 1,
+        "url_original": "https://a0.muscache.com/im/pictures/hosting/Hosting-1819564400878448352/original/d88cd1b7-7b16-49e0-83e2-272f9ff6ed46.jpeg?im_w=480",
+        "legenda_original": "Imagem 1 do anúncio",
+        "ambiente_declarado": null,
+        "mosaico_arquivo": "galeria_completa.png",
+        "posicao_no_mosaico": 1
+      },
+      {
+        "numero": 2,
+        "url_original": "https://a0.muscache.com/im/pictures/hosting/Hosting-1819564400878448352/original/303d9826-d74a-48c9-ad70-a3b26348c524.jpeg?im_w=720",
+        "legenda_original": "Imagem 2 do anúncio",
+        "ambiente_declarado": null,
+        "mosaico_arquivo": "galeria_completa.png",
+        "posicao_no_mosaico": 2
+      },
+      {
+        "numero": 3,
+        "url_original": "https://a0.muscache.com/im/pictures/hosting/Hosting-1819564400878448352/original/b5003c2b-2156-4ec4-8765-e28913ca3b27.jpeg?im_w=720",
+        "legenda_original": "Imagem 3 do anúncio",
+        "ambiente_declarado": null,
+        "mosaico_arquivo": "galeria_completa.png",
+        "posicao_no_mosaico": 3
+      },
+      {
+        "numero": 4,
+        "url_original": "https://a0.muscache.com/im/pictures/hosting/Hosting-1819564400878448352/original/2fe906d7-d842-4878-8ea5-cfc7c7d837d7.jpeg?im_w=720",
+        "legenda_original": "Imagem 4 do anúncio",
+        "ambiente_declarado": null,
+        "mosaico_arquivo": "galeria_completa.png",
+        "posicao_no_mosaico": 4
+      },
+      {
+        "numero": 5,
+        "url_original": "https://a0.muscache.com/im/pictures/hosting/Hosting-1819564400878448352/original/341fc414-5d6d-417f-ac45-bcf02012fc25.jpeg?im_w=720",
+        "legenda_original": "Imagem 5 do anúncio",
+        "ambiente_declarado": null,
+        "mosaico_arquivo": "galeria_completa.png",
+        "posicao_no_mosaico": 5
+      },
+      {
+        "numero": 6,
+        "url_original": "https://a0.muscache.com/im/pictures/hosting/Hosting-1819564400878448352/original/eaf25185-a494-4fbf-8f9e-d2b7cd17511c.jpeg?im_w=240",
+        "legenda_original": "Imagem 6 do anúncio",
+        "ambiente_declarado": null,
+        "mosaico_arquivo": "galeria_completa.png",
+        "posicao_no_mosaico": 6
+      },
+      {
+        "numero": 7,
+        "url_original": "https://a0.muscache.com/im/pictures/hosting/Hosting-1819564400878448352/original/05ac8aae-c13d-4240-b1d4-76caaa6dc773.jpeg?im_w=720",
+        "legenda_original": "Imagem 7 do anúncio",
+        "ambiente_declarado": null,
+        "mosaico_arquivo": "galeria_completa.png",
+        "posicao_no_mosaico": 7
+      }
+    ],
+    "observacoes": [
+      "A imagem anexada é uma captura da interface original do tour, unida a partir das rolagens do diálogo."
+    ]
+  },
+  "texto_complementar": "Alugo casa\nEspaço inteiro: casa em Guaratuba, Brasil\n6 hóspedes · 2 quartos · 2 camas · 1 banheiro\nNovo anúncio\nNovidade\nDestaques do anúncio\nAcesso à praia anunciado\nO acesso à praia está anunciado, enquanto as praias mencionadas ficam a cerca de 75 minutos a pé.\nCozinha para refeições simples\nUma casa privada com cozinha com utensílios básicos para preparar refeições simples.\nEstacionamento gratuito\nO estacionamento gratuito oferece aos hóspedes um lugar para deixar o carro na casa.\nAnfitriã(o): Cinthia\nhospeda há 5 meses\nSaiba mais sobre os resumos\nAlugo casa para 6 pessoas em Guaratuba.\nCasa simples com itens do mais básicos de cozinha, ideal para tirar um descanso e curtir a praia\nO que esse lugar oferece\nCozinha\nAcesso à praia\nEstacionamento gratuito no local\nWi-Fi\nCâmeras de segurança na parte externa da propriedade\nO que não é oferecido\nIndisponível: Detector de fumaça\nDetector de fumaça\nIndisponível: Detector de monóxido de carbono\nDetector de monóxido de carbono\nIndisponível: TV\nTV\ne mais 4\nMostrar todas as 8 comodidades\n2 noites em Guaratuba\n8 de jan. de 2027 - 10 de jan. de 2027\nJaneiro de 2027\nFevereiro de 2027\nD\nS\nT\nQ\nS\nD\nS\nT\nQ\nS\nLimpar datas\nTotal: R$ 940\nMostrar detalhamento de preço\nTotal: R$ 940\nOu 6x R$ 157 sem juros\nCHECK-IN\n08/01/2027\nCHECKOUT\n10/01/2027\n5 hóspedes\nCancelamento gratuito antes de 7 de janeiro\nReservar\nVocê ainda não será cobrado\nDenunciar este anúncio\nNovo · Ainda não tem avaliações\nSeja a primeira pessoa a avaliar este lugar.\nOnde você estará\nGuaratuba, Paraná, Brasil\nEncontre coisas para fazer\nExperimente um café local\nEncontre transporte público\nExplore restaurantes\nConheça seu anfitrião\nCinthia\nComeçou a hospedar em 2026\nInformações do anfitrião\nTaxa de resposta: 18%\nResponde em alguns dias ou mais\nEnviar mensagem ao anfitrião\nPara ajudar a se proteger, sempre use o Airbnb para fazer pagamentos e se comunicar com os anfitriões.\nO que você deve saber\nRegras da Casa\nConfira essas informações para ter uma estadia tranquila.\nVer mais\nSegurança e propriedade\nDetector de monóxido de carbono não informado, detector de fumaça não informado, câmeras de segurança na parte externa da propriedade\nVer mais\nCancelamento gratuito antes de 7 de janeiro. Se você cancelar antes do check-in em 8 de janeiro, receberá um reembolso parcial.\nConsulte a política completa deste anfitrião para saber mais.\nVer mais"
+}

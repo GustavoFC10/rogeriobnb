@@ -1,0 +1,593 @@
+{
+  "schema_version": "1.0.0",
+  "airbnb_id": "1822178654851132762",
+  "url": "https://www.airbnb.com.br/rooms/1822178654851132762?check_in=2027-01-08&check_out=2027-01-10&adults=5",
+  "titulo": "à três quardras do mar",
+  "captura": {
+    "capturado_em_utc": "2026-12-07T17:51:04.239939+00:00",
+    "url_final": "https://www.airbnb.com.br/rooms/1822178654851132762?check_in=2027-01-08&check_out=2027-01-10&adults=5&source_impression_id=p3_1796665837_P3wXRRQdSWudtMdj",
+    "status_http": 200,
+    "status": "completo",
+    "idioma": "pt",
+    "fontes": [
+      {
+        "referencia": "registro_original",
+        "tipo": "registro_original",
+        "url": "https://www.airbnb.com.br/rooms/1822178654851132762?check_in=2027-01-08&check_out=2027-01-10&adults=5",
+        "capturado_em_utc": "2026-12-07T16:42:55.005Z"
+      },
+      {
+        "referencia": "pagina_html",
+        "tipo": "pagina_anuncio",
+        "url": "pagina.html",
+        "capturado_em_utc": "2026-12-07T17:51:04.239939+00:00"
+      },
+      {
+        "referencia": "texto_renderizado",
+        "tipo": "texto_renderizado",
+        "url": "https://www.airbnb.com.br/rooms/1822178654851132762?check_in=2027-01-08&check_out=2027-01-10&adults=5",
+        "capturado_em_utc": "2026-12-07T17:51:04.239939+00:00"
+      },
+      {
+        "referencia": "dados_estruturados",
+        "tipo": "dados_estruturados",
+        "url": "https://www.airbnb.com.br/rooms/1822178654851132762?check_in=2027-01-08&check_out=2027-01-10&adults=5",
+        "capturado_em_utc": "2026-12-07T17:51:04.239939+00:00"
+      },
+      {
+        "referencia": "galeria_html",
+        "tipo": "galeria",
+        "url": "galeria.html",
+        "capturado_em_utc": "2026-12-07T17:51:04.239939+00:00"
+      },
+      {
+        "referencia": "comodidades_anuncio",
+        "tipo": "dados_estruturados",
+        "url": "comodidades-anuncio.json",
+        "capturado_em_utc": "2026-12-08T05:47:55.118218+00:00"
+      },
+      {
+        "referencia": "descricao_completa",
+        "tipo": "texto_renderizado",
+        "url": "descricao-completa.json",
+        "capturado_em_utc": "2026-12-08T05:47:50.112739+00:00"
+      },
+      {
+        "referencia": "comentarios_anuncio",
+        "tipo": "texto_renderizado",
+        "url": "comentarios-anuncio.json",
+        "capturado_em_utc": "2026-12-08T05:47:54.653598+00:00"
+      }
+    ],
+    "limitacoes": [
+      "Preço e disponibilidade atuais não são confirmados pela coleta original."
+    ],
+    "divergencias": [],
+    "campos_nao_capturados": [
+      "reserva.preco_total_brl",
+      "regras.regras_integral"
+    ],
+    "evidencias": [
+      {
+        "campo": "reserva.disponibilidade",
+        "fonte_ref": "dados_estruturados",
+        "trecho": "Reserva restrita a hóspedes experientes na captura."
+      },
+      {
+        "campo": "capacidade.distribuicao_camas",
+        "fonte_ref": "texto_renderizado",
+        "trecho": "Quarto 1: 1 cama de casal, 1 cama de solteiro\nQuarto 2: 1 beliche"
+      },
+      {
+        "campo": "comodidades.destaques_normalizados.garagem",
+        "fonte_ref": "descricao_completa",
+        "trecho": "Garagem para apenas 1 carro."
+      },
+      {
+        "campo": "anfitriao.tempo_hospedando_texto",
+        "fonte_ref": "texto_renderizado",
+        "trecho": "Começou a hospedar em 2026"
+      },
+      {
+        "campo": "anfitriao.taxa_resposta_pct",
+        "fonte_ref": "texto_renderizado",
+        "trecho": "Taxa de resposta: 40%"
+      },
+      {
+        "campo": "anfitriao.tempo_resposta_texto",
+        "fonte_ref": "texto_renderizado",
+        "trecho": "Responde em alguns dias ou mais"
+      },
+      {
+        "campo": "reserva.politica_cancelamento_texto",
+        "fonte_ref": "texto_renderizado",
+        "trecho": "Cancelamento gratuito antes de 3 de janeiro. Se você cancelar antes do check-in em 8 de janeiro, receberá um reembolso parcial."
+      },
+      {
+        "campo": "regras.animais_permitidos",
+        "fonte_ref": "dados_estruturados",
+        "trecho": "A política de animais do anúncio indica proibição."
+      },
+      {
+        "campo": "titulo",
+        "fonte_ref": "pagina_html",
+        "trecho": "à três quardras do mar"
+      },
+      {
+        "campo": "coleta_original.preco_total_brl",
+        "fonte_ref": "registro_original",
+        "trecho": "Preço preliminar da busca: R$ 800; não confirmado no anúncio."
+      },
+      {
+        "campo": "capacidade.hospedes_max",
+        "fonte_ref": "texto_renderizado",
+        "trecho": "Hóspedes"
+      }
+    ]
+  },
+  "coleta_original": {
+    "coletado_em_utc": "2026-12-07T16:42:55.005Z",
+    "titulo": "à três quardras do mar",
+    "localidade": "Pontal do Paraná",
+    "tipo": "Apartamento",
+    "preco_total_brl": 800,
+    "preco_por_pessoa_brl": 160,
+    "nota": null,
+    "numero_avaliacoes": null,
+    "quartos": 2,
+    "camas": 4,
+    "banheiros_texto": "1 banheiro",
+    "datas_exatas": null,
+    "disponibilidade_texto": "exibido_na_busca_para_datas_e_hospedes_solicitados",
+    "hospedes_consulta": 5,
+    "dentro_teto": true
+  },
+  "anuncio": {
+    "cobertura": "parcial",
+    "tipo_propriedade": "Apartamento",
+    "tipo_acomodacao": "inteira",
+    "descricao_integral": "🏖️\n\nOutras observações\nGaragem para apenas 1 carro.\n\nO ambiente é bem simples, necessitando uma pequena reforma, estou iniciando agora em locações com objetivo realizar futuras melhorias no espaço.",
+    "outras_observacoes_integral": null,
+    "destaques": [
+      "Caminhada até a Praia de Barrancos — A Praia de Barrancos fica a cerca de 25 minutos a pé para um passeio na praia.",
+      "Cozinha com fogão a gás e forno — Um fogão a gás de quatro bocas e um forno oferecem à cozinha opções úteis para o preparo de refeições.",
+      "Estacionamento gratuito em garagem — A vaga de garagem gratuita acomoda um carro, o que torna a chegada de carro mais conveniente."
+    ],
+    "preferido_dos_hospedes": null,
+    "superhost": null
+  },
+  "reserva": {
+    "cobertura": "parcial",
+    "checkin": "2027-01-08",
+    "checkout": "2027-01-10",
+    "hospedes_consulta": 5,
+    "noites": 2,
+    "teto_total_brl": 1000,
+    "moeda": "BRL",
+    "parametros_confirmados_na_pagina": null,
+    "preco_total_brl": null,
+    "preco_por_pessoa_brl": null,
+    "preco_por_noite_brl": null,
+    "preco_antes_desconto_brl": null,
+    "desconto_brl": null,
+    "taxa_limpeza_brl": null,
+    "taxa_servico_brl": null,
+    "impostos_brl": null,
+    "outras_taxas_brl": null,
+    "taxas_inclusas_no_total": null,
+    "detalhamento_preco_texto": null,
+    "disponibilidade": "restricao_reserva",
+    "botao_reservar_habilitado": null,
+    "politica_cancelamento_texto": "Cancelamento gratuito antes de 3 de janeiro. Se você cancelar antes do check-in em 8 de janeiro, receberá um reembolso parcial.",
+    "cancelamento_gratuito_ate": null,
+    "observacoes": [
+      "A coleta original exibia um preço preliminar; não foi confirmado na página individual."
+    ]
+  },
+  "localizacao": {
+    "cobertura": "parcial",
+    "pais": "Brasil",
+    "estado": null,
+    "cidade": "Pontal do Paraná",
+    "bairro_balneario": null,
+    "latitude": null,
+    "longitude": null,
+    "precisao_coordenadas": "nao_verificado",
+    "localizacao_verificada_pelo_airbnb": null,
+    "descricao_localizacao": null,
+    "distancia_praia_m_declarada": null,
+    "distancia_praia_texto": null,
+    "praia_nome_declarado": null,
+    "pontos_proximos_declarados": [],
+    "acesso_transporte_texto": null,
+    "observacoes": []
+  },
+  "capacidade": {
+    "cobertura": "parcial",
+    "hospedes_max": 5,
+    "quartos": 2,
+    "camas_total": 4,
+    "banheiros_total": 1,
+    "suites": null,
+    "banheiros_texto": "1 banheiro",
+    "distribuicao_camas": [
+      {
+        "ambiente": "Quarto 1",
+        "camas": [
+          {
+            "tipo": "cama de casal",
+            "quantidade": 1,
+            "capacidade_pessoas_por_unidade": 2
+          },
+          {
+            "tipo": "cama de solteiro",
+            "quantidade": 1,
+            "capacidade_pessoas_por_unidade": 1
+          }
+        ],
+        "texto_original": "1 cama de casal, 1 cama de solteiro"
+      },
+      {
+        "ambiente": "Quarto 2",
+        "camas": [
+          {
+            "tipo": "beliche",
+            "quantidade": 1,
+            "capacidade_pessoas_por_unidade": 2
+          }
+        ],
+        "texto_original": "1 beliche"
+      }
+    ],
+    "ambientes_declarados": [
+      "Quarto 1: 1 cama de casal, 1 cama de solteiro",
+      "Quarto 2: 1 beliche"
+    ],
+    "descricao_distribuicao": "Quarto 1\n1 cama de casal, 1 cama de solteiro\nQuarto 2\n1 beliche"
+  },
+  "comodidades": {
+    "cobertura": "completo",
+    "total_disponiveis_anunciado": 24,
+    "disponiveis": [
+      {
+        "nome": "Xampu",
+        "categoria": "Banheiro",
+        "detalhes": null
+      },
+      {
+        "nome": "Máquina de lavar",
+        "categoria": "Quarto e lavanderia",
+        "detalhes": null
+      },
+      {
+        "nome": "Itens básicos",
+        "categoria": "Quarto e lavanderia",
+        "detalhes": "Toalhas, lençóis, sabonete e papel higiênico"
+      },
+      {
+        "nome": "Cabides",
+        "categoria": "Quarto e lavanderia",
+        "detalhes": null
+      },
+      {
+        "nome": "Ferro de passar",
+        "categoria": "Quarto e lavanderia",
+        "detalhes": null
+      },
+      {
+        "nome": "Varal para secar roupas",
+        "categoria": "Quarto e lavanderia",
+        "detalhes": null
+      },
+      {
+        "nome": "TV",
+        "categoria": "Entretenimento",
+        "detalhes": null
+      },
+      {
+        "nome": "Ventilador de teto",
+        "categoria": "Climatização",
+        "detalhes": null
+      },
+      {
+        "nome": "Cozinha",
+        "categoria": "Cozinha e sala de jantar",
+        "detalhes": "Espaço onde os hóspedes podem preparar suas próprias refeições"
+      },
+      {
+        "nome": "Refrigerador",
+        "categoria": "Cozinha e sala de jantar",
+        "detalhes": null
+      },
+      {
+        "nome": "Micro-ondas",
+        "categoria": "Cozinha e sala de jantar",
+        "detalhes": null
+      },
+      {
+        "nome": "Itens básicos de cozinha",
+        "categoria": "Cozinha e sala de jantar",
+        "detalhes": "Vasilhas, panelas, óleo, sal e pimenta"
+      },
+      {
+        "nome": "Pratos e talheres",
+        "categoria": "Cozinha e sala de jantar",
+        "detalhes": "Pratos, tigelas, copos, talheres e outros utensílios"
+      },
+      {
+        "nome": "Fogão a gás Other",
+        "categoria": "Cozinha e sala de jantar",
+        "detalhes": null
+      },
+      {
+        "nome": "Forno",
+        "categoria": "Cozinha e sala de jantar",
+        "detalhes": null
+      },
+      {
+        "nome": "Cafeteira: cafeteira elétrica",
+        "categoria": "Cozinha e sala de jantar",
+        "detalhes": null
+      },
+      {
+        "nome": "Liquidificador",
+        "categoria": "Cozinha e sala de jantar",
+        "detalhes": null
+      },
+      {
+        "nome": "Utensílios para churrasco",
+        "categoria": "Cozinha e sala de jantar",
+        "detalhes": "Combustível (por exemplo, carvão) e utensílios utilizados para grelhar alimentos"
+      },
+      {
+        "nome": "Mesa de jantar",
+        "categoria": "Cozinha e sala de jantar",
+        "detalhes": null
+      },
+      {
+        "nome": "Churrasqueira",
+        "categoria": "Ar livre",
+        "detalhes": null
+      },
+      {
+        "nome": "Estacionamento gratuito no local",
+        "categoria": "Estacionamento e instalações",
+        "detalhes": null
+      },
+      {
+        "nome": "Casa de um piso",
+        "categoria": "Estacionamento e instalações",
+        "detalhes": "Não há escadas na casa"
+      },
+      {
+        "nome": "É permitido deixar as bagagens",
+        "categoria": "Serviços",
+        "detalhes": "Os hóspedes podem deixar suas malas antes ou depois do horário de check-in"
+      },
+      {
+        "nome": "Permitido fumar",
+        "categoria": "Serviços",
+        "detalhes": null
+      }
+    ],
+    "indisponiveis": [
+      {
+        "nome": "Câmeras de segurança na parte externa da propriedade",
+        "categoria": "Não incluso",
+        "detalhes": null
+      },
+      {
+        "nome": "Wi-Fi",
+        "categoria": "Não incluso",
+        "detalhes": null
+      },
+      {
+        "nome": "Secadora",
+        "categoria": "Não incluso",
+        "detalhes": null
+      },
+      {
+        "nome": "Ar-condicionado",
+        "categoria": "Não incluso",
+        "detalhes": null
+      },
+      {
+        "nome": "Detector de fumaça",
+        "categoria": "Não incluso",
+        "detalhes": "Este lugar pode não ter um detector de fumaça. Entre em contato com o anfitrião caso tenha qualquer dúvida."
+      },
+      {
+        "nome": "Detector de monóxido de carbono",
+        "categoria": "Não incluso",
+        "detalhes": "Esse lugar pode não ter um detector de monóxido de carbono. Entre em contato com o anfitrião caso tenha qualquer dúvida."
+      },
+      {
+        "nome": "Aquecedor",
+        "categoria": "Não incluso",
+        "detalhes": null
+      },
+      {
+        "nome": "Água quente",
+        "categoria": "Não incluso",
+        "detalhes": null
+      }
+    ],
+    "destaques_normalizados": {
+      "piscina": null,
+      "piscina_privativa": null,
+      "churrasqueira": true,
+      "jacuzzi": null,
+      "ar_condicionado": false,
+      "ventilador": true,
+      "wifi": false,
+      "tv": true,
+      "cozinha": true,
+      "geladeira": true,
+      "freezer": null,
+      "micro_ondas": true,
+      "fogao": null,
+      "forno": null,
+      "utensilios_cozinha": null,
+      "mesa_jantar": null,
+      "garagem": true,
+      "estacionamento_gratuito": true,
+      "maquina_lavar": true,
+      "roupas_cama": null,
+      "roupas_banho": null,
+      "agua_quente": null,
+      "quintal": null,
+      "varanda": null,
+      "area_gourmet": null,
+      "vista_mar": null,
+      "jogos": null,
+      "alarme": null,
+      "detector_fumaca": false,
+      "detector_monoxido_carbono": false,
+      "cameras_externas": null
+    },
+    "detalhes": {
+      "ambientes_climatizados": [],
+      "vagas_estacionamento": null,
+      "vagas_cobertas": null,
+      "capacidade_mesa_jantar": null,
+      "piscina_tipo": null,
+      "observacoes": []
+    }
+  },
+  "avaliacoes": {
+    "cobertura": "completo",
+    "nota_geral": null,
+    "total_anunciado": 0,
+    "total_capturado": 0,
+    "notas_categorias": {
+      "limpeza": null,
+      "exatidao": null,
+      "checkin": null,
+      "comunicacao": null,
+      "localizacao": null,
+      "custo_beneficio": null
+    },
+    "distribuicao_estrelas_pct": {
+      "1": null,
+      "2": null,
+      "3": null,
+      "4": null,
+      "5": null
+    },
+    "resumo_airbnb": null,
+    "temas_airbnb": [],
+    "comentarios": [],
+    "observacoes": []
+  },
+  "anfitriao": {
+    "cobertura": "parcial",
+    "superhost": null,
+    "tempo_hospedando_texto": "Começou a hospedar em 2026",
+    "nota_media": null,
+    "total_avaliacoes": null,
+    "taxa_resposta_pct": 40,
+    "tempo_resposta_texto": "Responde em alguns dias ou mais",
+    "idiomas": [],
+    "informacoes_relevantes": null
+  },
+  "regras": {
+    "cobertura": "parcial",
+    "checkin_a_partir": null,
+    "checkin_ate": null,
+    "checkout_ate": null,
+    "limite_hospedes": null,
+    "festas_eventos_permitidos": null,
+    "visitantes_permitidos": null,
+    "animais_permitidos": false,
+    "fumar_permitido": null,
+    "horario_silencio_texto": null,
+    "regras_integral": null,
+    "seguranca_propriedade_texto": null,
+    "outras_restricoes": []
+  },
+  "galeria": {
+    "cobertura": "completo",
+    "total_fotos_anunciado": null,
+    "total_fotos_capturado": 7,
+    "total_fotos_nos_mosaicos": 7,
+    "foto_capa_url": "https://a0.muscache.com/im/pictures/hosting/Hosting-1822178654851132762/original/2307027d-98d6-4acd-952c-f10abddcfa04.jpeg?im_w=1200",
+    "mosaicos": [
+      {
+        "arquivo": "galeria_completa.png",
+        "largura_px": 1440,
+        "altura_px": 1977,
+        "numeros_fotos": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ]
+      }
+    ],
+    "fotos": [
+      {
+        "numero": 1,
+        "url_original": "https://a0.muscache.com/im/pictures/hosting/Hosting-1822178654851132762/original/2307027d-98d6-4acd-952c-f10abddcfa04.jpeg?im_w=1200",
+        "legenda_original": "Imagem 1 de Sala de estar",
+        "ambiente_declarado": "Sala de estar",
+        "mosaico_arquivo": "galeria_completa.png",
+        "posicao_no_mosaico": 1
+      },
+      {
+        "numero": 2,
+        "url_original": "https://a0.muscache.com/im/pictures/hosting/Hosting-1822178654851132762/original/efe8baf2-fc50-4cd8-85cb-fc8ecb69b6da.jpeg?im_w=720",
+        "legenda_original": "Imagem 2 de Sala de estar",
+        "ambiente_declarado": "Sala de estar",
+        "mosaico_arquivo": "galeria_completa.png",
+        "posicao_no_mosaico": 2
+      },
+      {
+        "numero": 3,
+        "url_original": "https://a0.muscache.com/im/pictures/hosting/Hosting-1822178654851132762/original/a720b65d-f59b-463b-b263-1b07bb495a86.jpeg?im_w=720",
+        "legenda_original": "Imagem 3 de Sala de estar",
+        "ambiente_declarado": "Sala de estar",
+        "mosaico_arquivo": "galeria_completa.png",
+        "posicao_no_mosaico": 3
+      },
+      {
+        "numero": 4,
+        "url_original": "https://a0.muscache.com/im/pictures/hosting/Hosting-1822178654851132762/original/222f117d-5430-47f4-98b4-eeba4f6801da.jpeg?im_w=720",
+        "legenda_original": "Imagem 4 de Sala de estar",
+        "ambiente_declarado": "Sala de estar",
+        "mosaico_arquivo": "galeria_completa.png",
+        "posicao_no_mosaico": 4
+      },
+      {
+        "numero": 5,
+        "url_original": "https://a0.muscache.com/im/pictures/hosting/Hosting-1822178654851132762/original/b0ba4752-0a34-4e98-956b-1fbe9e609297.jpeg?im_w=720",
+        "legenda_original": "Imagem 1 de Cozinha completa",
+        "ambiente_declarado": "Cozinha completa",
+        "mosaico_arquivo": "galeria_completa.png",
+        "posicao_no_mosaico": 5
+      },
+      {
+        "numero": 6,
+        "url_original": "https://a0.muscache.com/im/pictures/hosting/Hosting-1822178654851132762/original/4095fa00-4b8a-4dab-9fda-9337dec24d4a.jpeg?im_w=480",
+        "legenda_original": "Quarto 1",
+        "ambiente_declarado": null,
+        "mosaico_arquivo": "galeria_completa.png",
+        "posicao_no_mosaico": 6
+      },
+      {
+        "numero": 7,
+        "url_original": "https://a0.muscache.com/im/pictures/hosting/Hosting-1822178654851132762/original/3f7a11d0-d617-46b1-8516-044eabfa47cd.jpeg?im_w=480",
+        "legenda_original": "Quarto 2",
+        "ambiente_declarado": null,
+        "mosaico_arquivo": "galeria_completa.png",
+        "posicao_no_mosaico": 7
+      }
+    ],
+    "observacoes": [
+      "A imagem anexada é uma captura da interface original do tour, unida a partir das rolagens do diálogo."
+    ]
+  },
+  "texto_complementar": "à três quardras do mar\nEspaço inteiro: apartamento em Pontal do Paraná, Brasil\n5 hóspedes · 2 quartos · 4 camas · 1 banheiro\nNovo anúncio\nNovidade\nDestaques do anúncio\nCaminhada até a Praia de Barrancos\nA Praia de Barrancos fica a cerca de 25 minutos a pé para um passeio na praia.\nCozinha com fogão a gás e forno\nUm fogão a gás de quatro bocas e um forno oferecem à cozinha opções úteis para o preparo de refeições.\nEstacionamento gratuito em garagem\nA vaga de garagem gratuita acomoda um carro, o que torna a chegada de carro mais conveniente.\nAnfitriã(o): Helena\nAnfitrião novo\nSaiba mais sobre os resumos\n🏖️\nOutras observações\nGaragem para apenas 1 carro.\nO ambiente é bem simples, necessitando uma pequena reforma, estou iniciando agora em locações com objetivo realizar futuras melhorias no espaço.\nOnde você vai dormir\nQuarto 1\n1 cama de casal, 1 cama de solteiro\nQuarto 2\n1 beliche\nO que esse lugar oferece\nCozinha\nEstacionamento gratuito no local\nTV\nMáquina de lavar\nÉ permitido deixar as bagagens\nRefrigerador\nMicro-ondas\nPermitido fumar\nO que não é oferecido\nIndisponível: Detector de fumaça\nDetector de fumaça\nIndisponível: Detector de monóxido de carbono\nDetector de monóxido de carbono\nIndisponível: Água quente\nÁgua quente\nIndisponível: Wi-Fi\nWi-Fi\ne mais 3\nMostrar todas as 24 comodidades\n2 noites em Pontal do Paraná\n8 de jan. de 2027 - 10 de jan. de 2027\nDSTQQSS\nJaneiro de 2027\nDentro do intervalo de datas selecionado.\nFevereiro de 2027\nLimpar datas\nLogin\nEste anúncio ainda não está disponível para todos os hóspedes. Saiba mais\nDenunciar este anúncio\nNovo · Ainda não tem avaliações\nSeja a primeira pessoa a avaliar este lugar.\nOnde você estará\nPontal do Paraná, Paraná, Brasil\nEncontre coisas para fazer\nExperimente um café local\nEncontre transporte público\nExplore restaurantes\nConheça seu anfitrião\nHelena\nComeçou a hospedar em 2026\nCoanfitriões\nVinicius\nInformações do anfitrião\nTaxa de resposta: 40%\nResponde em alguns dias ou mais\nEnviar mensagem ao anfitrião\nPara ajudar a se proteger, sempre use o Airbnb para fazer pagamentos e se comunicar com os anfitriões.\nO que você deve saber\nRegras da Casa\nConfira essas informações para ter uma estadia tranquila.\nVer mais\nSegurança e propriedade\nDetector de monóxido de carbono não informado, detector de fumaça não informado\nVer mais\nCancelamento gratuito antes de 3 de janeiro. Se você cancelar antes do check-in em 8 de janeiro, receberá um reembolso parcial.\nConsulte a política completa deste anfitrião para saber mais.\nVer mais"
+}

@@ -77,6 +77,7 @@ def argumentos() -> argparse.Namespace:
     parser.add_argument("--perfil", type=Path, help="Diretório do perfil dedicado ao ChatGPT.")
     parser.add_argument("--lote", help="Processa somente este lote, por exemplo lote_02.")
     parser.add_argument("--limite-lotes", type=int, help="Número máximo de lotes pendentes por execução.")
+    parser.add_argument("--sem-pausa", action="store_true", help="Ignora a pausa local entre ciclos nesta execução.")
     parser.add_argument("--rodada", help="Salva uma nova rodada em uma pasta separada, por exemplo dados-atualizados.")
     parser.add_argument("--airbnb-id", help="Avalia um único imóvel e grava uma saída individual.")
     parser.add_argument("--downloads", type=Path, default=Path.home() / "Downloads",
@@ -403,6 +404,7 @@ def gravar_avaliacao(recebido: Path, saida: Path, modelo: dict, ids: set[str]) -
 
 def processar_lote(
     pagina: Page, pares: list[ParAvaliacao], prompt: str, modelo: dict, saida: Path, args: argparse.Namespace,
+    registrar_envio,
 ) -> bool:
     from playwright.sync_api import Error as ErroPlaywright
 
@@ -420,6 +422,7 @@ def processar_lote(
         if avaliacao_ja_validada(saida, modelo, ids):
             return False
         apos = enviar_prompt(pagina, mensagem)
+        registrar_envio()
         print(f"{saida.name} enviado. Aguardando a resposta do ChatGPT.", flush=True)
         recebido = temporario / saida.name
         try:
@@ -620,6 +623,7 @@ def baixar_avaliacao_gui(
 
 def processar_lote_gui(
     edge: EdgeAberto, pares: list[ParAvaliacao], prompt: str, modelo: dict, saida: Path, args: argparse.Namespace,
+    registrar_envio,
 ) -> bool:
     from rpa_base.edge_gui import PARAR, escolher_controle
 
@@ -638,6 +642,7 @@ def processar_lote_gui(
             return False
         print(f"{saida.name} com {len(arquivos)} arquivos selecionados. Colando o prompt.", flush=True)
         edge.enviar(mensagem + "\n\nSe não conseguir oferecer o arquivo para download, use esta saída de reserva. " + reserva, novo=True)
+        registrar_envio()
         print(f"{saida.name} enviado. Aguardando a resposta do ChatGPT.", flush=True)
 
         arquivo, texto = aguardar_resposta_gui(edge, saida.name, marcadores, args.timeout_resposta)
@@ -713,35 +718,41 @@ def registrar_ritmo(ritmo: Path, usados: int) -> None:
 
 
 @contextmanager
-def reservar_lote(ritmo: Path):
+def reservar_lote(ritmo: Path, sem_pausa: bool = False):
     estado = carregar_cache(str(ritmo))
     usados = estado.get("usados", 0)
     prazo = estado.get("ultima_tentativa", 0) + PAUSA_ENTRE_CICLOS
     if time.time() >= prazo:
         usados = 0
-    if usados >= LOTES_POR_CICLO:
+    if usados >= LOTES_POR_CICLO and not sem_pausa:
         retomada = datetime.fromtimestamp(prazo).astimezone().strftime("%d/%m às %H:%M:%S %Z")
         print(f"{LOTES_POR_CICLO} lotes neste ciclo. Retomada automática em {retomada}.", flush=True)
         while (restante := prazo - time.time()) > 0:
             time.sleep(min(restante, 60))
         usados = 0
 
-    # Reserva antes dos anexos para contar tentativas interrompidas ou sem resposta.
-    registrar_ritmo(ritmo, usados + 1)
-    try:
-        yield
-    finally:
+    enviado = False
+
+    def registrar_envio():
+        nonlocal enviado
+        enviado = True
         registrar_ritmo(ritmo, usados + 1)
 
+    try:
+        yield registrar_envio
+    finally:
+        if enviado:
+            registrar_ritmo(ritmo, usados + 1)
 
-def executar_pendentes(pendentes, checkpoint: Path, ritmo: Path, modelo: dict, processar, endereco) -> None:
+
+def executar_pendentes(pendentes, checkpoint: Path, ritmo: Path, modelo: dict, processar, endereco, sem_pausa: bool) -> None:
     for chave, itens, saida in pendentes:
         try:
             ids = {item.airbnb_id for item in itens}
             salvo = False
             if not avaliacao_ja_validada(saida, modelo, ids):
-                with reservar_lote(ritmo):
-                    salvo = processar(itens, saida)
+                with reservar_lote(ritmo, sem_pausa) as registrar_envio:
+                    salvo = processar(itens, saida, registrar_envio)
         except PararExecucao:
             raise
         except SaidaIndisponivel as exc:
@@ -813,8 +824,9 @@ def executar_com_navegador(args, pendentes, checkpoint: Path, ritmo: Path, promp
         try:
             edge = EdgeAberto()
             executar_pendentes(
-                pendentes, checkpoint, ritmo, modelo, lambda itens, saida: processar_lote_gui(edge, itens, prompt, modelo, saida, args),
-                lambda: URL_CHATGPT,
+                pendentes, checkpoint, ritmo, modelo,
+                lambda itens, saida, envio: processar_lote_gui(edge, itens, prompt, modelo, saida, args, envio),
+                lambda: URL_CHATGPT, args.sem_pausa,
             )
         except PararExecucao:
             print("Execução encerrada pelo usuário.")
@@ -837,8 +849,9 @@ def executar_com_navegador(args, pendentes, checkpoint: Path, ritmo: Path, promp
             pagina.goto(URL_CHATGPT, wait_until="domcontentloaded")
             aguardar_sessao_chatgpt(pagina)
             executar_pendentes(
-                pendentes, checkpoint, ritmo, modelo, lambda itens, saida: processar_lote(pagina, itens, prompt, modelo, saida, args),
-                lambda: pagina.url,
+                pendentes, checkpoint, ritmo, modelo,
+                lambda itens, saida, envio: processar_lote(pagina, itens, prompt, modelo, saida, args, envio),
+                lambda: pagina.url, args.sem_pausa,
             )
         finally:
             navegador.close()

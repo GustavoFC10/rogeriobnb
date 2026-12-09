@@ -383,25 +383,27 @@ class EdgeAberto:
             anterior = acumulado.split()
             acumulado += bloco
             esperado = acumulado.split()
-            for tentativa in range(3):
+            for espera in (4, 10, None):
                 self.verificar_foco()
                 colar_texto(bloco)
-                pag.sleep(0.5)
+                pag.sleep(1)
                 recebido = self._copiar(("ctrl", "a"), ("ctrl", "c")).split()
-                if recebido != esperado and (not recebido or recebido == anterior):
-                    # Dá tempo para o editor aplicar a colagem antes de repetir o mesmo bloco.
-                    pag.sleep(0.4)
-                    recebido = self._copiar(("ctrl", "a"), ("ctrl", "c")).split()
-                if recebido != esperado and recebido != anterior:
-                    raise RuntimeError(f"O texto do bloco {indice}/{len(blocos)} foi colado de forma incompleta.")
+                if recebido == esperado:
+                    self.verificar_foco()
+                    pag.hotkey("ctrl", "end")
+                    break
+                if espera is None:
+                    raise RuntimeError(f"O texto do bloco {indice}/{len(blocos)} continuou incompleto após as novas tentativas.")
+                self.verificar_foco()
+                if recebido != anterior:
+                    pag.hotkey("ctrl", "z")
+                print(f"Falha na conferência do bloco {indice}/{len(blocos)}. Tentando novamente em {espera} s.", flush=True)
+                pag.sleep(espera)
+                restaurado = self._copiar(("ctrl", "a"), ("ctrl", "c")).split()
+                if restaurado != anterior:
+                    raise RuntimeError(f"Não foi possível restaurar o texto anterior ao bloco {indice}/{len(blocos)}.")
                 self.verificar_foco()
                 pag.hotkey("ctrl", "end")
-                if recebido == esperado:
-                    break
-                if tentativa < 2:
-                    print(f"O bloco {indice}/{len(blocos)} ainda não apareceu no campo. Repetindo a colagem.", flush=True)
-            else:
-                raise RuntimeError(f"O ChatGPT não inseriu o bloco {indice}/{len(blocos)} do prompt.")
 
     def enviar(self, mensagem: str, *, novo: bool = False) -> None:
         if not self.verificar_chatgpt(novo=novo):
