@@ -1,0 +1,201 @@
+{
+  "airbnb_id": "1817543091755613673",
+  "titulo": "Casa de praia beach house",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta habilitada para cinco hóspedes de 08 a 10/01/2027, total de R$ 880, abaixo do teto.",
+      "Capacidade anunciada comporta cinco; nenhuma restrição incompatível comprovada."
+    ],
+    "pendencias": [
+      "Reconfirmar disponibilidade e total final, inclusive taxas.",
+      "Confirmar regras integrais de ruído e uso das áreas.",
+      "Confirmar trajeto real até a praia, comércio e estacionamento.",
+      "Solicitar fotos dos quartos e banheiro, verificar ventilação e horários de entrada e saída."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 880,
+    "por_pessoa_brl": 176,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "estrutura_conforto": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Cozinha com fogão e bancada pequena parece suficiente para almoço simples, e os equipamentos declarados auxiliam a rotina. Sofá de dois lugares e um banheiro limitam conforto coletivo; ventilador declarado, sem confirmação de cobertura térmica dos quartos.",
+      "pontos_positivos": [
+        "Fogão a gás, geladeira e utensílios",
+        "Ventilador declarado, máquina de lavar e água quente",
+        "Wi-Fi e TV"
+      ],
+      "pontos_negativos": [
+        "Sala com assentos limitados",
+        "Um banheiro para cinco"
+      ],
+      "evidencias": [
+        "Galeria: sofá de dois lugares, cozinha com bancada e fogão",
+        "Descrição: ventilador; lista de comodidades: água quente e máquina de lavar"
+      ]
+    },
+    "localizacao": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O acesso compartilhado à praia descrito como à beira-mar favorece muito as idas e voltas para almoço e banho, com estacionamento como apoio. Comércio e percurso efetivo não estão demonstrados.",
+      "pontos_positivos": [
+        "Acesso à praia à beira-mar declarado",
+        "Estacionamento gratuito"
+      ],
+      "pontos_negativos": [
+        "Localização exata e comércio próximo não confirmados"
+      ],
+      "evidencias": [
+        "Destaque: praia bem ao lado da propriedade",
+        "Comodidades: acesso à praia compartilhado — à beira-mar",
+        "Texto complementar: Matinhos"
+      ]
+    },
+    "lazer_convivencia": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Livros, jogos e TV oferecem alternativas simples, mas a sala mostrada tem apenas um sofá pequeno e a varanda frontal não apresenta estrutura coletiva claramente equipada.",
+      "pontos_positivos": [
+        "Livros e jogos declarados",
+        "TV e varanda frontal visível"
+      ],
+      "pontos_negativos": [
+        "Poucos assentos coletivos visíveis",
+        "Área gourmet e lazer externo não demonstrados"
+      ],
+      "evidencias": [
+        "Descrição: livros e jogos",
+        "Galeria: sofá de dois lugares e fachada com alpendre"
+      ]
+    },
+    "capacidade_distribuicao": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Duas camas de casal e uma de solteiro acomodam cinco sem colchões extras se houver compartilhamento das camas; dois quartos dão privacidade moderada e um banheiro limita a simultaneidade.",
+      "pontos_positivos": [
+        "Cinco lugares em camas declaradas",
+        "Dois quartos"
+      ],
+      "pontos_negativos": [
+        "Um banheiro",
+        "Qualidade e espaço dos quartos não fotografados"
+      ],
+      "evidencias": [
+        "Capacidade: quarto 1 casal e solteiro; quarto 2 casal",
+        "Galeria sem quartos e banheiro"
+      ]
+    },
+    "conservacao_estetica": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A casa tem identidade visual doméstica, com decoração artesanal e cores definidas. Cozinha e sofá aparentam uso cotidiano e acabamento simples, sem evidência clara de deterioração grave.",
+      "pontos_positivos": [
+        "Decoração personalizada",
+        "Cozinha com armários e bancada organizada"
+      ],
+      "pontos_negativos": [
+        "Mobiliário simples",
+        "Conservação dos quartos e banheiro não verificável"
+      ],
+      "evidencias": [
+        "Galeria: sofá bege, parede verde, armários brancos, fachada cercada"
+      ]
+    },
+    "confiabilidade_anuncio": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A descrição e fotos sustentam a cozinha e o ambiente doméstico; o acesso à praia, as camas e o banheiro não têm corroboração visual. Anfitrião responde rapidamente segundo anúncio, mas não há histórico de hóspedes.",
+      "pontos_positivos": [
+        "Resposta declarada de 100% em até uma hora",
+        "Descrição objetiva de equipamentos e camas"
+      ],
+      "pontos_negativos": [
+        "Novo anúncio sem avaliações",
+        "Principais ambientes e acesso à praia não fotografados"
+      ],
+      "evidencias": [
+        "Avaliações: zero",
+        "Anfitrião: 100% de resposta",
+        "Galeria e texto complementar"
+      ]
+    },
+    "custo_beneficio": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 880 (R$ 176 por pessoa) deixam apenas R$ 120 de margem, mas o acesso à praia declarado justifica parte importante do valor. Estrutura doméstica modesta e ausência de fotos de quartos e banheiro impedem nota mais alta.",
+      "pontos_positivos": [
+        "Acesso à praia anunciado muito conveniente",
+        "Cozinha equipada para refeições simples"
+      ],
+      "pontos_negativos": [
+        "Margem pequena",
+        "Conforto e acesso efetivo ainda precisam de confirmação"
+      ],
+      "evidencias": [
+        "Reserva: R$ 880 para cinco e duas noites",
+        "Destaques: à beira-mar",
+        "Galeria: sala e cozinha"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala",
+      "Cozinha",
+      "Varanda frontal",
+      "Fachada",
+      "Decoração"
+    ],
+    "observacoes": [
+      "Sofá pequeno e cozinha compacta indicam uso coletivo limitado.",
+      "Fachada com cerca e varanda; não mostra o percurso para a praia.",
+      "Cozinha com fogão, pia, armários e cafeteira visíveis."
+    ],
+    "limitacoes": [
+      "Galeria não mostra quartos, banheiro ou praia.",
+      "Não permite confirmar qualidade das camas, ventilação dos quartos ou distância real da areia."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa simples cuja localização à beira-mar declarada é a principal vantagem para o roteiro.",
+    "experiencia_esperada": "Pode funcionar bem como base para sair e voltar da praia, preparar almoço e descansar, com convivência interna mais modesta.",
+    "principais_pontos_positivos": [
+      "Acesso à praia declarado",
+      "Cozinha funcional",
+      "Dois quartos"
+    ],
+    "principais_pontos_negativos": [
+      "Poucas áreas coletivas comprovadas",
+      "Um banheiro",
+      "Galeria sem quartos"
+    ],
+    "diferenciais": [
+      "Acesso compartilhado à praia à beira-mar, segundo anúncio"
+    ],
+    "riscos": [
+      "Anúncio novo",
+      "Detectores não informados",
+      "Política de cancelamento mais restritiva após data indicada"
+    ],
+    "divergencias": [],
+    "pendencias": [
+      "Confirmar trajeto real até a praia, comércio e estacionamento.",
+      "Solicitar fotos dos quartos e banheiro, verificar ventilação e horários de entrada e saída."
+    ]
+  },
+  "metodologia_version": "mateus-1.0.0"
+}

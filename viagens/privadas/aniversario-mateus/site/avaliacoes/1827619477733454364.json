@@ -1,0 +1,198 @@
+{
+  "airbnb_id": "1827619477733454364",
+  "titulo": "Casa do Sossego",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta com botão Reservar para cinco pessoas, 08 a 10/01/2027, por R$ 688.",
+      "Capacidade anunciada comporta cinco; nenhuma restrição conhecida impede a convivência casual respeitosa."
+    ],
+    "pendencias": [
+      "Reconfirmar disponibilidade e preço final; detalhamento das taxas não capturado.",
+      "Consultar regras integrais da casa."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 688,
+    "por_pessoa_brl": 137.6,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "estrutura_conforto": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Cozinha integrada equipada para almoço, sala com dois sofás e climatização parcial tornam a casa funcional. Mobiliário e bancadas são simples, mesa aparentemente pequena e só há um banheiro.",
+      "pontos_positivos": [
+        "Ar-condicionado no quarto 2 e ventiladores",
+        "Cozinha com fogão, forno, freezer e utensílios declarados",
+        "Água quente e itens básicos"
+      ],
+      "pontos_negativos": [
+        "Mesa de jantar aparentemente para quatro",
+        "Um banheiro; climatização desigual"
+      ],
+      "evidencias": [
+        "Galeria: sala com dois sofás, mesa de madeira, cozinha linear e aparelho de ar-condicionado no quarto 2",
+        "Lista de comodidades: micro-ondas, freezer, ventiladores e água quente"
+      ]
+    },
+    "localizacao": {
+      "nota": 3.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O cenário verde em Morretes favorece descanso, mas o anúncio não demonstra acesso conveniente a praia marítima nem comércio próximo. Como base para retornos repetidos da praia, a localização interiorana exige uma logística não esclarecida.",
+      "pontos_positivos": [
+        "Ambiente verde e tranquilo anunciado"
+      ],
+      "pontos_negativos": [
+        "Acesso à praia marítima não demonstrado"
+      ],
+      "evidencias": [
+        "Texto complementar: Morretes",
+        "Galeria: entorno verde, lago e montanhas; nenhum acesso marítimo documentado"
+      ]
+    },
+    "lazer_convivencia": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Churrasqueira, varanda coberta, terreno verde e acesso ao lago oferecem lazer genuíno para tardes em casa, complementado por sala com dois sofás. A varanda não mostra área gourmet completa nem assentos externos suficientes para cinco.",
+      "pontos_positivos": [
+        "Acesso ao lago",
+        "Churrasqueira e utensílios declarados",
+        "Varanda coberta e ambiente verde",
+        "Dois sofás e TV"
+      ],
+      "pontos_negativos": [
+        "Assentos externos coletivos pouco demonstrados",
+        "Uso recreativo do lago não esclarecido"
+      ],
+      "evidencias": [
+        "Descrição integral destaca churrasco e natureza",
+        "Galeria: lago, varanda, terreno e churrasqueira"
+      ]
+    },
+    "capacidade_distribuicao": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Duas camas de casal comportam quatro e o quinto depende de colchão extra no quarto 2, reduzindo circulação e privacidade. Os sofás não são anunciados como camas; banheiro único é gargalo.",
+      "pontos_positivos": [
+        "Dois quartos",
+        "Colchão extra declarado"
+      ],
+      "pontos_negativos": [
+        "Quinto hóspede em colchão extra",
+        "Banheiro único"
+      ],
+      "evidencias": [
+        "Distribuição: casal no quarto 1, casal e colchão extra no quarto 2, dois sofás na sala",
+        "Galeria: camas e armários"
+      ]
+    },
+    "conservacao_estetica": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Interiores claros, pisos e revestimentos funcionais e fachada azul bem definida oferecem aparência simples e agradável. Equipamentos e móveis são básicos, e o entorno natural é visualmente mais marcante que os acabamentos.",
+      "pontos_positivos": [
+        "Ambientes organizados",
+        "Fachada colorida e paisagem verde"
+      ],
+      "pontos_negativos": [
+        "Acabamentos e móveis simples"
+      ],
+      "evidencias": [
+        "Galeria: paredes claras, armários abertos, banheiro revestido, fachada azul e gramado"
+      ]
+    },
+    "confiabilidade_anuncio": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A descrição e as imagens são coerentes sobre natureza e churrasqueira, com inventário relativamente detalhado. Falta confirmação independente da limpeza e da experiência por ser anúncio novo sem avaliações.",
+      "pontos_positivos": [
+        "Galeria diversificada e inventário detalhado",
+        "Resposta declarada de 100%"
+      ],
+      "pontos_negativos": [
+        "Sem histórico de hóspedes",
+        "Regras integrais e checkout não capturados"
+      ],
+      "evidencias": [
+        "Texto complementar: anfitrião desde 2026, responde em poucas horas; zero avaliações",
+        "Descrição e galeria coerentes sobre ambiente verde"
+      ]
+    },
+    "custo_beneficio": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 688 (R$ 137,60 por pessoa) deixa R$ 312 no teto e oferece lazer externo e cozinha úteis. Para a rotina centrada no mar, a conveniência reduzida e deslocamentos não esclarecidos limitam o valor prático.",
+      "pontos_positivos": [
+        "Margem razoável no orçamento",
+        "Churrasqueira, lago e climatização parcial"
+      ],
+      "pontos_negativos": [
+        "Logística de praia não demonstrada",
+        "Um hóspede em colchão extra"
+      ],
+      "evidencias": [
+        "Total capturado de R$ 688, antes R$ 840",
+        "Descrição: Morretes, acesso ao lago e churrasqueira"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha",
+      "Área de jantar",
+      "Dois quartos",
+      "Banheiro",
+      "Varanda",
+      "Churrasqueira",
+      "Área verde e lago"
+    ],
+    "observacoes": [
+      "Cozinha e sala se comunicam, com mesa de madeira pequena.",
+      "Quartos têm camas de casal e nichos para roupas; ar-condicionado visível no quarto 2.",
+      "Varanda azul coberta, gramado e lago dão opções de descanso.",
+      "Banheiro tem área de banho simples, sem box visível."
+    ],
+    "limitacoes": [
+      "Não se verifica exclusividade, segurança ou possibilidade de banho no lago.",
+      "Não se vê configuração do colchão extra nem capacidade completa da varanda."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa rural de descanso e churrasco, com boa contribuição própria de lazer, porém logística pouco demonstrada para praia frequente.",
+    "experiencia_esperada": "O grupo teria tardes agradáveis em ambiente verde e poderia cozinhar e conversar, mas precisaria esclarecer como encaixar as idas e retornos do mar.",
+    "principais_pontos_positivos": [
+      "Lago e ambiente natural",
+      "Churrasqueira",
+      "Cozinha equipada e climatização parcial"
+    ],
+    "principais_pontos_negativos": [
+      "Logística de praia indefinida",
+      "Colchão extra e banheiro único"
+    ],
+    "diferenciais": [
+      "Paisagem verde e varanda coberta"
+    ],
+    "riscos": [
+      "Anúncio sem avaliações",
+      "Segurança e condições de uso do lago indefinidas",
+      "Detectores não informados"
+    ],
+    "divergencias": [],
+    "pendencias": [
+      "Confirmar percurso à praia, checkout, segurança e exclusividade do lago, tamanho do colchão e assentos externos."
+    ]
+  },
+  "metodologia_version": "mateus-1.0.0"
+}

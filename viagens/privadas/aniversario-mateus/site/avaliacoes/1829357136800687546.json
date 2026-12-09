@@ -1,0 +1,186 @@
+{
+  "airbnb_id": "1829357136800687546",
+  "titulo": "Apto 1 quarto, 1 quadra da praia com garagem",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta de reserva para cinco hóspedes de 08 a 10/01/2027 por R$ 1000.00.",
+      "Cabeçalho anuncia seis hóspedes e descrição seis acomodações.",
+      "Nenhuma restrição capturada comprova incompatibilidade com refeições e convivência casual entre os cinco."
+    ],
+    "pendencias": [
+      "Reconfirmar disponibilidade, total com eventuais taxas e regras integrais de ruído e visitantes.",
+      "Verificar total final: preço exatamente no teto.",
+      "Confirmar checkout."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1000,
+    "por_pessoa_brl": 200,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "estrutura_conforto": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A descrição sustenta cozinha integrada e infraestrutura essencial para refeições, mas não permite verificar ergonomia ou mobiliário. Ausência declarada de ar-condicionado e água quente implica concessões no verão e nos banhos.",
+      "pontos_positivos": [
+        "Fogão, refrigerador e utensílios básicos",
+        "Wi-Fi e TV"
+      ],
+      "pontos_negativos": [
+        "Ar-condicionado e água quente listados como indisponíveis",
+        "Itens básicos não oferecidos na lista"
+      ],
+      "evidencias": [
+        "Descrição: sala e cozinha integradas, um banheiro",
+        "Lista de comodidades e indisponibilidades",
+        "Comentário relata organização e produtos básicos"
+      ]
+    },
+    "localizacao": {
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Distância declarada de 100 metros do mar é muito favorável à rotina de praia e almoço no apartamento; uma vaga permite chegar e deixar o carro. Comércio e características do caminho não estão documentados.",
+      "pontos_positivos": [
+        "Mar a 100 m segundo descrição",
+        "Garagem exclusiva de uma vaga"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral: praia de Guaratuba a 100 metros do mar e uma vaga",
+        "Comodidade: acesso à praia"
+      ]
+    },
+    "lazer_convivencia": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Sala integrada e varanda declarada podem oferecer convivência básica entre idas à praia, mas não há fotos utilizáveis para avaliar assentos, tamanho ou potencial da varanda.",
+      "pontos_positivos": [
+        "Varanda declarada",
+        "Sala e cozinha integradas",
+        "TV e Wi-Fi"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral e lista de comodidades; galeria sem conteúdo visual útil"
+      ]
+    },
+    "capacidade_distribuicao": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Cinco pessoas cabem segundo arranjo declarado, porém um único quarto concentra as camas e reduz privacidade; o quinto depende do sofá-cama. Um banheiro exige revezamento.",
+      "pontos_positivos": [
+        "Cama de casal e beliche mais sofá-cama",
+        "Capacidade anunciada para seis"
+      ],
+      "pontos_negativos": [
+        "Um único quarto e banheiro",
+        "Uso necessário de sofá-cama para cinco"
+      ],
+      "evidencias": [
+        "Onde você vai dormir: cama de casal, beliche e sofá-cama no quarto",
+        "Descrição anuncia seis acomodações"
+      ]
+    },
+    "conservacao_estetica": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O único relato descreve limpeza e boa organização, o que sustenta impressão favorável de cuidado, mas não permite avaliar acabamento, mobiliário ou estética.",
+      "pontos_positivos": [
+        "Limpeza e organização elogiadas por hóspede"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentário de cinco estrelas: casa limpa e muito bem organizada",
+        "Galeria anexada em branco, sem fotos interpretáveis"
+      ]
+    },
+    "confiabilidade_anuncio": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Descrição especifica distância, arranjo de camas e garagem, e uma avaliação de cinco estrelas elogia a anfitriã e limpeza. Histórico curto e regras parciais limitam a segurança. A captura vazia não é imputada ao anúncio.",
+      "pontos_positivos": [
+        "Descrição específica",
+        "Comentário positivo sobre atendimento rápido e limpeza"
+      ],
+      "pontos_negativos": [
+        "Apenas uma avaliação"
+      ],
+      "evidencias": [
+        "avaliacoes.comentarios: cinco estrelas, uma noite, anfitriã atenciosa",
+        "Descrição detalha camas e vaga"
+      ]
+    },
+    "custo_beneficio": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 1.000 (R$ 200 por pessoa) consome todo o orçamento. A praia a 100 m é uma vantagem concreta, mas o quarto único e a estrutura essencial sem climatização anunciada tornam o preço pouco atraente para cinco.",
+      "pontos_positivos": [
+        "Localização muito próxima do mar",
+        "Garagem e cozinha"
+      ],
+      "pontos_negativos": [
+        "Nenhuma margem orçamentária",
+        "Privacidade limitada e sofá-cama necessário"
+      ],
+      "evidencias": [
+        "Total capturado R$ 1.000, busca anterior R$ 800",
+        "Descrição e comodidades"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": false,
+    "ambientes_identificados": [],
+    "observacoes": [
+      "A captura anexada mostra interface e rodapé, sem fotografias aproveitáveis. Foi inspecionada, mas não permite análise visual dos ambientes."
+    ],
+    "limitacoes": [
+      "Falha de captura: nenhum ambiente, cama ou acabamento verificável visualmente.",
+      "Metadados registram cinco fotos, mas elas não aparecem no anexo."
+    ]
+  },
+  "parecer": {
+    "resumo": "Apartamento bem localizado para praia, com capacidade nominal suficiente, mas privacidade limitada e documentação visual inutilizável.",
+    "experiencia_esperada": "Idas e voltas ao mar muito convenientes segundo o anúncio; refeições simples e convivência compacta, com todos dividindo um quarto e um banheiro.",
+    "principais_pontos_positivos": [
+      "100 m do mar declarados",
+      "Garagem",
+      "Cozinha integrada",
+      "Comentário positivo"
+    ],
+    "principais_pontos_negativos": [
+      "Quarto e banheiro únicos",
+      "Sofá-cama necessário",
+      "Água quente e ar-condicionado não oferecidos"
+    ],
+    "diferenciais": [
+      "Localização a uma quadra da praia com vaga"
+    ],
+    "riscos": [
+      "Galeria vazia impede verificação visual; detectores não informados",
+      "Confirmação de conforto e condições térmicas pendente"
+    ],
+    "divergencias": [
+      "Preço preliminar de R$ 800 difere do capturado de R$ 1.000.",
+      "Metadados indicam cinco fotos, mas captura visual está vazia; falha de extração.",
+      "Cabeçalho anuncia seis hóspedes, campo estruturado registra cinco.",
+      "Comentário menciona produtos básicos, embora itens básicos constem como não oferecidos; não implica fornecimento atual."
+    ],
+    "pendencias": [
+      "Solicitar fotos utilizáveis dos ambientes e confirmar climatização, banho, enxoval e dimensões da varanda.",
+      "Confirmar checkout e preço final sem exceder teto."
+    ]
+  },
+  "metodologia_version": "mateus-1.0.0"
+}

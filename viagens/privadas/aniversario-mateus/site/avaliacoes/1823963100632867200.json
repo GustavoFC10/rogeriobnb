@@ -1,0 +1,189 @@
+{
+  "airbnb_id": "1823963100632867200",
+  "titulo": "casa na praia",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta com botão Reservar para cinco pessoas, 08 a 10/01/2027, por R$ 543.",
+      "Capacidade anunciada comporta cinco; nenhuma restrição conhecida impede a convivência casual respeitosa."
+    ],
+    "pendencias": [
+      "Reconfirmar disponibilidade e preço final; detalhamento das taxas não capturado.",
+      "Consultar regras integrais da casa."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 543,
+    "por_pessoa_brl": 108.6,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "estrutura_conforto": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Cozinha doméstica com bancada, fogão e geladeira permite preparar almoço, mas a área de estar é estreita e o conforto térmico para cinco no verão não está demonstrado.",
+      "pontos_positivos": [
+        "Fogão e geladeira visíveis",
+        "Máquina de lavar e água quente anunciadas"
+      ],
+      "pontos_negativos": [
+        "Sem ar-condicionado; itens básicos não incluídos",
+        "Bancada e assentos coletivos limitados"
+      ],
+      "evidencias": [
+        "Galeria: cozinha integrada, fogão e bancada revestida",
+        "Comodidades: água quente, máquina de lavar, TV e Wi-Fi; ar-condicionado e itens básicos indisponíveis"
+      ]
+    },
+    "localizacao": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A caminhada anunciada de meia hora até Barrancos torna cada retorno para almoço ou descanso pouco espontâneo; não há evidência de comércio próximo ou alternativa prática de transporte.",
+      "pontos_positivos": [
+        "Praia de Barrancos identificada"
+      ],
+      "pontos_negativos": [
+        "Cerca de 30 minutos a pé da praia"
+      ],
+      "evidencias": [
+        "Destaque do anúncio: Praia de Barrancos a cerca de 30 minutos a pé",
+        "Texto complementar: Pontal do Paraná"
+      ]
+    },
+    "lazer_convivencia": {
+      "nota": 3.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A convivência parece concentrada na cozinha e em um pequeno trecho com sofá; existe possibilidade de conversar e assistir TV, mas não se demonstra espaço coletivo confortável para cinco.",
+      "pontos_positivos": [
+        "TV e Wi-Fi anunciados",
+        "Cozinha integrada permite interação"
+      ],
+      "pontos_negativos": [
+        "Poucos assentos coletivos demonstrados"
+      ],
+      "evidencias": [
+        "Galeria: bancada, sofá e circulação integrada; nenhuma área de lazer dedicada demonstrada"
+      ]
+    },
+    "capacidade_distribuicao": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Duas camas de casal e um beliche permitem dormir cinco sem recorrer necessariamente aos colchões extras; quartos compactos e banheiro único limitam privacidade e banho simultâneo.",
+      "pontos_positivos": [
+        "Dois quartos",
+        "Beliche e duas camas de casal declarados"
+      ],
+      "pontos_negativos": [
+        "Banheiro único",
+        "Espaço reduzido junto às camas"
+      ],
+      "evidencias": [
+        "Distribuição de camas do anúncio e legendas dos quartos",
+        "Galeria: camas de casal em quartos compactos; beliche declarado"
+      ]
+    },
+    "conservacao_estetica": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Piso e revestimentos aparentam funcionais, com mobiliário doméstico simples e muitos objetos pessoais. O banheiro e a cozinha não mostram acabamento especial, sem evidência conclusiva de deterioração grave.",
+      "pontos_positivos": [
+        "Pisos cerâmicos e paredes revestidas nas áreas molhadas"
+      ],
+      "pontos_negativos": [
+        "Organização visual irregular e acabamento simples"
+      ],
+      "evidencias": [
+        "Galeria: cozinha com objetos sobre bancadas, quartos com roupas de cama estampadas, banheiro simples"
+      ]
+    },
+    "confiabilidade_anuncio": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Fotos sustentam o essencial, mas a descrição genérica e a ausência de avaliações deixam pouco respaldo sobre limpeza, regras e funcionamento; a taxa de resposta de 67% também reduz a previsibilidade da comunicação.",
+      "pontos_positivos": [
+        "Preço e oferta explícitos",
+        "Galeria dos ambientes principais"
+      ],
+      "pontos_negativos": [
+        "Sem avaliações próprias",
+        "Descrição pouco informativa e resposta de 67%"
+      ],
+      "evidencias": [
+        "Texto complementar: anúncio novo, anfitriã desde 2026, responde em até um dia",
+        "Descrição integral de uma frase"
+      ]
+    },
+    "custo_beneficio": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 543 (R$ 108,60 por pessoa) deixa R$ 457 de margem no teto e compra uma casa funcional para cinco, apesar do acesso à praia menos prático e do lazer limitado. A economia compensa parte das concessões.",
+      "pontos_positivos": [
+        "Margem expressiva no orçamento",
+        "Cozinha e camas suficientes declaradas"
+      ],
+      "pontos_negativos": [
+        "Deslocamentos e conforto térmico podem reduzir a vantagem"
+      ],
+      "evidencias": [
+        "Reserva: total reduzido de R$ 679 para R$ 543; datas e cinco hóspedes confirmados",
+        "Galeria e destaque de caminhada de 30 minutos"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Cozinha integrada",
+      "Dois quartos",
+      "Banheiro",
+      "Acesso externo"
+    ],
+    "observacoes": [
+      "Bancada funciona como apoio para refeições, mas não se vê mesa ampla para cinco.",
+      "Quartos têm circulação reduzida junto às camas.",
+      "Banheiro de louças simples; foto parcial."
+    ],
+    "limitacoes": [
+      "Sete fotos; sala e exterior pouco documentados.",
+      "Ventilação, beliche completo e condições do chuveiro não verificáveis integralmente."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa econômica de apoio para dormir e cozinhar, com convivência interna modesta e acesso à praia que exige planejamento.",
+    "experiencia_esperada": "O grupo pode preparar almoço e descansar em casa, mas as idas e voltas a pé podem ocupar boa parte do tempo; as tardes no imóvel tendem a ser simples.",
+    "principais_pontos_positivos": [
+      "Preço baixo",
+      "Dois quartos",
+      "Cozinha e lavanderia"
+    ],
+    "principais_pontos_negativos": [
+      "Praia a 30 minutos a pé",
+      "Sem ar-condicionado",
+      "Pouca área coletiva demonstrada"
+    ],
+    "diferenciais": [
+      "Máquina de lavar disponível"
+    ],
+    "riscos": [
+      "Anúncio sem avaliações; comunicação menos previsível",
+      "Detectores não oferecidos/informados"
+    ],
+    "divergencias": [
+      "Cabeçalho do texto complementar anuncia seis hóspedes; campo normalizado registra cinco, suficientes para a consulta."
+    ],
+    "pendencias": [
+      "Confirmar horários, ventiladores, roupa de cama, acesso à praia e assentos para cinco.",
+      "Confirmar local e tempo até embarque caso se considere Ilha do Mel; preço favorável isoladamente não comprova logística."
+    ]
+  },
+  "metodologia_version": "mateus-1.0.0"
+}

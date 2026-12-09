@@ -1,0 +1,198 @@
+{
+  "airbnb_id": "1828343970497339022",
+  "titulo": "Casa simples, aconchegante",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta com botão Reservar para cinco pessoas, 08 a 10/01/2027, por R$ 872.",
+      "Capacidade anunciada comporta cinco; nenhuma restrição conhecida impede a convivência casual respeitosa."
+    ],
+    "pendencias": [
+      "Reconfirmar disponibilidade e preço final; detalhamento das taxas não capturado.",
+      "Consultar regras integrais da casa."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 872,
+    "por_pessoa_brl": 174.4,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "estrutura_conforto": {
+      "nota": 4,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Cozinha doméstica e mesa de madeira permitem preparar refeições básicas, mas a estrutura tem concessões importantes: água quente, itens básicos e ar-condicionado explicitamente não oferecidos, com ventilação não demonstrada.",
+      "pontos_positivos": [
+        "Fogão, geladeira e mesa visíveis",
+        "Wi-Fi e cozinha anunciados"
+      ],
+      "pontos_negativos": [
+        "Água quente e itens básicos não oferecidos",
+        "Sem ar-condicionado",
+        "Banheiro único e cozinha simples"
+      ],
+      "evidencias": [
+        "Galeria: cozinha com cortina sob pia e fogão, banheiro com cortina",
+        "Comodidades indisponíveis: água quente, ar-condicionado e itens básicos"
+      ]
+    },
+    "localizacao": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Matinhos é uma base litorânea e a descrição afirma proximidade de tudo, porém não indica praia, comércio nem distâncias. A garagem compartilhada é útil, mas a facilidade das idas e voltas ao mar permanece incerta.",
+      "pontos_positivos": [
+        "Cidade litorânea",
+        "Estacionamento anunciado"
+      ],
+      "pontos_negativos": [
+        "Garagem compartilhada"
+      ],
+      "evidencias": [
+        "Descrição: bem localizado, garagem compartilhada com anfitriã",
+        "Destaque: Matinhos, sem pontos de interesse próximos anunciados"
+      ]
+    },
+    "lazer_convivencia": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Mesa de madeira e churrasqueira permitem refeições e resenha simples. O espaço externo é estreito e a anfitriã mora nos fundos, reduzindo a sensação de privacidade; não há TV oferecida nem sala coletiva bem demonstrada.",
+      "pontos_positivos": [
+        "Churrasqueira de alvenaria visível",
+        "Mesa de jantar"
+      ],
+      "pontos_negativos": [
+        "Garagem compartilhada e proximidade da anfitriã",
+        "TV indisponível",
+        "Poucas opções coletivas em caso de chuva"
+      ],
+      "evidencias": [
+        "Galeria: mesa de jantar, churrasqueira e corredor externo coberto",
+        "Descrição: anfitriã nos fundos, ambiente familiar"
+      ]
+    },
+    "capacidade_distribuicao": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Uma cama de casal e três de solteiro em dois quartos acomodam cinco sem colchões improvisados, com divisão funcional. Os quartos são modestos e o banheiro único continua sendo um gargalo.",
+      "pontos_positivos": [
+        "Quatro camas fixas para cinco",
+        "Dois quartos"
+      ],
+      "pontos_negativos": [
+        "Banheiro único",
+        "Circulação junto às camas limitada"
+      ],
+      "evidencias": [
+        "Distribuição declarada: casal e solteiro no quarto 1, dois solteiros no quarto 2",
+        "Galeria confirma disposição"
+      ]
+    },
+    "conservacao_estetica": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Mobiliário e revestimentos antigos, marcas visíveis em paredes do quarto e banheiro com cortina dão aparência abaixo do ideal, embora os espaços pareçam funcionais. Não há base para afirmar sujeira ou defeitos ocultos.",
+      "pontos_positivos": [
+        "Mesa e camas aparentemente utilizáveis"
+      ],
+      "pontos_negativos": [
+        "Marcas nas paredes e acabamento antigo",
+        "Área externa com piso irregular aparente"
+      ],
+      "evidencias": [
+        "Galeria: paredes marcadas no quarto 1, banheiro verde com cortina, acesso externo e churrasqueira simples"
+      ]
+    },
+    "confiabilidade_anuncio": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A descrição é curta, mas transparente sobre garagem compartilhada e residência da anfitriã. Duas avaliações de outras acomodações dão respaldo indireto limitado; este imóvel não tem avaliações próprias.",
+      "pontos_positivos": [
+        "Anfitriã informa compartilhamento",
+        "Resposta de 100% em até uma hora",
+        "Duas avaliações de outras acomodações, média 5,0"
+      ],
+      "pontos_negativos": [
+        "Sem avaliações próprias",
+        "Descrição genérica sobre localização"
+      ],
+      "evidencias": [
+        "Texto complementar: anúncio novo, duas avaliações da anfitriã em outros imóveis, média 5,0",
+        "Descrição integral e fotos de acesso"
+      ]
+    },
+    "custo_beneficio": {
+      "nota": 4,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "R$ 872 (R$ 174,40 por pessoa) deixa R$ 128 no teto, mas a estrutura com água quente não oferecida, poucos espaços de convivência e localização pouco detalhada não justifica claramente um valor tão próximo do limite.",
+      "pontos_positivos": [
+        "Camas fixas e churrasqueira"
+      ],
+      "pontos_negativos": [
+        "Conforto básico com concessões importantes",
+        "Privacidade externa limitada",
+        "Proximidade efetiva do mar desconhecida"
+      ],
+      "evidencias": [
+        "Reserva: total R$ 872 para cinco",
+        "Comodidades: água quente, TV e ar-condicionado indisponíveis"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Cozinha e jantar",
+      "Dois quartos",
+      "Banheiro",
+      "Acesso e garagem compartilhados",
+      "Churrasqueira"
+    ],
+    "observacoes": [
+      "Mesa de madeira permite refeições em conjunto, sem capacidade para cinco inequivocamente demonstrada.",
+      "Quartos com camas fixas e acabamento antigo.",
+      "Banheiro com cortina e revestimento verde.",
+      "Churrasqueira embutida junto a pequeno apoio; fotos mostram passagem para a residência dos fundos."
+    ],
+    "limitacoes": [
+      "Não há cobertura clara de sala de estar, ventilação ou dimensão da área de churrasqueira.",
+      "Condição efetiva do chuveiro não é verificável na foto."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa simples com camas suficientes e churrasqueira básica, mas conforto, privacidade externa e conveniência da localização exigem concessões.",
+    "experiencia_esperada": "O grupo poderá cozinhar e dormir sem colchões extras, porém deverá organizar banhos e convivência moderada perto da anfitriã; a facilidade de voltar da praia ainda é desconhecida.",
+    "principais_pontos_positivos": [
+      "Quatro camas fixas",
+      "Churrasqueira",
+      "Check-in a partir das 8h"
+    ],
+    "principais_pontos_negativos": [
+      "Água quente não oferecida",
+      "Sem ar-condicionado e TV",
+      "Garagem compartilhada",
+      "Preço relativamente próximo do teto"
+    ],
+    "diferenciais": [
+      "Check-in cedo declarado"
+    ],
+    "riscos": [
+      "Anúncio sem avaliações próprias",
+      "Detectores não informados",
+      "Possível necessidade de levar itens básicos"
+    ],
+    "divergencias": [],
+    "pendencias": [
+      "Confirmar chuveiro/água quente, ventiladores, roupas de cama, distância à praia, uso privativo da churrasqueira e horário de checkout."
+    ]
+  },
+  "metodologia_version": "mateus-1.0.0"
+}
