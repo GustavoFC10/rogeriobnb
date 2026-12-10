@@ -1,0 +1,186 @@
+{
+  "airbnb_id": "1063578979947875884",
+  "titulo": "Casa Ilha, Prainha, Ponta de Ubá",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Total exibido de R$ 2550.00 para oito hóspedes, de 06/02/2027 a 09/02/2027, com botão Reservar habilitado na captura de 09/12/2026. Não há taxa adicional obrigatória identificada; detalhamento não capturado.",
+      "Cabe no teto de R$ 3.600; cabeçalho anuncia dez hóspedes, suficiente para oito.",
+      "Check-in flexível, checkout antes das 23h; cancelamento gratuito antes de 05/02.",
+      "Estacionamento gratuito no local anunciado, mas a ilha exige navegação e não está demonstrado como os dois carros serão acomodados no continente."
+    ],
+    "pendencias": [
+      "Confirmar travessia de ida e volta, horários, embarque, transporte de bagagem e estacionamento dos dois carros; eventual cobrança de transporte é distinta da hospedagem, salvo pacote obrigatório a confirmar.",
+      "Confirmar condições integrais de reserva e se há cobrança obrigatória adicional não exibida."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2550,
+    "por_pessoa_brl": 318.75,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A proximidade declarada da Prainha facilita aproveitar a água e voltar à casa, mas a travessia de aproximadamente vinte minutos restringe a espontaneidade de compras e passeios no continente. Não há evidência suficiente de serviços na própria ilha.",
+      "pontos_positivos": [
+        "Praia próxima anunciada",
+        "Ambiente insular favorável a uma estadia centrada na praia"
+      ],
+      "pontos_negativos": [
+        "Dependência de navegação para acessar o continente"
+      ],
+      "evidencias": [
+        "Descrição integral: ilha no entorno de Paranaguá, 20 minutos de navegação.",
+        "Destaques: piscina e churrasqueira a poucos passos da praia.",
+        "Texto complementar: localização exata após reserva."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três quartos e camas fixas visíveis permitem distribuir o grupo sem depender necessariamente de sala. Beliches e mobiliário simples limitam o conforto de parte dos hóspedes; o terceiro quarto parece ocupado por objetos e tem circulação mais restrita. A climatização anunciada não está detalhada por quarto.",
+      "pontos_positivos": [
+        "Camas de casal e beliches visíveis",
+        "Janelas nos dormitórios",
+        "Ar-condicionado anunciado"
+      ],
+      "pontos_negativos": [
+        "Terceiro quarto com objetos e espaço livre reduzido"
+      ],
+      "evidencias": [
+        "Cabeçalho: 3 quartos e 10 camas.",
+        "Galeria, quartos 1 a 3: camas de casal, beliches, janelas; terceiro quarto com pertences.",
+        "Galeria exterior: unidade de climatização na fachada; comodidades: ar-condicionado."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha visível tem geladeira, fogão, pia e armários, permitindo cozinhar, mas a bancada é relativamente limitada para preparo simultâneo. Três banheiros anunciados ajudariam o grupo, embora a galeria não demonstre todos. Água quente e itens básicos não são oferecidos segundo a lista, exigindo planejamento de banho e bagagem.",
+      "pontos_positivos": [
+        "Cozinha equipada com o essencial visível",
+        "Três banheiros declarados",
+        "Wi-Fi anunciado"
+      ],
+      "pontos_negativos": [
+        "Água quente e itens básicos não oferecidos",
+        "Superfície de preparo aparentemente limitada"
+      ],
+      "evidencias": [
+        "Galeria cozinha: geladeira, fogão, pia, armários e bancada.",
+        "Galeria banheiro: box e vaso; quarto 2 mostra porta para sanitário.",
+        "Comodidades: estacionamento gratuito, Wi-Fi; água quente e itens básicos indisponíveis.",
+        "Cabeçalho: 3 banheiros."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O gramado amplo, piscina e churrasqueira na varanda dão alternativas reais de lazer em casa, especialmente em tempo bom. A piscina parece relativamente pequena e não se vê mobiliário externo para os oito; a varanda estreita e a falta de uma área interna coletiva bem documentada limitam a experiência com chuva.",
+      "pontos_positivos": [
+        "Quintal gramado amplo",
+        "Piscina e churrasqueira visíveis",
+        "Varanda coberta"
+      ],
+      "pontos_negativos": [
+        "Poucos assentos coletivos demonstrados",
+        "Piscina aparentemente pequena e abrigo coletivo limitado"
+      ],
+      "evidencias": [
+        "Galeria exterior: casa isolada visualmente em gramado, piscina baixa e varanda com churrasqueira e pia.",
+        "Comodidades: TV, piscina e churrasqueira."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A casa de acabamento simples parece utilizável, mas há desgaste visível em superfícies de madeira, colchões expostos e desorganização em um dormitório. O banheiro mostrado tem revestimento claro e box. Não há base para afirmar sujeira grave, mofo ou qualidade de higienização.",
+      "pontos_positivos": [
+        "Banheiro revestido com box",
+        "Cozinha com superfícies laváveis"
+      ],
+      "pontos_negativos": [
+        "Desgaste aparente em paredes e mobiliário",
+        "Pertences acumulados em um quarto"
+      ],
+      "evidencias": [
+        "Galeria quartos 1 e 3: paredes de madeira com marcas, colchões expostos e objetos armazenados.",
+        "Galeria banheiro e cozinha: revestimentos e equipamentos visíveis.",
+        "Anúncio sem avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A descrição da localização insular e as fotos sustentam o caráter simples e parte das comodidades. A resposta declarada em alguns dias ou mais é uma ressalva concreta para coordenar a travessia; a logística do estacionamento anunciado permanece pouco transparente. Não há histórico de entrega desta casa para confirmar a execução.",
+      "pontos_positivos": [
+        "Fotos corroboram cozinha, churrasqueira e piscina",
+        "Acesso por navegação explicitado"
+      ],
+      "pontos_negativos": [
+        "Tempo de resposta declarado de alguns dias ou mais",
+        "Estacionamento anunciado sem explicação de como funciona para quem chega por barco"
+      ],
+      "evidencias": [
+        "Texto complementar: anfitrião responde em alguns dias ou mais; sem avaliações.",
+        "Descrição integral: ilha a 20 minutos de navegação.",
+        "Comodidades: estacionamento gratuito no local."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Cozinha",
+      "Três quartos",
+      "Banheiro",
+      "Exterior gramado",
+      "Piscina",
+      "Varanda com churrasqueira"
+    ],
+    "observacoes": [
+      "Cozinha funcional, compacta; camas fixas e beliches em quartos separados.",
+      "Quintal e piscina ampliam o lazer, mas o espaço coberto mostrado não tem mobiliário coletivo suficiente comprovado."
+    ],
+    "limitacoes": [
+      "Não se visualizam todas as camas ou os três banheiros de modo inequívoco.",
+      "Não se identifica acesso à praia, estacionamento de dois carros ou funcionamento da piscina pelas imagens."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa insular simples, com bom potencial de lazer externo e logística de chegada que exige organização.",
+    "experiencia_esperada": "A rotina tende a se concentrar na praia e no quintal; compras e saídas ao continente precisam ser planejadas, e dias de chuva podem reduzir as alternativas coletivas.",
+    "principais_pontos_positivos": [
+      "Praia próxima declarada",
+      "Quintal, piscina e churrasqueira",
+      "Três quartos e três banheiros anunciados"
+    ],
+    "principais_pontos_negativos": [
+      "Dependência de barco",
+      "Conforto e convivência interna modestos",
+      "Comunicação declarada lenta"
+    ],
+    "diferenciais": [
+      "Experiência insular com gramado e piscina"
+    ],
+    "divergencias": [
+      "Campo hospedes_max registra 8, mas cabeçalho e destaques anunciam 10; oito constam no quadro da consulta.",
+      "Estacionamento no local anunciado apesar de acesso insular; não se conclui que seja acessível por carro."
+    ],
+    "pendencias": [
+      "Confirmar camas efetivamente disponíveis, climatização por quarto, banheiros e água quente.",
+      "Confirmar exclusividade e funcionamento da piscina, assentos, mesa, comércio local e logística dos veículos."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

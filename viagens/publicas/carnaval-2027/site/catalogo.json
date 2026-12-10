@@ -823,7 +823,41 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa com espaços sociais especialmente adequados para permanência de oito pessoas, com piscina privativa e áreas de refeições internas e externas.",
+        "scores": {
+          "localizacao_entorno": null,
+          "acomodacao_descanso": 7,
+          "infraestrutura_praticidade": 7.5,
+          "convivencia_lazer": 9,
+          "conservacao_limpeza": 8,
+          "confiabilidade_hospedagem": 7.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1786200145670020403",
+          "rank_base": "ouro",
+          "rank": "ouro",
+          "rank_qualitativo": "ouro",
+          "pontuacao_geral": 8.15,
+          "pontuacao_considerando_preco": 8.15,
+          "pontuacao_qualidade": 7.88,
+          "qualidade_sem_preco": 7.88,
+          "preco_por_pessoa": 221.25,
+          "ajuste_preco_aplicado": 0.27,
+          "cobertura": 0.85,
+          "cobertura_qualidade": 0.85,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [
+            "Existem critérios sem avaliação."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1342616167340723121",
@@ -1321,7 +1355,42 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "potencialmente_elegivel",
+        "summary": "Casa de praia funcional e espaçosa, com piscina e cozinha útil, mas com um banheiro para todo o grupo.",
+        "scores": {
+          "localizacao_entorno": 7.5,
+          "acomodacao_descanso": 6.5,
+          "infraestrutura_praticidade": 6.5,
+          "convivencia_lazer": 7,
+          "conservacao_limpeza": 6,
+          "confiabilidade_hospedagem": 7.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1289355284329150463",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 6.7,
+          "pontuacao_considerando_preco": 6.7,
+          "pontuacao_qualidade": 6.78,
+          "qualidade_sem_preco": 6.78,
+          "preco_por_pessoa": 284.38,
+          "ajuste_preco_aplicado": -0.08,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [
+            "Confirmar condições de elegibilidade.",
+            "Confirmar preço da estadia."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1282766369477131709",
@@ -1709,7 +1778,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa simples próxima ao mar, com varanda e quintal úteis, mas configuração de descanso e assentos coletivos pouco esclarecida.",
+        "scores": {
+          "localizacao_entorno": 7,
+          "acomodacao_descanso": 5,
+          "infraestrutura_praticidade": 6,
+          "convivencia_lazer": 6.5,
+          "conservacao_limpeza": 5.5,
+          "confiabilidade_hospedagem": 5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1651577882632426633",
+          "rank_base": "bronze",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 6.19,
+          "pontuacao_considerando_preco": 6.19,
+          "pontuacao_qualidade": 5.97,
+          "qualidade_sem_preco": 5.97,
+          "preco_por_pessoa": 232.13,
+          "ajuste_preco_aplicado": 0.21,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1063578979947875884",
@@ -1740,7 +1841,41 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "potencialmente_elegivel",
+        "summary": "Casa insular simples, com bom potencial de lazer externo e logística de chegada que exige organização.",
+        "scores": {
+          "localizacao_entorno": 5.5,
+          "acomodacao_descanso": 6,
+          "infraestrutura_praticidade": 5.5,
+          "convivencia_lazer": 6.5,
+          "conservacao_limpeza": 5,
+          "confiabilidade_hospedagem": 5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1063578979947875884",
+          "rank_base": "bronze",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 5.5,
+          "pontuacao_considerando_preco": 5.5,
+          "pontuacao_qualidade": 5.78,
+          "qualidade_sem_preco": 5.78,
+          "preco_por_pessoa": 318.75,
+          "ajuste_preco_aplicado": -0.27,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [
+            "Confirmar condições de elegibilidade."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1591665824949456608",
@@ -1933,7 +2068,44 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "potencialmente_elegivel",
+        "summary": "Sobrado com estrutura social versátil e boa capacidade sanitária anunciada, adequado a uma estadia centrada também na casa.",
+        "scores": {
+          "localizacao_entorno": 7,
+          "acomodacao_descanso": 7,
+          "infraestrutura_praticidade": 8,
+          "convivencia_lazer": 8.5,
+          "conservacao_limpeza": 7.5,
+          "confiabilidade_hospedagem": 8
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1532002834977528933",
+          "rank_base": "ouro",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 7,
+          "pontuacao_considerando_preco": 7,
+          "pontuacao_qualidade": 7.72,
+          "qualidade_sem_preco": 7.72,
+          "preco_por_pessoa": 400,
+          "ajuste_preco_aplicado": -0.72,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [
+            "Sem televisão."
+          ],
+          "pendencias": [
+            "Confirmar condições de elegibilidade.",
+            "Confirmar preço da estadia."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1065388137250213184",
@@ -2130,7 +2302,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Apartamento funcional como base de deslocamento, com limitações relevantes para permanência prolongada de oito pessoas e ressalvas concretas de manutenção e entrega.",
+        "scores": {
+          "localizacao_entorno": 4.5,
+          "acomodacao_descanso": 5.5,
+          "infraestrutura_praticidade": 4.5,
+          "convivencia_lazer": 4,
+          "conservacao_limpeza": 4.5,
+          "confiabilidade_hospedagem": 5.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1091491632916306271",
+          "rank_base": "ferro",
+          "rank": "bronze",
+          "rank_qualitativo": "ferro",
+          "pontuacao_geral": 5.24,
+          "pontuacao_considerando_preco": 5.24,
+          "pontuacao_qualidade": 4.63,
+          "qualidade_sem_preco": 4.63,
+          "preco_por_pessoa": 159,
+          "ajuste_preco_aplicado": 0.62,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "41607702",
@@ -2248,7 +2452,44 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "potencialmente_elegivel",
+        "summary": "Casa com forte potencial de distribuição dos oito hóspedes e convivência externa, mas com documentação limitada e comunicação anunciada lenta.",
+        "scores": {
+          "localizacao_entorno": 6.5,
+          "acomodacao_descanso": 7.5,
+          "infraestrutura_praticidade": 7,
+          "convivencia_lazer": 7.5,
+          "conservacao_limpeza": 6,
+          "confiabilidade_hospedagem": 4.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1512283624168834400",
+          "rank_base": "prata",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 7.38,
+          "pontuacao_considerando_preco": 7.38,
+          "pontuacao_qualidade": 6.92,
+          "qualidade_sem_preco": 6.92,
+          "preco_por_pessoa": 188.25,
+          "ajuste_preco_aplicado": 0.45,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [
+            "Condições mínimas do Prata não atendidas: confiabilidade_hospedagem."
+          ],
+          "pendencias": [
+            "Confirmar condições de elegibilidade.",
+            "Confirmar preço da estadia."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1765429880062367460",
@@ -2279,7 +2520,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa com forte potencial para lazer no próprio imóvel, espaços coletivos amplos e acesso menos conveniente à praia indicada.",
+        "scores": {
+          "localizacao_entorno": 4.5,
+          "acomodacao_descanso": 6,
+          "infraestrutura_praticidade": 6.5,
+          "convivencia_lazer": 8.5,
+          "conservacao_limpeza": 6.5,
+          "confiabilidade_hospedagem": 8
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1765429880062367460",
+          "rank_base": "prata",
+          "rank": "bronze",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 6.3,
+          "pontuacao_considerando_preco": 6.3,
+          "pontuacao_qualidade": 6.67,
+          "qualidade_sem_preco": 6.67,
+          "preco_por_pessoa": 337.5,
+          "ajuste_preco_aplicado": -0.38,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1325707197510672815",
@@ -2917,7 +3190,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa com área social externa funcional e histórico inicial favorável.",
+        "scores": {
+          "localizacao_entorno": 7,
+          "acomodacao_descanso": 5.5,
+          "infraestrutura_praticidade": 6.5,
+          "convivencia_lazer": 8,
+          "conservacao_limpeza": 8,
+          "confiabilidade_hospedagem": 8
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1810149311481782189",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 6.44,
+          "pontuacao_considerando_preco": 6.44,
+          "pontuacao_qualidade": 6.97,
+          "qualidade_sem_preco": 6.97,
+          "preco_por_pessoa": 366.25,
+          "ajuste_preco_aplicado": -0.53,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1569054240900173730",
@@ -3112,7 +3417,42 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "potencialmente_elegivel",
+        "summary": "Casa térrea bem localizada e bem corroborada por hóspedes, com área externa agradável, porém com acomodação concentrada e um único banheiro.",
+        "scores": {
+          "localizacao_entorno": 9,
+          "acomodacao_descanso": 5.5,
+          "infraestrutura_praticidade": 6.5,
+          "convivencia_lazer": 7,
+          "conservacao_limpeza": 8.5,
+          "confiabilidade_hospedagem": 8.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "873012329824508214",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 7.23,
+          "pontuacao_considerando_preco": 7.23,
+          "pontuacao_qualidade": 7.1,
+          "qualidade_sem_preco": 7.1,
+          "preco_por_pessoa": 246.13,
+          "ajuste_preco_aplicado": 0.13,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [
+            "Confirmar condições de elegibilidade.",
+            "Confirmar preço da estadia."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1413017337613842068",
@@ -3143,7 +3483,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa de praia com pátio e churrasqueira funcionalmente integrados à sala e à cozinha.",
+        "scores": {
+          "localizacao_entorno": 6.5,
+          "acomodacao_descanso": 6,
+          "infraestrutura_praticidade": 6.5,
+          "convivencia_lazer": 7.5,
+          "conservacao_limpeza": 8,
+          "confiabilidade_hospedagem": 7
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1413017337613842068",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 6.45,
+          "pontuacao_considerando_preco": 6.45,
+          "pontuacao_qualidade": 6.83,
+          "qualidade_sem_preco": 6.83,
+          "preco_por_pessoa": 337.5,
+          "ajuste_preco_aplicado": -0.38,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1834835881166395622",
@@ -3470,7 +3842,41 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "potencialmente_elegivel",
+        "summary": "Hospedagem rústica voltada ao contato com a natureza e praia, com boa capacidade declarada e dependência de barco.",
+        "scores": {
+          "localizacao_entorno": 6.5,
+          "acomodacao_descanso": 6.5,
+          "infraestrutura_praticidade": 5.5,
+          "convivencia_lazer": 6.5,
+          "conservacao_limpeza": 6.5,
+          "confiabilidade_hospedagem": 6
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1633431533695125209",
+          "rank_base": "bronze",
+          "rank": "prata",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 6.56,
+          "pontuacao_considerando_preco": 6.56,
+          "pontuacao_qualidade": 6.22,
+          "qualidade_sem_preco": 6.22,
+          "preco_por_pessoa": 209.25,
+          "ajuste_preco_aplicado": 0.34,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [
+            "Confirmar condições de elegibilidade."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1567043196214124781",
@@ -3832,7 +4238,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa geminada funcional, com destaque para área de churrasco e rotina de praia a pé.",
+        "scores": {
+          "localizacao_entorno": 7.5,
+          "acomodacao_descanso": 5,
+          "infraestrutura_praticidade": 5,
+          "convivencia_lazer": 7,
+          "conservacao_limpeza": 7.5,
+          "confiabilidade_hospedagem": 8.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "939721482976966743",
+          "rank_base": "bronze",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 6.3,
+          "pontuacao_considerando_preco": 6.3,
+          "pontuacao_qualidade": 6.3,
+          "qualidade_sem_preco": 6.3,
+          "preco_por_pessoa": 270,
+          "ajuste_preco_aplicado": 0,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1338711781689302548",
@@ -4830,7 +5268,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa de praia com piscina e três dormitórios, adequada à convivência informal com concessões de espaço e descanso.",
+        "scores": {
+          "localizacao_entorno": 6.5,
+          "acomodacao_descanso": 6,
+          "infraestrutura_praticidade": 6,
+          "convivencia_lazer": 7,
+          "conservacao_limpeza": 7,
+          "confiabilidade_hospedagem": 6.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1828237014501223253",
+          "rank_base": "prata",
+          "rank": "bronze",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 6.01,
+          "pontuacao_considerando_preco": 6.01,
+          "pontuacao_qualidade": 6.45,
+          "qualidade_sem_preco": 6.45,
+          "preco_por_pessoa": 350,
+          "ajuste_preco_aplicado": -0.44,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1292687895176537802",
@@ -4992,7 +5462,41 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "potencialmente_elegivel",
+        "summary": "Casa de praia funcional, com áreas sociais complementares e boa logística para cozinhar, mas com acomodação do oitavo ainda indefinida.",
+        "scores": {
+          "localizacao_entorno": 7.5,
+          "acomodacao_descanso": 5.5,
+          "infraestrutura_praticidade": 7,
+          "convivencia_lazer": 7,
+          "conservacao_limpeza": 7.5,
+          "confiabilidade_hospedagem": 6.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1555133481494947742",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 7.01,
+          "pontuacao_considerando_preco": 7.01,
+          "pontuacao_qualidade": 6.8,
+          "qualidade_sem_preco": 6.8,
+          "preco_por_pessoa": 232,
+          "ajuste_preco_aplicado": 0.21,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [
+            "Confirmar condições de elegibilidade."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "41502146",
@@ -5314,7 +5818,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa de praia simples com configuração de dormitórios bem descrita e grande conveniência potencial para acessar a areia.",
+        "scores": {
+          "localizacao_entorno": 8,
+          "acomodacao_descanso": 7.5,
+          "infraestrutura_praticidade": 7,
+          "convivencia_lazer": 5.5,
+          "conservacao_limpeza": 6.5,
+          "confiabilidade_hospedagem": 7
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1550888304065454969",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 6.88,
+          "pontuacao_considerando_preco": 6.88,
+          "pontuacao_qualidade": 6.83,
+          "qualidade_sem_preco": 6.83,
+          "preco_por_pessoa": 260,
+          "ajuste_preco_aplicado": 0.06,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1018701487305189128",
@@ -5475,7 +6011,42 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "potencialmente_elegivel",
+        "summary": "Casa com boas condições de convívio externo e distribuição de dormitórios flexível, mas com histórico relevante de manutenção e um episódio de atendimento insuficiente.",
+        "scores": {
+          "localizacao_entorno": 7,
+          "acomodacao_descanso": 7.5,
+          "infraestrutura_praticidade": 6,
+          "convivencia_lazer": 8,
+          "conservacao_limpeza": 5.5,
+          "confiabilidade_hospedagem": 6
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "731182218926703564",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 6.61,
+          "pontuacao_considerando_preco": 6.61,
+          "pontuacao_qualidade": 6.9,
+          "qualidade_sem_preco": 6.9,
+          "preco_por_pessoa": 322.5,
+          "ajuste_preco_aplicado": -0.29,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [
+            "Confirmar condições de elegibilidade.",
+            "Confirmar preço da estadia."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1318196787642873413",
@@ -5739,7 +6310,42 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "potencialmente_elegivel",
+        "summary": "Casa térrea muito próxima da praia, com quintal, churrasqueira e ambientes internos amplos declarados, especialmente adequada a uma rotina de idas e voltas frequentes.",
+        "scores": {
+          "localizacao_entorno": 9,
+          "acomodacao_descanso": 7,
+          "infraestrutura_praticidade": 7.5,
+          "convivencia_lazer": 8,
+          "conservacao_limpeza": 7.5,
+          "confiabilidade_hospedagem": 7.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1601109197264395475",
+          "rank_base": "ouro",
+          "rank": "prata",
+          "rank_qualitativo": "ouro",
+          "pontuacao_geral": 7.2,
+          "pontuacao_considerando_preco": 7.2,
+          "pontuacao_qualidade": 7.75,
+          "qualidade_sem_preco": 7.75,
+          "preco_por_pessoa": 369.13,
+          "ajuste_preco_aplicado": -0.55,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [
+            "Confirmar condições de elegibilidade.",
+            "Confirmar preço da estadia."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1627771126134849827",
@@ -5770,7 +6376,44 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "potencialmente_elegivel",
+        "summary": "Chácara de duas casas com elevada capacidade declarada e proposta de lazer variada, ainda sem confirmação visual.",
+        "scores": {
+          "localizacao_entorno": null,
+          "acomodacao_descanso": 8,
+          "infraestrutura_praticidade": 6,
+          "convivencia_lazer": 8,
+          "conservacao_limpeza": null,
+          "confiabilidade_hospedagem": 4.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1627771126134849827",
+          "rank_base": null,
+          "rank": null,
+          "rank_qualitativo": null,
+          "pontuacao_geral": 6.52,
+          "pontuacao_considerando_preco": 6.52,
+          "pontuacao_qualidade": 7.1,
+          "qualidade_sem_preco": 7.1,
+          "preco_por_pessoa": 374.13,
+          "ajuste_preco_aplicado": -0.58,
+          "cobertura": 0.75,
+          "cobertura_qualidade": 0.75,
+          "qualidade_classificavel": false,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [
+            "Cobertura ponderada inferior a 80%.",
+            "Confirmar condições de elegibilidade.",
+            "Pontuação não apta à classificação: cobertura inferior a 80% ou notas fundamentais ausentes.",
+            "Existem critérios sem avaliação."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1569757535947177096",
@@ -6296,8 +6939,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -6315,7 +6959,7 @@
       "beds": 6,
       "bathrooms": "1 banheiro",
       "hasPhoto": true,
-      "hasScreenshot": false,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -6332,8 +6976,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -6350,8 +6995,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -6369,7 +7015,7 @@
       "beds": 1,
       "bathrooms": "2 banheiros",
       "hasPhoto": true,
-      "hasScreenshot": false,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -6386,8 +7032,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -6896,7 +7543,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa tradicional e funcional, com três quartos e quintal, adequada à rotina de praia, mas com áreas sociais internas modestas.",
+        "scores": {
+          "localizacao_entorno": 7,
+          "acomodacao_descanso": 6.5,
+          "infraestrutura_praticidade": 6.5,
+          "convivencia_lazer": 5.5,
+          "conservacao_limpeza": 6,
+          "confiabilidade_hospedagem": 7.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1526328077611168393",
+          "rank_base": "bronze",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 6.37,
+          "pontuacao_considerando_preco": 6.37,
+          "pontuacao_qualidade": 6.33,
+          "qualidade_sem_preco": 6.33,
+          "preco_por_pessoa": 262.5,
+          "ajuste_preco_aplicado": 0.04,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1794427857915308272",
@@ -7534,7 +8213,44 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "potencialmente_elegivel",
+        "summary": "Casa básica com opções de lazer úteis, estacionamento abundante declarado e limitações de descanso e conservação aparente.",
+        "scores": {
+          "localizacao_entorno": 6.5,
+          "acomodacao_descanso": 5,
+          "infraestrutura_praticidade": 6,
+          "convivencia_lazer": 6.5,
+          "conservacao_limpeza": 4.5,
+          "confiabilidade_hospedagem": 6
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1581907389658047937",
+          "rank_base": "bronze",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 6.69,
+          "pontuacao_considerando_preco": 6.69,
+          "pontuacao_qualidade": 5.85,
+          "qualidade_sem_preco": 5.85,
+          "preco_por_pessoa": 118.75,
+          "ajuste_preco_aplicado": 0.84,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [
+            "Condições mínimas do Prata não atendidas: acomodacao_descanso."
+          ],
+          "pendencias": [
+            "Confirmar condições de elegibilidade.",
+            "Confirmar preço da estadia."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1089846577808412828",
@@ -7654,7 +8370,42 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "potencialmente_elegivel",
+        "summary": "Casa de praia com localização muito favorável, dormitórios e cozinha aparentemente funcionais e histórico positivo, mas com divergência relevante sobre o banheiro.",
+        "scores": {
+          "localizacao_entorno": 8,
+          "acomodacao_descanso": 7.5,
+          "infraestrutura_praticidade": 6.5,
+          "convivencia_lazer": 7,
+          "conservacao_limpeza": 8,
+          "confiabilidade_hospedagem": 7.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1283446077436850487",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 6.91,
+          "pontuacao_considerando_preco": 6.91,
+          "pontuacao_qualidade": 7.25,
+          "qualidade_sem_preco": 7.25,
+          "preco_por_pessoa": 331.25,
+          "ajuste_preco_aplicado": -0.34,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [
+            "Confirmar condições de elegibilidade.",
+            "Confirmar preço da estadia."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1550796939390826678",
@@ -7811,7 +8562,42 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "potencialmente_elegivel",
+        "summary": "Casa de praia com lazer privativo e acesso aparentemente fácil ao mar, adequada para alternar praia e permanência no imóvel, com estrutura de descanso e cozinha simples.",
+        "scores": {
+          "localizacao_entorno": 7.5,
+          "acomodacao_descanso": 6.5,
+          "infraestrutura_praticidade": 6.5,
+          "convivencia_lazer": 7.5,
+          "conservacao_limpeza": 7.5,
+          "confiabilidade_hospedagem": 7.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1578568014921035123",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 6.47,
+          "pontuacao_considerando_preco": 6.47,
+          "pontuacao_qualidade": 7.05,
+          "qualidade_sem_preco": 7.05,
+          "preco_por_pessoa": 374.25,
+          "ajuste_preco_aplicado": -0.58,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [
+            "Confirmar condições de elegibilidade.",
+            "Confirmar preço da estadia."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1764712761941004357",
@@ -8152,7 +8938,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa com infraestrutura doméstica bem descrita e espaços cobertos úteis, mas seis lugares fixos nos quartos e cobertura visual interna ausente.",
+        "scores": {
+          "localizacao_entorno": 7.5,
+          "acomodacao_descanso": 6,
+          "infraestrutura_praticidade": 8,
+          "convivencia_lazer": 7.5,
+          "conservacao_limpeza": 7,
+          "confiabilidade_hospedagem": 7.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1068998172297603632",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 6.9,
+          "pontuacao_considerando_preco": 6.9,
+          "pontuacao_qualidade": 7.28,
+          "qualidade_sem_preco": 7.28,
+          "preco_por_pessoa": 337.5,
+          "ajuste_preco_aplicado": -0.38,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1567433274986397060",
@@ -8210,7 +9028,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa de praia com espaços coletivos versáteis, distribuição de quartos funcional e comércio acessível segundo o anúncio.",
+        "scores": {
+          "localizacao_entorno": 8,
+          "acomodacao_descanso": 6.5,
+          "infraestrutura_praticidade": 6.5,
+          "convivencia_lazer": 7.5,
+          "conservacao_limpeza": 6,
+          "confiabilidade_hospedagem": 6.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1606119075537485385",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 7,
+          "pontuacao_considerando_preco": 7,
+          "pontuacao_qualidade": 6.92,
+          "qualidade_sem_preco": 6.92,
+          "preco_por_pessoa": 256.25,
+          "ajuste_preco_aplicado": 0.08,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1745183471513093438",
@@ -8338,7 +9188,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa bem organizada, funcional para cozinhar e descansar, com espaços sociais satisfatórios e praia a uma caminhada perceptível.",
+        "scores": {
+          "localizacao_entorno": 6,
+          "acomodacao_descanso": 7,
+          "infraestrutura_praticidade": 8,
+          "convivencia_lazer": 6.5,
+          "conservacao_limpeza": 8,
+          "confiabilidade_hospedagem": 7
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1793738643492056133",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 6.78,
+          "pontuacao_considerando_preco": 6.78,
+          "pontuacao_qualidade": 7.08,
+          "qualidade_sem_preco": 7.08,
+          "preco_por_pessoa": 322.5,
+          "ajuste_preco_aplicado": -0.29,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1058111882291390876",
@@ -8622,7 +9504,41 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "potencialmente_elegivel",
+        "summary": "Hospedagem com potencial de convivência em área coberta ampla, mas cobertura visual parcial.",
+        "scores": {
+          "localizacao_entorno": 6.5,
+          "acomodacao_descanso": 5.5,
+          "infraestrutura_praticidade": 7,
+          "convivencia_lazer": 8,
+          "conservacao_limpeza": 7,
+          "confiabilidade_hospedagem": 6.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1790596303511610818",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 6.44,
+          "pontuacao_considerando_preco": 6.44,
+          "pontuacao_qualidade": 6.85,
+          "qualidade_sem_preco": 6.85,
+          "preco_por_pessoa": 343.13,
+          "ajuste_preco_aplicado": -0.41,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [
+            "Confirmar condições de elegibilidade."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "944246498505765124",
@@ -8741,7 +9657,41 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa com quatro quartos bem distribuídos no papel, mas com cobertura visual nula e condições de convivência pouco demonstradas.",
+        "scores": {
+          "localizacao_entorno": 6,
+          "acomodacao_descanso": 7,
+          "infraestrutura_praticidade": 5.5,
+          "convivencia_lazer": 5.5,
+          "conservacao_limpeza": null,
+          "confiabilidade_hospedagem": 6.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1600944579283735964",
+          "rank_base": "bronze",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 5.98,
+          "pontuacao_considerando_preco": 5.98,
+          "pontuacao_qualidade": 5.97,
+          "qualidade_sem_preco": 5.97,
+          "preco_por_pessoa": 268.75,
+          "ajuste_preco_aplicado": 0.01,
+          "cobertura": 0.9,
+          "cobertura_qualidade": 0.9,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [
+            "Existem critérios sem avaliação."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "552308736907726467",
@@ -9081,7 +10031,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa simples, com estrutura de praia funcional, entorno comercial conveniente e acomodação coletiva que exige concessões de privacidade.",
+        "scores": {
+          "localizacao_entorno": 7,
+          "acomodacao_descanso": 5.5,
+          "infraestrutura_praticidade": 5.5,
+          "convivencia_lazer": 6,
+          "conservacao_limpeza": 6.5,
+          "confiabilidade_hospedagem": 7.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1272421513141642514",
+          "rank_base": "bronze",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 5.96,
+          "pontuacao_considerando_preco": 5.96,
+          "pontuacao_qualidade": 6.05,
+          "qualidade_sem_preco": 6.05,
+          "preco_por_pessoa": 286.75,
+          "ajuste_preco_aplicado": -0.09,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1332109262985811340",
@@ -9144,7 +10126,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Apartamento com localização excelente para a praia e varanda de grande valor para a permanência, mas com dormitórios coletivos compactos.",
+        "scores": {
+          "localizacao_entorno": 9,
+          "acomodacao_descanso": 6.5,
+          "infraestrutura_praticidade": 7.5,
+          "convivencia_lazer": 8,
+          "conservacao_limpeza": 7,
+          "confiabilidade_hospedagem": 7
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "31740405",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 7.37,
+          "pontuacao_considerando_preco": 7.37,
+          "pontuacao_qualidade": 7.58,
+          "qualidade_sem_preco": 7.58,
+          "preco_por_pessoa": 306.5,
+          "ajuste_preco_aplicado": -0.2,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "822430959156943665",
@@ -9236,7 +10250,41 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa com área externa e churrasqueira interessantes para convivência, mas com cobertura documental e fotográfica incompleta.",
+        "scores": {
+          "localizacao_entorno": null,
+          "acomodacao_descanso": 7,
+          "infraestrutura_praticidade": 6,
+          "convivencia_lazer": 7,
+          "conservacao_limpeza": 6,
+          "confiabilidade_hospedagem": 6.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1599993754855351170",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 6.84,
+          "pontuacao_considerando_preco": 6.84,
+          "pontuacao_qualidade": 6.56,
+          "qualidade_sem_preco": 6.56,
+          "preco_por_pessoa": 219,
+          "ajuste_preco_aplicado": 0.28,
+          "cobertura": 0.85,
+          "cobertura_qualidade": 0.85,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [
+            "Existem critérios sem avaliação."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1752278125244855169",
@@ -9268,7 +10316,41 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "potencialmente_elegivel",
+        "summary": "Sobrado com acesso à praia promissor e boa divisão de ambientes, mas com condições da estadia e detalhes funcionais a esclarecer.",
+        "scores": {
+          "localizacao_entorno": 7.5,
+          "acomodacao_descanso": 6,
+          "infraestrutura_praticidade": 6.5,
+          "convivencia_lazer": 6.5,
+          "conservacao_limpeza": 6.5,
+          "confiabilidade_hospedagem": 6
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1752278125244855169",
+          "rank_base": "prata",
+          "rank": "bronze",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 6.01,
+          "pontuacao_considerando_preco": 6.01,
+          "pontuacao_qualidade": 6.53,
+          "qualidade_sem_preco": 6.53,
+          "preco_por_pessoa": 363.38,
+          "ajuste_preco_aplicado": -0.52,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [
+            "Confirmar condições de elegibilidade."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1471648163564562094",
@@ -9754,7 +10836,42 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "potencialmente_elegivel",
+        "summary": "Casa com quatro quartos, duas salas e amplo pátio declarados, com potencial para acomodar e reunir oito pessoas perto da praia.",
+        "scores": {
+          "localizacao_entorno": 7.5,
+          "acomodacao_descanso": 7,
+          "infraestrutura_praticidade": 6.5,
+          "convivencia_lazer": 7.5,
+          "conservacao_limpeza": 6,
+          "confiabilidade_hospedagem": 6.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1603805028714418649",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 6.62,
+          "pontuacao_considerando_preco": 6.62,
+          "pontuacao_qualidade": 6.95,
+          "qualidade_sem_preco": 6.95,
+          "preco_por_pessoa": 330,
+          "ajuste_preco_aplicado": -0.33,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [
+            "Confirmar condições de elegibilidade.",
+            "Confirmar preço da estadia."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1765937323395411960",
@@ -10057,7 +11174,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa térrea com áreas de descanso externas versáteis e acesso à praia muito conveniente; infraestrutura funcional com ressalva histórica de abastecimento.",
+        "scores": {
+          "localizacao_entorno": 8.5,
+          "acomodacao_descanso": 7,
+          "infraestrutura_praticidade": 6.5,
+          "convivencia_lazer": 8,
+          "conservacao_limpeza": 6.5,
+          "confiabilidade_hospedagem": 7
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1340043904769024326",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 7.47,
+          "pontuacao_considerando_preco": 7.47,
+          "pontuacao_qualidade": 7.3,
+          "qualidade_sem_preco": 7.3,
+          "preco_por_pessoa": 239,
+          "ajuste_preco_aplicado": 0.17,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1528451950259109236",
@@ -10546,7 +11695,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Sobrado funcional para oito, com ótima capacidade de preparo de refeições e convivência dividida em ambientes menores.",
+        "scores": {
+          "localizacao_entorno": 7,
+          "acomodacao_descanso": 7,
+          "infraestrutura_praticidade": 7.5,
+          "convivencia_lazer": 6.5,
+          "conservacao_limpeza": 7,
+          "confiabilidade_hospedagem": 7.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1819855555176903715",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 6.48,
+          "pontuacao_considerando_preco": 6.48,
+          "pontuacao_qualidade": 7.03,
+          "qualidade_sem_preco": 7.03,
+          "preco_por_pessoa": 368.75,
+          "ajuste_preco_aplicado": -0.55,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1515445061336421086",
@@ -10577,7 +11758,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa tradicional de praia com varanda útil e boa proximidade declarada do mar.",
+        "scores": {
+          "localizacao_entorno": 8,
+          "acomodacao_descanso": 6.5,
+          "infraestrutura_praticidade": 5.5,
+          "convivencia_lazer": 7,
+          "conservacao_limpeza": 6.5,
+          "confiabilidade_hospedagem": 7
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1515445061336421086",
+          "rank_base": "prata",
+          "rank": "bronze",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 6.23,
+          "pontuacao_considerando_preco": 6.23,
+          "pontuacao_qualidade": 6.63,
+          "qualidade_sem_preco": 6.63,
+          "preco_por_pessoa": 340.63,
+          "ajuste_preco_aplicado": -0.39,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "851218551891107617",
@@ -10946,7 +12159,42 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "potencialmente_elegivel",
+        "summary": "Sobrado com boa estrutura prática e opções de lazer em diferentes pavimentos; a distância caminhável da praia e o mercado próximo favorecem uma rotina autônoma.",
+        "scores": {
+          "localizacao_entorno": 6.5,
+          "acomodacao_descanso": 7,
+          "infraestrutura_praticidade": 8,
+          "convivencia_lazer": 7.5,
+          "conservacao_limpeza": 5.5,
+          "confiabilidade_hospedagem": 6.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1334909574798775482",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 7.06,
+          "pontuacao_considerando_preco": 7.06,
+          "pontuacao_qualidade": 7.13,
+          "qualidade_sem_preco": 7.13,
+          "preco_por_pessoa": 281.25,
+          "ajuste_preco_aplicado": -0.06,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [
+            "Confirmar condições de elegibilidade.",
+            "Confirmar preço da estadia."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1679152773280386085",
@@ -11247,7 +12495,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Sobrado com boa distribuição de dormitórios e áreas sociais versáteis, próximo a comércio e praia, com estrutura doméstica funcional e acabamento básico.",
+        "scores": {
+          "localizacao_entorno": 7.5,
+          "acomodacao_descanso": 7.5,
+          "infraestrutura_praticidade": 7,
+          "convivencia_lazer": 8,
+          "conservacao_limpeza": 6,
+          "confiabilidade_hospedagem": 6.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1361468577799144220",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 6.79,
+          "pontuacao_considerando_preco": 6.79,
+          "pontuacao_qualidade": 7.3,
+          "qualidade_sem_preco": 7.3,
+          "preco_por_pessoa": 362.5,
+          "ajuste_preco_aplicado": -0.51,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1590878261725961691",
@@ -11370,7 +12650,43 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa com piscina e área coberta de lazer promissoras para permanência prolongada, com quatro quartos e quatro banheiros declarados, mas evidência limitada sobre entorno e entrega.",
+        "scores": {
+          "localizacao_entorno": 5,
+          "acomodacao_descanso": 7,
+          "infraestrutura_praticidade": 7.5,
+          "convivencia_lazer": 8.5,
+          "conservacao_limpeza": 7,
+          "confiabilidade_hospedagem": null
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1470971407998998033",
+          "rank_base": "prata",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 6.64,
+          "pontuacao_considerando_preco": 6.64,
+          "pontuacao_qualidade": 7.21,
+          "qualidade_sem_preco": 7.21,
+          "preco_por_pessoa": 372,
+          "ajuste_preco_aplicado": -0.57,
+          "cobertura": 0.95,
+          "cobertura_qualidade": 0.95,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [
+            "Condições mínimas do Prata não atendidas: confiabilidade_hospedagem."
+          ],
+          "pendencias": [
+            "Existem critérios sem avaliação."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1357308771508665902",
@@ -11708,7 +13024,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa de praia com divisão em quatro quartos, estrutura doméstica descrita em detalhe e proximidade à praia corroborada, mas com evidência visual incompleta e ressalva de comunicação.",
+        "scores": {
+          "localizacao_entorno": 8,
+          "acomodacao_descanso": 7,
+          "infraestrutura_praticidade": 7.5,
+          "convivencia_lazer": 6.5,
+          "conservacao_limpeza": 6,
+          "confiabilidade_hospedagem": 5.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1606852588275030181",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 7.35,
+          "pontuacao_considerando_preco": 7.35,
+          "pontuacao_qualidade": 6.97,
+          "qualidade_sem_preco": 6.97,
+          "preco_por_pessoa": 202.25,
+          "ajuste_preco_aplicado": 0.38,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1019719991920368367",
@@ -11753,8 +13101,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -11772,7 +13121,7 @@
       "beds": 6,
       "bathrooms": "0 banheiros",
       "hasPhoto": true,
-      "hasScreenshot": false,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -11789,8 +13138,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -11807,8 +13157,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -11825,8 +13176,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -11843,8 +13195,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -11861,8 +13214,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -11879,8 +13233,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -11897,8 +13252,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -11915,8 +13271,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -11933,8 +13290,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -11951,8 +13309,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -11969,8 +13328,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -11987,8 +13347,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12005,8 +13366,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12023,8 +13385,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12041,8 +13404,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12060,7 +13424,7 @@
       "beds": 7,
       "bathrooms": "1 banheiro",
       "hasPhoto": true,
-      "hasScreenshot": false,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12077,8 +13441,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12095,8 +13460,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12114,7 +13480,7 @@
       "beds": 7,
       "bathrooms": "1 banheiro",
       "hasPhoto": true,
-      "hasScreenshot": false,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12131,8 +13497,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12150,7 +13517,7 @@
       "beds": 9,
       "bathrooms": "3 banheiros",
       "hasPhoto": true,
-      "hasScreenshot": false,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12167,8 +13534,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12186,7 +13554,7 @@
       "beds": 5,
       "bathrooms": "1 banheiro",
       "hasPhoto": true,
-      "hasScreenshot": false,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12203,8 +13571,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12222,7 +13591,7 @@
       "beds": 10,
       "bathrooms": "1 banheiro",
       "hasPhoto": true,
-      "hasScreenshot": false,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12240,7 +13609,7 @@
       "beds": 7,
       "bathrooms": "2 banheiros",
       "hasPhoto": true,
-      "hasScreenshot": false,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12258,7 +13627,7 @@
       "beds": 6,
       "bathrooms": "1 banheiro",
       "hasPhoto": true,
-      "hasScreenshot": false,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12275,8 +13644,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12294,7 +13664,7 @@
       "beds": 6,
       "bathrooms": "2 banheiros",
       "hasPhoto": true,
-      "hasScreenshot": false,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12312,7 +13682,7 @@
       "beds": 5,
       "bathrooms": "3 banheiros",
       "hasPhoto": true,
-      "hasScreenshot": false,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12329,8 +13699,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12348,7 +13719,7 @@
       "beds": 7,
       "bathrooms": "2 banheiros",
       "hasPhoto": true,
-      "hasScreenshot": false,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12365,8 +13736,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12384,7 +13756,7 @@
       "beds": 4,
       "bathrooms": "1 banheiro",
       "hasPhoto": true,
-      "hasScreenshot": false,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12401,8 +13773,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12419,8 +13792,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12438,7 +13812,7 @@
       "beds": null,
       "bathrooms": "1 banheiro",
       "hasPhoto": true,
-      "hasScreenshot": false,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12456,7 +13830,7 @@
       "beds": 6,
       "bathrooms": "2 banheiros",
       "hasPhoto": true,
-      "hasScreenshot": false,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12473,8 +13847,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12491,8 +13866,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12510,7 +13886,7 @@
       "beds": 3,
       "bathrooms": "3 banheiros",
       "hasPhoto": true,
-      "hasScreenshot": false,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12527,8 +13903,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12546,7 +13923,7 @@
       "beds": 5,
       "bathrooms": "3 banheiros",
       "hasPhoto": true,
-      "hasScreenshot": false,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12563,8 +13940,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12581,8 +13959,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12600,7 +13979,7 @@
       "beds": 16,
       "bathrooms": "7,5 banheiros",
       "hasPhoto": true,
-      "hasScreenshot": false,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12618,7 +13997,7 @@
       "beds": 6,
       "bathrooms": "1 banheiro",
       "hasPhoto": true,
-      "hasScreenshot": false,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12635,8 +14014,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12653,8 +14033,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12671,8 +14052,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12690,7 +14072,7 @@
       "beds": 4,
       "bathrooms": "2 banheiros",
       "hasPhoto": true,
-      "hasScreenshot": false,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12708,7 +14090,7 @@
       "beds": 3,
       "bathrooms": "1 banheiro",
       "hasPhoto": true,
-      "hasScreenshot": false,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12725,8 +14107,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12743,8 +14126,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12762,7 +14146,7 @@
       "beds": 7,
       "bathrooms": "2 banheiros",
       "hasPhoto": true,
-      "hasScreenshot": false,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12779,8 +14163,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12798,7 +14183,7 @@
       "beds": 4,
       "bathrooms": "2 banheiros",
       "hasPhoto": true,
-      "hasScreenshot": false,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12815,8 +14200,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12833,8 +14219,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12851,8 +14238,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12869,8 +14257,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12887,8 +14276,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12905,26 +14295,28 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
     },
     {
       "id": "1550942423888653442",
-      "title": "Imóvel 1550942423888653442",
+      "title": "Casa de praia completa em Itapoa",
       "city": null,
       "type": null,
       "price": null,
       "perPerson": null,
-      "airbnbRating": null,
-      "reviewCount": null,
-      "bedrooms": null,
-      "beds": null,
-      "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "airbnbRating": 4.78,
+      "reviewCount": 9,
+      "bedrooms": 3,
+      "beds": 4,
+      "bathrooms": "1 banheiro",
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12942,7 +14334,7 @@
       "beds": 6,
       "bathrooms": "2 banheiros",
       "hasPhoto": true,
-      "hasScreenshot": false,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12959,8 +14351,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12977,8 +14370,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -12995,8 +14389,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13014,7 +14409,7 @@
       "beds": 4,
       "bathrooms": "3 banheiros",
       "hasPhoto": true,
-      "hasScreenshot": false,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13031,8 +14426,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13049,8 +14445,9 @@
       "bedrooms": 2,
       "beds": 10,
       "bathrooms": "1 banheiro",
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13067,8 +14464,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13085,8 +14483,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13103,8 +14502,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13122,7 +14522,7 @@
       "beds": 2,
       "bathrooms": "1 banheiro",
       "hasPhoto": true,
-      "hasScreenshot": false,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13139,8 +14539,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13158,7 +14559,7 @@
       "beds": 4,
       "bathrooms": "1 banheiro",
       "hasPhoto": true,
-      "hasScreenshot": false,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13175,8 +14576,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13193,8 +14595,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13211,8 +14614,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13229,8 +14633,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13248,7 +14653,7 @@
       "beds": 4,
       "bathrooms": "2 banheiros",
       "hasPhoto": true,
-      "hasScreenshot": false,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13266,7 +14671,7 @@
       "beds": 7,
       "bathrooms": "1 banheiro",
       "hasPhoto": true,
-      "hasScreenshot": false,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13283,8 +14688,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13301,8 +14707,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13319,8 +14726,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13337,8 +14745,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13355,8 +14764,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13373,8 +14783,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13391,8 +14802,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13409,8 +14821,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13427,8 +14840,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13445,8 +14859,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13463,8 +14878,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13481,8 +14897,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13499,8 +14916,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13517,8 +14935,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13535,8 +14954,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13553,8 +14973,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13571,8 +14992,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13589,8 +15011,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13607,8 +15030,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13626,7 +15050,7 @@
       "beds": 3,
       "bathrooms": "2 banheiros",
       "hasPhoto": true,
-      "hasScreenshot": false,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13643,8 +15067,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13661,8 +15086,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13679,8 +15105,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13697,8 +15124,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13715,8 +15143,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13733,8 +15162,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13751,8 +15181,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13770,7 +15201,7 @@
       "beds": 6,
       "bathrooms": "1 banheiro",
       "hasPhoto": true,
-      "hasScreenshot": false,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13788,7 +15219,7 @@
       "beds": 8,
       "bathrooms": "2 banheiros",
       "hasPhoto": true,
-      "hasScreenshot": false,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13806,7 +15237,7 @@
       "beds": 1,
       "bathrooms": "0 banheiros",
       "hasPhoto": true,
-      "hasScreenshot": false,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13823,8 +15254,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13841,8 +15273,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13859,8 +15292,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13877,8 +15311,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13896,7 +15331,7 @@
       "beds": 6,
       "bathrooms": "2 banheiros",
       "hasPhoto": true,
-      "hasScreenshot": false,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13913,8 +15348,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13932,7 +15368,7 @@
       "beds": 5,
       "bathrooms": "2 banheiros",
       "hasPhoto": true,
-      "hasScreenshot": false,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13949,8 +15385,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13967,8 +15404,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -13985,8 +15423,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -14003,8 +15442,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -14021,8 +15461,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -14039,8 +15480,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -14057,8 +15499,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -14075,8 +15518,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -14093,8 +15537,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -14111,8 +15556,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -14129,8 +15575,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -14147,8 +15594,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -14165,8 +15613,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null
@@ -14183,8 +15632,9 @@
       "bedrooms": null,
       "beds": null,
       "bathrooms": null,
-      "hasPhoto": false,
-      "hasScreenshot": false,
+      "hasPhoto": true,
+      "hasTripPhoto": true,
+      "hasScreenshot": true,
       "specialCases": [],
       "collectedAt": null,
       "evaluation": null

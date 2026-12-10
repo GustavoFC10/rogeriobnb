@@ -1,0 +1,176 @@
+{
+  "airbnb_id": "1633431533695125209",
+  "titulo": "Casa de aluguel Pedacinho do céu",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Total exibido de R$ 1674.00 para oito hóspedes, de 06/02/2027 a 09/02/2027, com botão Reservar habilitado na captura de 09/12/2026. Não há taxa adicional obrigatória identificada; detalhamento não capturado.",
+      "Cabeçalho permite dez hóspedes e total exibido dentro do teto; oferta para oito e três noites.",
+      "Texto complementar identifica Cananéia, São Paulo, fora do recorte geográfico de interesse (litoral do Paraná e Santa Catarina até Bombinhas). Como esse recorte não foi explicitamente definido como impedimento absoluto, a aceitação depende de confirmação; não há incompatibilidade confirmada de capacidade, preço ou datas.",
+      "Check-in das 9h às 18h, checkout antes das 15h; cancelamento gratuito antes de 01/02. Acesso obrigatório por barco; estacionamento não confirmado."
+    ],
+    "pendencias": [
+      "Confirmar se o recorte aceita exceção em Cananéia.",
+      "Confirmar embarque, horários de travessia, guarda dos dois carros e condições integrais da hospedagem."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1674,
+    "por_pessoa_brl": 209.25,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A praia a 50 metros e o rio a cinco minutos favorecem idas e voltas a pé e passeios de natureza. O acesso obrigatório por barco restringe compras e deslocamentos para fora da comunidade, e não há informação concreta sobre abastecimento local. A nota avalia a experiência local, independentemente do recorte geográfico de elegibilidade.",
+      "pontos_positivos": [
+        "Praia muito próxima",
+        "Rio, trilha e passeios aquáticos declarados"
+      ],
+      "pontos_negativos": [
+        "Dependência de barco para entrar e sair da comunidade"
+      ],
+      "evidencias": [
+        "Descrição integral: 50 m da praia, 5 minutos do rio, 20 minutos de barco do Ariri.",
+        "Texto complementar: acesso a praia, rio, trilha e comunidades vizinhas; Cananéia, SP."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cinco quartos e doze camas declarados oferecem potencial de boa separação do grupo, com camas de casal e beliches visíveis em diferentes ambientes. A estrutura rústica, cortinas leves e beliches indicam descanso simples, sem ar-condicionado anunciado; não é possível confirmar a distribuição completa dos cinco quartos nem conforto térmico.",
+      "pontos_positivos": [
+        "Vários dormitórios e camas fixas",
+        "Janelas e ventilador visível"
+      ],
+      "pontos_negativos": [
+        "Parte das camas em beliches e dormitórios compactos"
+      ],
+      "evidencias": [
+        "Cabeçalho: cinco quartos, doze camas.",
+        "Galeria: quartos com camas de casal, beliches, cortinas e ventilador.",
+        "Comodidades: ar-condicionado não oferecido."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha fotografada tem geladeira, armários e pia, suficiente como base, mas não demonstra claramente fogão, utensílios ou área de preparo para oito. Três banheiros e chuveiro externo anunciados ajudam no retorno da praia, porém água quente e itens básicos não são fornecidos. A chegada por barco exige planejamento de bagagem e não há solução de estacionamento confirmada.",
+      "pontos_positivos": [
+        "Três banheiros declarados",
+        "Cozinha e geladeira visíveis",
+        "Wi-Fi e chuveiro externo anunciados"
+      ],
+      "pontos_negativos": [
+        "Água quente e itens básicos não oferecidos"
+      ],
+      "evidencias": [
+        "Galeria cozinha: geladeira, armários, pia e mesa.",
+        "Cabeçalho: três banheiros.",
+        "Comodidades: chuveiro externo, Wi-Fi; água quente e itens básicos indisponíveis.",
+        "Descrição: acesso via barco."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A varanda comprida coberta, gramado e redes declaradas favorecem relaxamento ao ar livre. A mesa interna e a área externa de refeições com churrasqueira anunciada são úteis, porém a galeria não demonstra assentos suficientes para oito, nem a configuração da churrasqueira. A permanência em grupo em dias chuvosos parece depender da varanda e da cozinha.",
+      "pontos_positivos": [
+        "Varanda coberta extensa",
+        "Gramado e redes declaradas",
+        "Área externa de refeições e churrasqueira anunciadas"
+      ],
+      "pontos_negativos": [
+        "Pouca mobília coletiva visível",
+        "TV não oferecida, reduzindo uma alternativa de lazer em tempo ruim"
+      ],
+      "evidencias": [
+        "Galeria: varanda coberta aberta ao gramado e mesa na cozinha.",
+        "Descrição: redes nas árvores; destaques e comodidades: churrasqueira e jantar externo.",
+        "Comodidades: TV indisponível."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "As superfícies rústicas e coloridas mostram cuidado decorativo, camas preparadas e lavatório com acabamento aparentemente conservado. Há variação de acabamento e mobília simples, mas não se observam sinais inequívocos de má manutenção grave. A higiene futura não é verificável.",
+      "pontos_positivos": [
+        "Camas arrumadas e decoração cuidada",
+        "Piso cerâmico e lavatório aparentemente conservados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: camas com roupa, pisos cerâmicos, paredes pintadas e lavatório decorado.",
+        "Anúncio sem avaliações próprias."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O acesso exclusivamente por barco é explicitado repetidamente e a comunicação declarada é rápida, o que favorece previsibilidade. A descrição chama o local de pousada enquanto o cabeçalho anuncia casa inteira; ainda falta esclarecimento sobre exclusividade e sobre a configuração dos cinco quartos. Não há comprovação de falha de entrega.",
+      "pontos_positivos": [
+        "Acesso por barco claramente descrito",
+        "Resposta de 100% em poucas horas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral: denominação pousada e acesso por barco.",
+        "Texto complementar: casa inteira; nenhuma avaliação própria e uma avaliação de outra acomodação.",
+        "Anfitrião: taxa de resposta 100%, poucas horas."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Varanda coberta",
+      "Gramado",
+      "Cozinha e mesa",
+      "Dormitórios com camas de casal e beliches",
+      "Lavatório"
+    ],
+    "observacoes": [
+      "Varanda longa com cobertura favorece uso protegido do sol e chuva leve.",
+      "Quartos de madeira e beliches; cozinha colorida com mesa e geladeira."
+    ],
+    "limitacoes": [
+      "Apenas nove imagens, sem demonstração de todos os quartos e banheiros.",
+      "Churrasqueira, redes, vista e jantar externo não claramente fotografados; exclusividade não verificável."
+    ]
+  },
+  "parecer": {
+    "resumo": "Hospedagem rústica voltada ao contato com a natureza e praia, com boa capacidade declarada e dependência de barco.",
+    "experiencia_esperada": "O grupo pode alternar praia, rio, varanda e descanso, desde que organize abastecimento e travessia; as instalações internas são simples.",
+    "principais_pontos_positivos": [
+      "Praia e rio próximos",
+      "Cinco quartos declarados",
+      "Varanda e natureza"
+    ],
+    "principais_pontos_negativos": [
+      "Acesso exclusivamente por barco",
+      "Água quente e itens básicos não fornecidos",
+      "Equipagem coletiva pouco demonstrada"
+    ],
+    "diferenciais": [
+      "Praia a 50 metros declarados e passeios de natureza"
+    ],
+    "divergencias": [
+      "Campo hospedes_max 8 versus cabeçalho de dez hóspedes; oito correspondem à consulta.",
+      "Descrição usa pousada, cabeçalho casa inteira; exclusividade precisa ser esclarecida."
+    ],
+    "pendencias": [
+      "Confirmar quais ambientes são exclusivos, camas, três banheiros, equipamentos de cozinha, assentos e logística dos carros.",
+      "Localidade confirmada em Cananéia, SP; verificar eventual flexibilização do escopo geográfico."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

@@ -1,0 +1,191 @@
+{
+  "airbnb_id": "1289355284329150463",
+  "titulo": "Casa praia - Balneário Itatiaia",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Oferta exibida com botão Reservar, para 8 hóspedes de 06/02/2027 a 09/02/2027, total anunciado de R$ 2275.00, abaixo do teto de R$ 3.600.",
+      "Cabeçalho admite 12 hóspedes e campo normalizado registra 10; consulta para oito aceita.",
+      "Estacionamento gratuito anunciado; quantidade de vagas não declarada.",
+      "Check-in 14h–00h, checkout antes das 11h; cancelamento gratuito antes de 07/01 e parcial antes de 30/01."
+    ],
+    "pendencias": [
+      "Detalhamento de taxas obrigatórias não capturado; confirmar se o total exibido é integral, sem presumir cobrança adicional.",
+      "Regras integrais não capturadas; verificar condições efetivas antes da reserva.",
+      "Confirmar estacionamento simultâneo dos dois carros.",
+      "Levar roupa de cama conforme descrição."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2275,
+    "por_pessoa_brl": 284.38,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A distância declarada de 600 m até Atami e os relatos de acesso fácil à praia e mercados próximos sustentam uma rotina conveniente sem depender do carro em todas as saídas. Os mapas fotografados são apenas indicativos; não permitem validar o trajeto ou os tempos em Carnaval.",
+      "pontos_positivos": [
+        "Praia a distância caminhável",
+        "Mercados próximos relatados",
+        "Acesso à praia elogiado por hóspedes"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: 600 m da Praia de Atami.",
+        "Texto complementar: cerca de 15 minutos a pé da Praia de Barrancos.",
+        "Comentários de fevereiro de 2026 e janeiro de 2025: fácil acesso à praia e mercados próximos.",
+        "Galeria: fotos da praia e mapas de referência."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três dormitórios aparecem na galeria e a descrição geral indica camas suficientes sem necessariamente usar o sofá-cama. Os quartos são simples, com camas próximas, beliche e colchões extras na oferta; a distribuição detalhada cobre apenas dois quartos. Ventiladores e relato de conforto de sete pessoas são favoráveis, mas a falta declarada de roupa de cama exige preparação.",
+      "pontos_positivos": [
+        "Três quartos fotografados",
+        "Ventiladores em todos os cômodos declarados",
+        "Relato de conforto para sete pessoas"
+      ],
+      "pontos_negativos": [
+        "Roupas de cama não fornecidas",
+        "Alguns lugares para dormir são beliches ou colchões avulsos, com distribuição coletiva"
+      ],
+      "evidencias": [
+        "Cabeçalho: três quartos.",
+        "Descrição: três camas de casal, duas de solteiro, beliche, colchão avulso e sofá-cama; sem roupa de cama.",
+        "Onde você vai dormir detalha apenas dois quartos.",
+        "Galeria: quartos 1, 2 e 3, com camas, beliches e prateleiras.",
+        "Comentários de fevereiro de 2026 e janeiro de 2025: sete hóspedes confortáveis e quartos grandes com ventiladores."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha declarada com freezer horizontal, geladeira, cooktop, micro-ondas e utensílios atende bem ao preparo e armazenamento para oito. O único banheiro completo é um gargalo concreto nos retornos da praia, mitigado em parte pela ducha externa. Há lavadora e estacionamento, mas não se sabe se cabem ambos os veículos. Água quente está listada como não oferecida.",
+      "pontos_positivos": [
+        "Cozinha com equipamentos e utensílios declarados",
+        "Freezer horizontal útil para compras coletivas",
+        "Lavadora, ducha externa, Wi-Fi e estacionamento gratuito"
+      ],
+      "pontos_negativos": [
+        "Um banheiro para oito pessoas",
+        "Água quente consta como indisponível"
+      ],
+      "evidencias": [
+        "Descrição: utensílios, micro-ondas, geladeira, cooktop e freezer.",
+        "Cabeçalho: 1 banheiro; galeria mostra banheiro completo.",
+        "Galeria: cozinha comprida com bancadas e eletrodomésticos, área de lavanderia.",
+        "Comodidades: lavadora, ducha externa, estacionamento e água quente indisponível."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A piscina é uma vantagem efetiva de permanência e os relatos a descrevem como grande. A área junto à piscina é estreita nas imagens, mas há abrigo e ambientes internos amplos, com sala e mesas de apoio. O mobiliário social fotografado não demonstra assentos confortáveis para todos ao mesmo tempo, e o uso exclusivo da piscina não foi esclarecido.",
+      "pontos_positivos": [
+        "Piscina elogiada em comentários",
+        "Churrasqueira anunciada",
+        "Sala interna e área coberta junto à piscina"
+      ],
+      "pontos_negativos": [
+        "Assentos e área livre junto à piscina parecem limitados para oito em conjunto"
+      ],
+      "evidencias": [
+        "Galeria: piscina ao lado de faixa pavimentada coberta, sala com sofás e cozinha/mesa.",
+        "Comodidades: churrasqueira, TV e piscina.",
+        "Comentários de janeiro de 2025 e janeiro de 2026: piscina boa e casa espaçosa."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A casa apresenta acabamento simples, superfícies laváveis e mobiliário utilitário. As imagens mostram alguma aparência de uso em camas e acabamentos, sem evidência clara de mofo ou dano grave. A avaliação de limpeza é menos favorável que as demais categorias da plataforma, mas os relatos disponíveis não especificam problemas de higiene.",
+      "pontos_positivos": [
+        "Pisos e banheiro revestidos",
+        "Nenhum problema grave de higiene explicitado nos comentários capturados"
+      ],
+      "pontos_negativos": [
+        "Desgaste aparente em parte do mobiliário de dormir"
+      ],
+      "evidencias": [
+        "Galeria: colchões e bases de cama de aparência usada, paredes simples e banheiro revestido.",
+        "Texto complementar: limpeza 4,5/5; dois comentários de quatro estrelas não descrevem falhas de limpeza."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Há relatos claros de correspondência às fotos e à descrição, comunicação ágil e estadias bem-sucedidas. A apresentação do inventário de camas não é inteiramente conciliável com o detalhamento por quartos, mas não há relato de capacidade prometida e não entregue. A confirmação do arranjo evita surpresa operacional.",
+      "pontos_positivos": [
+        "Hóspede confirma correspondência à descrição e fotos",
+        "Comunicação e ajuda elogiadas",
+        "Ausência de roupa de cama explicitamente avisada"
+      ],
+      "pontos_negativos": [
+        "Inventário de camas apresentado de forma incompleta entre descrição e seção de dormitórios"
+      ],
+      "evidencias": [
+        "Comentário de janeiro de 2025: correspondência às fotos e respostas ágeis.",
+        "Texto complementar: oito avaliações, exatidão 4,9/5 e comunicação 5,0/5.",
+        "Descrição e seção Onde você vai dormir apresentam inventários de escopo diferente."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Cozinha completa",
+      "Quartos 1, 2 e 3",
+      "Banheiro",
+      "Piscina e área coberta",
+      "Sala",
+      "Lavanderia",
+      "Imagens de praia e mapas"
+    ],
+    "observacoes": [
+      "Três dormitórios identificados, com camas, beliches e prateleiras abertas.",
+      "Piscina ocupa parte significativa do espaço externo visível.",
+      "Cozinha e lavanderia parecem utilitárias e adequadas ao uso coletivo."
+    ],
+    "limitacoes": [
+      "Imagens escuras em alguns cômodos; resolução limitada para avaliar desgaste fino.",
+      "Não confirma capacidade da mesa, exclusividade da piscina ou número de vagas.",
+      "Fotos da praia e mapas não são instalações da casa."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa de praia funcional e espaçosa, com piscina e cozinha útil, mas com um banheiro para todo o grupo.",
+    "experiencia_esperada": "Rotina de praia e piscina com refeições preparadas em casa; exige organizar roupas de cama e uso do banheiro.",
+    "principais_pontos_positivos": [
+      "Piscina",
+      "Cozinha com freezer e utensílios",
+      "Acesso à praia e mercados"
+    ],
+    "principais_pontos_negativos": [
+      "Um banheiro",
+      "Roupa de cama não fornecida",
+      "Assentos sociais de capacidade incerta"
+    ],
+    "diferenciais": [
+      "Piscina elogiada por hóspedes e freezer horizontal"
+    ],
+    "divergencias": [
+      "Cabeçalho anuncia 12 hóspedes, campo normalizado 10.",
+      "Descrição lista mais camas do que a distribuição detalhada de dois quartos; galeria mostra três dormitórios."
+    ],
+    "pendencias": [
+      "Confirmar camas disponíveis, água quente, duas vagas, exclusividade da piscina e assentos para refeições."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

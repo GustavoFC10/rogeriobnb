@@ -87,7 +87,7 @@ npm run viagem -- avaliar aniversario-mateus --lote lote_01
 npm run viagem -- atualizar aniversario-mateus
 ```
 
-`capturar` sem `--limite` processa a coleta toda. Use `capturar <viagem> --sem-galeria` para repetir só as capturas cuja galeria ainda não foi validada. Acrescente `--listar` para conferir a seleção. `planejar` lista a fila local. `avaliar` abre o fluxo de avaliação no ChatGPT. Use `ROGERIO_PYTHON` se precisar apontar para outro executável Python.
+`capturar` sem `--limite` processa a coleta toda. Use `capturar <viagem> --sem-galeria` para repetir só as capturas cuja galeria ainda não foi validada. Acrescente `--listar` para conferir a seleção. `planejar` lista a fila local. `avaliar` usa o ChatGPT por padrão. Use `ROGERIO_PYTHON` se precisar apontar para outro executável Python.
 
 Depois do parser, a triagem provisória usa os dados de `dados.json` para dar prioridade a imóveis com estrutura para o grupo, bom histórico e itens básicos. Disponibilidade, preço confirmado, capacidade e ausência explícita de cozinha ajudam a adiar casos com impedimentos. A triagem define a ordem de envio para avaliação. O catálogo recebe a classificação a partir dos pareceres.
 
@@ -100,14 +100,14 @@ npm run viagem -- validar-prioridade
 
 `preparar` gera pacotes individuais em `pacotes/prontos/`. Em seguida, `organizar` agrupa os imóveis por prioridade na fila de avaliação. Use `organizar <viagem> --por-lote 5` para definir o tamanho dos lotes novos. O organizador também aproveita os pacotes de lotes antigos e preserva os identificadores e a composição dos lotes com pareceres. A fila fica em `pacotes/fila-avaliacao.json` e é usada por `planejar` e `avaliar`. Use `--ordem-lotes` para seguir a ordem numérica. A validação compara as regras com os rótulos do catálogo para cada viagem com pacotes e pareceres.
 
-O scraper 2 conta até oito lotes enviados por ciclo, aguarda 3h15 e retoma enquanto houver pendências. A contagem e o horário de retomada são preservados ao fechar o script. Use `--sem-pausa` para seguir sem a pausa local naquela execução quando o ChatGPT aceitar novos lotes. `--limite-lotes` define o máximo total da execução. No modo GUI, mantenha a janela do Edge ativa na hora da retomada. Use `Ctrl+C` para encerrar durante a pausa.
+O fluxo padrão do ChatGPT conta até oito lotes enviados por ciclo, aguarda 3h15 e retoma enquanto houver pendências. A contagem e o horário de retomada são preservados ao fechar o script. Use `--sem-pausa` para seguir sem a pausa local naquela execução quando o ChatGPT aceitar novos lotes. `--limite-lotes` define o máximo total da execução. No modo GUI, mantenha a janela do Edge ativa na hora da retomada. Use `Ctrl+C` para encerrar durante a pausa.
 
 ```powershell
 npm run viagem -- avaliar aniversario-mateus
 npm run viagem -- avaliar aniversario-mateus --rodada dados-atualizados
 ```
 
-O primeiro comando retoma os lotes pendentes. O segundo cria uma rodada de comparação em `avaliacoes/rodadas/dados-atualizados/`, com checkpoint próprio. Repita com o mesmo nome para continuar a rodada. Acrescente `--lote lote_01` para restringir a um lote. Os dois comandos compartilham o intervalo da viagem.
+O primeiro comando retoma os lotes pendentes. O segundo cria uma rodada de comparação em `avaliacoes/rodadas/dados-atualizados/`, com checkpoint próprio. Repita com o mesmo nome para continuar a rodada. Acrescente `--lote lote_01` para restringir a um lote. As rodadas do ChatGPT compartilham o intervalo da viagem.
 
 O scraper abre **Mostrar todas as comodidades** quando o botão está disponível. `preparar` também lê a lista completa quando ela já está nos dados da página salva. O catálogo diferencia os itens anunciados, os que o Airbnb marca como indisponíveis e os que ficam sem confirmação.
 
@@ -123,6 +123,19 @@ npm run viagem -- capturar aniversario-mateus --so-descricao --so-avaliacoes --s
 Troque `--limite 1` por `--airbnb-id <id>` para escolher um imóvel. Use `--limite-avaliacoes <n>` para ajustar a amostra por anúncio, entre 1 e 25.
 
 No Windows, `atualizar` gera as fotos e capturas novas ou alteradas antes de montar o catálogo, usando PowerShell. A primeira atualização também funciona antes da coleta. Use `npm run viagem -- fotos <viagem>` para refazer as imagens manualmente.
+
+### Fluxo premium
+
+Para selecionar a Groq em uma viagem, defina `"fluxoAvaliacao": "premium"` no `viagem.json` e forneça `GROQ_API_KEY` no ambiente do terminal que executará `avaliar`. O valor padrão de `fluxoAvaliacao` é `"padrao"`. Use `--fluxo padrao` ou `--fluxo premium` para sobrescrever a escolha em um comando.
+
+O fluxo premium usa `qwen/qwen3.8-27b` no modo instruct. Cada chamada recebe o JSON do imóvel e até três imagens obtidas da galeria capturada. O avaliador trabalha com até quatro chamadas simultâneas e respeita o tempo de espera sinalizado pela Groq. Os pareceres validados ficam disponíveis para a retomada, e cada lote completo usa o mesmo formato que `atualizar` já importa. A duração depende da cota ativa da conta. [Modelo e cota da Groq](https://console.groq.com/docs/models)
+
+Para comparar um lote, use uma rodada própria. `planejar` é uma prévia local e dispensa a chave. `avaliar` envia dados e imagens à Groq e está sujeito à cobrança da conta. Os resultados da rodada de comparação ficam em `avaliacoes/rodadas/piloto-groq/`.
+
+```powershell
+npm run viagem -- planejar carnaval-2027 --fluxo premium --rodada piloto-groq --lote lote_01
+npm run viagem -- avaliar carnaval-2027 --fluxo premium --rodada piloto-groq --lote lote_01
+```
 
 ## Site e Vercel
 

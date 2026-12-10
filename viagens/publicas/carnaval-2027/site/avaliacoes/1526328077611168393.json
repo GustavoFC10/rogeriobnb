@@ -1,0 +1,176 @@
+{
+  "airbnb_id": "1526328077611168393",
+  "titulo": "Casa para você e sua família",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Texto complementar e quadro de reserva: total exibido de R$ 2.100,00 para oito hóspedes, de 06 a 09/02/2027, três noites, com botão Reservar; abaixo do teto de R$ 3.600. Não há cobrança adicional quantificada ou indicada na captura; o detalhamento de taxas não foi capturado.",
+      "Cabeçalho: oito hóspedes. Estacionamento gratuito anunciado; acesso veicular e corredor coberto visíveis, sem capacidade comprovada para os dois carros.",
+      "Check-in flexível e checkout antes das 23h conforme texto capturado, horário incomum a reconfirmar. Cancelamento gratuito antes de 23/01, parcial antes de 30/01."
+    ],
+    "pendencias": [
+      "Confirmar duas vagas e os horários efetivos de entrada e saída.",
+      "Confirmar disponibilidade atual, composição final do total e regras integrais antes de reservar; a captura não apresenta detalhamento das taxas."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2100,
+    "por_pessoa_brl": 262.5,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A praia de Matinhos a cerca de dez minutos a pé permite deslocamentos independentes dos carros, e um hóspede descreve o local como tranquilo. A caminhada ainda envolve alguma logística com itens de praia; não há localização detalhada nem confirmação de serviços próximos.",
+      "pontos_positivos": [
+        "Praia acessível a pé segundo destaque",
+        "Relato de tranquilidade do local"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: Matinhos, Paraná, Praia de Matinhos a cerca de dez minutos a pé.",
+        "Comentário de setembro de 2026: local tranquilo e acolhedor."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três dormitórios fotografados permitem dividir o grupo. As imagens mostram camas de casal, uma estrutura de beliche e cama de solteiro, coerentes em linhas gerais com cinco camas anunciadas, embora a distribuição completa não esteja comprovada. Ventilador de teto visível e janelas com venezianas ajudam a rotina de descanso. O padrão é simples; não há ar-condicionado anunciado nem evidência sobre conforto térmico efetivo.",
+      "pontos_positivos": [
+        "Três dormitórios separados",
+        "Camas de diferentes tipos, ventilador de teto e venezianas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Cabeçalho: três quartos, cinco camas, oito hóspedes.",
+        "Galeria, Quartos 1, 2 e 3: camas, armários, janelas com venezianas; ventilador de teto visível no quarto 1.",
+        "Comodidades: ventilador de teto; ar-condicionado não oferecido."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha tem geladeira, armários e bancada, com fogão, forno e básicos de cozinha anunciados, embora a superfície de preparo visível não pareça ampla para várias pessoas cozinhando juntas. Três banheiros declarados favoreceriam o revezamento, mas somente um completo e acesso aparente a outro aparecem nas imagens. Há chuveiro externo, Wi-Fi e espaço de acesso de veículos; água quente e itens básicos constam como não oferecidos.",
+      "pontos_positivos": [
+        "Cozinha com geladeira, fogão, forno e utensílios declarados",
+        "Três banheiros anunciados",
+        "Chuveiro externo, Wi-Fi e estacionamento gratuito"
+      ],
+      "pontos_negativos": [
+        "Bancada de preparo aparentemente limitada para trabalho simultâneo",
+        "Água quente e itens básicos não oferecidos segundo lista"
+      ],
+      "evidencias": [
+        "Galeria, Área de jantar: cozinha, armários, geladeira e pia.",
+        "Galeria, Banheiro completo: box, vaso e lavatório; Quarto 1: abertura para ambiente com revestimento de banheiro.",
+        "Galeria, Exterior: acesso com portão e corredor pavimentado coberto.",
+        "Comodidades: fogão, forno, itens básicos de cozinha e Wi-Fi; indisponibilidade de água quente e itens básicos."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A sala conta com dois sofás, mas não aparenta acomodar os oito de maneira confortável ao mesmo tempo; a mesa da cozinha é pequena. O quintal gramado e a varanda/corredor coberto ampliam a área utilizável, e churrasqueira é anunciada, embora sua estrutura não esteja claramente fotografada. O conjunto serve à convivência casual, com limitações para refeições coletivas e dias chuvosos. A TV consta como não oferecida.",
+      "pontos_positivos": [
+        "Quintal gramado e área externa coberta",
+        "Dois sofás e churrasqueira anunciada"
+      ],
+      "pontos_negativos": [
+        "Mesa pequena para oito pessoas",
+        "Assentos internos limitados para reunião de todo o grupo",
+        "TV não oferecida"
+      ],
+      "evidencias": [
+        "Galeria, Sala de estar: dois sofás em cômodo compacto.",
+        "Galeria, Área de jantar: mesa pequena junto à cozinha.",
+        "Galeria, Exterior: gramado, corredor coberto e varanda.",
+        "Comodidades disponíveis: churrasqueira. Comodidades indisponíveis: TV."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A casa apresenta acabamento simples, móveis de diferentes idades e sinais de uso em estofados e colchões expostos, mas não se identificam danos graves ou sinais inequívocos de infiltração nas imagens. Os relatos não descrevem a limpeza em particular. A nota reflete conservação aparente funcional, não o estilo antigo.",
+      "pontos_positivos": [
+        "Pisos e paredes aparentemente funcionais",
+        "Não se observam danos graves nas imagens disponíveis"
+      ],
+      "pontos_negativos": [
+        "Sinais de uso em mobiliário e superfícies de dormir"
+      ],
+      "evidencias": [
+        "Galeria: sofás com aparência de uso, colchão exposto no quarto 2, móveis e banheiro de padrão simples.",
+        "Comentários: local acolhedor e estadia boa, sem avaliação específica de higiene."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O comentário mais detalhado confirma expressamente que tudo estava conforme combinado e elogia tanto a anfitriã quanto a recepção. As fotos são coerentes com uma casa simples e familiar, e os indicadores de resposta são favoráveis. O segundo relato é lacônico, portanto não amplia muito a confirmação.",
+      "pontos_positivos": [
+        "Cumprimento do combinado relatado",
+        "Recepção atenciosa e taxa de resposta de 100%"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentário de setembro de 2026: anfitriã muito atenciosa, recepção querida e tudo conforme combinado.",
+        "Comentário de fevereiro de 2026: Boa.",
+        "Texto complementar: responde em poucas horas, taxa de 100%."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha e área de jantar",
+      "Quartos 1, 2 e 3",
+      "Banheiro completo",
+      "Corredor interno",
+      "Quintal, fachada e acesso veicular coberto"
+    ],
+    "observacoes": [
+      "Sala compacta com dois sofás; mesa de refeições pequena para o grupo.",
+      "Três dormitórios com camas, armários e venezianas; ventilador de teto identificado.",
+      "Gramado amplo e corredor coberto oferecem área adicional de circulação e permanência.",
+      "Cozinha simples com geladeira, armários e bancada."
+    ],
+    "limitacoes": [
+      "Apenas um banheiro completo claramente mostrado; o terceiro anunciado não é verificável.",
+      "Não é possível ler com segurança todos os detalhes do cartaz de aluguel fotografado.",
+      "Não se verifica quantidade de vagas ou estrutura completa da churrasqueira."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa tradicional e funcional, com três quartos e quintal, adequada à rotina de praia, mas com áreas sociais internas modestas.",
+    "experiencia_esperada": "Favorece saídas a pé para a praia e retorno a uma casa com espaço externo. O grupo pode precisar dividir-se entre ambientes para refeições e descanso coletivo, especialmente sob chuva.",
+    "principais_pontos_positivos": [
+      "Praia a dez minutos a pé segundo anúncio",
+      "Três quartos e três banheiros anunciados",
+      "Quintal e área coberta",
+      "Relato de cumprimento do combinado"
+    ],
+    "principais_pontos_negativos": [
+      "Mesa e assentos internos limitados para oito",
+      "TV, água quente e itens básicos não oferecidos segundo anúncio"
+    ],
+    "diferenciais": [
+      "Quintal gramado e horário de checkout anunciado às 23h, sujeito a confirmação"
+    ],
+    "divergencias": [],
+    "pendencias": [
+      "Confirmar percurso real, mercados, configuração das camas, condições térmicas e banheiros.",
+      "Confirmar duas vagas, churrasqueira, água quente, roupas de cama/banho e checkout às 23h."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

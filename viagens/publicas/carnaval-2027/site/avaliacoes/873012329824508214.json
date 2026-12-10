@@ -1,0 +1,185 @@
+{
+  "airbnb_id": "873012329824508214",
+  "titulo": "Casa nova ao lado do mar",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Oferta exibida com botão Reservar, para 8 hóspedes de 06/02/2027 a 09/02/2027, total anunciado de R$ 1969.00, abaixo do teto de R$ 3.600.",
+      "Cabeçalho admite oito hóspedes; consulta aceita oito.",
+      "Garagem para três carros e estacionamento gratuito declarados; locação é somente do térreo.",
+      "Check-in depois das 14h e checkout antes das 12h; cancelamento gratuito antes de 01/02."
+    ],
+    "pendencias": [
+      "Detalhamento de taxas obrigatórias não capturado; confirmar se o total exibido é integral, sem presumir cobrança adicional.",
+      "Regras integrais não capturadas; verificar condições efetivas antes da reserva.",
+      "Confirmar solução de dormitório para o oitavo hóspede e uso simultâneo de duas vagas se o andar superior estiver ocupado.",
+      "Confirmar exclusividade ou compartilhamento do quintal e churrasqueira."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1969,
+    "por_pessoa_brl": 246.13,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 9,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "A distância de 250 m do pé da areia e relatos independentes de caminhada diária à praia e comércio ao lado tornam as idas e voltas muito convenientes. Mercado, padaria, restaurante e farmácia próximos ajudam a cozinhar e reduzem a dependência de carro; há também opção de passeio ao centro de Praia de Leste, a 5 km declarados.",
+      "pontos_positivos": [
+        "Praia a poucos minutos a pé",
+        "Comércio cotidiano próximo corroborado",
+        "Possibilidade de deslocamentos esporádicos a Praia de Leste"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: 250 m do pé da areia, 5 km do centrinho de Praia de Leste.",
+        "Comentários de janeiro de 2026, novembro e abril de 2025: praia a uma quadra, mercado, padaria, restaurante e farmácia próximos."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Dois dormitórios com quatro camas convencionais acomodam seis pessoas na ocupação usual de casal e solteiro; o colchão extra adiciona capacidade não dimensionada, de modo que o arranjo para oito não está totalmente demonstrado. As fotos mostram quartos simples com camas próximas, ventiladores de parede e janelas. Relato de boa ventilação é favorável, mas a concentração do grupo nos dois quartos reduz privacidade.",
+      "pontos_positivos": [
+        "Camas convencionais em ambos os quartos",
+        "Ventiladores visíveis e ventilação elogiada por hóspede"
+      ],
+      "pontos_negativos": [
+        "Distribuição concentrada em dois quartos e dependência de colchão extra",
+        "Capacidade de dormir de oito não está demonstrada pela distribuição publicada"
+      ],
+      "evidencias": [
+        "Onde você vai dormir: cada quarto com uma cama de casal e uma de solteiro; quarto 2 também com um colchão extra.",
+        "Galeria: camas próximas, ventiladores de parede, janelas e prateleiras.",
+        "Comentário de novembro de 2025: casa bem ventilada."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha organizada com geladeira, armários, pia e fogão visível em parte das imagens, acompanhada de louças declaradas, permite preparar refeições. Um único banheiro cria gargalo para oito; a ducha externa auxilia no pós-praia. As três vagas declaradas são favoráveis, mas a ocupação do piso superior pode influenciar a logística. A água quente consta como não oferecida.",
+      "pontos_positivos": [
+        "Cozinha com recursos básicos de preparo",
+        "Três vagas declaradas e acesso térreo",
+        "Wi-Fi e ducha externa"
+      ],
+      "pontos_negativos": [
+        "Um banheiro para oito",
+        "Água quente consta como indisponível"
+      ],
+      "evidencias": [
+        "Cabeçalho: um banheiro.",
+        "Descrição: garagem para três carros, ducha externa e locação térrea.",
+        "Galeria: cozinha, armários, geladeira, banheiro com box e área de lavanderia.",
+        "Comodidades: pratos e talheres, refrigerador, Wi-Fi; água quente indisponível."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O grande gramado e o espaço separado de churrasqueira coberta são bons recursos para reunir o grupo, corroborados por avaliações. A sala tem sofá pequeno e a mesa interna visível parece comportar menos de oito pessoas confortavelmente, restringindo a reunião interna. A locação é do térreo e o andar superior pode estar ocupado; a privacidade efetiva das áreas externas precisa ser esclarecida.",
+      "pontos_positivos": [
+        "Quintal amplo e agradável",
+        "Churrasqueira coberta em espaço separado",
+        "TV e área interna para refeições"
+      ],
+      "pontos_negativos": [
+        "Sala e mesa interna de capacidade aparentemente limitada para oito",
+        "Possível presença de outros ocupantes no piso superior, sem definição do uso compartilhado externo"
+      ],
+      "evidencias": [
+        "Galeria: gramado, cobertura com churrasqueira, sala com sofá compacto e mesa de jantar.",
+        "Descrição: andar superior pode estar ocupado.",
+        "Comentários de janeiro de 2026 e abril de 2025: quintal grande, churrasqueira separada e área externa excelente para convivência."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 8.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "As superfícies claras, armários, banheiro e áreas externas aparentam conservação muito boa. Comentários específicos e independentes relatam limpeza, organização e correspondência com as fotos, sustentando expectativa de cuidado superior ao básico, sem comprovar condições futuras.",
+      "pontos_positivos": [
+        "Conservação aparente favorável de interiores e área externa",
+        "Relatos específicos e repetidos de limpeza e organização"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: armários e revestimentos claros, banheiro com box, gramado mantido.",
+        "Comentários de março e janeiro de 2026: tudo limpo e organizado, semelhante às fotos.",
+        "Texto complementar: histórico de limpeza 5,0/5."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Relatos reiterados de atendimento rápido, orientações claras e correspondência às imagens sustentam boa confiabilidade. O anúncio também informa explicitamente que o piso superior pode ser ocupado. A inconsistência entre capacidade de oito e arranjo de camas precisa de esclarecimento, sem evidência de que tenha causado descumprimento anterior.",
+      "pontos_positivos": [
+        "Comunicação e orientação muito bem corroboradas",
+        "Relatos de entrega conforme o anúncio",
+        "Limitação de locação ao térreo informada de forma explícita"
+      ],
+      "pontos_negativos": [
+        "Arranjo de dormir para oito não explicitado integralmente"
+      ],
+      "evidencias": [
+        "Comentários de março e janeiro de 2026: conforme o anúncio, anfitriã prestativa e orientações claras.",
+        "Comentário de abril de 2025: atendimento da reserva à saída.",
+        "Texto complementar: 13 avaliações, taxa de resposta 100% em até uma hora.",
+        "Descrição: locação do térreo e possibilidade de ocupação superior."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha e área de jantar",
+      "Dois quartos",
+      "Banheiro",
+      "Pátio e gramado",
+      "Área de lavanderia",
+      "Churrasqueira coberta"
+    ],
+    "observacoes": [
+      "Cozinha e sala simples, com mobiliário de escala doméstica.",
+      "Quartos com camas convencionais e ventiladores de parede.",
+      "Gramado e churrasqueira separada da construção principal ampliam a permanência ao ar livre."
+    ],
+    "limitacoes": [
+      "Não é possível identificar dimensões do colchão extra ou solução para o oitavo hóspede.",
+      "Não se confirma capacidade simultânea da garagem ou exclusividade das áreas externas."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa térrea bem localizada e bem corroborada por hóspedes, com área externa agradável, porém com acomodação concentrada e um único banheiro.",
+    "experiencia_esperada": "Idas frequentes à praia e compras a pé, alternadas com refeições e churrasqueira; organização dos dormitórios e do banheiro será importante.",
+    "principais_pontos_positivos": [
+      "Praia e serviços muito próximos",
+      "Quintal e churrasqueira",
+      "Limpeza e atendimento bem corroborados"
+    ],
+    "principais_pontos_negativos": [
+      "Dois quartos e arranjo para oito incompletamente explicado",
+      "Um banheiro",
+      "Sala interna pequena para oito"
+    ],
+    "diferenciais": [
+      "Localização com ampla conveniência cotidiana a pé"
+    ],
+    "divergencias": [
+      "Capacidade de oito no cabeçalho, mas quatro camas convencionais somam seis lugares usuais e o colchão extra não tem dimensão informada."
+    ],
+    "pendencias": [
+      "Confirmar oitavo lugar para dormir, áreas externas compartilhadas, vagas simultâneas, água quente e regras integrais."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

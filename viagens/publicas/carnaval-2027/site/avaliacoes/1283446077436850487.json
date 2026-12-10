@@ -1,0 +1,186 @@
+{
+  "airbnb_id": "1283446077436850487",
+  "titulo": "Casa na praia",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Oferta exibida com botão Reservar, para 8 hóspedes de 06/02/2027 a 09/02/2027, total anunciado de R$ 2650.00, abaixo do teto de R$ 3.600.",
+      "Cabeçalho admite 10 hóspedes e consulta aceita oito; campo normalizado registra oito.",
+      "Estacionamento gratuito e até três carros declarados.",
+      "Check-in flexível e checkout antes das 17h; cancelamento gratuito antes de 05/02."
+    ],
+    "pendencias": [
+      "Detalhamento de taxas obrigatórias não capturado; confirmar se o total exibido é integral, sem presumir cobrança adicional.",
+      "Regras integrais não capturadas; verificar condições efetivas antes da reserva.",
+      "Confirmar a existência de banheiro completo para uso dos oito, diante da divergência entre lavabo no cabeçalho e banheiro na descrição.",
+      "Confirmar horário efetivo de entrada e roupas de cama."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2650,
+    "por_pessoa_brl": 331.25,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Uma quadra do mar, corroborada por mais de um hóspede, favorece retornos frequentes e descanso sem depender de carro para a praia. Há relatos de entorno tranquilo e fácil acesso, e uma praça indicada a dez minutos a pé. A conveniência para compras e serviços não está suficientemente detalhada.",
+      "pontos_positivos": [
+        "Praia a uma quadra, corroborada por hóspedes",
+        "Relato de entorno tranquilo e acesso fácil",
+        "Praça da Alvorada a cerca de dez minutos a pé segundo o destaque"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: uma quadra do mar.",
+        "Comentários de abril de 2026 e abril de 2025: uma quadra da praia; relato de tranquilidade e fácil acesso.",
+        "Destaques: Praça da Alvorada a cerca de dez minutos a pé."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A descrição declara três quartos e seis camas aparecem no cabeçalho; a galeria mostra diversos arranjos de camas de casal e solteiro em dormitórios com cortinas e ventiladores de teto em parte deles. Um grupo anterior de dez relatou conforto, sustentando boa perspectiva para oito. Entretanto o cabeçalho classifica o imóvel como estúdio, em desacordo com a descrição e as imagens, exigindo confirmação da distribuição.",
+      "pontos_positivos": [
+        "Três quartos declarados e corroborados por comentário",
+        "Seis camas anunciadas, com camas convencionais visíveis",
+        "Relato de conforto para dez pessoas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: três quartos.",
+        "Cabeçalho: Estúdio, seis camas.",
+        "Galeria: diversos dormitórios com camas, cortinas e ventiladores de teto.",
+        "Comentários de abril de 2026 e abril de 2025: dez pessoas acomodadas confortavelmente; três quartos e ventilador."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha com fogão, bancada, armários e geladeira, somada aos utensílios confirmados em relato, é funcional para refeições coletivas. Garagem para até três carros e ducha externa ajudam. A descrição fala em um banheiro, o que já seria gargalo para oito, mas o cabeçalho informa lavabo e não há foto de banheiro identificável. Água quente é explicitamente não oferecida.",
+      "pontos_positivos": [
+        "Cozinha equipada para preparo básico",
+        "Utensílios confirmados por hóspede",
+        "Até três vagas, Wi-Fi e ducha externa"
+      ],
+      "pontos_negativos": [
+        "Um banheiro na descrição para oito pessoas, se confirmado",
+        "Água quente explicitamente não oferecida"
+      ],
+      "evidencias": [
+        "Descrição: um banheiro e vagas para até três carros.",
+        "Cabeçalho: lavabo.",
+        "Galeria: fogão, bancada, armários, geladeira e acesso de veículos.",
+        "Comodidades: fogão a gás, itens básicos de cozinha, ducha externa, água quente indisponível.",
+        "Comentário de abril de 2026: utensílios necessários disponíveis."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Sala e jantar integrados visualmente oferecem circulação e mesa de porte útil para refeições coletivas, além de sofá e TV. A churrasqueira externa privativa é corroborada por relato de boa privacidade. A galeria não mostra em detalhe sua área de assentos e abrigo, e a sala não demonstra lugares de estar confortáveis para todos simultaneamente.",
+      "pontos_positivos": [
+        "Sala e cozinha/jantar integrados",
+        "Mesa de jantar de porte útil para o grupo",
+        "Churrasqueira privativa corroborada por hóspede",
+        "TV e ventiladores de teto visíveis"
+      ],
+      "pontos_negativos": [
+        "Assentos de estar aparentemente limitados para oito ao mesmo tempo"
+      ],
+      "evidencias": [
+        "Galeria: sala com TV, sofá e conexão com jantar, mesa comprida com cadeiras, ventiladores de teto.",
+        "Comodidades: churrasqueira privativa a carvão e TV.",
+        "Comentário de abril de 2025: churrasqueira ao fundo com muita privacidade."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "As fotos mostram ambientes revestidos, camas e armários aparentemente bem mantidos, com mobiliário simples. Relatos concretos de organização, limpeza, utensílios e bom estado sustentam boa conservação; a galeria não cobre o banheiro, e o histórico de limpeza não é unanimemente máximo, o que limita uma avaliação de excelência.",
+      "pontos_positivos": [
+        "Relatos específicos de limpeza e organização",
+        "Bom estado relatado e superfícies aparentemente bem cuidadas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: cozinha e dormitórios com pisos e armários em estado visualmente satisfatório.",
+        "Comentários de abril e janeiro de 2026: casa limpa e organizada, tudo em perfeito estado.",
+        "Texto complementar: limpeza 4,7/5."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O atendimento é elogiado repetidamente e os relatos de ocupação confirmam os três quartos e a capacidade prática da casa. Contudo, o próprio texto renderizado apresenta Estúdio e Lavabo no cabeçalho, em contraste com três quartos e um banheiro na descrição. A divergência pode ser cadastral, sem prova de entrega inadequada, mas reduz a transparência quanto a elementos essenciais até ser resolvida.",
+      "pontos_positivos": [
+        "Recepção e atendimento elogiados por vários hóspedes",
+        "Relatos sustentam a estrutura de três quartos e capacidade coletiva",
+        "Taxa de resposta informada de 100%"
+      ],
+      "pontos_negativos": [
+        "Cabeçalho e descrição divergem sobre tipologia e banheiro"
+      ],
+      "evidencias": [
+        "Texto complementar: Estúdio, seis camas, Lavabo; descrição: três quartos, um banheiro.",
+        "Comentários de abril de 2026, janeiro de 2026 e abril de 2025: atendimento favorável e três quartos confirmados.",
+        "Anfitrião: responde em poucas horas, taxa de resposta de 100%."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha",
+      "Área de jantar",
+      "Dormitórios com camas de casal e solteiro",
+      "Acesso e área de veículos"
+    ],
+    "observacoes": [
+      "Sala e jantar integrados e mesa comprida favorecem refeições coletivas.",
+      "Camas convencionais e ventiladores de teto visíveis em parte dos ambientes.",
+      "Cozinha com armários, fogão e geladeira; acesso coberto para veículos em parte da galeria."
+    ],
+    "limitacoes": [
+      "Galeria em mosaico sem identificação por quarto; fotos repetidas ou de ângulos diferentes impedem contagem inequívoca.",
+      "Banheiro e churrasqueira externa não identificados claramente nas fotos; não se confirma condição, assentos ou cobertura da churrasqueira."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa de praia com localização muito favorável, dormitórios e cozinha aparentemente funcionais e histórico positivo, mas com divergência relevante sobre o banheiro.",
+    "experiencia_esperada": "Idas e voltas à praia a pé, refeições em casa e churrasco privativo; o grupo precisa confirmar a configuração sanitária e organizar seu uso.",
+    "principais_pontos_positivos": [
+      "Praia a uma quadra",
+      "Três quartos corroborados por hóspedes",
+      "Churrasqueira privativa e estacionamento anunciado",
+      "Relatos favoráveis de limpeza e atendimento"
+    ],
+    "principais_pontos_negativos": [
+      "Um banheiro segundo descrição, com classificação conflitante de lavabo",
+      "Água quente não oferecida",
+      "Assentos de sala de capacidade limitada"
+    ],
+    "diferenciais": [
+      "Checkout antes das 17h e praia a uma quadra"
+    ],
+    "divergencias": [
+      "Cabeçalho informa Estúdio e Lavabo, enquanto descrição e comentários sustentam três quartos e descrição informa um banheiro.",
+      "Cabeçalho admite dez hóspedes, campo normalizado registra oito.",
+      "Itens básicos não oferecidos segundo anúncio; hóspede relatou roupas de cama e outros itens disponíveis em abril de 2026, sem garantia para nova estadia."
+    ],
+    "pendencias": [
+      "Confirmar banheiro completo, distribuição de camas, roupa de cama, duas vagas, equipamentos e cobertura da churrasqueira, condições de água quente e regras."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

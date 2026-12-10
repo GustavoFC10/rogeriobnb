@@ -1,4 +1,4 @@
-"""Avalia lotes na interface web do ChatGPT e valida o arquivo gerado.
+"""Avalia a fila de imóveis e valida os pareceres gerados.
 
 Prévia: npm run viagem -- planejar <viagem>
 Execução: npm run viagem -- avaliar <viagem> --lote lote_01
@@ -32,6 +32,7 @@ from prioridade_imoveis import Prioridade, calcular_prioridade
 
 if TYPE_CHECKING:
     from playwright.sync_api import Locator, Page
+    from avaliacao_groq import AvaliadorGroq
     from rpa_base.edge_gui import Controle, EdgeAberto
 
 
@@ -71,11 +72,13 @@ class ParAvaliacao:
 
 
 def argumentos() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Envia lotes para avaliação na interface web do ChatGPT.")
+    parser = argparse.ArgumentParser(description="Planeja e avalia lotes de imóveis.")
     parser.add_argument("--lotes", type=Path, required=True)
     parser.add_argument("--saida", type=Path, required=True)
     parser.add_argument("--prompt", type=Path, required=True)
     parser.add_argument("--viagem", type=Path, help="Configuração da viagem para priorizar a fila.")
+    parser.add_argument("--fluxo", choices=("padrao", "premium"),
+                        help="Sobrescreve fluxoAvaliacao da viagem nesta execução.")
     parser.add_argument("--ordem-lotes", action="store_true", help="Segue a ordem numérica dos lotes preparados.")
     parser.add_argument("--checkpoint", type=Path, help="Padrão: checkpoint.json na pasta de saída.")
     parser.add_argument("--navegador", choices=("msedge", "chrome", "chromium"), default=NAVEGADOR_PADRAO,
@@ -91,7 +94,7 @@ def argumentos() -> argparse.Namespace:
     parser.add_argument("--playwright", action="store_true", help="Usa o navegador com perfil separado.")
     modo = parser.add_mutually_exclusive_group()
     modo.add_argument("--login", action="store_true", help="Abre o navegador em modo normal para login manual no ChatGPT.")
-    modo.add_argument("--executar", action="store_true", help="Envia os lotes pendentes ao ChatGPT.")
+    modo.add_argument("--executar", action="store_true", help="Envia as avaliações pendentes pelo fluxo selecionado.")
     parser.add_argument("--timeout-resposta", type=int, default=900)
     parser.add_argument("--timeout-download", "--timeout-copia", type=int, default=60)
     args = parser.parse_args()
@@ -348,7 +351,12 @@ def validar_estrutura(valor: object, modelo: object, campo: str) -> None:
         raise ValueError(f"Estrutura incompatível com o prompt em {campo}.")
 
 
-def validar_avaliacao(caminho: Path, modelo: dict, ids_esperados: set[str]) -> None:
+def modelo_de_avaliacao(modelo: dict) -> dict:
+    exemplo = {**modelo["avaliacoes"][0], "casos_especiais": [{"id": "", "justificativa": ""}]}
+    return {**modelo, "avaliacoes": [exemplo]}
+
+
+def ler_avaliacao(texto: str, modelo: dict, ids_esperados: set[str]) -> dict:
     def chaves_unicas(itens: list[tuple[str, object]]) -> dict:
         dados = dict(itens)
         if len(dados) != len(itens):
@@ -358,11 +366,8 @@ def validar_avaliacao(caminho: Path, modelo: dict, ids_esperados: set[str]) -> N
     def rejeitar_constante(constante: str) -> None:
         raise ValueError(f"Valor inválido em JSON: {constante}.")
 
-    dados = json.loads(
-        caminho.read_text(encoding="utf-8-sig"), object_pairs_hook=chaves_unicas, parse_constant=rejeitar_constante,
-    )
-    exemplo = {**modelo["avaliacoes"][0], "casos_especiais": [{"id": "", "justificativa": ""}]}
-    modelo = {**modelo, "avaliacoes": [exemplo]}
+    dados = json.loads(texto, object_pairs_hook=chaves_unicas, parse_constant=rejeitar_constante)
+    modelo = modelo_de_avaliacao(modelo)
     if isinstance(dados, dict) and isinstance(dados.get("avaliacoes"), list):
         for avaliacao in dados["avaliacoes"]:
             if isinstance(avaliacao, dict):
@@ -374,6 +379,11 @@ def validar_avaliacao(caminho: Path, modelo: dict, ids_esperados: set[str]) -> N
     recebidos = [item["airbnb_id"] for item in dados["avaliacoes"]]
     if len(recebidos) != len(ids_esperados) or set(recebidos) != ids_esperados:
         raise ValueError(f"IDs divergentes. Esperados: {sorted(ids_esperados)}. Recebidos: {recebidos}.")
+    return dados
+
+
+def validar_avaliacao(caminho: Path, modelo: dict, ids_esperados: set[str]) -> None:
+    ler_avaliacao(caminho.read_text(encoding="utf-8-sig"), modelo, ids_esperados)
 
 
 class SaidaIndisponivel(PermissionError):
@@ -749,13 +759,14 @@ def reservar_lote(ritmo: Path, sem_pausa: bool = False):
             registrar_ritmo(ritmo, usados + 1)
 
 
-def executar_pendentes(pendentes, checkpoint: Path, ritmo: Path, modelo: dict, processar, endereco, sem_pausa: bool) -> None:
+def executar_pendentes(pendentes, checkpoint: Path, ritmo: Path | None, modelo: dict, processar, endereco, sem_pausa: bool) -> None:
     for chave, itens, saida in pendentes:
         try:
             ids = {item.airbnb_id for item in itens}
             salvo = False
             if not avaliacao_ja_validada(saida, modelo, ids):
-                with reservar_lote(ritmo, sem_pausa) as registrar_envio:
+                reserva = reservar_lote(ritmo, sem_pausa) if ritmo is not None else nullcontext()
+                with reserva as registrar_envio:
                     salvo = processar(itens, saida, registrar_envio)
         except PararExecucao:
             raise
@@ -764,14 +775,15 @@ def executar_pendentes(pendentes, checkpoint: Path, ritmo: Path, modelo: dict, p
             continue
         except Exception as exc:
             estado = carregar_checkpoint(str(checkpoint))
-            estado.setdefault("falhas", {})[chave] = f"{exc}\nConversa: {endereco()}"
+            mensagem = f"{exc}\nConversa: {endereco()}" if endereco else str(exc)
+            estado.setdefault("falhas", {})[chave] = mensagem
             salvar_checkpoint(str(checkpoint), estado)
             raise
         marcar_como_processado(str(checkpoint), chave)
         print(f"Salvo e validado: {saida}" if salvo else f"{saida.name}: avaliação já validada.")
 
 
-def selecionar_pendentes(grupos, pasta_resultados: Path, checkpoint: Path, modelo: dict, args):
+def selecionar_pendentes(grupos, pasta_resultados: Path, checkpoint: Path, modelo: dict, args, fluxo: str):
     pendentes = []
     for chave, itens in grupos.items():
         saida = pasta_resultados / f"avaliacao_{chave}.json"
@@ -788,7 +800,8 @@ def selecionar_pendentes(grupos, pasta_resultados: Path, checkpoint: Path, model
                 if args.executar:
                     marcar_como_processado(str(checkpoint), chave)
                 continue
-        print(f"{saida.name}: {len(itens)} imóveis e {2 * len(itens)} anexos.")
+        envio = f"{len(itens)} chamadas à Groq" if fluxo == "premium" else f"{2 * len(itens)} anexos"
+        print(f"{saida.name}: {len(itens)} imóveis e {envio}.")
         if not args.executar and not args.ordem_lotes:
             for item in itens:
                 alertas = " · " + "; ".join(item.prioridade.alertas) if item.prioridade.alertas else ""
@@ -811,6 +824,9 @@ def main() -> None:
 
 def executar_fila(args, ritmo: Path) -> None:
     viagem = json.loads(args.viagem.read_text(encoding="utf-8-sig")) if args.viagem else {}
+    fluxo = args.fluxo or viagem.get("fluxoAvaliacao", "padrao")
+    if fluxo not in ("padrao", "premium"):
+        raise ValueError('Use "padrao" ou "premium" em fluxoAvaliacao no viagem.json.')
     fila = ler_fila(args.lotes)
     lotes = fila[1] if fila is not None else lotes_legados(args.lotes)
     if not args.lote:
@@ -835,12 +851,61 @@ def executar_fila(args, ritmo: Path) -> None:
         for itens in grupos.values():
             itens.sort(key=lambda par: (-par.prioridade.imovel, par.airbnb_id))
 
-    pendentes = selecionar_pendentes(grupos, pasta_resultados, checkpoint, modelo, args)
+    pendentes = selecionar_pendentes(grupos, pasta_resultados, checkpoint, modelo, args, fluxo)
     if not args.executar:
         print(f"{len(pendentes)} lotes pendentes. Saída em {pasta_resultados}.")
         print("Prévia concluída. Use --executar para iniciar as avaliações.")
     elif pendentes:
-        executar_com_navegador(args, pendentes, checkpoint, ritmo, prompt, modelo)
+        if fluxo == "premium":
+            executar_com_groq(args, pendentes, checkpoint, prompt, modelo)
+        else:
+            executar_com_navegador(args, pendentes, checkpoint, ritmo, prompt, modelo)
+
+
+def avaliar_par_groq(par: ParAvaliacao, pasta: Path, cliente: AvaliadorGroq, modelo: dict) -> dict:
+    dados = json.loads(acessar_anexo(par.dados_json.read_text, encoding="utf-8-sig"))
+    dados = json.dumps(dados, ensure_ascii=False, separators=(",", ":"))
+    galeria = acessar_anexo(par.imagem_galeria.read_bytes)
+    assinatura = cliente.identificar_entrada(dados, galeria)
+    cache = pasta / f"{par.airbnb_id}-{assinatura}.json"
+    ids = {par.airbnb_id}
+    try:
+        return ler_avaliacao(acessar_anexo(cache.read_text, encoding="utf-8-sig"), modelo, ids)
+    except (FileNotFoundError, ValueError):
+        pass
+
+    try:
+        resultado = ler_avaliacao(cliente.avaliar(dados, galeria), modelo, ids)
+    except (OSError, ValueError, RuntimeError) as exc:
+        raise RuntimeError(f"Imóvel {par.airbnb_id}: {exc}") from exc
+    salvar_checkpoint(str(cache), resultado)
+    return resultado
+
+
+def executar_com_groq(args, pendentes, checkpoint: Path, prompt: str, modelo: dict) -> None:
+    from concurrent.futures import ThreadPoolExecutor
+
+    from avaliacao_groq import MODELO_GROQ, AvaliadorGroq
+
+    chave = os.environ.get("GROQ_API_KEY", "").strip()
+    if not chave:
+        raise RuntimeError("Defina GROQ_API_KEY no ambiente para executar o fluxo premium.")
+    cliente = AvaliadorGroq(chave, prompt, modelo_de_avaliacao(modelo), args.timeout_resposta)
+    print(f"Fluxo premium com {MODELO_GROQ}.", flush=True)
+
+    def processar(itens, saida: Path, _registrar_envio) -> bool:
+        pasta = saida.parent / ".groq"
+        resultados = executor.map(lambda item: avaliar_par_groq(item, pasta, cliente, modelo), itens)
+        lote = {**modelo, "avaliacoes": [resultado["avaliacoes"][0] for resultado in resultados]}
+        ids = {item.airbnb_id for item in itens}
+        with TemporaryDirectory(dir=saida.parent) as temporaria:
+            recebido = Path(temporaria) / saida.name
+            recebido.write_text(json.dumps(lote, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            validar_avaliacao(recebido, modelo, ids)
+            return gravar_avaliacao(recebido, saida, modelo, ids)
+
+    with ThreadPoolExecutor(max_workers=4) as executor:
+        executar_pendentes(pendentes, checkpoint, None, modelo, processar, None, False)
 
 
 def executar_com_navegador(args, pendentes, checkpoint: Path, ritmo: Path, prompt: str, modelo: dict) -> None:

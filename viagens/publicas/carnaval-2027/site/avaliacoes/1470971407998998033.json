@@ -1,0 +1,172 @@
+{
+  "airbnb_id": "1470971407998998033",
+  "titulo": "Bela casa na praia",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Texto complementar e quadro de reserva: oferta exibida para 8 hóspedes, 06/02 a 09/02/2027, 3 noites, total de R$ 2976.00, dentro do teto de R$ 3.600. Não há cobrança obrigatória adicional identificada; discriminação de taxas não capturada.",
+      "Cabeçalho anuncia 14 hóspedes, campo normalizado 8; ambos comportam o grupo.",
+      "O total com desconto exibido é R$ 2.976 (original R$ 3.720, desconto R$ 744); o valor aplicável na captura é o novo total.",
+      "Estacionamento gratuito no local anunciado; quantidade de vagas desconhecida.",
+      "Check-in após 15h; cancelamento gratuito antes de 05/02."
+    ],
+    "pendencias": [
+      "Confirmar duas vagas, horário de checkout e regras integrais, inclusive condições de uso da piscina.",
+      "Reconferir disponibilidade, desconto e total antes da reserva."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2976,
+    "por_pessoa_brl": 372,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Há acesso à praia anunciado, mas a única referência de trajeto é cerca de 40 minutos a pé até a Praia Brava de Caiobá. Isso sugere concessão de deslocamento para essa praia específica; não se sabe se há outra praia mais próxima nem comércio acessível a pé. Dois carros tornam o trajeto viável, sem eliminar a inconveniência.",
+      "pontos_positivos": [
+        "Acesso à praia anunciado",
+        "Localização em Matinhos declarada"
+      ],
+      "pontos_negativos": [
+        "Praia Brava de Caiobá a cerca de 40 minutos a pé segundo destaque"
+      ],
+      "evidencias": [
+        "Texto complementar: Matinhos; destaque de acesso à praia e Praia Brava de Caiobá a cerca de 40 minutos a pé."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 7,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O cabeçalho apresenta quatro quartos e nove camas para capacidade superior a oito, o que permite esperar uma distribuição funcional sem recorrer à sala, embora os tipos e arranjos não tenham sido capturados. A única imagem de dormitório visível mostra cama de casal e cortina. Falta verificar se as nove camas estão efetivamente nos quartos e como é a ventilação.",
+      "pontos_positivos": [
+        "Quatro quartos e nove camas anunciados",
+        "Cama de casal e cortina visíveis"
+      ],
+      "pontos_negativos": [
+        "Ar-condicionado e itens básicos não oferecidos"
+      ],
+      "evidencias": [
+        "Texto complementar: quatro quartos, nove camas, 14 hóspedes.",
+        "Imagem da capa: dormitório com cama de casal e cortina.",
+        "Comodidades: ar-condicionado e itens básicos não oferecidos."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Quatro banheiros para oito pessoas oferecem boa capacidade de uso simultâneo, e a cozinha fotografada parece contar com bancada, armários e geladeira. Lavadora, ducha externa, Wi-Fi e estacionamento são anunciados. A lista indica água quente não oferecida, o que representa uma concessão apesar da quantidade de banheiros. Falta verificar equipamentos, instalações e duas vagas.",
+      "pontos_positivos": [
+        "Quatro banheiros anunciados",
+        "Cozinha com bancada e geladeira visíveis",
+        "Lavadora, ducha externa, Wi-Fi e estacionamento gratuito"
+      ],
+      "pontos_negativos": [
+        "Água quente não oferecida segundo lista"
+      ],
+      "evidencias": [
+        "Texto complementar: quatro banheiros.",
+        "Capa: cozinha com bancada/península, armários e geladeira.",
+        "Comodidades: cozinha, lavadora, ducha externa, Wi-Fi, estacionamento; água quente não oferecida."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A piscina e a área coberta de churrasco com mesa ao lado criam alternativas relevantes para passar boa parte do tempo na casa. A cozinha parece integrada a uma zona de refeições e a área externa tem circulação pavimentada, favorecendo uso coletivo. Ainda não se confirma a capacidade confortável de assentos para oito, a privacidade ou a abrangência das áreas internas para dias de chuva.",
+      "pontos_positivos": [
+        "Piscina fotografada",
+        "Área coberta de churrasco junto à piscina",
+        "Mesa e assentos visíveis próximos à área externa",
+        "TV anunciada"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Capa: piscina azul, área de lazer pavimentada, mesa sob cobertura e cozinha com assentos.",
+        "Comodidades e destaque: piscina, churrasqueira e TV."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "As poucas fotos de capa mostram superfícies, armários, pisos e área de piscina aparentemente em bom estado. A captura esmaecida limita a verificação de detalhes e não cobre banheiros ou outros dormitórios. Não há base para concluir excelência de higiene ou manutenção, nem defeito grave identificado.",
+      "pontos_positivos": [
+        "Conservação aparente favorável nas áreas mostradas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Capa: cozinha, dormitório e área da piscina com aparência organizada.",
+        "Texto complementar: sem avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "As fotos de capa corroboram piscina, área de churrasco e cozinha, mas a descrição é genérica, o tour não abriu integralmente e não há relatos de entrega. O prazo anunciado de resposta de alguns dias ou mais é uma ressalva concreta, insuficiente isoladamente para estabelecer uma nota de confiabilidade da hospedagem.",
+      "pontos_positivos": [
+        "Principais estruturas de lazer e cozinha aparecem na capa"
+      ],
+      "pontos_negativos": [
+        "Prazo divulgado de resposta de alguns dias ou mais"
+      ],
+      "evidencias": [
+        "Descrição integral genérica sobre espaço para família.",
+        "Texto complementar: sem avaliações; responde em alguns dias ou mais.",
+        "Capa: piscina e cozinha visíveis."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Área coberta de convivência/churrasco (capa)",
+      "Piscina e pátio (capa)",
+      "Cozinha (capa)",
+      "Um dormitório (capa)"
+    ],
+    "observacoes": [
+      "Piscina ao lado da construção com área externa pavimentada.",
+      "Mesa e assentos sob cobertura próximos à área de lazer.",
+      "Cozinha com armários, bancada e geladeira.",
+      "Dormitório com cama de casal e cortina."
+    ],
+    "limitacoes": [
+      "A captura mostra somente as cinco imagens da capa sob sobreposição de consentimento de cookies; o restante da página está em branco.",
+      "Não foi possível inspecionar tour integral, outros dormitórios, banheiros, estacionamento ou detalhes da piscina e da sala.",
+      "A análise visual foi efetivamente realizada apenas sobre as imagens visíveis."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa com piscina e área coberta de lazer promissoras para permanência prolongada, com quatro quartos e quatro banheiros declarados, mas evidência limitada sobre entorno e entrega.",
+    "experiencia_esperada": "A área de piscina e churrasco pode tornar a própria hospedagem parte importante do passeio. As refeições e o uso dos banheiros parecem viáveis para oito, mas a logística da praia, a disposição das camas e as condições de uso das áreas precisam ser esclarecidas.",
+    "principais_pontos_positivos": [
+      "Piscina e área de churrasco coberta",
+      "Quatro quartos e quatro banheiros anunciados",
+      "Cozinha aparentemente funcional"
+    ],
+    "principais_pontos_negativos": [
+      "Trajeto declarado de 40 minutos a pé até a Praia Brava",
+      "Água quente não oferecida segundo lista",
+      "Prazo de resposta potencialmente lento"
+    ],
+    "diferenciais": [
+      "Piscina junto à área de convivência coberta"
+    ],
+    "divergencias": [
+      "Capacidade normalizada de 8 versus 14 no cabeçalho, sem incompatibilidade para oito."
+    ],
+    "pendencias": [
+      "Confirmar praia mais próxima, comércio, distribuição das camas e ventilação, chuveiros, assentos, privacidade e condições da piscina, duas vagas, checkout e regras; solicitar imagens completas."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

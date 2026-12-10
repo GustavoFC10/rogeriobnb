@@ -1,0 +1,163 @@
+{
+  "airbnb_id": "1627771126134849827",
+  "titulo": "Chácara em Alexandra",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Texto complementar e quadro de reserva: total exibido de R$ 2.993,00 para oito hóspedes, de 06 a 09/02/2027, três noites, com botão Reservar; abaixo do teto de R$ 3.600. Não há cobrança adicional quantificada ou indicada na captura; o detalhamento de taxas não foi capturado.",
+      "Cabeçalho anuncia mais de 16 hóspedes e descrição até 18; o campo normalizado 8 coincide com a consulta. O grupo é comportado nas duas versões.",
+      "Estacionamento gratuito anunciado, sem número de vagas. Check-in após 15h; cancelamento gratuito antes de 05/02."
+    ],
+    "pendencias": [
+      "Confirmar que as duas casas e todas as áreas anunciadas estão incluídas na reserva para oito, sem compartilhamento ou condições adicionais.",
+      "Confirmar duas vagas e horário de checkout.",
+      "Confirmar disponibilidade atual, composição final do total e regras integrais antes de reservar; a captura não apresenta detalhamento das taxas."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2993,
+    "por_pessoa_brl": 374.13,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "A referência a Alexandra, em Paranaguá, identifica a região, mas não permite determinar a conveniência dos deslocamentos à praia ou serviços. Passeios portuários mencionados genericamente não resolvem essa lacuna.",
+      "pontos_positivos": [
+        "Possibilidades de passeios históricos e de barco mencionadas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Título: Chácara em Alexandra.",
+        "Texto complementar: Paranaguá, Paraná; endereço exato após reserva.",
+        "Destaques: patrimônio colonial e passeios pelos manguezais, sem distâncias."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 8,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Se as duas casas forem disponibilizadas como descritas, seis quartos e lugares em camas para até 18 pessoas oferecem folga extraordinária de distribuição e separação do grupo. Não há base visual para aferir camas, ventilação ou escurecimento; ar-condicionado consta como não oferecido, mas não se conhece o conforto térmico.",
+      "pontos_positivos": [
+        "Seis quartos distribuídos por duas casas",
+        "Capacidade em camas muito superior à ocupação prevista"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral: duas casas com três quartos cada e até 18 pessoas em camas.",
+        "Comodidades: ar-condicionado não oferecido.",
+        "Galeria anexada sem imagens do imóvel."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A distribuição em duas casas e pelo menos três banheiros declarados tende a aliviar gargalos; cozinha, lavadora e Wi-Fi dão suporte à rotina. A indicação expressa de água quente não oferecida e itens básicos não fornecidos impõe concessões. Equipamentos e bancadas da cozinha, quarto banheiro e capacidade da garagem não são verificáveis.",
+      "pontos_positivos": [
+        "Três banheiros descritos, com possibilidade de um quarto banheiro segundo cabeçalho.",
+        "Cozinha, Wi-Fi e lavadora anunciados",
+        "Estacionamento gratuito e chuveiro externo"
+      ],
+      "pontos_negativos": [
+        "Água quente e itens básicos constam como não oferecidos"
+      ],
+      "evidencias": [
+        "Descrição: dois banheiros na casa 1 e um na casa 2.",
+        "Cabeçalho: quatro banheiros.",
+        "Comodidades indisponíveis e texto complementar: água quente e itens básicos.",
+        "Comodidades: cozinha, lavadora, estacionamento gratuito, Wi-Fi e chuveiro externo."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 8,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A proposta de lazer é muito pertinente à permanência prolongada: piscina com cascata, bilhar, duas churrasqueiras, pátio e sala ampla oferecem atividades variadas. A utilidade simultânea para oito, os assentos e o abrigo não puderam ser verificados; a nota representa o conjunto descrito, não a qualidade visual nem uma garantia de exclusividade.",
+      "pontos_positivos": [
+        "Piscina com cascata, bilhar e duas churrasqueiras",
+        "Sala ampla com TV e pátio para refeições anunciados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral: piscina com cascata, iluminação, duas churrasqueiras e sala ampla.",
+        "Destaques: mesa de sinuca e pátio para refeições."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "Sem fotografias utilizáveis ou relatos de hóspedes deste imóvel, não é possível julgar a conservação e a higiene. A descrição de conforto não constitui comprovação de cuidado.",
+      "pontos_positivos": [],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria anexada: interface em branco com botão Reservar e rodapé, sem fotos.",
+        "Texto complementar: imóvel ainda sem avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 4.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Há uma ressalva concreta de comunicação: taxa de resposta de 43% e prazo de dias ou mais dificultam esclarecer dúvidas e resolver eventual problema. A única avaliação do anfitrião, referente a outro imóvel, é de uma estrela e não tem conteúdo capturado; não comprova falha nesta chácara. A divergência na contagem de banheiros deve ser esclarecida, sem atribuí-la automaticamente ao anfitrião.",
+      "pontos_positivos": [
+        "Descrição detalha a divisão das duas casas",
+        "Histórico de três anos de hospedagem declarado"
+      ],
+      "pontos_negativos": [
+        "Indicadores desfavoráveis de comunicação",
+        "Avaliação desfavorável em outra acomodação, sem contexto capturado"
+      ],
+      "evidencias": [
+        "Texto complementar: taxa de resposta 43%, responde em alguns dias ou mais; uma avaliação média 1,0 do anfitrião, em outra acomodação.",
+        "Descrição e cabeçalho: três versus quatro banheiros.",
+        "Não há comentários desta propriedade."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": false,
+    "ambientes_identificados": [],
+    "observacoes": [
+      "Arquivo aberto e inspecionado: apenas interface vazia do Airbnb, botão Reservar e rodapé. Nenhuma fotografia de ambiente utilizável."
+    ],
+    "limitacoes": [
+      "Apesar de o JSON listar cinco fotos, a captura visual não as renderizou.",
+      "Não foi possível observar dormitórios, cozinha, banheiros, lazer, estacionamento ou conservação."
+    ]
+  },
+  "parecer": {
+    "resumo": "Chácara de duas casas com elevada capacidade declarada e proposta de lazer variada, ainda sem confirmação visual.",
+    "experiencia_esperada": "Potencial de distribuir os amigos com folga e aproveitar o imóvel entre passeios, condicionado à entrega das duas casas e à verificação da estrutura. O acesso à praia permanece indeterminado.",
+    "principais_pontos_positivos": [
+      "Seis quartos declarados",
+      "Piscina, bilhar e duas churrasqueiras anunciados",
+      "Cozinha e estacionamento anunciados"
+    ],
+    "principais_pontos_negativos": [
+      "Água quente e itens básicos não oferecidos segundo anúncio",
+      "Comunicação do anfitrião desfavorável segundo indicadores capturados"
+    ],
+    "diferenciais": [
+      "Duas casas completas com capacidade declarada para até 18 pessoas",
+      "Lazer com piscina de cascata e mesa de bilhar"
+    ],
+    "divergencias": [
+      "Descrição soma três banheiros, cabeçalho indica quatro.",
+      "Capacidade normalizada de oito diverge do cabeçalho de mais de 16 e da descrição de 18; provavelmente confusão com a ocupação consultada, sem impacto negativo para oito.",
+      "Galeria JSON indica cinco fotos, mas captura anexada está vazia."
+    ],
+    "pendencias": [
+      "Obter galeria utilizável e confirmar acesso exclusivo às duas casas e ao lazer.",
+      "Confirmar distância e trajeto até a praia e serviços.",
+      "Confirmar camas, ventilação, cozinha, água quente, roupas de cama/banho e quantidade de vagas.",
+      "Esclarecer quarto banheiro, checkout e regras completas."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

@@ -1,0 +1,187 @@
+{
+  "airbnb_id": "1606852588275030181",
+  "titulo": "Casa de Praia em Saint Etienne, Matinhos, PR",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Texto complementar e quadro de reserva: oferta exibida para 8 hóspedes, 06/02 a 09/02/2027, 3 noites, total de R$ 1618.00, dentro do teto de R$ 3.600. Não há cobrança obrigatória adicional identificada; discriminação de taxas não capturada.",
+      "Cabeçalho anuncia 8 hóspedes; a descrição também declara acomodação para oito. Campo normalizado indica 10, sem alterar a capacidade necessária.",
+      "Garagem com churrasqueira e estacionamento gratuito anunciados; número de vagas não informado.",
+      "Check-in após 14h, checkout antes de 11h, self check-in com cofre de chaves. Cancelamento gratuito antes de 05/02."
+    ],
+    "pendencias": [
+      "Confirmar se os dois carros cabem sem inviabilizar a churrasqueira.",
+      "Verificar orientações do alarme monitorado, regras integrais e distribuição efetiva das camas.",
+      "Reconferir disponibilidade e total."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1618,
+    "por_pessoa_brl": 202.25,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Duas quadras da praia proporcionam idas e voltas práticas, e a descrição indica comércio local acessível. O único hóspede confirma a localização muito próxima da praia. A tranquilidade é declarada pelo anfitrião, não comprovada independentemente.",
+      "pontos_positivos": [
+        "Praia a duas quadras, proximidade corroborada",
+        "Comércio local acessível segundo anúncio",
+        "Localização verificada pela plataforma segundo texto complementar"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: duas quadras da praia e fácil acesso ao comércio.",
+        "Comentário de abril de 2026: muito próximo à praia, excelente ponto.",
+        "Texto complementar: localização verificada."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 7,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A descrição de quatro quartos, três com cama de casal e um com beliche, acomoda oito sem converter áreas sociais e oferece privacidade razoável. A configuração fotografada do quarto 3 mostra uma cama de casal, mas a lista de camas duplica quantidades em relação à descrição. Não há ar-condicionado e é necessário levar roupa de cama.",
+      "pontos_positivos": [
+        "Quatro quartos declarados",
+        "Distribuição descrita suficiente para oito sem improviso",
+        "Quarto 3 com janela e cama de casal visível"
+      ],
+      "pontos_negativos": [
+        "Roupa de cama deve ser levada",
+        "Ausência de ar-condicionado, sem evidência do desempenho térmico"
+      ],
+      "evidencias": [
+        "Descrição integral: 3 quartos com cama de casal e um menor com beliche; levar lençóis e toalhas.",
+        "Texto complementar: lista 2 camas queen em cada um dos quartos 1–3 e 2 beliches no quarto 4.",
+        "Galeria Quarto 3: uma cama de casal e janela; restante parcialmente encoberto.",
+        "Comodidades: ar-condicionado não oferecido."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha é descrita com equipamentos de tamanho normal, utensílios básicos e fogão e geladeira novos, o que favorece cozinhar para oito. Dois banheiros, água quente, tanque, lavadora, ducha externa e acesso autônomo compõem rotina bem resolvida. Falta verificar a bancada, condições reais das instalações e acomodação dos carros.",
+      "pontos_positivos": [
+        "Cozinha com fogão, forno, geladeira, micro-ondas e utensílios",
+        "Dois banheiros, água quente, lavadora e ducha externa",
+        "Estacionamento gratuito, Wi-Fi e self check-in"
+      ],
+      "pontos_negativos": [
+        "É necessário levar toalhas",
+        "Garagem usada também para churrasco, possível conflito de uso com os carros"
+      ],
+      "evidencias": [
+        "Descrição integral: equipamentos e utensílios de cozinha, tanque e lavadora; churrasqueira na garagem.",
+        "Comodidades: água quente, ducha externa, estacionamento e Wi-Fi.",
+        "Galeria Exterior: pátio pavimentado e portão."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O uso exclusivo da casa, a churrasqueira coberta e a área de jantar externa anunciada tornam plausível passar tempo no imóvel mesmo sem praia. A sala mostra sofá, mas a maior parte está encoberta e não é possível verificar se há mesa e assentos suficientes para oito. A garagem pode servir a convívio, dependendo de seu arranjo.",
+      "pontos_positivos": [
+        "Casa inteira à disposição",
+        "Churrasqueira a carvão coberta e área de jantar externa",
+        "Sala com sofá e TV anunciada"
+      ],
+      "pontos_negativos": [
+        "Churrasqueira ocupa espaço de garagem; a versatilidade depende da disposição efetiva"
+      ],
+      "evidencias": [
+        "Descrição integral: casa inteira à disposição, churrasqueira na garagem.",
+        "Comodidades: área de jantar externa e TV.",
+        "Galeria: miniatura da sala com sofá e exterior pavimentado; sobreposição impede exame completo."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O quarto visível tem revestimento e mobiliário simples aparentemente utilizáveis. O anfitrião informa reformas na elétrica, hidráulica, pintura e telhado, mas também manutenção constante por maresia e umidade. Isso recomenda verificar o estado atual, sem presumir mofo ou defeito ativo.",
+      "pontos_positivos": [
+        "Reformas declaradas em instalações, pintura e telhado",
+        "Quarto visível com aparência funcional"
+      ],
+      "pontos_negativos": [
+        "Necessidade de reparos constantes explicitamente reconhecida pelo anfitrião"
+      ],
+      "evidencias": [
+        "Descrição integral: casa antiga reformada e necessidade de reparos por maresia e umidade.",
+        "Galeria Quarto 3: cama, piso e paredes aparentemente funcionais.",
+        "Único comentário não detalha limpeza."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O hóspede relata que a hospedagem atendeu às expectativas, e o anfitrião divulga limitações de manutenção e enxoval. Entretanto há uma ressalva concreta sobre informação insuficiente do alarme monitorado, além da divergência na lista de camas e do prazo de resposta divulgado de alguns dias ou mais. A origem da duplicação de camas pode ser de cadastro ou extração e não comprova engano.",
+      "pontos_positivos": [
+        "Relato de expectativas atendidas",
+        "Transparência sobre manutenção e ausência de enxoval",
+        "Self check-in informado"
+      ],
+      "pontos_negativos": [
+        "Hóspede pede melhoria das informações sobre alarme monitorado",
+        "Prazo divulgado de resposta de alguns dias ou mais"
+      ],
+      "evidencias": [
+        "Comentário de abril de 2026: atendeu expectativas, mas informações do alarme monitorado podem melhorar.",
+        "Descrição integral informa reparos e oferta de enviar alguém se necessário.",
+        "Texto complementar: resposta em alguns dias ou mais; lista de camas diverge da descrição."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar (parcial)",
+      "Quarto 3",
+      "Exterior com portão e pátio",
+      "Foto de acesso à praia (regional)"
+    ],
+    "observacoes": [
+      "Quarto visível com cama de casal, janela gradeada, poltrona e piso cerâmico.",
+      "Miniatura de sala indica sofá; pátio parece pavimentado.",
+      "A foto do portal do Balneário Saint Etienne é do entorno, não uma instalação da casa."
+    ],
+    "limitacoes": [
+      "Dois avisos de tradução encobrem partes relevantes das imagens.",
+      "Cozinha, banheiros, demais quartos, churrasqueira e mesa não podem ser avaliados visualmente de modo suficiente."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa de praia com divisão em quatro quartos, estrutura doméstica descrita em detalhe e proximidade à praia corroborada, mas com evidência visual incompleta e ressalva de comunicação.",
+    "experiencia_esperada": "A rotina tende a ser prática para cozinhar e sair a pé, e os quartos permitem distribuir os oito. A permanência coletiva depende de verificar sala e espaço de churrasco; levar enxoval e esclarecer o alarme evita surpresas.",
+    "principais_pontos_positivos": [
+      "Praia próxima",
+      "Quatro quartos descritos",
+      "Cozinha equipada e lavadora",
+      "Churrasqueira coberta"
+    ],
+    "principais_pontos_negativos": [
+      "Enxoval não fornecido",
+      "Manutenção constante reconhecida",
+      "Informações do alarme insuficientes segundo hóspede",
+      "Resposta potencialmente lenta"
+    ],
+    "diferenciais": [
+      "Churrasqueira coberta e acesso por cofre de chaves"
+    ],
+    "divergencias": [
+      "Descrição aponta 3 camas de casal e 1 beliche, enquanto a lista aponta 6 camas queen e 2 beliches. Foto do quarto 3 mostra uma cama, sem permitir excluir outra fora do quadro.",
+      "Capacidade normalizada de 10 versus 8 no cabeçalho; ambas permitem o grupo."
+    ],
+    "pendencias": [
+      "Confirmar configuração das camas, ventilação dos quartos, estado atual dos reparos, área social, duas vagas e instruções do alarme."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

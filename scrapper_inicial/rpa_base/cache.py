@@ -1,5 +1,7 @@
 import json
 import os
+from pathlib import Path
+from uuid import uuid4
 
 
 def _garantir_pasta_arquivo(caminho_arquivo):
@@ -18,8 +20,13 @@ def carregar_checkpoint(caminho_arquivo):
 
 def salvar_checkpoint(caminho_arquivo, checkpoint):
     _garantir_pasta_arquivo(caminho_arquivo)
-    with open(caminho_arquivo, "w", encoding="utf-8") as arquivo:
-        json.dump(checkpoint, arquivo, ensure_ascii=False, indent=2)
+    destino = Path(caminho_arquivo)
+    temporario = destino.with_name(f"{destino.name}.{uuid4().hex}.tmp")
+    try:
+        temporario.write_text(json.dumps(checkpoint, ensure_ascii=False, indent=2), encoding="utf-8")
+        temporario.replace(destino)
+    finally:
+        temporario.unlink(missing_ok=True)
 
 
 def limpar_checkpoint(caminho_arquivo):

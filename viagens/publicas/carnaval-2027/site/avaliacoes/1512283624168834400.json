@@ -1,0 +1,173 @@
+{
+  "airbnb_id": "1512283624168834400",
+  "titulo": "Alugo Casa na Praia de Pontal do Sul",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Oferta exibida com botão Reservar, para 8 hóspedes de 06/02/2027 a 09/02/2027, total anunciado de R$ 1506.00, abaixo do teto de R$ 3.600.",
+      "Cabeçalho admite 10 hóspedes e campo normalizado registra 8; ambos sustentam o grupo.",
+      "Total promocional de R$ 1.506 substitui o total anterior de R$ 1.882 para a consulta.",
+      "Estacionamento gratuito anunciado, sem quantidade de vagas.",
+      "Check-in depois das 15h; cancelamento gratuito antes de 05/02."
+    ],
+    "pendencias": [
+      "Detalhamento de taxas obrigatórias não capturado; confirmar se o total exibido é integral, sem presumir cobrança adicional.",
+      "Regras integrais não capturadas; verificar condições efetivas antes da reserva.",
+      "Confirmar checkout, duas vagas, configuração dos banheiros e viabilidade de comunicação antes de reservar."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1506,
+    "por_pessoa_brl": 188.25,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A caminhada anunciada de 15 minutos até Pontal do Sul é viável para ir à praia, mas representa algum esforço em retornos frequentes com itens de praia. Não há relatos nem informações concretas sobre mercados, serviços ou condições do trajeto.",
+      "pontos_positivos": [
+        "Acesso à praia a pé declarado"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: cerca de 15 minutos a pé da Praia Pontal do Sul.",
+        "Comodidades: acesso a praia próxima."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cinco quartos e sete camas dão ao grupo margem para distribuir o descanso sem transformar a sala em dormitório. A galeria sustenta a existência de vários quartos com camas de casal e solteiro, embora não permita mapear todas as camas com segurança. Quartos simples e ausência anunciada de ar-condicionado exigem confirmar ventilação efetiva.",
+      "pontos_positivos": [
+        "Cinco quartos e sete camas anunciados",
+        "Vários dormitórios separados visíveis, com camas convencionais",
+        "Distribuição potencialmente flexível para oito"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Cabeçalho: cinco quartos e sete camas.",
+        "Galeria: quartos 1 a 5, com camas de casal e solteiro, janelas em parte dos quartos.",
+        "Comodidades: ar-condicionado não oferecido."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Quatro banheiros anunciados oferecem boa perspectiva de uso simultâneo, embora a galeria identifique apenas três. A cozinha possui bancada, pia e fogão visíveis e apoio de churrasqueira, mas o inventário de utensílios e capacidade de armazenamento não é detalhado. Ducha externa e estacionamento anunciado ajudam; água quente consta como indisponível.",
+      "pontos_positivos": [
+        "Quatro banheiros anunciados, três fotografados",
+        "Cozinha com bancada e fogão visíveis",
+        "Ducha externa, Wi-Fi e estacionamento gratuito"
+      ],
+      "pontos_negativos": [
+        "Água quente consta como indisponível"
+      ],
+      "evidencias": [
+        "Cabeçalho: quatro banheiros.",
+        "Galeria: três banheiros completos, cozinha com bancada e churrasqueira.",
+        "Comodidades: cozinha, ducha externa, Wi-Fi, estacionamento gratuito; água quente indisponível."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O terreno arborizado com gramado, rede e áreas cobertas favorece descanso e reuniões informais. Há espaço de refeições e churrasqueira, além de sala interna, permitindo alternar exterior e abrigo. A quantidade de assentos realmente confortáveis para oito simultaneamente não está clara, e a galeria não esclarece exclusividade de todo o terreno.",
+      "pontos_positivos": [
+        "Gramado arborizado com sombra e rede",
+        "Área de jantar e churrasqueira coberta",
+        "Sala interna e alternativas ao ar livre"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: sala com sofá, cozinha com churrasqueira, área de jantar, exterior com rede e gramado arborizado.",
+        "Destaques: pátio para refeições ao ar livre e churrasqueira."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Pisos revestidos, móveis simples e áreas externas visíveis parecem utilizáveis e razoavelmente mantidos. A galeria, comprimida e escura em alguns pontos, não permite diagnóstico fino de conservação ou higiene. Não há relatos independentes de limpeza; a nota se refere ao estado aparente, sem presumir problemas.",
+      "pontos_positivos": [
+        "Gramado e superfícies de uso comum aparentemente mantidos",
+        "Não se observam danos graves inequívocos nas imagens"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: pisos cerâmicos, quartos com camas arrumadas, banheiros revestidos e gramado.",
+        "Texto complementar: anúncio ainda sem avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os ambientes fotografados dão sustentação à oferta de casa com vários quartos e área externa, mas a descrição é muito genérica para esclarecer condições de uso. A taxa de resposta de 20% e demora de alguns dias ou mais constituem uma ressalva concreta para organizar acesso e resolver dúvidas ou imprevistos. Não há evidência de falha de entrega; a nota não decorre da ausência de avaliações.",
+      "pontos_positivos": [
+        "Galeria sustenta a existência dos principais ambientes",
+        "Oferta apresenta capacidade e comodidades básicas"
+      ],
+      "pontos_negativos": [
+        "Taxa de resposta baixa e prazo informado longo",
+        "Descrição pouco específica sobre condições da hospedagem"
+      ],
+      "evidencias": [
+        "Descrição integral: texto genérico voltado a famílias.",
+        "Texto complementar: taxa de resposta 20%, responde em alguns dias ou mais, sem avaliações.",
+        "Galeria: cinco quartos identificados e três banheiros completos fotografados."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha completa",
+      "Área de jantar",
+      "Quartos 1 a 5",
+      "Três banheiros completos",
+      "Exterior com rede e gramado"
+    ],
+    "observacoes": [
+      "Vários quartos independentes identificados visualmente, o que tende a favorecer privacidade.",
+      "Área arborizada e coberta acrescenta possibilidades de convivência.",
+      "Banheiros fotografados parecem compactos, com box ou separação de banho em parte deles."
+    ],
+    "limitacoes": [
+      "Captura estreita e imagens com detalhes pouco legíveis.",
+      "Quarto banheiro não identificado; distribuição completa de sete camas e quantidade de vagas não comprovadas.",
+      "Não confirma climatização, inventário de utensílios, exclusividade do terreno ou higiene real."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa com forte potencial de distribuição dos oito hóspedes e convivência externa, mas com documentação limitada e comunicação anunciada lenta.",
+    "experiencia_esperada": "Praia a pé, descanso em vários dormitórios e refeições ou conversas no pátio arborizado; organização prévia com a anfitriã é especialmente importante.",
+    "principais_pontos_positivos": [
+      "Cinco dormitórios",
+      "Área externa arborizada e churrasqueira",
+      "Capacidade sanitária anunciada"
+    ],
+    "principais_pontos_negativos": [
+      "Comunicação anunciada lenta",
+      "Água quente não oferecida na lista capturada"
+    ],
+    "diferenciais": [
+      "Distribuição de dormitórios e área externa com sombra"
+    ],
+    "divergencias": [
+      "Cabeçalho indica 10 hóspedes e extração normalizada 8; consulta aceita oito.",
+      "Quatro banheiros anunciados, três identificados no tour; ausência da quarta imagem não prova inexistência."
+    ],
+    "pendencias": [
+      "Confirmar quarto banheiro, camas, ventilação, água quente, duas vagas, horário de saída, equipamentos e regras de uso."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

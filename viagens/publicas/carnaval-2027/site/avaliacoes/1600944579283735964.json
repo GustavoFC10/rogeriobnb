@@ -1,0 +1,144 @@
+{
+  "airbnb_id": "1600944579283735964",
+  "titulo": "Casa Pertinho do Mar super aconchegante",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Quadro de reserva capturado para 06/02–09/02/2027, oito hóspedes, três noites, botão Reservar e total de R$ 2150.00, abaixo de R$ 3.600.",
+      "Capacidade de oito informada na página. Estacionamento gratuito anunciado, número de vagas não informado. Check-in após 10h, checkout antes de 12h; cancelamento gratuito antes de 05/02."
+    ],
+    "pendencias": [
+      "Conferir disponibilidade atual e regras integrais antes da reserva; detalhamento das taxas não foi capturado, sem cobrança adicional específica identificada.",
+      "Confirmar duas vagas e condições dos banhos e itens básicos."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2150,
+    "por_pessoa_brl": 268.75,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O destaque situa a casa na região da Praia do Leste, o que sugere acesso costeiro conveniente, mas a distância efetiva e a relação com comércio e vias não estão demonstradas. A nota é uma apreciação preliminar do potencial de acesso, não uma confirmação de trajeto a pé.",
+      "pontos_positivos": [
+        "Inserção anunciada na região de praia"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Título: Pertinho do Mar.",
+        "Texto complementar: Matinhos e destaque Bem na Praia do Leste."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Quatro dormitórios com dois lugares em cada permitem acomodar oito sem sacrificar a sala, boa distribuição para descanso. A configuração é declarada, não visível; não há comprovação de ventilação ou conforto dos colchões.",
+      "pontos_positivos": [
+        "Três camas de casal e um beliche em quatro quartos",
+        "Sem necessidade declarada de dormitório na sala"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: distribuição dos quatro quartos.",
+        "Comodidades: cobertores e travesseiros extras; ar-condicionado não oferecido."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Dois banheiros, cozinha, lavanderia e ducha externa favorecem a rotina. A água quente e os itens básicos aparecem explicitamente como não oferecidos, concessão relevante após a praia. A cozinha e a capacidade da garagem não puderam ser verificadas.",
+      "pontos_positivos": [
+        "Dois banheiros",
+        "Cozinha, lavadora, Wi-Fi, ducha externa e estacionamento gratuito",
+        "Entrada por teclado"
+      ],
+      "pontos_negativos": [
+        "Água quente e itens básicos não oferecidos"
+      ],
+      "evidencias": [
+        "Texto complementar: dois banheiros, cozinha, Wi-Fi, estacionamento e água quente indisponível.",
+        "Comodidades: ducha externa, lavadora e self check-in."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A churrasqueira e a TV oferecem alternativas elementares de permanência; o texto promete espaço para a família, mas não especifica assentos, mesa, abrigo ou integração. Não há base para afirmar que os oito ficarão confortáveis juntos.",
+      "pontos_positivos": [
+        "Churrasqueira e TV declaradas",
+        "Acomodação inteira"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: muito espaço para se divertir.",
+        "Comodidades: churrasqueira e TV."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "A captura do tour está vazia e não há avaliações deste imóvel. Não há evidência mínima de estado físico ou higiene para uma nota. ",
+      "pontos_positivos": [],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria anexada: página branca, sem fotografias utilizáveis.",
+        "Texto complementar: anúncio sem avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A oferta informa camas, limitações de comodidades e acesso autônomo, com indicadores favoráveis de resposta e avaliações da anfitriã em outras acomodações. A descrição é genérica e não há como cotejá-la com fotos ou relatos deste imóvel. Não se identifica falha comprovada de entrega.",
+      "pontos_positivos": [
+        "Comunicação declarada de resposta em poucas horas e 100%",
+        "Limitações e procedimento de entrada explicitados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: anfitriã há 11 meses, três avaliações de outras acomodações, média 5,0.",
+        "Texto complementar: entrada por teclado, sem avaliações deste anúncio."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": false,
+    "ambientes_identificados": [],
+    "observacoes": [
+      "Captura da interface sem conteúdo fotográfico, apenas cabeçalho/rodapé."
+    ],
+    "limitacoes": [
+      "Embora o JSON liste nove fotos, o arquivo anexado está em branco; não foi possível avaliar fisicamente nenhum ambiente."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa com quatro quartos bem distribuídos no papel, mas com cobertura visual nula e condições de convivência pouco demonstradas.",
+    "experiencia_esperada": "O grupo tem potencial de dormir em quartos separados e fazer refeições no imóvel, com ressalva importante sobre banho quente e necessidade de confirmar áreas sociais.",
+    "principais_pontos_positivos": [
+      "Quatro quartos",
+      "Churrasqueira, cozinha e lavanderia declaradas"
+    ],
+    "principais_pontos_negativos": [
+      "Água quente e itens básicos não oferecidos"
+    ],
+    "diferenciais": [
+      "Distribuição de dois hóspedes por dormitório sem usar sala"
+    ],
+    "divergencias": [
+      "JSON cataloga nove fotos, mas a galeria anexada não contém fotografias; falha da captura, não atribuída ao anfitrião."
+    ],
+    "pendencias": [
+      "Solicitar fotos dos ambientes, confirmar ventilação, estado da cozinha e banheiros, assentos e vagas para dois carros; verificar acesso à praia e comércio."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

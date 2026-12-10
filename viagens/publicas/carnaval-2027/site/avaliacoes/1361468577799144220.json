@@ -1,0 +1,182 @@
+{
+  "airbnb_id": "1361468577799144220",
+  "titulo": "Amplo sobrado em Matinhos",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Texto complementar e quadro de reserva: oferta exibida para 8 hóspedes, 06/02 a 09/02/2027, 3 noites, total de R$ 2900.00, dentro do teto de R$ 3.600. Não há cobrança obrigatória adicional identificada; discriminação de taxas não capturada.",
+      "Cabeçalho e descrição indicam capacidade de 15; campo normalizado registra 8, suficiente para o grupo.",
+      "Garagem coberta e estacionamento gratuito anunciados; pátio aparece na galeria.",
+      "Check-in após 14h e checkout antes de 10h; cancelamento gratuito antes de 07/01 e parcial antes de 30/01."
+    ],
+    "pendencias": [
+      "Confirmar duas vagas e regras integrais.",
+      "Reconferir total e disponibilidade."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2900,
+    "por_pessoa_brl": 362.5,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A localização na rua principal a quatro quadras do mar e perto de comércio cotidiano favorece uma rotina majoritariamente a pé. O acesso exige pequena caminhada, e a tranquilidade é apenas declarada. A referência mais específica de quatro quadras prevalece sobre o resumo genérico de beira-mar.",
+      "pontos_positivos": [
+        "Praia a quatro quadras",
+        "Minimercados, padarias e conveniências próximos"
+      ],
+      "pontos_negativos": [
+        "Não fica necessariamente na primeira linha da praia"
+      ],
+      "evidencias": [
+        "Descrição integral: rua principal, quatro quadras do mar, minimercados, panificadoras e conveniências.",
+        "Galeria exterior: sobrado em esquina de via pública."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Quatro quartos permitem distribuir oito hóspedes sem converter a sala. As imagens mostram camas de casal, individuais e beliche, com janelas e espaços de dormir separados. A configuração é funcional, porém simples, e falta confirmar ventilação efetiva, enxoval e distribuição completa das sete camas.",
+      "pontos_positivos": [
+        "Quatro dormitórios identificados",
+        "Diversidade de camas e janelas",
+        "Dormitórios separados da sala"
+      ],
+      "pontos_negativos": [
+        "Ar-condicionado e itens básicos não oferecidos; conforto térmico não demonstrado"
+      ],
+      "evidencias": [
+        "Texto complementar: quatro quartos e sete camas.",
+        "Galeria Quarto 1: duas camas; Quartos 2 e 4: cama de casal; Quarto 3: beliche e outra cama aparente.",
+        "Comodidades: ar-condicionado e itens básicos não oferecidos."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha ampla fotografada tem fogão, geladeira, freezer aparente e bancadas, adequada ao preparo coletivo. Dois banheiros, máquina de lavar, ducha externa e garagem auxiliam a rotina. A água quente consta como não oferecida, uma concessão relevante, e o uso simultâneo das duas vagas não está confirmado.",
+      "pontos_positivos": [
+        "Cozinha espaçosa com equipamentos visíveis",
+        "Dois banheiros e lavadora",
+        "Ducha externa, Wi-Fi e garagem coberta"
+      ],
+      "pontos_negativos": [
+        "Água quente não oferecida segundo lista",
+        "Escadas inerentes ao sobrado"
+      ],
+      "evidencias": [
+        "Galeria Área de jantar: geladeira, fogão, armários, bancadas e equipamento tipo freezer.",
+        "Galeria: dois banheiros e pátio.",
+        "Comodidades: água quente não oferecida; lavadora, ducha, Wi-Fi e estacionamento disponíveis.",
+        "Descrição: garagem coberta."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A sala com dois sofás, a mesa comprida da cozinha, a sacada coberta extensa e as áreas externas oferecem alternativas reais para reunir oito pessoas, inclusive em dias de chuva. A churrasqueira acrescenta opção de refeição coletiva. O mobiliário é simples e a distribuição entre pavimentos reduz um pouco a integração imediata.",
+      "pontos_positivos": [
+        "Sala com dois sofás",
+        "Mesa de refeições comprida",
+        "Sacada coberta extensa com mesa e cadeiras",
+        "Churrasqueira e área de jantar externa declaradas"
+      ],
+      "pontos_negativos": [
+        "Ambientes sociais distribuídos entre áreas distintas, sem integração total"
+      ],
+      "evidencias": [
+        "Galeria Sala de estar: dois sofás; Área de jantar: mesa comprida.",
+        "Galeria Exterior: varanda coberta com assentos e pátio.",
+        "Descrição integral e comodidades: sacada, churrasqueira e área de jantar externa."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A casa aparenta ser funcional e habitável, com pisos, paredes e banheiros em estado básico. Alguns acabamentos e móveis mostram uso e desgaste aparente, sobretudo nos banheiros e assentos; não há evidência clara de problema grave ou de higiene. Não existem comentários para corroborar a limpeza.",
+      "pontos_positivos": [
+        "Pisos e superfícies aparentemente funcionais",
+        "Não se identificam avarias graves nas imagens"
+      ],
+      "pontos_negativos": [
+        "Desgaste aparente de alguns móveis e acabamentos"
+      ],
+      "evidencias": [
+        "Galeria: sofás usados, banheiros com cortinas e revestimentos antigos, dormitórios e áreas externas.",
+        "Texto complementar: sem avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A galeria sustenta as principais promessas físicas de quatro quartos, cozinha ampla e sacada; o anfitrião anuncia resposta rápida. Não há histórico de entrega neste anúncio, nem confirmação de todos os detalhes. O resumo de beira-mar diverge da descrição mais precisa, aparentemente uma inconsistência do resumo, não prova de engano do anfitrião.",
+      "pontos_positivos": [
+        "Principais ambientes corroboram descrição",
+        "Taxa de resposta de 100% e resposta em até uma hora anunciadas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral e galeria: cozinha ampla, dormitórios e sacada.",
+        "Texto complementar: sem avaliações; responde em até uma hora.",
+        "Destaque genérico de beira-mar versus descrição de quatro quadras."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha e área de jantar",
+      "Quatro quartos",
+      "Dois banheiros",
+      "Sacada coberta",
+      "Pátio e exterior"
+    ],
+    "observacoes": [
+      "Dois sofás e mesa comprida permitem organizar a convivência em mais de um ambiente.",
+      "Quatro quartos mostram camas variadas.",
+      "Cozinha com bancada e equipamentos grandes.",
+      "Sacada coberta e pátio ampliam opções de permanência."
+    ],
+    "limitacoes": [
+      "Resolução reduzida e botões da interface cobrem pequenos trechos.",
+      "Não é possível verificar funcionamento das instalações, número de vagas ou condição dos colchões."
+    ]
+  },
+  "parecer": {
+    "resumo": "Sobrado com boa distribuição de dormitórios e áreas sociais versáteis, próximo a comércio e praia, com estrutura doméstica funcional e acabamento básico.",
+    "experiencia_esperada": "A casa oferece espaço para cozinhar, comer e descansar sem depender de uma única sala. A sacada coberta é especialmente útil para permanecer no imóvel. O grupo deve confirmar chuveiros e vagas antes de reservar.",
+    "principais_pontos_positivos": [
+      "Quatro quartos",
+      "Cozinha ampla",
+      "Sacada coberta e churrasqueira",
+      "Comércio próximo"
+    ],
+    "principais_pontos_negativos": [
+      "Água quente não oferecida",
+      "Desgaste aparente pontual",
+      "Checkout às 10h"
+    ],
+    "diferenciais": [
+      "Sacada extensa e alternativas de convivência interna e externa"
+    ],
+    "divergencias": [
+      "Resumo de beira-mar versus descrição específica de quatro quadras do mar. Capacidade normalizada de 8 versus 15 no texto."
+    ],
+    "pendencias": [
+      "Confirmar água quente, distribuição das camas, ventilação, enxoval, duas vagas e regras. Histórico de entrega ainda não corroborado."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

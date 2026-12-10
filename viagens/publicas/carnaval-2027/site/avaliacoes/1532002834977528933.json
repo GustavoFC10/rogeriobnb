@@ -1,0 +1,179 @@
+{
+  "airbnb_id": "1532002834977528933",
+  "titulo": "Sobrado com piscina em Pontal do Sul.",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Oferta exibida com botão Reservar, para 8 hóspedes de 06/02/2027 a 09/02/2027, total anunciado de R$ 3200.00, abaixo do teto de R$ 3.600.",
+      "Cabeçalho e descrição admitem 10 pessoas; campo normalizado indica 8, ambos suficientes.",
+      "Dois carros declarados e estacionamento gratuito.",
+      "Check-in após 09h, checkout antes de 11h; cancelamento gratuito antes de 05/02."
+    ],
+    "pendencias": [
+      "Detalhamento de taxas obrigatórias não capturado; confirmar se o total exibido é integral, sem presumir cobrança adicional.",
+      "Regras integrais não capturadas; verificar condições efetivas antes da reserva.",
+      "Confirmar disposição das duas vagas e condições da piscina."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 3200,
+    "por_pessoa_brl": 400,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os 700 m declarados permitem planejar idas à praia a pé, embora o destaque indique cerca de 20 minutos até Barrancos, percurso menos imediato para retornos frequentes. A referência à Ilha do Mel sugere possibilidade de passeio, sem confirmar logística; serviços cotidianos não estão caracterizados.",
+      "pontos_positivos": [
+        "Distância caminhável declarada até o mar",
+        "Possibilidade de passeio na região de Pontal"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: 700 m do mar e 6 km da Ilha do Mel.",
+        "Texto complementar: Pontal do Paraná e aproximadamente 20 minutos a pé da Praia de Barrancos."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três quartos e cinco camas anunciados oferecem uma distribuição plausivelmente funcional para oito, favorecida por climatização em dois dormitórios. Os dois quartos fotografados têm camas próximas e teto inclinado, com área de circulação aparentemente limitada. O terceiro quarto e a distribuição completa precisam ser confirmados.",
+      "pontos_positivos": [
+        "Três dormitórios declarados, um deles suíte",
+        "Ar-condicionado em dois quartos e ventiladores nos demais cômodos",
+        "Dois quartos fotografados com mais de um lugar para dormir"
+      ],
+      "pontos_negativos": [
+        "Circulação reduzida e teto inclinado nas áreas de dormir fotografadas"
+      ],
+      "evidencias": [
+        "Descrição e cabeçalho: 3 quartos, 5 camas, 2 quartos com ar-condicionado.",
+        "Galeria, Quarto 1 e Quarto 2: camas lado a lado e planos de teto inclinados."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A combinação de 3,5 banheiros anunciados, cozinha com armários e bancada, área de preparo complementar com fogão e duas vagas favorece uma rotina de oito pessoas. Lavadora e ducha externa ajudam no retorno da praia. A cobertura fotográfica não permite confirmar todos os banheiros; água quente figura como não oferecida e deve ser esclarecida.",
+      "pontos_positivos": [
+        "Boa capacidade sanitária anunciada",
+        "Duas áreas visíveis de apoio ao preparo de refeições",
+        "Estacionamento gratuito para dois carros, lavadora e Wi-Fi"
+      ],
+      "pontos_negativos": [
+        "Água quente consta como indisponível na lista capturada"
+      ],
+      "evidencias": [
+        "Texto complementar: 3,5 banheiros.",
+        "Descrição: churrasqueira coberta com fogão a lenha, espaço para dois carros.",
+        "Galeria: micro-ondas, bancada, armários, fogão e pia na área externa, banheiro com box.",
+        "Comodidades: ducha externa, lavadora, Wi-Fi e água quente indisponível.",
+        "Comentário de fevereiro de 2026: cômodos funcionais e estrutura suficiente durante a estadia."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A piscina de dimensão visualmente útil, o gramado e a churrasqueira coberta com mesa e bancos criam alternativas concretas para passar o dia no imóvel, inclusive refeições e conversas sob abrigo. O conjunto parece versátil, mas não se vê uma sala interna ampla para oito e a exclusividade da piscina não é explicitada.",
+      "pontos_positivos": [
+        "Piscina com área de entorno e iluminação noturna fotografada",
+        "Espaço coberto com mesa, bancos e churrasqueira",
+        "Gramado e transição para área externa"
+      ],
+      "pontos_negativos": [
+        "TV indicada como não oferecida; menos uma alternativa de lazer em dias de chuva"
+      ],
+      "evidencias": [
+        "Galeria: piscina, área externa coberta com mesa comprida, bancos, churrasqueira e ventilador de teto.",
+        "Descrição: churrasqueira coberta com fogão a lenha.",
+        "Comentário de fevereiro de 2026: casa maior que aparenta e bem dividida.",
+        "Comodidades: TV indisponível."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Armários, revestimentos do banheiro, piso e área da piscina aparentam estar em condições satisfatórias, sem sinais inequívocos de degradação nas imagens disponíveis. O histórico de limpeza é favorável, embora os dois comentários sejam pouco específicos sobre higiene. Não há evidência suficiente para classificar o cuidado como excepcional.",
+      "pontos_positivos": [
+        "Revestimentos e instalações aparentam estar cuidados",
+        "Histórico de limpeza favorável"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: cozinha organizada, banheiro revestido e piscina com água visualmente clara.",
+        "Texto complementar: limpeza 5,0/5.",
+        "Comentário de fevereiro de 2026: estrutura excelente e experiência positiva."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Descrição e imagens convergem nos elementos principais de lazer, e os relatos confirmam funcionalidade e atendimento atencioso. Há boa sustentação de entrega para o histórico disponível, mas somente dois relatos foram capturados e a galeria não demonstra todos os cômodos anunciados; isso não constitui falha de entrega.",
+      "pontos_positivos": [
+        "Relato de experiência superior à expectativa",
+        "Atendimento elogiado e resposta rápida informada",
+        "Anúncio coerente nos elementos principais observáveis"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentários de fevereiro de 2026: estrutura superior à expectativa e anfitriã atenciosa.",
+        "Texto complementar: seis avaliações, exatidão e comunicação 5,0/5, resposta 100% em até uma hora.",
+        "Galeria confirma piscina e área coberta de churrasqueira."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Cozinha/área de jantar",
+      "Quartos 1 e 2",
+      "Banheiro completo",
+      "Área coberta com churrasqueira",
+      "Área de preparo complementar",
+      "Gramado",
+      "Piscina"
+    ],
+    "observacoes": [
+      "Dois quartos apresentam teto inclinado e camas próximas.",
+      "Piscina e área de churrasqueira coberta oferecem usos diferentes para o grupo.",
+      "Cozinha interna com armários, bancada e micro-ondas, mais apoio externo de preparo."
+    ],
+    "limitacoes": [
+      "Mosaico reduzido; terceiro quarto e demais banheiros não identificados.",
+      "Não confirma dimensões, exclusividade da piscina, qualidade dos colchões nem duas vagas simultâneas."
+    ]
+  },
+  "parecer": {
+    "resumo": "Sobrado com estrutura social versátil e boa capacidade sanitária anunciada, adequado a uma estadia centrada também na casa.",
+    "experiencia_esperada": "Dias de praia alternados com piscina, refeições e churrasco sob cobertura; descanso distribuído em três dormitórios declarados.",
+    "principais_pontos_positivos": [
+      "Piscina e churrasqueira coberta",
+      "Climatização em dois quartos",
+      "3,5 banheiros declarados e duas vagas"
+    ],
+    "principais_pontos_negativos": [
+      "Quartos fotografados com circulação limitada",
+      "Água quente não oferecida segundo a captura"
+    ],
+    "diferenciais": [
+      "Piscina e espaço coberto de preparo e convivência",
+      "Entrada anunciada a partir das 09h"
+    ],
+    "divergencias": [
+      "Cabeçalho e descrição indicam 10 hóspedes, enquanto o campo normalizado registra 8; provável diferença de extração, não impeditiva."
+    ],
+    "pendencias": [
+      "Confirmar terceiro quarto, distribuição das camas, água quente, exclusividade da piscina, serviços próximos e regras de uso."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

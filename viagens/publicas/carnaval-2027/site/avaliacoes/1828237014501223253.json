@@ -1,0 +1,181 @@
+{
+  "airbnb_id": "1828237014501223253",
+  "titulo": "Casa de praia com piscina e churrasqueira",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Quadro de reserva: total de R$ 2800 para oito hóspedes de 06/02 a 09/02/2027, três noites, com botão Reservar e valor dentro do teto de R$ 3.600.",
+      "Total exibido pelo anúncio; detalhamento de taxas não capturado, sem cobrança adicional identificada nos anexos.",
+      "Descrição declara até dois carros no quintal e dois na área externa; captura registra divergência não detalhada.",
+      "Cancelamento: Cancelamento gratuito antes de 1 de fevereiro. Se você cancelar antes do check-in em 6 de fevereiro, receberá um reembolso parcial.",
+      "Check-in entre 15:00 e 18:00; checkout antes de 10:00."
+    ],
+    "pendencias": [
+      "Confirmar estacionamento de dois veículos e procedimento de entrega das chaves.",
+      "Consultar regras integrais não capturadas e conferir total e disponibilidade antes de reservar."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2800,
+    "por_pessoa_brl": 350,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A praia a aproximadamente 800 m permite caminhada, embora idas e voltas com equipamentos sejam menos imediatas. A localização no balneário é identificada, mas a conveniência de mercados e outros serviços não está documentada.",
+      "pontos_positivos": [
+        "Praia acessível a pé em princípio",
+        "Balneário identificado"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral: Balneário Shangri-lá, Pontal do Paraná, aproximadamente 800 m da praia",
+        "Texto complementar: localização exata após reserva"
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Três dormitórios, duas camas grandes e três lugares individuais convencionais permitem sete hóspedes em camas; o oitavo precisa de colchão no chão. Ventiladores de teto declarados ajudam no verão, mas o quarto coletivo é compacto e a necessidade de levar roupa de cama é explícita.",
+      "pontos_positivos": [
+        "Três dormitórios, com cama queen e king declaradas",
+        "Ventiladores de teto em todos os ambientes"
+      ],
+      "pontos_negativos": [
+        "Ao menos um colchão no chão para oito",
+        "Roupas de cama não fornecidas"
+      ],
+      "evidencias": [
+        "Distribuição: quarto 1 queen, quarto 2 king, quarto 3 solteiro, beliche e três colchões extras",
+        "Descrição: três colchões no chão, ventiladores de teto, sem roupas de cama",
+        "Galeria: camas e beliche em quartos compactos"
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Dois banheiros e cozinha com fogão, geladeira e utensílios básicos permitem preparar refeições e organizar o retorno da praia. O espaço de bancada interno parece limitado, com apoio de pia externa; água quente é listada como não oferecida. Duas vagas no quintal são declaradas, mas a extração registra divergência a esclarecer.",
+      "pontos_positivos": [
+        "Dois banheiros, máquina de lavar e Wi-Fi",
+        "Cozinha com utensílios básicos",
+        "Duas vagas internas declaradas"
+      ],
+      "pontos_negativos": [
+        "Água quente listada como indisponível",
+        "Bancada interna aparentemente limitada",
+        "Toalhas e itens de higiene não fornecidos"
+      ],
+      "evidencias": [
+        "Descrição: até dois carros no quintal e mais dois na área externa, utensílios básicos e ausência de toalhas",
+        "Galeria: cozinha linear, dois banheiros e bancada externa",
+        "Comodidades: água quente indisponível; captura registra incompatibilidade no campo vagas"
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Piscina e churrasqueira oferecem lazer no próprio imóvel; a mesa interna e o sofá permitem convivência protegida da chuva, embora a sala pareça estreita para oito simultaneamente. O pátio junto à piscina e a passagem da churrasqueira são compactos, limitando a reunião confortável de todo o grupo no exterior.",
+      "pontos_positivos": [
+        "Piscina com pátio",
+        "Churrasqueira e bancada externa",
+        "Rede e cadeiras de praia declaradas"
+      ],
+      "pontos_negativos": [
+        "Espaço externo de reunião aparentemente estreito",
+        "Assentos internos limitados para oito"
+      ],
+      "evidencias": [
+        "Galeria: piscina junto ao muro, corredor com bancada e churrasqueira, sala com sofá e mesa",
+        "Descrição: piscina, churrasqueira, rede e cadeiras de praia"
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Ambientes fotografados aparentam organização e conservação satisfatória, com revestimentos simples e móveis em condição utilizável. Não há evidência de defeito importante, mas sem avaliações não se pode corroborar a higiene entre estadias.",
+      "pontos_positivos": [
+        "Pisos e banheiros aparentemente íntegros",
+        "Quartos organizados nas fotos"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: dois banheiros revestidos, quartos arrumados e área da piscina",
+        "Texto complementar: anúncio novo, ainda sem avaliações"
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A descrição é detalhada sobre colchões, itens não fornecidos, estacionamento e horários, e as fotos corroboram os espaços centrais. Entretanto, a captura registra divergência de vagas sem valores alternativos e a descrição de entrega de chave no check-in convive com self check-in com equipe. Não há histórico de entrega nem evidência de descumprimento.",
+      "pontos_positivos": [
+        "Limitações e distribuição de camas explicitadas",
+        "Fotos coerentes com piscina, quartos e banheiros",
+        "Taxa de resposta declarada de 100%"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: ausência de roupas de cama e banho; chave disponibilizada no check-in; duas vagas internas",
+        "Texto complementar: self check-in com equipe do edifício, anúncio sem avaliações",
+        "Captura: divergência no campo vagas_estacionamento sem alternativa especificada"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala",
+      "Cozinha",
+      "Jantar",
+      "Três quartos",
+      "Dois banheiros",
+      "Fachada",
+      "Piscina",
+      "Bancada e churrasqueira externas"
+    ],
+    "observacoes": [
+      "Ambientes internos compactos e integrados, com mesa e sofá.",
+      "Área de piscina delimitada por muros, com circulação lateral estreita.",
+      "Quarto coletivo com beliche e cama de solteiro."
+    ],
+    "limitacoes": [
+      "Resolução limitada; imagens repetidas entre quartos; não se verificam medidas, arranjo das vagas, qualidade dos colchões ou funcionamento da água quente."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa de praia com piscina e três dormitórios, adequada à convivência informal com concessões de espaço e descanso.",
+    "experiencia_esperada": "O grupo pode alternar praia, piscina e refeições em casa; deverá organizar um colchão extra, roupas pessoais de cama/banho e o uso dos espaços coletivos compactos.",
+    "principais_pontos_positivos": [
+      "Piscina e churrasqueira",
+      "Três quartos e dois banheiros",
+      "Ventiladores declarados"
+    ],
+    "principais_pontos_negativos": [
+      "Oitavo lugar convencional não disponível sem colchão extra",
+      "Água quente não oferecida na listagem",
+      "Área externa de reunião compacta"
+    ],
+    "diferenciais": [
+      "Duas vagas no quintal explicitadas na descrição",
+      "Piscina no próprio imóvel"
+    ],
+    "divergencias": [
+      "Capacidade normalizada 8 versus 10 no texto, ambos aceitam oito.",
+      "Campo de vagas marcado divergente pela captura, sem alternativa concreta à descrição de duas vagas internas e duas externas.",
+      "Entrega da chave no check-in e self check-in com equipe exigem esclarecimento do procedimento."
+    ],
+    "pendencias": [
+      "Confirmar duas vagas internas, água quente, procedimento de check-in, exclusividade da piscina e disposição do colchão extra."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}
