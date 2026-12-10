@@ -1,0 +1,184 @@
+{
+  "airbnb_id": "851218551891107617",
+  "titulo": "Casa balneário Monções-Pontal",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Total de R$ 2670.00 exibido no quadro de reserva para oito hóspedes, de 06/02 a 09/02/2027; botão Reservar disponível na captura e total inferior ao teto de R$ 3.600. Não há cobrança obrigatória adicional identificada.",
+      "Cabeçalho anuncia dez hóspedes; consulta para oito. Garagem para dois carros declarada, com estacionamento lateral adicional mencionado. Check-in flexível e checkout antes de 12h.",
+      "Cancelamento gratuito antes de 07/01; reembolso parcial antes de 30/01."
+    ],
+    "pendencias": [
+      "Conferir disponibilidade atual, detalhamento de taxas no fechamento da reserva e regras integrais não capturadas; o total exibido não discrimina taxas."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2670,
+    "por_pessoa_brl": 333.75,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Praia, mercado e centro próximos são vantagens corroboradas por vários hóspedes, favorecendo deslocamentos a pé. A rua sem saída e a tranquilidade são declaradas, mas a distância exata permanece imprecisa entre as referências de três quadras e dez minutos.",
+      "pontos_positivos": [
+        "Praia, mercado e centro próximos",
+        "Rua sem saída e vizinhança tranquila declaradas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: três quadras da praia, comércio próximo, rua sem saída.",
+        "Destaque: cerca de dez minutos a pé da Praia do Leste.",
+        "Comentários janeiro/2024 e março/2025: perto de praia, mercado e centro.",
+        "Captura registra indicações diferentes de proximidade."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A distribuição declarada permite acomodar oito em camas nos dois quartos sem recorrer necessariamente ao sofá ou colchões extras. Entretanto, seis pessoas precisariam dividir um quarto para preservar a sala, concentração significativa para descanso e privacidade. A galeria não mostra dormitórios nem confirma ventilação específica.",
+      "pontos_positivos": [
+        "Camas fixas declaradas suficientes para oito",
+        "Dois quartos separados declarados",
+        "Alternativas de colchões extras e sofá-cama"
+      ],
+      "pontos_negativos": [
+        "Concentração de até seis pessoas em um dormitório para evitar uso da sala"
+      ],
+      "evidencias": [
+        "Texto complementar: quarto 1 com casal, dois solteiros, beliche e dois colchões extras; quarto 2 com casal; sala com sofá-cama e sofá.",
+        "Descrição: ambiente arejado.",
+        "Galeria entregue não mostra quartos."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha com bancada extensa, freezer declarado, lavanderia com tanque e garagem para dois carros favorecem a rotina. Os dois banheiros deveriam distribuir o uso, mas relato de chuveiro sem aquecimento e vaso inoperante torna necessário confirmar funcionamento. A água quente consta como não oferecida.",
+      "pontos_positivos": [
+        "Cozinha completa e acessórios corroborados por hóspede",
+        "Dois banheiros declarados",
+        "Garagem para dois carros",
+        "Wi-Fi e tanque"
+      ],
+      "pontos_negativos": [
+        "Banheiros pequenos segundo hóspede",
+        "Água quente não oferecida na lista de comodidades",
+        "Falha de vaso e chuveiro relatada em janeiro/2024, situação atual desconhecida"
+      ],
+      "evidencias": [
+        "Galeria: bancada longa com armários e cooktop, geladeira e banheiro com box.",
+        "Descrição: freezer, tanque e duas vagas.",
+        "Comentário janeiro/2025: acessórios de cozinha e churrasco.",
+        "Comentário janeiro/2024: um chuveiro não aquecia e uma privada não funcionava.",
+        "Texto complementar: água quente indisponível."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A varanda fechada ou abrigada com poltronas, a sala de estar separada e a churrasqueira permitem distribuir atividades e continuar a convivência em tempo ruim. O quintal pavimentado é amplo para circulação, mas não demonstra estrutura de lazer confortável por si só. Não está comprovado que haja assentos de refeição para oito.",
+      "pontos_positivos": [
+        "Áreas sociais distintas",
+        "Varanda abrigada com poltronas",
+        "Churrasqueira e quintal",
+        "TV declarada"
+      ],
+      "pontos_negativos": [
+        "Assentos visíveis distribuídos em pequenos conjuntos, sem reunião confortável de oito claramente demonstrada"
+      ],
+      "evidencias": [
+        "Galeria: poltronas na varanda envidraçada, sala com sofá, bancada com banquetas e área frontal pavimentada.",
+        "Descrição: sala de televisão, sala de estar, churrasqueira e quintal grande."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A galeria mostra ambientes aparentemente organizados e acabamentos íntegros nas áreas visíveis. Há relato de casa limpa, mas também goteiras na cozinha em 2024, problema de manutenção relevante cuja resolução não está documentada. Os relatos posteriores positivos não demonstram reparo específico.",
+      "pontos_positivos": [
+        "Ambientes visíveis organizados",
+        "Limpeza elogiada por hóspede"
+      ],
+      "pontos_negativos": [
+        "Goteiras na cozinha relatadas em janeiro/2024, sem confirmação de reparo"
+      ],
+      "evidencias": [
+        "Galeria: cozinha com revestimento e armários, banheiro com box, áreas sociais aparentemente cuidadas.",
+        "Comentário janeiro/2024: casa limpa, mas goteiras pela cozinha.",
+        "Comentários de 2025: estadias favoráveis sem menção específica a reparo."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Vários hóspedes confirmam a correspondência com a publicação e elogiam a atenção dos anfitriões. O prazo de resposta atual indicado como alguns dias ou mais dificulta esclarecer pendências antes da reserva. Não há prova de promessa enganosa sobre os problemas de instalações.",
+      "pontos_positivos": [
+        "Correspondência ao anúncio confirmada em dois relatos",
+        "Anfitriões atenciosos e comunicação elogiada"
+      ],
+      "pontos_negativos": [
+        "Perfil informa resposta em alguns dias ou mais"
+      ],
+      "evidencias": [
+        "Comentários janeiro/2024 e março/2025: exatamente como na publicação.",
+        "Comentário janeiro/2025: anfitriões muito atenciosos.",
+        "Perfil: responde em alguns dias ou mais.",
+        "Captura contém referências de proximidade diferentes; não demonstram engano por si só."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Fachada e área pavimentada",
+      "Garagem/varanda",
+      "Área social com poltronas",
+      "Cozinha",
+      "Bancada com banquetas",
+      "Sala de estar",
+      "Banheiro"
+    ],
+    "observacoes": [
+      "Área frontal pavimentada e fechada por grades.",
+      "Varanda com poltronas e janelas amplas; sala adicional com sofá.",
+      "Cozinha com bancada extensa e armários, banheiro com box."
+    ],
+    "limitacoes": [
+      "Mosaico apresenta grandes espaços em branco e cobertura incompleta de ambientes; quartos, segundo banheiro e detalhes de lazer não aparecem com clareza. Não se confirma funcionamento das instalações."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa próxima à praia, com áreas sociais variadas e cozinha funcional, mas com pendências de manutenção e distribuição do descanso.",
+    "experiencia_esperada": "A rotina a pé e as áreas abrigadas favorecem permanência e passeios. É necessário esclarecer água quente, instalações sanitárias e configuração do quarto coletivo antes de contar com todo o conforto declarado.",
+    "principais_pontos_positivos": [
+      "Praia e comércio próximos",
+      "Varanda e salas distintas",
+      "Cozinha equipada e duas vagas declaradas"
+    ],
+    "principais_pontos_negativos": [
+      "Concentração de hóspedes em um dormitório",
+      "Histórico de falhas sanitárias e goteiras sem reparo documentado",
+      "Resposta pré-reserva potencialmente lenta"
+    ],
+    "diferenciais": [
+      "Áreas sociais separadas e rua sem saída declarada"
+    ],
+    "divergencias": [
+      "Descrição informa três quadras da praia; destaque informa cerca de dez minutos de caminhada, e a captura sinaliza divergência de proximidade."
+    ],
+    "pendencias": [
+      "Confirmar distância efetiva, configuração e ventilação dos quartos, funcionamento dos dois banheiros, água quente, reparo de goteiras, assentos para oito e roupas de cama/banho."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

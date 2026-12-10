@@ -1,0 +1,189 @@
+{
+  "airbnb_id": "1551485549057768524",
+  "titulo": "casa no carmery",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Oferta para 06–09/02/2027 e oito hóspedes, com botão Reservar e total de R$ 1.752 dentro do teto.",
+      "Cabeçalho e descrição admitem dez pessoas.",
+      "Estacionamento gratuito, até três carros segundo a descrição.",
+      "Check-in após 15h; checkout sem horário capturado, embora haja indicação de checkout rápido. Cancelamento gratuito antes de 07/01."
+    ],
+    "pendencias": [
+      "Confirmar composição do total e eventual cobrança obrigatória não discriminada; nenhuma taxa adicional com valor conhecido foi identificada.",
+      "Consultar regras integrais não capturadas.",
+      "Confirmar horário de checkout e condição dos chuveiros."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1752,
+    "por_pessoa_brl": 219,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O anúncio e um hóspede indicam acesso à praia em poucos minutos de carro, viável com dois veículos, mas com menor conveniência para idas e voltas espontâneas. O entorno foi descrito como tranquilo, sem detalhamento de comércio ou trajeto a pé.",
+      "pontos_positivos": [
+        "Deslocamento de carro relativamente curto",
+        "Tranquilidade relatada por hóspede"
+      ],
+      "pontos_negativos": [
+        "Acesso à praia documentado principalmente de carro."
+      ],
+      "evidencias": [
+        "Descrição: cinco minutos de carro do centro de eventos Marissol e do mar.",
+        "Destaques e comentário de janeiro de 2026: cerca de sete minutos de carro até Shangrilá.",
+        "Comentário de fevereiro de 2026 descreve local tranquilo."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A configuração declarada de dois quartos e cinco camas pode acomodar oito, mas a galeria mostra concentração de camas e beliche num dormitório e outro espaço estreito. A distribuição completa não é identificável. Há ventiladores e relato de ambiente arejado, sem confirmação da cobertura de ambos os quartos.",
+      "pontos_positivos": [
+        "Camas fixas e beliche visíveis",
+        "Ventiladores e relato de boa ventilação",
+        "Armário para roupas"
+      ],
+      "pontos_negativos": [
+        "Privacidade limitada a dois dormitórios; pelo menos um espaço de dormir aparenta ser estreito."
+      ],
+      "evidencias": [
+        "Cabeçalho: dez hóspedes, dois quartos, cinco camas.",
+        "Galeria: cama de casal e beliche, espaço estreito com cama.",
+        "Descrição: dois ventiladores.",
+        "Comentário de fevereiro de 2026: ambiente arejado e bem ventilado."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha compacta tem refrigerador, pia e utensílios declarados, mas oferece pouca superfície de preparo simultâneo para oito. Dois banheiros são anunciados e há espaço para os carros, o que ajuda a logística; água quente indisponível na lista é uma ressalva prática.",
+      "pontos_positivos": [
+        "Dois banheiros anunciados",
+        "Utensílios e Wi-Fi",
+        "Estacionamento gratuito para até três carros"
+      ],
+      "pontos_negativos": [
+        "Cozinha com bancada e circulação reduzidas",
+        "Água quente indicada como indisponível."
+      ],
+      "evidencias": [
+        "Galeria: cozinha estreita com geladeira, pia e pequena mesa; um banheiro fotografado.",
+        "Descrição: utensílios e vaga para até três carros.",
+        "Cabeçalho: dois banheiros.",
+        "Lista de comodidades indisponíveis: água quente."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O pátio coberto é o principal espaço coletivo: a mesa longa com várias cadeiras permite reunir o grupo, e a churrasqueira torna refeições compartilhadas viáveis mesmo em chuva. A sala é mais compacta e oferece menos conforto para oito simultaneamente.",
+      "pontos_positivos": [
+        "Área coberta ampla com mesa coletiva",
+        "Churrasqueira e quintal",
+        "Sala com TV anunciada"
+      ],
+      "pontos_negativos": [
+        "Sala interna com assentos limitados para oito."
+      ],
+      "evidencias": [
+        "Galeria: pátio coberto amplo com mesa comprida e várias cadeiras; sala com dois sofás/poltronas e ventiladores.",
+        "Descrição: churrasqueira em área coberta e quintal amplo.",
+        "Comentário de fevereiro de 2026 elogia espaço aconchegante."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "As imagens mostram uma casa simples com acabamento utilitário e marcas visíveis nas paredes da área coberta, sem evidência suficiente de problema estrutural ou mofo. O relato de casa limpa sustenta condições de higiene favoráveis, mas há ressalvas de conservação aparente.",
+      "pontos_positivos": [
+        "Limpeza elogiada por hóspede",
+        "Ambientes internos aparentemente utilizáveis"
+      ],
+      "pontos_negativos": [
+        "Manchas ou descoloração na base da parede da área coberta; causa não identificada.",
+        "Desgaste aparente de alguns móveis e acabamentos."
+      ],
+      "evidencias": [
+        "Galeria: marcas junto à base da parede do pátio, móveis e revestimentos de aparência usada.",
+        "Comentário de janeiro de 2026 relata casa limpa.",
+        "Texto complementar: limpeza 5,0/5."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O anúncio apresenta a casa como simples e funcional, coerente com as fotos. Os dois comentários disponíveis elogiam receptividade e atendimento; a exatidão da plataforma é favorável. Não há divergência material atribuível ao anfitrião comprovada.",
+      "pontos_positivos": [
+        "Descrição coerente com as imagens",
+        "Anfitriões atenciosos segundo hóspedes",
+        "Exatidão favorável"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: casa simples e funcional.",
+        "Comentários de janeiro e fevereiro de 2026 relatam atenção e receptividade.",
+        "Texto complementar: seis avaliações, exatidão e comunicação 5,0/5; taxa de resposta 92%."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Área coberta",
+      "Fachada e portão",
+      "Corredor",
+      "Cozinha",
+      "Sala",
+      "Dormitórios",
+      "Banheiro"
+    ],
+    "observacoes": [
+      "Pátio coberto com mesa comprida é mais adequado à reunião de oito que a sala interna.",
+      "Cozinha compacta exige organização para preparar refeições coletivas.",
+      "Há cama de casal e beliche, mas nem todos os lugares de dormir são distinguíveis."
+    ],
+    "limitacoes": [
+      "A galeria não permite confirmar o segundo banheiro nem distribuição integral das camas.",
+      "Botões de interface sobrepostos ocultam pequenos trechos das fotos.",
+      "Marcas em paredes não permitem diagnosticar umidade."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa de estrutura simples, com destaque para a área coberta de convivência e acesso à praia principalmente de carro.",
+    "experiencia_esperada": "A rotina tende a se concentrar nas refeições e conversas no pátio, com deslocamentos motorizados à praia e organização da cozinha e quartos coletivos.",
+    "principais_pontos_positivos": [
+      "Área coberta com mesa grande",
+      "Garagem/vagas para os dois carros declaradas",
+      "Hospitalidade elogiada"
+    ],
+    "principais_pontos_negativos": [
+      "Cozinha compacta",
+      "Privacidade limitada nos quartos",
+      "Desgaste aparente em parte dos acabamentos"
+    ],
+    "diferenciais": [
+      "Pátio coberto amplo para refeições e convivência mesmo com chuva"
+    ],
+    "divergencias": [
+      "Campo normalizado indica oito hóspedes, cabeçalho e descrição indicam dez; ambos admitem oito.",
+      "Descrição e destaque informam tempos de carro distintos, possivelmente para destinos distintos."
+    ],
+    "pendencias": [
+      "Confirmar distribuição das cinco camas, segundo banheiro, chuveiros, itens de cama e banho e checkout.",
+      "Confirmar regras integrais e total com taxas."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

@@ -1,0 +1,185 @@
+{
+  "airbnb_id": "1363917127018467981",
+  "titulo": "Casa e piscina 2 quadras do mar",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Total exibido de R$ 3.110,00 para oito hóspedes. 06 a 09/02/2027. com botão Reservar e valor abaixo do teto de R$ 3,600,",
+      "Não há impedimento confirmado para a convivência normal do grupo.",
+      "Capacidade anunciada de oito. Garagem coberta e estacionamento gratuito declarados; quantidade de vagas não explícita. Check-in flexível, checkout antes de 12h, cancelamento gratuito antes de 01/02."
+    ],
+    "pendencias": [
+      "Confirmar detalhamento do total e inclusão de todas as taxas obrigatórias; nenhum adicional obrigatório quantificado foi capturado.",
+      "Conferir regras integrais e disponibilidade antes da reserva.",
+      "Confirmar dois carros, arranjo de descanso e condições de uso da piscina."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 3110,
+    "por_pessoa_brl": 388.75,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Duas quadras da praia e destaque de cerca de dez minutos a pé favorecem uma rotina de praia acessível. A rua não asfaltada é uma concessão concreta, sem evidência de que seja intransitável. Não há documentação suficiente dos serviços próximos.",
+      "pontos_positivos": [
+        "Praia próxima e acessível a pé conforme anúncio"
+      ],
+      "pontos_negativos": [
+        "Rua não asfaltada"
+      ],
+      "evidencias": [
+        "Descrição: duas quadras da praia.",
+        "Destaques: Praia de Matinhos a cerca de dez minutos a pé.",
+        "Texto complementar: destaque do bairro, rua não asfaltada."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Três dormitórios e relato de ventilação são favoráveis. Há quatro camas anunciadas, e as imagens mostram camas de casal e uma de solteiro aparente, sem distribuição completa que comprove oito lugares confortáveis. A presença de colchão encostado em um quarto sugere possibilidade de arranjo adicional, mas não permite confirmá-lo.",
+      "pontos_positivos": [
+        "Três dormitórios",
+        "Casa ventilada segundo hóspede"
+      ],
+      "pontos_negativos": [
+        "Configuração visível de camas não demonstra oito lugares prontos"
+      ],
+      "evidencias": [
+        "Capacidade: oito hóspedes, três quartos e quatro camas.",
+        "Galeria: camas de casal, cama de solteiro aparente no quarto 2 e colchão encostado no quarto 3.",
+        "Comentário de abril de 2026: casa grande e ventilada.",
+        "Comodidades: ar-condicionado não oferecido."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha tem bancada extensa, fogão e geladeira visíveis, com utensílios elogiados; dois banheiros e chuveiro externo ajudam na rotina de praia. O pátio e garagem coberta favorecem a chegada com dois carros, embora não haja capacidade explícita de vagas. A indicação de água quente não oferecida precisa de confirmação.",
+      "pontos_positivos": [
+        "Cozinha com bancada útil",
+        "Dois banheiros e chuveiro externo",
+        "Garagem coberta e pátio",
+        "Wi-Fi"
+      ],
+      "pontos_negativos": [
+        "Água quente indicada como indisponível"
+      ],
+      "evidencias": [
+        "Galeria: geladeira, fogão, bancada, dois banheiros e área de estacionamento.",
+        "Descrição: pátio com estacionamento e garagem coberta.",
+        "Comentário de dezembro de 2025: utensílios domésticos.",
+        "Comodidades indisponíveis: água quente."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 8.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "A piscina com tenda, gramado arborizado, redes, churrasqueira e longa mesa coberta oferecem lazer e refeições coletivas com boa alternativa à praia. A sala interna tem assentos mais modestos e a TV não é oferecida, mas a área externa coberta sustenta grande parte da permanência inclusive com chuva moderada. A piscina e a amplitude foram corroboradas por hóspedes.",
+      "pontos_positivos": [
+        "Piscina com sombreamento",
+        "Gramado amplo e árvores",
+        "Mesa longa e churrasqueira cobertas",
+        "Redes e áreas de relaxamento"
+      ],
+      "pontos_negativos": [
+        "Sala interna com assentos limitados",
+        "TV não oferecida"
+      ],
+      "evidencias": [
+        "Descrição: 300 m² de área verde, piscina de fibra com tenda e mesa externa para grandes famílias.",
+        "Galeria: piscina, gramado, redes, mesa longa com bancos e churrasqueira coberta.",
+        "Comentários de janeiro e dezembro de 2025/2026: terreno amplo, piscina e cadeiras de praia."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A casa tem acabamento simples e mobiliário usado, sem evidência visual clara de degradação importante. Os banheiros e o espaço externo parecem mantidos e um hóspede relata limpeza e organização. Não há evidência robusta de padrão excepcional.",
+      "pontos_positivos": [
+        "Limpeza e organização relatadas",
+        "Área externa e piscina com boa aparência geral"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: banheiros revestidos, gramado cuidado, piscina e móveis simples usados.",
+        "Comentário de dezembro de 2025: espaço limpo e organizado."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 8.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "As instalações principais são sustentadas pela descrição, pelas imagens e por relatos de hóspedes que confirmam piscina, espaço, utensílios e bom atendimento. Há confirmação de orientações e flexibilidade em estadias anteriores. O histórico textual é integral para as seis avaliações capturadas e não apresenta divergência material de entrega.",
+      "pontos_positivos": [
+        "Relatos concretos de atendimento e orientações",
+        "Piscina e espaço corroborados",
+        "Experiência conforme expectativas relatada"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentários de dezembro de 2025 e janeiro de 2026: piscina, utensílios, recepção e atendimento.",
+        "Comentário de abril de 2026: check-in/out flexíveis.",
+        "Texto complementar: seis avaliações; exatidão favorável."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha integrada",
+      "Três quartos",
+      "Dois banheiros completos",
+      "Quintal gramado",
+      "Piscina",
+      "Garagem coberta",
+      "Varanda com redes",
+      "Área de refeições e churrasqueira"
+    ],
+    "observacoes": [
+      "Área externa ampla com piscina protegida por tenda e gramado.",
+      "Mesa comprida com bancos e churrasqueira em passagem coberta.",
+      "Sala integrada à cozinha com sofá; assentos internos limitados.",
+      "Quartos com camas e colchão adicional aparente, sem comprovação da distribuição de oito lugares."
+    ],
+    "limitacoes": [
+      "Resolução reduzida; não permite verificar capacidade exata das camas ou da garagem, nem funcionamento da água quente."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa de praia voltada à permanência no próprio imóvel, com piscina, gramado e área coletiva coberta.",
+    "experiencia_esperada": "Favorece refeições e descanso ao ar livre entre idas à praia, inclusive com opção coberta. É necessário esclarecer a acomodação completa do grupo e a água quente; a sala é menos versátil que a área externa.",
+    "principais_pontos_positivos": [
+      "Piscina e quintal arborizado",
+      "Mesa externa ampla e churrasqueira",
+      "Praia próxima",
+      "Atendimento elogiado"
+    ],
+    "principais_pontos_negativos": [
+      "Rua não asfaltada",
+      "Assentos internos limitados",
+      "Água quente indicada como indisponível",
+      "Arranjo de camas incompleto"
+    ],
+    "diferenciais": [
+      "Piscina com tenda e área externa de refeições para grupos"
+    ],
+    "divergencias": [
+      "Quatro camas anunciadas para oito, sem distribuição detalhada; imagens não comprovam a capacidade confortável de todos os leitos."
+    ],
+    "pendencias": [
+      "Confirmar arranjo das camas, duas vagas, água quente, exclusividade da piscina e taxas."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

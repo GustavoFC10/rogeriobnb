@@ -1,0 +1,171 @@
+{
+  "airbnb_id": "810683318219490354",
+  "titulo": "Casa em Pontal do Sul",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "inelegivel",
+    "motivos": [
+      "Texto complementar para 06–09/02/2027 e oito hóspedes: “Estadia mínima é de 4 dias”, com Alterar datas em vez de oferta de três noites. Incompatibilidade confirmada na captura.",
+      "Cabeçalho permite oito; campo estruturado indica dez.",
+      "Nenhum total utilizável capturado.",
+      "Estacionamento gratuito no local anunciado.",
+      "Check-in 08h–12h e checkout antes de 10h; cancelamento gratuito antes de 01/02 segundo texto capturado."
+    ],
+    "pendencias": [
+      "Confirmar se o anfitrião altera a estadia mínima; somente então verificar oferta e total para as três noites.",
+      "Confirmar duas vagas e regras integrais."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": null,
+    "por_pessoa_brl": null,
+    "origem": "desconhecido",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 8.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Os relatos descrevem acesso fácil à praia, rua principal com restaurantes e lojas, mercados e peixarias próximos e entorno tranquilo nas estadias relatadas. A restinga extensa implica algum percurso até a areia aberta, sem comprometer a conveniência documentada.",
+      "pontos_positivos": [
+        "Praia e comércio acessíveis",
+        "Relatos de tranquilidade e fácil acesso",
+        "Restaurantes, mercados e peixarias próximos"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentário de janeiro de 2026: duas quadras da restinga, rua principal próxima",
+        "Comentário de abril de 2025: poucos metros da praia e comércio próximo",
+        "Comentário de janeiro de 2024: fácil acesso à praia"
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os três dormitórios fotografados mostram camas de casal e adicionais, permitindo uma distribuição promissora para oito sem ocupar a sala. A descrição menciona só três camas de casal, enquanto o cabeçalho indica sete; a composição exata precisa ser confirmada. Relatos de ambiente arejado sustentam conforto térmico.",
+      "pontos_positivos": [
+        "Três quartos com múltiplos lugares para dormir visíveis",
+        "Ventiladores por toda a casa e relatos de boa ventilação"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: quarto 1 com cama de casal e outra parcialmente visível; quartos 2 e 3 com camas de casal e solteiro aparentes",
+        "Descrição: três camas de casal, ventiladores por toda a casa",
+        "Cabeçalho: sete camas; comentários de janeiro de 2025 e 2026 elogiam ventilação"
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha integrada parece ter bancada, fogão, geladeira e armários suficientes para refeições coletivas. Dois banheiros com box, máquina de lavar e estacionamento atendem à rotina. A ausência declarada de Wi-Fi é uma concessão pequena para o cenário.",
+      "pontos_positivos": [
+        "Cozinha organizada com superfícies e armazenamento",
+        "Dois banheiros funcionais aparentes",
+        "Máquina de lavar e estacionamento"
+      ],
+      "pontos_negativos": [
+        "Wi-Fi não oferecido"
+      ],
+      "evidencias": [
+        "Galeria: área de jantar com cozinha visível, dois banheiros com boxes",
+        "Comodidades: cozinha, louças, máquina de lavar, estacionamento; Wi-Fi indisponível",
+        "Comentário de janeiro de 2025: tudo funcionando perfeitamente"
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Sala integrada à área de refeições, com sofá em L, assentos adicionais e mesa relativamente ampla, oferece boas condições de convívio. Redes, churrasqueira e varanda externa complementam o descanso; a área de churrasqueira não está detalhada na galeria.",
+      "pontos_positivos": [
+        "Sala integrada com vários assentos",
+        "Mesa de jantar relativamente ampla",
+        "Churrasqueira, duas redes e cadeiras de praia anunciadas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: sofá em L, outros sofás e mesa; fachada com varanda e rede",
+        "Descrição: duas redes e cadeiras de praia",
+        "Destaque e comodidades: churrasqueira; comentários descrevem casa ampla"
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 8.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "A casa apresenta ambientes organizados, revestimentos aparentemente conservados e banheiros em boas condições visuais. Três relatos de diferentes estadias reforçam limpeza e organização, inclusive em 2026; o mobiliário simples não diminui esse cuidado.",
+      "pontos_positivos": [
+        "Limpeza e organização corroboradas em diferentes estadias",
+        "Banheiros e pisos com boa aparência"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: quartos arrumados, pisos cerâmicos e boxes",
+        "Comentários de janeiro de 2026, abril e janeiro de 2025: limpeza e organização elogiadas"
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 9,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "O atendimento é corroborado por cinco avaliações de diferentes anos, incluindo flexibilidade diante de imprevisto de saúde e relato de instalações funcionando. A restrição de estadia mínima está explicitamente informada, sem indicar falha de entrega.",
+      "pontos_positivos": [
+        "Atendimento gentil e flexível documentado",
+        "Histórico de funcionamento adequado e boa recepção",
+        "Restrição de estadia mínima visível"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentário de janeiro de 2026: flexibilidade no check-in diante de imprevisto",
+        "Comentários de 2025 e 2024: recepção atenciosa e funcionamento adequado",
+        "Texto complementar: cinco avaliações, anfitrião com quatro anos de hospedagem"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala",
+      "Área de jantar e cozinha",
+      "Quartos 1, 2 e 3",
+      "Banheiros 1 e 2",
+      "Exterior e varanda"
+    ],
+    "observacoes": [
+      "Sala com sofá em L e outros assentos; cozinha integrada à mesa.",
+      "Três dormitórios com camas adicionais visíveis em mais de um.",
+      "Dois banheiros com boxes; exterior arborizado e rede na varanda."
+    ],
+    "limitacoes": [
+      "Churrasqueira e estacionamento não estão detalhados nas imagens.",
+      "Quantidade e tipos exatos de todas as camas não podem ser contados com segurança."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa funcional e bem cuidada, com relatos consistentes de limpeza, boa localização e acolhimento.",
+    "experiencia_esperada": "A integração dos espaços e a facilidade de acesso à praia favorecem refeições e descanso coletivo; a configuração de camas ainda requer confirmação.",
+    "principais_pontos_positivos": [
+      "Acesso conveniente à praia e comércio",
+      "Casa arejada, limpa e funcional",
+      "Atendimento corroborado"
+    ],
+    "principais_pontos_negativos": [
+      "Wi-Fi não oferecido"
+    ],
+    "diferenciais": [
+      "Histórico consistente de hospitalidade e limpeza"
+    ],
+    "divergencias": [
+      "Capacidade estruturada 10 versus cabeçalho 8; ambos admitem o grupo.",
+      "Descrição menciona três camas de casal enquanto cabeçalho informa sete camas totais; fotos mostram camas adicionais."
+    ],
+    "pendencias": [
+      "Confirmar distribuição completa de camas, duas vagas e capacidade da mesa.",
+      "Verificar regras integrais."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

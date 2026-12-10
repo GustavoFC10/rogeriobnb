@@ -423,7 +423,41 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa voltada à contemplação da baía, com boa estrutura de convivência e cozinha, mas acesso terrestre trabalhoso e descanso com improvisações.",
+        "scores": {
+          "localizacao_entorno": 4.5,
+          "acomodacao_descanso": 4.5,
+          "infraestrutura_praticidade": 7,
+          "convivencia_lazer": 8.5,
+          "conservacao_limpeza": 7,
+          "confiabilidade_hospedagem": 9
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "41914103",
+          "rank_base": "prata",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 6.51,
+          "pontuacao_considerando_preco": 6.51,
+          "pontuacao_qualidade": 6.6,
+          "qualidade_sem_preco": 6.6,
+          "preco_por_pessoa": 285.88,
+          "ajuste_preco_aplicado": -0.09,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [
+            "Condições mínimas do Prata não atendidas: acomodacao_descanso."
+          ],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "24133249",
@@ -590,7 +624,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa térrea espaçosa e bem estruturada para refeições e convivência; a adequação ao foco de praia precisa ser confirmada.",
+        "scores": {
+          "localizacao_entorno": 5.5,
+          "acomodacao_descanso": 7.5,
+          "infraestrutura_praticidade": 7.5,
+          "convivencia_lazer": 8,
+          "conservacao_limpeza": 7.5,
+          "confiabilidade_hospedagem": 7.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1297335821459121023",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 7.37,
+          "pontuacao_considerando_preco": 7.37,
+          "pontuacao_qualidade": 7.33,
+          "qualidade_sem_preco": 7.33,
+          "preco_por_pessoa": 262.5,
+          "ajuste_preco_aplicado": 0.04,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "21622731",
@@ -1017,7 +1083,45 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "inelegivel",
+        "summary": "Casa funcional e bem cuidada, com relatos consistentes de limpeza, boa localização e acolhimento.",
+        "scores": {
+          "localizacao_entorno": 8.5,
+          "acomodacao_descanso": 7.5,
+          "infraestrutura_praticidade": 7.5,
+          "convivencia_lazer": 7.5,
+          "conservacao_limpeza": 8.5,
+          "confiabilidade_hospedagem": 9
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "810683318219490354",
+          "rank_base": "ouro",
+          "rank": null,
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": null,
+          "pontuacao_considerando_preco": null,
+          "pontuacao_qualidade": 7.83,
+          "qualidade_sem_preco": 7.83,
+          "preco_por_pessoa": null,
+          "ajuste_preco_aplicado": null,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [
+            "Imóvel inelegível para a viagem.",
+            "Sem Wi-Fi."
+          ],
+          "pendencias": [
+            "Confirmar condições de elegibilidade.",
+            "Confirmar preço da estadia."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "39527300",
@@ -1367,7 +1471,43 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Apartamento residencial que funciona mais como base de deslocamento do que como lugar de convivência para oito.",
+        "scores": {
+          "localizacao_entorno": 4,
+          "acomodacao_descanso": 3,
+          "infraestrutura_praticidade": 3,
+          "convivencia_lazer": 3.5,
+          "conservacao_limpeza": 3.5,
+          "confiabilidade_hospedagem": 3.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "986712139222369522",
+          "rank_base": "ferro",
+          "rank": "ferro",
+          "rank_qualitativo": "ferro",
+          "pontuacao_geral": 4.11,
+          "pontuacao_considerando_preco": 4.11,
+          "pontuacao_qualidade": 3.35,
+          "qualidade_sem_preco": 3.35,
+          "preco_por_pessoa": 133.88,
+          "ajuste_preco_aplicado": 0.76,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [
+            "Estrutura e conforto insuficientes.",
+            "Acomodação inadequada para o grupo.",
+            "Confiabilidade muito baixa."
+          ],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1673886405517730257",
@@ -1727,7 +1867,41 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa rústica de forte vocação para convivência e natureza, com cozinha bem equipada, mas restrições importantes de infraestrutura insular e descanso.",
+        "scores": {
+          "localizacao_entorno": 6.5,
+          "acomodacao_descanso": 4.5,
+          "infraestrutura_praticidade": 5,
+          "convivencia_lazer": 9,
+          "conservacao_limpeza": 8.5,
+          "confiabilidade_hospedagem": 9
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "23161896",
+          "rank_base": "prata",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 6.02,
+          "pontuacao_considerando_preco": 6.02,
+          "pontuacao_qualidade": 6.67,
+          "qualidade_sem_preco": 6.67,
+          "preco_por_pessoa": 388.75,
+          "ajuste_preco_aplicado": -0.66,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [
+            "Condições mínimas do Prata não atendidas: infraestrutura_praticidade, acomodacao_descanso."
+          ],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1532002834977528933",
@@ -1860,7 +2034,42 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "potencialmente_elegivel",
+        "summary": "Casa térrea com quintais e áreas cobertas, adequada a uma estadia centrada em convívio tranquilo, refeições e descanso em três quartos.",
+        "scores": {
+          "localizacao_entorno": 6,
+          "acomodacao_descanso": 7.5,
+          "infraestrutura_praticidade": 6.5,
+          "convivencia_lazer": 8,
+          "conservacao_limpeza": 7,
+          "confiabilidade_hospedagem": 8
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "780329508517596218",
+          "rank_base": "prata",
+          "rank": "bronze",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 6.37,
+          "pontuacao_considerando_preco": 6.37,
+          "pontuacao_qualidade": 7.13,
+          "qualidade_sem_preco": 7.13,
+          "preco_por_pessoa": 406.25,
+          "ajuste_preco_aplicado": -0.76,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [
+            "Confirmar condições de elegibilidade.",
+            "Confirmar preço da estadia."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "822250096483236020",
@@ -2293,7 +2502,42 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "potencialmente_elegivel",
+        "summary": "Casa bem cuidada com boa capacidade de dormir e áreas sociais variadas, cujo principal gargalo é o banheiro único.",
+        "scores": {
+          "localizacao_entorno": 7.5,
+          "acomodacao_descanso": 7,
+          "infraestrutura_praticidade": 6,
+          "convivencia_lazer": 7.5,
+          "conservacao_limpeza": 9,
+          "confiabilidade_hospedagem": 9
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1600854862667884217",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 7.55,
+          "pontuacao_considerando_preco": 7.55,
+          "pontuacao_qualidade": 7.25,
+          "qualidade_sem_preco": 7.25,
+          "preco_por_pessoa": 215.25,
+          "ajuste_preco_aplicado": 0.3,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [
+            "Confirmar condições de elegibilidade.",
+            "Confirmar preço da estadia."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1580704664284044892",
@@ -2391,7 +2635,45 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "inelegivel",
+        "summary": "Casa de praia com estrutura coletiva muito atrativa e dormitórios básicos.",
+        "scores": {
+          "localizacao_entorno": 8,
+          "acomodacao_descanso": 6.5,
+          "infraestrutura_praticidade": 7,
+          "convivencia_lazer": 9,
+          "conservacao_limpeza": 8,
+          "confiabilidade_hospedagem": 8
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1328510458044845504",
+          "rank_base": "ouro",
+          "rank": null,
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": null,
+          "pontuacao_considerando_preco": null,
+          "pontuacao_qualidade": 7.7,
+          "qualidade_sem_preco": 7.7,
+          "preco_por_pessoa": null,
+          "ajuste_preco_aplicado": null,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [
+            "Imóvel inelegível para a viagem.",
+            "Não atende aos requisitos de qualidade do Ouro."
+          ],
+          "pendencias": [
+            "Confirmar condições de elegibilidade.",
+            "Confirmar preço da estadia."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1510431897563766907",
@@ -2423,7 +2705,44 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "inelegivel",
+        "summary": "Casa com piscina, climatização e boa localização, com estrutura favorável ao descanso e às refeições coletivas.",
+        "scores": {
+          "localizacao_entorno": 8,
+          "acomodacao_descanso": 7.5,
+          "infraestrutura_praticidade": 7.5,
+          "convivencia_lazer": 8,
+          "conservacao_limpeza": 8.5,
+          "confiabilidade_hospedagem": 8.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1510431897563766907",
+          "rank_base": "ouro",
+          "rank": null,
+          "rank_qualitativo": "ouro",
+          "pontuacao_geral": null,
+          "pontuacao_considerando_preco": null,
+          "pontuacao_qualidade": 7.85,
+          "qualidade_sem_preco": 7.85,
+          "preco_por_pessoa": null,
+          "ajuste_preco_aplicado": null,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [
+            "Imóvel inelegível para a viagem."
+          ],
+          "pendencias": [
+            "Confirmar condições de elegibilidade.",
+            "Confirmar preço da estadia."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "41686504",
@@ -2886,7 +3205,42 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "potencialmente_elegivel",
+        "summary": "Casa voltada à convivência e ao lazer doméstico, com distribuição promissora dos dormitórios e área externa elogiada, mas detalhes essenciais ainda precisam de confirmação.",
+        "scores": {
+          "localizacao_entorno": 6.5,
+          "acomodacao_descanso": 7,
+          "infraestrutura_praticidade": 6,
+          "convivencia_lazer": 8,
+          "conservacao_limpeza": 6.5,
+          "confiabilidade_hospedagem": 7.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1659582664662118118",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 6.73,
+          "pontuacao_considerando_preco": 6.73,
+          "pontuacao_qualidade": 6.9,
+          "qualidade_sem_preco": 6.9,
+          "preco_por_pessoa": 300,
+          "ajuste_preco_aplicado": -0.17,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [
+            "Confirmar condições de elegibilidade.",
+            "Confirmar preço da estadia."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "40004247",
@@ -3245,7 +3599,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa de praia com área externa bem concebida, quartos climatizados e gargalo de banheiro para oito.",
+        "scores": {
+          "localizacao_entorno": 7.5,
+          "acomodacao_descanso": 6.5,
+          "infraestrutura_praticidade": 6,
+          "convivencia_lazer": 8,
+          "conservacao_limpeza": 8,
+          "confiabilidade_hospedagem": 8.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1094347041764369685",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 6.45,
+          "pontuacao_considerando_preco": 6.45,
+          "pontuacao_qualidade": 7.15,
+          "qualidade_sem_preco": 7.15,
+          "preco_por_pessoa": 396.25,
+          "ajuste_preco_aplicado": -0.7,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1363917127018467981",
@@ -3277,7 +3663,42 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "potencialmente_elegivel",
+        "summary": "Casa de praia voltada à permanência no próprio imóvel, com piscina, gramado e área coletiva coberta.",
+        "scores": {
+          "localizacao_entorno": 7,
+          "acomodacao_descanso": 6,
+          "infraestrutura_praticidade": 7,
+          "convivencia_lazer": 8.5,
+          "conservacao_limpeza": 7.5,
+          "confiabilidade_hospedagem": 8.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1363917127018467981",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 6.64,
+          "pontuacao_considerando_preco": 6.64,
+          "pontuacao_qualidade": 7.3,
+          "qualidade_sem_preco": 7.3,
+          "preco_por_pessoa": 388.75,
+          "ajuste_preco_aplicado": -0.66,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [
+            "Confirmar condições de elegibilidade.",
+            "Confirmar preço da estadia."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1165982207856653781",
@@ -3633,7 +4054,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Sobrado com boa distribuição de dormitórios e piscina convidativa, mas com detalhes essenciais de uso ainda pouco demonstrados.",
+        "scores": {
+          "localizacao_entorno": 7,
+          "acomodacao_descanso": 7,
+          "infraestrutura_praticidade": 6,
+          "convivencia_lazer": 7.5,
+          "conservacao_limpeza": 7,
+          "confiabilidade_hospedagem": 7.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "47301911",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 6.55,
+          "pontuacao_considerando_preco": 6.55,
+          "pontuacao_qualidade": 6.9,
+          "qualidade_sem_preco": 6.9,
+          "preco_por_pessoa": 333.75,
+          "ajuste_preco_aplicado": -0.35,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1567978239046109734",
@@ -3698,7 +4151,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa simples com espaço externo útil e boa reputação de atendimento.",
+        "scores": {
+          "localizacao_entorno": 5.5,
+          "acomodacao_descanso": 6,
+          "infraestrutura_praticidade": 6,
+          "convivencia_lazer": 7,
+          "conservacao_limpeza": 8,
+          "confiabilidade_hospedagem": 8.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1341271603604005184",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 7.09,
+          "pontuacao_considerando_preco": 7.09,
+          "pontuacao_qualidade": 6.5,
+          "qualidade_sem_preco": 6.5,
+          "preco_por_pessoa": 164.63,
+          "ajuste_preco_aplicado": 0.59,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1640910954136879412",
@@ -3984,7 +4469,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa de praia com localização costeira atraente, mas com histórico concreto de problemas de manutenção e entrega.",
+        "scores": {
+          "localizacao_entorno": 8,
+          "acomodacao_descanso": 6,
+          "infraestrutura_praticidade": 4.5,
+          "convivencia_lazer": 6.5,
+          "conservacao_limpeza": 5.5,
+          "confiabilidade_hospedagem": 5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1593664406679537740",
+          "rank_base": "bronze",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 5.76,
+          "pontuacao_considerando_preco": 5.76,
+          "pontuacao_qualidade": 5.95,
+          "qualidade_sem_preco": 5.95,
+          "preco_por_pessoa": 304.75,
+          "ajuste_preco_aplicado": -0.19,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1703885255543117334",
@@ -4019,7 +4536,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Chalé com proposta marcante de permanência no imóvel, dormitórios separados e infraestrutura detalhada para refeições e lazer.",
+        "scores": {
+          "localizacao_entorno": 7,
+          "acomodacao_descanso": 8,
+          "infraestrutura_praticidade": 8.5,
+          "convivencia_lazer": 9,
+          "conservacao_limpeza": 7,
+          "confiabilidade_hospedagem": 6.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1703885255543117334",
+          "rank_base": "ouro",
+          "rank": "ouro",
+          "rank_qualitativo": "ouro",
+          "pontuacao_geral": 7.85,
+          "pontuacao_considerando_preco": 7.85,
+          "pontuacao_qualidade": 8.05,
+          "qualidade_sem_preco": 8.05,
+          "preco_por_pessoa": 306,
+          "ajuste_preco_aplicado": -0.2,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1557434547079015774",
@@ -4548,7 +5097,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa próxima à praia e ao comércio, com edícula útil para refeições e descanso.",
+        "scores": {
+          "localizacao_entorno": 8.5,
+          "acomodacao_descanso": 6.5,
+          "infraestrutura_praticidade": 6.5,
+          "convivencia_lazer": 8,
+          "conservacao_limpeza": 7,
+          "confiabilidade_hospedagem": 8
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1331884470656422832",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 7.5,
+          "pontuacao_considerando_preco": 7.5,
+          "pontuacao_qualidade": 7.3,
+          "qualidade_sem_preco": 7.3,
+          "preco_por_pessoa": 234.38,
+          "ajuste_preco_aplicado": 0.2,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1567701484936823921",
@@ -4642,7 +5223,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa de praia simples com acesso muito conveniente ao mar e estrutura doméstica funcional.",
+        "scores": {
+          "localizacao_entorno": 8.5,
+          "acomodacao_descanso": 6,
+          "infraestrutura_praticidade": 7,
+          "convivencia_lazer": 6.5,
+          "conservacao_limpeza": 6.5,
+          "confiabilidade_hospedagem": 7.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "31688532",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 6.66,
+          "pontuacao_considerando_preco": 6.66,
+          "pontuacao_qualidade": 6.88,
+          "qualidade_sem_preco": 6.88,
+          "preco_por_pessoa": 309.25,
+          "ajuste_preco_aplicado": -0.22,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1836293575480429388",
@@ -4734,7 +5347,41 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa bem localizada e equipada, com conservação favorável e limitações concretas de acomodação para oito.",
+        "scores": {
+          "localizacao_entorno": 8.5,
+          "acomodacao_descanso": 4.5,
+          "infraestrutura_praticidade": 7,
+          "convivencia_lazer": 6,
+          "conservacao_limpeza": 8,
+          "confiabilidade_hospedagem": 8
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1018701487305189128",
+          "rank_base": "prata",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 6.74,
+          "pontuacao_considerando_preco": 6.74,
+          "pontuacao_qualidade": 6.63,
+          "qualidade_sem_preco": 6.63,
+          "preco_por_pessoa": 249.5,
+          "ajuste_preco_aplicado": 0.11,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [
+            "Condições mínimas do Prata não atendidas: acomodacao_descanso."
+          ],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1048774194299771927",
@@ -4765,7 +5412,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa com recursos domésticos e climatização promissores para oito, com área de refeições coletiva; distância efetiva da praia e distribuição dos dormitórios permanecem incertas.",
+        "scores": {
+          "localizacao_entorno": 6,
+          "acomodacao_descanso": 7,
+          "infraestrutura_praticidade": 7,
+          "convivencia_lazer": 6.5,
+          "conservacao_limpeza": 7.5,
+          "confiabilidade_hospedagem": 7
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1048774194299771927",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 6.99,
+          "pontuacao_considerando_preco": 6.99,
+          "pontuacao_qualidade": 6.78,
+          "qualidade_sem_preco": 6.78,
+          "preco_por_pessoa": 231.25,
+          "ajuste_preco_aplicado": 0.22,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "731182218926703564",
@@ -5124,7 +5803,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Sobrado bem situado para fazer a rotina de praia e comércio a pé, com três dormitórios e cozinha equipada.",
+        "scores": {
+          "localizacao_entorno": 8.5,
+          "acomodacao_descanso": 7,
+          "infraestrutura_praticidade": 6,
+          "convivencia_lazer": 5.5,
+          "conservacao_limpeza": 6.5,
+          "confiabilidade_hospedagem": 7
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1569757535947177096",
+          "rank_base": "prata",
+          "rank": "bronze",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 6.15,
+          "pontuacao_considerando_preco": 6.15,
+          "pontuacao_qualidade": 6.55,
+          "qualidade_sem_preco": 6.55,
+          "preco_por_pessoa": 341.5,
+          "ajuste_preco_aplicado": -0.4,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1542097035846552408",
@@ -5191,7 +5902,42 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "potencialmente_elegivel",
+        "summary": "Casa bem cuidada, próxima da praia, com boa estrutura doméstica e área privativa para convívio.",
+        "scores": {
+          "localizacao_entorno": 8,
+          "acomodacao_descanso": 7,
+          "infraestrutura_praticidade": 7.5,
+          "convivencia_lazer": 7,
+          "conservacao_limpeza": 8.5,
+          "confiabilidade_hospedagem": 8
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1279809014544362055",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 6.9,
+          "pontuacao_considerando_preco": 6.9,
+          "pontuacao_qualidade": 7.47,
+          "qualidade_sem_preco": 7.47,
+          "preco_por_pessoa": 374,
+          "ajuste_preco_aplicado": -0.58,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [
+            "Confirmar condições de elegibilidade.",
+            "Confirmar preço da estadia."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1836298607075743320",
@@ -5255,7 +6001,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa residencial com boa varanda e cozinha equipada, mas com concessões para dormir oito.",
+        "scores": {
+          "localizacao_entorno": 7.5,
+          "acomodacao_descanso": 5.5,
+          "infraestrutura_praticidade": 6.5,
+          "convivencia_lazer": 7,
+          "conservacao_limpeza": 9,
+          "confiabilidade_hospedagem": 9
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1562518467951375745",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 6.58,
+          "pontuacao_considerando_preco": 6.58,
+          "pontuacao_qualidade": 6.95,
+          "qualidade_sem_preco": 6.95,
+          "preco_por_pessoa": 337.5,
+          "ajuste_preco_aplicado": -0.38,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1565492375945664764",
@@ -5380,7 +6158,41 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa simples com acesso conveniente à praia e espaço externo útil, mas estrutura interna pouco documentada.",
+        "scores": {
+          "localizacao_entorno": 8,
+          "acomodacao_descanso": 5,
+          "infraestrutura_praticidade": 5.5,
+          "convivencia_lazer": 5.5,
+          "conservacao_limpeza": 7,
+          "confiabilidade_hospedagem": 7.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "53695798",
+          "rank_base": "bronze",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 6.42,
+          "pontuacao_considerando_preco": 6.42,
+          "pontuacao_qualidade": 6.03,
+          "qualidade_sem_preco": 6.03,
+          "preco_por_pessoa": 198.13,
+          "ajuste_preco_aplicado": 0.4,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [
+            "Condições mínimas do Prata não atendidas: acomodacao_descanso."
+          ],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1809723771703021683",
@@ -5611,7 +6423,41 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa térrea com boa perspectiva de acesso à praia e comércio, cozinha equipada e espaços externos úteis.",
+        "scores": {
+          "localizacao_entorno": 8,
+          "acomodacao_descanso": 5,
+          "infraestrutura_praticidade": 7,
+          "convivencia_lazer": 7,
+          "conservacao_limpeza": 6.5,
+          "confiabilidade_hospedagem": 7
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1004985141920348124",
+          "rank_base": "prata",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 6.74,
+          "pontuacao_considerando_preco": 6.74,
+          "pontuacao_qualidade": 6.7,
+          "qualidade_sem_preco": 6.7,
+          "preco_por_pessoa": 262.75,
+          "ajuste_preco_aplicado": 0.04,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [
+            "Condições mínimas do Prata não atendidas: acomodacao_descanso."
+          ],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1492129528867910333",
@@ -5640,7 +6486,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa de praia básica com localização favorável e histórico de atendimento consistente, adequada para uma rotina centrada em praia e refeições simples.",
+        "scores": {
+          "localizacao_entorno": 8,
+          "acomodacao_descanso": 6,
+          "infraestrutura_praticidade": 5.5,
+          "convivencia_lazer": 5.5,
+          "conservacao_limpeza": 6.5,
+          "confiabilidade_hospedagem": 8
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1492129528867910333",
+          "rank_base": "bronze",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 6.35,
+          "pontuacao_considerando_preco": 6.35,
+          "pontuacao_qualidade": 6.2,
+          "qualidade_sem_preco": 6.2,
+          "preco_por_pessoa": 243.75,
+          "ajuste_preco_aplicado": 0.15,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1593666384171541592",
@@ -5671,7 +6549,44 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "potencialmente_elegivel",
+        "summary": "A distribuição em quatro suítes e a piscina são atraentes para o grupo, mas há ressalvas graves e recentes de funcionamento e cumprimento da estadia.",
+        "scores": {
+          "localizacao_entorno": 5.5,
+          "acomodacao_descanso": 6,
+          "infraestrutura_praticidade": 3.5,
+          "convivencia_lazer": 6,
+          "conservacao_limpeza": 4,
+          "confiabilidade_hospedagem": 4
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1593666384171541592",
+          "rank_base": "bronze",
+          "rank": "ferro",
+          "rank_qualitativo": "ferro",
+          "pontuacao_geral": 4.56,
+          "pontuacao_considerando_preco": 4.56,
+          "pontuacao_qualidade": 5,
+          "qualidade_sem_preco": 5,
+          "preco_por_pessoa": 350,
+          "ajuste_preco_aplicado": -0.44,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [
+            "Estrutura e conforto insuficientes.",
+            "Confiabilidade muito baixa."
+          ],
+          "pendencias": [
+            "Confirmar condições de elegibilidade."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1363758434307984115",
@@ -5701,7 +6616,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa funcional para praia, refeições coletivas e descanso, com boa localização documentada.",
+        "scores": {
+          "localizacao_entorno": 8.5,
+          "acomodacao_descanso": 6.5,
+          "infraestrutura_praticidade": 6.5,
+          "convivencia_lazer": 7,
+          "conservacao_limpeza": 7.5,
+          "confiabilidade_hospedagem": 7.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1363758434307984115",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 7.15,
+          "pontuacao_considerando_preco": 7.15,
+          "pontuacao_qualidade": 7.08,
+          "qualidade_sem_preco": 7.08,
+          "preco_por_pessoa": 256.25,
+          "ajuste_preco_aplicado": 0.08,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "40842538",
@@ -5792,7 +6739,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa de configuração ampla, com quatro dormitórios e quatro banheiros declarados e estrutura promissora para cozinhar e reunir o grupo.",
+        "scores": {
+          "localizacao_entorno": 7.5,
+          "acomodacao_descanso": 7.5,
+          "infraestrutura_praticidade": 8,
+          "convivencia_lazer": 7.5,
+          "conservacao_limpeza": 6.5,
+          "confiabilidade_hospedagem": 6.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "48044890",
+          "rank_base": "prata",
+          "rank": "ouro",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 7.72,
+          "pontuacao_considerando_preco": 7.72,
+          "pontuacao_qualidade": 7.47,
+          "qualidade_sem_preco": 7.47,
+          "preco_por_pessoa": 225,
+          "ajuste_preco_aplicado": 0.25,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1590687816056113860",
@@ -5822,7 +6801,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Sobrado de praia com boa configuração anunciada para um grupo de oito e alternativas de descanso em áreas cobertas.",
+        "scores": {
+          "localizacao_entorno": 8,
+          "acomodacao_descanso": 7.5,
+          "infraestrutura_praticidade": 7.5,
+          "convivencia_lazer": 7.5,
+          "conservacao_limpeza": 7,
+          "confiabilidade_hospedagem": 6.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1590687816056113860",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 7.4,
+          "pontuacao_considerando_preco": 7.4,
+          "pontuacao_qualidade": 7.47,
+          "qualidade_sem_preco": 7.47,
+          "preco_por_pessoa": 283.38,
+          "ajuste_preco_aplicado": -0.07,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1836295892841682819",
@@ -6077,7 +7088,42 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "potencialmente_elegivel",
+        "summary": "Kitnet em pousada bem localizada e climatizada, funcional para dormir e ir à praia, com concessões importantes de espaço e infraestrutura coletiva.",
+        "scores": {
+          "localizacao_entorno": 8.5,
+          "acomodacao_descanso": 5.5,
+          "infraestrutura_praticidade": 4.5,
+          "convivencia_lazer": 4.5,
+          "conservacao_limpeza": 7.5,
+          "confiabilidade_hospedagem": 8
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "929789057454101365",
+          "rank_base": "bronze",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 5.96,
+          "pontuacao_considerando_preco": 5.96,
+          "pontuacao_qualidade": 5.78,
+          "qualidade_sem_preco": 5.78,
+          "preco_por_pessoa": 236.25,
+          "ajuste_preco_aplicado": 0.19,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [
+            "Confirmar condições de elegibilidade.",
+            "Confirmar preço da estadia."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1821735828969173309",
@@ -6230,7 +7276,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa acolhedora com cozinha equipada, quintal e boa corroboração de limpeza e atendimento.",
+        "scores": {
+          "localizacao_entorno": 7.5,
+          "acomodacao_descanso": 6.5,
+          "infraestrutura_praticidade": 8,
+          "convivencia_lazer": 7.5,
+          "conservacao_limpeza": 8,
+          "confiabilidade_hospedagem": 8
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1315345783258419035",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 7.12,
+          "pontuacao_considerando_preco": 7.12,
+          "pontuacao_qualidade": 7.5,
+          "qualidade_sem_preco": 7.5,
+          "preco_por_pessoa": 339,
+          "ajuste_preco_aplicado": -0.38,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1834829027166393467",
@@ -6291,7 +7369,42 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "potencialmente_elegivel",
+        "summary": "Casa de praia com quatro quartos, dois banheiros e quintal funcional para convívio.",
+        "scores": {
+          "localizacao_entorno": 7.5,
+          "acomodacao_descanso": 7.5,
+          "infraestrutura_praticidade": 7,
+          "convivencia_lazer": 7.5,
+          "conservacao_limpeza": 6.5,
+          "confiabilidade_hospedagem": 7
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1824751259481114644",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 6.94,
+          "pontuacao_considerando_preco": 6.94,
+          "pontuacao_qualidade": 7.25,
+          "qualidade_sem_preco": 7.25,
+          "preco_por_pessoa": 325,
+          "ajuste_preco_aplicado": -0.31,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [
+            "Confirmar condições de elegibilidade.",
+            "Confirmar preço da estadia."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1363046654979990750",
@@ -6321,7 +7434,44 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "potencialmente_elegivel",
+        "summary": "Sobrado próximo da praia com boa logística de banheiros e estacionamento declarados, mas com lacuna relevante na acomodação do oitavo hóspede.",
+        "scores": {
+          "localizacao_entorno": 7.5,
+          "acomodacao_descanso": 4.5,
+          "infraestrutura_praticidade": 6.5,
+          "convivencia_lazer": 5.5,
+          "conservacao_limpeza": 7.5,
+          "confiabilidade_hospedagem": 8
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1363046654979990750",
+          "rank_base": "bronze",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 6.63,
+          "pontuacao_considerando_preco": 6.63,
+          "pontuacao_qualidade": 6.17,
+          "qualidade_sem_preco": 6.17,
+          "preco_por_pessoa": 188,
+          "ajuste_preco_aplicado": 0.46,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [
+            "Condições mínimas do Prata não atendidas: acomodacao_descanso."
+          ],
+          "pendencias": [
+            "Confirmar condições de elegibilidade.",
+            "Confirmar preço da estadia."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1664464801923839744",
@@ -6594,7 +7744,42 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "potencialmente_elegivel",
+        "summary": "Casa de estrutura simples, com destaque para a área coberta de convivência e acesso à praia principalmente de carro.",
+        "scores": {
+          "localizacao_entorno": 5.5,
+          "acomodacao_descanso": 5.5,
+          "infraestrutura_praticidade": 5.5,
+          "convivencia_lazer": 7,
+          "conservacao_limpeza": 5.5,
+          "confiabilidade_hospedagem": 7.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1551485549057768524",
+          "rank_base": "bronze",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 6.26,
+          "pontuacao_considerando_preco": 6.26,
+          "pontuacao_qualidade": 5.97,
+          "qualidade_sem_preco": 5.97,
+          "preco_por_pessoa": 219,
+          "ajuste_preco_aplicado": 0.28,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [
+            "Confirmar condições de elegibilidade.",
+            "Confirmar preço da estadia."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1578568014921035123",
@@ -6745,7 +7930,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Sobrado funcional para refeições e banhos, com praia próxima e distribuição de camas que ocupa parte da sala.",
+        "scores": {
+          "localizacao_entorno": 7,
+          "acomodacao_descanso": 6,
+          "infraestrutura_praticidade": 7.5,
+          "convivencia_lazer": 6.5,
+          "conservacao_limpeza": 7.5,
+          "confiabilidade_hospedagem": 8
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1548911162028832076",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 7.08,
+          "pontuacao_considerando_preco": 7.08,
+          "pontuacao_qualidade": 6.9,
+          "qualidade_sem_preco": 6.9,
+          "preco_por_pessoa": 237.5,
+          "ajuste_preco_aplicado": 0.18,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "812285719252160188",
@@ -7556,7 +8773,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa funcional para oito, com distribuição de dormitórios e banheiros particularmente conveniente.",
+        "scores": {
+          "localizacao_entorno": 6,
+          "acomodacao_descanso": 7.5,
+          "infraestrutura_praticidade": 7,
+          "convivencia_lazer": 7,
+          "conservacao_limpeza": 7,
+          "confiabilidade_hospedagem": 8
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "552308736907726467",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 6.8,
+          "pontuacao_considerando_preco": 6.8,
+          "pontuacao_qualidade": 7,
+          "qualidade_sem_preco": 7,
+          "preco_por_pessoa": 306.25,
+          "ajuste_preco_aplicado": -0.2,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1831557826350027892",
@@ -7740,7 +8989,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa de praia básica com boa capacidade operacional, espaço coberto e concessões de conforto.",
+        "scores": {
+          "localizacao_entorno": 6,
+          "acomodacao_descanso": 6,
+          "infraestrutura_praticidade": 7,
+          "convivencia_lazer": 6.5,
+          "conservacao_limpeza": 6,
+          "confiabilidade_hospedagem": 7
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1589099192654279355",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 7.04,
+          "pontuacao_considerando_preco": 7.04,
+          "pontuacao_qualidade": 6.42,
+          "qualidade_sem_preco": 6.42,
+          "preco_por_pessoa": 158.88,
+          "ajuste_preco_aplicado": 0.62,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1830650432006951660",
@@ -8079,7 +9360,42 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "potencialmente_elegivel",
+        "summary": "Casa espaçosa voltada à convivência, com acesso conveniente à praia e estrutura cotidiana útil para oito.",
+        "scores": {
+          "localizacao_entorno": 8,
+          "acomodacao_descanso": 7,
+          "infraestrutura_praticidade": 7,
+          "convivencia_lazer": 8,
+          "conservacao_limpeza": 6.5,
+          "confiabilidade_hospedagem": 7.5
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "1007928404950762666",
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 7.1,
+          "pontuacao_considerando_preco": 7.1,
+          "pontuacao_qualidade": 7.38,
+          "qualidade_sem_preco": 7.38,
+          "preco_por_pessoa": 318.75,
+          "ajuste_preco_aplicado": -0.27,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [
+            "Confirmar condições de elegibilidade.",
+            "Confirmar preço da estadia."
+          ],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1619095534842487985",
@@ -9292,7 +10608,39 @@
       },
       "specialCases": [],
       "collectedAt": null,
-      "evaluation": null
+      "evaluation": {
+        "eligibility": "elegivel_na_captura",
+        "summary": "Casa próxima à praia, com áreas sociais variadas e cozinha funcional, mas com pendências de manutenção e distribuição do descanso.",
+        "scores": {
+          "localizacao_entorno": 8,
+          "acomodacao_descanso": 6,
+          "infraestrutura_praticidade": 6.5,
+          "convivencia_lazer": 7,
+          "conservacao_limpeza": 5.5,
+          "confiabilidade_hospedagem": 7
+        },
+        "classification": {
+          "algoritmo_version": "2.0.0",
+          "airbnb_id": "851218551891107617",
+          "rank_base": "prata",
+          "rank": "bronze",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 6.32,
+          "pontuacao_considerando_preco": 6.32,
+          "pontuacao_qualidade": 6.67,
+          "qualidade_sem_preco": 6.67,
+          "preco_por_pessoa": 333.75,
+          "ajuste_preco_aplicado": -0.35,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
+          "qualidade_classificavel": true,
+          "oferta_anomala": false,
+          "provisorio": true,
+          "motivos": [],
+          "pendencias": [],
+          "alertas": []
+        }
+      }
     },
     {
       "id": "1626235789708545548",

@@ -1,0 +1,168 @@
+{
+  "airbnb_id": "1703885255543117334",
+  "titulo": "Rancho da praia - Matinhos",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Total de R$ 2.448 para oito hóspedes, 06–09/02/2027, botão Reservar; nenhuma taxa adicional obrigatória identificada.",
+      "Cabeçalho admite oito.",
+      "Duas vagas gratuitas em garagem expressamente anunciadas.",
+      "Check-in depois das 14h; checkout antes das 10h, self check-in por cofre de chaves; cancelamento gratuito antes de 05/02."
+    ],
+    "pendencias": [
+      "Confirmar regras integrais, detalhamento de taxas e eventuais condições de uso da piscina/hidromassagem."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2448,
+    "por_pessoa_brl": 306,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A descrição situa o chalé a cinco minutos da praia e perto de supermercados, padarias e farmácias, além de passeios como cachoeira e parque aquático. O modo de deslocamento desses tempos não é informado; não se pode afirmar acesso pedestre fácil à praia.",
+      "pontos_positivos": [
+        "Serviços essenciais próximos segundo descrição",
+        "Passeios opcionais mencionados",
+        "Bairro tranquilo segundo anúncio"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: cinco minutos da praia mais próxima, próximo à rodoviária e comércios",
+        "Texto complementar: destaque de bairro, PR-508, parque aquático e cachoeira a dez minutos declarados"
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Quatro quartos com duas camas queen, uma de casal e duas de solteiro fornecem oito lugares sem recorrer ao sofá-cama, favorecendo a separação do descanso. O anúncio informa ar-condicionado no ático e outros recursos de climatização, mas não a cobertura de todos os dormitórios.",
+      "pontos_positivos": [
+        "Oito lugares em camas nos quatro dormitórios",
+        "Sofá-cama adicional desnecessário para a configuração básica",
+        "Climatização e ventiladores anunciados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição e seção Onde você vai dormir: duas queen, uma casal, duas solteiro e sofá-cama na sala",
+        "Descrição: ático com ar-condicionado; comodidades: split, ventiladores",
+        "Galeria muito reduzida: imagens de camas em ambientes distintos e escada"
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O inventário de cozinha é especialmente útil para refeições de oito: cooktops, bancada, geladeira, freezer, panelas e utensílios variados. Dois banheiros, água quente, Wi-Fi e duas vagas resolvem boa parte da rotina. A lavadora aparece como oferecida na descrição e não oferecida na lista; não foi contada como confirmada.",
+      "pontos_positivos": [
+        "Cozinha com bancada, equipamentos e utensílios detalhados",
+        "Dois banheiros e água quente anunciada",
+        "Duas vagas gratuitas em garagem, Wi-Fi e varal"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral: inventário de cozinha e lavanderia",
+        "Comodidades: duas vagas, água quente, Wi-Fi; máquina de lavar indisponível",
+        "Galeria reduzida: imagens de cozinha e bancada, escada aparente"
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 9,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O conjunto de piscina privativa, quintal cercado, área gourmet, mesas de madeira, fogueira, rede, jogos e duas salas oferece alternativas de permanência muito superiores à simples hospedagem de praia. A galeria corrobora piscina e jardim em linhas gerais, mas não comprova capacidade simultânea de assentos ou cobertura da piscina para chuva.",
+      "pontos_positivos": [
+        "Piscina e hidromassagem privativas anunciadas",
+        "Jardim com fogueira, rede, espreguiçadeiras e ombrelones",
+        "Área gourmet, mesas e duas salas; livros e jogo"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral: área gourmet, duas mesas, duas salas, jardim, fogueira e inventário de lazer",
+        "Comodidades: piscina privativa 24h, jacuzzi privativa, quintal cercado, churrasqueira e jantar externo",
+        "Galeria ampliada: piscina azul, vegetação, área externa e iluminação/fogueira aparentes"
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O material visual sugere ambientes decorados e arrumados e jardim cuidado, mas a miniaturização impede examinar superfícies, umidade e estado dos equipamentos. A ausência de avaliações não representa má limpeza; a nota se limita ao aspecto geral observável.",
+      "pontos_positivos": [
+        "Apresentação geral organizada e jardim aparentemente cuidado"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria reduzida e ampliada: camas arrumadas, ambientes mobiliados e vegetação",
+        "Texto complementar: sem avaliações"
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O inventário detalhado, regras de acesso e resposta anunciada de 100% dão uma base razoável de transparência. Há divergência concreta sobre lavadora e classificação da piscina como interna em contraste com a aparência externa; a cobertura visual não permite resolver. Não há histórico de entrega para corroborar o conjunto.",
+      "pontos_positivos": [
+        "Inventário explícito por ambiente e instrução de self check-in",
+        "Taxa de resposta de 100%, até uma hora"
+      ],
+      "pontos_negativos": [
+        "Informações contraditórias sobre disponibilidade da lavadora e tipo de piscina, a esclarecer"
+      ],
+      "evidencias": [
+        "Descrição: máquina de lavar na área gourmet/lavanderia; comodidades: indisponível",
+        "Comodidades: piscina interna privativa; galeria reduzida mostra piscina aparentemente ao ar livre",
+        "Texto complementar: sem avaliações, anfitriã desde 2026"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Salas e ambientes internos",
+      "Dormitórios",
+      "Cozinha e área de refeições",
+      "Banheiros identificáveis em linhas gerais",
+      "Jardim e áreas externas",
+      "Piscina",
+      "Exterior e escada"
+    ],
+    "observacoes": [
+      "Apesar da resolução muito baixa, a ampliação permite distinguir diferentes camas, áreas mobiliadas, jardim, piscina azul e imagens noturnas de área externa.",
+      "Há diversidade de ambientes de permanência, em consonância geral com o inventário.",
+      "Piscina parece aberta em imagens de jardim, mas não se pode confirmar o tipo."
+    ],
+    "limitacoes": [
+      "Anexo de apenas 67 × 2047 px, ampliado em quatro segmentos sem recuperar detalhe original.",
+      "Não permite aferir estado fino, dimensão, número de assentos, banheiro ou equipamento individual; a análise física depende fortemente da descrição.",
+      "Fotos adicionais podem incluir imagens decorativas; não foram consideradas prova de recursos não anunciados."
+    ]
+  },
+  "parecer": {
+    "resumo": "Chalé com proposta marcante de permanência no imóvel, dormitórios separados e infraestrutura detalhada para refeições e lazer.",
+    "experiencia_esperada": "Pode proporcionar descanso, refeições coletivas e lazer mesmo em dias sem praia; o acesso à praia e a entrega dos vários recursos precisam de confirmação.",
+    "principais_pontos_positivos": [
+      "Quatro quartos com oito lugares em camas",
+      "Cozinha e área gourmet detalhadas",
+      "Piscina privativa, jardim, fogueira e duas vagas"
+    ],
+    "principais_pontos_negativos": [],
+    "diferenciais": [
+      "Conjunto de lazer privativo diversificado e ambiente de jardim"
+    ],
+    "divergencias": [
+      "Máquina de lavar declarada no inventário, mas indisponível na lista.",
+      "Piscina classificada como interna na lista; imagens muito reduzidas sugerem ambiente externo, sem confirmação conclusiva."
+    ],
+    "pendencias": [
+      "Confirmar meio de deslocamento para a praia, cobertura de climatização, lavadora, tipo e funcionamento da piscina e hidromassagem, capacidade das mesas e regras integrais.",
+      "Solicitar imagens em resolução adequada e verificar condições de limpeza e manutenção."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

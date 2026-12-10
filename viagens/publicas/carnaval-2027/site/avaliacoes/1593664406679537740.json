@@ -1,0 +1,176 @@
+{
+  "airbnb_id": "1593664406679537740",
+  "titulo": "Casa a Beira Mar Matinhos",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Texto complementar: oferta de R$ 2.438 para 8 hóspedes, 06–09/02/2027, botão Reservar; nenhuma taxa adicional obrigatória identificada.",
+      "Cabeçalho admite 10 hóspedes; campo estruturado indica 8, ambos permitem o grupo.",
+      "Estacionamento gratuito no local anunciado.",
+      "Check-in 08h–15h, checkout antes de 12h; cancelamento gratuito antes de 05/02."
+    ],
+    "pendencias": [
+      "Confirmar duas vagas, regras integrais e detalhamento de taxas no fechamento.",
+      "Confirmar endereço e reparos relatados em fevereiro de 2026."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2438,
+    "por_pessoa_brl": 304.75,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A frente para o mar e a varanda voltada à orla favorecem idas e voltas espontâneas. A conveniência dos serviços não está documentada e o endereço merece confirmação após relato de divergência.",
+      "pontos_positivos": [
+        "Praia imediatamente próxima segundo anúncio",
+        "Vista para a orla corroborada visualmente"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Destaque do anúncio: Praia de Matinhos do lado de fora",
+        "Galeria: exterior, varanda e via junto à orla",
+        "Texto complementar: relato de fevereiro de 2026 sobre endereço divergente; elogio à vista"
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Três quartos e a ampla oferta de camas declarada permitem, em princípio, dormir sem transformar a sala. A distribuição é pouco corroborada e sugere dormitórios potencialmente densos; a única cama fotografada parece básica. Não há evidência suficiente da ventilação dos quartos.",
+      "pontos_positivos": [
+        "Três quartos declarados",
+        "Possibilidade de acomodar oito nos dormitórios"
+      ],
+      "pontos_negativos": [
+        "Arranjo anunciado inclui várias camas por quarto, com potencial redução de privacidade"
+      ],
+      "evidencias": [
+        "Texto complementar: quarto 1 com três camas de casal e duas de solteiro, quarto 2 com três de casal, quarto 3 com uma de casal",
+        "Galeria: quarto 2 mostra uma cama de casal, sem comprovar as demais",
+        "Comodidades: ar-condicionado indisponível; ventilador visível na sala"
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha e os dois banheiros dão base para a rotina, mas um relato específico de geladeira que não refrigerava e internet interrompida é importante para quem cozinha. O estado atual desses recursos não foi comprovado. Água quente aparece como não oferecida.",
+      "pontos_positivos": [
+        "Dois banheiros, cozinha, máquina de lavar e estacionamento anunciados"
+      ],
+      "pontos_negativos": [
+        "Histórico de falha de refrigeração com perda de alimentos e interrupção de Wi-Fi",
+        "Água quente não oferecida na lista"
+      ],
+      "evidencias": [
+        "Texto complementar: comentário de fevereiro de 2026 relata geladeira sem refrigerar e dois dias sem internet",
+        "Comodidades: cozinha, Wi-Fi, máquina de lavar, estacionamento; água quente indisponível",
+        "Galeria não mostra cozinha ou banheiros"
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A varanda coberta com vista para a orla é um espaço útil para relaxar em conjunto; a sala e a mesa interna são mais modestas. As cadeiras empilhadas podem complementar os assentos, mas a mesa parece ter cerca de quatro lugares e a churrasqueira não é demonstrada.",
+      "pontos_positivos": [
+        "Varanda coberta espaçosa, vista para o mar",
+        "TV e churrasqueira anunciadas",
+        "Cadeiras móveis adicionais"
+      ],
+      "pontos_negativos": [
+        "Mesa interna aparentemente insuficiente para oito simultaneamente",
+        "Sala de dimensões e assentos modestos"
+      ],
+      "evidencias": [
+        "Galeria: sala com poltrona, sofá parcialmente visível e cadeiras empilhadas; jantar com mesa pequena; varanda coberta",
+        "Destaques: churrasqueira"
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A aparência é simples e razoavelmente organizada, mas há relato concreto de portas com marcas de arrombamento e necessidade de reparo. Um elogio posterior à apresentação impecável é favorável, sem demonstrar que as fechaduras foram corrigidas.",
+      "pontos_positivos": [
+        "Organização aparente nas fotos",
+        "Relato posterior de imóvel impecável"
+      ],
+      "pontos_negativos": [
+        "Relato de portas sem trancas externas e sinais de danos, sem confirmação de reparo"
+      ],
+      "evidencias": [
+        "Texto complementar: comentário de fevereiro de 2026 sobre portas e fechaduras; outubro de 2026 elogia apresentação",
+        "Galeria: móveis e revestimentos simples, sem evidência visual conclusiva sobre fechaduras"
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os relatos favoráveis sobre acolhimento coexistem com um episódio detalhado de divergência de endereço, assistência prometida que não ocorreu e tratamento inadequado durante falhas. É uma ressalva material de cumprimento, não mera falta de histórico; não se sabe se foi resolvida.",
+      "pontos_positivos": [
+        "Dois comentários estruturados elogiam atenção e orientações",
+        "Resposta anunciada de 100%"
+      ],
+      "pontos_negativos": [
+        "Relato de endereço não correspondente, reparo prometido não realizado e comunicação grosseira"
+      ],
+      "evidencias": [
+        "Texto complementar: avaliação de 2 estrelas em fevereiro de 2026; avaliação favorável em outubro de 2026",
+        "Comentários estruturados: abril e outubro de 2026, ambos de uma noite",
+        "Texto complementar: oito avaliações, incluindo uma de duas estrelas"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Área de jantar",
+      "Quarto 2",
+      "Fachada e varanda"
+    ],
+    "observacoes": [
+      "Varanda ampla e coberta voltada à orla; potencial de permanência mesmo sem praia.",
+      "Sala compacta com TV e ventilador de teto; cadeiras plásticas empilhadas.",
+      "Mesa de jantar pequena e um dormitório simples visível."
+    ],
+    "limitacoes": [
+      "Cozinha, banheiros, churrasqueira e demais dormitórios não visíveis no anexo.",
+      "Não é possível verificar as numerosas camas declaradas nem o funcionamento das instalações."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa de praia com localização costeira atraente, mas com histórico concreto de problemas de manutenção e entrega.",
+    "experiencia_esperada": "Pode favorecer praia e descanso na varanda, com convivência interna básica. A rotina de refeições e acesso depende de confirmação dos reparos.",
+    "principais_pontos_positivos": [
+      "Orla próxima e varanda coberta",
+      "Três quartos e dois banheiros anunciados"
+    ],
+    "principais_pontos_negativos": [
+      "Histórico de falhas de geladeira, internet e fechaduras",
+      "Mesa interna pequena",
+      "Resposta insatisfatória do anfitrião em um episódio"
+    ],
+    "diferenciais": [
+      "Varanda voltada ao mar"
+    ],
+    "divergencias": [
+      "Capacidade estruturada de 8 versus cabeçalho de 10, sem incompatibilidade para oito.",
+      "A amostra estruturada de comentários não contém a avaliação crítica presente no texto complementar.",
+      "Distribuição de camas muito mais extensa que a cobertura visual."
+    ],
+    "pendencias": [
+      "Confirmar endereço, trancas, geladeira, Wi-Fi, água quente, arranjo das camas, churrasqueira e duas vagas.",
+      "Consultar regras integrais."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

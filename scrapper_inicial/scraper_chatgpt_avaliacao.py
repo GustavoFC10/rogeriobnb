@@ -151,6 +151,15 @@ def aguardar_sessao_chatgpt(pagina: Page) -> None:
         raise RuntimeError("O perfil está sem sessão do ChatGPT. Rode o script com --login e entre pelo navegador normal.")
 
 
+def acessar_anexo(operacao, *args, **kwargs):
+    for espera in (0.4, 0.8, 1.6, 3.2):
+        try:
+            return operacao(*args, **kwargs)
+        except PermissionError:
+            time.sleep(espera)
+    return operacao(*args, **kwargs)
+
+
 def descobrir_pares(pasta_lotes: Path, lotes: dict[str, dict[str, str]], lote: str | None,
                     airbnb_id: str | None, viagem: dict) -> list[ParAvaliacao]:
     pares = []
@@ -163,7 +172,7 @@ def descobrir_pares(pasta_lotes: Path, lotes: dict[str, dict[str, str]], lote: s
     for nome_lote, ident, origem in selecionados:
         pasta = pasta_lotes / origem / ident
         caminho_dados = pasta / "dados.json"
-        dados = json.loads(caminho_dados.read_text(encoding="utf-8-sig"))
+        dados = json.loads(acessar_anexo(caminho_dados.read_text, encoding="utf-8-sig"))
         if pasta.name != str(dados.get("airbnb_id")) or not re.fullmatch(r"[A-Za-z0-9_-]+", pasta.name):
             raise ValueError(f"ID inválido ou divergente em {caminho_dados}.")
         if pasta.name in ids_vistos:
@@ -198,8 +207,8 @@ def preparar_anexos(pares: list[ParAvaliacao], pasta: Path, prompt: str, nome_sa
     for par in pares:
         dados = pasta / f"dados_{par.airbnb_id}.json"
         galeria = pasta / f"galeria_{par.airbnb_id}{par.imagem_galeria.suffix}"
-        shutil.copyfile(par.dados_json, dados)
-        shutil.copyfile(par.imagem_galeria, galeria)
+        acessar_anexo(shutil.copyfile, par.dados_json, dados)
+        acessar_anexo(shutil.copyfile, par.imagem_galeria, galeria)
         arquivos.extend((dados, galeria))
         vinculos.append(f"- {par.airbnb_id} — {dados.name} e {galeria.name}")
 
