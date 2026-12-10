@@ -1,4 +1,4 @@
-import { LIMITES, PESOS, RANKS } from './classificacao.mjs';
+import { LIMITES, normalizarFaixa, PESOS, RANKS } from './classificacao.mjs';
 
 const labels = {
   estrutura_conforto: 'Estrutura e conforto',
@@ -31,11 +31,11 @@ export const tiers = [...RANKS, 'sem-classificacao'];
 
 export function scoreTier(note) {
   if (!Number.isFinite(note)) return 'sem-classificacao';
-  if (note < 5) return 'vermelho';
+  if (note < 5) return 'ferro';
   if (note < 7) return 'bronze';
   if (note < 8) return 'prata';
   if (note < 9) return 'ouro';
-  return note < 10 ? 'diamante' : 'colorido';
+  return note < 10 ? 'diamante' : 'estrelado';
 }
 
 export const eligibilityLabels = {
@@ -56,8 +56,8 @@ export const costBenefitOf = (listing) => {
   const classification = classificationOf(listing);
   return classification?.pontuacao_considerando_preco ?? classification?.custo_beneficio_calculado ?? null;
 };
-export const tierOf = (listing) => classificationOf(listing)?.rank ?? 'sem-classificacao';
-export const qualityTierOf = (listing) => classificationOf(listing)?.rank_qualitativo ?? 'sem-classificacao';
+export const tierOf = (listing) => normalizarFaixa(classificationOf(listing)?.rank) ?? 'sem-classificacao';
+export const qualityTierOf = (listing) => normalizarFaixa(classificationOf(listing)?.rank_qualitativo) ?? 'sem-classificacao';
 
 export function absoluteScoreOf(listing) {
   const classification = listing.evaluation?.classification;

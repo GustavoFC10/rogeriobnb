@@ -9,13 +9,19 @@ export const PESOS = {
 };
 
 export const RANKS = [
-  "vermelho",
+  "ferro",
   "bronze",
   "prata",
   "ouro",
   "diamante",
-  "colorido",
+  "estrelado",
 ];
+
+export function normalizarFaixa(faixa) {
+  if (faixa === "vermelho") return "ferro";
+  if (faixa === "colorido") return "estrelado";
+  return faixa;
+}
 
 export const LIMITES = {
   prata: 6.4,
@@ -112,7 +118,7 @@ export function validarRequisitosPorFaixa({
     throw new Error(`requisitosPorFaixa deve ser um objeto em ${caminho}.`);
   }
   for (const [faixa, requisitos] of Object.entries(requisitosPorFaixa)) {
-    if (!faixas.includes(faixa) || !Array.isArray(requisitos)) {
+    if (!faixas.includes(normalizarFaixa(faixa)) || !Array.isArray(requisitos)) {
       throw new Error(`Faixa inválida ou sem lista de requisitos: ${faixa} em ${caminho}.`);
     }
     for (const requisito of requisitos) {
@@ -327,12 +333,16 @@ export function classificarImovel(avaliacao, extras = {}, {
     rank = limitarRank(rank, 1, "Risco relevante ainda não resolvido.");
   }
 
-  const requisitosColoridoAtendidos = (requisitosPorFaixa.colorido ?? [])
-    .every(requisito => estadoRequisito(requisito, comodidades) === true);
-  const ofertaAnomala = total != null && requisitosColoridoAtendidos && Q != null
+  const requisitosEstrelado = [
+    ...(requisitosPorFaixa.estrelado ?? []),
+    ...(requisitosPorFaixa.colorido ?? []),
+  ];
+  const requisitosEstreladoAtendidos = requisitosEstrelado.every(requisito => estadoRequisito(requisito, comodidades) === true);
+  const ofertaAnomala = total != null && requisitosEstreladoAtendidos && Q != null
     && ((total <= tetoTotal / 3 && Q >= 9) || (total <= tetoTotal / 2 && Q >= 9.5));
   if (ofertaAnomala) {
     alertas.push("Oferta extraordinária: verificar manualmente preço, taxas, datas e condições.");
+    if (rank === RANKS.indexOf("diamante")) rank = RANKS.indexOf("estrelado");
   }
   if (precoAcimaTeto && precoProvisorio) {
     alertas.push("Preço preliminar acima do teto da viagem.");

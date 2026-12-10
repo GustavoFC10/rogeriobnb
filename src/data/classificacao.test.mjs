@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { classificarImovel, PESOS } from "./classificacao.mjs";
+import { classificarImovel, PESOS, validarRequisitosPorFaixa } from "./classificacao.mjs";
 
 const ajustePreco = { r0: 0.75, k: 2 };
 const criterioIds = Object.keys(PESOS);
@@ -65,4 +65,39 @@ test("não atribui faixa sem cobertura mínima ou nota em critério fundamental"
   assert.equal(semCobertura.rank_qualitativo, null);
   assert.equal(semFundamental.qualidade_classificavel, false);
   assert.equal(semFundamental.rank_qualitativo, null);
+});
+
+test("preserva as notas da faixa Ferro", () => {
+  const resultado = classificar(4, 2250);
+
+  assert.equal(resultado.rank_base, "ferro");
+  assert.equal(resultado.rank_qualitativo, "ferro");
+  assert.equal(resultado.rank, "ferro");
+  assert.equal(resultado.pontuacao_considerando_preco, 4);
+});
+
+test("atribui Estrelado à oferta extraordinária que já é Diamante", () => {
+  const parametros = { hospedes: 8, tetoTotal: 3000, ajustePreco };
+  const requisitos = [{ rotulo: "Piscina", qualquerDe: ["piscina"] }];
+  const oferta = avaliacao(9.5, 1500);
+  for (const faixa of ["estrelado", "colorido"]) {
+    const requisitosPorFaixa = { [faixa]: requisitos };
+    validarRequisitosPorFaixa({ requisitosPorFaixa }, faixa);
+
+    const configuracao = { ...parametros, requisitosPorFaixa };
+    const comPiscina = classificarImovel(oferta, { piscina: true }, configuracao);
+    const semConfirmacao = classificarImovel(oferta, {}, configuracao);
+
+    assert.equal(comPiscina.rank, "estrelado");
+    assert.equal(comPiscina.rank_qualitativo, "diamante");
+    assert.equal(comPiscina.pontuacao_considerando_preco, 10);
+    assert.equal(comPiscina.oferta_anomala, true);
+    assert.equal(semConfirmacao.rank, "diamante");
+    assert.equal(semConfirmacao.oferta_anomala, false);
+  }
+
+  const comRisco = classificarImovel(oferta, { riscoEssencial: "grave" }, parametros);
+  assert.equal(comRisco.oferta_anomala, true);
+  assert.equal(comRisco.rank, "ferro");
+  assert.equal(classificar(9.5, 1600).rank, "diamante");
 });

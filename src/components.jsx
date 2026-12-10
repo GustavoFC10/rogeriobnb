@@ -1,7 +1,7 @@
 import { ArrowLeft, ArrowRight, BedDouble, CalendarDays, ChartNoAxesColumn, ChevronRight, House, ImageOff, List, MapPin, Star, Tag, Users, Waves } from 'lucide-react';
 import { Link, NavLink, Navigate, Outlet, useLocation, useNavigate, useNavigationType, useParams } from 'react-router';
 import { useEffect, useRef } from 'react';
-import { brl, brlExact, classificationOf, number, tierOf } from './data/catalogo';
+import { brl, brlExact, classificationOf, number, scoreTier, tierOf } from './data/catalogo';
 import { useTrip } from './data/viagens';
 import { useTripAccess } from './TripAccess';
 
@@ -132,6 +132,7 @@ export function ListingCard({ listing, rating, from, mobileOnly, priority = fals
   const tier = tierOf(listing);
   const classification = classificationOf(listing);
   const score = rating?.value(listing);
+  const perfectCriterion = rating?.isCriterion && scoreTier(score) === 'estrelado';
   const location = [listing.city, listing.type].filter(Boolean).join(' · ');
   return (
     <Link id={from ? `imovel-${listing.id}` : undefined} className={`listing-card tier-${tier}${mobileOnly ? ' listing-mobile-only' : ''}`} to={trip.path(`/imoveis/${listing.id}`)} state={from ? { from } : undefined}>
@@ -145,7 +146,10 @@ export function ListingCard({ listing, rating, from, mobileOnly, priority = fals
           {listing.specialCases.map(({ id }) => <SpecialCaseBadge key={id} label={trip.specialCaseLabels[id]} />)}
         </div>}
         {classification?.provisorio && <span className="visually-hidden">Classificação provisória</span>}
-        {rating && <p className="listing-criterion"><span>{rating.label}</span><strong>{Number.isFinite(score) ? `${number(score)}/10` : 'Sem nota'}</strong></p>}
+        {rating && <p className="listing-criterion">
+          <span>{rating.label}</span>
+          <strong className={perfectCriterion ? 'nota-estrelada tier-estrelado' : undefined}>{Number.isFinite(score) ? `${number(score)}/10` : 'Sem nota'}</strong>
+        </p>}
         {listing.evaluation?.summary && <p className="listing-summary">{listing.evaluation.summary}</p>}
         <div className="listing-features">
           {listing.bedrooms != null && <span><House size={14} aria-hidden="true" />{listing.bedrooms} {listing.bedrooms === 1 ? 'quarto' : 'quartos'}</span>}

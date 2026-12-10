@@ -104,7 +104,9 @@ export default function Catalog() {
   const legacyPrice = requestedOrder === 'barato' || requestedOrder === 'caro';
   const orderId = legacyPrice ? 'preco' : requestedOrder;
   const defaultOrder = hasClassification ? overallOrder.id : criteria[0].id;
-  const criterionOrders = criteria.map(({ id, label }) => ({ id, label, value: (item) => item.evaluation?.scores[id] }));
+  const criterionOrders = criteria.map(({ id, label }) => ({
+    id, label, isCriterion: true, value: (item) => item.evaluation?.scores[id],
+  }));
   const orderOptions = [...(hasClassification ? [overallOrder] : []), priceOrder, ...criterionOrders];
   const otherOptions = hasClassification ? extraOrders : extraOrders.slice(1);
   const order = [...orderOptions, ...otherOptions].some(({ id }) => id === orderId) ? orderId : defaultOrder;

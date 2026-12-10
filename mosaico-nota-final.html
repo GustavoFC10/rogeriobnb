@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mosaico da Nota Final</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: system-ui, sans-serif;
+      color: #f1f6f1;
+      background: #12231b;
+      --muted: #bfcec3;
+      --line: #ffffff24;
+      --card: #1c352a;
+      --focus: #d7f6b9;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    body { margin: 0; }
+    main { width: min(100%, 1500px); margin-inline: auto; padding: clamp(16px, 3vw, 40px); }
+    .intro { display: flex; align-items: end; justify-content: space-between; flex-wrap: wrap; gap: 18px; margin-bottom: 20px; }
+    h1 { margin: 0; font-size: clamp(31px, 4vw, 53px); line-height: 1.05; letter-spacing: -.055em; }
+    .intro p { margin: 9px 0 0; color: var(--muted); font-size: 14px; line-height: 1.5; }
+    .controls { display: flex; flex-wrap: wrap; align-items: end; gap: 12px; }
+    .view-switch { display: flex; align-items: center; margin: 0; padding: 3px; gap: 3px; border: 1px solid var(--line); border-radius: 8px; }
+    .view-switch label { padding: 8px 11px; border-radius: 5px; font-size: 13px; font-weight: 650; cursor: pointer; }
+    .view-switch input:checked + label { color: #13271d; background: var(--focus); }
+    .view-switch input:focus-visible + label { outline: 2px solid var(--focus); outline-offset: 2px; }
+    .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+    .filter { display: grid; gap: 5px; font-size: 12px; color: var(--muted); }
+    select { min-height: 42px; padding: 6px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: inherit; font: inherit; font-size: 14px; }
+    :focus-visible { outline: 2px solid var(--focus); outline-offset: 3px; }
+    .selection { min-height: 24px; margin: 0 0 10px; color: var(--focus); font-size: 13px; font-weight: 650; }
+    .selection:empty { display: none; }
+
+    .board { display: grid; gap: 6px; }
+    .legend, .variant { display: grid; grid-template-columns: minmax(135px, 1.2fr) repeat(7, minmax(0, 1fr)); gap: 9px; align-items: center; padding: 9px 12px; }
+    .legend { color: var(--muted); font-size: 12px; font-weight: 650; text-align: center; }
+    .legend > :first-child { text-align: start; }
+    .legend span { display: flex; justify-content: center; align-items: center; gap: 5px; }
+    .legend span::before { content: ""; width: 7px; height: 7px; flex: 0 0 7px; border-radius: 50%; background: var(--accent); }
+    .variant { border: 1px solid #ffffff16; border-radius: 10px; background: var(--card); }
+    .style-heading { min-width: 0; margin: 0; font-size: 13px; font-weight: 650; line-height: 1.25; }
+    .style-heading small { display: block; margin-top: 3px; color: var(--muted); font-size: 11px; font-weight: 450; }
+    .variant.is-selected, .comparison-card.is-selected .card-info { border-color: var(--focus); }
+    .sample { display: grid; min-width: 0; gap: 5px; }
+    .rank-name { display: none; color: var(--muted); font-size: 11px; }
+    .board[data-filtered] .variant { grid-template-columns: minmax(0, 1fr) minmax(120px, 178px); }
+    .board[data-filtered] .legend, .sample[hidden] { display: none; }
+
+    [data-tier="ferro"] { --accent: #f28999; --light: #fbc8ce; --metal: #97333d; --vivid: #9e1534; --ink: #481d28; }
+    [data-tier="bronze"] { --accent: #dc9b6c; --light: #f4c8a7; --metal: #8a4828; --vivid: #8b3e12; --ink: #492c1a; }
+    [data-tier="prata"] { --accent: #b7c6d7; --light: #e1e8f1; --metal: #52647a; --vivid: #465c75; --ink: #28384f; }
+    [data-tier="ouro"] { --accent: #edbd54; --light: #fee49b; --metal: #826009; --vivid: #805500; --ink: #493609; }
+    [data-tier="diamante"] { --accent: #83dbe8; --light: #c4f4f8; --metal: #176582; --vivid: #005d82; --ink: #183b49; }
+    [data-tier="estrelado"] {
+      --accent: #ffdf16; --light: #fff; --metal: #86600a; --ink: #372808;
+      --estrelado-cores: #fff 0 45%, #ffdf16 45% 86%, #fff 86% 90%, #ffdf16 90%;
+      --estrelado-base: linear-gradient(112deg, var(--estrelado-cores));
+      --estrelado-luz: linear-gradient(112deg, transparent 40%, #fff4 47%, #fff9 50%, #fff4 53%, transparent 60%) 0 50% / 240% 100%;
+    }
+    [data-tier="sem-classificacao"] { --accent: #aeb9b5; --light: #d9e0de; --metal: #555d62; --vivid: #555c61; --ink: #303937; }
+
+    .score {
+      display: flex; align-items: center; justify-content: space-between; gap: 4px;
+      width: 100%; min-width: 0; min-height: 44px; padding: 4px 7px;
+      border: 2px solid var(--edge, var(--accent)); border-radius: 7px;
+      background: var(--finish, none) var(--surface, var(--metal));
+      color: var(--score-ink, #fff); box-shadow: var(--lighting, none);
+      font: inherit; text-align: left; cursor: pointer;
+    }
+    .score-label { font-size: 11px; font-weight: 700; white-space: nowrap; }
+    .score-value { font-size: 18px; font-weight: 780; line-height: 1; letter-spacing: -.045em; white-space: nowrap; font-variant-numeric: tabular-nums; }
+    .score-value small { margin-left: 2px; font-size: 9px; letter-spacing: 0; }
+    .score:hover { outline: 1px solid #ffffff80; outline-offset: 2px; }
+
+    .metal-escuro .score {
+      --edge: var(--light);
+      --finish: linear-gradient(118deg, transparent 52%, #ffffff1a 64%, transparent 75%), linear-gradient(180deg, transparent, #0003);
+      --lighting: inset 0 0 0 1px #fff3, 0 0 10px color-mix(in srgb, var(--accent) 32%, transparent);
+    }
+    .metal-escovado .score {
+      --surface: var(--accent); --score-ink: var(--ink); --edge: var(--light);
+      --finish: repeating-linear-gradient(0deg, #fff1 0 1px, #0001 1px 2px, transparent 2px 4px),
+        linear-gradient(112deg, transparent, #fff6 46%, transparent 64%, #fff5);
+      --lighting: inset 0 1px 1px #fff9, inset 0 -2px #0002;
+    }
+    .esmalte .score {
+      --edge: color-mix(in srgb, var(--metal) 75%, var(--accent));
+      --lighting: inset 0 -3px #0003;
+    }
+    .acetinado .score {
+      --surface: var(--accent); --score-ink: var(--ink);
+      --finish: linear-gradient(180deg, #fff5, #fff2 46%, #0002);
+      --lighting: inset 0 1px #fff7;
+    }
+    .polido .score {
+      --surface: var(--accent); --score-ink: var(--ink); --edge: var(--light);
+      --finish: linear-gradient(156deg, #0002, transparent 36%, #fffa 48%, #fff3 57%, transparent 71%, #0002);
+      --lighting: inset 0 0 4px #fff8;
+    }
+    .martelado .score {
+      --surface: var(--accent); --score-ink: var(--ink);
+      --finish: radial-gradient(ellipse at 39% 37%, #fff7, transparent 44%) 0 0 / 13px 10px,
+        radial-gradient(ellipse at 51% 48%, #0003, #0000 52%) 4px 4px / 13px 10px;
+      --lighting: inset 0 1px 2px #fff6;
+    }
+    .fundido .score {
+      --surface: color-mix(in srgb, var(--metal) 88%, #252525);
+      --edge: color-mix(in srgb, var(--metal) 58%, var(--accent));
+      --finish: radial-gradient(circle, #fff3 .55px, transparent 1px) 0 0 / 5px 7px,
+        radial-gradient(circle, #0005 .65px, transparent 1.25px) 2px 3px / 7px 5px;
+      --lighting: inset 0 0 8px #0004;
+    }
+    .vitrificado .score {
+      --surface: var(--vivid); --edge: color-mix(in srgb, var(--accent) 65%, var(--vivid));
+      --finish: linear-gradient(180deg, #fff2, #fff0 45%, #0002);
+      --lighting: inset 0 2px 2px #fff5, inset 0 -3px 5px #0004;
+    }
+    .ceramica .score {
+      --surface: var(--light); --score-ink: var(--ink); --edge: color-mix(in srgb, var(--light) 78%, var(--accent));
+      --finish: radial-gradient(circle, #0001 .45px, transparent 1px) 0 0 / 4px 5px;
+    }
+    .anodizado .score {
+      --surface: var(--vivid); --edge: color-mix(in srgb, var(--vivid) 62%, var(--accent));
+      --finish: radial-gradient(ellipse at 65% 40%, #ffffff17, #fff0 70%), linear-gradient(115deg, #0003, #0000 70%);
+      --lighting: inset 0 0 3px #0006;
+    }
+    .ceramica-escura .score {
+      --surface: color-mix(in srgb, var(--metal) 67%, #242727);
+      --edge: color-mix(in srgb, var(--metal) 60%, var(--accent));
+      --finish: linear-gradient(180deg, #fff1, #0001);
+      --lighting: inset 0 -2px 3px #0003;
+    }
+    .resina .score {
+      --surface: var(--accent); --score-ink: var(--ink); --edge: var(--light);
+      --finish: radial-gradient(ellipse at 50% 44%, #fff7, #fff0 71%);
+      --lighting: inset 0 0 7px color-mix(in srgb, var(--metal) 48%, transparent);
+    }
+    .resina .score[data-tier="estrelado"] {
+      position: relative;
+      background:
+        var(--estrelado-luz), linear-gradient(0deg, #30250712, #0000 55%),
+        linear-gradient(var(--estrelado-angulo, 112deg), var(--estrelado-cores));
+      box-shadow: inset 0 0 0 1px #9c761650, 0 0 0 1px #ffdf16, 0 0 12px #ffdf168c;
+    }
+    .resina .score[data-tier="estrelado"]::after {
+      content: ""; position: absolute; top: -6px; right: 5px; width: 13px; height: 13px;
+      background: #fff;
+      clip-path: polygon(50% 0, 63% 38%, 100% 50%, 63% 62%, 50% 100%, 37% 62%, 0 50%, 37% 38%);
+    }
+    @property --estrelado-angulo {
+      syntax: "<angle>";
+      inherits: false;
+      initial-value: 112deg;
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .resina .score[data-tier="estrelado"] { animation: estrelado-girar 6.4s linear infinite, estrelado-reflexo 3.2s ease-in-out infinite; }
+      .resina .score[data-tier="estrelado"]::after { animation: estrelado-cintilar 1.6s ease-in-out 4; }
+    }
+    @keyframes estrelado-girar {
+      from { --estrelado-angulo: 112deg; }
+      to { --estrelado-angulo: 472deg; }
+    }
+    @keyframes estrelado-reflexo {
+      0%, 100% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+    }
+    @keyframes estrelado-cintilar {
+      0%, 100% { opacity: .82; transform: scale(.9) rotate(-8deg); }
+      50% { opacity: 1; transform: scale(1.17) rotate(9deg); }
+    }
+    .mineral .score {
+      --surface: color-mix(in srgb, var(--accent) 72%, #e9d6bb); --score-ink: var(--ink);
+      --edge: color-mix(in srgb, var(--accent) 60%, #bca78d);
+      --finish: radial-gradient(circle, #0002 .65px, transparent 1px) 1px 2px / 7px 9px,
+        radial-gradient(circle, #fff7 .65px, transparent 1px) 3px 0 / 9px 6px,
+        radial-gradient(circle, #0002 .4px, transparent .9px) 0 0 / 4px 7px;
+    }
+    .perolado .score {
+      --surface: var(--light); --score-ink: var(--ink); --edge: var(--light);
+      --finish: linear-gradient(125deg, #0002, transparent 34%, #fffc 54%, #fff2 68%, #0002);
+      --lighting: inset 0 0 2px #fffc;
+    }
+    .score[data-tier="estrelado"] {
+      color: var(--ink); border-color: #fff;
+      background: var(--finish, none), var(--estrelado-base);
+    }
+
+    [hidden] { display: none !important; }
+    .card-note { margin: 0 0 13px; color: var(--muted); font-size: 13px; }
+    .card-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 19px 12px; }
+    .comparison-card { min-width: 0; display: grid; grid-template-rows: auto 1fr; gap: 7px; }
+    .comparison-card .style-heading small { display: inline; margin-inline-start: 6px; }
+    .card-info { padding: 13px; border: 1px solid #ffffff25; border-radius: 13px; background: var(--card); }
+    .card-info h3 { margin: 3px 0 0; font-size: clamp(19px, 2.1vw, 24px); line-height: 1.08; letter-spacing: -.04em; }
+    .card-facts { margin: 0; color: #c6dacf; font-size: 12px; }
+    .card-price { margin: 10px 0 0; font-size: 19px; font-weight: 750; letter-spacing: -.025em; }
+    .card-scores { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 5px; margin: 10px 0 0; padding: 0; list-style: none; }
+    .card-scores .primary-score, .card-scores .quality { grid-column: span 3; }
+    .card-scores .score { min-height: 38px; justify-content: center; gap: clamp(4px, 1vw, 9px); }
+    .card-scores .score-value { font-size: clamp(21px, 3vw, 24px); }
+    .context-note {
+      grid-column: span 2; display: grid; align-content: center; gap: 2px; min-height: 35px;
+      padding: 3px; border: 1px solid #ffffff22; border-radius: 8px;
+      background: var(--context-fill); color: var(--context-ink); text-align: center;
+    }
+    .context-note[data-tier="bronze"] { --context-fill: #e2b48d; --context-ink: #492c1a; }
+    .context-note[data-tier="prata"] { --context-fill: #c5cbd5; --context-ink: #28384f; }
+    .context-note[data-tier="ouro"] { --context-fill: #efd184; --context-ink: #493609; }
+    .context-note[data-tier="diamante"] { --context-fill: #a9dce2; --context-ink: #183b49; }
+    .context-note[data-tier="estrelado"] {
+      position: relative; --context-ink: #372808; border-color: #ffe380;
+      background: var(--estrelado-luz), linear-gradient(138deg, #fff1b0, #fffefa 50%, #ffe679);
+      box-shadow: inset 0 0 5px #fff9, 0 0 0 1px #eaba3d82, 0 0 7px #ffe96a8c;
+    }
+    .context-note[data-tier="estrelado"]::after {
+      content: ""; position: absolute; top: -4px; right: 4px; width: 11px; height: 11px;
+      background: linear-gradient(135deg, #fff 12%, #ffe137 58%, #916009);
+      clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%);
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .context-note[data-tier="estrelado"] { animation: estrelado-reflexo 2.1s ease-in-out; }
+    }
+    .context-note strong { font-size: 15px; line-height: 1.1; }
+    .context-note span { font-size: 10px; line-height: 1.1; overflow-wrap: anywhere; }
+    .quality {
+      display: flex; justify-content: center; align-items: center; gap: clamp(4px, 1vw, 9px);
+      padding: 4px 7px; border-color: #ffffff66;
+      background: linear-gradient(180deg, #fff5, #fff0 65%) var(--context-fill);
+    }
+    .quality span { font-size: 11px; font-weight: 750; }
+    .quality strong { white-space: nowrap; font-size: 17px; }
+    .quality small { margin-left: 2px; font-size: 9px; }
+
+    @media (max-width: 1120px) {
+      .legend { display: none; }
+      .variant { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+      .variant .style-heading { grid-column: 1 / -1; }
+      .variant .style-heading small { display: inline; margin-inline-start: 6px; }
+      .rank-name { display: block; }
+      .board[data-filtered] .variant .style-heading { grid-column: auto; }
+    }
+    @media (max-width: 1030px) { .card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 960px) { .variant { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+    @media (max-width: 665px) { .card-grid { grid-template-columns: minmax(0, 1fr); } }
+    @media (max-width: 575px) { .variant { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 455px) { .variant { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="intro">
+      <div>
+        <h1>Nota Final</h1>
+        <p>Compare 14 acabamentos nas faixas do site. Clique em um botão para marcar o seu preferido.</p>
+      </div>
+      <div class="controls">
+        <fieldset class="view-switch">
+          <legend class="sr-only">Visualização</legend>
+          <input class="sr-only" type="radio" name="view" id="view-mosaic" checked>
+          <label for="view-mosaic">Mosaico</label>
+          <input class="sr-only" type="radio" name="view" id="view-card">
+          <label for="view-card">No card</label>
+        </fieldset>
+        <label class="filter" for="tier-filter">Faixa para comparar
+          <select id="tier-filter"><option value="">Todas as faixas</option></select>
+        </label>
+      </div>
+    </header>
+    <p id="selection" class="selection" aria-live="polite"></p>
+    <div id="board" class="board" aria-label="Estilos de Nota Final com notas ilustrativas">
+      <div id="legend" class="legend" aria-hidden="true"><strong>Estilo</strong></div>
+    </div>
+    <section id="card-view" aria-label="Comparação no card" hidden>
+      <p class="card-note">Todos os cards usam o mesmo imóvel e as mesmas notas de exemplo.</p>
+      <div id="card-grid" class="card-grid"></div>
+    </section>
+    <template id="card-template">
+      <div class="card-info">
+        <p class="card-facts">Bombinhas · 3 quartos · 8 hóspedes</p>
+        <h3>Casa de praia</h3>
+        <ul class="card-scores" aria-label="Notas da avaliação">
+          <li class="primary-score"></li>
+          <li class="context-note quality" data-tier="prata"><span>Qualidade</span><strong>7,9<small>/10</small></strong></li>
+          <li class="context-note" data-tier="estrelado"><strong>10</strong><span>Infraestrutura</span></li>
+          <li class="context-note" data-tier="diamante"><strong>9,1</strong><span>Convivência</span></li>
+          <li class="context-note" data-tier="prata"><strong>7,8</strong><span>Descanso</span></li>
+          <li class="context-note" data-tier="prata"><strong>7,3</strong><span>Localização</span></li>
+          <li class="context-note" data-tier="ouro"><strong>8,1</strong><span>Conservação</span></li>
+          <li class="context-note" data-tier="bronze"><strong>6,7</strong><span>Confiança</span></li>
+        </ul>
+        <p class="card-price">R$ 2.680</p>
+      </div>
+    </template>
+    <noscript>Ative o JavaScript para montar o mosaico.</noscript>
+  </main>
+  <script>
+    const tiers = [
+      { id: 'ferro', name: 'Ferro', score: '4,2' },
+      { id: 'bronze', name: 'Bronze', score: '6,2' },
+      { id: 'prata', name: 'Prata', score: '7,2' },
+      { id: 'ouro', name: 'Ouro', score: '8,4' },
+      { id: 'diamante', name: 'Diamante', score: '9,3' },
+      { id: 'estrelado', name: 'Estrelado', score: '9,9' },
+      { id: 'sem-classificacao', name: 'Sem classificação', score: null },
+    ];
+    const styles = [
+      { id: 'metal-escuro', name: 'Metal escuro' },
+      { id: 'metal-escovado', name: 'Metal escovado' },
+      { id: 'esmalte', name: 'Esmalte sólido' },
+      { id: 'acetinado', name: 'Metal acetinado' },
+      { id: 'polido', name: 'Metal polido' },
+      { id: 'martelado', name: 'Metal martelado' },
+      { id: 'fundido', name: 'Metal fundido' },
+      { id: 'vitrificado', name: 'Esmalte vitrificado' },
+      { id: 'ceramica', name: 'Cerâmica fosca' },
+      { id: 'anodizado', name: 'Metal anodizado' },
+      { id: 'ceramica-escura', name: 'Cerâmica escura' },
+      { id: 'resina', name: 'Resina brilhante', note: 'Escolhido' },
+      { id: 'mineral', name: 'Pigmento mineral' },
+      { id: 'perolado', name: 'Pintura perolada' },
+    ];
+
+    const board = document.getElementById('board');
+    const legend = document.getElementById('legend');
+    const filter = document.getElementById('tier-filter');
+    const selection = document.getElementById('selection');
+    const cardRadio = document.getElementById('view-card');
+    const cardView = document.getElementById('card-view');
+    const cardGrid = document.getElementById('card-grid');
+    const cardTemplate = document.getElementById('card-template');
+    const allTiers = filter.options[0];
+    let boardTier = '';
+    let cardTier = 'estrelado';
+
+    function selectStyle(style) {
+      document.querySelectorAll('[data-style]').forEach(group => {
+        const selected = group.dataset.style === style.id;
+        group.classList.toggle('is-selected', selected);
+        group.querySelectorAll('.score').forEach(button => button.setAttribute('aria-pressed', String(selected)));
+      });
+      selection.textContent = 'Estilo selecionado · ' + style.name;
+    }
+
+    function setScore(button, style, tier) {
+      button.dataset.tier = tier.id;
+      button.setAttribute('aria-label', `${style.name}, ${tier.name}, Nota Final ${tier.score ? tier.score + ' de 10' : 'indisponível'}`);
+      const value = button.querySelector('.score-value');
+      value.textContent = tier.score ?? '—';
+      if (tier.score) {
+        const scale = document.createElement('small');
+        scale.textContent = '/10';
+        value.append(scale);
+      }
+    }
+
+    function makeScore(style, tier) {
+      const button = document.createElement('button');
+      button.type = 'button';
+      button.className = 'score';
+      button.setAttribute('aria-pressed', 'false');
+      const label = document.createElement('span');
+      label.className = 'score-label';
+      label.textContent = 'Nota Final';
+      const value = document.createElement('strong');
+      value.className = 'score-value';
+      button.append(label, value);
+      setScore(button, style, tier);
+      button.addEventListener('click', () => {
+        cardTier = button.dataset.tier;
+        selectStyle(style);
+      });
+      return button;
+    }
+
+    function makeHeading(style, prefix) {
+      const heading = document.createElement('h2');
+      heading.id = prefix + style.id;
+      heading.className = 'style-heading';
+      heading.textContent = style.name;
+      if (style.note) {
+        const note = document.createElement('small');
+        note.textContent = style.note;
+        heading.append(note);
+      }
+      return heading;
+    }
+
+    for (const tier of tiers) {
+      const label = document.createElement('span');
+      label.dataset.tier = tier.id;
+      label.textContent = tier.name;
+      legend.append(label);
+      filter.add(new Option(tier.name, tier.id));
+    }
+
+    for (const style of styles) {
+      const row = document.createElement('section');
+      row.className = `variant ${style.id}`;
+      row.dataset.style = style.id;
+      const heading = makeHeading(style, 'mosaic-');
+      row.setAttribute('aria-labelledby', heading.id);
+      row.append(heading);
+
+      for (const tier of tiers) {
+        const sample = document.createElement('div');
+        sample.className = 'sample';
+        sample.dataset.tier = tier.id;
+        const rank = document.createElement('span');
+        rank.className = 'rank-name';
+        rank.textContent = tier.name;
+        rank.setAttribute('aria-hidden', 'true');
+
+        sample.append(rank, makeScore(style, tier));
+        row.append(sample);
+      }
+      board.append(row);
+
+      const card = document.createElement('article');
+      card.className = `comparison-card ${style.id}`;
+      card.dataset.style = style.id;
+      const cardHeading = makeHeading(style, 'card-');
+      card.setAttribute('aria-labelledby', cardHeading.id);
+      const cardContent = cardTemplate.content.cloneNode(true);
+      cardContent.querySelector('.primary-score').append(makeScore(style, tiers.find(tier => tier.id === cardTier)));
+      card.append(cardHeading, cardContent);
+      cardGrid.append(card);
+    }
+
+    function updateCards() {
+      const tier = tiers.find(item => item.id === cardTier);
+      styles.forEach(style => {
+        const button = cardGrid.querySelector(`[data-style="${style.id}"] .score`);
+        setScore(button, style, tier);
+      });
+    }
+
+    function updateView() {
+      const inCard = cardRadio.checked;
+      board.hidden = inCard;
+      cardView.hidden = !inCard;
+      allTiers.hidden = inCard;
+      allTiers.disabled = inCard;
+      filter.value = inCard ? cardTier : boardTier;
+      if (inCard) updateCards();
+    }
+
+    document.querySelector('.view-switch').addEventListener('change', updateView);
+    filter.addEventListener('change', () => {
+      const tier = filter.value;
+      if (cardRadio.checked) {
+        cardTier = tier;
+        updateCards();
+        return;
+      }
+      boardTier = tier;
+      if (tier) cardTier = tier;
+      board.toggleAttribute('data-filtered', Boolean(tier));
+      board.querySelectorAll('.sample').forEach(sample => {
+        sample.hidden = Boolean(tier) && sample.dataset.tier !== tier;
+      });
+    });
+  </script>
+</body>
+</html>

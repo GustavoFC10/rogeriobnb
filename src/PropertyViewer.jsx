@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
-import { ArrowDown, ArrowUp, ExternalLink, Heart, House, MapPin, Star, X } from 'lucide-react';
+import { ArrowDown, ArrowUp, ExternalLink, Heart, House, MapPin, Sparkles, Star, X } from 'lucide-react';
 import { Link } from 'react-router';
 import { Price } from './components';
 import { absoluteScoreOf, airbnbLink, brlExact, costBenefitOf, number, qualityTierOf, scoreTier, tierOf } from './data/catalogo';
@@ -72,6 +72,7 @@ export default function PropertyViewer({ listings, initialIndex, previewPath, on
       {listings.map((listing, index) => {
         if (Math.abs(index - active) > 2) return <article key={listing.id} className="explore-page" data-index={index} aria-hidden="true" />;
         const finalScore = costBenefitOf(listing);
+        const finalTier = Number.isFinite(finalScore) ? tierOf(listing) : 'sem-classificacao';
         const quality = absoluteScoreOf(listing);
         const scores = listing.evaluation?.scores ?? {};
         const facts = [listing.city, listing.bedrooms != null && `${listing.bedrooms} ${listing.bedrooms === 1 ? 'quarto' : 'quartos'}`,
@@ -87,15 +88,16 @@ export default function PropertyViewer({ listings, initialIndex, previewPath, on
                 {listing.evaluation?.summary && <p className="explore-summary">{listing.evaluation.summary}</p>}
                 {!listing.evaluation && <p className="explore-summary">Avaliação GPT pendente</p>}
                 {listing.evaluation && <ul className="explore-scores" aria-label="Notas da avaliação">
-                  <li className={`explore-score-badge explore-final tier-${Number.isFinite(finalScore) ? tierOf(listing) : 'sem-classificacao'}`}>
+                  <li className={`explore-score-badge explore-final tier-${finalTier}`}>
                     <span>Nota Final</span>
                     <strong>{number(finalScore)}{Number.isFinite(finalScore) && <small>/10</small>}</strong>
+                    {finalTier === 'estrelado' && <Sparkles className="explore-final-stars" size={18} aria-hidden="true" />}
                   </li>
                   <li className={`explore-score-badge tier-${Number.isFinite(quality) ? qualityTierOf(listing) : 'sem-classificacao'}`}>
                     <span>Qualidade</span>
                     <strong>{number(quality)}{Number.isFinite(quality) && <small>/10</small>}</strong>
                   </li>
-                  {trip.criteria.map(({ id, label }) => <li key={id} className={`tier-${scoreTier(scores[id])}`} title={label}>
+                  {trip.criteria.map(({ id, label }) => <li key={id} className={`explore-criterion tier-${scoreTier(scores[id])}`} title={label}>
                     <strong>{number(scores[id])}</strong><span aria-hidden="true">{shortCriteria[id] ?? label}</span><span className="visually-hidden">{label}</span>
                   </li>)}
                 </ul>}

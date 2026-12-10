@@ -31,7 +31,7 @@ Preencha `viagem.json` e cole os links em `links.txt`, um por linha. Se você j�
 
 Use a seção **Casos especiais** do prompt para descrever roteiros alternativos. Cadastre o mesmo ID e o texto da etiqueta em `casosEspeciais` no `viagem.json`. Cada avaliação pode retornar `casos_especiais` com pares de `id` e `justificativa`. O catálogo exibe essas etiquetas nos cards, com a justificativa na página do imóvel. A nota geral usa os critérios da rotina principal.
 
-Use `requisitosPorFaixa` no `viagem.json` para declarar necessidades próprias da viagem. Cada faixa, de `bronze` a `colorido`, recebe uma lista de requisitos. Cada requisito tem um `rotulo` e uma lista `qualquerDe` com os campos que podem atendê-lo. Use um único campo para exigir uma comodidade específica e requisitos separados quando todos precisam ser atendidos. `motivo` pode personalizar a mensagem exibida.
+Use `requisitosPorFaixa` no `viagem.json` para declarar necessidades próprias da viagem. Cada faixa, de `bronze` a `estrelado`, recebe uma lista de requisitos. Cada requisito tem um `rotulo` e uma lista `qualquerDe` com os campos que podem atendê-lo. Use um único campo para exigir uma comodidade específica e requisitos separados quando todos precisam ser atendidos. `motivo` pode personalizar a mensagem exibida.
 
 ```json
 {
@@ -47,7 +47,7 @@ Use `requisitosPorFaixa` no `viagem.json` para declarar necessidades próprias d
 }
 ```
 
-Se uma ausência for confirmada, a maior faixa possível passa a ser a anterior à do requisito. `confirmarRequisitosParaFaixa` exige que os requisitos daquela faixa e das anteriores estejam confirmados para avançar. Os requisitos de `colorido` exigem confirmação para a oferta extraordinária. Uma viagem sem `requisitosPorFaixa` segue os critérios gerais. Rode `npm run viagem -- atualizar <viagem>` para recalcular o catálogo após editar a configuração.
+Nas faixas de bronze a diamante, uma ausência confirmada limita o imóvel à faixa anterior à do requisito. `confirmarRequisitosParaFaixa` exige que os requisitos daquela faixa e das anteriores estejam confirmados para avançar. Um imóvel Diamante sobe para Estrelado quando atende à regra de oferta extraordinária e aos requisitos de `estrelado` da viagem. Uma viagem sem `requisitosPorFaixa` segue os critérios gerais. Rode `npm run viagem -- atualizar <viagem>` para recalcular o catálogo após editar a configuração.
 
 ## Busca de imóveis no Airbnb (scraper 0)
 
