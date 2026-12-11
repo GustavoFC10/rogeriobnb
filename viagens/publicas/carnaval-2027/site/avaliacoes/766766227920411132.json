@@ -1,0 +1,190 @@
+{
+  "airbnb_id": "766766227920411132",
+  "titulo": "Casa com piscina em Itapoá",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Estacionamento gratuito no local anunciado; número de vagas não informado.",
+      "Texto complementar: oferta com total de R$ 3.113,00 para oito hóspedes, 06/02 a 09/02/2027, com botão Reservar; dentro do teto de R$ 3.600. Não há cobrança obrigatória adicional identificada.",
+      "Capacidade anunciada no cabeçalho: 9 hóspedes.",
+      "Check-in depois das 12h; checkout antes das 15h. Cancelamento gratuito antes de 07/01/2027; reembolso parcial antes de 30/01."
+    ],
+    "pendencias": [
+      "Reconfirmar oferta e total antes de reservar; detalhamento de taxas não capturado, sem adicional específico conhecido.",
+      "Consultar regras integrais, não capturadas.",
+      "Confirmar que o estacionamento gratuito comporta os dois carros simultaneamente."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 3113,
+    "por_pessoa_brl": 389.13,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A praia parece acessível a pé em cerca de dez minutos, mas um hóspede corrigiu a localização no aplicativo para cinco ou seis quadras, e outro aponta afastamento do centro. A tranquilidade é corroborada. O acesso a serviços sem carro ainda precisa ser esclarecido.",
+      "pontos_positivos": [
+        "Praia alcançável a pé segundo evidências disponíveis",
+        "Entorno tranquilo relatado"
+      ],
+      "pontos_negativos": [
+        "Afastamento do centro relatado",
+        "Posição no aplicativo contestada por hóspede"
+      ],
+      "evidencias": [
+        "Destaque do anúncio: cerca de 10 minutos a pé.",
+        "Comentário de fevereiro de 2026: localização errada no aplicativo, 5/6 quadras da praia.",
+        "Maio de 2026: um pouco distante do centro, lugar tranquilo."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A galeria mostra três quartos com camas de casal, camas de solteiro ou beliches e cortinas, permitindo inferir acomodação dos oito sem depender da sala. O texto de distribuição cobre apenas dois dormitórios (sete lugares), portanto a composição exata e a climatização de cada quarto precisam ser confirmadas. Hóspedes relatam conforto e ar-condicionado funcional.",
+      "pontos_positivos": [
+        "Três quartos fotografados",
+        "Camas de casal e beliches permitem distribuição flexível",
+        "Climatização anunciada e funcionamento elogiado"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: quarto 1 com cama de casal e cama menor; quarto 2 com camas e beliche; quarto 3 com cama de casal.",
+        "Texto complementar: 9 hóspedes, 3 quartos, 5 camas; distribuição textual somente para dois quartos.",
+        "Novembro de 2026: ar-condicionado funcionando; março de 2026: casa confortável e arejada."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha tem armários, geladeira, fogão e mesa de apoio aparentes; equipamentos e utensílios são descritos e corroborados. Dois banheiros permitem uso alternado, embora possam formar filas no retorno da praia. Não há máquina de lavar anunciada; chuveiro externo ajuda. Vagas e água quente precisam de esclarecimento.",
+      "pontos_positivos": [
+        "Cozinha equipada, com fogão, forno e micro-ondas",
+        "Dois banheiros e chuveiro externo",
+        "Wi-Fi e estacionamento gratuito anunciado"
+      ],
+      "pontos_negativos": [
+        "Sem máquina de lavar, reduzindo facilidade de lidar com itens molhados",
+        "Água quente marcada como indisponível na lista de comodidades; eventual funcionamento de chuveiros aquecidos não está confirmado."
+      ],
+      "evidencias": [
+        "Galeria: cozinha com bancada e mesa, dois banheiros revestidos.",
+        "Comodidades: utensílios, fogão, forno, refrigerador; máquina de lavar e água quente marcadas como indisponíveis.",
+        "Novembro de 2026: utensílios funcionando.",
+        "Comodidades: estacionamento gratuito sem número de vagas."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 9,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A piscina privativa, deck/pátio, pergolado, área de churrasco coberta e varanda comprida oferecem lazer e relaxamento prolongado, com opções protegidas do sol e chuva. A sala interna tem assentos mais limitados, mas o conjunto externo amplia muito a experiência. A manutenção da piscina implica visitas de funcionários, sem indicação de compartilhamento com outros hóspedes.",
+      "pontos_positivos": [
+        "Piscina privativa com pátio e pergolado",
+        "Churrasqueira e área coberta para refeições",
+        "Varanda com redes e assentos",
+        "TV de 52 polegadas anunciada"
+      ],
+      "pontos_negativos": [
+        "Sala interna aparenta não acomodar oito sentados confortavelmente de uma vez",
+        "Visitas de manutenção da piscina relatadas, reduzindo privacidade momentânea"
+      ],
+      "evidencias": [
+        "Galeria: piscina em pátio murado, pergolado, cadeiras, varanda e churrasqueira com bancada.",
+        "Destaque: piscina privativa e área de churrasco.",
+        "Comentário recente sem data absoluta: funcionários passavam diariamente para limpar a piscina."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 8.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Fotos mostram ambientes organizados, revestimentos de aparência funcional e piscina cuidada. Relatos recentes reiteram limpeza da casa e manutenção ativa da piscina, oferecendo corroboração forte.",
+      "pontos_positivos": [
+        "Limpeza elogiada repetidamente",
+        "Manutenção ativa da piscina relatada",
+        "Ambientes aparentemente cuidados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentários de outubro e novembro de 2026: imóvel impecável/limpo e piscina limpa.",
+        "Comentário recente sem data absoluta: limpeza diária da piscina.",
+        "Galeria: piscina, pátio e interiores sem desgaste grave discernível."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Diversos hóspedes confirmam correspondência das fotos, utensílios funcionais e boa condução do check-in. A contestação da localização no aplicativo é uma divergência de representação relevante, distinta da distância real avaliada em localização; não há prova de que tenha sido corrigida nem de que seja culpa do anfitrião.",
+      "pontos_positivos": [
+        "Correspondência das fotos repetidamente relatada",
+        "Informações claras e atendimento prestativo",
+        "44 avaliações e histórico de hospedagem"
+      ],
+      "pontos_negativos": [
+        "Relato específico de localização incorreta no aplicativo"
+      ],
+      "evidencias": [
+        "Novembro de 2026: informações claras, check-in e checkout tranquilos, fotos correspondentes.",
+        "Setembro e março de 2026: imagens correspondem ao imóvel.",
+        "Fevereiro de 2026: localização errada no aplicativo."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha e jantar",
+      "Três quartos",
+      "Dois banheiros",
+      "Varanda",
+      "Churrasqueira",
+      "Piscina e pátio"
+    ],
+    "observacoes": [
+      "Piscina com borda pavimentada, pergolado e muros; varanda coberta com rede e espaço de churrasco.",
+      "Galeria mostra terceiro dormitório além dos dois descritos no quadro de camas.",
+      "Sala e mesa interna têm ocupação visualmente mais limitada que os espaços externos."
+    ],
+    "limitacoes": [
+      "Mosaico de 278 × 2048 px; não é possível identificar todos os detalhes ou contar vagas.",
+      "Não permite aferir conforto térmico, profundidade da piscina ou estado fino dos colchões."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa com forte vocação para lazer na própria hospedagem e espaços externos variados.",
+    "experiencia_esperada": "Combinar praia com tardes na piscina e churrasco, utilizando os dormitórios para descanso; deslocamentos ao centro podem exigir carro.",
+    "principais_pontos_positivos": [
+      "Piscina privativa",
+      "Varanda e churrasqueira",
+      "Limpeza e manutenção corroboradas",
+      "Três dormitórios fotografados"
+    ],
+    "principais_pontos_negativos": [
+      "Afastamento do centro e divergência de localização",
+      "Ausência anunciada de máquina de lavar",
+      "Assentos internos limitados"
+    ],
+    "diferenciais": [
+      "Piscina com pergolado e áreas externas cobertas"
+    ],
+    "divergencias": [
+      "Cabeçalho anuncia nove hóspedes, campo normalizado oito; distribuição textual de apenas dois quartos não explica a capacidade integral.",
+      "Hóspede contestou localização exibida pelo aplicativo."
+    ],
+    "pendencias": [
+      "Confirmar endereço e percurso real até praia e mercados.",
+      "Confirmar terceiro quarto, distribuição de camas, climatização de cada dormitório, água quente e duas vagas.",
+      "Combinar horários de manutenção da piscina e verificar regras integrais."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

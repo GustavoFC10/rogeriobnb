@@ -181,7 +181,7 @@ def rota_chatgpt(texto: str) -> str | None:
 
 
 class EdgeAberto:
-    def __init__(self):
+    def __init__(self, *, aguardar_atalho: bool = True):
         if not hasattr(ctypes, "windll"):
             raise RuntimeError("O modo GUI do Edge requer Windows.")
         self._user32 = ctypes.windll.user32
@@ -193,8 +193,9 @@ class EdgeAberto:
         self._user32.GetWindowRect.argtypes = (wintypes.HWND, ctypes.POINTER(wintypes.RECT))
         self._user32.GetWindowRect.restype = wintypes.BOOL
         self.ultimo_endereco = ""
-        print("Abra o ChatGPT no Edge. Com o Edge em primeiro plano, pressione Shift+J.", flush=True)
-        aguardar_inicio_processo()
+        if aguardar_atalho:
+            print("Abra o ChatGPT no Edge. Com o Edge em primeiro plano, pressione Shift+J.", flush=True)
+            aguardar_inicio_processo()
         self.janela = self._user32.GetForegroundWindow()
         classe = ctypes.create_unicode_buffer(100)
         self._user32.GetClassNameW(self.janela, classe, len(classe))

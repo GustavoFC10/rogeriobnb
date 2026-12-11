@@ -1,0 +1,193 @@
+{
+  "airbnb_id": "1331883541119804686",
+  "titulo": "Casa ampla e aconchegante",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta capturada para oito hóspedes, 06/02/2027 a 09/02/2027, três noites, total anunciado de R$ 2487.00, abaixo de R$ 3.600; botão Reservar exibido.",
+      "Texto complementar e descrição admitem 12 hóspedes; campo normalizado registra oito, ambos permitem o grupo.",
+      "Pátio interno gratuito para até cinco carros conforme descrição.",
+      "Check-in flexível; checkout antes das 14h. Cancelamento gratuito antes de 05/02."
+    ],
+    "pendencias": [
+      "Confirmar distribuição de camas, sem impedimento comprovado à capacidade permitida.",
+      "Detalhamento das taxas e regras integrais não capturado; verificar antes da reserva. Não há outra cobrança obrigatória identificada.",
+      "Reconfirmar disponibilidade e total ao reservar."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2487,
+    "por_pessoa_brl": 310.88,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 7.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "A caminhada de cerca de 600 m é adequada para idas e voltas, e a concentração de serviços no bairro central facilita abastecimento e passeios curtos. Hóspedes confirmam acesso à praia e comércio, além de tranquilidade.",
+      "pontos_positivos": [
+        "Praia acessível a pé",
+        "Mercados, farmácia e padarias próximos",
+        "Praça e serviços no bairro"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: 600 m da praia, mercados, panificadoras e posto de saúde próximos.",
+        "Texto complementar: bairro central de Itapoá, perto da prefeitura e comércio.",
+        "Comentário de 2025-11: fácil acesso à praia, farmácia e mercado próximos, vizinhança tranquila."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A distribuição declarada soma sete lugares nos três dormitórios, portanto pelo menos um dos oito dependeria de lugar de dormir na sala, com menor privacidade. Os quartos possuem camas e janelas, mas alguns são densos e só há ventiladores portáteis declarados. O arranjo exato da sala e a climatização no verão precisam ser esclarecidos.",
+      "pontos_positivos": [
+        "Três dormitórios fechados",
+        "Camas convencionais nos quartos",
+        "Ventiladores portáteis declarados"
+      ],
+      "pontos_negativos": [
+        "Pelo menos um hóspede na sala segundo a distribuição declarada",
+        "Quarto 1 e quarto 3 com camas próximas entre si"
+      ],
+      "evidencias": [
+        "Distribuição: quarto 1 casal e solteiro, quarto 2 casal, quarto 3 duas solteiro; sala duas casal e uma solteiro.",
+        "Galeria: quartos de madeira, camas próximas, janelas com cortinas; cama visível na sala.",
+        "Comodidades: ventiladores portáteis, ar-condicionado indisponível.",
+        "Comentário de 2026-09: bons quartos."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três banheiros, cozinha com equipamentos usuais e pátio com capacidade declarada de cinco carros reduzem gargalos. A cozinha interna tem bancada e circulação mais limitadas, mas há relato de preparo de todas as refeições. Água quente aparece como indisponível, ressalva importante que requer confirmação, apesar dos banheiros completos.",
+      "pontos_positivos": [
+        "Três banheiros completos",
+        "Cozinha equipada e corroborada por hóspede",
+        "Estacionamento para até cinco carros declarado",
+        "Lavadora, Wi-Fi e chuveiro externo"
+      ],
+      "pontos_negativos": [
+        "Água quente listada como não oferecida",
+        "Bancada interna aparentemente limitada para preparo simultâneo"
+      ],
+      "evidencias": [
+        "Galeria: cozinha com geladeira e fogão, três seções de banheiros com box e pátio amplo.",
+        "Descrição: até cinco carros no pátio interno.",
+        "Comodidades e texto complementar: água quente indisponível; máquina de lavar e Wi-Fi.",
+        "Comentário de 2025-11: cozinha permite preparar todas as refeições."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 8.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "A extensa área coberta com mesas, cadeiras, churrasqueira anunciada e redes permite que oito pessoas permaneçam juntas inclusive com chuva. O quintal amplia as alternativas de descanso. A sala interna contém lugar de dormir, o que pode limitar seu uso noturno como sala; a área coberta independente evita que esse seja um gargalo dominante.",
+      "pontos_positivos": [
+        "Área externa coberta muito ampla",
+        "Mesas, cadeiras, redes e churrasqueira",
+        "Quintal amplo declarado",
+        "Possibilidade de convivência independente da sala"
+      ],
+      "pontos_negativos": [
+        "Sala interna contém cama e pode ser utilizada para dormir, restringindo seu uso noturno"
+      ],
+      "evidencias": [
+        "Galeria: espaço coberto comprido, mesas, cadeiras, rede e pátio; cama na sala.",
+        "Descrição: área de festa, churrasqueira, suporte para redes e gramado nos fundos.",
+        "Comentário de 2025-11: área externa agradável com redes, mesa e churrasqueira.",
+        "Comentário de 2026-01: bastante espaço externo."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A casa apresenta mobiliário e revestimentos simples, com alguns sinais de uso, sem defeito grave claramente visível. Os relatos de limpeza e organização sustentam conservação satisfatória; não há evidência de padrão excepcional em todos os ambientes.",
+      "pontos_positivos": [
+        "Limpeza e organização relatadas",
+        "Banheiros com aparência funcional",
+        "Áreas cobertas e pisos aparentemente cuidados"
+      ],
+      "pontos_negativos": [
+        "Mobiliário e algumas superfícies com desgaste visual leve"
+      ],
+      "evidencias": [
+        "Galeria: quartos com móveis usados, banheiros revestidos e área externa coberta com piso regular.",
+        "Comentários de 2025-12: limpo, organizado e conforme descrição/fotos.",
+        "Comentário de 2026-09: ambiente organizado."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Relatos específicos corroboram a correspondência às fotos, comunicação rápida e check-in tranquilo. A capacidade de oito é admitida por todas as fontes, mas há contagens divergentes de camas e a sala consta como dormitório; a composição precisa ser explicitada para evitar surpresa. Não há relato de falha de entrega.",
+      "pontos_positivos": [
+        "Superhost e 16 avaliações do imóvel",
+        "Atendimento e correspondência corroborados",
+        "Check-in e checkout bem conduzidos segundo hóspede"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentários de 2025-12: conforme descrição, fotos e resposta rápida; outro relata check-in e checkout tranquilos.",
+        "Descrição: 12 pessoas, sete camas; texto complementar: 12 hóspedes, oito camas; distribuição enumera cinco nos quartos e três na sala.",
+        "Anfitrião: dois anos de hospedagem, taxa de resposta 100% até uma hora."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala com cama e TV",
+      "Cozinha",
+      "Área de jantar",
+      "Três dormitórios",
+      "Três banheiros",
+      "Fachada e pátio",
+      "Área coberta com mesas e rede"
+    ],
+    "observacoes": [
+      "Área coberta extensa é especialmente útil para reunir o grupo sob chuva.",
+      "Sala com cama e quartos de dimensões visualmente modestas; há cinco camas nos quartos declarados.",
+      "Três seções de banheiro são mostradas, duas com aparência semelhante.",
+      "Pátio de brita e acesso interno visíveis."
+    ],
+    "limitacoes": [
+      "Não há confirmação visual integral do gramado traseiro e de todas as camas declaradas na sala.",
+      "Fotos não comprovam água quente ou qualidade dos colchões."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa com ótima vocação para permanência coletiva, especialmente pela área coberta externa, com concessão na distribuição de sono.",
+    "experiencia_esperada": "Oito amigos podem usar o espaço externo como núcleo de refeições e descanso, alternando com praia próxima; parte do sono pode ocorrer na sala.",
+    "principais_pontos_positivos": [
+      "Área de convivência coberta ampla",
+      "Três banheiros e pátio para carros",
+      "Comércio e praia próximos",
+      "Cozinha elogiada"
+    ],
+    "principais_pontos_negativos": [
+      "Um ou mais hóspedes podem dormir na sala",
+      "Água quente indicada como indisponível",
+      "Climatização limitada a ventiladores declarados"
+    ],
+    "diferenciais": [
+      "Área coberta extensa e funcional para chuva e refeições"
+    ],
+    "divergencias": [
+      "Descrição fala em sete camas, cabeçalho em oito e capacidade de 12; campo normalizado de hóspedes registra oito. A distribuição por ambientes soma oito camas e inclui três na sala."
+    ],
+    "pendencias": [
+      "Confirmar camas reais na sala e conforto térmico em fevereiro.",
+      "Confirmar chuveiros com água quente, enxoval e regras integrais.",
+      "Verificar disposição de assentos e horários do check-in flexível."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

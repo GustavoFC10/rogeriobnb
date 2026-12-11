@@ -25,7 +25,7 @@ from tempfile import TemporaryDirectory
 from typing import TYPE_CHECKING
 from uuid import uuid4
 
-from rpa_base import PararExecucao, aguardar
+from rpa_base import PararExecucao, aguardar, aguardar_inicio_processo
 from rpa_base.cache import carregar_cache, carregar_checkpoint, marcar_como_processado, salvar_checkpoint
 from organizar_lotes import bloquear_fila, ler_fila, lotes_legados
 from prioridade_imoveis import Prioridade, calcular_prioridade
@@ -77,7 +77,7 @@ def argumentos() -> argparse.Namespace:
     parser.add_argument("--saida", type=Path, required=True)
     parser.add_argument("--prompt", type=Path, required=True)
     parser.add_argument("--viagem", type=Path, help="Configuração da viagem para priorizar a fila.")
-    parser.add_argument("--fluxo", choices=("padrao", "premium"),
+    parser.add_argument("--fluxo", choices=("padrao", "premium", "freestyle"),
                         help="Sobrescreve fluxoAvaliacao da viagem nesta execução.")
     parser.add_argument("--ordem-lotes", action="store_true", help="Segue a ordem numérica dos lotes preparados.")
     parser.add_argument("--checkpoint", type=Path, help="Padrão: checkpoint.json na pasta de saída.")
@@ -87,6 +87,8 @@ def argumentos() -> argparse.Namespace:
     parser.add_argument("--lote", help="Processa somente este lote, por exemplo lote_02.")
     parser.add_argument("--limite-lotes", type=int, help="Número máximo de lotes pendentes por execução.")
     parser.add_argument("--sem-pausa", action="store_true", help="Ignora a pausa local entre ciclos nesta execução.")
+    parser.add_argument("--reenviar-pendente", action="store_true",
+                        help="No freestyle, permite reenviar com Shift+J um lote enviado cujo resultado não foi salvo.")
     parser.add_argument("--rodada", help="Salva uma nova rodada em uma pasta separada, por exemplo dados-atualizados.")
     parser.add_argument("--airbnb-id", help="Avalia um único imóvel e grava uma saída individual.")
     parser.add_argument("--downloads", type=Path, default=Path.home() / "Downloads",
@@ -650,6 +652,16 @@ def baixar_avaliacao_gui(
     raise TimeoutError(f"O download da avaliação não apareceu em {pasta}.")
 
 
+def enviar_lote_gui(edge: EdgeAberto, arquivos: list[Path], mensagem: str, saida: Path, modelo: dict, ids: set[str]) -> bool:
+    edge.iniciar_chat()
+    edge.anexar(arquivos)
+    if avaliacao_ja_validada(saida, modelo, ids):
+        return False
+    print(f"{saida.name} com {len(arquivos)} arquivos selecionados. Colando o prompt.", flush=True)
+    edge.enviar(mensagem, novo=True)
+    return True
+
+
 def processar_lote_gui(
     edge: EdgeAberto, pares: list[ParAvaliacao], prompt: str, modelo: dict, saida: Path, args: argparse.Namespace,
     registrar_envio,
@@ -665,12 +677,11 @@ def processar_lote_gui(
         temporario = Path(pasta).resolve()
         arquivos, mensagem = preparar_anexos(pares, temporario, prompt, saida.name)
         recebido = temporario / saida.name
-        edge.iniciar_chat()
-        edge.anexar(arquivos)
-        if avaliacao_ja_validada(saida, modelo, ids):
+        if not enviar_lote_gui(
+            edge, arquivos, mensagem + "\n\nSe não conseguir oferecer o arquivo para download, use esta saída de reserva. " + reserva,
+            saida, modelo, ids,
+        ):
             return False
-        print(f"{saida.name} com {len(arquivos)} arquivos selecionados. Colando o prompt.", flush=True)
-        edge.enviar(mensagem + "\n\nSe não conseguir oferecer o arquivo para download, use esta saída de reserva. " + reserva, novo=True)
         registrar_envio()
         print(f"{saida.name} enviado. Aguardando a resposta do ChatGPT.", flush=True)
 
@@ -783,7 +794,74 @@ def executar_pendentes(pendentes, checkpoint: Path, ritmo: Path | None, modelo: 
         print(f"Salvo e validado: {saida}" if salvo else f"{saida.name}: avaliação já validada.")
 
 
+def aguardar_download_manual(downloads: Path, saida: Path, modelo: dict, ids: set[str], desde_ns: int) -> None:
+    print(f"Baixe {saida.name} manualmente em {downloads}. Também pode salvá-lo em {saida.parent}.", flush=True)
+    vistos = {}
+    with TemporaryDirectory(dir=saida.parent) as pasta:
+        recebido = Path(pasta) / saida.name
+        while not avaliacao_ja_validada(saida, modelo, ids):
+            arquivos = arquivos_de_download(downloads, saida.name)
+            for caminho, info in sorted(arquivos.items(), key=lambda item: item[1][1], reverse=True):
+                if info[1] < desde_ns or vistos.get(caminho) == info:
+                    continue
+                try:
+                    shutil.copyfile(caminho, recebido)
+                    validar_avaliacao(recebido, modelo, ids)
+                except OSError:
+                    continue
+                except ValueError as exc:
+                    vistos[caminho] = info
+                    print(f"{caminho.name} não foi importado ({exc}). Baixe o JSON completo deste lote.", flush=True)
+                    continue
+                gravar_avaliacao(recebido, saida, modelo, ids)
+                return
+            time.sleep(0.8)
+
+
+def executar_freestyle(args, pendentes, checkpoint: Path, ritmo: Path, prompt: str, modelo: dict) -> None:
+    from rpa_base.edge_gui import EdgeAberto
+
+    print("Freestyle no Edge. Use Ctrl+C no terminal para encerrar.", flush=True)
+    for chave, itens, saida in pendentes:
+        ids = {item.airbnb_id for item in itens}
+        estado = carregar_checkpoint(str(checkpoint))
+        envios = estado.setdefault("freestyle_envios", {})
+        enviado_em = None if args.reenviar_pendente else envios.get(chave)
+        saida.parent.mkdir(parents=True, exist_ok=True)
+        if enviado_em is None and not avaliacao_ja_validada(saida, modelo, ids):
+            print(f"Com o ChatGPT no Edge em primeiro plano, pressione Shift+J para enviar {saida.name}.", flush=True)
+            while True:
+                aguardar_inicio_processo(tecla_finalizar=None, mostrar_alerta=False)
+                try:
+                    edge = EdgeAberto(aguardar_atalho=False)
+                    if edge.verificar_chatgpt():
+                        break
+                    print("Abra o ChatGPT no Edge e pressione Shift+J novamente.", flush=True)
+                except RuntimeError as exc:
+                    print(f"{exc} Pressione Shift+J novamente quando estiver pronto.", flush=True)
+            with TemporaryDirectory(dir=saida.parent) as pasta:
+                arquivos, mensagem = preparar_anexos(itens, Path(pasta).resolve(), prompt, saida.name)
+                desde_ns = time.time_ns()
+                with reservar_lote(ritmo, sem_pausa=True) as registrar_envio:
+                    if enviar_lote_gui(edge, arquivos, mensagem, saida, modelo, ids):
+                        enviado_em = desde_ns
+                        envios[chave] = enviado_em
+                        salvar_checkpoint(str(checkpoint), estado)
+                        registrar_envio()
+                        print(f"{saida.name} enviado.", flush=True)
+        if enviado_em is not None:
+            aguardar_download_manual(args.downloads, saida, modelo, ids, enviado_em)
+        if chave in envios:
+            envios.pop(chave, None)
+            salvar_checkpoint(str(checkpoint), estado)
+        marcar_como_processado(str(checkpoint), chave)
+        print(f"Salvo e validado: {saida}", flush=True)
+
+
 def selecionar_pendentes(grupos, pasta_resultados: Path, checkpoint: Path, modelo: dict, args, fluxo: str):
+    envios = carregar_checkpoint(str(checkpoint)).get("freestyle_envios", {}) if fluxo == "freestyle" and args.executar else {}
+    if envios:
+        grupos = dict(sorted(grupos.items(), key=lambda grupo: grupo[0] not in envios))
     pendentes = []
     for chave, itens in grupos.items():
         saida = pasta_resultados / f"avaliacao_{chave}.json"
@@ -798,6 +876,10 @@ def selecionar_pendentes(grupos, pasta_resultados: Path, checkpoint: Path, model
             else:
                 print(f"{saida.name}: avaliação já validada.")
                 if args.executar:
+                    if chave in envios:
+                        estado = carregar_checkpoint(str(checkpoint))
+                        estado["freestyle_envios"].pop(chave, None)
+                        salvar_checkpoint(str(checkpoint), estado)
                     marcar_como_processado(str(checkpoint), chave)
                 continue
         envio = f"{len(itens)} chamadas à Groq" if fluxo == "premium" else f"{2 * len(itens)} anexos"
@@ -825,8 +907,12 @@ def main() -> None:
 def executar_fila(args, ritmo: Path) -> None:
     viagem = json.loads(args.viagem.read_text(encoding="utf-8-sig")) if args.viagem else {}
     fluxo = args.fluxo or viagem.get("fluxoAvaliacao", "padrao")
-    if fluxo not in ("padrao", "premium"):
-        raise ValueError('Use "padrao" ou "premium" em fluxoAvaliacao no viagem.json.')
+    if fluxo not in ("padrao", "premium", "freestyle"):
+        raise ValueError('Use "padrao", "premium" ou "freestyle" em fluxoAvaliacao no viagem.json.')
+    if args.reenviar_pendente and (fluxo != "freestyle" or not args.executar):
+        raise ValueError("--reenviar-pendente exige uma execução com --fluxo freestyle.")
+    if fluxo == "freestyle" and args.executar and (os.name != "nt" or args.playwright or args.navegador != "msedge"):
+        raise ValueError("O fluxo freestyle usa a janela do Microsoft Edge no Windows, pelo modo GUI.")
     fila = ler_fila(args.lotes)
     lotes = fila[1] if fila is not None else lotes_legados(args.lotes)
     if not args.lote:
@@ -858,6 +944,11 @@ def executar_fila(args, ritmo: Path) -> None:
     elif pendentes:
         if fluxo == "premium":
             executar_com_groq(args, pendentes, checkpoint, prompt, modelo)
+        elif fluxo == "freestyle":
+            try:
+                executar_freestyle(args, pendentes, checkpoint, ritmo, prompt, modelo)
+            except PararExecucao:
+                print("Execução encerrada pelo usuário.")
         else:
             executar_com_navegador(args, pendentes, checkpoint, ritmo, prompt, modelo)
 

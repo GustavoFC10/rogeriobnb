@@ -6,26 +6,29 @@ import pyautogui as pag
 from .excecoes import PararExecucao
 
 
-def aguardar_inicio_processo(hotkey_iniciar=None, tecla_finalizar="esc"):
+def aguardar_inicio_processo(hotkey_iniciar=None, tecla_finalizar="esc", *, mostrar_alerta=True):
     if hotkey_iniciar is None:
         hotkey_iniciar = ["shift", "j"]
 
     texto_hotkey_iniciar = "+".join(hotkey_iniciar)
+    outros_modificadores = set(("ctrl", "alt", "windows")) - set(hotkey_iniciar)
 
-    pag.alert(
-        f"o bot esta pronto para iniciar.\n"
-        f"Pressione {texto_hotkey_iniciar} para iniciar o processo.\n"
-        f"Pressione {tecla_finalizar} para finalizar o bot."
-    )
+    if mostrar_alerta:
+        pag.alert(
+            f"o bot esta pronto para iniciar.\n"
+            f"Pressione {texto_hotkey_iniciar} para iniciar o processo.\n"
+            f"Pressione {tecla_finalizar} para finalizar o bot."
+        )
     while True:
-        if all(kb.is_pressed(tecla) for tecla in hotkey_iniciar):
+        if (all(kb.is_pressed(tecla) for tecla in hotkey_iniciar)
+                and not any(kb.is_pressed(tecla) for tecla in outros_modificadores)):
             while any(kb.is_pressed(tecla) for tecla in hotkey_iniciar):
                 pag.sleep(0.1)
             break
-        elif kb.is_pressed(tecla_finalizar):
+        elif tecla_finalizar and kb.is_pressed(tecla_finalizar):
             raise PararExecucao(tecla_finalizar)
         else:
-            aguardar(0.1)
+            pag.sleep(0.1)
 
 
 def pausar_ate_confirmacao(tecla_continuar, tecla_finalizar):

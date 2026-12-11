@@ -1,10 +1,12 @@
 import json
+import os
 import tempfile
 import unittest
 from pathlib import Path
+from types import SimpleNamespace
 from unittest.mock import patch
 
-from scraper_chatgpt_avaliacao import PAUSA_ENTRE_CICLOS, bloquear_execucao, reservar_lote
+from scraper_chatgpt_avaliacao import PAUSA_ENTRE_CICLOS, bloquear_execucao, executar_freestyle, reservar_lote
 
 
 class RitmoLotesTest(unittest.TestCase):
@@ -71,3 +73,62 @@ class RitmoLotesTest(unittest.TestCase):
                     self.fail("Uma segunda execução conseguiu abrir a sessão.")
         with bloquear_execucao(self.ritmo):
             pass
+
+
+class FreestyleTest(unittest.TestCase):
+    def test_envia_por_atalho_importa_download_e_retoma_sem_reenviar(self):
+        modelo = {"schema_version": "1", "metodologia_version": "teste", "avaliacoes": [{"airbnb_id": "101"}]}
+        with tempfile.TemporaryDirectory() as pasta:
+            raiz = Path(pasta)
+            downloads = raiz / "Downloads"
+            downloads.mkdir()
+            checkpoint = raiz / "checkpoint.json"
+            ritmo = raiz / "ritmo-lotes.json"
+            args = SimpleNamespace(downloads=downloads, reenviar_pendente=False)
+            pendentes = []
+            for n, airbnb_id in enumerate(("101", "102"), 1):
+                dados = raiz / f"{airbnb_id}.json"
+                imagem = raiz / f"{airbnb_id}.png"
+                dados.write_text("{}", encoding="utf-8")
+                imagem.write_bytes(b"imagem")
+                par = SimpleNamespace(airbnb_id=airbnb_id, dados_json=dados, imagem_galeria=imagem)
+                lote = f"lote_0{n}"
+                pendentes.append((lote, [par], raiz / f"avaliacao_{lote}.json"))
+
+            def download(nome, airbnb_id):
+                caminho = downloads / nome
+                dados = {**modelo, "avaliacoes": [{"airbnb_id": airbnb_id}]}
+                caminho.write_text(json.dumps(dados), encoding="utf-8")
+                return caminho
+
+            antigo = download("avaliacao_lote_01.json", "101")
+            os.utime(antigo, (1, 1))
+            eventos = []
+
+            def esperar(segundos):
+                eventos.append("download")
+                if eventos.count("download") == 1:
+                    download("avaliacao_lote_01 (1).json", "101")
+                else:
+                    raise KeyboardInterrupt
+
+            with (
+                patch("scraper_chatgpt_avaliacao.aguardar_inicio_processo", side_effect=lambda **_: eventos.append("atalho")),
+                patch("rpa_base.edge_gui.EdgeAberto") as edge,
+                patch("scraper_chatgpt_avaliacao.time.sleep", side_effect=esperar),
+            ):
+                edge.return_value.enviar.side_effect = lambda *a, **kw: eventos.append("envio")
+                with self.assertRaises(KeyboardInterrupt):
+                    executar_freestyle(args, pendentes, checkpoint, ritmo, "Avalie.", modelo)
+                self.assertEqual(eventos, ["atalho", "envio", "download", "atalho", "envio", "download"])
+                self.assertEqual(edge.return_value.iniciar_chat.call_count, 2)
+                self.assertEqual(edge.return_value.anexar.call_count, 2)
+                self.assertEqual(json.loads(checkpoint.read_text())["processados"], ["lote_01"])
+
+                download("avaliacao_lote_02.json", "102")
+                executar_freestyle(args, pendentes[1:], checkpoint, ritmo, "Avalie.", modelo)
+                self.assertEqual(edge.return_value.enviar.call_count, 2)
+                estado = json.loads(checkpoint.read_text())
+                self.assertEqual(estado["processados"], ["lote_01", "lote_02"])
+                self.assertEqual(estado["freestyle_envios"], {})
+                self.assertTrue(pendentes[1][2].is_file())

@@ -102,6 +102,18 @@ npm run viagem -- validar-prioridade
 
 O fluxo padrão do ChatGPT conta até oito lotes enviados por ciclo, aguarda 3h15 e retoma enquanto houver pendências. A contagem e o horário de retomada são preservados ao fechar o script. Use `--sem-pausa` para seguir sem a pausa local naquela execução quando o ChatGPT aceitar novos lotes. `--limite-lotes` define o máximo total da execução. No modo GUI, mantenha a janela do Edge ativa na hora da retomada. Use `Ctrl+C` para encerrar durante a pausa.
 
+### Fluxo freestyle
+
+```powershell
+npm run viagem -- avaliar carnaval-2027 --fluxo freestyle
+```
+
+No Windows, abra o ChatGPT no Edge e pressione `Shift+J` com a janela em primeiro plano. O avaliador abre um chat novo, anexa os dados e as imagens de um lote e envia o prompt. Baixe o JSON manualmente assim que o ChatGPT responder. O avaliador valida o arquivo em Downloads e o salva na pasta da viagem. Use `--downloads <pasta>` se o Edge salvar em outro local.
+
+Depois que o terminal confirmar o arquivo, pressione `Shift+J` quando quiser enviar o próximo lote. O ritmo do freestyle é manual. Para encerrar, use `Ctrl+C` no terminal. Ao retomar, o script aguarda o download de um lote já enviado. Para repetir um envio que ficou sem resposta, use `--reenviar-pendente` com `--fluxo freestyle`.
+
+### Rodadas de comparação
+
 ```powershell
 npm run viagem -- avaliar aniversario-mateus
 npm run viagem -- avaliar aniversario-mateus --rodada dados-atualizados
