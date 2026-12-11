@@ -1,0 +1,173 @@
+{
+  "airbnb_id": "1371702866272639175",
+  "titulo": "Ampla casa de quatro quartos",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Total exibido de R$ 2970.00 para oito hóspedes e três noites, com botão Reservar e datas confirmadas; abaixo do teto de R$ 3.600.",
+      "Cabeçalho permite 12 hóspedes; oito na consulta.",
+      "Cinco vagas cobertas gratuitas declaradas.",
+      "Check-in após 12h; checkout antes de 13h; cancelamento gratuito antes de 01/02."
+    ],
+    "pendencias": [
+      "Detalhamento das taxas não capturado; conferir o total no fechamento.",
+      "Regras integrais não capturadas; conferir antes de reservar."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2970,
+    "por_pessoa_brl": 371.25,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A casa é anunciada a uma quadra da praia e um hóspede relata cerca de cinco minutos de acesso. Mercados, padaria e lojas próximos favorecem uma rotina a pé. A captura sinaliza indicações de proximidade diferentes; o trajeto exato deve ser confirmado.",
+      "pontos_positivos": [
+        "Praia próxima corroborada por hóspede",
+        "Mercados, panificadora e lojas próximos"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral: uma quadra da praia, mercados, panificadora e lojas.",
+        "Comentário de janeiro de 2026: aproximadamente cinco minutos da praia.",
+        "Captura registra divergência de proximidade."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 7.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Quatro quartos e oito camas declarados sugerem boa divisão dos oito hóspedes, com menor concentração por dormitório. Ventiladores são anunciados, mas não há fotos dos quartos nem tipos de camas; a avaliação depende de confirmar o arranjo e conforto térmico.",
+      "pontos_positivos": [
+        "Quatro dormitórios",
+        "Oito camas declaradas",
+        "Ventiladores de teto e portáteis"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: 12 hóspedes, quatro quartos, oito camas.",
+        "Comodidades: ventiladores de teto e portáteis; ar-condicionado não oferecido.",
+        "Comentário de janeiro de 2026: casa ampla."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três banheiros e cozinha ampla com freezer, fogão, forno e lava-louças favorecem refeições e uso simultâneo. Cinco vagas cobertas declaradas e casa térrea simplificam a logística dos dois carros. A galeria curta não permite verificar os banheiros nem todos os equipamentos.",
+      "pontos_positivos": [
+        "Três banheiros",
+        "Cozinha com recursos para preparo em grupo",
+        "Cinco vagas cobertas declaradas",
+        "Lavadora, Wi-Fi e água quente"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: garagem coberta para cinco carros.",
+        "Comodidades: lava-louças, freezer, fogão, forno, água quente, lavadora e casa de um piso.",
+        "Galeria: cozinha com bancadas e armários.",
+        "Comentário de janeiro de 2026: equipada com tudo que precisavam."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Mesa interna longa com várias cadeiras e área coberta com churrasqueira e mesas oferecem espaços distintos para reunir oito pessoas, inclusive sob chuva. Quintal privativo e rede complementam o lazer. Não há TV anunciada, mas o conjunto é versátil para convivência.",
+      "pontos_positivos": [
+        "Mesa coletiva de grande porte",
+        "Área de churrasqueira coberta com mesas",
+        "Quintal privativo e rede",
+        "Sala separada"
+      ],
+      "pontos_negativos": [
+        "TV não oferecida"
+      ],
+      "evidencias": [
+        "Galeria: mesa interna longa, várias cadeiras, churrasqueira de alvenaria e mesas sob cobertura.",
+        "Comodidades: quintal totalmente cercado, rede, móveis externos, área de jantar externa; TV indisponível."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "As poucas imagens mostram superfícies, móveis e fachada em estado aparentemente satisfatório. O único comentário descreve organização, sem detalhar higiene dos quartos e banheiros. Não há base para extrapolar a boa impressão para todos os espaços.",
+      "pontos_positivos": [
+        "Áreas visíveis aparentemente conservadas",
+        "Relato de casa organizada"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: fachada, pisos, cozinha e área de churrasqueira aparentemente íntegros.",
+        "Comentário de janeiro de 2026: muito bem organizada."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A descrição apresenta capacidade, garagem e lazer com clareza, e o relato disponível corrobora equipamentos e acolhimento durante toda a estadia. O histórico específico é curto e a ausência de imagens de quartos exige confirmação, sem evidência de falha de entrega.",
+      "pontos_positivos": [
+        "Relato detalhado de atendimento do início ao fim",
+        "Descrição objetiva da estrutura"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: uma avaliação, anfitriã com dois anos de hospedagem.",
+        "Comentário de janeiro de 2026: apoio no check-in e checkout, casa equipada.",
+        "Descrição integral: quatro quartos, uma suíte, cinco vagas."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Fachada",
+      "Sala",
+      "Área coberta de churrasqueira",
+      "Área de jantar",
+      "Cozinha"
+    ],
+    "observacoes": [
+      "Casa térrea aparente, com frente gramada e acesso lateral.",
+      "Mesa longa com várias cadeiras e área de churrasco coberta com mesas.",
+      "Cozinha com bancada e armários."
+    ],
+    "limitacoes": [
+      "Galeria contém apenas cinco imagens úteis; restante da captura em branco.",
+      "Quartos, banheiros, extensão da garagem e equipamentos não estão suficientemente mostrados."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa ampla com forte potencial para refeições e convivência coletiva, próxima à praia, mas com cobertura visual incompleta dos dormitórios.",
+    "experiencia_esperada": "O grupo tende a ter espaço para cozinhar, reunir-se na churrasqueira e alternar atividades dentro e fora da casa, com logística simples para dois carros.",
+    "principais_pontos_positivos": [
+      "Quatro quartos e três banheiros declarados",
+      "Garagem ampla",
+      "Churrasqueira e mesa coletiva",
+      "Praia e comércio próximos"
+    ],
+    "principais_pontos_negativos": [
+      "TV não oferecida"
+    ],
+    "diferenciais": [
+      "Cinco vagas cobertas declaradas e área de refeições coletivas"
+    ],
+    "divergencias": [
+      "Captura sinaliza diferentes indicações de proximidade: uma quadra e cerca de cinco minutos; ambas sugerem proximidade, sem percurso confirmado.",
+      "Campo hóspedes_max=8 versus cabeçalho de 12, com oito aceitos na reserva.",
+      "Perfil identifica Maria Ivani; destaque e comentário citam Mariana, identidade de quem recebe não esclarecida."
+    ],
+    "pendencias": [
+      "Solicitar fotos e distribuição de camas, banheiros e climatização.",
+      "Confirmar enxoval, trajeto à praia e responsável pelo check-in."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

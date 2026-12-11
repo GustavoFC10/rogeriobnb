@@ -1,0 +1,170 @@
+{
+  "airbnb_id": "1282161173728494636",
+  "titulo": "Apartamento 100m da praia",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Texto complementar: apartamento inteiro em Itapoá, oito hóspedes, 06 a 09/02/2027, total R$ 2.300 e botão Reservar. Nenhum adicional obrigatório identificado; discriminação de taxas não capturada.",
+      "Duas vagas gratuitas na entrada da propriedade declaradas no texto complementar.",
+      "Check-in 08h–20h, checkout antes de 13h; cancelamento gratuito antes de 07/01."
+    ],
+    "pendencias": [
+      "Consultar regras integrais e composição final do total; confirmar dimensões e acesso simultâneo às vagas."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2300,
+    "por_pessoa_brl": 287.5,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 8.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "A praia declarada a 100 m e o acesso a pé ao comércio e centro, corroborados por hóspedes, permitem alternar praia, refeições e compras sem deslocar os carros constantemente.",
+      "pontos_positivos": [
+        "Praia muito próxima",
+        "Comércio e restaurantes acessíveis a pé"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Título e texto complementar: apartamento a 100 m da praia em Itapoá.",
+        "Comentários 1, 3 e 4: acesso fácil ao centro, praia e comércio."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os oito cabem pela configuração anunciada, mas cinco lugares em camas e três colchões extras concentram seis pessoas no segundo quarto. A acomodação depende de improvisação e reduz a privacidade e circulação; ventiladores ajudam, sem comprovação de conforto em calor intenso.",
+      "pontos_positivos": [
+        "Dois dormitórios separados",
+        "Ventiladores de teto nos quartos"
+      ],
+      "pontos_negativos": [
+        "Três hóspedes em colchões extras",
+        "Concentração de seis pessoas em um dormitório"
+      ],
+      "evidencias": [
+        "Descrição: dois quartos e ventiladores de teto.",
+        "Distribuição: casal no quarto 1; casal, solteiro e três colchões no quarto 2.",
+        "Galeria: camas parcialmente visíveis, área livre encoberta pelos pop-ups."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A estrutura declarada atende bem à preparação de refeições, com cozinha interna e apoio externo, utensílios, forno, freezer, lava-louças e lavanderia. Dois banheiros e duas vagas são adequados para o grupo; segundo andar exige deslocamento vertical e a indicação de água quente indisponível precisa ser esclarecida.",
+      "pontos_positivos": [
+        "Equipamentos variados de cozinha",
+        "Dois banheiros",
+        "Máquina de lavar e duas vagas gratuitas"
+      ],
+      "pontos_negativos": [
+        "Deslocamento entre térreo e segundo andar"
+      ],
+      "evidencias": [
+        "Comodidades: forno, freezer, lava-louças, máquina de lavar, Wi-Fi.",
+        "Texto complementar: duas vagas; descrição: segundo andar.",
+        "Galeria: geladeira, lavadora, garagem e banheiros parcialmente visíveis.",
+        "Comodidades indisponíveis: água quente."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Há sala com TV e sofás e uma área de churrasco privativa com cozinha externa, combinação útil para alternar descanso e refeições. A galeria obstruída não permite verificar se os oito conseguem sentar juntos confortavelmente, sobretudo em dias chuvosos.",
+      "pontos_positivos": [
+        "Churrasqueira privativa e cozinha externa",
+        "TV e área de jantar"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Destaques e comodidades: churrasqueira a carvão, gás e lenha, cozinha externa e móveis externos.",
+        "Galeria: sofá, TV e conjunto de mesa/cadeiras parcialmente visíveis; pop-ups cobrem grande parte das imagens."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A organização e limpeza são elogiadas e os trechos visíveis parecem funcionais e cuidados. A obstrução da galeria limita a avaliação de superfícies, roupas de cama e manutenção fina.",
+      "pontos_positivos": [
+        "Relato favorável de limpeza e organização",
+        "Mobiliário aparentemente em condições de uso"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentário 3: tudo bem organizado e limpo.",
+        "Texto complementar: limpeza 4,8/5.",
+        "Galeria parcialmente obstruída, sem problema grave discernível nas regiões visíveis."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 8.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "O histórico de 18 avaliações, os relatos de correspondência com fotos e descrição e a atenção do anfitrião sustentam expectativa favorável de entrega. Os colchões extras são declarados, não uma omissão.",
+      "pontos_positivos": [
+        "Entrega conforme fotos e descrição",
+        "Atendimento atencioso e histórico favorável"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentário 2: tudo conforme descrição e fotos.",
+        "Comentários 1 e 6: atendimento prestativo.",
+        "Texto complementar: Superhost, 18 avaliações, exatidão e comunicação 5/5."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha",
+      "Área de jantar",
+      "Dois quartos",
+      "Dois banheiros",
+      "Lavanderia",
+      "Garagem",
+      "Fachada"
+    ],
+    "observacoes": [
+      "A galeria mostra parcialmente sofá e TV, camas, geladeira, cozinha, lavadora e estacionamento.",
+      "Os ambientes sociais aparentam ser separados dos dormitórios, mas a área útil para colchões extras não é verificável."
+    ],
+    "limitacoes": [
+      "Pop-ups de tradução recobrem repetidamente o centro das fotos e escurecem a imagem.",
+      "Resolução reduzida; não foi possível confirmar capacidade de assentos ou qualidade de todos os ambientes."
+    ]
+  },
+  "parecer": {
+    "resumo": "Apartamento de praia com localização muito conveniente e equipamentos úteis, mas arranjo de descanso apertado para oito.",
+    "experiencia_esperada": "Bom para alternar praia e atividades domésticas, com churrasco como apoio à convivência; exige combinar a divisão dos quartos e colchões.",
+    "principais_pontos_positivos": [
+      "Acesso a pé à praia e comércio",
+      "Cozinha equipada e churrasqueira",
+      "Atendimento bem corroborado"
+    ],
+    "principais_pontos_negativos": [
+      "Três colchões extras e concentração de hóspedes em um quarto",
+      "Segundo andar"
+    ],
+    "diferenciais": [
+      "Cozinha externa privativa com modalidades de churrasco"
+    ],
+    "divergencias": [
+      "Título capturado contém aviso de tradução; campo praia_nome_declarado interpretou incorretamente a interface como nome de praia."
+    ],
+    "pendencias": [
+      "Confirmar espaço para colchões, água quente, fornecimento de itens básicos e assentos para oito.",
+      "Conferir acesso ao segundo andar e disposição da churrasqueira."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

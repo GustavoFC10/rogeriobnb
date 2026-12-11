@@ -1,0 +1,184 @@
+{
+  "airbnb_id": "582495801754677801",
+  "titulo": "Casa completa com piscina + area de jogos",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Texto complementar: oferta de 06/02 a 09/02/2027 para oito hóspedes, três noites, total de R$ 3.242 e botão Reservar. Nenhuma taxa obrigatória adicional identificada; tarifas de eventos são opcionais e não integram a hospedagem normal.",
+      "Descrição permite até 16 pessoas; cabeçalho indica mais de 16, mas ambos permitem oito.",
+      "Estacionamento gratuito no local anunciado. Check-in após 15h e checkout antes de 12h. Cancelamento gratuito antes de 07/01; parcial antes de 30/01."
+    ],
+    "pendencias": [
+      "Confirmar duas vagas utilizáveis e regras integrais, não capturadas. Detalhamento das taxas não exibido."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 3242,
+    "por_pessoa_brl": 405.25,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Boehmerwald oferece conveniência urbana para compras e alimentação, mas o anúncio não demonstra acesso conveniente ao litoral para idas e voltas frequentes. A nota é uma estimativa limitada do conjunto, não uma distância presumida.",
+      "pontos_positivos": [
+        "Mercados, farmácias e restaurantes acessíveis a pé segundo anúncio",
+        "Ponto de ônibus próximo"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: Joinville, bairro Boehmerwald, comércio caminhável.",
+        "Destaque: ponto de ônibus a cerca de 50 m.",
+        "Não há distância ou trajeto até praia documentado."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Três dormitórios climatizados e lugares de dormir em camas suficientes para oito permitem preservar a sala. A concentração em beliches reduz um pouco a privacidade e o conforto de acesso, sem exigir improviso relevante para este grupo.",
+      "pontos_positivos": [
+        "Três quartos com ar-condicionado declarado",
+        "Cama de casal em dois quartos e vários beliches",
+        "Suíte"
+      ],
+      "pontos_negativos": [
+        "Dormitórios coletivos com beliches"
+      ],
+      "evidencias": [
+        "Descrição: todos os quartos climatizados, suíte e 11 pessoas em camas.",
+        "Distribuição: casal no quarto 1, casal e três beliches no 2, quatro beliches no 3.",
+        "Galeria: quarto de casal e dormitórios com beliches."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A estrutura de preparo, lavagem e higiene é abrangente para oito, com 2,5 banheiros anunciados e lavanderia. A cozinha aparenta oferecer bancada utilizável; a quantidade efetiva de utensílios e a acomodação dos dois carros merecem confirmação.",
+      "pontos_positivos": [
+        "Cozinha equipada, freezer e forno anunciados",
+        "Dois banheiros completos e lavabo",
+        "Máquina de lavar e Wi-Fi",
+        "Estacionamento gratuito"
+      ],
+      "pontos_negativos": [
+        "Relato recente de falta de talheres de servir em locação para evento, aplicabilidade à hospedagem incerta"
+      ],
+      "evidencias": [
+        "Galeria: cozinha com bancada, dois banheiros, lavabo e lavanderia.",
+        "Comodidades: pratos, talheres, freezer, máquina de lavar e estacionamento.",
+        "Comentário de Ariane: falta de talheres de servir em evento."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 9,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Área externa extensa com piscina, sinuca, churrasqueira, mesas e espaço coberto torna a casa especialmente apta a longos períodos de convivência. Há alternativas para chuva e atividades simultâneas; a disponibilidade exclusiva durante a reserva residencial deve ser confirmada devido à modalidade separada de eventos.",
+      "pontos_positivos": [
+        "Piscina, jacuzzi, sinuca e pingue-pongue anunciados",
+        "Área coberta para refeições e jogos",
+        "Sala interna e quintal cercado",
+        "Acesso à casa inteira declarado"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: piscina iluminada, mesa de sinuca, mesas externas, churrasqueira e área coberta ampla.",
+        "Descrição: lazer completo e acesso à casa inteira.",
+        "Comentários: área externa e área de festa elogiadas."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "As fotos mostram ambientes funcionais, mas um relato detalhado de setembro de 2026 descreve problemas importantes de poeira, mofo, ferrugem e tratamento da piscina. Há relatos posteriores e contemporâneos de limpeza favorável, de modo que não se pode afirmar recorrência nem resolução integral.",
+      "pontos_positivos": [
+        "Relatos de imóvel higienizado e organizado",
+        "Ambientes aparentemente utilizáveis nas imagens"
+      ],
+      "pontos_negativos": [
+        "Relato específico de teto embolorado, maçanetas quebradas, micro-ondas enferrujado e piscina opaca",
+        "Relato de poeira intensa e sinuca suja"
+      ],
+      "evidencias": [
+        "Comentário de Karina, setembro de 2026: problemas de limpeza e conservação em vários ambientes.",
+        "Comentário de Pedro, novembro de 2026: ótimas condições e higienização.",
+        "Comentário de Isis, setembro de 2026: casa limpa e organizada."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O histórico de 128 avaliações, orientação e atendimento elogiados sustenta expectativa razoavelmente favorável de entrega. Entretanto, há relatos específicos de divergência entre fotos e estado entregue e de acordo de horas não cumprido em evento; o segundo caso não equivale a falha comprovada em reserva residencial.",
+      "pontos_positivos": [
+        "Histórico amplo, Superhost",
+        "Relatos de atendimento rápido e cumprimento da oferta"
+      ],
+      "pontos_negativos": [
+        "Divergência de conservação entre fotos e realidade relatada",
+        "Relato de acordo de extensão de horas não cumprido em evento"
+      ],
+      "evidencias": [
+        "Comentário de Karina: fotos não correspondiam à conservação encontrada.",
+        "Comentário de Ariane: demora de comunicação e acordo adicional não cumprido.",
+        "Comentários de Rodrigo e Isis: orientações e atendimento favoráveis."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala",
+      "Cozinha e jantar",
+      "Três quartos",
+      "Dois banheiros e lavabo",
+      "Lavanderia",
+      "Garagem ou acesso externo",
+      "Piscina",
+      "Área coberta de jogos e churrasqueira",
+      "Jacuzzi"
+    ],
+    "observacoes": [
+      "Beliches concentram várias pessoas por dormitório, mas há opções suficientes para evitar dormir na sala.",
+      "Área de lazer com mesas, piscina e sinuca favorece uso prolongado e refeições coletivas.",
+      "Cozinha e lavanderia são visíveis; acesso externo e pátio não permitem contar vagas."
+    ],
+    "limitacoes": [
+      "Galeria estreita de 209 px, detalhes de limpeza, dimensões e estado dos equipamentos não são verificáveis.",
+      "A piscina aparece em pátio com iluminação noturna; a cobertura integral não fica demonstrada apesar de anunciada como interna."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa urbana de grande capacidade, com lazer interno e externo muito expressivo e estrutura doméstica funcional, mas com ressalvas concretas sobre manutenção e entrega.",
+    "experiencia_esperada": "Os oito podem ocupar os quartos e usar os espaços de jogos e refeições durante boa parte do dia. A rotina de praia depende de verificar trajetos; o estado atual da piscina e das instalações é importante para a experiência.",
+    "principais_pontos_positivos": [
+      "Área social versátil",
+      "Dormitórios climatizados",
+      "Lavanderia e banheiros"
+    ],
+    "principais_pontos_negativos": [
+      "Histórico de problemas específicos de conservação",
+      "Acesso à praia não demonstrado",
+      "Beliches em dormitórios coletivos"
+    ],
+    "diferenciais": [
+      "Piscina, jacuzzi e salão de jogos com sinuca"
+    ],
+    "divergencias": [
+      "Cabeçalho indica mais de 16 hóspedes, descrição até 16 e campo normalizado oito; não afeta capacidade para o grupo.",
+      "Piscina descrita como interna, mas a cobertura não é conclusiva nas imagens.",
+      "Relato de divergência das fotos quanto à conservação."
+    ],
+    "pendencias": [
+      "Verificar trajeto até praia, duas vagas, disponibilidade exclusiva do lazer, estado atual da piscina e reparos, utensílios para oito e regras completas."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

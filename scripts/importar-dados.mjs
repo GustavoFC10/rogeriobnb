@@ -3,7 +3,7 @@ import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { classificarImovel, extrasParaClassificacao, parametrosClassificacao } from '../src/data/classificacao.mjs';
 import { amenityLabels } from '../src/data/amenities.mjs';
-import { packageData, readJson, refreshProperties, roomUrl } from './banco-imoveis.mjs';
+import { capturedCity, packageData, readJson, refreshProperties, roomUrl } from './banco-imoveis.mjs';
 import { discoverTrips, renomearCriterios } from './viagens.mjs';
 import { join, relative } from 'node:path';
 import { pathToFileURL } from 'node:url';
@@ -142,7 +142,8 @@ for (const { airbnb_id: id } of source.imoveis) {
   if (typeof id !== 'string' || !/^\d+$/.test(id)) throw new Error(`Identificador de anúncio inválido: ${id}`);
 }
 const captures = join(selected.folder, 'capturas');
-if (existsSync(captures)) {
+const hasCaptures = existsSync(captures);
+if (hasCaptures) {
   const python = process.env.ROGERIO_PYTHON || 'python';
   const galleries = spawnSync(python, [
     fileURLToPath(new URL('../scrapper_inicial/preparar_lotes_gpt.py', import.meta.url)),
@@ -152,7 +153,7 @@ if (existsSync(captures)) {
   if (galleries.error) throw galleries.error;
   if (galleries.status !== 0) throw new Error(`A atualização do índice de galerias falhou para ${trip.nome}.`);
 }
-if (process.platform === 'win32' && existsSync(captures)) {
+if (process.platform === 'win32' && hasCaptures) {
   const photos = spawnSync('powershell.exe', [
     '-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', fileURLToPath(new URL('preparar-fotos.ps1', import.meta.url)),
     '-Viagem', tripId, '-Incremental',
@@ -198,7 +199,7 @@ const listings = source.imoveis.map((record) => {
   return {
     id,
     title: record.titulo || property.titulo || review?.titulo || `Imóvel ${id}`,
-    city: record.localidade || record.municipio || property.localidade || null,
+    city: record.localidade || record.municipio || property.localidade || previous?.city || (hasCaptures ? capturedCity(captures, id) : null),
     type: record.tipo || property.tipo || null,
     price,
     perPerson,

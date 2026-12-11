@@ -87,41 +87,12 @@ export function airbnbLink(id, metadata) {
   return `https://www.airbnb.com.br/rooms/${id}${query.size ? `?${query}` : ''}`;
 }
 
-export function mean(values) {
-  const numbers = values.filter(Number.isFinite);
-  return numbers.length ? numbers.reduce((sum, value) => sum + value, 0) / numbers.length : null;
-}
-
 export function quantile(values, percentile) {
   const ordered = values.filter(Number.isFinite).sort((a, b) => a - b);
   if (!ordered.length) return null;
   const index = (ordered.length - 1) * percentile;
   const lower = Math.floor(index);
   return ordered[lower] + (ordered[Math.ceil(index)] - ordered[lower]) * (index - lower);
-}
-
-export function priceBuckets(items, budget) {
-  const step = Math.max(1, Math.ceil((budget ?? Math.max(0, ...items.map(({ price }) => price ?? 0))) / 500) * 100);
-  const boundaries = [0, step, step * 2, step * 3, step * 4, step * 5];
-  const labelAmount = (value) => value >= 1000 ? `${number(value / 1000)} mil` : number(value);
-  const buckets = boundaries.map((min, index) => {
-    const max = boundaries[index + 1];
-    const count = items.filter(({ price }) => Number.isFinite(price) && (index === 0 || price > min) && (max == null || price <= max)).length;
-    const description = index === 0 ? `Até ${brl(max)}` : `Acima de ${brl(min)}${max == null ? '' : ` até ${brl(max)}`}`;
-    const start = min >= 1000 && max >= 1000 ? number(min / 1000) : labelAmount(min);
-    const label = index === 0 ? `Até ${labelAmount(max)}` : max == null ? `Acima de ${labelAmount(min)}` : `${start}–${labelAmount(max)}`;
-    return { label, count, description };
-  });
-  return buckets.at(-1).count ? buckets : buckets.slice(0, -1);
-}
-
-export function scoreBuckets(scores) {
-  return Array.from({ length: 5 }, (_, index) => {
-    const min = index * 2;
-    const max = min + 2;
-    const count = scores.filter(score => Number.isFinite(score) && score >= min && (max === 10 ? score <= max : score < max)).length;
-    return { label: `${min}–${max}`, count };
-  });
 }
 
 export function sortByCostBenefit(left, right) {

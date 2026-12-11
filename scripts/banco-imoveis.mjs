@@ -1,4 +1,5 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { DatabaseSync } from 'node:sqlite';
 
@@ -8,6 +9,28 @@ const detailKeys = ['anuncio', 'localizacao', 'capacidade', 'comodidades', 'aval
 
 export const readJson = (file) => JSON.parse(readFileSync(file, 'utf8').replace(/^\uFEFF/, ''));
 export const roomUrl = (id) => `https://www.airbnb.com.br/rooms/${id}`;
+
+export function capturedCity(directory, id) {
+  let capture;
+  try {
+    capture = readJson(join(directory, id, 'captura.json'));
+  } catch (error) {
+    if (error instanceof SyntaxError || ['ENOENT', 'EACCES', 'EPERM'].includes(error.code)) return null;
+    throw error;
+  }
+  const identifier = Buffer.from(`DemandStayListing:${id}`).toString('base64');
+  const cities = new Set();
+  for (const page of [capture?.pagina, capture?.galeria?.pagina]) {
+    for (const value of page?.json_ld ?? []) {
+      let listing;
+      try { listing = typeof value === 'string' ? JSON.parse(value) : value; } catch { continue; }
+      if (listing?.['@type'] !== 'VacationRental' || ![id, identifier].includes(String(listing.identifier))) continue;
+      const city = listing.address?.addressLocality;
+      if (typeof city === 'string' && city.trim()) cities.add(city.trim());
+    }
+  }
+  return cities.size === 1 ? cities.values().next().value : null;
+}
 
 export function packageData(path) {
   const directory = new URL(`${path}/`, root);

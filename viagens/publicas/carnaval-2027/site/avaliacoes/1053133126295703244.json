@@ -1,0 +1,190 @@
+{
+  "airbnb_id": "1053133126295703244",
+  "titulo": "Casa confortável em Joinville Tradução ativada",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Oferta para 8 hóspedes, 06–09/02/2027, 3 noites, R$ 1.226 e botão Reservar. Cabeçalho permite oito.",
+      "Localização em Iririú, Joinville; aderência à região de interesse e rotina de praia depende de confirmar o trajeto.",
+      "Estacionamento gratuito; descrição menciona uma vaga interna, sem comprovar solução para segundo carro.",
+      "Check-in após 15h, checkout antes de 10h. Cancelamento gratuito por 24 horas, depois não reembolsável.",
+      "Sem festas, silêncio 22h–08h, sem pessoas não incluídas na reserva salvo acordo; regras não conflitam com convivência normal prevista."
+    ],
+    "pendencias": [
+      "Confirmar trajeto até praias e adequação geográfica, segunda vaga e regras integrais.",
+      "Conferir composição do total no fechamento."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1226,
+    "por_pessoa_brl": 153.25,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 4.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A localização urbana em Joinville favorece compras e passeios na cidade, com comércio e ônibus próximos. Para uma rotina centrada na praia, não há acesso litorâneo ou distância declarada; é razoável prever deslocamentos motorizados para o mar, mas duração e viabilidade precisam ser confirmadas. Não se atribui distância específica.",
+      "pontos_positivos": [
+        "Comércio e serviços próximos",
+        "Parque e opções de passeio urbano",
+        "Ônibus em frente declarado"
+      ],
+      "pontos_negativos": [
+        "Provável dependência de carro para praia, inferência pelo contexto urbano"
+      ],
+      "evidencias": [
+        "Descrição: Iririú, 15 min do centro, comércio e ônibus próximos.",
+        "Destaques: Praça Antônio Reinert a cerca de 5 min a pé.",
+        "Texto complementar: Joinville, sem indicação de distância à praia."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Dois dormitórios oferecem seis lugares em camas fixas e dois colchões extras anunciados no segundo quarto. Assim, oito podem dormir sem ocupar a sala se os extras couberem, mas há concentração potencial de cinco pessoas no segundo quarto. Ventiladores aparecem parcialmente nas fotos; não há ar-condicionado e o desempenho térmico para lotação completa é desconhecido.",
+      "pontos_positivos": [
+        "Seis lugares fixos e dois colchões extras",
+        "Roupa de cama fornecida inicialmente"
+      ],
+      "pontos_negativos": [
+        "Dois hóspedes dependem de colchões extras",
+        "Concentração de hóspedes em dois quartos"
+      ],
+      "evidencias": [
+        "Descrição: dois quartos e roupa de cama.",
+        "Distribuição: cada quarto com casal e solteiro; segundo quarto com dois extras.",
+        "Comodidades: ar-condicionado não incluso.",
+        "Galeria parcial: camas e ventilador de teto aparente."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha tem equipamentos e utensílios variados, e a lavanderia é um apoio útil. Contudo, um banheiro para oito implica filas, e a escada externa sem corrimão dificulta transportar bagagem e compras. A descrição menciona uma vaga interna, sem solução confirmada para o segundo carro.",
+      "pontos_positivos": [
+        "Cozinha bem equipada",
+        "Lavadora, varal e Wi-Fi",
+        "Água quente",
+        "Vaga interna gratuita declarada"
+      ],
+      "pontos_negativos": [
+        "Um banheiro para oito",
+        "Escada externa sem corrimão"
+      ],
+      "evidencias": [
+        "Descrição: cooktop, air fryer, geladeira, panelas, lavanderia, uma vaga e escada externa sem corrimão.",
+        "Cabeçalho: 1 banheiro.",
+        "Comentário de setembro de 2026: casa equipada, garagem e área de serviço ampla.",
+        "Galeria parcial: cozinha com armários e geladeira."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A sala com sofá retrátil e TV oferece convivência básica, mas a mesa declarada tem somente três cadeiras e a sacada parece estreita, limitando a reunião confortável dos oito. A casa fica sobre outra residência e as regras exigem silêncio à noite; isso é compatível com a proposta, embora reduza a flexibilidade acústica, não constitui incompatibilidade.",
+      "pontos_positivos": [
+        "Sala com sofá e TV",
+        "Sacada protegida com telas",
+        "Privacidade interna elogiada"
+      ],
+      "pontos_negativos": [
+        "Mesa com somente três cadeiras",
+        "Poucos assentos coletivos comprovados",
+        "Sacada aparentemente estreita"
+      ],
+      "evidencias": [
+        "Descrição: mesa de jantar com 3 cadeiras, sofá retrátil, sacada telada e silêncio 22h–08h.",
+        "Galeria sala/exterior parcialmente visível: sofá e sacada estreita.",
+        "Comentário: privacidade."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Os trechos visíveis da galeria mostram cozinha, móveis e pisos aparentemente cuidados. Vários hóspedes descrevem limpeza e organização, oferecendo boa corroboração. As sobreposições impedem inspeção completa dos acabamentos e do banheiro, sem evidência de problema grave.",
+      "pontos_positivos": [
+        "Limpeza e organização reiteradas",
+        "Pisos e móveis visíveis aparentemente cuidados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentários: tudo perfeito e limpo, lugar organizado e limpo.",
+        "Texto complementar: limpeza 4,9 em 91 avaliações.",
+        "Galeria parcial: pisos, armários e banheiro parcialmente visíveis."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 9,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "O histórico é expressivo e a amostra contém confirmação explícita de que o imóvel corresponde às fotos, elogios à disponibilidade da anfitriã e relato de retorno. A descrição é transparente sobre escada, residência inferior e regras. A captura visual obstruída é um defeito da extração, não evidência contra a anfitriã.",
+      "pontos_positivos": [
+        "Histórico amplo e confirmação de exatidão",
+        "Comunicação e recepção elogiadas",
+        "Limitações e regras explicitadas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentário setembro de 2026: imóvel exatamente como nas fotos e anfitriã gentil.",
+        "Comentários relatam disponibilidade, privacidade e retorno.",
+        "Texto complementar: 91 avaliações, exatidão 4,9, comunicação/check-in 5,0; Superhost.",
+        "Descrição: escada sem corrimão, regras e residência inferior."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala",
+      "Cozinha",
+      "Dois quartos",
+      "Banheiro",
+      "Lavanderia",
+      "Sacada",
+      "Corredor"
+    ],
+    "observacoes": [
+      "Mesmo com janelas sobrepostas, são visíveis partes dos sofás, armários, geladeira, camas, revestimentos de madeira e sacada telada.",
+      "A sacada tem formato de passagem alongada, sem mobiliário coletivo demonstrado."
+    ],
+    "limitacoes": [
+      "Janelas repetidas de tradução ativada e escurecimento da tela ocultam grande parte das imagens; análise visual efetiva apenas dos trechos expostos.",
+      "Não permite conferir leitos extras, assentos completos, estacionamento, escada externa ou estado integral dos banheiros."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa urbana equipada e com atendimento bem corroborado, mas com limitações relevantes para convivência de oito e acesso habitual à praia não demonstrado.",
+    "experiencia_esperada": "Pode servir como base para compras, descanso e passeios urbanos, com viagens à praia a esclarecer; refeições em grupo e uso do banheiro exigem organização.",
+    "principais_pontos_positivos": [
+      "Cozinha e lavanderia bem equipadas",
+      "Limpeza e atendimento corroborados",
+      "Serviços urbanos próximos"
+    ],
+    "principais_pontos_negativos": [
+      "Um banheiro para oito",
+      "Dois colchões extras necessários",
+      "Mesa com três cadeiras",
+      "Escada externa sem corrimão"
+    ],
+    "diferenciais": [
+      "Histórico consistente de atendimento",
+      "Comércio próximo"
+    ],
+    "divergencias": [
+      "Campo normalizado indica 10 hóspedes e 3 quartos, mas cabeçalho e descrição indicam 8 hóspedes e 2 quartos; distribuição inclui sala, que não é tratada como terceiro dormitório.",
+      "Sufixo Tradução ativada e sobreposições são elementos da interface de captura, não do imóvel."
+    ],
+    "pendencias": [
+      "Confirmar acesso à praia e aderência à região, segundo carro, espaço dos colchões extras, ventilação, regras completas e solução para refeições de oito."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

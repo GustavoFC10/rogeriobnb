@@ -1,0 +1,188 @@
+{
+  "airbnb_id": "980528740982964864",
+  "titulo": "Casa de Praia Itapoá",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta exibida para oito hóspedes, três noites de 06 a 09/02/2027, total R$ 1.100; nenhuma taxa obrigatória externa identificada.",
+      "Capacidade anunciada de oito, acesso à casa e área externa completos.",
+      "Estacionamento gratuito no local e na rua; pátio de brita cercado visível, sem número de vagas confirmado.",
+      "Entrada após 14h, saída antes das 14h; cancelamento gratuito antes de 01/02, reembolso parcial se cancelado depois antes da entrada."
+    ],
+    "pendencias": [
+      "Confirmar espaço para os dois carros, regras integrais e total final na reserva."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1100,
+    "por_pessoa_brl": 137.5,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A descrição coloca a casa a 400 m da praia e 2 km da avenida central, mas um hóspede relata caminhada de 20–25 minutos e cerca de dez minutos de carro até mercado e farmácia. Outros relatam acesso fácil e rua tranquila. Assim, o endereço parece útil para a rotina, mas a conveniência real de ir e voltar a pé é incerta.",
+      "pontos_positivos": [
+        "Praia e serviços acessíveis segundo diversos hóspedes.",
+        "Entorno tranquilo relatado.",
+        "Estacionamento gratuito junto à praia relatado."
+      ],
+      "pontos_negativos": [
+        "Caminhada pode ser consideravelmente maior que a distância declarada sugere.",
+        "Compras podem exigir carro."
+      ],
+      "evidencias": [
+        "Descrição: bairro Paese, 400 m da praia e 2 km da avenida principal.",
+        "Comentário de fevereiro/2026: 20–25 minutos a pé até praia, dez minutos de carro para serviços.",
+        "Comentários de janeiro/2026 e novembro/2024: rua tranquila e fácil acesso."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Dois quartos aparentemente espaçosos e mobiliados dão condições razoáveis de descanso, mas a lotação de oito em apenas dois dormitórios reduz privacidade e a distribuição das cinco camas não fica inteiramente clara na captura. Há climatização em apenas um quarto segundo hóspede, com ventiladores e blackout anunciados.",
+      "pontos_positivos": [
+        "Quartos descritos como espaçosos por hóspede.",
+        "Ar-condicionado em um quarto, ventiladores e blackout."
+      ],
+      "pontos_negativos": [
+        "Concentração de oito pessoas em dois quartos.",
+        "Climatização desigual entre dormitórios."
+      ],
+      "evidencias": [
+        "Cabeçalho: 8 hóspedes, 2 quartos, 5 camas.",
+        "Galeria: quartos com camas de tamanhos distintos e cortinas.",
+        "Comentário de fevereiro/2026: ar em apenas um quarto; novembro/2024: quartos espaçosos."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha equipada, com duas geladeiras declaradas, freezer e utensílios elogiados, permite organizar as refeições dos oito. Lavadora, chuveiro externo e varal facilitam a volta da praia. O banheiro único é um gargalo concreto para banho e uso simultâneo, embora haja chuveiro externo. O pátio aparenta ser útil para os carros, sem confirmação da capacidade.",
+      "pontos_positivos": [
+        "Cozinha com armazenamento refrigerado e utensílios variados.",
+        "Lavadora, chuveiro externo e Wi-Fi anunciado.",
+        "Casa térrea e estacionamento gratuito."
+      ],
+      "pontos_negativos": [
+        "Apenas um banheiro interno para oito."
+      ],
+      "evidencias": [
+        "Comodidades: duas geladeiras, freezer, micro-ondas, fogão, água quente, lavadora e Wi-Fi de 79 Mbps.",
+        "Galeria: cozinha integrada, banheiro, lavanderia e pátio de brita.",
+        "Comentários de fevereiro/2026 e janeiro/2026: utensílios em boas condições."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A área social integrada e a varanda com churrasqueira, mesa externa e rede oferecem alternativas concretas para o grupo permanecer em casa. O quintal privativo cercado aumenta a flexibilidade de uso. A mesa interna e o sofá aparentam não oferecer oito lugares confortáveis ao mesmo tempo; a área externa ajuda a distribuir a convivência.",
+      "pontos_positivos": [
+        "Churrasqueira e refeições externas em área coberta.",
+        "Quintal privativo cercado, rede e sala integrada."
+      ],
+      "pontos_negativos": [
+        "Assentos internos aparentemente limitados para reunião simultânea dos oito.",
+        "TV com poucos canais segundo um hóspede."
+      ],
+      "evidencias": [
+        "Galeria: sala com sofá, mesa, varanda, churrasqueira e rede.",
+        "Descrição: acesso total à casa e área externa; comodidades: quintal e churrasqueira privativos.",
+        "Comentário de fevereiro/2026: TV com três canais."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A casa simples aparenta manutenção satisfatória e comentários sustentam limpeza muito boa, inclusive dos utensílios. Um relato recente de goteiras durante chuva forte é uma ressalva de manutenção que precisa ser verificada, sem evidência de ocorrência repetida.",
+      "pontos_positivos": [
+        "Limpeza e conservação dos utensílios elogiadas.",
+        "Ambientes aparentemente organizados."
+      ],
+      "pontos_negativos": [
+        "Goteiras durante chuva forte em uma estadia."
+      ],
+      "evidencias": [
+        "Comentário de fevereiro/2026: casa bem limpa, utensílios em perfeitas condições e goteiras durante chuva forte.",
+        "Texto complementar: limpeza 5,0 na plataforma.",
+        "Galeria: revestimentos e mobiliário simples aparentemente íntegros."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os comentários descrevem entrega coerente com fotos e descrição e anfitrião prestativo, com boa condução de entrada e saída. Contudo a taxa atual de resposta de 11% e demora anunciada contrastam com a experiência passada e são relevantes para resolver dúvidas antes da viagem. A diferença no tempo de acesso à praia também merece esclarecimento.",
+      "pontos_positivos": [
+        "Relatos de correspondência com anúncio e fotos.",
+        "Anfitrião prestativo e check-in/checkout tranquilos segundo hóspedes."
+      ],
+      "pontos_negativos": [
+        "Taxa de resposta muito baixa na captura.",
+        "Acesso a pé descrito de maneira divergente."
+      ],
+      "evidencias": [
+        "Comentários de novembro/2024 e janeiro/2026: casa conforme descrito e comunicação favorável.",
+        "Anfitrião: 11% de resposta, alguns dias ou mais.",
+        "Comentário de fevereiro/2026: 20–25 minutos a pé versus 400 m declarados."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala",
+      "Cozinha",
+      "Área de jantar",
+      "Dois quartos",
+      "Banheiro",
+      "Quintal",
+      "Varanda",
+      "Lavanderia",
+      "Garagem/pátio",
+      "Churrasqueira"
+    ],
+    "observacoes": [
+      "Casa térrea com área social integrada, varanda com rede e pátio cercado de brita.",
+      "Churrasqueira e mesa externa aparecem nas fotos adicionais; oferecem alternativa à sala.",
+      "Imagens de praias e atrações não foram consideradas instalações da casa."
+    ],
+    "limitacoes": [
+      "Captura muito estreita e baixa resolução nos detalhes, com botões sobrepostos.",
+      "Não permite contar todos os leitos e lugares à mesa nem verificar detalhes do estacionamento."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa de praia simples, acolhedora e funcional, com quintal privativo e estrutura de cozinha favorável à permanência em grupo.",
+    "experiencia_esperada": "Oito pessoas podem cozinhar e relaxar entre sala, varanda e quintal, com maior concentração nos dois quartos e fila provável para o banheiro. O trajeto real até a praia e o atendimento atual precisam ser alinhados.",
+    "principais_pontos_positivos": [
+      "Cozinha bem equipada e área externa privativa.",
+      "Relatos favoráveis de limpeza e cumprimento do anúncio.",
+      "Lavanderia e chuveiro externo."
+    ],
+    "principais_pontos_negativos": [
+      "Um banheiro, dois quartos e ar em apenas um.",
+      "Tempo de caminhada divergente e baixa taxa atual de resposta.",
+      "Goteira pontual relatada."
+    ],
+    "diferenciais": [
+      "Quintal cercado com churrasqueira, rede e refeições externas."
+    ],
+    "divergencias": [
+      "400 m anunciados versus 20–25 minutos a pé relatados; não é possível reconciliar rota e distância.",
+      "Extração sinaliza divergência de bairro sem valores; texto complementar e descrição indicam Paese."
+    ],
+    "pendencias": [
+      "Confirmar percurso à praia, distribuição de camas, reparo das goteiras, resposta do anfitrião e vagas para dois carros."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

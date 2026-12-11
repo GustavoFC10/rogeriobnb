@@ -11,9 +11,11 @@ import { TripAccessProvider } from './TripAccess';
 import './styles.css';
 
 const Listing = lazy(() => import('./Listing'));
+const Methodology = lazy(() => import('./Methodology'));
 const tripPages = <>
   <Route index element={<Dashboard />} />
   <Route path="dados" element={<Analysis />} />
+  <Route path="dados/metodologia" element={<Suspense fallback={<p role="status">Carregando metodologia…</p>}><Methodology /></Suspense>} />
   <Route path="imoveis" element={<Catalog />} />
   <Route path="imoveis/:id" element={<Suspense fallback={<p role="status">Carregando imóvel…</p>}><Listing /></Suspense>} />
   <Route path="*" element={<EmptyPage title="Página não encontrada" description="Confira o endereço ou volte ao catálogo." />} />

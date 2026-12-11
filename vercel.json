@@ -12,6 +12,7 @@
     { "source": "/imoveis/:id", "destination": "/index.html" },
     { "source": "/viagens/:tripId", "destination": "/index.html" },
     { "source": "/viagens/:tripId/dados", "destination": "/index.html" },
+    { "source": "/viagens/:tripId/dados/metodologia", "destination": "/index.html" },
     { "source": "/viagens/:tripId/imoveis", "destination": "/index.html" },
     { "source": "/viagens/:tripId/imoveis/:id", "destination": "/index.html" }
   ]
