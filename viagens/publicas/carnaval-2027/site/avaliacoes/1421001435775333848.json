@@ -1,0 +1,184 @@
+{
+  "airbnb_id": "1421001435775333848",
+  "titulo": "hospeda até 25 hóspedes,camas individuais.",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Texto complementar: oferta para oito, 06–09/02/2027, total R$ 1.901, dentro do teto, com botão Reservar.",
+      "Cabeçalho anuncia mais de 16 hóspedes, título até 25 e campo normalizado 10; todas as referências permitem oito.",
+      "Imóvel inteiro em Joinville; não há evidência suficiente de que o endereço esteja no recorte litorâneo pretendido.",
+      "Estacionamento gratuito no local, garagem/pátio visíveis; capacidade para dois carros a confirmar.",
+      "Check-in 15h–22h, checkout antes de 10h. Cancelamento gratuito antes de 07/01 e parcial antes de 30/01."
+    ],
+    "pendencias": [
+      "Confirmar endereço e adequação geográfica ao litoral pretendido, sem presumir distância até a praia.",
+      "Confirmar duas vagas e regras integrais; detalhamento de taxas não capturado, sem adicional obrigatório identificado."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1901,
+    "por_pessoa_brl": 237.63,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 4.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O anúncio situa a casa em Joinville, com foco em aeroporto, shopping e eventos urbanos, não em praia. Mercado e padaria a pé favorecem abastecimento; a ausência de trajeto documentado até a praia não comprova distância específica, mas a localização urbana documentada sugere dependência de deslocamentos para a rotina litorânea.",
+      "pontos_positivos": [
+        "Mercado e padaria a cinco minutos a pé",
+        "Bairro descrito como tranquilo",
+        "Acesso a serviços urbanos"
+      ],
+      "pontos_negativos": [
+        "Perfil de localização urbana, com provável necessidade de deslocamento motorizado para praia (inferência)"
+      ],
+      "evidencias": [
+        "Texto complementar: Joinville.",
+        "Descrição: aeroporto 5,8 km, shopping 1,9 km e Festival de Dança 6,9 km; mercado/padaria a cinco minutos.",
+        "Comentário 1: proximidade do evento; comentário 4: localização favorável à sua estadia."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A oferta de muitas camas fixas evita improviso para oito e permite distribuir o grupo entre dois dormitórios coletivos. Beliches/triliches agrupados e pouca separação individual tornam o descanso mais semelhante a alojamento coletivo; ventiladores e blackout são anunciados, sem relato de conforto térmico.",
+      "pontos_positivos": [
+        "Camas fixas suficientes sem ocupar a sala",
+        "Dois dormitórios coletivos",
+        "Ventiladores portáteis, roupas de cama e blackout anunciados"
+      ],
+      "pontos_negativos": [
+        "Privacidade limitada entre ocupantes dos dormitórios",
+        "Beliches/triliches densamente dispostos"
+      ],
+      "evidencias": [
+        "Descrição: dois quartos com cinco triliches.",
+        "Distribuição: três beliches no quarto 1, quatro beliches e solteiro no quarto 2; colchões extras.",
+        "Galeria: vários beliches de madeira em dois ambientes, corredores estreitos entre estruturas.",
+        "Comodidades: ventiladores, blackout, roupas de cama; sem ar-condicionado."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha com armários e utensílios e dois banheiros completos atendem a refeições e higiene do grupo, com lavanderia, Wi-Fi e acesso térreo. A área externa com pia amplia apoio ao preparo; falta comprovar a acomodação dos dois carros.",
+      "pontos_positivos": [
+        "Cozinha equipada e utensílios corroborados",
+        "Dois banheiros completos com água quente anunciada",
+        "Lavadora e Wi-Fi",
+        "Acesso térreo e estacionamento gratuito"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: cozinha com armários, eletrodomésticos, lavadora, dois banheiros com box e pátio de entrada.",
+        "Comodidades: cozinha, fogão, forno, geladeira, pia externa, água quente e casa de um piso.",
+        "Comentários 4 e 9: boa internet e muitos utensílios."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Sala com sofás, mesa interna e área externa coberta com churrasqueira favorecem refeições e conversa. A área interna aparenta ser funcional, mas não há evidência clara de assentos confortáveis para os oito simultaneamente; pátio é predominantemente de circulação e estacionamento.",
+      "pontos_positivos": [
+        "Sala com TV",
+        "Área externa coberta, mesa e churrasqueira anunciada",
+        "Quintal privativo cercado"
+      ],
+      "pontos_negativos": [
+        "Assentos da sala parecem limitados para oito (inferência visual)",
+        "Pátio de uso predominantemente utilitário"
+      ],
+      "evidencias": [
+        "Galeria: sala com sofás e TV, mesa interna, pátio pavimentado e mesa externa sob cobertura.",
+        "Comodidades: móveis externos, área de jantar externa e churrasqueira.",
+        "Comentário 4: espaço amplo."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Revestimentos e banheiros parecem bem cuidados, com ambientes simples e organizados. Comentários específicos de limpeza e organização corroboram a impressão, sem reclamação concreta de manutenção na amostra.",
+      "pontos_positivos": [
+        "Banheiros aparentemente bem cuidados",
+        "Relatos explícitos de limpeza e organização"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: pisos claros, banheiros com box e bancadas, cozinha organizada.",
+        "Comentários 2, 8 e 9: ambiente impecável ou limpo e organizado."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Recepção, comunicação e entrega são elogiadas, mas o anúncio usa contagens divergentes de capacidade e de beliches/triliches. Para oito não há sinal de descumprimento de lotação; a transparência do arranjo real ainda merece confirmação, sem imputar erro de extração ao anfitrião.",
+      "pontos_positivos": [
+        "Superhost, atendimento e chegada elogiados",
+        "Nove comentários capturados sem relato concreto de falha de entrega"
+      ],
+      "pontos_negativos": [
+        "Descrição e seção de dormitórios apresentam configurações distintas"
+      ],
+      "evidencias": [
+        "Comentários 4, 8 e 9: chegada tranquila, recepção e comunicação.",
+        "Título: até 25 hóspedes; cabeçalho: mais de 16; descrição: 15 camas em cinco triliches; distribuição: sete beliches e uma cama individual.",
+        "Campo normalizado indica três quartos, mas cabeçalho e descrição indicam dois."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha",
+      "Área de jantar",
+      "Dois dormitórios coletivos",
+      "Dois banheiros",
+      "Garagem/pátio",
+      "Área externa coberta"
+    ],
+    "observacoes": [
+      "Dormitórios com estruturas de beliche agrupadas, oferecendo grande capacidade, mas pouco isolamento.",
+      "Cozinha com armários e utensílios; banheiros com box e acabamentos aparentemente cuidados.",
+      "Pátio pavimentado e área de refeições coberta; sala com TV e sofás."
+    ],
+    "limitacoes": [
+      "Mosaico estreito não permite contar todas as camas, aferir lotação de assentos, dimensionar vagas ou testar instalações."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa urbana funcional para grupos, com dormitórios coletivos e estrutura de preparo de refeições.",
+    "experiencia_esperada": "Oito amigos podem dormir em camas fixas e cozinhar no imóvel, com convívio simples; a vocação litorânea depende de confirmar trajeto e endereço.",
+    "principais_pontos_positivos": [
+      "Muitas camas fixas",
+      "Cozinha equipada e dois banheiros",
+      "Atendimento elogiado"
+    ],
+    "principais_pontos_negativos": [
+      "Privacidade de descanso limitada",
+      "Perfil urbano, provável deslocamento para praias",
+      "Sala com assentos aparentemente limitados"
+    ],
+    "diferenciais": [
+      "Acomodação coletiva de alta capacidade e área externa coberta"
+    ],
+    "divergencias": [
+      "Título até 25, cabeçalho mais de 16, normalização 10 hóspedes.",
+      "Descrição dois quartos com cinco triliches, distribuição sete beliches e solteiro; campo quartos 3 versus cabeçalho 2."
+    ],
+    "pendencias": [
+      "Confirmar trajeto para praia e adequação regional.",
+      "Confirmar arranjo real das camas, ventilação, capacidade de estacionamento e assentos para oito."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

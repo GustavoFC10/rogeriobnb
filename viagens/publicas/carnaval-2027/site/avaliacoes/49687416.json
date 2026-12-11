@@ -1,0 +1,185 @@
+{
+  "airbnb_id": "49687416",
+  "titulo": "Casa da Lila",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Texto complementar: capacidade anunciada de 8 hóspedes; consulta e oferta exibida para oito hóspedes, de 06/02/2027 a 09/02/2027.",
+      "Total exibido de R$ 1.513,00 dentro do teto de R$ 3.600; nenhuma taxa obrigatória adicional quantificada ou indicada como externa ao total.",
+      "Estacionamento não confirmado no anúncio; não há evidência de ausência, nem de solução para dois veículos.",
+      "Check-in após 15h; checkout antes das 11h; recepção pela equipe do edifício.",
+      "Cancelamento gratuito antes de 01/02/2027; reembolso parcial nas condições anunciadas até o check-in."
+    ],
+    "pendencias": [
+      "Detalhamento das taxas não capturado; confirmar composição final do total antes de reservar.",
+      "Regras integrais não capturadas; conferir antes da contratação.",
+      "Confirmar estacionamento para os dois carros e acesso à praia a partir de Joinville.",
+      "Confirmar se os três banheiros descritos estão efetivamente disponíveis, pois o cabeçalho anuncia dois."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1513,
+    "por_pessoa_brl": 189.13,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 4.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O bairro Iririú tem parques acessíveis a pé e acesso urbano a equipamentos culturais confirmado por hóspedes. Isso favorece passeios esporádicos, mas a base é urbana e não há distância, praia indicada ou rota de acesso, tornando provável a dependência de carro para o objetivo principal.",
+      "pontos_positivos": [
+        "Parques locais a curta caminhada",
+        "Acesso urbano corroborado"
+      ],
+      "pontos_negativos": [
+        "Base urbana; provável dependência de carro para a rotina de praia (inferência, sem trajeto confirmado)."
+      ],
+      "evidencias": [
+        "Texto complementar: Joinville, SC; destaque Iririú, praças e parque a cerca de dez minutos a pé.",
+        "Comentários de julho e agosto de 2026: acesso ao Centreventos em poucos minutos de carro."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três quartos e cinco camas sugerem distribuição funcional; fotos parciais mostram leitos de casal e solteiros, e um grupo de sete relatou boa acomodação. Camas confortáveis são mencionadas por hóspedes, porém não é possível confirmar oito lugares convencionais ou a cobertura do ar-condicionado.",
+      "pontos_positivos": [
+        "Três dormitórios",
+        "Relato favorável de sete hóspedes",
+        "Camas confortáveis relatadas",
+        "Ar-condicionado anunciado"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Capacidade: três quartos, cinco camas.",
+        "Galeria parcial: quartos com camas de casal e solteiro.",
+        "Comentários de agosto e julho de 2026: camas confortáveis e sete pessoas bem acomodadas."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha equipada e água quente favorecem as refeições; dois banheiros no cabeçalho seriam suficientes com alguma coordenação, mas a descrição fala em três. A necessidade de subir escadas complica o transporte de compras e itens de praia. Estacionamento não está esclarecido.",
+      "pontos_positivos": [
+        "Cozinha equipada corroborada",
+        "Água quente e Wi-Fi",
+        "Ao menos dois banheiros anunciados"
+      ],
+      "pontos_negativos": [
+        "Acesso por escadas",
+        "Máquina de lavar não oferecida; secadora paga"
+      ],
+      "evidencias": [
+        "Descrição: cozinha e três banheiros; texto complementar: dois banheiros e deve subir escadas.",
+        "Comodidades: fogão, refrigerador, utensílios, água quente, secadora paga; máquina de lavar indisponível.",
+        "Comentário de agosto de 2026 confirma cozinha bem equipada."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Sala e copa com mobiliário e plantas aparentam acolhimento doméstico; jardim e jacuzzi anunciada ampliam alternativas. A varanda é listada como compartilhada, e o tour não permite validar espaço confortável para os oito nem a funcionalidade da hidro.",
+      "pontos_positivos": [
+        "Sala e copa declaradas",
+        "Quintal e jacuzzi privativa anunciados",
+        "Atmosfera acolhedora relatada"
+      ],
+      "pontos_negativos": [
+        "Varanda compartilhada segundo comodidades"
+      ],
+      "evidencias": [
+        "Descrição: sala, copa e sacada.",
+        "Comodidades: jacuzzi privativa, quintal, pátio/varanda compartilhada, TV.",
+        "Galeria parcial: sofás, mesas, vegetação e área externa.",
+        "Comentários descrevem ambiente aconchegante e natureza."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O interior tem mobiliário de estilo doméstico e antigo, sem dano importante identificável nas partes visíveis. Relatos de casa limpa e aconchegante são favoráveis, mas a inspeção encoberta e a amostra não sustentam excelência inequívoca.",
+      "pontos_positivos": [
+        "Relato concreto de limpeza",
+        "Ambiente aparentemente cuidado"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentário de janeiro de 2026: casa super limpa.",
+        "Texto complementar: limpeza 4,7/5 em 47 avaliações.",
+        "Galeria parcial: camas arrumadas, móveis e ambientes decorados, sem dano grave visível."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Hóspedes relatam cumprimento do combinado, acolhimento e pronta assistência, inclusive em grupo de sete. O histórico é favorável, porém há contradição própria do anúncio sobre quantidade de banheiros e exclusividade da sacada, que precisa ser esclarecida; não há prova de entrega enganosa.",
+      "pontos_positivos": [
+        "Atendimento prontamente prestado",
+        "Relatos de cumprimento do combinado",
+        "Histórico de seis anos de hospedagem"
+      ],
+      "pontos_negativos": [
+        "Descrição pouco detalhada e inconsistências sobre banheiros e varanda"
+      ],
+      "evidencias": [
+        "Descrição: três banheiros e sacada, tudo individual; texto complementar: dois banheiros, varanda compartilhada.",
+        "Comentário de agosto de 2026: casa atendeu o combinado.",
+        "Comentários de julho e outubro de 2026 elogiam atendimento; texto complementar: exatidão e comunicação 5/5."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala e copa",
+      "Cozinha parcialmente visível",
+      "Dormitórios",
+      "Banheiro parcialmente visível",
+      "Varanda e áreas com vegetação"
+    ],
+    "observacoes": [
+      "Ambiente residencial com móveis, plantas e decoração doméstica.",
+      "Leitos de casal e solteiro aparecem em trechos distintos; distribuição completa não verificável."
+    ],
+    "limitacoes": [
+      "Tour escurecido e sobreposto por avisos de tradução; não permite verificar jacuzzi, quantidade de banheiros, vagas e assentos.",
+      "JSON registra zero fotos individualizadas, mas a captura visual anexada contém fotos parcialmente legíveis."
+    ]
+  },
+  "parecer": {
+    "resumo": "Hospedagem urbana de atmosfera residencial, com boa experiência de atendimento relatada e estrutura ainda parcialmente indefinida.",
+    "experiencia_esperada": "Pode funcionar bem para descanso e refeições, mas exige esclarecer estacionamento, banheiros e uso da varanda, além de planejar deslocamentos à praia.",
+    "principais_pontos_positivos": [
+      "Três quartos",
+      "Cozinha elogiada",
+      "Acolhimento da anfitriã",
+      "Jacuzzi privativa anunciada"
+    ],
+    "principais_pontos_negativos": [
+      "Escadas",
+      "Varanda compartilhada anunciada",
+      "Acesso à praia não documentado"
+    ],
+    "diferenciais": [
+      "Atmosfera doméstica e jardim",
+      "Hidromassagem privativa declarada"
+    ],
+    "divergencias": [
+      "Cabeçalho: dois banheiros; descrição: três.",
+      "Sacada descrita como individual, comodidade indica varanda compartilhada; podem ser áreas diferentes, não confirmado."
+    ],
+    "pendencias": [
+      "Confirmar número de banheiros, arranjo dos leitos, climatização dos dormitórios, disponibilidade da jacuzzi e privacidade da varanda.",
+      "Confirmar estacionamento e trajetos de praia."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

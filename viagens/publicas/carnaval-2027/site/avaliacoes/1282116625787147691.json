@@ -1,0 +1,191 @@
+{
+  "airbnb_id": "1282116625787147691",
+  "titulo": "Casa na praia sossego e conforto",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Quadro de reserva e texto complementar exibem total de R$ 2047.00 para oito hóspedes de 06 a 09/02/2027, com botão Reservar habilitado.",
+      "Capacidade anunciada comporta oito hóspedes; não há regra capturada que impeça a convivência normal do grupo.",
+      "Cancelamento gratuito antes de 7 de janeiro. Se você cancelar antes de 30 de janeiro, receberá um reembolso parcial.",
+      "Cabeçalho permite nove hóspedes; estacionamento gratuito anunciado, sem número de vagas.",
+      "Check-in 14–18h e checkout antes das 12h.",
+      "O detalhamento individual das taxas não foi capturado; foi usado o total exibido, sem estimar cobranças não documentadas."
+    ],
+    "pendencias": [
+      "Confirmar estacionamento para os dois carros.",
+      "Chegada deve observar a janela 14–18h.",
+      "Conferir regras integrais e condições finais da reserva; a disponibilidade é apenas a da captura."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2047,
+    "por_pessoa_brl": 255.88,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A rua sem saída e os relatos de boa localização e privacidade indicam um entorno promissor para descanso, mas não há distância ou rota à praia nem aos serviços. A nota reflete evidência parcial de ambiente residencial favorável, sem presumir acesso fácil à orla.",
+      "pontos_positivos": [
+        "Rua sem saída declarada",
+        "Boa localização relatada",
+        "Entorno com pouca circulação segundo descrição"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: rua sem saída, sem ampla circulação e barulhos.",
+        "Texto complementar: São Francisco do Sul.",
+        "Comentário 8: boa localização.",
+        "Galeria: imóvel murado; não documenta trajeto à praia."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 8,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Quatro quartos com cama de casal acomodam os oito sem usar a sala ou depender de colchões extras, permitindo distribuição de duas pessoas por quarto sem presumir casais. Três quartos têm ar-condicionado e há ventiladores portáteis anunciados. O quarto restante tem condição térmica menos comprovada.",
+      "pontos_positivos": [
+        "Quatro quartos independentes",
+        "Oito lugares fixos",
+        "Três quartos climatizados",
+        "Colchão extra disponível"
+      ],
+      "pontos_negativos": [
+        "Um dormitório sem ar-condicionado declarado"
+      ],
+      "evidencias": [
+        "Descrição: quatro quartos, três com ar-condicionado.",
+        "Distribuição: quatro camas de casal e colchão extra no quarto 4.",
+        "Galeria: quatro quartos com camas, portas, cortinas e aparelhos de climatização em parte deles.",
+        "Comodidades: ventiladores portáteis."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha com bancada comprida, fogão, geladeira e utensílios relatados, dois banheiros completos e lavanderia permitem rotina doméstica eficiente. O pátio parece facilitar entrada de carros, mas a capacidade de duas vagas não está declarada. A cozinha tem boa extensão de trabalho, embora a circulação pareça estreita.",
+      "pontos_positivos": [
+        "Cozinha funcional e equipada",
+        "Dois banheiros com box",
+        "Lavanderia e Wi-Fi",
+        "Estacionamento gratuito declarado"
+      ],
+      "pontos_negativos": [
+        "Circulação de cozinha relativamente estreita"
+      ],
+      "evidencias": [
+        "Galeria: cozinha linear, fogão e geladeira, dois banheiros, área com máquina de lavar, pátio.",
+        "Descrição: estrutura de cozinha e lavanderia completa.",
+        "Comentário 5: casa completa de utensílios.",
+        "Comodidades: água quente, estacionamento gratuito, Wi-Fi."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A churrasqueira coberta com bancada e iluminação própria, o pátio murado e a sala com TV e jogos permitem convívio com alternativas abrigadas. Há mesa interna pequena e mesa no exterior, mas não se comprova acomodação simultânea confortável de oito em um único espaço.",
+      "pontos_positivos": [
+        "Área de churrasqueira equipada e coberta",
+        "Pátio e espaço externo murado",
+        "TV e jogos de tabuleiro",
+        "Privacidade relatada"
+      ],
+      "pontos_negativos": [
+        "Mesa e assentos internos aparentemente insuficientes para oito juntos"
+      ],
+      "evidencias": [
+        "Galeria: churrasqueira embutida, bancada, cobertura, mesas e sala com sofá e poltronas.",
+        "Descrição: fundos murados e TV 4K.",
+        "Comodidades: jogos de tabuleiro.",
+        "Comentários 6 e 7: espaço e privacidade."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A galeria mostra móveis simples e superfícies aparentemente bem mantidas, banheiros com boxes e churrasqueira cuidada. O relato de limpeza impecável é específico, com demais comentários favoráveis ao conforto; não há evidência concreta de problemas graves ou recorrentes.",
+      "pontos_positivos": [
+        "Ambientes aparentemente bem cuidados",
+        "Limpeza elogiada explicitamente"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: revestimentos, camas, boxes, churrasqueira e área externa sem danos relevantes perceptíveis.",
+        "Comentário 6: limpeza impecável.",
+        "Comentários 4 e 5: casa aconchegante e completa."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 8,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "O conjunto dos oito comentários capturados sustenta atendimento rápido e entrega conforme anúncio, inclusive relato de que a casa superou as imagens. A diferença entre o campo normalizado de oito e o cabeçalho de nove é de extração/consulta e não demonstra omissão da hospedagem.",
+      "pontos_positivos": [
+        "Todos os oito comentários capturados disponíveis",
+        "Entrega conforme anúncio e comunicação elogiadas",
+        "Condições da casa e câmeras declaradas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentários 1, 4, 5, 6, 7 e 8: comunicação, atendimento e correspondência.",
+        "Texto complementar: nove hóspedes e câmeras externas.",
+        "Descrição: monitoramento e rua sem saída."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala",
+      "Cozinha",
+      "Área de jantar",
+      "Quatro quartos",
+      "Dois banheiros",
+      "Pátio",
+      "Área coberta",
+      "Churrasqueira",
+      "Lavanderia"
+    ],
+    "observacoes": [
+      "Sala com sofá, poltronas e TV; assentos não parecem destinados a oito simultaneamente.",
+      "Cozinha linear com recursos de preparo; quatro quartos separados.",
+      "Dois banheiros com boxes e área externa murada; churrasqueira com bancada e pendentes, utilizável sob cobertura.",
+      "Pátio frontal amplo em aparência, mas não confirma duas vagas autorizadas."
+    ],
+    "limitacoes": [
+      "Não há imagem do percurso da casa à praia ou serviços.",
+      "Dimensões e número exato de assentos e vagas não confirmados pelas fotos."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa de quatro quartos bem preparada para descanso e convivência, com churrasqueira útil, mas localização de praia pouco documentada.",
+    "experiencia_esperada": "O grupo consegue dormir em quartos separados e preparar refeições; a área coberta e o pátio ampliam a permanência doméstica. É necessário esclarecer a logística de praia antes da reserva.",
+    "principais_pontos_positivos": [
+      "Quatro quartos, três climatizados",
+      "Churrasqueira coberta e dois banheiros",
+      "Boa estrutura de cozinha"
+    ],
+    "principais_pontos_negativos": [
+      "Mesa interna limitada",
+      "Um quarto sem ar-condicionado declarado"
+    ],
+    "diferenciais": [
+      "Distribuição fixa dos oito em quatro dormitórios e área de churrasqueira com bancada"
+    ],
+    "divergencias": [
+      "Cabeçalho anuncia nove hóspedes, enquanto campo normalizado registra oito; ambos sustentam a ocupação solicitada."
+    ],
+    "pendencias": [
+      "Confirmar distância e acesso à praia e mercados.",
+      "Confirmar duas vagas e assentos para oito."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

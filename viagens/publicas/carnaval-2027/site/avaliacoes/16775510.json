@@ -1,0 +1,199 @@
+{
+  "airbnb_id": "16775510",
+  "titulo": "Residência Família Alves",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Texto complementar: capacidade anunciada de 10 hóspedes; consulta e oferta exibida para oito hóspedes, de 06/02/2027 a 09/02/2027.",
+      "Total exibido de R$ 2.322,00 dentro do teto de R$ 3.600; nenhuma taxa obrigatória adicional quantificada ou indicada como externa ao total.",
+      "Descrição oferece uma vaga coberta e uma descoberta, gratuitas; campo normalizado registra apenas uma, portanto confirmar as duas na prática.",
+      "Check-in após 10h; checkout antes das 12h; recepção pela equipe do edifício.",
+      "Cancelamento gratuito antes de 05/02/2027; reembolso parcial nas condições anunciadas até o check-in.",
+      "Total vigente de R$ 2.322 após redução de R$ 48 sobre R$ 2.370; não somar o valor original.",
+      "Moradores permanecem no segundo andar; espaço do terceiro piso anunciado como exclusivo."
+    ],
+    "pendencias": [
+      "Detalhamento das taxas não capturado; confirmar composição final do total antes de reservar.",
+      "Regras integrais não capturadas; conferir antes da contratação.",
+      "Confirmar duas vagas e extensão do acesso privativo; verificar trajeto para a praia escolhida."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2322,
+    "por_pessoa_brl": 290.25,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O bairro oferece excelente conveniência para compras do cotidiano, com mercado, padaria e farmácia a poucos metros segundo descrição. A base fica a cinco quilômetros do centro de Joinville, sem praia ou acesso praiano documentado. Para o roteiro de praia, é provável depender de carro, sem evidência suficiente para medir o inconveniente.",
+      "pontos_positivos": [
+        "Mercados, padarias e farmácia próximos",
+        "Parque local e acesso a serviços",
+        "Localização urbana elogiada"
+      ],
+      "pontos_negativos": [
+        "Base urbana; provável dependência de carro para a rotina de praia (inferência, sem trajeto confirmado)."
+      ],
+      "evidencias": [
+        "Texto complementar: Joinville, SC; mercado a 100 m, supermercado a 200 m, verdureira a 50 m, centro a 5 km.",
+        "Descrição: bairro tranquilo, caminhadas.",
+        "Comentários elogiam localização sem indicar praia."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Três quartos privativos com queen, casal e solteiro acomodam cinco pessoas em camas convencionais. Pelo menos três precisam dos colchões extras, concentrados em dois quartos, com concessão relevante de conforto e circulação. Climatização central e blackout anunciados ajudam o descanso, sem precisar usar a sala se os colchões forem montados como indicado.",
+      "pontos_positivos": [
+        "Três quartos separados",
+        "Climatização e blackout anunciados",
+        "Colchões extras nos dormitórios"
+      ],
+      "pontos_negativos": [
+        "Três ou mais hóspedes em leitos complementares, conforme compartilhamento das camas",
+        "Menor espaço livre com colchões extras"
+      ],
+      "evidencias": [
+        "Distribuição: queen e dois colchões no quarto 1; casal no quarto 2; solteiro e dois colchões no quarto 3.",
+        "Galeria parcial: quartos e camas aparentes.",
+        "Comodidades: ar-condicionado central e cortinas blackout."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha privativa com fogão, freezer, utensílios e churrasqueira permite cozinhar; o frigobar mencionado e a geladeira listada exigem esclarecer a capacidade de armazenamento. A descrição fala em banheiro exclusivo no singular e cabeçalho em dois; o terceiro andar por escadas aumenta o esforço para bagagens e compras. Duas vagas são declaradas e lavanderia no prédio auxilia.",
+      "pontos_positivos": [
+        "Cozinha e utensílios anunciados",
+        "Lavadora no prédio e Wi-Fi",
+        "Uma vaga coberta e outra descoberta declaradas"
+      ],
+      "pontos_negativos": [
+        "Escadas até o terceiro piso"
+      ],
+      "evidencias": [
+        "Descrição: frigobar, freezer, fogão e banheiro exclusivo; uma vaga coberta e outra descoberta.",
+        "Texto complementar: dois banheiros e necessidade de subir escadas.",
+        "Comodidades: refrigerador, frigobar, freezer, lavadora gratuita no prédio.",
+        "Galeria parcial: cozinha, pia, churrasqueira, banheiro com box e lavanderia."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Há sala de refeições com sofá/banco, cozinha com churrasqueira, área de recreação, biblioteca e sótão com rede para dias de chuva. São alternativas interessantes, mas as áreas externas são compartilhadas e moradores estão no piso abaixo; a autonomia do grupo é menor que em uma casa totalmente exclusiva. Os assentos para oito e a extensão do acesso ao sótão não são verificáveis.",
+      "pontos_positivos": [
+        "Churrasqueira privativa anunciada",
+        "Biblioteca, jogos e sótão com rede",
+        "Vista urbana e de montanhas",
+        "Privacidade do terceiro piso corroborada"
+      ],
+      "pontos_negativos": [
+        "Quintal e varanda compartilhados",
+        "Moradores no mesmo edifício, fora do piso privativo"
+      ],
+      "evidencias": [
+        "Descrição: sótão, rede, área de recreação, cozinha privativa e moradores no segundo andar.",
+        "Comodidades: quintal e varanda compartilhados, jogos, TV.",
+        "Galeria parcial: mesa, banco estofado, churrasqueira e vista da sacada.",
+        "Comentário de março de 2026: terceiro andar bastante privado."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 9,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Limpeza e organização são corroboradas por relatos específicos, inclusive banheiro limpo, e histórico amplo de avaliações. Nos trechos visíveis, móveis e revestimentos parecem íntegros. A galeria encoberta reduz a inspeção visual detalhada, mas a convergência das evidências de higiene sustenta nota elevada.",
+      "pontos_positivos": [
+        "Limpeza e organização reiteradamente elogiadas",
+        "Banheiro limpo em relato específico",
+        "Histórico favorável de higiene"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentário recente: espaço limpo, organizado e exatamente como fotos.",
+        "Comentário de junho de 2026: local e banheiro limpos.",
+        "Texto complementar: limpeza 5/5, 109 menções de limpeza e 325 avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 9,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "A presença de moradores e o piso reservado são explicitamente informados e confirmados por hóspedes. Histórico amplo, atendimento em chegada tardia e relatos de correspondência às fotos sustentam entrega fortemente previsível. A expressão acesso à casa inteira é ambígua frente à exclusividade do terceiro piso, mas o compartilhamento principal é claramente declarado e não há relato de engano.",
+      "pontos_positivos": [
+        "Presença dos moradores informada",
+        "Privacidade e correspondência às fotos corroboradas",
+        "Atendimento efetivo e flexível"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: moradores no segundo andar, terceiro reservado aos hóspedes.",
+        "Comentário recente: exatamente como fotos, comunicação rápida.",
+        "Comentário de junho de 2026: acolhimento no check-in tardio; março de 2026 confirma privacidade do terceiro piso.",
+        "Texto complementar: 325 avaliações, exatidão e comunicação 5/5; Superhost há dez anos."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Cozinha e churrasqueira",
+      "Área de jantar",
+      "Três quartos identificados no tour",
+      "Banheiro",
+      "Lavanderia",
+      "Sacada e vista",
+      "Exterior do edifício"
+    ],
+    "observacoes": [
+      "Mesa e banco estofado oferecem área social básica.",
+      "Churrasqueira integrada à cozinha, com bancada aparente.",
+      "Vistas externas visíveis; não se trata de vista marítima demonstrada."
+    ],
+    "limitacoes": [
+      "Avisos de tradução cobrem partes substanciais da captura; não se vê integralmente a distribuição dos leitos, banheiros, sótão ou vagas.",
+      "JSON registra zero fotos individualizadas, mas a captura visual anexada contém fotos parcialmente legíveis."
+    ]
+  },
+  "parecer": {
+    "resumo": "Piso residencial privativo com boa hospitalidade, cozinha e recursos de lazer doméstico, mas acomodação baseada em vários colchões extras.",
+    "experiencia_esperada": "A convivência normal é viável, sobretudo com refeições e churrasqueira; os oito precisarão aceitar a distribuição de leitos e planejar o uso de instalações e deslocamentos até a praia.",
+    "principais_pontos_positivos": [
+      "Cozinha e churrasqueira exclusivas declaradas",
+      "Limpeza e atendimento fortemente corroborados",
+      "Comércio próximo",
+      "Duas vagas declaradas"
+    ],
+    "principais_pontos_negativos": [
+      "Dependência de colchões extras",
+      "Escadas até o terceiro piso",
+      "Áreas externas compartilhadas",
+      "Acesso à praia não documentado"
+    ],
+    "diferenciais": [
+      "Sótão, biblioteca e jogos anunciados",
+      "Vista do bairro e montanhas",
+      "Check-in após 10h"
+    ],
+    "divergencias": [
+      "Cabeçalho anuncia dez hóspedes; campo normalizado indica oito consultados.",
+      "Descrição informa duas vagas, campo normalizado registra uma.",
+      "Cabeçalho indica dois banheiros, descrição menciona banheiro exclusivo no singular.",
+      "Expressão acesso à casa inteira precisa ser entendida junto à declaração de moradores no segundo andar e áreas compartilhadas."
+    ],
+    "pendencias": [
+      "Confirmar disponibilidade simultânea das duas vagas, número de banheiros exclusivos, capacidade da refrigeração, arranjo dos colchões e abrangência da área recreativa.",
+      "Confirmar percurso até a praia."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

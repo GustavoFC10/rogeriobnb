@@ -1,0 +1,182 @@
+{
+  "airbnb_id": "1180627281733021502",
+  "titulo": "Apartamento para grupos em Jlle",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Total exibido de R$ 2407.00 para 8 hóspedes, de 06/02 a 09/02/2027; oferta com botão Reservar na captura, abaixo do teto de R$ 3.600. Não há cobrança obrigatória adicional identificada; a discriminação de taxas não foi capturada.",
+      "Texto complementar e descrição anunciam até 12 hóspedes, apesar do campo normalizado indicar 8; ambos comportam o grupo.",
+      "Garagem descoberta compartilhada; quantidade de vagas não informada. Acesso ao segundo andar independente.",
+      "Entrada após 15h; saída até 11h. Cancelamento gratuito por 24 horas, depois não reembolsável."
+    ],
+    "pendencias": [
+      "Confirmar duas vagas na garagem compartilhada e regras integrais.",
+      "Revalidar total e oferta, com oito hóspedes."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2407,
+    "por_pessoa_brl": 300.88,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "É uma base urbana de Joinville com serviços cotidianos próximos e acesso conveniente ao centro, mas não há evidência de praia próxima. Para o roteiro predominantemente praiano, é razoável esperar deslocamentos de carro, sem poder determinar duração ou trajeto.",
+      "pontos_positivos": [
+        "Mercados, padarias, farmácias e terminal próximos",
+        "Parque da Cidade e Praça Sambaqui mencionados",
+        "Centro a cerca de 10 minutos de carro"
+      ],
+      "pontos_negativos": [
+        "Localização urbana implica provável deslocamento motorizado às praias"
+      ],
+      "evidencias": [
+        "Descrição integral: bairro residencial, serviços e centro a 10 minutos de carro.",
+        "Texto complementar: Joinville; comentário de boa localização. Nenhuma distância à praia informada."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Dois quartos amplos com cama king, casal e beliche fornecem seis lugares fixos. Os dois restantes dependem de colchões avulsos, possivelmente no quarto maior; concentrar muitos hóspedes em um ambiente reduz a privacidade. Climatização e roupas de cama favorecem o descanso.",
+      "pontos_positivos": [
+        "Cama king, cama de casal e beliche",
+        "Seis colchões adicionais disponíveis",
+        "Roupas de cama, blackout e climatização anunciados"
+      ],
+      "pontos_negativos": [
+        "Dois quartos para oito, com pelo menos dois lugares em colchões avulsos"
+      ],
+      "evidencias": [
+        "Descrição: suíte, quarto amplo, seis colchões extras e possibilidade de usá-los nos quartos ou sala.",
+        "Galeria: dormitório com cama ampla e aparelho de ar; outro com cama e beliche, piso livre."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A extensa cozinha com bancada, fogão, geladeira e recursos de armazenamento oferece boa base para cozinhar. Dois banheiros completos e Wi-Fi ajudam, mas há escadas e estacionamento compartilhado sem duas vagas confirmadas. Lavanderia é citada sem máquina inclusa, e água quente não consta como oferecida.",
+      "pontos_positivos": [
+        "Cozinha com bancada longa e equipamentos variados",
+        "Dois banheiros completos",
+        "Wi-Fi e acesso independente"
+      ],
+      "pontos_negativos": [
+        "Acesso por escadas ao segundo andar",
+        "Máquina de lavar e secadora não oferecidas"
+      ],
+      "evidencias": [
+        "Galeria: cozinha comprida, refrigerador, dois banheiros e escada.",
+        "Descrição: garagem descoberta compartilhada e lavanderia.",
+        "Comodidades: fogão, freezer, utensílios; máquina de lavar, secadora e água quente não inclusas.",
+        "Comentário: apartamento tem de tudo para estadias mais longas."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 9,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "O salão integrado de 180 m² declarado reúne jantar, jogos, churrasqueira e TV com ampla circulação. Sinuca e pebolim oferecem lazer real para dias de chuva, e o espaço permite atividades simultâneas sem dispersar o grupo. Há histórico de uso bem-sucedido por sete pessoas.",
+      "pontos_positivos": [
+        "Salão de jogos amplo e coberto",
+        "Sinuca, pebolim, mesa coletiva, churrasqueira e sofás",
+        "Área de hospedagem de acesso independente"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria de jantar: mesa longa, sinuca e pebolim com espaço de circulação.",
+        "Galeria de cozinha e sala: churrasqueira e sofás em ambiente coberto.",
+        "Descrição: 180 m² e área de convivência; comentário de grupo de sete elogia opções de lazer."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 9,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "As imagens mostram superfícies e ambientes organizados, com acabamento de madeira aparentemente cuidado. Vários hóspedes descrevem limpeza impecável, inclusive em estadias de grupos, sustentando padrão de cuidado superior sem depender do estilo rústico.",
+      "pontos_positivos": [
+        "Relatos reiterados de limpeza impecável",
+        "Conservação aparente favorável"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: pisos, mesas de jogos, cozinha e quartos em aspecto organizado.",
+        "Comentários: extremamente limpo e organizado; limpeza impecável; lugar limpo e organizado."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 8.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "O histórico de 24 avaliações, com confirmação explícita de correspondência à descrição e relatos de solução rápida de demandas, oferece forte suporte à entrega. A taxa de resposta atual de 80% é uma ressalva na expectativa de contato prévio, sem comprovar falhas na estadia.",
+      "pontos_positivos": [
+        "Anúncio detalha compartilhamento da garagem e colchões extras",
+        "Superhost com cinco anos",
+        "Relatos de solução rápida e boa orientação"
+      ],
+      "pontos_negativos": [
+        "Taxa de resposta informada de 80%, em até um dia"
+      ],
+      "evidencias": [
+        "Comentários: exatamente como na descrição; anfitriões resolviam as coisas rapidamente e explicaram bem a casa.",
+        "Texto complementar: 24 avaliações; taxa de resposta 80%."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha",
+      "Área de jantar e jogos",
+      "Dois quartos",
+      "Dois banheiros",
+      "Escada"
+    ],
+    "observacoes": [
+      "Ambiente social integrado, com várias janelas, salão de jogos e mesa ampla.",
+      "Cozinha comprida com bancada e churrasqueira de alvenaria.",
+      "Quarto maior possui cama e beliche; outro dormitório com cama ampla e climatização visível.",
+      "Escada fotografada, sem demonstração de garagem."
+    ],
+    "limitacoes": [
+      "Mosaico de 366 px de largura; detalhes de instalações e enxoval não plenamente verificáveis.",
+      "Não demonstra a disposição final dos colchões para oito ou a garagem compartilhada."
+    ]
+  },
+  "parecer": {
+    "resumo": "Terraço residencial com convivência indoor especialmente desenvolvida, mas com logística de praia dependente de deslocamento.",
+    "experiencia_esperada": "Permite cozinhar, jogar e conversar por longos períodos, mesmo em chuva. O grupo terá de organizar o descanso em dois quartos e planejar as saídas para as praias.",
+    "principais_pontos_positivos": [
+      "Salão de jogos e churrasqueira",
+      "Cozinha funcional",
+      "Limpeza muito corroborada",
+      "Atendimento bem documentado"
+    ],
+    "principais_pontos_negativos": [
+      "Poucos dormitórios e dois colchões extras necessários",
+      "Base urbana sem acesso praiano documentado",
+      "Escadas"
+    ],
+    "diferenciais": [
+      "Sinuca e pebolim em salão integrado de grandes dimensões"
+    ],
+    "divergencias": [
+      "Capacidade normalizada 8 versus 12 no texto e descrição; ambas admitem o grupo, sem tratar erro de extração como falha do anfitrião.",
+      "Lavanderia descrita, mas máquina de lavar não inclusa; existência de espaço não comprova equipamento."
+    ],
+    "pendencias": [
+      "Confirmar percurso até praias adequadas e duas vagas.",
+      "Confirmar água quente e arranjo de colchões dentro dos quartos.",
+      "Consultar regras integrais."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

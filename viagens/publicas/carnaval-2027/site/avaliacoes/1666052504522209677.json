@@ -1,0 +1,183 @@
+{
+  "airbnb_id": "1666052504522209677",
+  "titulo": "Casa no Jardim paraíso",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Cabeçalho e descrição permitem oito hóspedes. Oferta exibida e botão Reservar para 06–09/02/2027, oito pessoas, três noites, total R$ 1.542, dentro do teto; nenhuma taxa adicional quantificada.",
+      "Estacionamento gratuito no local anunciado, sem quantidade de vagas documentada; não há fotos externas suficientes.",
+      "Cancelamento gratuito antes de 05/02, depois reembolso parcial antes do check-in. Horários de entrada e saída não capturados."
+    ],
+    "pendencias": [
+      "Confirmar horários, regras integrais, duas vagas e configuração de dormitórios.",
+      "Conferir total no fechamento; detalhamento de taxas não foi capturado."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1542,
+    "por_pessoa_brl": 192.75,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 4,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A casa está no Jardim Paraíso, em Joinville, oferecendo uma base urbana para passeios. Não há acesso a praia documentado e é razoável esperar deslocamentos de carro para o litoral; a conveniência de compras no entorno também não está estabelecida. Um hóspede descreve o local como tranquilo, mas sem detalhes sobre a vizinhança.",
+      "pontos_positivos": [
+        "Local agradável e tranquilo segundo relatos",
+        "Possibilidade de passeios urbanos em Joinville"
+      ],
+      "pontos_negativos": [
+        "Base urbana com provável necessidade de deslocamento motorizado até praias"
+      ],
+      "evidencias": [
+        "Título: Jardim Paraíso; texto complementar: Joinville, Santa Catarina.",
+        "Destaques mencionam atrações de Joinville, sem distâncias específicas.",
+        "Comentário de junho de 2026: lugar limpo, organizado e muito tranquilo."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O cabeçalho anuncia dois quartos e seis camas, enquanto a normalização indica quatro quartos. Fotos mostram cama de casal e beliches, mas não permitem contar leitos distintos com segurança. Um hóspede relata ventilação ruim em quarto; a anfitriã contesta a ausência de janela. O ar-condicionado anunciado pode ajudar, mas sua cobertura é desconhecida. A concentração provável em dois quartos limita a privacidade.",
+      "pontos_positivos": [
+        "Cama de casal e beliches visíveis",
+        "Ar-condicionado anunciado",
+        "Guarda-roupa visível"
+      ],
+      "pontos_negativos": [
+        "Provável concentração de oito pessoas em dois quartos conforme cabeçalho",
+        "Relato de ventilação insuficiente em dormitório"
+      ],
+      "evidencias": [
+        "Texto complementar: dois quartos, seis camas; capacidade estruturada: quatro quartos, seis camas.",
+        "Galeria: cama de casal, beliches e cortinas; não é possível determinar quais fotos repetem o mesmo quarto.",
+        "Comentário de junho de 2026: quarto pouco ventilado; resposta menciona janela menor."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha compacta tem geladeira, fogão, micro-ondas e bancada, suficiente para refeições básicas, mas com pouca superfície livre para o preparo em grupo. Um único banheiro é o gargalo mais importante para oito, agravado pelo relato de má ventilação. Lavadora e estacionamento são anunciados, mas a disponibilidade de dois espaços e água quente precisam de confirmação.",
+      "pontos_positivos": [
+        "Fogão, geladeira, micro-ondas e air fryer visíveis",
+        "Wi-Fi e lavadora anunciados",
+        "Estacionamento gratuito"
+      ],
+      "pontos_negativos": [
+        "Um único banheiro para oito",
+        "Bancada compacta e circulação limitada na cozinha",
+        "Banheiro pouco ventilado segundo hóspede"
+      ],
+      "evidencias": [
+        "Cabeçalho e capacidade: um banheiro.",
+        "Galeria: cozinha linear compacta com geladeira, fogão, micro-ondas e air fryer; banheiro pequeno.",
+        "Comodidades: água quente marcada indisponível; estacionamento e lavadora anunciados.",
+        "Comentário de junho de 2026: banheiro mal ventilado."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A sala com sofá e TV e a mesa de jantar permitem convivência básica, mas o espaço parece compacto e o mobiliário mostrado dificilmente acomoda oito confortavelmente ao mesmo tempo. Não há áreas externas documentadas; isso não comprova sua inexistência, mas não permite contar com alternativas para permanência prolongada.",
+      "pontos_positivos": [
+        "Sofá e TV",
+        "Mesa de refeições integrada à cozinha"
+      ],
+      "pontos_negativos": [
+        "Assentos e área de circulação aparentam insuficientes para oito reunidos confortavelmente"
+      ],
+      "evidencias": [
+        "Galeria: sofá de tamanho convencional, painel de TV, mesa com cadeiras e cozinha contígua em área reduzida.",
+        "Comodidades: TV anunciada; descrição curta sem informação sobre lazer externo."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A galeria mostra ambientes simples, organizados e aparentemente conservados, com revestimentos e móveis sem sinais claros de problemas graves. Hóspedes elogiam limpeza e troca frequente de roupa de cama. A queixa de ventilação não demonstra mofo ou deterioração, e a resposta sobre sujeira deixada por hóspedes não comprova condição de entrega inadequada.",
+      "pontos_positivos": [
+        "Ambientes visualmente organizados",
+        "Relato explícito de limpeza e troca frequente de enxoval"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: cozinha, guarda-roupas, sala e banheiro com superfícies aparentemente íntegras.",
+        "Comentário de junho de 2026: lugar limpo e organizado.",
+        "Comentário de agosto de 2026: troca frequente das roupas de cama durante estadia de 15 dias."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Há relatos específicos de assistência desde a reserva até a saída e de instruções úteis. A descrição é sucinta, deixando detalhes importantes sem confirmação, e a divergência sobre número de quartos parece de extração, não necessariamente do anúncio. A resposta ao relato de ventilação é contestatória, mas não demonstra descumprimento de promessa.",
+      "pontos_positivos": [
+        "Atendimento prestativo relatado em mais de uma estadia",
+        "Orientações úteis e apoio durante a hospedagem"
+      ],
+      "pontos_negativos": [
+        "Descrição pouco detalhada sobre a configuração do imóvel"
+      ],
+      "evidencias": [
+        "Descrição: apenas casa para acomodar oito pessoas.",
+        "Comentários: ajuda desde a reserva até o checkout; orientações e recomendações úteis.",
+        "Comentário de junho de 2026 e resposta: versões diferentes sobre janela menor.",
+        "Cabeçalho dois quartos versus normalização quatro; sem base para atribuir ao anfitrião."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha e jantar",
+      "Dormitório com cama de casal",
+      "Dormitório(s) com beliches",
+      "Banheiro"
+    ],
+    "observacoes": [
+      "Sala e cozinha compactas, com sofá, TV e mesa de refeições; equipamentos básicos visíveis.",
+      "Cama de casal, beliches e armários em fotografias de dormitórios; algumas imagens repetem ambientes.",
+      "Banheiro revestido e compacto."
+    ],
+    "limitacoes": [
+      "Sem vista exterior ou estacionamento na galeria; não permite determinar total de quartos, leitos distintos ou cobertura de ar-condicionado.",
+      "Não é possível verificar ventilação, água quente ou capacidade de assentos e vagas."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa urbana compacta, com equipamentos básicos e atendimento bem referido, mas com gargalos de banheiro e convivência para oito.",
+    "experiencia_esperada": "Funciona como base simples para dormir e cozinhar, com concessões de espaço coletivo. Para dias centrados em praia e permanência prolongada, serão importantes a logística de carro e a organização dos horários de uso do banheiro.",
+    "principais_pontos_positivos": [
+      "Cozinha funcional para refeições básicas",
+      "Atendimento prestativo",
+      "Conservação aparente satisfatória"
+    ],
+    "principais_pontos_negativos": [
+      "Um banheiro para oito",
+      "Área social compacta",
+      "Provável dependência de carro para praia",
+      "Ventilação contestada"
+    ],
+    "diferenciais": [
+      "Relatos de acompanhamento atencioso durante a estadia"
+    ],
+    "divergencias": [
+      "Cabeçalho de dois quartos versus quatro no campo estruturado; provável falha de extração, não resolvida.",
+      "Relato de ausência de janelas versus resposta da anfitriã indicando janela menor."
+    ],
+    "pendencias": [
+      "Confirmar quantidade real de quartos, distribuição de seis camas, climatização, ventilação, água quente, dois carros, horários e regras.",
+      "Verificar trajeto real até praia e serviços próximos."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

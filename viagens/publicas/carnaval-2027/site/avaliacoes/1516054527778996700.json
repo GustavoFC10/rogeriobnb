@@ -1,0 +1,187 @@
+{
+  "airbnb_id": "1516054527778996700",
+  "titulo": "casa estilo rústico ideal pra relaxar",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Texto complementar: oferta para oito, 06–09/02/2027, total R$ 2.059, botão Reservar. Cabeçalho anuncia 14 hóspedes, campo normalizado 8; ambas as referências permitem a ocupação prevista.",
+      "Estacionamento gratuito no local; galeria mostra terreno amplo e cobertura para veículo, mas número de vagas não confirmado.",
+      "Não fornece roupas de cama, toalhas, cobertores nem edredons. Cancelamento gratuito antes de 05/02, parcial antes do check-in em 06/02."
+    ],
+    "pendencias": [
+      "Confirmar horários de entrada e saída, vagas para dois carros e regras integrais; detalhamento de taxas não capturado, sem adicional obrigatório identificado."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2059,
+    "por_pessoa_brl": 257.38,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A casa fica em São Francisco do Sul, com praias descritas a cerca de quatro ou dez quilômetros. Os dois carros tornam saídas viáveis, mas deslocamentos frequentes à praia exigem planejamento e reduzem a espontaneidade de retornos. Não há informação suficiente sobre comércio ou trajetos específicos.",
+      "pontos_positivos": [
+        "Opções de praias em diferentes distâncias declaradas",
+        "Localidade costeira identificada"
+      ],
+      "pontos_negativos": [
+        "Praias a cerca de 4 km ou 10 km, implicando provável dependência de carro"
+      ],
+      "evidencias": [
+        "Descrição: praias descritas como mais tranquilas a 4 km e mais movimentadas a 10 km.",
+        "Texto complementar: São Francisco do Sul, SC."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 8.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Cinco dormitórios com camas fixas proporcionam flexibilidade e privacidade acima do básico, sem necessidade de usar a sala para dormir. Ventiladores e relato explícito de excelente ventilação natural em janeiro sustentam conforto térmico apesar de não haver ar-condicionado. É necessário levar enxoval.",
+      "pontos_positivos": [
+        "Cinco quartos, cinco camas de casal e dois beliches",
+        "Separação dos dormitórios e ampla flexibilidade",
+        "Ventiladores em cada quarto e ventilação natural elogiada"
+      ],
+      "pontos_negativos": [
+        "Roupas de cama e cobertores não fornecidos"
+      ],
+      "evidencias": [
+        "Distribuição do anúncio: cinco quartos, dois deles com casal e beliche.",
+        "Galeria: cinco dormitórios, janelas e camas fixas.",
+        "Comentário 4, janeiro de 2026: ventilação natural excelente, ventiladores não foram necessários.",
+        "Comentário 5: sobraram quartos para sete pessoas.",
+        "Descrição: não possui ar-condicionado e não fornece enxoval."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha bem equipada conforme descrição, dois banheiros completos com água quente listada e lavanderia viabilizam a rotina de oito. O terreno amplo e estacionamento gratuito são promissores para os carros, mas é necessário confirmar as vagas. Há escadas para parte dos dormitórios, e a galeria não mostra suficientemente as bancadas de preparo.",
+      "pontos_positivos": [
+        "Fogão, geladeira, micro-ondas, air fryer e utensílios declarados",
+        "Dois banheiros completos visíveis",
+        "Lavanderia, água quente e Wi-Fi anunciados",
+        "Estacionamento gratuito no local"
+      ],
+      "pontos_negativos": [
+        "Circulação entre pavimentos exige escadas"
+      ],
+      "evidencias": [
+        "Descrição: cozinha equipada, lavanderia.",
+        "Comodidades: água quente, Wi-Fi, máquina de lavar, estacionamento gratuito.",
+        "Galeria: dois banheiros com box, cozinha com geladeira, escada de madeira, terreno e cobertura com carro.",
+        "Comentário 4: casa tinha mais comodidades do que descritas."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O terreno gramado amplo e murado, a varanda e a sala de madeira com rede oferecem alternativas agradáveis de descanso e convivência. A mesa coletiva e churrasqueira anunciada favorecem refeições; a sala parece ter poucos assentos estofados para oito e não há boa cobertura visual da churrasqueira.",
+      "pontos_positivos": [
+        "Terreno amplo e privativo declarado",
+        "Varanda e sala aconchegante com rede",
+        "Mesa de jantar e churrasqueira anunciada",
+        "Alternativas internas e externas para permanecer no imóvel"
+      ],
+      "pontos_negativos": [
+        "Assentos estofados da sala aparentam não atender os oito simultaneamente (inferência visual)"
+      ],
+      "evidencias": [
+        "Galeria: sala com sofá, poltrona e rede; mesa redonda com cadeiras, gramado amplo, varanda e cobertura.",
+        "Descrição: terreno totalmente murado, TV e churrasqueira.",
+        "Comentários 1 e 3: casa muito espaçosa."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O acabamento rústico de madeira não indica desgaste por si; as áreas visíveis parecem bem mantidas e os banheiros revestidos estão em bom estado aparente. Há relatos recentes específicos de higiene, incluindo banheiros impecáveis e casa organizada.",
+      "pontos_positivos": [
+        "Relatos específicos de limpeza de banheiros e casa",
+        "Ambientes de madeira e banheiros aparentemente cuidados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: pisos, revestimentos e móveis de madeira, banheiros com box.",
+        "Comentário 2, novembro de 2026: muito limpa.",
+        "Comentário 4, janeiro de 2026: banheiros impecáveis, limpos e cheirosos; casa arrumada."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Os cinco comentários disponíveis descrevem recepção atenciosa, agilidade e espaço coerente ou superior às expectativas. A descrição é clara quanto à ausência de ar-condicionado e enxoval, e a galeria confirma a quantidade de dormitórios. Histórico ainda curto não constitui falha de entrega.",
+      "pontos_positivos": [
+        "Recepção e comunicação elogiadas de forma consistente",
+        "Limitações de enxoval e climatização explicitadas",
+        "Comentários de experiência acima das expectativas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentários 1, 3, 4 e 5: atenção, respostas rápidas, recepção e disponibilidade.",
+        "Comentário 4: comodidades superaram o descrito.",
+        "Descrição: sem ar-condicionado, roupas de cama e banho não fornecidas.",
+        "Anfitriã: 100% de resposta em até uma hora, um ano de hospedagem.",
+        "Cabeçalho: cinco quartos e nove camas, coerentes com ambientes visíveis."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Área de jantar",
+      "Cinco quartos",
+      "Dois banheiros",
+      "Cozinha parcialmente visível",
+      "Varanda",
+      "Terreno gramado",
+      "Cobertura para veículo",
+      "Escadas e circulação interna"
+    ],
+    "observacoes": [
+      "Casa de madeira em dois níveis, com vários quartos, sala aconchegante e espaços de descanso externos.",
+      "Terreno gramado extenso amplia possibilidades de permanência; cobertura aparece com veículo em uma das fotos.",
+      "Banheiros revestidos e com box contrastam com o acabamento rústico dos quartos; cozinha aparece parcialmente."
+    ],
+    "limitacoes": [
+      "Mosaico estreito e cobertura parcial da cozinha, churrasqueira e estacionamento; não permite confirmar oito assentos, vagas exatas ou condição de equipamentos.",
+      "Não permite medir ambientes ou avaliar colchões e temperatura futura."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa rústica espaçosa, com cinco dormitórios e terreno que favorecem descanso e convivência.",
+    "experiencia_esperada": "A acomodação permite dividir os oito com flexibilidade, preparar refeições e aproveitar o gramado e as varandas. A rotina de praia tende a depender dos carros, e o grupo deve levar enxoval.",
+    "principais_pontos_positivos": [
+      "Cinco quartos e ventilação corroborada",
+      "Terreno amplo e murado",
+      "Cozinha equipada e dois banheiros",
+      "Hospitalidade e limpeza elogiadas"
+    ],
+    "principais_pontos_negativos": [
+      "Praias a quilômetros de distância",
+      "Enxoval não fornecido",
+      "Assentos internos aparentemente limitados"
+    ],
+    "diferenciais": [
+      "Cinco dormitórios e grande terreno privativo, com conforto térmico natural relatado"
+    ],
+    "divergencias": [
+      "Cabeçalho anuncia 14 hóspedes e campo normalizado registra oito; ambos permitem a ocupação pretendida.",
+      "Descrição menciona banheiro no singular, mas cabeçalho e galeria identificam dois banheiros completos."
+    ],
+    "pendencias": [
+      "Confirmar horários, estacionamento de dois carros, trajeto de praia e comércio, mesa e assentos para oito e configuração da churrasqueira."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

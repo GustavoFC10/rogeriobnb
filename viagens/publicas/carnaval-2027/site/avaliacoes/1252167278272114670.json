@@ -1,0 +1,187 @@
+{
+  "airbnb_id": "1252167278272114670",
+  "titulo": "Casa Enseada - Espaçosa e Confortável",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Quadro de reserva: total de R$ 2.800,00 para oito hóspedes, 06/02/2027 a 09/02/2027, com botão Reservar; abaixo do teto de R$ 3.600.",
+      "Cabeçalho do texto complementar indica dez hóspedes; normalização registra oito. Ambos sustentam permissão para o grupo de oito.",
+      "Uma vaga gratuita na propriedade explicitamente anunciada; segunda vaga não garantida.",
+      "Locação somente da parte superior, com morador fixo no térreo e espaços declarados independentes.",
+      "Entrada após 14h e saída antes de 11h; cancelamento gratuito antes de 7/1, parcial antes de 30/1."
+    ],
+    "pendencias": [
+      "Definir estacionamento para o segundo carro.",
+      "Regras integrais não capturadas; total sem detalhamento de taxas, nenhuma taxa externa obrigatória identificada."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2800,
+    "por_pessoa_brl": 350,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A distância anunciada de 600 m até a praia, estimada pelo anfitrião em seis minutos a pé, favorece retornos frequentes. Há relato de proximidade geral e referência a praça próxima, embora os trajetos e comércio específico não estejam detalhados.",
+      "pontos_positivos": [
+        "Praia a 600 m declarados",
+        "Acesso a pé previsto",
+        "Proximidade geral elogiada"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral: 600 m e estimativa de seis minutos a pé.",
+        "Comentário de janeiro de 2026: próximo de tudo.",
+        "Destaque do anúncio: praça São Francisco de Assis a cerca de cinco minutos a pé."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três quartos convencionais e um mezanino somam dez lugares declarados, permitindo acomodar oito sem recorrer à sala principal. Ar-condicionado nos quartos e relatos de conforto são favoráveis. A privacidade e a climatização efetiva do mezanino precisam ser esclarecidas, sobretudo por sua posição na circulação vertical.",
+      "pontos_positivos": [
+        "Quatro ambientes de dormir declarados",
+        "Camas fixas suficientes para oito",
+        "Climatização anunciada e elogiada"
+      ],
+      "pontos_negativos": [
+        "Mezanino pode ter menor isolamento acústico e visual (inferência)"
+      ],
+      "evidencias": [
+        "Descrição: suíte com casal; quarto com casal e solteiro; quarto com casal; mezanino com casal e dois solteiros.",
+        "Galeria dos quartos: camas de casal, janelas e cortinas; escada helicoidal na área de jantar.",
+        "Comentário de janeiro de 2025: vários aparelhos de ar-condicionado e ventiladores."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha visualmente bem equipada, dois banheiros, lavadora e chuveiro externo favorecem refeições e a rotina da praia. Um comentário confirma utensílios e bomba para abastecimento de água. A unidade superior exige escadas e apenas uma vaga é anunciada; água quente consta como não oferecida e deve ser esclarecida.",
+      "pontos_positivos": [
+        "Cozinha com geladeira e fogão visíveis",
+        "Dois banheiros, lavadora e chuveiro externo",
+        "Relato de abastecimento de água sem interrupções"
+      ],
+      "pontos_negativos": [
+        "Uma vaga declarada para dois carros",
+        "Acesso ao piso superior e escada helicoidal interna",
+        "Água quente listada como não inclusa"
+      ],
+      "evidencias": [
+        "Galeria: cozinha em L, fogão, geladeira, banheiros, escada helicoidal e lavanderia.",
+        "Comodidades: uma vaga gratuita, lavadora, chuveiro externo; água quente não inclusa.",
+        "Comentário de janeiro de 2025: utensílios completos e bomba para caixa-d’água."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A extensa sacada coberta com churrasqueira e mesa de seis lugares oferece uma área de descanso e refeições muito útil, complementada por sala climatizada e dois sofás declarados. As mesas internas e externas têm seis cadeiras cada, de modo que os oito precisarão reorganizar assentos para comer juntos. O morador do térreo é informado e não há evidência de restrição à convivência normal.",
+      "pontos_positivos": [
+        "Sacada coberta de 3 x 11 m declarados",
+        "Churrasqueira e mesa externa",
+        "Sala climatizada e jantar interno"
+      ],
+      "pontos_negativos": [
+        "Cada mesa possui seis cadeiras declaradas, insuficientes para oito sem rearranjo"
+      ],
+      "evidencias": [
+        "Descrição integral: sacada de 3 x 11 m, churrasqueira, mesa externa de seis cadeiras; sala com dois sofás e jantar com seis lugares.",
+        "Galeria: varanda longa coberta e piso livre, sala e jantar com mesa.",
+        "Descrição: morador fixo no térreo e espaços independentes."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A casa tem acabamentos simples e alguns móveis de estilo antigo, mas não mostra problema grave evidente. Os relatos específicos sobre limpeza na chegada e organização sustentam um padrão favorável sem depender da aparência decorativa.",
+      "pontos_positivos": [
+        "Limpeza e arrumação elogiadas",
+        "Ambientes aparentemente cuidados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: quartos, pisos, banheiros e cozinha de aparência funcional.",
+        "Comentários de janeiro de 2025 e janeiro de 2026: tudo limpo e arrumado."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A delimitação clara da locação ao piso superior, a descrição da estrutura e os quatro relatos positivos sobre entrega e atendimento dão boa segurança qualitativa. A anfitriã esclareceu dúvidas antes da chegada e houve orientação presencial sobre os equipamentos. A divergência do máximo normalizado não constitui falha de entrega.",
+      "pontos_positivos": [
+        "Transparência sobre o morador do térreo",
+        "Recepção e orientações bem avaliadas",
+        "Comunicação prévia eficiente"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral: piso superior e independência dos espaços.",
+        "Comentário de janeiro de 2025: dúvidas esclarecidas antes da chegada.",
+        "Outro comentário de janeiro de 2025: dono aguardou e mostrou a localização dos itens.",
+        "Texto complementar: dez hóspedes; normalização de capacidade: oito."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha",
+      "Área de jantar",
+      "Quatro ambientes de dormir apresentados",
+      "Dois banheiros",
+      "Sacada coberta",
+      "Fachada",
+      "Lavanderia"
+    ],
+    "observacoes": [
+      "Cozinha em L com bancadas e equipamentos de tamanho doméstico; integração parcial com estar e jantar.",
+      "Sacada longa coberta com espaço de circulação; fachada confirma a unidade superior.",
+      "Escada helicoidal interna visível; dormitórios com camas e cortinas, mas o quarto 2 aparece sobretudo pela janela/cortina.",
+      "Banheiros com revestimentos e áreas de banho identificáveis."
+    ],
+    "limitacoes": [
+      "Não se identifica toda a distribuição do mezanino nem seu isolamento nas imagens.",
+      "A churrasqueira não é claramente identificável no mosaico; sua existência vem da descrição.",
+      "A área de estacionamento da fachada não comprova autorização para mais de uma vaga."
+    ]
+  },
+  "parecer": {
+    "resumo": "Unidade superior ampla e climatizada, apropriada para combinar praia, descanso e permanência em varanda coberta.",
+    "experiencia_esperada": "Permite dividir o grupo entre dormitórios e aproveitar áreas interna e externa; refeições de oito juntos podem exigir rearranjo e o segundo carro necessita solução.",
+    "principais_pontos_positivos": [
+      "Praia próxima declarada",
+      "Sacada e churrasqueira",
+      "Boa capacidade de dormir",
+      "Cozinha e lavanderia funcionais"
+    ],
+    "principais_pontos_negativos": [
+      "Somente uma vaga anunciada",
+      "Acesso por escadas",
+      "Privacidade do mezanino a esclarecer"
+    ],
+    "diferenciais": [
+      "Sacada de 3 x 11 m",
+      "Climatização também na sala"
+    ],
+    "divergencias": [
+      "Capacidade normalizada de oito versus dez no texto complementar; ambos permitem oito, sem impedimento comprovado."
+    ],
+    "pendencias": [
+      "Confirmar estacionamento do segundo carro.",
+      "Confirmar isolamento e climatização do mezanino, chuveiros e regras integrais."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}
