@@ -1,0 +1,176 @@
+{
+  "airbnb_id": "40706511",
+  "titulo": "Casa 3 quartos | até 10 hóspedes + churrasqueira",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Texto complementar: capacidade anunciada de 10 hóspedes; consulta para oito hóspedes e três noites (06/02 a 09/02/2027), botão de reserva exibido e total de R$ 2290.00 dentro do teto.",
+      "Total explícito da estadia, não parcela; composição de taxas não discriminada e nenhuma cobrança obrigatória adicional identificada na captura.",
+      "Duas vagas cobertas gratuitas; terceira sob consulta; vagas para carros, não caminhões.",
+      "Check-in a partir de 15:00; checkout até 12:00.",
+      "Cancelamento gratuito antes de 7 de janeiro. Se você cancelar antes de 30 de janeiro, receberá um reembolso parcial.",
+      "Descrição proíbe festas e visitantes não reservados sem acordo, silêncio das 22h às 08h; convivência normal dos oito não é incompatível.",
+      "Após reserva exige nome e documento dos hóspedes e informações do carro; voltagem 220 V."
+    ],
+    "pendencias": [
+      "Reconfirmar oferta, valor final e regras integrais antes da reserva; não há garantia de disponibilidade atual.",
+      "Confirmar disposição e exclusividade da churrasqueira e das vagas no terreno compartilhado."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2290,
+    "por_pessoa_brl": 286.25,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O Iririú é uma base urbana com parque e comércio próximos, conveniente para compras e passeios urbanos. O acesso ao mar não é caracterizado; para a rotina balneária é razoável prever uso do carro, sem estimar tempos.",
+      "pontos_positivos": [
+        "Parque a cerca de dez minutos a pé; lojas e restaurantes próximos"
+      ],
+      "pontos_negativos": [
+        "Provável dependência de carro para praia"
+      ],
+      "evidencias": [
+        "Descrição: Iririú, rua descrita como tranquila, centro a dez minutos",
+        "Destaques: parque local, comércio e restaurantes",
+        "Texto complementar: Joinville, SC"
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Três quartos climatizados e separados do térreo são favoráveis ao descanso. As camas convencionais acomodam seis pessoas; para oito, a distribuição exige colchões extras ou sofá-cama, com concessão de conforto ou privacidade. O berço não conta para o grupo.",
+      "pontos_positivos": [
+        "Todos os quartos climatizados; suíte e dormitórios no segundo andar"
+      ],
+      "pontos_negativos": [
+        "Dois lugares adicionais dependem de colchões extras ou sofá-cama"
+      ],
+      "evidencias": [
+        "Descrição: três quartos climatizados no segundo andar",
+        "Texto complementar: três solteiros e colchão no Q1; queen no Q2; solteiro e colchão no Q3; sofá-cama na sala",
+        "Galeria parcialmente visível: quartos com camas, cortinas e armários"
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 8.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Cozinha particularmente completa e organizada, com geladeira ampla e lava-louças, facilita refeições repetidas para oito. Dois banheiros completos e lavabo reduzem filas; lavanderia e duas vagas cobertas resolvem a logística. As escadas e a necessidade de comprar água e repor consumíveis são concessões pequenas.",
+      "pontos_positivos": [
+        "Cozinha com indução, forno, geladeira side by side e lava-louças; dois banheiros e lavabo; Wi-Fi; lavanderia; duas vagas cobertas; self check-in"
+      ],
+      "pontos_negativos": [
+        "Escada entre pavimentos; sem filtro de água; reposição de consumíveis pelo hóspede"
+      ],
+      "evidencias": [
+        "Descrição integral: equipamentos de cozinha, lavanderia, duas vagas e portão eletrônico",
+        "Galeria: bancada longa, armários e geladeira grande, garagem e lavanderia parcialmente visíveis",
+        "Comentário de agosto de 2026: local bem equipado"
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A sala e a churrasqueira com mesa e bancos permitem combinar refeições e convívio, inclusive em dias chuvosos. O quintal compartilhado e as unidades geminadas reduzem a certeza de privacidade externa; a lotação simultânea dos assentos não é verificável pelas sobreposições.",
+      "pontos_positivos": [
+        "Sala com Smart TV; churrasqueira e mesa; área de jantar interna"
+      ],
+      "pontos_negativos": [
+        "Quintal compartilhado; vizinhança imediata de unidades geminadas"
+      ],
+      "evidencias": [
+        "Descrição: churrasqueira com mesa e bancos, três unidades geminadas, duas para temporada",
+        "Texto complementar: quintal compartilhado e cercado",
+        "Galeria: mesa de jantar, sala e espaço coberto com mesa e bancos"
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 9,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Os relatos de limpeza impecável e organização são repetidos, recentes e coerentes com as partes visíveis de cozinha e quartos. A sobreposição gráfica impede inspeção completa, mas não constitui sinal de deterioração.",
+      "pontos_positivos": [
+        "Limpeza e organização reiteradas; superfícies aparentes bem cuidadas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentários de agosto, setembro e outubro de 2026: imóvel limpo, organizado e impecável",
+        "Galeria: cozinha e dormitórios parcialmente visíveis, sem desgaste relevante identificável nas partes abertas"
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 9,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "A descrição explicita estrutura compartilhada, itens fornecidos, reposição, regras e acesso. Há histórico amplo e relatos concretos de correspondência às fotos e atendimento atencioso, sem divergência material de entrega observada.",
+      "pontos_positivos": [
+        "Transparência detalhada; atendimento elogiado; correspondência às fotos"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral: regras, consumíveis, acesso, vagas e limites da casa",
+        "Comentário de julho de 2026: exatamente como nas fotos e atendimento excelente",
+        "Texto complementar: 92 avaliações; Superhost com nove anos; seis relatos disponíveis"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala",
+      "Cozinha",
+      "Área de jantar",
+      "Três quartos",
+      "Dois banheiros",
+      "Lavabo",
+      "Quintal",
+      "Pátio e garagem",
+      "Lavanderia",
+      "Exterior"
+    ],
+    "observacoes": [
+      "Cozinha com bancada ampla e geladeira grande; ambientes de refeições e dormitórios visíveis parcialmente.",
+      "Área coberta com churrasqueira e bancos favorece uso coletivo; garagem coberta visível."
+    ],
+    "limitacoes": [
+      "Janelas de tradução sobrepostas repetidamente ocultam parte substancial da galeria; detalhes de camas, assentos, acabamentos e privacidade externa não são plenamente verificáveis."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa funcional em Joinville, com infraestrutura culinária forte e boas condições de descanso, embora haja acomodação extra para completar oito.",
+    "experiencia_esperada": "Refeições frequentes e convivência em sala e churrasqueira são viáveis; deslocamentos para praia e privacidade do espaço externo devem ser esclarecidos.",
+    "principais_pontos_positivos": [
+      "Cozinha completa",
+      "Quartos climatizados",
+      "Duas vagas cobertas",
+      "Dois banheiros e lavabo",
+      "Histórico favorável"
+    ],
+    "principais_pontos_negativos": [
+      "Colchões extras ou sofá-cama para completar oito",
+      "Quintal compartilhado"
+    ],
+    "diferenciais": [
+      "Lava-louças, geladeira side by side e descrição detalhada de condições"
+    ],
+    "divergencias": [
+      "Campo normalizado de máximo oito versus dez no texto; ambos permitem oito.",
+      "Título estruturado contém texto de interface Tradução ativada, removido do título final."
+    ],
+    "pendencias": [
+      "Confirmar acesso à praia",
+      "Confirmar uso privativo da churrasqueira e capacidade de assentos",
+      "Confirmar disposição de colchões extras e regras integrais"
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

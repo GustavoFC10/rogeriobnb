@@ -1,0 +1,169 @@
+{
+  "airbnb_id": "1357570359284755849",
+  "titulo": "Sobrado em Joinville SC",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Texto complementar: capacidade anunciada de mais de 16 hóspedes; consulta para oito hóspedes e três noites (06/02 a 09/02/2027), botão de reserva exibido e total de R$ 2003.00 dentro do teto.",
+      "Total explícito da estadia, não parcela; composição de taxas não discriminada e nenhuma cobrança obrigatória adicional identificada na captura.",
+      "Estacionamento gratuito no pátio para vários carros, corroborado por hóspedes; dois carros parecem viáveis.",
+      "Check-in a partir de 14:00; checkout até 12:00.",
+      "Cancelamento gratuito antes de 5 de fevereiro. Se você cancelar antes do check-in em 6 de fevereiro, receberá um reembolso parcial."
+    ],
+    "pendencias": [
+      "Reconfirmar oferta, valor final e regras integrais antes da reserva; não há garantia de disponibilidade atual.",
+      "Confirmar regras integrais e condição atual da rua."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2003,
+    "por_pessoa_brl": 250.38,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 4.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A base residencial em Joinville atende compras e descanso, mas não há acesso balneário documentado. Para a rotina de praia, a necessidade de deslocamentos motorizados é uma inferência razoável; a subida com pedriscos relatada adiciona uma ressalva de acesso, cuja situação atual não é conhecida.",
+      "pontos_positivos": [
+        "Mercados e padarias próximos; relatos de calma"
+      ],
+      "pontos_negativos": [
+        "Rua em morro sem asfalto relatada em janeiro de 2026; provável dependência de carro para praia"
+      ],
+      "evidencias": [
+        "Texto complementar: Joinville, SC; destaque de bairro residencial",
+        "Comentário de janeiro de 2026: supermercado, padaria e hipermercado próximos, rua com pedriscos e morro",
+        "Comentários de junho e setembro de 2026: entorno calmo"
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Quatro quartos declarados e abundância de camas oferecem flexibilidade real para oito, sem recorrer à sala. A climatização dos quartos é corroborada por hóspede. A distribuição integral e a qualidade visual fina das camas não estão confirmadas.",
+      "pontos_positivos": [
+        "Várias camas em dormitórios; ar-condicionado nos quartos; opções de distribuição"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: quatro quartos, dez camas; Q1 king e solteiro, Q2 casal e solteiro, Q3 dois casais e dois beliches",
+        "Comentário de fevereiro de 2026: quartos climatizados e casa confortável",
+        "Galeria: diversos quartos com camas e beliches"
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três banheiros, cozinha equipada, lavanderia e pátio amplo tornam o uso por oito bastante funcional. Há suporte para refeições e roupas de praia. A escala reduzida da galeria dificulta verificar áreas de trabalho e eventual circulação por escadas.",
+      "pontos_positivos": [
+        "Três banheiros; fogão e forno; máquina de lavar e secadora; chuveiro externo; Wi-Fi; estacionamento amplo"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: três banheiros e estacionamento gratuito",
+        "Comodidades: água quente, forno, utensílios, lavanderia e chuveiro externo",
+        "Comentários de janeiro e março de 2026: utensílios, máquina de lavar e espaço para vários carros",
+        "Galeria: cozinha com armários e bancadas; área de garagem"
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O quintal arborizado, área de churrasco e espaços internos oferecem alternativas de convivência, inclusive fora da praia. A galeria sugere vários ambientes de refeições e descanso, mas não permite verificar assentos simultâneos para oito ou a cobertura de toda a área de lazer.",
+      "pontos_positivos": [
+        "Quintal espaçoso; churrasqueira; lareira externa; sala e espaços de refeição"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Destaques: quintal com churrasqueira e fogueira",
+        "Galeria: mesas, sofás, áreas verdes e espaços externos",
+        "Comentário de março de 2026: casa espaçosa com pátio"
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Os relatos independentes de limpeza, organização e roupas de cama e banho bem cuidadas sustentam conservação muito boa. As fotos sugerem ambientes arrumados, embora a baixa resolução impeça inspeção de detalhes.",
+      "pontos_positivos": [
+        "Limpeza reiteradamente elogiada; enxoval bem cuidado"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentários de janeiro de 2026: roupas de cama e toalhas limpas; novembro e dezembro de 2025: limpeza e enxoval",
+        "Galeria: camas arrumadas e ambientes organizados"
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Há relatos de retorno, atendimento disponível e cumprimento das expectativas, inclusive de grupos grandes. O histórico específico é relativamente pequeno, mas consistente. O campo normalizado de capacidade não deve ser interpretado como falha do anfitrião.",
+      "pontos_positivos": [
+        "Atendimento atencioso; hóspedes recorrentes; estadias de grupo bem sucedidas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Nove comentários capturados de nove anunciados",
+        "Comentário de março de 2026: segunda estadia de funcionários e anfitrião compreensivo",
+        "Comentários de novembro de 2025 e agosto de 2025: expectativas atendidas",
+        "Texto complementar: Superhost, quatro anos de hospedagem"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala",
+      "Cozinha",
+      "Áreas de refeições",
+      "Dormitórios",
+      "Banheiros",
+      "Lavanderia",
+      "Garagem",
+      "Quintal e áreas verdes"
+    ],
+    "observacoes": [
+      "Mosaico extenso com diversos dormitórios, inclusive beliches; espaços internos de refeições e lazer; pátio e jardim com vegetação.",
+      "Fotos de natureza ao final não comprovam instalações privadas nem acesso à praia."
+    ],
+    "limitacoes": [
+      "Imagem de apenas 108 pixels de largura; não permite leitura fina de legendas, inspeção de superfícies ou contagem segura de assentos.",
+      "Distribuição do quarto 4 não capturada; verificar pavimentos e privacidade do quintal."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa espaçosa, com grande flexibilidade de descanso e boa infraestrutura de permanência, em entorno urbano de Joinville.",
+    "experiencia_esperada": "Boa base para cozinhar, descansar e conviver; praia exige planejamento de deslocamentos ainda não esclarecido.",
+    "principais_pontos_positivos": [
+      "Capacidade folgada",
+      "Três banheiros",
+      "Pátio e churrasqueira",
+      "Estacionamento amplo",
+      "Limpeza elogiada"
+    ],
+    "principais_pontos_negativos": [
+      "Acesso à praia não demonstrado; relato antigo de rua difícil"
+    ],
+    "diferenciais": [
+      "Grande oferta de camas, lavanderia completa e espaço de fogueira"
+    ],
+    "divergencias": [
+      "Capacidade normalizada 8 versus mais de 16 no cabeçalho; consulta para oito é compatível com ambos.",
+      "Anúncio intitulado sobrado e comodidade casa de um piso; galeria inclui escadas, sem esclarecimento da circulação interna.",
+      "Itens básicos marcados indisponíveis, apesar de relatos de toalhas e roupas de cama fornecidas."
+    ],
+    "pendencias": [
+      "Confirmar trajeto até praia e situação da via",
+      "Confirmar distribuição do quarto 4, escadas e assentos sociais",
+      "Confirmar fornecimento atual de toalhas e itens básicos, regras integrais e uso privativo do quintal"
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

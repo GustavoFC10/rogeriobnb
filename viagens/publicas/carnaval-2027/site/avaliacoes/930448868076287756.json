@@ -1,0 +1,184 @@
+{
+  "airbnb_id": "930448868076287756",
+  "titulo": "Casa c/ampla cozinha e 3 quartos p/ate 8 pessoas",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Oferta exibida com botão Reservar para 06/02/2027 a 09/02/2027. 8 hóspedes e 3 noites; total anunciado de R$ 2.226,00 dentro do teto de R$ 3,600,",
+      "Nenhuma taxa obrigatória adicional com valor identificado na captura; o total exibido foi adotado sem acréscimos estimados.",
+      "Cabeçalho anuncia oito, mas a descrição sugere outra unidade acima de sete, sem custo ou inclusão esclarecidos.",
+      "Total promocional exibido R$ 2.226, substituindo R$ 2.435; não é possível adicionar custo desconhecido de unidade extra.",
+      "Três vagas gratuitas declaradas; estacionamento gratuito na rua também listado.",
+      "Check-in após 15h, checkout até 10h, cofre de chaves; cancelamento gratuito antes de 05/02/2027."
+    ],
+    "pendencias": [
+      "Confirmar se a oferta e total exibidos incluem estrutura permitida e suficiente para oito ou se é necessária outra unidade com cobrança adicional.",
+      "Confirmar uso das vagas quando a suíte frontal estiver ocupada e regras integrais."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2226,
+    "por_pessoa_brl": 278.25,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O Guanabara oferece serviços cotidianos e parque próximo, favorecendo compras e passeios urbanos. Não existe trajeto de praia documentado; como base urbana, tende a demandar deslocamento de carro para o litoral, limitando idas e voltas espontâneas.",
+      "pontos_positivos": [
+        "Parque da Cidade a menos de um minuto a pé declarado",
+        "Mercados e restaurantes próximos",
+        "Comentários favoráveis à localização"
+      ],
+      "pontos_negativos": [
+        "Acesso à praia não demonstrado e provável deslocamento motorizado."
+      ],
+      "evidencias": [
+        "Texto complementar: Guanabara, parque a menos de 1 minuto a pé, centro a 4 minutos de carro e comércios próximos.",
+        "Comentário de agosto: ambiente muito bem localizado."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "As cinco camas dos três quartos acomodam sete pessoas pela distribuição publicada. O título e cabeçalho anunciam oito, mas a descrição sugere reservar a outra unidade acima de sete. O quarto principal parece confortável; a solução efetiva para o oitavo e a separação de dormitórios permanecem indefinidas.",
+      "pontos_positivos": [
+        "Três dormitórios com camas convencionais",
+        "Cama principal massageadora, ar-condicionado e ventilador declarados",
+        "Cortinas blackout anunciadas"
+      ],
+      "pontos_negativos": [
+        "Sete lugares convencionais descritos para oito hóspedes."
+      ],
+      "evidencias": [
+        "Galeria: quarto principal com cama larga, quartos secundários com camas de solteiro e casal.",
+        "Texto complementar: queen, duas camas de solteiro, casal e solteiro.",
+        "Descrição: cama king, possibilidade de reservar outra casa acima de sete."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha ampla com bancadas e utensílios, garagem com três vagas e lavanderia equipada são adequadas ao uso intenso. Um dos dois banheiros pode ser compartilhado com outra suíte e a lavanderia é compartilhada, criando possíveis gargalos para oito.",
+      "pontos_positivos": [
+        "Cozinha ampla, bem equipada e com superfície de preparo",
+        "Três vagas gratuitas declaradas",
+        "Água quente e lavanderia com lavadora/secadora"
+      ],
+      "pontos_negativos": [
+        "Banheiro externo potencialmente compartilhado e lavanderia compartilhada."
+      ],
+      "evidencias": [
+        "Galeria: cozinha espaçosa com armários e bancadas, dois banheiros, máquinas de lavar e garagem longitudinal.",
+        "Descrição: aquecimento solar e a gás; banheiro externo pode ser compartilhado; lavanderia compartilhada.",
+        "Comentário de outubro: casa completa com utensílios necessários."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha com mesa grande e o terraço/mezanino dão alternativas para o grupo conversar e comer. O terraço visto tem pouco mobiliário e abrigo parcial; quintal, varanda e churrasqueira são anunciados como compartilhados, limitando autonomia social. Não há sala social para oito claramente demonstrada.",
+      "pontos_positivos": [
+        "Mesa ampla na cozinha",
+        "Terraço com área parcialmente coberta",
+        "Churrasqueira e quintal anunciados"
+      ],
+      "pontos_negativos": [
+        "Áreas externas e churrasqueira compartilhadas",
+        "Terraço pouco mobiliado nas fotos."
+      ],
+      "evidencias": [
+        "Galeria: mesa grande na cozinha, área externa pavimentada com cobertura parcial; não há sala coletiva claramente identificada.",
+        "Comodidades: pátio/varanda, quintal e churrasqueira compartilhados.",
+        "Descrição: mezanino, presença eventual de animais e duas unidades."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "As imagens mostram mobiliário e instalações de padrão doméstico, alguns mais antigos mas aparentemente funcionais. Comentários convergentes de limpeza e organização sustentam conservação muito boa, sem problemas específicos relatados na amostra.",
+      "pontos_positivos": [
+        "Limpeza elogiada por hóspedes",
+        "Cozinha e dormitórios aparentemente organizados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: armários, bancadas, roupas de cama e banheiros de aspecto organizado; revestimentos mais antigos em banheiro.",
+        "Comentários de agosto e setembro: local limpo e boas acomodações.",
+        "Texto complementar: limpeza 5,0 no histórico."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Histórico favorável de atendimento e entrega, com compartilhamentos explicitados. A oferta para oito não está clara diante da descrição de reserva adicional acima de sete, e a cama principal é chamada queen e king em fontes distintas. A queixa de checkout não comprova descumprimento, pois o horário era informado.",
+      "pontos_positivos": [
+        "Atendimento atencioso corroborado",
+        "Compartilhamento de banheiro e lavanderia descrito",
+        "Histórico de avaliações consistente"
+      ],
+      "pontos_negativos": [
+        "Incerteza material sobre a configuração entregue a oito hóspedes."
+      ],
+      "evidencias": [
+        "Descrição: casa adicional pode ser necessária acima de sete; cabeçalho e reserva exibem oito.",
+        "Comentário de agosto: anfitrião educado e prestativo.",
+        "Comentário de agosto sobre saída e resposta: checkout às 10h faz parte das regras."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Cozinha e mesa",
+      "Três quartos",
+      "Dois banheiros",
+      "Terraço/quintal e pátio",
+      "Lavanderia",
+      "Garagem",
+      "Exterior"
+    ],
+    "observacoes": [
+      "Cozinha com bastante bancada e armários; mesa central favorece refeições.",
+      "Quartos mobiliados com camas e janelas; banheiro mais antigo visível.",
+      "Área aberta pavimentada com cobertura parcial, garagem longitudinal e lavanderia com máquinas."
+    ],
+    "limitacoes": [
+      "Não se confirma pela captura a localização da suíte frontal, o oitavo lugar de dormir ou a exclusividade dos espaços externos."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa urbana com cozinha destacada e estrutura útil, mas configuração de oito hóspedes e compartilhamento de áreas precisam ser esclarecidos.",
+    "experiencia_esperada": "Boa possibilidade de refeições em casa e descanso, condicionada à confirmação dos lugares de dormir e da unidade efetivamente reservada. A convivência externa poderá dividir espaço com outros hóspedes.",
+    "principais_pontos_positivos": [
+      "Cozinha ampla",
+      "Três vagas declaradas",
+      "Histórico favorável de atendimento e limpeza"
+    ],
+    "principais_pontos_negativos": [
+      "Oitavo lugar não identificado",
+      "Banheiro externo e áreas externas potencialmente compartilhados",
+      "Base urbana"
+    ],
+    "diferenciais": [
+      "Cozinha ampla, cama massageadora e garagem para três"
+    ],
+    "divergencias": [
+      "Cabeçalho anuncia 8, campo normalizado 10, descrição recomenda outra casa acima de 7; camas descritas somam sete lugares.",
+      "Cama principal queen no tour e king na descrição."
+    ],
+    "pendencias": [
+      "Confirmar qual unidade e lugares para dormir estão incluídos, privacidade dos espaços sociais, disponibilidade do segundo banheiro, climatização dos dormitórios e trajeto até praia."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

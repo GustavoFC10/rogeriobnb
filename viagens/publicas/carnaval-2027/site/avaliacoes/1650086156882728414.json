@@ -1,0 +1,173 @@
+{
+  "airbnb_id": "1650086156882728414",
+  "titulo": "Casa completa com 3 quartos em Joinville",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Texto complementar: capacidade anunciada de 12 hóspedes; consulta para oito hóspedes e três noites (06/02 a 09/02/2027), botão de reserva exibido e total de R$ 2040.00 dentro do teto.",
+      "Total explícito da estadia, não parcela; composição de taxas não discriminada e nenhuma cobrança obrigatória adicional identificada na captura.",
+      "Estacionamento gratuito no local anunciado; capacidade para dois carros não confirmada.",
+      "Check-in a partir de 14:00; checkout não capturado.",
+      "Cancelamento gratuito antes de 7 de janeiro. Se você cancelar antes de 30 de janeiro, receberá um reembolso parcial."
+    ],
+    "pendencias": [
+      "Reconfirmar oferta, valor final e regras integrais antes da reserva; não há garantia de disponibilidade atual.",
+      "Confirmar horário de checkout, duas vagas e condições integrais de uso."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2040,
+    "por_pessoa_brl": 255,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Espinheiros oferece restaurantes próximos e possibilidades de passeio na lagoa e parque, corroboradas por hóspedes. Esse entorno favorece passeios esporádicos e descanso, mas lagoa não equivale a praia de mar; o acesso balneário continua sem documentação e provavelmente requer carro.",
+      "pontos_positivos": [
+        "Parque a curta caminhada; restaurantes na rua segundo hóspede; lagoa e passeios locais; entorno tranquilo relatado"
+      ],
+      "pontos_negativos": [
+        "Provável dependência de carro para acesso ao mar"
+      ],
+      "evidencias": [
+        "Descrição: Espinheiros, Barco Príncipe e outros pontos de Joinville",
+        "Destaque: Parque Porta do Mar a curta caminhada",
+        "Comentários: restaurantes próximos, lagoa e silêncio do entorno"
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Quatro camas grandes distribuídas em três quartos permitem oito pessoas em camas convencionais sem ocupar a sala, desde que aceitem a divisão disponível. Um quarto com duas camas grandes concentra quatro pessoas, mas os outros dois oferecem separação. Há climatização declarada e relato de silêncio noturno.",
+      "pontos_positivos": [
+        "Três quartos; camas casal, queen e king; ar-condicionado split; suíte com closet; relato de descanso silencioso"
+      ],
+      "pontos_negativos": [
+        "Um dos quartos concentra quatro lugares na distribuição sem sofá-cama"
+      ],
+      "evidencias": [
+        "Texto complementar: Q1 e Q2 cama de casal, Q3 king e queen, sofá-cama opcional na sala",
+        "Descrição: três quartos, suíte com closet, ar-condicionado",
+        "Galeria: quartos mobiliados com camas e cortinas",
+        "Comentário de outubro de 2026: silêncio noturno e boa noite de descanso; grupo de sete bem acomodado"
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha tem bancadas amplas e boa integração funcional, com geladeira grande e forno a lenha visíveis ou declarados. Dois banheiros e máquina de lavar sustentam a rotina. A falta anunciada de água quente e itens básicos, as escadas e a capacidade de estacionamento não esclarecida limitam a certeza de uso pelos oito.",
+      "pontos_positivos": [
+        "Cozinha espaçosa; forno a lenha; dois banheiros; lavanderia; Wi-Fi; estacionamento gratuito anunciado"
+      ],
+      "pontos_negativos": [
+        "Água quente e itens básicos marcados indisponíveis; circulação por escadas aparente"
+      ],
+      "evidencias": [
+        "Descrição: cozinha e lavanderia mobiliadas, forno a lenha",
+        "Texto complementar: dois banheiros, água quente indisponível e estacionamento gratuito",
+        "Galeria: bancadas extensas, geladeira grande, banheiros e escadaria"
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os espaços sociais internos são amplos, integrados e oferecem boa variedade de áreas de estar e refeições, com bancada e espaço gourmet que favorecem conversas enquanto se cozinha. A varanda proporciona outra opção de permanência. É uma estrutura convincente para dias de chuva, embora assentos simultâneos e exclusividade dos ambientes precisem de confirmação.",
+      "pontos_positivos": [
+        "Sala ampla; bancada e banquetas; área gourmet com churrasqueira; varanda; espaços internos integrados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: salão com sofás, bancadas com banquetas, área gourmet com revestimentos e iluminação, varanda longa",
+        "Comodidades: churrasqueira e TV",
+        "Comentário: casa enorme e aconchegante"
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 9,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Os ambientes visíveis apresentam superfícies, mobiliário e banheiros muito bem cuidados. A impressão é corroborada por vários relatos de limpeza impecável, inclusive de grupos, sem que o acabamento moderno seja por si só a base da nota.",
+      "pontos_positivos": [
+        "Conservação aparente muito boa; limpeza reiteradamente elogiada"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: cozinha, salas, quartos e banheiros bem apresentados",
+        "Comentários de outubro de 2026 e recentes: limpeza impecável, cômodos impecáveis e casa muito limpa"
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Há evidências concretas de correspondência às fotos e descrição e de atendimento proativo, inclusive com grupo de sete durante três dias. O histórico é útil, embora a amostra seja dominada por estadias breves e não explique a avaliação de três estrelas.",
+      "pontos_positivos": [
+        "Correspondência ao anunciado; atendimento receptivo e proativo"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentários de outubro de 2026: tudo conforme anunciado e correspondência perfeita à descrição e fotos",
+        "Comentário recente: sete hóspedes bem acomodados em três dias",
+        "Texto complementar: 23 avaliações; 8 meses de hospedagem; uma parcela de três estrelas sem relato correspondente capturado"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Salas",
+      "Cozinha",
+      "Área gourmet",
+      "Varanda",
+      "Três dormitórios",
+      "Banheiros",
+      "Escada",
+      "Fachada"
+    ],
+    "observacoes": [
+      "Bancadas generosas e geladeira grande; área gourmet integrada, sofá amplo e banquetas; varanda comprida.",
+      "Dormitórios com camas grandes, cortinas e armários; banheiros com box e bancada.",
+      "Fotos de aves, água e panoramas são referências regionais, não comprovação de lazer privado ou acesso à praia."
+    ],
+    "limitacoes": [
+      "Galeria sem rótulos legíveis em parte das fotos; não confirma número de vagas, climatização em todos os quartos, assentos simultâneos ou acesso privativo à lagoa."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa em Espinheiros com espaços internos generosos, boa acomodação e possibilidades de passeios no entorno, ainda sem acesso à praia de mar esclarecido.",
+    "experiencia_esperada": "A estrutura favorece passar tempo em grupo, cozinhar e descansar, com alternativas de passeios locais; é necessário confirmar logística de praia e serviços essenciais.",
+    "principais_pontos_positivos": [
+      "Área gourmet integrada",
+      "Quatro camas grandes em três quartos",
+      "Limpeza muito bem corroborada",
+      "Restaurantes e lagoa próximos"
+    ],
+    "principais_pontos_negativos": [
+      "Água quente marcada indisponível",
+      "Concentração de quatro pessoas em um quarto na distribuição convencional",
+      "Acesso balneário não esclarecido"
+    ],
+    "diferenciais": [
+      "Salas e área gourmet amplas e integradas; entorno com passeios junto à lagoa"
+    ],
+    "divergencias": [
+      "Máximo normalizado de oito versus 12 hóspedes no cabeçalho; ambos permitem oito.",
+      "Descrição genérica de cama de casal em todos os quartos e detalhamento de duas camas grandes no terceiro não são necessariamente incompatíveis, mas requerem confirmação da distribuição."
+    ],
+    "pendencias": [
+      "Confirmar estacionamento para dois veículos, checkout e regras integrais",
+      "Confirmar água quente, enxoval e itens básicos",
+      "Confirmar trajetos até praias, natureza do acesso ao lago e climatização dos dormitórios",
+      "Confirmar capacidade de assentos e exclusividade da área gourmet"
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

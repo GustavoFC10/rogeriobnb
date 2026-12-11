@@ -1,0 +1,185 @@
+{
+  "airbnb_id": "1365907436604672938",
+  "titulo": "Cobertura duplex Santo Antonio",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Quadro de reserva exibe total de R$ 2.775 para 8 hóspedes, 06–09/02/2027, com botão Reservar; nenhuma taxa obrigatória externa quantificada.",
+      "Todas as capacidades declaradas comportam oito; descrição informa valor base até nove.",
+      "Duas vagas gratuitas em gaveta, vaga 504 do bloco 4; cadastro facial prévio e acesso por escadas.",
+      "Check-in após 14h e checkout antes de 10h; cancelamento gratuito por 24 horas, depois não reembolsável. Proibição de visitas não contraria o uso previsto."
+    ],
+    "pendencias": [
+      "Confirmar composição do total no fechamento e regras integrais; confirmar capacidade máxima divergente (não altera a permissão para oito).",
+      "Confirmar cadastro facial de todos e instruções de garagem; verificar regras de uso da cobertura."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2775,
+    "por_pessoa_brl": 346.88,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 4.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A localização residencial urbana em Joinville oferece acesso a pontos da cidade, mas não há praia próxima documentada. Para idas e voltas frequentes à praia, é razoável prever deslocamento motorizado, sem poder medir sua duração.",
+      "pontos_positivos": [
+        "Praça próxima e acesso urbano declarado",
+        "Relato de entorno residencial tranquilo"
+      ],
+      "pontos_negativos": [
+        "Provável dependência de carro para praia; distância não documentada"
+      ],
+      "evidencias": [
+        "Descrição: Santo Antônio, Joinville, acesso aos principais pontos da cidade.",
+        "Destaque: praça a cerca de cinco minutos a pé.",
+        "Comentário de Nathalie: área residencial, mais longe do centro e tranquila."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três dormitórios climatizados e camas aparentemente bem apresentadas favorecem descanso. A galeria permite reconhecer camas de casal e várias camas no mesmo quarto, mas não confirmar o arranjo exato das cinco camas para oito; a privacidade do dormitório coletivo será menor.",
+      "pontos_positivos": [
+        "Climatização central e adicional na suíte",
+        "Três quartos separados, roupa de cama fornecida"
+      ],
+      "pontos_negativos": [
+        "Concentração de camas em um dormitório reduz privacidade"
+      ],
+      "evidencias": [
+        "Descrição: até nove confortavelmente, três quartos, ar central, ventilador no quarto 2 e ar adicional na suíte.",
+        "Texto complementar: cinco camas.",
+        "Galeria: camas arrumadas, cortinas e quarto com várias camas visíveis parcialmente."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três banheiros e cozinha com utensílios para dez permitem organizar refeições e banhos sem grande gargalo. A escada de quatro andares e as vagas em fila complicam entradas, bagagens e saídas independentes dos dois carros; os fogões de indução têm restrição de uso.",
+      "pontos_positivos": [
+        "Três banheiros completos",
+        "Forno, micro-ondas, dois fogões de indução, panela elétrica e utensílios",
+        "Internet, máquina de lavar e duas vagas"
+      ],
+      "pontos_negativos": [
+        "Sem elevador; quatro andares de escadas",
+        "Vagas em gaveta exigem coordenação",
+        "Toalhas e reposição de insumos não fornecidas"
+      ],
+      "evidencias": [
+        "Descrição: utensílios para dez, fiação de indução apenas na cozinha, duas vagas em gaveta, cadastro facial, internet 350 MB.",
+        "Comentário de Silvio: escadas até o quinto andar.",
+        "Galeria: bancada de cozinha, refrigerador e banheiros parcialmente visíveis."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cobertura proporciona lazer próprio: terraço com pergolado, churrasqueira portátil e jacuzzi exclusiva favorecem descanso e convivência. A água é fria e o abrigo parece parcial; a capacidade real de assentos e da mesa interna para oito não pode ser confirmada pela captura obstruída.",
+      "pontos_positivos": [
+        "Terraço privativo com vista e pergolado",
+        "Jacuzzi exclusiva e churrasqueira",
+        "Ambientes integrados declarados e TV"
+      ],
+      "pontos_negativos": [
+        "Jacuzzi sem aquecimento",
+        "Pergolado aparentemente aberto, proteção contra chuva limitada"
+      ],
+      "evidencias": [
+        "Galeria: terraço com estrutura de madeira e cadeira suspensa, banheira circular externa.",
+        "Descrição: área externa, churrasqueira portátil, jacuzzi em temperatura ambiente e TV de 43 polegadas."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "As partes visíveis mostram roupa de cama organizada, superfícies e móveis aparentemente íntegros; relatos confirmam limpeza e bom equipamento. As sobreposições impedem uma inspeção fina, mas não há sinal concreto de problema relevante nas evidências.",
+      "pontos_positivos": [
+        "Apresentação cuidada dos dormitórios",
+        "Relato de limpeza e organização"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: camas arrumadas, revestimentos e banheiros visíveis em partes.",
+        "Comentário de João Marcelo: apartamento limpo e bem organizado.",
+        "Comentário de Nathalie: bem equipado e cuidado."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Há bons relatos de entrega, acesso e atendimento, além de instruções muito detalhadas. Entretanto, os limites de ocupação e a forma de cobrança por hóspede são descritos de maneiras distintas; isso requer esclarecimento mesmo sem impedir oito pessoas.",
+      "pontos_positivos": [
+        "Check-in e checkout bem relatados",
+        "Limitações de jacuzzi, escadas e garagem explicitadas",
+        "Comunicação elogiada"
+      ],
+      "pontos_negativos": [
+        "Capacidade máxima inconsistente no próprio texto",
+        "Condições de cobrança por pessoa descritas de modo desigual"
+      ],
+      "evidencias": [
+        "Descrição: até 12, depois até 10, valor base até nove e cobrança por pessoa.",
+        "Texto complementar: mais de 16 hóspedes no cabeçalho; quadro consultado para oito.",
+        "Comentário de João Marcelo: correspondeu ao anúncio, acesso simples; demais elogiam atendimento."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Terraço",
+      "Jacuzzi",
+      "Dormitórios",
+      "Banheiros",
+      "Cozinha",
+      "Área de circulação"
+    ],
+    "observacoes": [
+      "Pergolado externo e cadeira suspensa favorecem relaxamento; cobertura efetiva contra chuva não é clara.",
+      "Camas com enxoval e cortinas; um quarto parece reunir várias camas.",
+      "Cozinha e banheiros aparecem apenas parcialmente atrás dos avisos."
+    ],
+    "limitacoes": [
+      "Pop-up de tradução repetido cobre grande parte das fotos e escurece o restante.",
+      "Distribuição de camas, assentos, dimensões e acabamento fino não verificáveis integralmente."
+    ]
+  },
+  "parecer": {
+    "resumo": "Cobertura urbana com lazer privativo relevante e boa estrutura para permanência, mas logística de praia menos conveniente e acesso por escadas.",
+    "experiencia_esperada": "O grupo tende a aproveitar a própria cobertura, alternando refeições e descanso no terraço; os passeios à praia provavelmente exigirão carro e planejamento.",
+    "principais_pontos_positivos": [
+      "Jacuzzi e terraço privativos",
+      "Três banheiros e climatização",
+      "Duas vagas"
+    ],
+    "principais_pontos_negativos": [
+      "Escadas sem elevador",
+      "Vagas em fila",
+      "Localização urbana sem acesso à praia documentado"
+    ],
+    "diferenciais": [
+      "Jacuzzi privativa não aquecida e terraço com pergolado"
+    ],
+    "divergencias": [
+      "Capacidade: cabeçalho mais de 16, descrição 12 e FAQ 10; todos permitem oito.",
+      "Descrição menciona quatro andares de escadas; comentário refere quinto andar, possivelmente diferença de contagem.",
+      "Valor base até nove versus redação de cobrança por pessoa."
+    ],
+    "pendencias": [
+      "Confirmar distribuição de camas e assentos para oito, trajetos até praias, cadastro facial, regras completas e capacidade máxima.",
+      "Confirmar composição final do total e instruções das vagas."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}
