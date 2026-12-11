@@ -25,17 +25,20 @@
   },
   "criterios": {
     "localizacao_entorno": {
-      "nota": null,
-      "confianca": "insuficiente",
-      "provisorio": true,
-      "justificativa": "A identificação de Pontal do Paraná e a referência ao parque marinho não estabelecem a distância até uma praia acessível nem a logística de serviços. Não há base mínima para qualificar a conveniência cotidiana.",
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A casa fica relativamente longe da praia, o que dificulta o deslocamento a pé. O entorno também é menos favorável para a estadia do grupo.",
       "pontos_positivos": [
-        "Localização declarada em Pontal do Paraná"
+        "Localização declarada em Pontal do Paraná."
       ],
-      "pontos_negativos": [],
+      "pontos_negativos": [
+        "Distância da praia dificulta o trajeto a pé.",
+        "Entorno pouco favorável para a estadia."
+      ],
       "evidencias": [
-        "Texto complementar: Pontal do Paraná; destaque menciona Parque Nacional Marinho das Ilhas dos Currais a cerca de 20 minutos a pé, sem especificar ponto de acesso.",
-        "Localização estruturada: distância da praia e serviços ausentes."
+        "A revisão manual indica distância relativamente grande até a praia e baixa conveniência do trajeto a pé.",
+        "Texto complementar: Pontal do Paraná; destaque menciona Parque Nacional Marinho das Ilhas dos Currais a cerca de 20 minutos a pé, sem especificar ponto de acesso."
       ]
     },
     "acomodacao_descanso": {
@@ -151,8 +154,8 @@
     ]
   },
   "parecer": {
-    "resumo": "Casa de três dormitórios com área coberta de convivência bem aproveitável e infraestrutura básica; localização ainda indeterminada.",
-    "experiencia_esperada": "A churrasqueira e as áreas sociais favorecem refeições e conversas mesmo em dias chuvosos; a logística de praia e os detalhes de descanso e banho precisam ser confirmados.",
+    "resumo": "Casa de três dormitórios com área coberta de convivência e infraestrutura básica. A distância da praia dificulta o trajeto a pé.",
+    "experiencia_esperada": "A churrasqueira e as áreas sociais favorecem refeições e conversas mesmo em dias chuvosos. A distância da praia torna as idas a pé menos práticas, e os detalhes de descanso e banho ainda precisam de confirmação.",
     "principais_pontos_positivos": [
       "Área social coberta",
       "Três quartos",
@@ -160,7 +163,8 @@
     ],
     "principais_pontos_negativos": [
       "Água quente não oferecida na lista",
-      "Taxa de resposta de 50%"
+      "Taxa de resposta de 50%",
+      "Distância da praia dificulta o trajeto a pé."
     ],
     "diferenciais": [
       "Área de churrasqueira integrada à convivência coberta"
@@ -169,7 +173,7 @@
       "Campo normalizado hospedes_max=8 versus cabeçalho com 10 hóspedes, sem incompatibilidade para oito."
     ],
     "pendencias": [
-      "Confirmar distância e trajeto à praia e comércio",
+      "Verificar o acesso ao comércio no entorno.",
       "Confirmar distribuição das camas e conforto térmico",
       "Confirmar água quente, itens básicos, dois carros e horários",
       "Confirmar detalhes de atendimento e regras"

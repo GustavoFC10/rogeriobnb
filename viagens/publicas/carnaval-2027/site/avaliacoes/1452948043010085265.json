@@ -23,15 +23,18 @@
   },
   "criterios": {
     "localizacao_entorno": {
-      "nota": null,
-      "confianca": "insuficiente",
-      "provisorio": true,
-      "justificativa": "A localização em Pontal do Paraná é conhecida, mas a referência genérica a praias próximas não estabelece a facilidade das idas e voltas nem a conveniência de serviços para oito pessoas. Não há base mínima para uma nota.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A casa fica em uma região favorável de Pontal do Paraná, do outro lado da rodovia em relação à praia. A rodovia dificulta o trajeto a pé até a orla.",
       "pontos_positivos": [
-        "Município litorâneo identificado"
+        "Entorno favorável em Pontal do Paraná."
       ],
-      "pontos_negativos": [],
+      "pontos_negativos": [
+        "A rodovia dificulta o trajeto a pé até a praia."
+      ],
       "evidencias": [
+        "A revisão manual situa a casa do outro lado da rodovia em relação à praia.",
         "Texto complementar: casa em Pontal do Paraná.",
         "Destaque genérico: praias nas proximidades, sem distância ou trajeto."
       ]
@@ -148,8 +151,8 @@
     ]
   },
   "parecer": {
-    "resumo": "Casa com distribuição de dormitórios promissora e área externa útil, mas com lacunas sobre localização e atendimento.",
-    "experiencia_esperada": "Boa perspectiva de descanso distribuído e lazer ao ar livre, com possíveis gargalos no jantar coletivo e no suporte a problemas.",
+    "resumo": "Casa em região favorável, com boa distribuição de dormitórios e área externa. A rodovia dificulta o acesso à praia a pé.",
+    "experiencia_esperada": "A distribuição favorece o descanso e o lazer ao ar livre. As idas à praia a pé exigem atenção ao percurso por causa da rodovia, e o jantar coletivo e o atendimento ainda podem ter limitações.",
     "principais_pontos_positivos": [
       "Cinco quartos e quatro banheiros anunciados",
       "Piscina e varanda",
@@ -158,7 +161,8 @@
     "principais_pontos_negativos": [
       "Água quente indisponível segundo comodidades",
       "Resposta lenta do anfitrião",
-      "Assentos coletivos limitados"
+      "Assentos coletivos limitados",
+      "A rodovia dificulta o trajeto a pé até a praia."
     ],
     "diferenciais": [
       "Distribuição ampla de dormitórios e banheiros"
@@ -167,7 +171,7 @@
       "Capacidade normalizada de oito diverge do cabeçalho de 15; ambas permitem o grupo."
     ],
     "pendencias": [
-      "Confirmar distância à praia e serviços, distribuição de camas, climatização por quarto, água quente, duas vagas e regras da piscina.",
+      "Verificar serviços no entorno e confirmar distribuição de camas, climatização por quarto, água quente, duas vagas e regras da piscina.",
       "Confirmar canal de suporte durante a estadia e regras integrais."
     ]
   },

@@ -838,9 +838,9 @@
       "collectedAt": null,
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Casa com espaços sociais especialmente adequados para permanência de oito pessoas, com piscina privativa e áreas de refeições internas e externas.",
+        "summary": "Casa com piscina privativa e espaços para refeições em grupo, situada perto do Porto de Paranaguá e afastada da praia.",
         "scores": {
-          "localizacao_entorno": null,
+          "localizacao_entorno": 2,
           "acomodacao_descanso": 7,
           "infraestrutura_praticidade": 7.5,
           "convivencia_lazer": 9,
@@ -853,27 +853,22 @@
         "classification": {
           "algoritmo_version": "2.0.0",
           "airbnb_id": "1786200145670020403",
-          "rank_base": "ouro",
-          "rank": "bronze",
-          "rank_qualitativo": "bronze",
-          "pontuacao_geral": 8.15,
-          "pontuacao_considerando_preco": 8.15,
-          "pontuacao_qualidade": 7.88,
-          "qualidade_sem_preco": 7.88,
+          "rank_base": "prata",
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 7.27,
+          "pontuacao_considerando_preco": 7.27,
+          "pontuacao_qualidade": 7,
+          "qualidade_sem_preco": 7,
           "preco_por_pessoa": 221.25,
           "ajuste_preco_aplicado": 0.27,
-          "cobertura": 0.85,
-          "cobertura_qualidade": 0.85,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
           "qualidade_classificavel": true,
           "oferta_anomala": false,
           "provisorio": true,
-          "motivos": [
-            "A localização precisa de confirmação para a viagem à praia. Faixa máxima Bronze."
-          ],
-          "pendencias": [
-            "Confirmar a localização e o acesso à praia.",
-            "Existem critérios sem avaliação."
-          ],
+          "motivos": [],
+          "pendencias": [],
           "alertas": []
         }
       }
@@ -6671,9 +6666,9 @@
       "collectedAt": null,
       "evaluation": {
         "eligibility": "potencialmente_elegivel",
-        "summary": "Chácara de duas casas com elevada capacidade declarada e proposta de lazer variada, ainda sem confirmação visual.",
+        "summary": "Chácara com duas casas e opções de lazer anunciadas, em Alexandra, longe da praia. A estrutura ainda precisa de confirmação visual.",
         "scores": {
-          "localizacao_entorno": null,
+          "localizacao_entorno": 2,
           "acomodacao_descanso": 8,
           "infraestrutura_praticidade": 6,
           "convivencia_lazer": 8,
@@ -6686,26 +6681,23 @@
         "classification": {
           "algoritmo_version": "2.0.0",
           "airbnb_id": "1627771126134849827",
-          "rank_base": null,
-          "rank": null,
-          "rank_qualitativo": null,
-          "pontuacao_geral": 6.52,
-          "pontuacao_considerando_preco": 6.52,
-          "pontuacao_qualidade": 7.1,
-          "qualidade_sem_preco": 7.1,
+          "rank_base": "bronze",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
+          "pontuacao_geral": 5.67,
+          "pontuacao_considerando_preco": 5.67,
+          "pontuacao_qualidade": 6.25,
+          "qualidade_sem_preco": 6.25,
           "preco_por_pessoa": 374.13,
           "ajuste_preco_aplicado": -0.58,
-          "cobertura": 0.75,
-          "cobertura_qualidade": 0.75,
-          "qualidade_classificavel": false,
+          "cobertura": 0.9,
+          "cobertura_qualidade": 0.9,
+          "qualidade_classificavel": true,
           "oferta_anomala": false,
           "provisorio": true,
           "motivos": [],
           "pendencias": [
-            "Cobertura ponderada inferior a 80%.",
-            "Confirmar a localização e o acesso à praia.",
             "Confirmar condições de elegibilidade.",
-            "Pontuação não apta à classificação: cobertura inferior a 80% ou notas fundamentais ausentes.",
             "Existem critérios sem avaliação."
           ],
           "alertas": []
@@ -10980,9 +10972,9 @@
       "collectedAt": null,
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Casa com área externa e churrasqueira interessantes para convivência, mas com cobertura documental e fotográfica incompleta.",
+        "summary": "Casa relativamente próxima à praia, com área externa e churrasqueira para o grupo. A cobertura fotográfica dos ambientes internos é parcial.",
         "scores": {
-          "localizacao_entorno": null,
+          "localizacao_entorno": 7,
           "acomodacao_descanso": 7,
           "infraestrutura_praticidade": 6,
           "convivencia_lazer": 7,
@@ -10996,26 +10988,21 @@
           "algoritmo_version": "2.0.0",
           "airbnb_id": "1599993754855351170",
           "rank_base": "prata",
-          "rank": "bronze",
-          "rank_qualitativo": "bronze",
-          "pontuacao_geral": 6.84,
-          "pontuacao_considerando_preco": 6.84,
-          "pontuacao_qualidade": 6.56,
-          "qualidade_sem_preco": 6.56,
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 6.91,
+          "pontuacao_considerando_preco": 6.91,
+          "pontuacao_qualidade": 6.63,
+          "qualidade_sem_preco": 6.63,
           "preco_por_pessoa": 219,
           "ajuste_preco_aplicado": 0.28,
-          "cobertura": 0.85,
-          "cobertura_qualidade": 0.85,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
           "qualidade_classificavel": true,
           "oferta_anomala": false,
           "provisorio": true,
-          "motivos": [
-            "A localização precisa de confirmação para a viagem à praia. Faixa máxima Bronze."
-          ],
-          "pendencias": [
-            "Confirmar a localização e o acesso à praia.",
-            "Existem critérios sem avaliação."
-          ],
+          "motivos": [],
+          "pendencias": [],
           "alertas": []
         }
       }
@@ -14303,9 +14290,9 @@
       "collectedAt": null,
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Casa de três dormitórios com área coberta de convivência bem aproveitável e infraestrutura básica; localização ainda indeterminada.",
+        "summary": "Casa de três dormitórios com área coberta de convivência e infraestrutura básica. A distância da praia dificulta o trajeto a pé.",
         "scores": {
-          "localizacao_entorno": null,
+          "localizacao_entorno": 6,
           "acomodacao_descanso": 6,
           "infraestrutura_praticidade": 6,
           "convivencia_lazer": 7.5,
@@ -14318,27 +14305,22 @@
         "classification": {
           "algoritmo_version": "2.0.0",
           "airbnb_id": "1485773002646332263",
-          "rank_base": "prata",
-          "rank": "bronze",
+          "rank_base": "bronze",
+          "rank": "prata",
           "rank_qualitativo": "bronze",
-          "pontuacao_geral": 6.9,
-          "pontuacao_considerando_preco": 6.9,
-          "pontuacao_qualidade": 6.41,
-          "qualidade_sem_preco": 6.41,
+          "pontuacao_geral": 6.84,
+          "pontuacao_considerando_preco": 6.84,
+          "pontuacao_qualidade": 6.35,
+          "qualidade_sem_preco": 6.35,
           "preco_por_pessoa": 181.25,
           "ajuste_preco_aplicado": 0.49,
-          "cobertura": 0.85,
-          "cobertura_qualidade": 0.85,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
           "qualidade_classificavel": true,
           "oferta_anomala": false,
           "provisorio": true,
-          "motivos": [
-            "A localização precisa de confirmação para a viagem à praia. Faixa máxima Bronze."
-          ],
-          "pendencias": [
-            "Confirmar a localização e o acesso à praia.",
-            "Existem critérios sem avaliação."
-          ],
+          "motivos": [],
+          "pendencias": [],
           "alertas": []
         }
       }
@@ -14472,9 +14454,9 @@
       "collectedAt": null,
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Casa com distribuição de dormitórios promissora e área externa útil, mas com lacunas sobre localização e atendimento.",
+        "summary": "Casa em região favorável, com boa distribuição de dormitórios e área externa. A rodovia dificulta o acesso à praia a pé.",
         "scores": {
-          "localizacao_entorno": null,
+          "localizacao_entorno": 6.5,
           "acomodacao_descanso": 7.5,
           "infraestrutura_praticidade": 7,
           "convivencia_lazer": 7.5,
@@ -14490,24 +14472,21 @@
           "rank_base": "prata",
           "rank": "bronze",
           "rank_qualitativo": "bronze",
-          "pontuacao_geral": 6.62,
-          "pontuacao_considerando_preco": 6.62,
-          "pontuacao_qualidade": 7.03,
-          "qualidade_sem_preco": 7.03,
+          "pontuacao_geral": 6.54,
+          "pontuacao_considerando_preco": 6.54,
+          "pontuacao_qualidade": 6.95,
+          "qualidade_sem_preco": 6.95,
           "preco_por_pessoa": 343.75,
           "ajuste_preco_aplicado": -0.41,
-          "cobertura": 0.85,
-          "cobertura_qualidade": 0.85,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
           "qualidade_classificavel": true,
           "oferta_anomala": false,
           "provisorio": true,
           "motivos": [
             "Condições mínimas do Prata não atendidas: confiabilidade_hospedagem."
           ],
-          "pendencias": [
-            "Confirmar a localização e o acesso à praia.",
-            "Existem critérios sem avaliação."
-          ],
+          "pendencias": [],
           "alertas": []
         }
       }
@@ -16406,9 +16385,9 @@
       "collectedAt": null,
       "evaluation": {
         "eligibility": "elegivel_na_captura",
-        "summary": "Casa com dormitórios suficientes e área externa de lazer relevante, mas localização operacional pouco documentada.",
+        "summary": "Casa com dormitórios suficientes e área de lazer, em uma região relativamente isolada de Guaratuba com possível acesso à praia a pé.",
         "scores": {
-          "localizacao_entorno": null,
+          "localizacao_entorno": 7,
           "acomodacao_descanso": 7,
           "infraestrutura_praticidade": 7,
           "convivencia_lazer": 8,
@@ -16422,26 +16401,21 @@
           "algoritmo_version": "2.0.0",
           "airbnb_id": "1071891609395253075",
           "rank_base": "prata",
-          "rank": "bronze",
-          "rank_qualitativo": "bronze",
-          "pontuacao_geral": 6.8,
-          "pontuacao_considerando_preco": 6.8,
-          "pontuacao_qualidade": 7.32,
-          "qualidade_sem_preco": 7.32,
+          "rank": "prata",
+          "rank_qualitativo": "prata",
+          "pontuacao_geral": 6.76,
+          "pontuacao_considerando_preco": 6.76,
+          "pontuacao_qualidade": 7.28,
+          "qualidade_sem_preco": 7.28,
           "preco_por_pessoa": 363.38,
           "ajuste_preco_aplicado": -0.52,
-          "cobertura": 0.85,
-          "cobertura_qualidade": 0.85,
+          "cobertura": 1,
+          "cobertura_qualidade": 1,
           "qualidade_classificavel": true,
           "oferta_anomala": false,
           "provisorio": true,
-          "motivos": [
-            "A localização precisa de confirmação para a viagem à praia. Faixa máxima Bronze."
-          ],
-          "pendencias": [
-            "Confirmar a localização e o acesso à praia.",
-            "Existem critérios sem avaliação."
-          ],
+          "motivos": [],
+          "pendencias": [],
           "alertas": []
         }
       }

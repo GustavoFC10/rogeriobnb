@@ -23,15 +23,18 @@
   },
   "criterios": {
     "localizacao_entorno": {
-      "nota": null,
-      "confianca": "insuficiente",
-      "provisorio": true,
-      "justificativa": "A referência a Alexandra, em Paranaguá, identifica a região, mas não permite determinar a conveniência dos deslocamentos à praia ou serviços. Passeios portuários mencionados genericamente não resolvem essa lacuna.",
+      "nota": 2,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A chácara fica em Alexandra, em Paranaguá, longe da praia. A distância até a orla dificulta encaixar idas frequentes à praia na rotina do grupo.",
       "pontos_positivos": [
-        "Possibilidades de passeios históricos e de barco mencionadas"
+        "Possibilidades de passeios históricos e de barco mencionadas no anúncio."
       ],
-      "pontos_negativos": [],
+      "pontos_negativos": [
+        "Distância elevada até a praia."
+      ],
       "evidencias": [
+        "A revisão manual identifica Alexandra como uma localização distante da praia.",
         "Título: Chácara em Alexandra.",
         "Texto complementar: Paranaguá, Paraná; endereço exato após reserva.",
         "Destaques: patrimônio colonial e passeios pelos manguezais, sem distâncias."
@@ -132,8 +135,8 @@
     ]
   },
   "parecer": {
-    "resumo": "Chácara de duas casas com elevada capacidade declarada e proposta de lazer variada, ainda sem confirmação visual.",
-    "experiencia_esperada": "Potencial de distribuir os amigos com folga e aproveitar o imóvel entre passeios, condicionado à entrega das duas casas e à verificação da estrutura. O acesso à praia permanece indeterminado.",
+    "resumo": "Chácara com duas casas e opções de lazer anunciadas, em Alexandra, longe da praia. A estrutura ainda precisa de confirmação visual.",
+    "experiencia_esperada": "A chácara tem potencial para distribuir o grupo com folga e aproveitar o lazer no próprio imóvel, desde que sejam confirmadas a entrega das duas casas e a estrutura anunciada. A distância da praia pesa na logística da estadia.",
     "principais_pontos_positivos": [
       "Seis quartos declarados",
       "Piscina, bilhar e duas churrasqueiras anunciados",
@@ -141,7 +144,8 @@
     ],
     "principais_pontos_negativos": [
       "Água quente e itens básicos não oferecidos segundo anúncio",
-      "Comunicação do anfitrião desfavorável segundo indicadores capturados"
+      "Comunicação do anfitrião desfavorável segundo indicadores capturados",
+      "Distância elevada até a praia."
     ],
     "diferenciais": [
       "Duas casas completas com capacidade declarada para até 18 pessoas",
@@ -154,7 +158,7 @@
     ],
     "pendencias": [
       "Obter galeria utilizável e confirmar acesso exclusivo às duas casas e ao lazer.",
-      "Confirmar distância e trajeto até a praia e serviços.",
+      "Verificar o acesso a serviços no entorno.",
       "Confirmar camas, ventilação, cozinha, água quente, roupas de cama/banho e quantidade de vagas.",
       "Esclarecer quarto banheiro, checkout e regras completas."
     ]

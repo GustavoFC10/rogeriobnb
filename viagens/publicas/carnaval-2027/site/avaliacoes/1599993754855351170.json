@@ -22,17 +22,19 @@
   },
   "criterios": {
     "localizacao_entorno": {
-      "nota": null,
-      "confianca": "insuficiente",
-      "provisorio": true,
-      "justificativa": "Matinhos e acesso à praia são anunciados, mas sem distância, bairro ou tempo de trajeto. A indicação genérica da Praia Brava de Caiobá não permite julgar conveniência real de idas e voltas ou de serviços.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A casa fica relativamente perto da praia, em um entorno de conveniência intermediária em comparação com o Centro de Matinhos e Caiobá.",
       "pontos_positivos": [
-        "Acesso à praia anunciado"
+        "Proximidade relativa da praia."
       ],
-      "pontos_negativos": [],
+      "pontos_negativos": [
+        "Entorno menos conveniente que o Centro de Matinhos e Caiobá."
+      ],
       "evidencias": [
-        "Texto complementar: Matinhos; Praia Brava de Caiobá mencionada no destaque",
-        "Localização: distância e trajeto não capturados"
+        "A revisão manual indica proximidade com a praia e situa o entorno em relação ao Centro de Matinhos e a Caiobá.",
+        "Texto complementar: Matinhos; Praia Brava de Caiobá mencionada no destaque"
       ]
     },
     "acomodacao_descanso": {
@@ -139,8 +141,8 @@
     ]
   },
   "parecer": {
-    "resumo": "Casa com área externa e churrasqueira interessantes para convivência, mas com cobertura documental e fotográfica incompleta.",
-    "experiencia_esperada": "Pode favorecer churrascos e permanência em grupo, com distribuição de camas promissora no anúncio. O acesso real à praia e a condição dos dormitórios ainda não podem ser julgados com segurança.",
+    "resumo": "Casa relativamente próxima à praia, com área externa e churrasqueira para o grupo. A cobertura fotográfica dos ambientes internos é parcial.",
+    "experiencia_esperada": "O espaço coberto favorece churrascos em grupo, e a praia fica relativamente perto. O entorno tem conveniência intermediária em relação ao Centro de Matinhos e a Caiobá, e as condições dos dormitórios ainda precisam de confirmação.",
     "principais_pontos_positivos": [
       "Churrasqueira coberta",
       "Três quartos com camas declaradas suficientes",
@@ -148,7 +150,8 @@
     ],
     "principais_pontos_negativos": [
       "Água quente listada como não oferecida",
-      "Bancada de cozinha aparentemente curta"
+      "Bancada de cozinha aparentemente curta",
+      "Entorno menos conveniente que o Centro de Matinhos e Caiobá."
     ],
     "diferenciais": [
       "Espaço coberto extenso junto à churrasqueira"
@@ -157,7 +160,7 @@
       "Capacidade normalizada de oito versus dez no cabeçalho; ambas permitem oito."
     ],
     "pendencias": [
-      "Distância à praia e serviços",
+      "Verificar o acesso a serviços no entorno.",
       "Fotos de quartos e banheiros, condições térmicas e enxoval",
       "Mesa e assentos para oito, duas vagas e checkout."
     ]

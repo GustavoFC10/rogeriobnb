@@ -24,15 +24,18 @@
   },
   "criterios": {
     "localizacao_entorno": {
-      "nota": null,
-      "confianca": "insuficiente",
+      "nota": 7,
+      "confianca": "medio",
       "provisorio": true,
-      "justificativa": "Guaratuba e o relato de fácil acesso situam genericamente o imóvel, mas não permitem avaliar a rotina de praia ou de compras. A descrição de tranquilidade refere-se à acomodação, não comprova o entorno.",
+      "justificativa": "A casa fica em uma área relativamente isolada de Guaratuba. O acesso à praia a pé parece possível, embora o percurso ainda precise de confirmação.",
       "pontos_positivos": [
-        "Um hóspede relata acesso fácil."
+        "Possibilidade de chegar à praia a pé."
       ],
-      "pontos_negativos": [],
+      "pontos_negativos": [
+        "Entorno relativamente isolado."
+      ],
       "evidencias": [
+        "A revisão manual indica entorno relativamente isolado e um possível trajeto a pé até a praia.",
         "Texto complementar: Guaratuba, Paraná.",
         "Comentário de janeiro de 2026: fácil acesso."
       ]
@@ -151,8 +154,8 @@
     ]
   },
   "parecer": {
-    "resumo": "Casa com dormitórios suficientes e área externa de lazer relevante, mas localização operacional pouco documentada.",
-    "experiencia_esperada": "O grupo pode dormir nos quartos, preparar refeições e aproveitar piscina e churrasco; a reunião dos oito em dias de chuva pode exigir rearranjo de assentos.",
+    "resumo": "Casa com dormitórios suficientes e área de lazer, em uma região relativamente isolada de Guaratuba com possível acesso à praia a pé.",
+    "experiencia_esperada": "O grupo pode preparar refeições e aproveitar piscina e churrasqueira. A caminhada até a praia parece viável, a depender da confirmação do percurso. Reunir os oito em dias de chuva pode exigir rearranjo dos assentos.",
     "principais_pontos_positivos": [
       "Três quartos e dois banheiros.",
       "Piscina e churrasqueira coberta.",
@@ -160,7 +163,8 @@
     ],
     "principais_pontos_negativos": [
       "Assentos sociais internos limitados.",
-      "Sem lavanderia equipada declarada."
+      "Sem lavanderia equipada declarada.",
+      "Entorno relativamente isolado."
     ],
     "diferenciais": [
       "Pátio amplo com piscina e estrutura de churrasco coberta."
@@ -169,7 +173,7 @@
       "Capacidade estruturada registra 8, mas cabeçalho do texto complementar anuncia 10; ambos permitem o grupo de oito. Trata-se de diferença entre ocupação da consulta e capacidade no cabeçalho, sem impedimento para oito."
     ],
     "pendencias": [
-      "Confirmar distância real da praia, comércio, duas vagas, exclusividade da piscina, assentos e enxoval (itens básicos indisponíveis).",
+      "Confirmar o percurso a pé até a praia, acesso ao comércio, duas vagas, exclusividade da piscina, assentos e enxoval (itens básicos indisponíveis).",
       "Verificar ventilação em fevereiro."
     ]
   },

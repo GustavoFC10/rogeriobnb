@@ -22,16 +22,18 @@
   },
   "criterios": {
     "localizacao_entorno": {
-      "nota": null,
-      "confianca": "insuficiente",
-      "provisorio": true,
-      "justificativa": "A cidade e o acesso à praia declarado são conhecidos, mas faltam praia identificada, distância, condições do percurso e serviços. Não é possível qualificar a facilidade de deslocamento para a rotina prevista.",
+      "nota": 2,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A casa fica nas proximidades do Porto de Paranaguá, afastada da orla. A localização é pouco conveniente para uma rotina com idas frequentes à praia.",
       "pontos_positivos": [
-        "Acesso à praia declarado",
-        "Passeios históricos e de barco mencionados"
+        "Passeios históricos e de barco mencionados no anúncio."
       ],
-      "pontos_negativos": [],
+      "pontos_negativos": [
+        "Localização afastada da orla, nas proximidades da área portuária."
+      ],
       "evidencias": [
+        "A revisão manual situa o imóvel nas proximidades do Porto de Paranaguá, longe da orla.",
         "Texto complementar: Paranaguá, Paraná.",
         "Comodidades: acesso à praia, sem distância.",
         "Destaques: patrimônio colonial e passeios pelos manguezais."
@@ -142,8 +144,8 @@
     ]
   },
   "parecer": {
-    "resumo": "Casa com espaços sociais especialmente adequados para permanência de oito pessoas, com piscina privativa e áreas de refeições internas e externas.",
-    "experiencia_esperada": "Permite alternar lazer ao ar livre, refeições coletivas e descanso na sala climatizada. A conveniência para a praia e a qualidade dos dormitórios ainda precisam de confirmação.",
+    "resumo": "Casa com piscina privativa e espaços para refeições em grupo, situada perto do Porto de Paranaguá e afastada da praia.",
+    "experiencia_esperada": "Permite alternar lazer ao ar livre, refeições coletivas e descanso na sala climatizada. A distância da orla reduz a conveniência para a rotina de praia. A qualidade dos dormitórios ainda precisa de confirmação.",
     "principais_pontos_positivos": [
       "Mesa ampla, sofás e integração ao pátio",
       "Piscina privativa e área externa coberta",
@@ -151,7 +153,8 @@
       "Relato recente favorável"
     ],
     "principais_pontos_negativos": [
-      "Água quente e itens básicos não oferecidos segundo anúncio"
+      "Água quente e itens básicos não oferecidos segundo anúncio",
+      "Localização afastada da orla, nas proximidades da área portuária."
     ],
     "diferenciais": [
       "Conjunto de sala, mesa coletiva e pátio com piscina privativa"
@@ -160,7 +163,7 @@
       "Capacidade normalizada de oito diverge do cabeçalho de dez, provavelmente por confusão com a consulta; ambos comportam oito."
     ],
     "pendencias": [
-      "Confirmar trajeto até a praia e serviços.",
+      "Verificar o acesso a serviços no entorno.",
       "Solicitar fotos e distribuição dos quartos, banheiros e cozinha; confirmar climatização dos dormitórios.",
       "Confirmar duas vagas, checkout, água quente e fornecimento de roupas de cama e banho."
     ]
