@@ -32,6 +32,7 @@ export function makeTrip(id, definition, { metadata, listings }, isPrivate = fal
     photo: definition.foto,
     heroListingId: definition.imovelDeCapa,
     hasClassification: Boolean(definition.classificador),
+    parametrosClassificacao: definition.parametrosClassificacao,
     criteria: criteriaByWeight(definition.pesos),
     specialCaseLabels: definition.casosEspeciais ?? {},
     metadata,

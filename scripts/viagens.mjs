@@ -1,6 +1,6 @@
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { validarRequisitosPorFaixa } from '../src/data/classificacao.mjs';
+import { parametrosClassificacao, validarRequisitosPorFaixa } from '../src/data/classificacao.mjs';
 
 export const validTripId = (id) => /^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(id ?? '');
 export const readJson = (file) => JSON.parse(readFileSync(file, 'utf8').replace(/^\uFEFF/, ''));
@@ -42,9 +42,14 @@ export function tripPayload(trip) {
     ? trip.isPrivate ? `/api/viagem-privada?viagem=${trip.id}&arquivo=capa` : `${prefix}/capa.jpg`
     : undefined;
   const catalog = join(trip.site, 'catalogo.json');
+  const data = existsSync(catalog) ? readJson(catalog) : {
+    metadata: { local, checkin: trip.config.checkin, checkout: trip.config.checkout, hospedes: trip.config.hospedes, teto_total_brl: trip.config.teto_total_brl },
+    listings: [],
+  };
   return {
     id: trip.id,
-    definition: { nome, local, classificador, pesos, imovelDeCapa, tituloDestaque, descricao, casosEspeciais, foto },
-    data: existsSync(catalog) ? readJson(catalog) : { metadata: { local, checkin: trip.config.checkin, checkout: trip.config.checkout, hospedes: trip.config.hospedes, teto_total_brl: trip.config.teto_total_brl }, listings: [] },
+    definition: { nome, local, classificador, pesos, imovelDeCapa, tituloDestaque, descricao, casosEspeciais, foto,
+      parametrosClassificacao: parametrosClassificacao(trip.config, data.metadata) },
+    data,
   };
 }

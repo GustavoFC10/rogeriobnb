@@ -1,7 +1,7 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, renameSync, unlinkSync, writeFileSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { classificarImovel, extrasParaClassificacao } from '../src/data/classificacao.mjs';
+import { classificarImovel, extrasParaClassificacao, parametrosClassificacao } from '../src/data/classificacao.mjs';
 import { amenityLabels } from '../src/data/amenities.mjs';
 import { packageData, readJson, refreshProperties, roomUrl } from './banco-imoveis.mjs';
 import { discoverTrips, renomearCriterios } from './viagens.mjs';
@@ -156,9 +156,10 @@ if (hasLinks) writeJson(sourceFile, source);
 
 const output = new URL('catalogo.json', site);
 const previousListings = existsSync(output) ? readJson(output).listings : [];
-const previousAmenities = new Map(previousListings.map(({ id, amenities }) => [id, amenities]));
+const previousById = new Map(previousListings.map((listing) => [listing.id, listing]));
 const reviews = new Map();
-const { hospedes, teto_total_brl: tetoTotal } = source.metadados;
+const { hospedes } = source.metadados;
+const classificationSettings = parametrosClassificacao(trip, source.metadados);
 const listings = source.imoveis.map((record) => {
   const id = record.airbnb_id;
   const property = properties.get(id);
@@ -168,7 +169,8 @@ const listings = source.imoveis.map((record) => {
     : parecer;
   const capturedPrice = confirmedPrice(record, packages.get(id)?.reserva, source.metadados);
   const comodidades = packages.get(id)?.comodidades;
-  const reportedAmenities = comodidades?.destaques_normalizados ?? previousAmenities.get(id);
+  const previous = previousById.get(id);
+  const reportedAmenities = comodidades?.destaques_normalizados ?? previous?.amenities;
   const amenities = Object.fromEntries(Object.keys(amenityLabels)
     .filter((key) => typeof reportedAmenities?.[key] === 'boolean')
     .map((key) => [key, reportedAmenities[key]]));
@@ -176,6 +178,11 @@ const listings = source.imoveis.map((record) => {
   const hasTripPhoto = existsSync(new URL(`fotos/${id}.jpg`, site));
   const guests = record.hospedes_consulta ?? hospedes;
   const perPerson = record.preco_por_pessoa_brl ?? (price != null && guests ? Math.round(price / guests * 100) / 100 : null);
+  const baseExtras = extrasParaClassificacao(review?.extras, amenities);
+  const extras = comodidades
+    ? extrasParaClassificacao(review?.extras, reportedAmenities, comodidades)
+    : { ...baseExtras, ...previous?.evaluation?.extrasClassificacao };
+  const extraInputs = Object.fromEntries(Object.entries(extras).filter(([key, value]) => baseExtras[key] !== value));
   if (review) reviews.set(id, { ...review, casos_especiais: review.casos_especiais ?? [] });
   return {
     id,
@@ -201,16 +208,8 @@ const listings = source.imoveis.map((record) => {
       scores: Object.fromEntries(Object.entries(review.criterios ?? {})
         .filter(([key]) => key !== 'custo_beneficio')
         .map(([key, value]) => [key, value?.nota ?? null])),
-      classification: trip.classificador && hospedes > 0 && tetoTotal > 0 ? classificarImovel(review, extrasParaClassificacao(review.extras, reportedAmenities, comodidades), {
-        pesos: trip.pesos,
-        hospedes,
-        tetoTotal,
-        ajustePreco: trip.ajustePreco,
-        requisitosPorFaixa: trip.requisitosPorFaixa,
-        confirmarRequisitosParaFaixa: trip.confirmarRequisitosParaFaixa,
-        nomesCriteriosAnteriores: trip.nomesCriteriosAnteriores,
-        considerarRiscos: trip.considerarRiscos,
-      }) : null,
+      ...(Object.keys(extraInputs).length ? { extrasClassificacao: extraInputs } : {}),
+      classification: classificationSettings ? classificarImovel(review, extras, classificationSettings) : null,
     } : null,
   };
 });

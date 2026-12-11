@@ -1,6 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 import { classificarImovel, PESOS, validarRequisitosPorFaixa } from "./classificacao.mjs";
+import { avaliacaoDaSessao } from "./ajustes-avaliacao.mjs";
 
 const ajustePreco = { r0: 0.75, k: 2 };
 const criterioIds = Object.keys(PESOS);
@@ -74,6 +75,31 @@ test("preserva as notas da faixa Ferro", () => {
   assert.equal(resultado.rank_qualitativo, "ferro");
   assert.equal(resultado.rank, "ferro");
   assert.equal(resultado.pontuacao_considerando_preco, 4);
+});
+
+test("limita a faixa por localização insuficiente em viagem à praia e recalcula com um ajuste da sessão", () => {
+  const review = avaliacao(8, 2250, { localizacao_entorno: { nota: null, confianca: "insuficiente", provisorio: true } });
+  const params = { hospedes: 8, tetoTotal: 3000, ajustePreco, limitarLocalizacaoInsuficiente: true };
+  const initial = classificarImovel(review, {}, params);
+  assert.equal(initial.rank, "bronze");
+  assert.equal(initial.rank_qualitativo, "bronze");
+  assert.equal(initial.pontuacao_considerando_preco, 8);
+  assert.equal(initial.cobertura, .85);
+  assert.equal(classificarImovel(review, {}, { ...params, limitarLocalizacaoInsuficiente: false }).rank, "ouro");
+  assert.equal(classificarImovel({ ...review, elegibilidade: { status: "inelegivel" } }, {}, params).rank, null);
+
+  const listing = { evaluation: { classification: initial } };
+  const session = avaliacaoDaSessao(review, listing, params, {
+    localizacao_entorno: { nota: 9, confianca: "alto", observacao: "Acesso a pé conferido." },
+    acomodacao_descanso: { nota: 2, confianca: "alto" },
+  });
+  assert.equal(session.listing.evaluation.classification.rank, "ouro");
+  assert.equal(session.listing.evaluation.classification.pontuacao_considerando_preco, 8.15);
+  assert.equal(session.listing.evaluation.classification.cobertura, 1);
+  assert.equal(session.listing.evaluation.classification.provisorio, false);
+  assert.equal(session.review.criterios.localizacao_entorno.ajusteDaSessao, "Acesso a pé conferido.");
+  assert.equal(session.review.criterios.acomodacao_descanso.nota, 8);
+  assert.equal(review.criterios.localizacao_entorno.nota, null);
 });
 
 test("atribui Estrelado à oferta extraordinária que já é Diamante", () => {

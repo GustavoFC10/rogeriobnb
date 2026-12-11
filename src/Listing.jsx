@@ -4,6 +4,7 @@ import { Link, useLocation, useParams } from 'react-router';
 import { EmptyPage, PageTitle, Price, SectionTitle, SpecialCaseBadge } from './components';
 import { absoluteScoreOf, airbnbLink, brlExact, classificationOf, costBenefitOf, eligibilityLabels, number, readableClassificationReason, readableCriterionNames, scoreTier, tierOf } from './data/catalogo';
 import { useTrip } from './data/viagens';
+import { avaliacaoDaSessao, precisaRevisao } from './data/ajustes-avaliacao.mjs';
 import PropertyPhotos from './PropertyPhotos';
 
 const confidence = { baixo: 'Baixa', medio: 'Média', alto: 'Alta', insuficiente: 'Insuficiente' };
@@ -53,9 +54,13 @@ function Classification({ listing, review }) {
   const absolute = absoluteScoreOf(listing);
   const eligibility = review.elegibilidade;
   const status = eligibilityLabels[eligibility?.status] ?? eligibility?.status;
+  const faixa = tierOf(listing);
   return <section className={`surface detail-panel classification-panel tier-${tierOf(listing)}`}>
-    <SectionTitle title="Classificação geral">{classification?.provisorio && <span className="classification-provisional">Provisória</span>}</SectionTitle>
-    <div className="classification-facts">
+    <SectionTitle title="Classificação geral"><div className="classification-badges" aria-live="polite">
+      <span className="classification-provisional">{faixa === 'sem-classificacao' ? 'Sem faixa' : `Faixa ${faixa[0].toUpperCase()}${faixa.slice(1)}`}</span>
+      {classification?.provisorio && <span className="classification-provisional">Provisória</span>}
+    </div></SectionTitle>
+    <div className="classification-facts" aria-live="polite">
       <div><span>Nota Final</span><strong>{Number.isFinite(costBenefit) ? `${number(costBenefit)}/10` : '—'}</strong></div>
       <div><span>Qualidade</span><strong>{Number.isFinite(absolute) ? `${number(absolute)}/10` : '—'}</strong></div>
       {Number.isFinite(classification?.cobertura) && <div><span>Cobertura ponderada</span><strong>{number(classification.cobertura * 100)}%</strong></div>}
@@ -72,32 +77,79 @@ function Classification({ listing, review }) {
   </section>;
 }
 
-function CriterionDetails({ review, scores }) {
+function CriterionEdit({ entry, original, onSave, onReset }) {
+  const [nota, setNota] = useState(entry.nota ?? '');
+  const [nivel, setNivel] = useState(() => entry.confianca === 'insuficiente' && !Object.hasOwn(entry, 'ajusteDaSessao')
+    ? 'medio' : entry.confianca);
+  const [observacao, setObservacao] = useState(entry.ajusteDaSessao ?? '');
+  const [salvo, setSalvo] = useState(false);
+  const semNota = nivel === 'insuficiente';
+  return <form className="criterion-edit" onSubmit={(event) => {
+    event.preventDefault();
+    if (nota === '' && !semNota) return;
+    onSave({ nota: semNota ? null : Number(nota), confianca: nivel, observacao: observacao.trim() });
+    setSalvo(true);
+  }}>
+    <h4>Ajustar nesta sessão</h4>
+    <div className="criterion-edit-fields">
+      <label>Nota (0 a 10)<input type="number" min="0" max="10" step="0.5" required={!semNota} disabled={semNota} value={semNota ? '' : nota}
+        onChange={(event) => { setNota(event.target.value); setSalvo(false); }} /></label>
+      <label>Confiança<select value={nivel} onChange={(event) => { setNivel(event.target.value); setSalvo(false); }}>
+        <option value="baixo">Baixa</option><option value="medio">Média</option><option value="alto">Alta</option>
+        <option value="insuficiente">Insuficiente (sem nota)</option>
+      </select></label>
+      <label className="criterion-edit-observation">Evidência ou observação (opcional)
+        <input value={observacao} maxLength={500} onChange={(event) => { setObservacao(event.target.value); setSalvo(false); }} />
+      </label>
+    </div>
+    <div className="criterion-edit-actions">
+      <button type="submit" className="button button-primary">Salvar ajuste</button>
+      {Object.hasOwn(entry, 'ajusteDaSessao') && <button type="button" className="button button-outline" onClick={() => {
+        onReset();
+        setNota(original.nota ?? '');
+        setNivel(original.confianca === 'insuficiente' ? 'medio' : original.confianca);
+        setObservacao('');
+        setSalvo(false);
+      }}>Restaurar parecer</button>}
+      <small role="status">{salvo ? 'Ajuste aplicado nesta sessão.' : 'Salvo apenas nesta sessão do navegador.'}</small>
+    </div>
+  </form>;
+}
+
+function CriterionDetails({ review, originalReview, scores, onEdit }) {
   const { hasClassification, criteria } = useTrip();
   const [selected, setSelected] = useState(null);
   const criterion = criteria.find(({ id }) => id === selected);
   const entry = review?.criterios?.[selected];
+  const original = originalReview?.criterios?.[selected];
   return <section className="surface detail-panel criterion-panel">
     <SectionTitle title="Notas por critério" />
     <div className="criterion-list">{criteria.map(({ id, label }) => {
-      const note = review?.criterios?.[id]?.nota ?? scores?.[id];
+      const item = review?.criterios?.[id];
+      const note = item ? item.nota : scores?.[id];
+      const adjusted = item && Object.hasOwn(item, 'ajusteDaSessao');
       return <button type="button" className={`criterion tier-${scoreTier(note)}`} key={id}
         aria-expanded={selected === id} aria-controls="criterion-reasons"
         onClick={() => setSelected(selected === id ? null : id)}>
         <strong className="criterion-score">{number(note)}{note != null && <small>/10</small>}</strong>
         <span>{label}</span>
+        {(precisaRevisao(item) || adjusted) && <span className="criterion-confidence">{precisaRevisao(item)
+          ? `Confiança ${confidence[item.confianca].toLowerCase()}` : 'Ajuste da sessão'}</span>}
         <span className="criterion-meter" aria-hidden="true"><span style={{ width: `${(note ?? 0) * 10}%` }} /></span>
         <ChevronDown size={15} aria-hidden="true" />
       </button>;
     })}</div>
-    <div className={`criterion-body tier-${scoreTier(entry?.nota ?? scores?.[selected])}`} id="criterion-reasons" hidden={!criterion}>
+    <div className={`criterion-body tier-${scoreTier(entry ? entry.nota : scores?.[selected])}`} id="criterion-reasons" hidden={!criterion}>
       {criterion && <>
         <h3>{criterion.label}</h3>
         <small>{[hasClassification && `Peso ${criterion.weight}%`, entry?.confianca && `Confiança ${confidence[entry.confianca] ?? entry.confianca}`, entry?.provisorio && 'Nota provisória'].filter(Boolean).join(' · ')}</small>
-        <p>{entry?.justificativa ?? (review ? 'Sem justificativa para este critério.' : 'Justificativa indisponível.')}</p>
+        <p>{entry && Object.hasOwn(entry, 'ajusteDaSessao') && <strong>Parecer original · </strong>}
+          {entry?.justificativa ?? (review ? 'Sem justificativa para este critério.' : 'Justificativa indisponível.')}</p>
         <TextList title="Pontos positivos" items={entry?.pontos_positivos} tone="positive" />
         <TextList title="Pontos negativos" items={entry?.pontos_negativos} tone="negative" />
         <TextList title="Evidências" items={entry?.evidencias} />
+        {precisaRevisao(original) && <CriterionEdit key={selected} entry={entry} original={original}
+          onSave={(ajuste) => onEdit(selected, ajuste)} onReset={() => onEdit(selected, null)} />}
       </>}
     </div>
   </section>;
@@ -109,6 +161,10 @@ function ListingDetail({ listing, from }) {
   const [failed, setFailed] = useState(false);
   const [attempt, setAttempt] = useState(0);
   const [analysisOpen, setAnalysisOpen] = useState(false);
+  const sessionKey = `rogeriobnb:ajustes:${trip.id}/${listing.id}`;
+  const [ajustes, setAjustes] = useState(() => {
+    try { return JSON.parse(sessionStorage.getItem(sessionKey)) ?? {}; } catch { return {}; }
+  });
   useEffect(() => {
     if (!listing.evaluation) return;
     const controller = new AbortController();
@@ -121,6 +177,19 @@ function ListingDetail({ listing, from }) {
       .catch(() => { if (!controller.signal.aborted) setFailed(true); });
     return () => controller.abort();
   }, [listing, attempt, trip]);
+
+  function editCriterion(id, ajuste) {
+    const next = { ...ajustes };
+    if (ajuste) next[id] = ajuste;
+    else delete next[id];
+    setAjustes(next);
+    try {
+      if (Object.keys(next).length) sessionStorage.setItem(sessionKey, JSON.stringify(next));
+      else sessionStorage.removeItem(sessionKey);
+    } catch { /* O ajuste continua disponível enquanto a página estiver aberta. */ }
+  }
+
+  const session = avaliacaoDaSessao(review, listing, trip.parametrosClassificacao, ajustes);
 
   const opinion = review?.parecer;
   const visual = review?.analise_visual;
@@ -136,8 +205,9 @@ function ListingDetail({ listing, from }) {
       <PageTitle title={listing.title} description={location ? <span className="detail-location"><MapPin size={18} aria-hidden="true" />{location}</span> : undefined} />
     </div>
     <div className="detail-grid">
-      <PropertyPhotos listing={listing} className="detail-photo" priority />
-      {listing.evaluation && <CriterionDetails review={review} scores={listing.evaluation.scores} />}
+      <PropertyPhotos listing={listing} className="detail-photo" priority expandable />
+      {listing.evaluation && <CriterionDetails review={session.review} originalReview={review}
+        scores={listing.evaluation.scores} onEdit={editCriterion} />}
       <BookingSummary listing={listing} summary={opinion?.resumo ?? listing.evaluation?.summary} />
     </div>
     {listing.specialCases?.length > 0 && <section className="surface detail-panel page-section special-case-panel">
@@ -145,7 +215,7 @@ function ListingDetail({ listing, from }) {
       {listing.specialCases.map(({ id, reason }) => <div key={id}><SpecialCaseBadge label={trip.specialCaseLabels[id]} /><p>{reason}</p></div>)}
     </section>}
     {review ? <div className="detail-sections">
-      {listing.evaluation?.classification && <Classification listing={listing} review={review} />}
+      {session.listing.evaluation?.classification && <Classification listing={session.listing} review={session.review} />}
       {(opinion || visual) && <section className="surface detail-panel listing-analysis" data-expanded={analysisOpen}>
         <SectionTitle title="Análise detalhada" />
         <h2 className="mobile-analysis-heading"><button type="button" aria-expanded={analysisOpen} aria-controls="listing-analysis-content" onClick={() => setAnalysisOpen(!analysisOpen)}>

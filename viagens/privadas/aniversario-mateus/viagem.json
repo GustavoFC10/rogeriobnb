@@ -1,6 +1,7 @@
 {
   "nome": "Aniversário do Mateus",
   "classificador": true,
+  "limitarLocalizacaoInsuficiente": true,
   "requisitosPorFaixa": {
     "bronze": [
       { "rotulo": "Ventilador ou ar-condicionado", "qualquerDe": ["ventilador", "ar_condicionado"] },

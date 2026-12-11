@@ -135,9 +135,21 @@ export function validarRequisitosPorFaixa({
   }
 }
 
+export function parametrosClassificacao(viagem, { hospedes, teto_total_brl: tetoTotal }) {
+  if (!viagem.classificador || !(hospedes > 0 && tetoTotal > 0)) return null;
+  return {
+    pesos: viagem.pesos, hospedes, tetoTotal, ajustePreco: viagem.ajustePreco,
+    requisitosPorFaixa: viagem.requisitosPorFaixa,
+    confirmarRequisitosParaFaixa: viagem.confirmarRequisitosParaFaixa,
+    nomesCriteriosAnteriores: viagem.nomesCriteriosAnteriores,
+    considerarRiscos: viagem.considerarRiscos,
+    limitarLocalizacaoInsuficiente: viagem.limitarLocalizacaoInsuficiente,
+  };
+}
+
 export function classificarImovel(avaliacao, extras = {}, {
   pesos = PESOS, hospedes, tetoTotal, ajustePreco, requisitosPorFaixa = {}, confirmarRequisitosParaFaixa,
-  nomesCriteriosAnteriores = {}, considerarRiscos = true,
+  nomesCriteriosAnteriores = {}, considerarRiscos = true, limitarLocalizacaoInsuficiente = false,
 }) {
   if (!Number.isFinite(ajustePreco?.r0) || ajustePreco.r0 < 0 || ajustePreco.r0 > 1
       || !Number.isFinite(ajustePreco?.k) || ajustePreco.k < 0) {
@@ -331,6 +343,13 @@ export function classificarImovel(avaliacao, extras = {}, {
   if (considerarRiscos && extras.riscoEssencial === "relevante") {
     rankQualitativo = limitarRank(rankQualitativo, 1, "Risco relevante ainda não resolvido.");
     rank = limitarRank(rank, 1, "Risco relevante ainda não resolvido.");
+  }
+  if (limitarLocalizacaoInsuficiente && avaliacao.criterios?.[nomeCriterio("localizacao")]?.confianca === "insuficiente") {
+    const motivo = "A localização precisa de confirmação para a viagem à praia. Faixa máxima Bronze.";
+    const bronze = RANKS.indexOf("bronze");
+    rankQualitativo = limitarRank(rankQualitativo, bronze, motivo);
+    rank = limitarRank(rank, bronze, motivo);
+    pendencias.push("Confirmar a localização e o acesso à praia.");
   }
 
   const requisitosEstrelado = [

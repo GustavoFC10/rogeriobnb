@@ -838,8 +838,8 @@
           "algoritmo_version": "2.0.0",
           "airbnb_id": "1786200145670020403",
           "rank_base": "ouro",
-          "rank": "ouro",
-          "rank_qualitativo": "ouro",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
           "pontuacao_geral": 8.15,
           "pontuacao_considerando_preco": 8.15,
           "pontuacao_qualidade": 7.88,
@@ -851,8 +851,11 @@
           "qualidade_classificavel": true,
           "oferta_anomala": false,
           "provisorio": true,
-          "motivos": [],
+          "motivos": [
+            "A localização precisa de confirmação para a viagem à praia. Faixa máxima Bronze."
+          ],
           "pendencias": [
+            "Confirmar a localização e o acesso à praia.",
             "Existem critérios sem avaliação."
           ],
           "alertas": []
@@ -6407,6 +6410,7 @@
           "motivos": [],
           "pendencias": [
             "Cobertura ponderada inferior a 80%.",
+            "Confirmar a localização e o acesso à praia.",
             "Confirmar condições de elegibilidade.",
             "Pontuação não apta à classificação: cobertura inferior a 80% ou notas fundamentais ausentes.",
             "Existem critérios sem avaliação."
@@ -10265,8 +10269,8 @@
           "algoritmo_version": "2.0.0",
           "airbnb_id": "1599993754855351170",
           "rank_base": "prata",
-          "rank": "prata",
-          "rank_qualitativo": "prata",
+          "rank": "bronze",
+          "rank_qualitativo": "bronze",
           "pontuacao_geral": 6.84,
           "pontuacao_considerando_preco": 6.84,
           "pontuacao_qualidade": 6.56,
@@ -10278,8 +10282,11 @@
           "qualidade_classificavel": true,
           "oferta_anomala": false,
           "provisorio": true,
-          "motivos": [],
+          "motivos": [
+            "A localização precisa de confirmação para a viagem à praia. Faixa máxima Bronze."
+          ],
           "pendencias": [
+            "Confirmar a localização e o acesso à praia.",
             "Existem critérios sem avaliação."
           ],
           "alertas": []
