@@ -37,9 +37,6 @@ from unicodedata import normalize
 from urllib.parse import urlsplit, urlunsplit
 from uuid import uuid4
 
-from PIL import Image
-
-
 RAIZ = Path(__file__).resolve().parent
 MODELO_PADRAO = RAIZ / "modelo_dados.json"
 SCHEMA_PADRAO = RAIZ / "dados.schema.json"
@@ -148,6 +145,8 @@ def argumentos() -> argparse.Namespace:
     parser.add_argument("--airbnb-id", help="Processa somente este imóvel, se houver captura.")
     parser.add_argument("--indice-fotos", type=Path, help="Grava as fotos individuais para o catálogo.")
     parser.add_argument("--somente-fotos", action="store_true", help="Atualiza apenas o índice de fotos individuais.")
+    parser.add_argument("--completar-indice", action="store_true",
+                        help="Acrescenta galerias ausentes ao índice existente, usando as capturas locais.")
     parser.add_argument(
         "--sem-validacao",
         action="store_true",
@@ -156,6 +155,8 @@ def argumentos() -> argparse.Namespace:
     args = parser.parse_args()
     if args.somente_fotos and not args.indice_fotos:
         parser.error("--somente-fotos exige --indice-fotos.")
+    if args.completar_indice and not args.somente_fotos:
+        parser.error("--completar-indice exige --somente-fotos.")
     return args
 
 
@@ -1141,6 +1142,8 @@ def galeria_completa(captura: dict[str, Any], imagem: Path | None, galeria_html:
 def metadados_galeria(caminho: Path | None) -> tuple[str, int, int] | None:
     if not caminho:
         return None
+    from PIL import Image
+
     try:
         with Image.open(caminho, formats=list(FORMATOS_GALERIA)) as imagem:
             return FORMATOS_GALERIA[imagem.format], imagem.width, imagem.height
@@ -1509,6 +1512,8 @@ def main() -> None:
             if p.parent.name == args.airbnb_id
         ]
     if not arquivos_captura:
+        if args.completar_indice:
+            return
         raise ValueError(f"Nenhum captura.json encontrado em {args.capturas}.")
 
     if not args.somente_fotos:
@@ -1521,9 +1526,13 @@ def main() -> None:
     prontos: list[tuple[str, dict[str, Any], Path]] = []
     pendentes: list[dict[str, Any]] = []
     erros_schema: list[dict[str, Any]] = []
-    indice = ler_json(args.indice_fotos) if args.indice_fotos and args.airbnb_id and args.indice_fotos.is_file() else {}
+    ler_indice_existente = args.indice_fotos and (args.airbnb_id or args.completar_indice)
+    publicado = ler_json(args.indice_fotos) if ler_indice_existente and args.indice_fotos.is_file() else {}
+    indice = {} if args.completar_indice else publicado
 
     for caminho in arquivos_captura:
+        if args.completar_indice and publicado.get(caminho.parent.name):
+            continue
         captura = ler_json(caminho)
         airbnb_id = str(captura.get("airbnb_id") or caminho.parent.name)
         pagina_html = caminho.parent / "pagina.html"
@@ -1564,6 +1573,15 @@ def main() -> None:
                 if imagem_origem else "arquivo da galeria ausente"
             )
             pendentes.append({"airbnb_id": airbnb_id, "dados": dados, "motivo": motivo})
+
+    if args.completar_indice:
+        # Reaproveita também galerias gravadas por outra execução durante a extração.
+        atual = ler_json(args.indice_fotos) if args.indice_fotos.is_file() else {}
+        novas = {airbnb_id: fotos for airbnb_id, fotos in indice.items() if not atual.get(airbnb_id)}
+        print(f"Galerias acrescentadas ao site: {len(novas)}.")
+        if not novas:
+            return
+        indice = {**atual, **novas}
 
     if args.indice_fotos:
         args.indice_fotos.parent.mkdir(parents=True, exist_ok=True)

@@ -91,7 +91,8 @@ export default function usePagedMotion(viewport, { axis, count, initial = 0, mou
 
   function onPointerDown(event) {
     if (!event.isPrimary || last.current === 0 || (event.pointerType === 'mouse' && (!mouseDrag || event.button !== 0))) return;
-    if (event.target.closest('button, a, input, select, textarea')) return;
+    const control = event.target.closest('button, a, input, select, textarea');
+    if (control && !control.hasAttribute('data-page-drag')) return;
     drag.current = {
       id: event.pointerId,
       start: event[coordinate],

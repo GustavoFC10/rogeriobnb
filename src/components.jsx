@@ -1,7 +1,7 @@
 import { ArrowLeft, ArrowRight, BedDouble, CalendarDays, ChartNoAxesColumn, ChevronRight, House, ImageOff, List, MapPin, Star, Tag, Users, Waves } from 'lucide-react';
 import { Link, NavLink, Navigate, Outlet, useLocation, useNavigate, useNavigationType, useParams } from 'react-router';
 import { useEffect, useRef } from 'react';
-import { brl, brlExact, classificationOf, number, scoreTier, tierOf } from './data/catalogo';
+import { brl, brlExact, classificationOf, number, readableCriterionNames, scoreTier, tierOf } from './data/catalogo';
 import { useTrip } from './data/viagens';
 import { useTripAccess } from './TripAccess';
 
@@ -108,6 +108,14 @@ export function PageTitle({ title, description, children }) {
 
 export function SectionTitle({ title, description, children }) {
   return <div className="section-heading"><div><h2>{title}</h2>{description && <p>{description}</p>}</div>{children}</div>;
+}
+
+export function TextList({ title, items, tone, heading: Heading = 'h3' }) {
+  if (!items?.length) return null;
+  return <div className={tone ? `text-list text-list-${tone}` : 'text-list'}>
+    <Heading>{title}</Heading>
+    <ul>{items.map((item, index) => <li key={`${index}-${item}`}>{readableCriterionNames(item)}</li>)}</ul>
+  </div>;
 }
 
 export function Stat({ icon: Icon, tone = 'green', label, value, detail }) {

@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Variações de contorno para Qualidade</title>
+  <link rel="stylesheet" href="./src/styles.css">
+  <link rel="stylesheet" href="./src/discovery.css">
+  <style>
+    :root {
+      color-scheme: dark;
+      background: #142921;
+      color: #f6fbf7;
+      --board-muted: #bbcdc1;
+      --board-line: #ffffff26;
+    }
+
+    main {
+      max-width: 1120px;
+      margin-inline: auto;
+      padding: clamp(16px, 4vw, 44px);
+    }
+    .intro {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: end;
+      justify-content: space-between;
+      gap: 16px;
+      padding-bottom: 23px;
+      border-bottom: 1px solid var(--board-line);
+    }
+    h1 { font-size: clamp(29px, 4vw, 48px); line-height: 1.05; letter-spacing: -.048em; }
+    .intro p { margin-top: 8px; color: var(--board-muted); }
+    .scenario { display: grid; gap: 5px; color: var(--board-muted); font-size: 13px; }
+    .scenario select {
+      min-height: 40px;
+      max-width: 100%;
+      padding: 6px 10px;
+      border: 1px solid var(--board-line);
+      border-radius: 8px;
+      background: #1c352a;
+      color: #f6fbf7;
+    }
+    .scenario select:focus-visible { outline-color: var(--lime); }
+
+    .column-headings, .variant {
+      display: grid;
+      grid-template-columns: minmax(143px, .66fr) repeat(2, minmax(0, 1.4fr));
+      gap: 12px;
+    }
+    .column-headings { align-items: end; margin-block: 19px 8px; }
+    .column-headings div { padding-inline: 12px; }
+    .column-headings strong { display: block; font-size: 14px; }
+    .column-headings small, .variant p { color: var(--board-muted); font-size: 12px; }
+    .variant { align-items: center; padding-block: 8px; border-top: 1px solid var(--board-line); }
+    .variant h2 { font-size: 17px; line-height: 1.15; }
+    .variant p { margin-top: 4px; line-height: 1.35; }
+    .sample {
+      min-width: 0;
+      margin: 0;
+      padding: 10px 12px 12px;
+      border: 1px solid var(--board-line);
+      border-radius: 12px;
+      background: #1c352a;
+    }
+    .sample .explore-scores { margin: 0; }
+
+    .sample .sample-quality strong {
+      font-size: 20px;
+      letter-spacing: -.025em;
+    }
+    .sample .explore-scores .sample-quality {
+      --quality-color: color-mix(in srgb, var(--note-fill) 80%, white);
+      --quality-border: color-mix(in srgb, var(--note-accent) 62%, #1c352a);
+      background: transparent;
+      border-color: var(--board-line);
+      color: #e1ede4;
+    }
+    [data-style="contorno"] .sample .explore-scores .sample-quality {
+      background: linear-gradient(150deg, #ffffff0c, transparent 62%),
+        color-mix(in srgb, var(--note-metal) 19%, #1c352a);
+      border-color: var(--quality-border);
+      color: var(--quality-color);
+      box-shadow: inset 0 0 7px #0002;
+    }
+    [data-style="borda-fina"] .sample .explore-scores .sample-quality {
+      border-color: var(--quality-border);
+    }
+    [data-style="numero-tonal"] .sample-quality strong {
+      color: var(--quality-color);
+    }
+    [data-style="filete-lateral"] .sample .explore-scores .sample-quality {
+      box-shadow: inset 3px 0 var(--quality-border);
+    }
+    .sample .explore-final.tier-estrelado::after {
+      content: '';
+      position: absolute;
+      top: -6px;
+      right: 6px;
+      width: 13px;
+      height: 13px;
+      background: #fff5a3;
+      clip-path: polygon(50% 0, 63% 37%, 100% 50%, 63% 63%, 50% 100%, 37% 63%, 0 50%, 37% 37%);
+    }
+
+    @media (max-width: 760px) {
+      .column-headings, .variant { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; }
+      .column-headings > :first-child { display: none; }
+      .variant header { grid-column: 1 / -1; }
+      .column-headings div { padding-inline: 0; }
+    }
+    @media (max-width: 480px) {
+      main { padding-inline: 12px; }
+      .intro p { font-size: 14px; }
+      .column-headings small { display: none; }
+      .sample { padding: 6px; }
+      .sample .explore-scores { gap: 4px; }
+      .sample .explore-score-badge { flex-direction: column; gap: 2px; padding-inline: 2px; min-height: 48px; }
+      .sample .explore-score-badge > span { font-size: 10px; }
+      .sample .explore-score-badge small { font-size: 8px; }
+      .sample .explore-criterion { grid-column: span 3; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header class="intro">
+      <div>
+        <h1>Contornos para Qualidade</h1>
+        <p>Compare onde a cor aparece no card de exploração.</p>
+      </div>
+      <label class="scenario" for="scenario">Faixas de exemplo
+        <select id="scenario">
+          <option value="ouro-prata">Nota Final Ouro · Qualidade Prata</option>
+          <option value="prata-ouro">Nota Final Prata · Qualidade Ouro</option>
+          <option value="bronze-prata">Nota Final Bronze · Qualidade Prata</option>
+          <option value="ouro-ouro">Nota Final Ouro · Qualidade Ouro</option>
+          <option value="estrelado-diamante">Nota Final Estrelado · Qualidade Diamante</option>
+        </select>
+      </label>
+    </header>
+
+    <div class="column-headings" aria-hidden="true">
+      <strong>Estilo da Qualidade</strong>
+      <div><strong>Mesma cor</strong><small>Qualidade segue a cor da Nota Final</small></div>
+      <div><strong>Cor por faixa</strong><small>Cada nota segue a cor de sua faixa</small></div>
+    </div>
+    <div id="variants"></div>
+    <noscript>Ative o JavaScript para visualizar as comparações.</noscript>
+  </main>
+
+  <template id="variant-template">
+    <section class="variant">
+      <header><h2></h2><p></p></header>
+      <figure class="sample">
+        <figcaption class="visually-hidden">Mesma cor</figcaption>
+        <ul class="explore-scores"></ul>
+      </figure>
+      <figure class="sample">
+        <figcaption class="visually-hidden">Cor da própria faixa</figcaption>
+        <ul class="explore-scores"></ul>
+      </figure>
+    </section>
+  </template>
+
+  <script>
+    const scenarios = {
+      'ouro-prata': { final: 7.72, qualidade: 7.55, criterios: [8, 7, 8, 6.5, 8, 8.5] },
+      'prata-ouro': { final: 6.74, qualidade: 7.6, criterios: [7, 8.5, 8, 6, 8.5, 7.5] },
+      'bronze-prata': { final: 6.32, qualidade: 6.85, criterios: [7, 7.5, 6.5, 5.5, 7, 8] },
+      'ouro-ouro': { final: 7.88, qualidade: 8.4, criterios: [8, 8.5, 9, 8, 8.5, 8.5] },
+      'estrelado-diamante': { final: 9.95, qualidade: 9.5, criterios: [10, 9.5, 9.5, 9, 9.5, 9.5] },
+    };
+    const styles = [
+      { id: 'contorno', name: 'Contorno tonal', description: 'Referência com cor no fundo, na borda e no texto.' },
+      { id: 'borda-fina', name: 'Borda fina', description: 'A cor da faixa aparece só na borda.' },
+      { id: 'numero-tonal', name: 'Número tonal', description: 'Borda neutra com cor apenas na nota.' },
+      { id: 'filete-lateral', name: 'Filete lateral', description: 'Uma linha colorida marca a lateral da borda.' },
+    ];
+    const criteria = ['Infraestrutura', 'Convivência', 'Descanso', 'Localização', 'Conservação', 'Confiança'];
+    const scoreBands = [[5, 'ferro'], [7, 'bronze'], [8, 'prata'], [9, 'ouro'], [10, 'diamante']];
+    const formatter = new Intl.NumberFormat('pt-BR', { maximumFractionDigits: 2 });
+    const scenarioSelect = document.getElementById('scenario');
+    const variants = document.getElementById('variants');
+    const template = document.getElementById('variant-template');
+
+    function makeScore(label, note, tier, classes, summary = false) {
+      const item = document.createElement('li');
+      item.className = `${classes} tier-${tier}`;
+      const name = document.createElement('span');
+      name.textContent = label;
+      const value = document.createElement('strong');
+      value.textContent = formatter.format(note);
+      if (summary) {
+        const scale = document.createElement('small');
+        scale.textContent = '/10';
+        value.append(scale);
+        item.append(name, value);
+      } else {
+        item.append(value, name);
+      }
+      return item;
+    }
+
+    function render() {
+      const key = scenarioSelect.value;
+      const [finalTier, qualityTier] = key.split('-');
+      const { final, qualidade, criterios } = scenarios[key];
+      const rows = document.createDocumentFragment();
+
+      for (const style of styles) {
+        const row = template.content.cloneNode(true);
+        row.querySelector('.variant').dataset.style = style.id;
+        row.querySelector('h2').textContent = style.name;
+        row.querySelector('p').textContent = style.description;
+        row.querySelectorAll('.explore-scores').forEach((list, column) => {
+          const mainScore = makeScore('Nota Final', final, finalTier, 'explore-score-badge explore-final', true);
+          const quality = makeScore('Qualidade', qualidade, column === 0 ? finalTier : qualityTier, 'explore-score-badge sample-quality', true);
+          list.append(mainScore, quality);
+          criterios.forEach((note, index) => {
+            const band = scoreBands.find(([limit]) => note < limit)?.[1] ?? 'estrelado';
+            list.append(makeScore(criteria[index], note, band, 'explore-criterion'));
+          });
+        });
+        rows.append(row);
+      }
+      variants.replaceChildren(rows);
+    }
+
+    scenarioSelect.addEventListener('change', render);
+    render();
+  </script>
+</body>
+</html>

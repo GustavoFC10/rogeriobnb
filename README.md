@@ -122,7 +122,7 @@ npm run viagem -- capturar aniversario-mateus --so-descricao --so-avaliacoes --s
 
 Troque `--limite 1` por `--airbnb-id <id>` para escolher um imóvel. Use `--limite-avaliacoes <n>` para ajustar a amostra por anúncio, entre 1 e 25.
 
-No Windows, `atualizar` gera as fotos e capturas novas ou alteradas antes de montar o catálogo, usando PowerShell. A primeira atualização também funciona antes da coleta. Use `npm run viagem -- fotos <viagem>` para refazer as imagens manualmente.
+`atualizar` importa os pareceres e completa o índice de galerias a partir das capturas locais. As galerias já registradas são preservadas. No Windows, o comando também gera as capas e imagens das capturas novas ou alteradas antes de montar o catálogo, usando PowerShell. A primeira atualização funciona antes da coleta. Use `npm run viagem -- fotos <viagem>` para refazer as capas e imagens manualmente.
 
 ### Fluxo premium
 

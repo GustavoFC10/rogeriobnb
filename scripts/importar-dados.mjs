@@ -141,7 +141,18 @@ const source = hasLinks ? linkCollection() : readJson(sourceFile);
 for (const { airbnb_id: id } of source.imoveis) {
   if (typeof id !== 'string' || !/^\d+$/.test(id)) throw new Error(`Identificador de anúncio inválido: ${id}`);
 }
-if (process.platform === 'win32' && existsSync(join(selected.folder, 'capturas'))) {
+const captures = join(selected.folder, 'capturas');
+if (existsSync(captures)) {
+  const python = process.env.ROGERIO_PYTHON || 'python';
+  const galleries = spawnSync(python, [
+    fileURLToPath(new URL('../scrapper_inicial/preparar_lotes_gpt.py', import.meta.url)),
+    '--capturas', captures, '--entrada', fileURLToPath(sourceFile), '--saida', join(selected.folder, 'pacotes'),
+    '--indice-fotos', join(selected.site, 'galerias.json'), '--somente-fotos', '--completar-indice',
+  ], { stdio: 'inherit' });
+  if (galleries.error) throw galleries.error;
+  if (galleries.status !== 0) throw new Error(`A atualização do índice de galerias falhou para ${trip.nome}.`);
+}
+if (process.platform === 'win32' && existsSync(captures)) {
   const photos = spawnSync('powershell.exe', [
     '-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', fileURLToPath(new URL('preparar-fotos.ps1', import.meta.url)),
     '-Viagem', tripId, '-Incremental',

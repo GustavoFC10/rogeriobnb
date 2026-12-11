@@ -30,28 +30,31 @@ export const LIMITES = {
   coberturaMinima: 0.8,
 };
 
-function mediaPonderada(notas, pesos) {
+const notaNumerica = (nota) => Number.isFinite(nota) && nota >= 0 && nota <= 10 ? nota : null;
+
+export function calcularQualidade(notas, pesos = PESOS) {
   let soma = 0;
   let pesoUtilizado = 0;
-
-  const pesoTotal = Object.values(pesos)
-    .reduce((a, b) => a + b, 0);
+  let pesoTotal = 0;
+  const termos = {};
 
   for (const [criterio, peso] of Object.entries(pesos)) {
-    const nota = notas[criterio];
-
-    if (nota == null) continue;
-
-    soma += nota * peso;
+    if (criterio === "custo_beneficio") continue;
+    const nota = notaNumerica(notas[criterio]);
+    const produto = nota == null ? null : nota * peso;
+    termos[criterio] = { nota, peso, produto };
+    pesoTotal += peso;
+    if (produto == null) continue;
+    soma += produto;
     pesoUtilizado += peso;
   }
 
   return {
-    nota: pesoUtilizado > 0
-      ? soma / pesoUtilizado
-      : null,
-
+    nota: pesoUtilizado > 0 ? soma / pesoUtilizado : null,
     cobertura: pesoUtilizado / pesoTotal,
+    soma,
+    pesoUtilizado,
+    termos,
   };
 }
 
@@ -165,14 +168,7 @@ export function classificarImovel(avaliacao, extras = {}, {
   const notas = {};
 
   for (const criterio of Object.keys(pesos)) {
-    const nota = avaliacao.criterios?.[criterio]?.nota;
-    notas[criterio] =
-      typeof nota === "number" &&
-      Number.isFinite(nota) &&
-      nota >= 0 &&
-      nota <= 10
-        ? nota
-        : null;
+    notas[criterio] = notaNumerica(avaliacao.criterios?.[criterio]?.nota);
   }
 
   const aliasesCriterios = {
@@ -189,9 +185,7 @@ export function classificarImovel(avaliacao, extras = {}, {
   const confiabilidadeId = nomeCriterio("confiabilidade_anuncio");
   const [estrutura, lazer, capacidade] = fundamentais.map(id => notas[id]);
   const confiabilidade = notas[confiabilidadeId];
-  const pesosQualidade = Object.fromEntries(Object.entries(pesos)
-    .filter(([criterio]) => criterio !== "custo_beneficio"));
-  const qualidade = mediaPonderada(notas, pesosQualidade);
+  const qualidade = calcularQualidade(notas, pesos);
   const Q = qualidade.nota;
   const preco = avaliacao.preco_considerado ?? {};
   const total =

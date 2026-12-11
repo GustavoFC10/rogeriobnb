@@ -3,7 +3,7 @@ import { ArrowRight, ChartNoAxesColumn, ClipboardCheck, House, Wallet } from 'lu
 import { Link, useSearchParams } from 'react-router';
 import { CityChart, Histogram, PriceChart, PriceScoreChart } from './charts';
 import { PageTitle, SectionTitle, Stat } from './components';
-import { brl, classificationOf, costBenefitOf, mean, number, quantile, scoreBuckets, tierOf, tiers } from './data/catalogo';
+import { brl, classificationOf, costBenefitOf, mean, number, quantile, scoreBuckets } from './data/catalogo';
 import { useTrip } from './data/viagens';
 
 export default function Analysis() {
@@ -19,9 +19,9 @@ export default function Analysis() {
   const upperQuartile = quantile(prices, 0.75);
   const scores = evaluated.map(costBenefitOf);
   const scored = scores.filter(Number.isFinite);
+  const criterionScores = evaluated.map(({ evaluation }) => evaluation.scores[selectedCriterion]).filter(Number.isFinite);
   const average = mean(scored);
   const coverage = items.length ? Math.round(evaluated.length / items.length * 100) : 0;
-  const tierCounts = new Map(tiers.map((id) => [id, items.filter((item) => tierOf(item) === id).length]));
   const provisional = evaluated.filter((listing) => classificationOf(listing)?.provisorio).length;
 
   if (!listings.length) return <><PageTitle title="Análise de dados" description="Os gráficos desta viagem serão exibidos após a importação dos imóveis." /></>;
@@ -47,23 +47,19 @@ export default function Analysis() {
     </section>
 
     <section className="page-section">
-      <SectionTitle title={hasClassification ? 'Avaliações e classificação' : 'Avaliações GPT'} description="Use o seletor de critério para inspecionar a distribuição das notas GPT." />
+      <SectionTitle title="Notas das avaliações" description="Use o seletor de critério para inspecionar a distribuição das notas GPT." />
       <div className="chart-grid analysis-charts">
         <section className="surface chart-panel">
-          <div className="chart-heading chart-heading-wrap"><div><h3>Notas por critério</h3><p>{evaluated.filter(({ evaluation }) => Number.isFinite(evaluation.scores[selectedCriterion])).length} imóveis com nota neste critério</p></div>
+          <div className="chart-heading chart-heading-wrap"><div><h3>Notas por critério</h3><p>{criterionScores.length} imóveis com nota neste critério</p></div>
             <select aria-label="Critério do gráfico" value={selectedCriterion} onChange={(event) => setSelectedCriterion(event.target.value)}>
               {criteria.map(({ id, label }) => <option key={id} value={id}>{label}</option>)}
             </select>
           </div>
-          <Histogram buckets={scoreBuckets(evaluated, selectedCriterion)} label="Distribuição da nota do critério selecionado" />
+          <Histogram buckets={scoreBuckets(criterionScores)} label="Distribuição da nota do critério selecionado" />
         </section>
         {hasClassification && <section className="surface chart-panel">
-          <div className="chart-heading"><div><h3>Classes da fórmula</h3><p>{provisional} avaliações com pendências</p></div></div>
-          <div className="tier-bars">
-            {tiers.map((id, index) => <div key={id} className={`tier-row tier-${id}`}>
-              <span className="tier-chart-label"><i aria-hidden="true" />{id === 'sem-classificacao' ? 'Sem classificação' : `Faixa ${index + 1}`}</span><span className="tier-track" aria-hidden="true"><span style={{ width: `${items.length ? tierCounts.get(id) / items.length * 100 : 0}%` }} /></span><strong>{tierCounts.get(id)}</strong>
-            </div>)}
-          </div>
+          <div className="chart-heading"><div><h3>Distribuição da Nota Final</h3><p>{provisional} avaliações com resultado provisório</p></div></div>
+          <Histogram buckets={scoreBuckets(scored)} label="Distribuição das notas finais" />
         </section>}
       </div>
     </section>

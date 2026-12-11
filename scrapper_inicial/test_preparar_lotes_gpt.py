@@ -4,13 +4,41 @@ import tempfile
 import unittest
 from html import escape
 from pathlib import Path
+from unittest.mock import patch
 
 from preparar_lotes_gpt import (
-    MODELO_PADRAO, LeitorHTML, aplicar_contexto_coleta, fotos_individuais, galeria_completa, ler_json, montar_dados,
+    MODELO_PADRAO, LeitorHTML, aplicar_contexto_coleta, fotos_individuais, galeria_completa, ler_json, main, montar_dados,
 )
 
 
 class FotosIndividuaisTest(unittest.TestCase):
+    def test_completar_indice_so_adiciona_galerias_ausentes(self):
+        with tempfile.TemporaryDirectory() as diretorio:
+            raiz = Path(diretorio)
+            capturas = raiz / "capturas"
+            indice = raiz / "galerias.json"
+            base = "https://a0.muscache.com/im/pictures"
+            originais = {"101": [{"url": f"{base}/publicada.jpg"}], "103": [{"url": f"{base}/sem-captura.jpg"}]}
+            indice.write_text(json.dumps(originais), encoding="utf-8")
+            for airbnb_id in ["101", "102"]:
+                pasta = capturas / airbnb_id
+                pasta.mkdir(parents=True)
+                dados = {"airbnb_id": airbnb_id, "pagina": {"json_ld": [
+                    {"@type": "VacationRental", "identifier": airbnb_id, "image": f"{base}/{airbnb_id}.jpg"}
+                ]}}
+                (pasta / "captura.json").write_text(json.dumps(dados), encoding="utf-8")
+
+            argumentos = ["preparar_lotes_gpt.py", "--capturas", str(capturas),
+                          "--entrada", str(raiz / "coleta.json"), "--saida", str(raiz / "pacotes"),
+                          "--indice-fotos", str(indice), "--somente-fotos", "--completar-indice"]
+            with patch("sys.argv", argumentos):
+                main()
+                modificado = indice.stat().st_mtime_ns
+                main()
+                self.assertEqual(indice.stat().st_mtime_ns, modificado)
+            self.assertEqual(ler_json(indice), {**originais, "102": [{"url": f"{base}/102.jpg?im_w=720"}]})
+            self.assertFalse((raiz / "pacotes").exists())
+
     def test_combina_capa_e_tour_sem_duplicatas_ou_fotos_de_outro_anuncio(self):
         base = "https://a0.muscache.com/im/pictures"
         capa = f"{base}/foto-legada.jpg"

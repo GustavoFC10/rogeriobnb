@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
-import { classificarImovel, PESOS, validarRequisitosPorFaixa } from "./classificacao.mjs";
+import { calcularQualidade, classificarImovel, PESOS, validarRequisitosPorFaixa } from "./classificacao.mjs";
 import { avaliacaoDaSessao } from "./ajustes-avaliacao.mjs";
 
 const ajustePreco = { r0: 0.75, k: 2 };
@@ -68,6 +68,25 @@ test("não atribui faixa sem cobertura mínima ou nota em critério fundamental"
   assert.equal(semFundamental.rank_qualitativo, null);
 });
 
+test("expõe os termos da média com os mesmos pesos usados na classificação", () => {
+  const review = avaliacao(8, 2250, {
+    localizacao_entorno: { nota: null },
+    conservacao_limpeza: { nota: 0 },
+    custo_beneficio: { nota: 9 },
+  });
+  const pesos = { ...PESOS, custo_beneficio: 20 };
+  const notas = Object.fromEntries(Object.entries(review.criterios).map(([id, item]) => [id, item.nota]));
+  const media = calcularQualidade(notas, pesos);
+  const resultado = classificarImovel(review, {}, { pesos, hospedes: 8, tetoTotal: 3000, ajustePreco });
+  assert.equal(media.soma, 600);
+  assert.equal(media.pesoUtilizado, 85);
+  assert.equal(media.termos.localizacao_entorno.produto, null);
+  assert.equal(media.termos.conservacao_limpeza.produto, 0);
+  assert.equal(media.termos.custo_beneficio, undefined);
+  assert.equal(media.cobertura, resultado.cobertura);
+  assert.equal(Number(media.nota.toFixed(2)), resultado.pontuacao_qualidade);
+});
+
 test("preserva as notas da faixa Ferro", () => {
   const resultado = classificar(4, 2250);
 
@@ -97,6 +116,7 @@ test("limita a faixa por localização insuficiente em viagem à praia e recalcu
   assert.equal(session.listing.evaluation.classification.pontuacao_considerando_preco, 8.15);
   assert.equal(session.listing.evaluation.classification.cobertura, 1);
   assert.equal(session.listing.evaluation.classification.provisorio, false);
+  assert.equal(session.listing.evaluation.scores.localizacao_entorno, 9);
   assert.equal(session.review.criterios.localizacao_entorno.ajusteDaSessao, "Acesso a pé conferido.");
   assert.equal(session.review.criterios.acomodacao_descanso.nota, 8);
   assert.equal(review.criterios.localizacao_entorno.nota, null);

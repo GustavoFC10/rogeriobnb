@@ -27,8 +27,6 @@ export function criteriaByWeight(weights = {}) {
   })).sort((a, b) => b.weight - a.weight);
 }
 
-export const tiers = [...RANKS, 'sem-classificacao'];
-
 export function scoreTier(note) {
   if (!Number.isFinite(note)) return 'sem-classificacao';
   if (note < 5) return 'ferro';
@@ -42,6 +40,10 @@ export const eligibilityLabels = {
   elegivel_na_captura: 'Elegível na captura',
   potencialmente_elegivel: 'Potencialmente elegível',
   inelegivel: 'Inelegível',
+};
+
+export const confidenceLabels = {
+  baixo: 'Baixa', medio: 'Média', alto: 'Alta', insuficiente: 'Insuficiente',
 };
 
 export function classificationOf(listing) {
@@ -66,6 +68,9 @@ export function absoluteScoreOf(listing) {
   if (!Number.isFinite(classification?.qualidade_sem_preco)) return null;
   return classification.cobertura_qualidade >= LIMITES.coberturaMinima ? classification.qualidade_sem_preco : 0;
 }
+
+export const finalScoreTierOf = (listing) => Number.isFinite(costBenefitOf(listing)) ? tierOf(listing) : 'sem-classificacao';
+export const qualityScoreTierOf = (listing) => Number.isFinite(absoluteScoreOf(listing)) ? qualityTierOf(listing) : 'sem-classificacao';
 
 const money = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL', maximumFractionDigits: 0 });
 const preciseMoney = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' });
@@ -110,14 +115,11 @@ export function priceBuckets(items, budget) {
   return buckets.at(-1).count ? buckets : buckets.slice(0, -1);
 }
 
-export function scoreBuckets(items, criterion) {
+export function scoreBuckets(scores) {
   return Array.from({ length: 5 }, (_, index) => {
     const min = index * 2;
     const max = min + 2;
-    const count = items.filter(({ evaluation }) => {
-      const score = evaluation?.scores[criterion];
-      return Number.isFinite(score) && score >= min && (max === 10 ? score <= max : score < max);
-    }).length;
+    const count = scores.filter(score => Number.isFinite(score) && score >= min && (max === 10 ? score <= max : score < max)).length;
     return { label: `${min}–${max}`, count };
   });
 }
@@ -140,7 +142,11 @@ export function readableCriterionNames(text) {
 export function readableClassificationReason(text) {
   return readableCriterionNames(text)
     .replace(/^Condições mínimas do Prata não atendidas:/, 'Notas mínimas abaixo do exigido em:')
-    .replace(/^Requisitos do Diamante sem confirmação:/, 'Requisitos para uma classificação mais alta sem confirmação:')
+    .replace(/^Requisitos do (?:Bronze|Prata|Ouro|Diamante|Estrelado) sem confirmação:/, 'Requisitos da viagem sem confirmação:')
+    .replace('Não atende aos requisitos de qualidade do Ouro.', 'Infraestrutura, convivência, acomodação ou confiabilidade abaixo dos mínimos exigidos.')
+    .replace('Não atende às condições de qualidade do Diamante.', 'Os critérios fundamentais ou a confiabilidade têm nota ou confiança abaixo do exigido.')
     .replace('Não atende à exigência do Ouro.', 'As notas por critério ou a qualidade pelo preço ficaram abaixo dos mínimos exigidos.')
-    .replace('Não atende às condições excepcionais do Diamante.', 'As notas ou o nível de confiança ficaram abaixo dos requisitos da faixa superior.');
+    .replace('Não atende às condições excepcionais do Diamante.', 'As notas ou o nível de confiança ficaram abaixo dos mínimos exigidos.')
+    .replace(' Faixa máxima Bronze.', '')
+    .replace('Pontuação não apta à classificação: cobertura inferior a 80% ou notas fundamentais ausentes.', 'Cobertura inferior a 80% ou falta de notas em critérios fundamentais.');
 }

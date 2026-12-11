@@ -1,18 +1,12 @@
-import { useEffect, useState } from 'react';
+import { useState } from 'react';
 import { ArrowLeft, Bath, BedDouble, CalendarDays, ChevronDown, ExternalLink, House, MapPin, Star, Users } from 'lucide-react';
 import { Link, useLocation, useParams } from 'react-router';
-import { EmptyPage, PageTitle, Price, SectionTitle, SpecialCaseBadge } from './components';
-import { absoluteScoreOf, airbnbLink, brlExact, classificationOf, costBenefitOf, eligibilityLabels, number, readableClassificationReason, readableCriterionNames, scoreTier, tierOf } from './data/catalogo';
+import { EmptyPage, PageTitle, Price, SectionTitle, SpecialCaseBadge, TextList } from './components';
+import { absoluteScoreOf, airbnbLink, brlExact, classificationOf, confidenceLabels, costBenefitOf, eligibilityLabels, number, readableClassificationReason, scoreTier, tierOf } from './data/catalogo';
 import { useTrip } from './data/viagens';
-import { avaliacaoDaSessao, precisaRevisao } from './data/ajustes-avaliacao.mjs';
+import { avaliacaoDaSessao, chaveAjustesDaSessao, lerAjustesDaSessao, precisaRevisao } from './data/ajustes-avaliacao.mjs';
 import PropertyPhotos from './PropertyPhotos';
-
-const confidence = { baixo: 'Baixa', medio: 'Média', alto: 'Alta', insuficiente: 'Insuficiente' };
-
-function TextList({ title, items, tone }) {
-  if (!items?.length) return null;
-  return <div className={tone ? `text-list text-list-${tone}` : 'text-list'}><h3>{title}</h3><ul>{items.map((item, index) => <li key={`${index}-${item}`}>{readableCriterionNames(item)}</li>)}</ul></div>;
-}
+import usePropertyReview from './usePropertyReview';
 
 function BookingSummary({ listing, summary }) {
   const { dates, nights, metadata } = useTrip();
@@ -54,23 +48,19 @@ function Classification({ listing, review }) {
   const absolute = absoluteScoreOf(listing);
   const eligibility = review.elegibilidade;
   const status = eligibilityLabels[eligibility?.status] ?? eligibility?.status;
-  const faixa = tierOf(listing);
   return <section className={`surface detail-panel classification-panel tier-${tierOf(listing)}`}>
-    <SectionTitle title="Classificação geral"><div className="classification-badges" aria-live="polite">
-      <span className="classification-provisional">{faixa === 'sem-classificacao' ? 'Sem faixa' : `Faixa ${faixa[0].toUpperCase()}${faixa.slice(1)}`}</span>
-      {classification?.provisorio && <span className="classification-provisional">Provisória</span>}
-    </div></SectionTitle>
+    <SectionTitle title="Avaliação geral">{classification?.provisorio && <span className="classification-provisional">Provisória</span>}</SectionTitle>
     <div className="classification-facts" aria-live="polite">
       <div><span>Nota Final</span><strong>{Number.isFinite(costBenefit) ? `${number(costBenefit)}/10` : '—'}</strong></div>
       <div><span>Qualidade</span><strong>{Number.isFinite(absolute) ? `${number(absolute)}/10` : '—'}</strong></div>
       {Number.isFinite(classification?.cobertura) && <div><span>Cobertura ponderada</span><strong>{number(classification.cobertura * 100)}%</strong></div>}
       {status && <div><span>Elegibilidade</span><strong>{status}</strong></div>}
     </div>
-    <TextList title="Motivos da classificação" items={classification?.motivos?.map(readableClassificationReason)} />
-    <TextList title="Alertas" items={classification?.alertas} tone="negative" />
+    <TextList title="Fatores da avaliação" items={classification?.motivos?.map(readableClassificationReason)} />
+    <TextList title="Alertas" items={classification?.alertas?.map(readableClassificationReason)} tone="negative" />
     {(classification?.pendencias?.length > 0 || eligibility?.motivos?.length > 0 || eligibility?.pendencias?.length > 0) && <details className="detail-disclosure">
       <summary className="button button-outline">Pendências e elegibilidade <ChevronDown size={18} aria-hidden="true" /></summary>
-      <TextList title="Pendências da fórmula" items={classification?.pendencias} />
+      <TextList title="Pendências da fórmula" items={classification?.pendencias?.map(readableClassificationReason)} />
       <TextList title="Motivos de elegibilidade" items={eligibility?.motivos} />
       <TextList title="Confirmações de elegibilidade" items={eligibility?.pendencias} />
     </details>}
@@ -134,7 +124,7 @@ function CriterionDetails({ review, originalReview, scores, onEdit }) {
         <strong className="criterion-score">{number(note)}{note != null && <small>/10</small>}</strong>
         <span>{label}</span>
         {(precisaRevisao(item) || adjusted) && <span className="criterion-confidence">{precisaRevisao(item)
-          ? `Confiança ${confidence[item.confianca].toLowerCase()}` : 'Ajuste da sessão'}</span>}
+          ? `Confiança ${confidenceLabels[item.confianca].toLowerCase()}` : 'Ajuste da sessão'}</span>}
         <span className="criterion-meter" aria-hidden="true"><span style={{ width: `${(note ?? 0) * 10}%` }} /></span>
         <ChevronDown size={15} aria-hidden="true" />
       </button>;
@@ -142,7 +132,7 @@ function CriterionDetails({ review, originalReview, scores, onEdit }) {
     <div className={`criterion-body tier-${scoreTier(entry ? entry.nota : scores?.[selected])}`} id="criterion-reasons" hidden={!criterion}>
       {criterion && <>
         <h3>{criterion.label}</h3>
-        <small>{[hasClassification && `Peso ${criterion.weight}%`, entry?.confianca && `Confiança ${confidence[entry.confianca] ?? entry.confianca}`, entry?.provisorio && 'Nota provisória'].filter(Boolean).join(' · ')}</small>
+        <small>{[hasClassification && `Peso ${criterion.weight}%`, entry?.confianca && `Confiança ${confidenceLabels[entry.confianca] ?? entry.confianca}`, entry?.provisorio && 'Nota provisória'].filter(Boolean).join(' · ')}</small>
         <p>{entry && Object.hasOwn(entry, 'ajusteDaSessao') && <strong>Parecer original · </strong>}
           {entry?.justificativa ?? (review ? 'Sem justificativa para este critério.' : 'Justificativa indisponível.')}</p>
         <TextList title="Pontos positivos" items={entry?.pontos_positivos} tone="positive" />
@@ -157,26 +147,10 @@ function CriterionDetails({ review, originalReview, scores, onEdit }) {
 
 function ListingDetail({ listing, from }) {
   const trip = useTrip();
-  const [review, setReview] = useState(null);
-  const [failed, setFailed] = useState(false);
-  const [attempt, setAttempt] = useState(0);
+  const { review, failed, retry } = usePropertyReview(listing.evaluation ? trip.reviewUrl(listing.id) : null);
   const [analysisOpen, setAnalysisOpen] = useState(false);
-  const sessionKey = `rogeriobnb:ajustes:${trip.id}/${listing.id}`;
-  const [ajustes, setAjustes] = useState(() => {
-    try { return JSON.parse(sessionStorage.getItem(sessionKey)) ?? {}; } catch { return {}; }
-  });
-  useEffect(() => {
-    if (!listing.evaluation) return;
-    const controller = new AbortController();
-    fetch(trip.reviewUrl(listing.id), { signal: controller.signal })
-      .then((response) => {
-        if (!response.ok) throw new Error(`HTTP ${response.status}`);
-        return response.json();
-      })
-      .then((value) => setReview(value))
-      .catch(() => { if (!controller.signal.aborted) setFailed(true); });
-    return () => controller.abort();
-  }, [listing, attempt, trip]);
+  const sessionKey = chaveAjustesDaSessao(trip.id, listing.id);
+  const [ajustes, setAjustes] = useState(() => lerAjustesDaSessao(sessionKey));
 
   function editCriterion(id, ajuste) {
     const next = { ...ajustes };
@@ -242,7 +216,7 @@ function ListingDetail({ listing, from }) {
     </div> : <section className="surface detail-panel page-section">
       {!listing.evaluation ? <SectionTitle title="Avaliação GPT pendente" description="O parecer aparecerá quando o lote deste imóvel for importado para esta viagem." /> : failed ? <>
         <SectionTitle title="Avaliação temporariamente indisponível" />
-        <button className="button button-outline" type="button" onClick={() => { setFailed(false); setAttempt(attempt + 1); }}>Tentar novamente</button>
+        <button className="button button-outline" type="button" onClick={retry}>Tentar novamente</button>
       </> : <p role="status">Carregando avaliação GPT…</p>}
     </section>}
   </>;
