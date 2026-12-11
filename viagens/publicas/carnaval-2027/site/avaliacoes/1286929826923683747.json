@@ -1,0 +1,183 @@
+{
+  "airbnb_id": "1286929826923683747",
+  "titulo": "Casa com piscina em Pontal",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Oferta capturada para oito hóspedes, três noites, total R$ 3.432 e botão Reservar.",
+      "Cabeçalho permite doze, com descrição de possibilidade de hóspedes extras mediante taxa e aviso; a oferta seleciona oito.",
+      "Check-in 15h–21h, checkout antes de 11h; cancelamento gratuito antes de 05/02.",
+      "Garagem e estacionamento gratuito no local e rua anunciados; quantidade de vagas internas desconhecida."
+    ],
+    "pendencias": [
+      "Confirmar se há taxa por hóspede adicional aplicável aos oito já selecionados e se integralmente contemplada no total; limiar da taxa não explicitado.",
+      "Confirmar duas vagas e regras integrais."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 3432,
+    "por_pessoa_brl": 429,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A casa fica a 1,3 km da praia, com caminhada anunciada de cerca de vinte minutos para Ipanema ou Praia de Leste. A distância admite idas a pé, mas torna retornos frequentes menos convenientes. A descrição indica alternativas de passeio regional, e hóspedes relatam estadias tranquilas, sem comprovar condições de todas as vias.",
+      "pontos_positivos": [
+        "Duas praias citadas a distância caminhável",
+        "Alternativas de passeios regionais declaradas",
+        "Entorno descrito como tranquilo"
+      ],
+      "pontos_negativos": [
+        "Deslocamento de aproximadamente vinte minutos a pé para praia, menos prático para idas e voltas"
+      ],
+      "evidencias": [
+        "Descrição: 1,3 km, Balneário Primavera, acesso a Ilha do Mel e outras cidades",
+        "Destaques: cerca de 20 minutos a pé para Ipanema e Praia de Leste",
+        "Comentários de janeiro e fevereiro de 2026 descrevem estadias tranquilas"
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "As três camas de casal e uma de solteiro comportam sete pessoas; para oito, o sofá-cama na sala é necessário segundo a distribuição documentada. Os quartos apresentam ventiladores de teto, janelas e telas, com relato favorável de ventilação e camas confortáveis. A concessão de privacidade do oitavo hóspede limita a nota.",
+      "pontos_positivos": [
+        "Três dormitórios com camas convencionais",
+        "Ventiladores de teto e telas mosquiteiras",
+        "Relato de camas confortáveis e boa ventilação"
+      ],
+      "pontos_negativos": [
+        "Oitavo hóspede precisa dormir na sala, na configuração anunciada",
+        "Necessidade de levar cobertas e toalhas"
+      ],
+      "evidencias": [
+        "Texto complementar: quarto 1 casal e solteiro, quartos 2 e 3 casal, sala com sofá-cama",
+        "Descrição: lençóis fornecidos, hóspedes trazem cobertas e toalhas",
+        "Galeria: três dormitórios com camas e ventiladores",
+        "Comentário de novembro de 2024 elogia camas e ventilação"
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha interna equipada, com panelas e recursos para refeições completas, e o apoio externo facilitam a rotina coletiva. Dois banheiros, água quente, ducha, lavanderia e varal reduzem gargalos. Garagem e estacionamento na rua estão declarados, mas a capacidade interna para dois carros não foi explicitada.",
+      "pontos_positivos": [
+        "Cozinha completa, inclusive panela de pressão e micro-ondas",
+        "Dois banheiros, água quente e ducha externa",
+        "Lavanderia, máquina de lavar e varal",
+        "Estacionamento gratuito no local e na rua"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição e comodidades: utensílios, fogão, forno, água quente, lavanderia e garagem",
+        "Galeria: bancada de cozinha, área de preparo externa e dois banheiros",
+        "Comentário de novembro de 2024: equipada além do necessário"
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 8.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Piscina permanente, pátio amplo e área coberta de churrasqueira fornecem espaços complementares para o grupo, com mesas móveis, sombra e assentos externos. A casa é anunciada como exclusiva. O uso noturno do sofá-cama na sala pode retirar parte da flexibilidade interna, embora exista convivência externa coberta.",
+      "pontos_positivos": [
+        "Piscina privativa e quintal amplo",
+        "Churrasqueira com área de convivência coberta",
+        "Espreguiçadeiras, ombrelone, mesas e cadeiras",
+        "Uso exclusivo anunciado"
+      ],
+      "pontos_negativos": [
+        "Uma área social é convertida em dormitório à noite",
+        "Piscina não aquecida; motor com limite de duas horas ligado"
+      ],
+      "evidencias": [
+        "Galeria: piscina de alvenaria, área pavimentada extensa, cobertura e sala com sofás",
+        "Descrição: exclusividade, mobiliário externo e limite de funcionamento do motor",
+        "Comentário de novembro de 2024 elogia piscina e sala espaçosa"
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 9,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Ambientes de aparência organizada e revestimentos aparentemente íntegros são corroborados por vários relatos independentes, inclusive de janeiro e fevereiro de 2026, que descrevem limpeza impecável e organização. Não surgem problemas relevantes na amostra.",
+      "pontos_positivos": [
+        "Limpeza e organização repetidamente elogiadas",
+        "Pisos, quartos e banheiros aparentemente bem cuidados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: dormitórios, pisos e banheiros de aparência conservada",
+        "Comentários de janeiro de 2026, fevereiro de 2026, novembro de 2025 e janeiro de 2025 elogiam limpeza"
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 9,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "A entrega corresponde às fotos e descrição em múltiplos relatos; comunicação e check-in são consistentemente elogiados. A anfitriã explicita regras de piscina, fornecimento de roupas e solução para falta de gás, reforçando a transparência.",
+      "pontos_positivos": [
+        "Correspondência às fotos e à descrição corroborada",
+        "Comunicação rápida e suporte durante a estadia",
+        "Orientações operacionais explícitas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentários de janeiro de 2026 e novembro de 2025: correspondência às fotos",
+        "Comentário de janeiro de 2025: atendimento do início ao fim",
+        "Descrição: condições de uso da piscina, enxoval e reembolso de gás",
+        "Texto complementar: Superhost, 100% de resposta"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala e cozinha",
+      "Três quartos",
+      "Dois banheiros",
+      "Piscina",
+      "Área coberta de churrasqueira",
+      "Pátio e quintal"
+    ],
+    "observacoes": [
+      "A área externa pavimentada e coberta permite deslocamento e refeições junto à piscina.",
+      "Sala e cozinha têm espaços definidos; os três dormitórios exibem camas e ventiladores.",
+      "Piscina permanente com área de circulação e ampla área externa."
+    ],
+    "limitacoes": [
+      "Mosaico estreito, sem confirmação de dimensões, capacidade da garagem ou número de assentos simultâneos."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa voltada à permanência coletiva, com piscina, apoio para cozinhar e manutenção bem corroborada.",
+    "experiencia_esperada": "O grupo tende a aproveitar longos períodos na piscina e churrasqueira, com retorno à praia menos imediato e uma pessoa utilizando a sala para dormir.",
+    "principais_pontos_positivos": [
+      "Lazer externo diversificado e exclusivo",
+      "Cozinha e dois banheiros funcionais",
+      "Limpeza e atendimento fortemente corroborados"
+    ],
+    "principais_pontos_negativos": [
+      "Sofá-cama necessário para oito",
+      "Praia a 1,3 km",
+      "Enxoval parcialmente a cargo dos hóspedes"
+    ],
+    "diferenciais": [
+      "Área coberta próxima à piscina, com mobiliário de apoio e possibilidade de refeições externas"
+    ],
+    "divergencias": [
+      "Campo hospedes_max indica oito, cabeçalho permite doze mediante condições anunciadas para hóspedes adicionais."
+    ],
+    "pendencias": [
+      "Confirmar capacidade para dois carros",
+      "Confirmar se a taxa de hóspedes adicionais se aplica à consulta já precificada de oito",
+      "Consultar regras integrais"
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

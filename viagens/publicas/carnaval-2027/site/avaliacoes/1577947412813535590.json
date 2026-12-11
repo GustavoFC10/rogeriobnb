@@ -1,0 +1,182 @@
+{
+  "airbnb_id": "1577947412813535590",
+  "titulo": "Casa aconchegante e pé na areia.",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "inelegivel",
+    "motivos": [
+      "Texto complementar: consulta para oito hóspedes e 06 a 09/02/2027 exibe Estadia mínima é de 4 dias e Alterar datas. As três noites solicitadas não atendem ao requisito exibido.",
+      "Cabeçalho anuncia nove hóspedes; campo normalizado indica oito, ambos suficientes para o grupo.",
+      "Estacionamento gratuito anunciado, quantidade e cobertura de vagas não confirmadas. Check-in após 12h; checkout não capturado."
+    ],
+    "pendencias": [
+      "Confirmar eventual exceção à duração mínima, total para o período e capacidade de estacionar dois carros.",
+      "Confirmar checkout e regras integrais."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": null,
+    "por_pessoa_brl": null,
+    "origem": "desconhecido",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Relatos recorrentes situam a casa muito perto da praia e em bairro residencial tranquilo, o que favorece o ritmo de descanso. A distância do centro relatada pode implicar deslocamentos para serviços, porém faltam informações sobre comércio e caminho exato até o mar.",
+      "pontos_positivos": [
+        "Proximidade da praia corroborada",
+        "Entorno residencial tranquilo segundo hóspedes"
+      ],
+      "pontos_negativos": [
+        "Afastamento do centro relatado, com possível dependência de carro para alguns serviços (inferência)"
+      ],
+      "evidencias": [
+        "Descrição: casa de fundos para o mar, acesso à praia anunciado.",
+        "Comentários 1, 2, 4, 5, 7 e 8: proximidade do mar; comentários 7 e 8: tranquilidade.",
+        "Comentário 7: afastada do centro."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três dormitórios com camas e beliches visíveis possibilitam uma distribuição razoável dos oito, provavelmente sem ocupar a sala. Um hóspede relata casa arejada e ventilador em todos os quartos. A distribuição exata não foi fornecida e o total de camas diverge entre cabeçalho e descrição, o que impede afirmar a ocupação de cada quarto.",
+      "pontos_positivos": [
+        "Três quartos",
+        "Camas fixas e beliches visíveis",
+        "Ventilação favorável relatada"
+      ],
+      "pontos_negativos": [
+        "Beliches e quartos compartilhados limitam privacidade",
+        "Ar-condicionado não oferecido"
+      ],
+      "evidencias": [
+        "Galeria: três seções de quartos, com cama de casal e beliches; janelas visíveis.",
+        "Descrição: três quartos e nove camas; texto complementar: oito camas.",
+        "Comentário 8: casa arejada, todos os quartos com ventilador."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha compacta, com geladeira, micro-ondas, fogão anunciado e utensílios visíveis, é corroborada por hóspedes que encontraram os recursos necessários. Dois banheiros, ducha externa, água quente e varal apoiam a rotina. Bancadas parecem limitadas e falta confirmar se o estacionamento comporta os dois carros.",
+      "pontos_positivos": [
+        "Cozinha equipada segundo hóspedes",
+        "Dois banheiros, água quente, ducha externa e varal",
+        "Wi-Fi e estacionamento gratuito"
+      ],
+      "pontos_negativos": [
+        "Superfícies de preparo aparentemente limitadas",
+        "Máquina de lavar não oferecida"
+      ],
+      "evidencias": [
+        "Galeria: geladeira, micro-ondas, armários com panelas e dois banheiros.",
+        "Comodidades: fogão, água quente, varal, estacionamento gratuito.",
+        "Comentários 2 e 8: utensílios e cozinha equipada."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O quintal privativo gramado e o amplo corredor coberto com churrasqueira, mesas e cadeiras proporcionam alternativas de convivência para o grupo em dias de sol ou chuva. O jantar interno e a sala complementam a área externa, embora os assentos confortáveis internos aparentem ser menos generosos.",
+      "pontos_positivos": [
+        "Área coberta de churrasqueira com espaço de refeições",
+        "Quintal gramado privativo",
+        "Varanda, mesas e cadeiras internas e externas",
+        "Alternativas de permanência com chuva"
+      ],
+      "pontos_negativos": [
+        "Sala interna com poucos assentos confortáveis visíveis"
+      ],
+      "evidencias": [
+        "Galeria: pátio gramado, guarda-sol, área coberta longitudinal com mesa grande, cadeiras e churrasqueira; sala com sofás.",
+        "Comodidades: quintal e pátio privativos, área de jantar externa e churrasqueira.",
+        "Comentários 1, 5 e 8: espaço, jardim e churrasqueira favoráveis."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 8,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Apesar de acabamentos e louças de aparência antiga, a casa parece organizada e mantida. A limpeza é corroborada por relatos detalhados de vários meses, incluindo jardim bem cuidado e casa cheirosa. Não há evidência clara de problemas graves de manutenção.",
+      "pontos_positivos": [
+        "Limpeza e organização recorrentes nos relatos",
+        "Jardim bem cuidado segundo hóspede"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: pisos, paredes de madeira, louças antigas e quintal aparentemente cuidados.",
+        "Comentários 2, 4, 5, 7 e 8: limpeza e organização; comentário 8: casa cheirosa e jardim organizado."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 8.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "A descrição essencial é corroborada pelos hóspedes, que destacam comunicação rápida, estrutura conforme esperado e proximidade da praia. A divergência entre oito e nove camas precisa de esclarecimento, mas não há relato de falta de lugares ou descumprimento. A estadia mínima é exibida transparentemente.",
+      "pontos_positivos": [
+        "Comunicação ágil antes e durante a estadia",
+        "Relatos concretos de correspondência ao anunciado",
+        "Nove avaliações capturadas favoráveis"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentários 2, 4 e 8: atendimento e estrutura conforme informações.",
+        "Comentário 5: proximidade da praia conforme anúncio.",
+        "Texto complementar: Superhost, mínimo de quatro dias explicitado no quadro de reserva."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha",
+      "Área de jantar",
+      "Três quartos",
+      "Dois banheiros",
+      "Quintal",
+      "Varanda e churrasqueira coberta"
+    ],
+    "observacoes": [
+      "A área coberta longitudinal tem mesa e espaço de circulação, favorável a refeições de grupo.",
+      "Dormitórios de madeira com beliches e camas fixas.",
+      "Quintal gramado e varanda possibilitam permanência ao ar livre."
+    ],
+    "limitacoes": [
+      "Não se confirma o número de camas individuais e vagas pelo mosaico.",
+      "Trajeto ao mar não identificado com precisão."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa de praia com quintal privativo e estrutura coberta de convivência, em entorno descrito como tranquilo.",
+    "experiencia_esperada": "O grupo tende a alternar praia, churrasqueira e descanso no jardim, com três quartos e infraestrutura doméstica funcional.",
+    "principais_pontos_positivos": [
+      "Praia próxima e bairro tranquilo segundo relatos",
+      "Quintal e churrasqueira coberta",
+      "Cozinha equipada e limpeza corroborada"
+    ],
+    "principais_pontos_negativos": [
+      "Sem ar-condicionado anunciado",
+      "Cozinha com bancada aparentemente limitada"
+    ],
+    "diferenciais": [
+      "Área externa coberta e gramado privativo"
+    ],
+    "divergencias": [
+      "Descrição: nove camas; cabeçalho e campo estruturado: oito camas.",
+      "Cabeçalho: nove hóspedes; campo normalizado: oito, provavelmente ocupação consultada.",
+      "Descrição fala em fundos para o mar, destaque em frente ao mar; acesso exato não comprovado."
+    ],
+    "pendencias": [
+      "Confirmar distribuição das camas, estacionamento para dois carros, acesso à praia e comércio próximo.",
+      "Confirmar checkout e regras integrais."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

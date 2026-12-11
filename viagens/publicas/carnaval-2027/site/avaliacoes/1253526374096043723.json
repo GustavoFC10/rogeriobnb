@@ -1,0 +1,186 @@
+{
+  "airbnb_id": "1253526374096043723",
+  "titulo": "Casa em Shangrila",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta capturada para oito hóspedes, 06/02 a 09/02, total R$ 3.200 e botão Reservar.",
+      "Anúncio permite dez; duas vagas gratuitas declaradas.",
+      "Cancelamento gratuito antes de 05/02; horários de chegada e saída não capturados.",
+      "Total exibido sem discriminação de taxas; não há cobrança obrigatória adicional identificada."
+    ],
+    "pendencias": [
+      "Confirmar horários, regras integrais e eventuais cobranças não detalhadas."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 3200,
+    "por_pessoa_brl": 400,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A cerca de 1,5 km da praia e do centro, o imóvel permite caminhada, mas retornos frequentes com itens de praia são menos convenientes. Os dois carros tornam a rotina viável. Há relato histórico de ruas esburacadas, sem confirmação do estado atual.",
+      "pontos_positivos": [
+        "Praia e centro a distância administrável",
+        "Acesso ao entorno urbano de Pontal"
+      ],
+      "pontos_negativos": [
+        "Distância torna idas e voltas espontâneas menos práticas",
+        "Vias esburacadas relatadas em 2024"
+      ],
+      "evidencias": [
+        "Destaque do anúncio e comentário de janeiro de 2025: cerca de 1,5 km da praia e centro",
+        "Comentário de dezembro de 2024 sobre buracos nas vias"
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Quatro quartos e sete camas dão boa flexibilidade para oito pessoas; a galeria mostra camas convencionais e quartos claros. O calor é uma concessão concreta: hóspedes relatam que ventiladores não suprem totalmente a temperatura, inclusive em estadias de verão.",
+      "pontos_positivos": [
+        "Quatro dormitórios e sete camas",
+        "Ventiladores e camas convencionais",
+        "Relato de boa acomodação da família"
+      ],
+      "pontos_negativos": [
+        "Calor relatado, inclusive com ventiladores",
+        "Ar-condicionado indisponível"
+      ],
+      "evidencias": [
+        "Descrição e cabeçalho: quatro quartos, sete camas, dez hóspedes",
+        "Galeria: quartos com camas e janelas",
+        "Comentários de dezembro de 2025 e fevereiro de 2026 sobre calor e falta de ar-condicionado"
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha com fogão, geladeira, utensílios e pequenos eletrodomésticos permite cozinhar, embora a bancada e a circulação integrada pareçam modestas. Dois banheiros e duas vagas explicitadas são úteis. A água quente consta como não inclusa e houve episódio de vazamento sanitário com solução definitiva não comprovada.",
+      "pontos_positivos": [
+        "Duas vagas gratuitas",
+        "Dois banheiros e ducha externa",
+        "Cozinha equipada e casa térrea"
+      ],
+      "pontos_negativos": [
+        "Água quente anunciada como indisponível",
+        "Área de trabalho da cozinha aparentemente modesta",
+        "Vazamento sanitário histórico com impacto de uso"
+      ],
+      "evidencias": [
+        "Descrição: garagem para dois carros, utensílios e micro-ondas",
+        "Comodidades: água quente não inclusa, fogão, geladeira",
+        "Galeria: cozinha com balcão integrado à sala",
+        "Comentário de dezembro de 2024: vaso vazando após esvaziamento da fossa"
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A piscina de alvenaria e varanda coberta com churrasqueira e bancos permitem permanência prolongada e refeições ao ar livre. A sala interna é compacta. A presença do sobrado do proprietário e a câmera voltada à piscina, que já incomodou hóspedes, limitam a privacidade social; exclusividade precisa ser confirmada.",
+      "pontos_positivos": [
+        "Piscina ampla, sol e sombra em momentos distintos",
+        "Varanda coberta com bancos e mesas",
+        "Churrasqueira"
+      ],
+      "pontos_negativos": [
+        "Sala interna com sofá e espaço de reunião modestos",
+        "Sensação de vigilância relatada na piscina",
+        "Piscina fria em uma estadia"
+      ],
+      "evidencias": [
+        "Galeria: piscina de alvenaria, área pavimentada e varanda com mesas de madeira",
+        "Descrição: sobrado do proprietário nos fundos",
+        "Comentários de dezembro de 2025 e janeiro de 2025: piscina agradável e câmera causou desconforto",
+        "Comentário de dezembro de 2024: água da piscina muito gelada"
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 8.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "A galeria mostra superfícies revestidas e ambientes de aparência organizada. Vários hóspedes corroboram limpeza, inclusive roupas de cama. Não há evidências de sujeira recorrente ou deterioração visual relevante; o episódio de vazamento é tratado pela consequência funcional em infraestrutura.",
+      "pontos_positivos": [
+        "Limpeza consistentemente elogiada",
+        "Roupas de cama limpas em relato",
+        "Revestimentos e mobiliário aparentemente conservados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: pisos cerâmicos, piscina e banheiros",
+        "Comentários de janeiro de 2026, dezembro de 2025 e dezembro de 2024 sobre limpeza"
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O anúncio informa a existência do sobrado e a falta de ar-condicionado; hóspedes confirmam correspondência ao anunciado e atendimento receptivo. Mesmo diante de problema sanitário houve contato e intenção de resolver. Não há prova de omissão material ou descumprimento recorrente.",
+      "pontos_positivos": [
+        "Correspondência à descrição confirmada",
+        "Recepção prestativa e orientações",
+        "Câmeras externas e sobrado declarados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentário de fevereiro de 2026: tudo como anunciado",
+        "Comentários de novembro de 2024 e janeiro de 2025: anfitriões prestativos",
+        "Texto complementar: 100% de resposta, até uma hora",
+        "Descrição: sobrado do proprietário"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Varanda e churrasqueira",
+      "Piscina e pátio",
+      "Cozinha e sala integradas",
+      "Quartos",
+      "Banheiros"
+    ],
+    "observacoes": [
+      "Piscina permanente com espaço pavimentado e varanda próxima.",
+      "Cozinha integrada tem bancada de apoio, porém sala de estar tem poucos assentos visíveis.",
+      "Dormitórios com camas comuns e armários; ambientes com janelas."
+    ],
+    "limitacoes": [
+      "Não é possível confirmar distribuição individual das sete camas, separação exata do sobrado, abrangência das câmeras ou funcionamento hidráulico."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa térrea com boa piscina e quartos suficientes, com calor documentado e ressalvas de privacidade.",
+    "experiencia_esperada": "A área externa favorece o grupo durante o dia, mas o calor no interior, o acesso à praia menos imediato e a vigilância na piscina podem exigir concessões.",
+    "principais_pontos_positivos": [
+      "Piscina e área coberta",
+      "Quatro quartos",
+      "Duas vagas e boa recepção"
+    ],
+    "principais_pontos_negativos": [
+      "Calor interno relatado",
+      "Privacidade reduzida na piscina segundo relato",
+      "Água quente não oferecida"
+    ],
+    "diferenciais": [
+      "Piscina com sol pela manhã e sombra à tarde"
+    ],
+    "divergencias": [
+      "Campo hospedes_max registra oito; descrição e cabeçalho registram dez, ambos suficientes."
+    ],
+    "pendencias": [
+      "Confirmar exclusividade da piscina e circulação do sobrado",
+      "Confirmar reparo sanitário e condição de água quente",
+      "Confirmar roupas de cama/banho e horários",
+      "Consultar regras integrais"
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

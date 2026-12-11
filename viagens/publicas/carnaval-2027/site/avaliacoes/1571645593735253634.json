@@ -1,0 +1,174 @@
+{
+  "airbnb_id": "1571645593735253634",
+  "titulo": "Casa de praia com piscina",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta de três noites para oito pessoas, 06 a 09/02/2027, total R$ 1.980 e botão Reservar; capacidade anunciada oito.",
+      "Total abaixo de R$ 3.600, sem taxa obrigatória externa quantificada na captura.",
+      "Estacionamento gratuito no local anunciado, área frontal de brita visível.",
+      "Check-in entre 14h e 19h, checkout antes de 11h; cancelamento gratuito antes de 07/01, parcial antes de 30/01."
+    ],
+    "pendencias": [
+      "Confirmar duas vagas, detalhamento do total e regras completas."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1980,
+    "por_pessoa_brl": 247.5,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Há acesso à praia anunciado e relato de proximidade relativa, mas o destaque menciona deslocamento de carro até Barra do Saí-Mirim. Sem distância à praia mais próxima e sem dados de comércio, a conveniência das idas e voltas permanece pouco definida.",
+      "pontos_positivos": [
+        "Acesso à praia anunciado",
+        "Hóspede confirma proximidade relativa do mar"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: Itapoá, acesso à praia e Barra do Saí-Mirim a curta distância de carro.",
+        "Comentário de janeiro de 2026: relativamente perto do mar."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Dois quartos e cinco camas declaradas podem atender oito, mas as fotos mostram arranjo com cama de casal, camas menores e pelo menos um colchão sem estrutura claramente identificável. Não é possível confirmar a distribuição completa nem se todos terão cama fixa; ventiladores são anunciados.",
+      "pontos_positivos": [
+        "Dois quartos separados",
+        "Ventiladores portáteis anunciados",
+        "Relatos de conforto geral"
+      ],
+      "pontos_negativos": [
+        "Privacidade limitada a dois quartos",
+        "Possível necessidade de colchão adicional, a confirmar"
+      ],
+      "evidencias": [
+        "Cabeçalho: oito hóspedes, dois quartos e cinco camas.",
+        "Galeria: quarto 1 com cama de casal aparente; quarto 2 com camas/colchões e janela.",
+        "Comodidades: ventiladores portáteis, ar-condicionado não oferecido."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha com ilha, fogão, armários, geladeira e bancada integra bem o preparo de refeições. Dois banheiros declarados, ducha externa, lavanderia e casa térrea favorecem o uso coletivo. A água quente aparece como indisponível e a segunda instalação sanitária não é documentada por completo nas fotos.",
+      "pontos_positivos": [
+        "Boa superfície de preparo e fogão com forno",
+        "Dois banheiros declarados",
+        "Máquina de lavar, ducha externa e Wi-Fi",
+        "Estacionamento no local"
+      ],
+      "pontos_negativos": [
+        "Água quente indicada como não oferecida"
+      ],
+      "evidencias": [
+        "Galeria: cooktop em bancada, geladeira, armários e banheiro; porta do quarto 1 com acesso aparente a outro banheiro.",
+        "Comodidades: fogão, forno, máquina de lavar, estacionamento, ducha externa; água quente indisponível."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A mesa ampla junto à cozinha e a abertura de vidro para a piscina tornam a área social integrada e convidativa para refeições e descanso. Há sofá e churrasco externo anunciado; a cobertura e a capacidade efetiva de assentos de lazer para todos não estão totalmente demonstradas.",
+      "pontos_positivos": [
+        "Mesa coletiva integrada à cozinha",
+        "Piscina com acesso visual direto da sala",
+        "Área de churrasco e refeições externas anunciadas",
+        "Piscina muito elogiada"
+      ],
+      "pontos_negativos": [
+        "Assentos de descanso internos aparentemente limitados para oito"
+      ],
+      "evidencias": [
+        "Galeria: mesa retangular com várias cadeiras, sofá, portas de vidro para piscina e fachada.",
+        "Destaques: churrasco externo e área de refeições.",
+        "Dois comentários de janeiro de 2026 elogiam piscina."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 8.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Acabamentos e móveis parecem bem conservados, e comentários descrevem higiene cuidadosa, inclusive lençóis e toalhas, além de organização e manutenção. Há evidência concreta de cuidado acima do básico, embora não se trate de inspeção atual.",
+      "pontos_positivos": [
+        "Limpeza e organização muito elogiadas",
+        "Roupas de cama e banho elogiadas por hóspede",
+        "Revestimentos e móveis aparentemente conservados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentário de abril de 2026 relata casa impecável, roupa de cama e toalhas cheirosas.",
+        "Comentários de janeiro de 2026 destacam limpeza e cuidado.",
+        "Galeria: banheiro, piso e armários aparentemente íntegros."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 8.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Os seis relatos capturados descrevem entrega satisfatória, atendimento proativo, orientações constantes e flexibilidade de horários em uma ocasião. A descrição é curta, mas as evidências de execução são consistentes, sem divergência material demonstrada.",
+      "pontos_positivos": [
+        "Entrega conforme anunciado",
+        "Anfitriã proativa e prestativa",
+        "Orientações e flexibilidade relatadas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentário de janeiro de 2026 afirma que tudo correspondia ao anúncio e descreve acompanhamento da anfitriã.",
+        "Outros comentários de janeiro e abril de 2026 relatam assistência rápida e atenção.",
+        "Texto complementar: seis avaliações e resposta em poucas horas."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Cozinha",
+      "Área de jantar e estar integrada",
+      "Dois quartos",
+      "Banheiro completo",
+      "Piscina",
+      "Pátio/fachada"
+    ],
+    "observacoes": [
+      "Mesa ampla e abertura para piscina favorecem refeições e interação.",
+      "Cozinha com ilha permite mais superfície de trabalho.",
+      "Um dos quartos mostra colchões/camas de arranjo pouco claro."
+    ],
+    "limitacoes": [
+      "Foto da piscina é predominantemente um close da água; tamanho e área de apoio pouco visíveis.",
+      "Segundo banheiro, churrasqueira, capacidade de assentos, duas vagas e distribuição de cinco camas não estão plenamente demonstrados."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa térrea com integração social e piscina, bem cuidada segundo hóspedes; distribuição de descanso requer confirmação.",
+    "experiencia_esperada": "Boa base para refeições, piscina e conversas, com possível necessidade de carro para alguns acessos à praia e acomodação concentrada em dois quartos.",
+    "principais_pontos_positivos": [
+      "Piscina elogiada",
+      "Cozinha integrada com mesa ampla",
+      "Limpeza e atendimento bem corroborados"
+    ],
+    "principais_pontos_negativos": [
+      "Privacidade limitada dos dormitórios",
+      "Água quente listada como indisponível"
+    ],
+    "diferenciais": [
+      "Integração visual entre sala de jantar e piscina"
+    ],
+    "divergencias": [],
+    "pendencias": [
+      "Confirmar distância real à praia e comércio, arranjo das cinco camas, água quente, dois carros, área de churrasco e regras."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}
