@@ -1,0 +1,184 @@
+{
+  "airbnb_id": "1565492375945664764",
+  "titulo": "Casa para temporada e feriado em matinhos PR",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Quadro de reserva capturado: 06/02/2027 a 09/02/2027. oito hóspedes. três noites. total de R$ 1.369,00",
+      "Oferta exibida e botão Reservar habilitado; capacidade anunciada comporta oito hóspedes.",
+      "Total exibido abaixo do teto de R$ 3.600; nenhuma cobrança obrigatória adicional quantificada na captura.",
+      "Estacionamento gratuito anunciado; quantidade de vagas não informada.",
+      "Cancelamento gratuito antes de 05/02/2027; reembolso parcial se cancelado antes do check-in em 06/02/2027.",
+      "Check-in flexível segundo texto complementar; levar itens de uso pessoal; piscina não permitida."
+    ],
+    "pendencias": [
+      "Revalidar disponibilidade e total no fechamento; composição das taxas não discriminada na captura.",
+      "Consultar regras integrais não capturadas.",
+      "Confirmar duas vagas e horário de checkout."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1369,
+    "por_pessoa_brl": 171.125,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A praia fica a 900 metros segundo a descrição, coerentes com os cerca de 15 minutos indicados. É viável caminhar, com alguma fricção para retornos repetidos; não há evidência específica sobre comércio ou qualidade do percurso.",
+      "pontos_positivos": [
+        "Praia alcançável a pé",
+        "Relato favorável ao descanso no local"
+      ],
+      "pontos_negativos": [
+        "Caminhada de 900 m para cada ida à praia"
+      ],
+      "evidencias": [
+        "Descrição: 900 metros da praia.",
+        "Texto complementar: Matinhos, Paraná; 15 minutos a pé.",
+        "Comentário de janeiro de 2026: lugar aconchegante para descansar."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "As fotos mostram camas largas, camas estreitas e beliche em ambientes distintos, oferecendo uma configuração potencialmente funcional. Ventiladores e janelas ajudam, mas não se consegue reconstruir com segurança a distribuição: o cabeçalho indica dois quartos, enquanto a descrição afirma três.",
+      "pontos_positivos": [
+        "Variedade de camas e beliche",
+        "Janelas e ventiladores visíveis"
+      ],
+      "pontos_negativos": [
+        "Alguns dormitórios apresentam passagem reduzida entre camas"
+      ],
+      "evidencias": [
+        "Galeria: quarto amarelo com cama e beliche, quarto com cama larga e ventilador, ambiente com camas estreitas.",
+        "Texto complementar: 2 quartos e 6 camas; descrição integral: 3 quartos, casa arejada.",
+        "Comodidades: ar-condicionado não oferecido."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha parece estreita, com bancada e fogão suficientes para preparos básicos, mas pouco espaço simultâneo. Há dois banheiros declarados, estacionamento gratuito e Wi-Fi; não há confirmação visual dos banheiros e a água quente é indicada como indisponível. O relato de abastecimento regular é útil.",
+      "pontos_positivos": [
+        "Dois banheiros declarados",
+        "Estacionamento gratuito e Wi-Fi",
+        "Relato de água disponível durante a estadia"
+      ],
+      "pontos_negativos": [
+        "Cozinha com área de trabalho aparentemente limitada",
+        "Água quente e itens básicos não oferecidos"
+      ],
+      "evidencias": [
+        "Galeria: cozinha linear com pia, fogão e bancada curta; corredor estreito.",
+        "Comodidades: estacionamento, Wi-Fi; ausência de água quente e máquina de lavar.",
+        "Comentário de janeiro de 2026: água disponível todos os dias."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O espaço social comprido com mesa, cadeiras e sofá permite refeições e conversa, mas a organização fragmentada e estreita não demonstra acomodar os oito juntos de forma confortável. A churrasqueira acrescenta opção de lazer, embora sua área de uso não esteja bem documentada.",
+      "pontos_positivos": [
+        "Mesa e cadeiras em área interna",
+        "Churrasqueira declarada",
+        "Sala com ventilador e sofá"
+      ],
+      "pontos_negativos": [
+        "Assentos dispersos e ambiente social estreito",
+        "Descrição proíbe piscina"
+      ],
+      "evidencias": [
+        "Galeria: sala comprida com mesas, cadeiras e sofá vermelho, ventilador de parede; estrutura de alvenaria junto à área de refeições.",
+        "Descrição: não é permitido piscina.",
+        "Comodidades: churrasqueira e TV."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O imóvel parece utilizável, com móveis e revestimentos simples, mas há desgaste visível em alguns móveis e acabamentos. Não há relato específico de higiene nem evidência visual inequívoca de mofo ou problema grave.",
+      "pontos_positivos": [
+        "Pisos revestidos e ambientes aparentemente utilizáveis"
+      ],
+      "pontos_negativos": [
+        "Desgaste aparente de mobiliário e acabamentos"
+      ],
+      "evidencias": [
+        "Galeria: cômoda, estruturas das camas, sofá e cozinha de acabamento básico.",
+        "Comentário de janeiro de 2026 não relata problemas de manutenção ou higiene."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O único hóspede confirma atendimento ágil e abastecimento de água, e a anfitriã anuncia alta responsividade. A descrição e o cabeçalho divergem quanto ao número de quartos, questão relevante para saber o que será entregue.",
+      "pontos_positivos": [
+        "Atendimento rápido relatado",
+        "Resposta anunciada em até uma hora"
+      ],
+      "pontos_negativos": [
+        "Divergência de dois versus três quartos"
+      ],
+      "evidencias": [
+        "Descrição integral: 3 quartos; cabeçalho: 2 quartos.",
+        "Comentário de janeiro de 2026: Ozelia atenciosa e respondia rápido.",
+        "Perfil: taxa de resposta 100%."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala/área de refeições",
+      "Cozinha",
+      "Dormitórios com camas e beliche",
+      "Corredor"
+    ],
+    "observacoes": [
+      "Ambiente social longitudinal com assentos distribuídos e pouca integração confortável.",
+      "Dormitórios com janelas, ventiladores e múltiplas camas; parte da galeria repete ângulos.",
+      "A cozinha possui bancada estreita e fogão."
+    ],
+    "limitacoes": [
+      "Mosaico sem divisão confiável de quartos; não comprova o total de dormitórios.",
+      "Banheiros e estacionamento não documentados claramente.",
+      "O JSON informa zero fotos individuais capturadas, mas a galeria anexa foi efetivamente examinada."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa funcional de perfil básico, com churrasqueira e configuração de camas a esclarecer; convivência mais limitada pela disposição dos espaços.",
+    "experiencia_esperada": "Pode funcionar como base para praia e refeições simples, com menos conforto para permanecer todo o grupo reunido por longos períodos.",
+    "principais_pontos_positivos": [
+      "Praia a distância caminhável",
+      "Atendimento bem relatado",
+      "Dois banheiros declarados"
+    ],
+    "principais_pontos_negativos": [
+      "Ambientes sociais estreitos",
+      "Água quente não oferecida",
+      "Distribuição dos quartos contraditória"
+    ],
+    "diferenciais": [
+      "Churrasqueira e atendimento responsivo"
+    ],
+    "divergencias": [
+      "Descrição informa três quartos, cabeçalho informa dois."
+    ],
+    "pendencias": [
+      "Confirmar quartos, camas, banheiros e água quente",
+      "Confirmar duas vagas e área da churrasqueira",
+      "Confirmar itens pessoais necessários e horários de saída"
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

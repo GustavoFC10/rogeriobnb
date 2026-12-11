@@ -1,0 +1,174 @@
+{
+  "airbnb_id": "1563720834038556787",
+  "titulo": "Casa Guaratuba - Balneário Coroados",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta exibida para 06–09/02/2027, oito hóspedes, três noites, total de R$ 1.950; botão Reservar habilitado.",
+      "Capacidade anunciada de oito hóspedes; nenhuma incompatibilidade comprovada com o uso normal.",
+      "Estacionamento gratuito no local, sem quantidade de vagas informada.",
+      "Check-in após 15h; cancelamento gratuito antes de 05/02."
+    ],
+    "pendencias": [
+      "Confirmar duas vagas e horário de checkout; regras integrais não capturadas.",
+      "Detalhamento de taxas não capturado; não há cobrança obrigatória adicional identificada."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1950,
+    "por_pessoa_brl": 243.75,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O acesso à Barra do Saí-Mirim é declarado, mas a caminhada de cerca de meia hora torna idas e voltas frequentes menos convenientes. Os carros ajudam; serviços e trajetos específicos não estão documentados.",
+      "pontos_positivos": [
+        "Acesso declarado à praia"
+      ],
+      "pontos_negativos": [
+        "Caminhada relativamente longa para retornos durante o dia"
+      ],
+      "evidencias": [
+        "Destaque e texto complementar: aproximadamente 30 minutos a pé da Praia da Barra do Saí-Mirim.",
+        "Galeria: rua residencial fotografada, sem elementos suficientes para avaliar serviços ou movimento."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Três quartos e seis camas declarados sugerem distribuição razoável, mas só um dormitório com cama de casal é identificável. Não é possível confirmar se os oito dormem sem improvisações; não há ar-condicionado anunciado e faltam evidências de ventilação suficiente.",
+      "pontos_positivos": [
+        "Três dormitórios declarados",
+        "Cama fixa visível"
+      ],
+      "pontos_negativos": [
+        "Ausência declarada de ar-condicionado; conforto térmico não demonstrado"
+      ],
+      "evidencias": [
+        "Capacidade: 3 quartos, 6 camas, 8 hóspedes.",
+        "Galeria, Quarto: cama de casal junto a janela com cortina e acesso aparente a banheiro.",
+        "Comodidades indisponíveis: ar-condicionado."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha doméstica com geladeira, fogão e pia permite preparar refeições, embora a bancada interna pareça limitada. Dois banheiros declarados e chuveiro externo aliviam a rotina pós-praia. A passagem lateral oferece possível acesso veicular, mas duas vagas e água quente precisam ser esclarecidas.",
+      "pontos_positivos": [
+        "Cozinha equipada com itens essenciais visíveis",
+        "Dois banheiros declarados, chuveiro externo e Wi-Fi",
+        "Estacionamento gratuito anunciado"
+      ],
+      "pontos_negativos": [
+        "Bancada interna aparentemente reduzida",
+        "Água quente indicada como indisponível"
+      ],
+      "evidencias": [
+        "Galeria, Cozinha completa: geladeira, fogão e armário com pia.",
+        "Galeria, Banheiros 1 e 2: imagens muito semelhantes, sem confirmação visual de dois ambientes distintos.",
+        "Comodidades e texto complementar: estacionamento, Wi-Fi, chuveiro externo; água quente indisponível."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O pátio com churrasqueira coberta e balcão oferece um núcleo agradável para conversar e comer, inclusive com alguma proteção climática. Sala com sofá de canto e mesas simples ajudam, mas não se comprova acomodação simultânea confortável dos oito em um único espaço.",
+      "pontos_positivos": [
+        "Churrasqueira integrada a balcão coberto",
+        "Pátio e opções de refeições internas e externas",
+        "TV anunciada"
+      ],
+      "pontos_negativos": [
+        "Poucos assentos visíveis junto ao balcão; sala com um sofá de canto"
+      ],
+      "evidencias": [
+        "Galeria, Cozinha completa e Exterior: churrasqueira, bancada, banquetas e pátio.",
+        "Galeria, Área de jantar: mesas e cadeiras; Sala de estar: sofá de canto."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Revestimentos e instalações aparentam funcionalidade, com aspecto simples e sem sinais graves discerníveis. A cozinha e a área de churrasco parecem razoavelmente cuidadas, mas o único comentário não trata especificamente de higiene.",
+      "pontos_positivos": [
+        "Área de churrasqueira com revestimentos aparentemente íntegros",
+        "Banheiro e cozinha com superfícies visualmente conservadas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: pisos, bancada, revestimentos e móveis em estado aparentemente utilizável.",
+        "Comentário de janeiro de 2026: casa aconchegante, sem relato específico de limpeza."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A avaliação disponível relata atendimento atencioso e experiência positiva, corroborada por indicadores de resposta. O anúncio é sucinto e a correspondência da distribuição dos quartos não é verificável, o que limita a confirmação do cumprimento integral sem demonstrar falha.",
+      "pontos_positivos": [
+        "Relato de anfitrião atencioso",
+        "Resposta anunciada de 100% em poucas horas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentário de janeiro de 2026: dono atencioso e casa aconchegante.",
+        "Texto complementar: um ano de hospedagem, resposta de 100% em poucas horas."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala",
+      "Cozinha",
+      "Área de jantar",
+      "Um dormitório identificável",
+      "Banheiro(s)",
+      "Pátio com churrasqueira",
+      "Entrada e rua"
+    ],
+    "observacoes": [
+      "Área de churrasqueira com bancada e banquetas, parcialmente protegida por cobertura.",
+      "Cozinha interna compacta e sala de estar simples.",
+      "Passagem pavimentada lateral e portão frontal."
+    ],
+    "limitacoes": [
+      "Apenas um dos três quartos é claramente mostrado.",
+      "As duas seções de banheiro apresentam imagens quase idênticas; não confirmam dois banheiros independentes.",
+      "Não há comprovação visual de duas vagas ou qualidade dos colchões."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa de praia simples com área de churrasco convidativa e estrutura doméstica básica.",
+    "experiencia_esperada": "Adequada para alternar praia e refeições em casa, com deslocamentos mais longos a pé e algumas incertezas sobre a acomodação completa dos oito.",
+    "principais_pontos_positivos": [
+      "Pátio coberto com churrasqueira",
+      "Dois banheiros e três quartos declarados",
+      "Cozinha funcional"
+    ],
+    "principais_pontos_negativos": [
+      "Praia a cerca de 30 minutos a pé",
+      "Ausência declarada de ar-condicionado e água quente"
+    ],
+    "diferenciais": [
+      "Área de churrasco com balcão"
+    ],
+    "divergencias": [
+      "Galeria mostra apenas um quarto e imagens de banheiro muito semelhantes; cobertura visual não confirma toda a capacidade anunciada."
+    ],
+    "pendencias": [
+      "Distribuição das camas, ventilação dos dormitórios, funcionamento dos chuveiros e duas vagas.",
+      "Checkout e regras completas."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

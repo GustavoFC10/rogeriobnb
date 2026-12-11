@@ -1,0 +1,184 @@
+{
+  "airbnb_id": "1619149556122722081",
+  "titulo": "Melhor balneário Shangrilá.",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Quadro de reserva capturado: 06/02/2027 a 09/02/2027. oito hóspedes. três noites. total de R$ 2.900,00",
+      "Oferta exibida e botão Reservar habilitado; capacidade anunciada comporta oito hóspedes.",
+      "Total exibido abaixo do teto de R$ 3.600; nenhuma cobrança obrigatória adicional quantificada na captura.",
+      "Garagem gratuita para três carros declarada; cobertura lateral visível, disposição exata não comprovada.",
+      "Cancelamento gratuito antes de 05/02/2027; reembolso parcial se cancelado antes do check-in em 06/02/2027.",
+      "Check-in das 08:00 às 11:00; checkout antes de 11:00."
+    ],
+    "pendencias": [
+      "Revalidar disponibilidade e total no fechamento; composição das taxas não discriminada na captura.",
+      "Consultar regras integrais não capturadas.",
+      "Organizar chegada dentro da janela de check-in."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2900,
+    "por_pessoa_brl": 362.5,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A localização declarada em Shangrilá e a praça a cinco minutos sugerem alguma conveniência para passeios próximos, com acesso à praia anunciado. Sem distância até a areia ou comércio documentado, não é possível afirmar facilidade nas idas e voltas.",
+      "pontos_positivos": [
+        "Acesso à praia anunciado",
+        "Praça da Alvorada próxima segundo destaque"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: Pontal do Paraná, Balneário Shangrilá.",
+        "Destaques: Praça da Alvorada a cerca de cinco minutos a pé e acesso à praia."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Três quartos e dez camas são anunciados, mas a galeria mostra somente um conjunto de cama larga sob estrutura elevada e duas camas estreitas em outro ambiente, sem comprovar todos os lugares. A disposição observada ocupa boa parte dos quartos. A climatização é contraditória: descrição inclui ar-condicionado, lista o exclui, e há unidade externa visível.",
+      "pontos_positivos": [
+        "Três quartos e múltiplas camas declarados",
+        "Camas convencionais e estrutura tipo beliche observadas"
+      ],
+      "pontos_negativos": [
+        "Circulação limitada junto às camas observadas"
+      ],
+      "evidencias": [
+        "Descrição: três quartos, ar-condicionado e capacidade de 8 a 10 pessoas.",
+        "Cabeçalho: dez camas; galeria: cama larga sob cama elevada e duas camas estreitas.",
+        "Comodidades: ar-condicionado indisponível; fachada mostra unidade externa, sem comprovar funcionamento."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha com armários e fogões visíveis parece utilizável, mas a bancada é compacta para vários preparos simultâneos. Dois banheiros e chuveiro externo são anunciados, assim como três vagas, que resolvem em princípio a logística dos carros. Água quente e itens básicos constam como indisponíveis; os banheiros não foram fotografados.",
+      "pontos_positivos": [
+        "Garagem declarada para três carros",
+        "Dois banheiros e chuveiro externo declarados",
+        "Cozinha equipada com armários e fogões visíveis",
+        "Wi-Fi anunciado"
+      ],
+      "pontos_negativos": [
+        "Bancada de preparo aparentemente compacta",
+        "Água quente e itens básicos não oferecidos"
+      ],
+      "evidencias": [
+        "Descrição: garagem para três carros, dois banheiros e Wi-Fi.",
+        "Galeria: acesso coberto com carro, cozinha com dois aparelhos de cocção aparentes e armários.",
+        "Comodidades: chuveiro externo; água quente e itens básicos indisponíveis."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A sala oferece sofás e mesa de centro, mas não demonstra assentos confortáveis para oito nem mesa coletiva. O pátio e a cobertura lateral podem ampliar a convivência, e a churrasqueira anunciada oferece outra atividade, porém a galeria não comprova a configuração de uso social desses espaços.",
+      "pontos_positivos": [
+        "Sala com vários assentos",
+        "Pátio e área externa coberta",
+        "Churrasqueira declarada"
+      ],
+      "pontos_negativos": [
+        "Sala com capacidade de reunião aparentemente limitada"
+      ],
+      "evidencias": [
+        "Galeria: sofás, poltrona, mesa de centro, pátio com trecho de gramado e cobertura lateral.",
+        "Descrição: cozinha conjugada com sala e churrasqueira.",
+        "Destaques: pátio e churrasqueira."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Há desgaste aparente em paredes externas e em superfícies de dormir, incluindo um colchão estreito com marcas visíveis. Isso recomenda cautela sobre a manutenção, sem permitir diagnosticar sujeira, mofo ou condição interna do colchão.",
+      "pontos_positivos": [
+        "Armários e piso da cozinha aparentemente utilizáveis"
+      ],
+      "pontos_negativos": [
+        "Marcas de desgaste em colchão e parede externa"
+      ],
+      "evidencias": [
+        "Galeria: colchão estreito com marcas, parede lateral externa escurecida, estofados e pisos simples.",
+        "Não há comentários de hóspedes."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A descrição promete ar-condicionado, porém a lista de comodidades o indica indisponível. A unidade externa vista na fachada não resolve a discrepância sobre uso efetivo. A comunicação anunciada é favorável, mas falta histórico do imóvel; a nota decorre da contradição material, não da falta de avaliações.",
+      "pontos_positivos": [
+        "Garagem e estrutura de cozinha coerentes com o que se vê",
+        "Taxa de resposta anunciada de 100%"
+      ],
+      "pontos_negativos": [
+        "Informação contraditória sobre ar-condicionado"
+      ],
+      "evidencias": [
+        "Descrição integral: ar condicionado.",
+        "Comodidades: ar-condicionado não oferecido.",
+        "Galeria: unidade externa na fachada.",
+        "Perfil: 100% de resposta, em até um dia; anúncio sem avaliações."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Fachada e pátio",
+      "Acesso coberto para carro",
+      "Sala",
+      "Cozinha",
+      "Dois ambientes de dormir fotografados"
+    ],
+    "observacoes": [
+      "A fachada mostra cobertura lateral e espaço aberto; a capacidade para três veículos vem da descrição.",
+      "A cozinha tem armários, pia e fogões, mas bancada compacta.",
+      "A galeria mostra somente parte da acomodação prometida e colchões com marcas."
+    ],
+    "limitacoes": [
+      "Seis fotografias, sem banheiros, terceiro quarto ou churrasqueira claramente documentados.",
+      "Não permite verificar todas as dez camas nem funcionamento do ar-condicionado."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa com estacionamento bem dimensionado no anúncio e três quartos declarados, mas galeria curta e informações contraditórias de climatização.",
+    "experiencia_esperada": "Pode atender à rotina de praia e refeições, com necessidade de esclarecer a configuração de descanso e de lazer antes da reserva.",
+    "principais_pontos_positivos": [
+      "Três vagas declaradas",
+      "Dois banheiros declarados",
+      "Churrasqueira e pátio anunciados"
+    ],
+    "principais_pontos_negativos": [
+      "Climatização contraditória",
+      "Desgaste aparente em superfícies de dormir",
+      "Convivência dos oito pouco demonstrada"
+    ],
+    "diferenciais": [
+      "Garagem para três carros declarada"
+    ],
+    "divergencias": [
+      "Descrição promete ar-condicionado; comodidades indicam indisponibilidade.",
+      "Campo normalizado indica oito hóspedes, cabeçalho e descrição informam até dez; oito são admitidos em ambos."
+    ],
+    "pendencias": [
+      "Confirmar camas e terceiro dormitório",
+      "Confirmar ar-condicionado, água quente e condições dos colchões",
+      "Confirmar estrutura da churrasqueira e localização da praia",
+      "Verificar se há mesa para refeições coletivas"
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

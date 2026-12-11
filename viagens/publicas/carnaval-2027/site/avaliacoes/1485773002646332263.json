@@ -1,0 +1,179 @@
+{
+  "airbnb_id": "1485773002646332263",
+  "titulo": "Casa",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Quadro de reserva capturado: 06/02/2027 a 09/02/2027. oito hóspedes. três noites. total de R$ 1.450,00",
+      "Oferta exibida e botão Reservar habilitado; capacidade anunciada comporta oito hóspedes.",
+      "Total exibido abaixo do teto de R$ 3.600; nenhuma cobrança obrigatória adicional quantificada na captura.",
+      "Estacionamento gratuito anunciado; número de vagas não informado.",
+      "Cancelamento gratuito antes de 05/02/2027; reembolso parcial se cancelado antes do check-in em 06/02/2027."
+    ],
+    "pendencias": [
+      "Revalidar disponibilidade e total no fechamento; composição das taxas não discriminada na captura.",
+      "Consultar regras integrais não capturadas.",
+      "Confirmar duas vagas e horários de entrada e saída."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1450,
+    "por_pessoa_brl": 181.25,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "A identificação de Pontal do Paraná e a referência ao parque marinho não estabelecem a distância até uma praia acessível nem a logística de serviços. Não há base mínima para qualificar a conveniência cotidiana.",
+      "pontos_positivos": [
+        "Localização declarada em Pontal do Paraná"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: Pontal do Paraná; destaque menciona Parque Nacional Marinho das Ilhas dos Currais a cerca de 20 minutos a pé, sem especificar ponto de acesso.",
+        "Localização estruturada: distância da praia e serviços ausentes."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três quartos permitem separar melhor os oito, mas cinco camas exigem compartilhamento e a composição exata não aparece integralmente. As imagens mostram dormitórios simples, com cortinas e camas de casal e estreitas; a passagem parece justa em alguns pontos.",
+      "pontos_positivos": [
+        "Três dormitórios separados",
+        "Cortinas nos quartos e camas convencionais"
+      ],
+      "pontos_negativos": [
+        "Circulação justa junto às camas em parte dos quartos"
+      ],
+      "evidencias": [
+        "Capacidade e texto complementar: três quartos, cinco camas.",
+        "Galeria: quarto 1 com duas cabeceiras, quarto 2 com cama larga, quarto 3 com camas lado a lado.",
+        "Comodidades: ar-condicionado não oferecido."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha linear dispõe de bancada extensa, e os dois banheiros fotografados favorecem a divisão da rotina. Há estacionamento e Wi-Fi declarados. A ausência anunciada de água quente e itens básicos reduz a comodidade, e o inventário de equipamentos e vagas não está esclarecido.",
+      "pontos_positivos": [
+        "Bancada extensa para preparar refeições",
+        "Dois banheiros fotografados",
+        "Estacionamento gratuito e Wi-Fi"
+      ],
+      "pontos_negativos": [
+        "Água quente e itens básicos indicados como não oferecidos",
+        "Máquina de lavar não oferecida"
+      ],
+      "evidencias": [
+        "Galeria: cozinha comprida com bancada e pia; dois banheiros com revestimentos e lavatórios.",
+        "Comodidades: cozinha, estacionamento gratuito, Wi-Fi; água quente, itens básicos e máquina de lavar indisponíveis."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A sala de TV se conecta a uma área coberta maior com sofás, poltronas, mesa e churrasqueira de alvenaria. A separação de zonas de descanso e refeições permite convivência simultânea, inclusive na chuva, embora os assentos e a mesa não demonstrem conforto para todos juntos numa única configuração.",
+      "pontos_positivos": [
+        "Área coberta ampla com churrasqueira e mesa",
+        "Sala de TV separada",
+        "Múltiplas opções de assentos",
+        "Quintal murado declarado"
+      ],
+      "pontos_negativos": [
+        "Mesa e assentos distribuídos por espaços, sem garantia de oito lugares juntos"
+      ],
+      "evidencias": [
+        "Galeria: sala de TV, área coberta com sofá e poltronas, churrasqueira com bancada e mesa de madeira.",
+        "Descrição integral: casa grande, quintal murado e área coberta de churrasqueira."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O piso e os revestimentos aparentam condição utilizável, com móveis tradicionais e colchões fotografados sem roupa de cama. Não se identifica dano grave, mas há sinais de uso nos acabamentos e não existem relatos de limpeza para corroborar um padrão superior.",
+      "pontos_positivos": [
+        "Revestimentos aparentemente íntegros",
+        "Ambientes razoavelmente organizados"
+      ],
+      "pontos_negativos": [
+        "Acabamentos e móveis com sinais de uso"
+      ],
+      "evidencias": [
+        "Galeria: sofás, pisos, colchões e banheiros revestidos.",
+        "Avaliações: imóvel ainda sem comentários."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "As fotos corroboram a área coberta de churrasqueira e a configuração geral anunciada, mas o perfil indica resposta a apenas metade dos contatos. Há experiência em outros anúncios, sem comentários deste imóvel que comprovem a entrega; a ressalva concreta é a comunicação, não a novidade do anúncio.",
+      "pontos_positivos": [
+        "Estrutura social coerente com descrição",
+        "Anfitriã com histórico em outras acomodações"
+      ],
+      "pontos_negativos": [
+        "Taxa de resposta anunciada de 50%"
+      ],
+      "evidencias": [
+        "Texto complementar: 11 avaliações em outras acomodações, três anos de hospedagem e taxa de resposta de 50%.",
+        "Galeria: área de churrasqueira coberta condiz com descrição.",
+        "Avaliações do imóvel: nenhuma."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de TV",
+      "Área social coberta",
+      "Cozinha",
+      "Três quartos",
+      "Dois banheiros",
+      "Churrasqueira com mesa"
+    ],
+    "observacoes": [
+      "Ambientes sociais interligados por abertura larga, com alternativas de permanência.",
+      "Churrasqueira coberta integrada a mesa e assentos.",
+      "Dormitórios fotografados parcialmente, sem composição integral das camas."
+    ],
+    "limitacoes": [
+      "Não mostra claramente estacionamento, quintal completo ou todas as camas.",
+      "Não comprova disponibilidade de água quente nem inventário de cozinha."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa de três dormitórios com área coberta de convivência bem aproveitável e infraestrutura básica; localização ainda indeterminada.",
+    "experiencia_esperada": "A churrasqueira e as áreas sociais favorecem refeições e conversas mesmo em dias chuvosos; a logística de praia e os detalhes de descanso e banho precisam ser confirmados.",
+    "principais_pontos_positivos": [
+      "Área social coberta",
+      "Três quartos",
+      "Dois banheiros"
+    ],
+    "principais_pontos_negativos": [
+      "Água quente não oferecida na lista",
+      "Taxa de resposta de 50%"
+    ],
+    "diferenciais": [
+      "Área de churrasqueira integrada à convivência coberta"
+    ],
+    "divergencias": [
+      "Campo normalizado hospedes_max=8 versus cabeçalho com 10 hóspedes, sem incompatibilidade para oito."
+    ],
+    "pendencias": [
+      "Confirmar distância e trajeto à praia e comércio",
+      "Confirmar distribuição das camas e conforto térmico",
+      "Confirmar água quente, itens básicos, dois carros e horários",
+      "Confirmar detalhes de atendimento e regras"
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

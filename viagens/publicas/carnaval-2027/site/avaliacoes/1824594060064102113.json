@@ -1,0 +1,176 @@
+{
+  "airbnb_id": "1824594060064102113",
+  "titulo": "Alugo casa para até 12 pessoas3 km dapraia central",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Captura de 10/12/2026: oferta com botão Reservar, 06–09/02/2027, oito hóspedes, total exibido de R$ 1800.00, dentro do teto de R$ 3.600.",
+      "Cabeçalho e descrição permitem 12 hóspedes; campo normalizado registra oito.",
+      "Estacionamento para quatro carros declarado; confirmar uso junto à área de churrasqueira.",
+      "Horários de check-in e checkout não capturados.",
+      "Cancelamento gratuito antes de 5 de fevereiro. Se você cancelar antes do check-in em 6 de fevereiro, receberá um reembolso parcial."
+    ],
+    "pendencias": [
+      "Detalhamento das taxas obrigatórias não capturado; confirmar total final e inclusão de taxas.",
+      "Reconfirmar disponibilidade e regras integrais antes da reserva.",
+      "Estacionamento para quatro carros declarado; confirmar uso junto à área de churrasqueira."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1800,
+    "por_pessoa_brl": 225,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 4.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A descrição e o título apontam três quilômetros até a praia central e a mesma distância até o centro, sugerindo dependência do carro para saídas frequentes. O destaque de dez minutos a pé contradiz essa distância e pode alterar materialmente a avaliação; não há trajeto verificável.",
+      "pontos_positivos": [
+        "Duas praças próximas segundo destaque"
+      ],
+      "pontos_negativos": [
+        "Distância de três quilômetros da praia e centro segundo descrição, com provável dependência de carro"
+      ],
+      "evidencias": [
+        "Título e descrição integral: três quilômetros da praia central; descrição: três quilômetros do centro.",
+        "Destaque: praia central cerca de dez minutos a pé e duas praças a cinco minutos."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Três quartos climatizados declarados oferecem capacidade superior à necessária em camas fixas, permitindo distribuir oito sem ocupar sala ou improvisar colchões. Beliches e quartos com várias camas exigem compartilhamento de espaço, mas a folga de lugares melhora a flexibilidade.",
+      "pontos_positivos": [
+        "Três dormitórios com ar-condicionado declarado",
+        "Camas suficientes sem improviso"
+      ],
+      "pontos_negativos": [
+        "Beliches e dormitórios compartilhados"
+      ],
+      "evidencias": [
+        "Descrição: três quartos com ar-condicionado, quatro pessoas por quarto.",
+        "Distribuição: casal e beliche em dois quartos, casal e dois solteiros no terceiro.",
+        "Galeria: camas e beliches nos quartos, guarda-roupas e cortinas."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha interna equipada e área adicional de preparo com fogão a lenha e churrasqueira oferecem flexibilidade para cozinhar. Três banheiros e lavanderia facilitam rotinas paralelas; quatro vagas declaradas atendem os carros. A lista de indisponibilidade de água quente e ausência de detalhes sobre funcionamento exigem confirmação.",
+      "pontos_positivos": [
+        "Três banheiros; quatro vagas declaradas",
+        "Cozinha com eletrodomésticos, lavanderia e Wi-Fi"
+      ],
+      "pontos_negativos": [
+        "Água quente indicada como não oferecida"
+      ],
+      "evidencias": [
+        "Galeria: cozinha com armários, geladeira, micro-ondas, bancada; área de fogão a lenha e três banheiros identificados.",
+        "Descrição: estacionamento para quatro carros, lavadora, lavanderia ampla, Wi-Fi.",
+        "Comodidades: refrigerador, freezer, fogão e utensílios; água quente indisponível."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A varanda/garagem coberta com mesa comprida e churrasqueira permite refeições e conversa mesmo sob chuva; há TV e quintal declarados. Piscina montável pode agregar lazer, mas não aparece claramente no mosaico e não há confirmação de montagem. O espaço social interno mostrado é limitado, e a garagem pode dividir uso com carros.",
+      "pontos_positivos": [
+        "Área coberta com mesa longa e churrasqueira",
+        "Quintal, rede e TV declarados",
+        "Piscina montável declarada"
+      ],
+      "pontos_negativos": [
+        "Área de convivência coberta também serve à circulação e estacionamento"
+      ],
+      "evidencias": [
+        "Galeria: mesa comprida próxima à churrasqueira, cobertura ampla com carro; TV em móvel na foto adicional.",
+        "Descrição: piscina circular montável de 7 mil litros."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Instalações e móveis aparentam uso funcional, com acabamento heterogêneo, marcas em superfícies externas e área de churrasqueira de aspecto mais rústico. Não há evidência suficiente de problema grave de higiene ou manutenção; ausência de comentários impede confirmação adicional.",
+      "pontos_positivos": [
+        "Cozinha interna e banheiros revestidos",
+        "Mobiliário aparentemente funcional"
+      ],
+      "pontos_negativos": [
+        "Marcas de uso em superfícies da churrasqueira e exterior"
+      ],
+      "evidencias": [
+        "Galeria: área do fogão a lenha com paredes e piso de aspecto usado; banheiros e cozinha interna revestidos."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A distribuição de quartos e áreas de preparo é corroborada pelas imagens, e a resposta anunciada é favorável. A informação de distância é contraditória e a piscina não está visualmente corroborada; não há histórico de entrega desta casa. A divergência de distância é pendência material, não evidência suficiente de engano.",
+      "pontos_positivos": [
+        "Fotos corroboram camas e churrasqueira",
+        "Taxa de resposta de 94% declarada"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: novo anúncio sem avaliações, anfitriã iniciou em 2026 e responde em poucas horas.",
+        "Descrição e destaque apresentam distâncias incompatíveis ou não esclarecidas.",
+        "Piscina montável descrita sem imagem conclusiva."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Cozinha",
+      "Jantar",
+      "Três quartos",
+      "Três banheiros",
+      "Área coberta de churrasqueira",
+      "Garagem",
+      "Exterior",
+      "Área com TV"
+    ],
+    "observacoes": [
+      "Cozinha interna equipada e área de preparo rústica separada.",
+      "Mesa comprida sob cobertura ao lado da churrasqueira e espaço de estacionamento.",
+      "Camas fixas e beliches visíveis; três banheiros identificados."
+    ],
+    "limitacoes": [
+      "Piscina montável e quatro vagas simultâneas não verificadas visualmente; funcionamento de climatização e chuveiros não verificável."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa com boa capacidade para dormir, cozinhar e reunir o grupo sob cobertura, mas acesso à praia e piscina precisam ser esclarecidos.",
+    "experiencia_esperada": "Permanência centrada na churrasqueira e refeições coletivas, com quartos climatizados declarados e prováveis deslocamentos de carro conforme a distância informada na descrição.",
+    "principais_pontos_positivos": [
+      "Três quartos climatizados declarados",
+      "Três banheiros",
+      "Área coberta com churrasqueira e mesa longa",
+      "Quatro vagas declaradas"
+    ],
+    "principais_pontos_negativos": [
+      "Praia e centro a três quilômetros segundo descrição",
+      "Água quente não oferecida"
+    ],
+    "diferenciais": [
+      "Fogão a lenha, churrasqueira e piscina montável declarada"
+    ],
+    "divergencias": [
+      "Título e descrição indicam três quilômetros até a praia central, destaque indica dez minutos a pé.",
+      "Cabeçalho anuncia 12 hóspedes e campo normalizado oito, ambos suficientes."
+    ],
+    "pendencias": [
+      "Confirmar distância real, piscina montada para a estadia, água quente, enxoval, horários de entrada e saída, acesso e estacionamento simultâneo."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

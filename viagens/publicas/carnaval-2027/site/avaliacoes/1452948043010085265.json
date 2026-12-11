@@ -1,0 +1,175 @@
+{
+  "airbnb_id": "1452948043010085265",
+  "titulo": "Casa de Praia",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Cabeçalho: 15 hóspedes; consulta de oito pessoas aceita com oferta e botão Reservar.",
+      "Total de R$ 2.750 exibido para 06/02 a 09/02/2027, após desconto de R$ 380; abaixo do teto. Não há cobrança obrigatória adicional identificada.",
+      "Estacionamento gratuito anunciado e pátio com portão visível.",
+      "Check-in depois das 10h, checkout antes das 18h; cancelamento gratuito antes de 05/02."
+    ],
+    "pendencias": [
+      "Detalhamento das taxas não capturado; reconfirmar total antes de reservar.",
+      "Confirmar duas vagas e regras integrais."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2750,
+    "por_pessoa_brl": 343.75,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "A localização em Pontal do Paraná é conhecida, mas a referência genérica a praias próximas não estabelece a facilidade das idas e voltas nem a conveniência de serviços para oito pessoas. Não há base mínima para uma nota.",
+      "pontos_positivos": [
+        "Município litorâneo identificado"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: casa em Pontal do Paraná.",
+        "Destaque genérico: praias nas proximidades, sem distância ou trajeto."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cinco quartos e oito camas anunciados oferecem margem para distribuir os oito com menos concentração. A galeria mostra camas convencionais e quartos com janelas/cortinas; há ar-condicionado declarado e um aparelho visível. A distribuição completa e a cobertura da climatização não são conhecidas.",
+      "pontos_positivos": [
+        "Cinco dormitórios anunciados",
+        "Camas convencionais visíveis",
+        "Ar-condicionado declarado"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Cabeçalho: 15 hóspedes, cinco quartos e oito camas.",
+        "Galeria: quartos com camas de casal e solteiro, cortinas e um aparelho de ar-condicionado."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Quatro banheiros anunciados, cozinha com fogão, geladeira e utensílios visíveis e uma frente de apoio junto à churrasqueira tornam viável preparar refeições para oito. O espaço de bancada da cozinha interna é modesto; a água quente está indicada como indisponível, limitação prática relevante para banhos.",
+      "pontos_positivos": [
+        "Quatro banheiros anunciados",
+        "Cozinha equipada visualmente e apoio externo",
+        "Wi-Fi e estacionamento gratuito"
+      ],
+      "pontos_negativos": [
+        "Água quente indicada como indisponível",
+        "Bancada interna relativamente limitada"
+      ],
+      "evidencias": [
+        "Comodidades: cozinha, Wi-Fi, estacionamento, chuveiro externo; água quente indisponível.",
+        "Galeria: cozinha com fogão, pia e geladeira; churrasqueira com geladeira e apoio; pátio com portão.",
+        "Cabeçalho: quatro banheiros."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A piscina, varanda coberta e churrasqueira com apoio criam boas alternativas para permanecer na casa. O pátio aberto oferece espaço de circulação; os assentos e mesas visíveis são pequenos para oito, e o interior não demonstra uma sala coletiva ampla e confortável.",
+      "pontos_positivos": [
+        "Piscina visível",
+        "Varanda coberta",
+        "Churrasqueira com mesa e apoio"
+      ],
+      "pontos_negativos": [
+        "Assentos coletivos visíveis limitados",
+        "Mesa interna pequena para oito"
+      ],
+      "evidencias": [
+        "Galeria: piscina externa, varanda comprida, mesa com cadeiras junto à churrasqueira e mesa interna pequena.",
+        "Anúncio: área de jantar externa, piscina, TV e churrasqueira."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os quartos e banheiros parecem utilizáveis e relativamente arrumados; há sinais de desgaste e marcas em muros e pisos externos. O conjunto não sugere defeitos graves visíveis, mas a higiene real e a manutenção da piscina não têm corroboração.",
+      "pontos_positivos": [
+        "Camas organizadas nas imagens",
+        "Revestimentos internos aparentemente funcionais"
+      ],
+      "pontos_negativos": [
+        "Marcas e desgaste superficial externos"
+      ],
+      "evidencias": [
+        "Galeria: roupa de cama organizada, paredes e azulejos internos, fachada e muros com marcas.",
+        "Texto complementar: sem avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "As comodidades centrais são compatíveis com as imagens, mas o anúncio oferece pouca explicação sobre a operação da casa e a taxa de resposta de 25%, com demora de dias, é uma ressalva concreta para solucionar imprevistos numa estadia curta. Não há histórico de hóspedes para corroborar a entrega; a nota não decorre da ausência de avaliações.",
+      "pontos_positivos": [
+        "Piscina, churrasqueira e cozinha corroboradas pelas fotos"
+      ],
+      "pontos_negativos": [
+        "Taxa de resposta baixa e prazo de dias",
+        "Descrição genérica pouco informativa"
+      ],
+      "evidencias": [
+        "Texto complementar: sem avaliações; anfitriã começou em 2025, 25% de resposta e responde em alguns dias ou mais.",
+        "Descrição integral genérica; galeria mostra comodidades principais."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Fachada e pátio",
+      "Área de churrasqueira",
+      "Varanda",
+      "Piscina",
+      "Cozinha e jantar",
+      "Dormitórios",
+      "Banheiros"
+    ],
+    "observacoes": [
+      "Área externa ampla, com piscina e apoio coberto para refeições.",
+      "Diversas camas convencionais e banheiros fotografados; não é possível mapear todos de forma inequívoca.",
+      "Cozinha interna compacta e espaço de circulação longitudinal."
+    ],
+    "limitacoes": [
+      "Galeria sem identificação inequívoca de todos os quartos e banheiros; resolução reduzida.",
+      "Não é possível confirmar capacidade da mesa, piscina em operação ou lotação das vagas."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa com distribuição de dormitórios promissora e área externa útil, mas com lacunas sobre localização e atendimento.",
+    "experiencia_esperada": "Boa perspectiva de descanso distribuído e lazer ao ar livre, com possíveis gargalos no jantar coletivo e no suporte a problemas.",
+    "principais_pontos_positivos": [
+      "Cinco quartos e quatro banheiros anunciados",
+      "Piscina e varanda",
+      "Estacionamento"
+    ],
+    "principais_pontos_negativos": [
+      "Água quente indisponível segundo comodidades",
+      "Resposta lenta do anfitrião",
+      "Assentos coletivos limitados"
+    ],
+    "diferenciais": [
+      "Distribuição ampla de dormitórios e banheiros"
+    ],
+    "divergencias": [
+      "Capacidade normalizada de oito diverge do cabeçalho de 15; ambas permitem o grupo."
+    ],
+    "pendencias": [
+      "Confirmar distância à praia e serviços, distribuição de camas, climatização por quarto, água quente, duas vagas e regras da piscina.",
+      "Confirmar canal de suporte durante a estadia e regras integrais."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}
