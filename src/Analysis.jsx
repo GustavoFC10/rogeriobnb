@@ -3,8 +3,11 @@ import { ArrowRight, ChartNoAxesColumn, ClipboardCheck, House, Wallet } from 'lu
 import { Link, useSearchParams } from 'react-router';
 import { CityChart, Histogram, PriceChart, PriceScoreChart } from './charts';
 import { PageTitle, SectionTitle, Stat } from './components';
-import { brl, classificationOf, costBenefitOf, mean, number, quantile, scoreBuckets } from './data/catalogo';
+import { brl, classificationOf, costBenefitOf, mean, number, quantile, scoreBuckets, tierOf } from './data/catalogo';
+import { RANKS } from './data/classificacao.mjs';
 import { useTrip } from './data/viagens';
+
+const analysisTiers = [...RANKS, 'sem-classificacao'];
 
 export default function Analysis() {
   const { catalogLink, cities, listings, metadata, hasClassification, criteria } = useTrip();
@@ -23,6 +26,11 @@ export default function Analysis() {
   const average = mean(scored);
   const coverage = items.length ? Math.round(evaluated.length / items.length * 100) : 0;
   const provisional = evaluated.filter((listing) => classificationOf(listing)?.provisorio).length;
+  const tierCounts = new Map();
+  for (const listing of items) {
+    const tier = tierOf(listing);
+    tierCounts.set(tier, (tierCounts.get(tier) ?? 0) + 1);
+  }
 
   if (!listings.length) return <><PageTitle title="Análise de dados" description="Os gráficos desta viagem serão exibidos após a importação dos imóveis." /></>;
 
@@ -58,8 +66,18 @@ export default function Analysis() {
           <Histogram buckets={scoreBuckets(criterionScores)} label="Distribuição da nota do critério selecionado" />
         </section>
         {hasClassification && <section className="surface chart-panel">
-          <div className="chart-heading"><div><h3>Distribuição da Nota Final</h3><p>{provisional} avaliações com resultado provisório</p></div></div>
-          <Histogram buckets={scoreBuckets(scored)} label="Distribuição das notas finais" />
+          <div className="chart-heading"><div><h3>Distribuição por faixa</h3><p>{provisional} avaliações com resultado provisório</p></div></div>
+          <ul className="tier-bars" role="list">
+            {analysisTiers.map((tier) => {
+              const count = tierCounts.get(tier) ?? 0;
+              const label = tier === 'sem-classificacao' ? 'Sem classificação' : tier[0].toUpperCase() + tier.slice(1);
+              return <li key={tier} className={`tier-row tier-${tier}`}>
+                <span className="tier-chart-label"><i aria-hidden="true" />{label}</span>
+                <span className="tier-track" aria-hidden="true"><span style={{ width: `${items.length ? count / items.length * 100 : 0}%` }} /></span>
+                <strong>{number(count)}</strong>
+              </li>;
+            })}
+          </ul>
         </section>}
       </div>
     </section>

@@ -126,7 +126,7 @@ test("atribui Estrelado à oferta extraordinária que já é Diamante", () => {
   const parametros = { hospedes: 8, tetoTotal: 3000, ajustePreco };
   const requisitos = [{ rotulo: "Piscina", qualquerDe: ["piscina"] }];
   const oferta = avaliacao(9.5, 1500);
-  for (const faixa of ["estrelado", "colorido"]) {
+  for (const faixa of ["porra e mijo", "colorido"]) {
     const requisitosPorFaixa = { [faixa]: requisitos };
     validarRequisitosPorFaixa({ requisitosPorFaixa }, faixa);
 
@@ -134,7 +134,7 @@ test("atribui Estrelado à oferta extraordinária que já é Diamante", () => {
     const comPiscina = classificarImovel(oferta, { piscina: true }, configuracao);
     const semConfirmacao = classificarImovel(oferta, {}, configuracao);
 
-    assert.equal(comPiscina.rank, "estrelado");
+    assert.equal(comPiscina.rank, "porra e mijo");
     assert.equal(comPiscina.rank_qualitativo, "diamante");
     assert.equal(comPiscina.pontuacao_considerando_preco, 10);
     assert.equal(comPiscina.oferta_anomala, true);

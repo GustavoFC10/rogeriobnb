@@ -14,12 +14,12 @@ export const RANKS = [
   "prata",
   "ouro",
   "diamante",
-  "estrelado",
+  "porra e mijo",
 ];
 
 export function normalizarFaixa(faixa) {
   if (faixa === "vermelho") return "ferro";
-  if (faixa === "colorido") return "estrelado";
+  if (faixa === "colorido") return "porra e mijo";
   return faixa;
 }
 
@@ -355,7 +355,7 @@ export function classificarImovel(avaliacao, extras = {}, {
     && ((total <= tetoTotal / 3 && Q >= 9) || (total <= tetoTotal / 2 && Q >= 9.5));
   if (ofertaAnomala) {
     alertas.push("Oferta extraordinária: verificar manualmente preço, taxas, datas e condições.");
-    if (rank === RANKS.indexOf("diamante")) rank = RANKS.indexOf("estrelado");
+    if (rank === RANKS.indexOf("diamante")) rank = RANKS.indexOf("porra e mijo");
   }
   if (precoAcimaTeto && precoProvisorio) {
     alertas.push("Preço preliminar acima do teto da viagem.");
