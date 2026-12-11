@@ -1,8 +1,8 @@
 import { useLayoutEffect, useRef } from 'react';
-import { ChevronDown, ChevronLeft, ChevronRight, X } from 'lucide-react';
+import { ChevronDown, ChevronLeft, ChevronRight, Sparkles, X } from 'lucide-react';
 import { Link } from 'react-router';
 import { TextList } from './components';
-import { absoluteScoreOf, brlExact, classificationOf, confidenceLabels, costBenefitOf, finalScoreTierOf, number, qualityScoreTierOf, readableClassificationReason, scoreTier } from './data/catalogo';
+import { absoluteScoreOf, classificationOf, confidenceLabels, costBenefitOf, finalScoreTierOf, number, qualityScoreTierOf, readableClassificationReason, scoreTier } from './data/catalogo';
 import { calcularQualidade } from './data/classificacao.mjs';
 import { useTrip } from './data/viagens';
 
@@ -89,79 +89,54 @@ function QualityFormula({ listing, criteria, settings, onSelect }) {
   </>;
 }
 
-function PriceAdjustment({ listing, review, settings, onSelect }) {
-  const classification = classificationOf(listing);
-  const quality = absoluteScoreOf(listing);
-  const final = costBenefitOf(listing);
-  const adjustment = classification?.ajuste_preco_aplicado;
-  const hasAdjustment = Number.isFinite(adjustment);
-  const { k = 0, r0 = 0 } = settings?.ajustePreco ?? {};
-  const total = review?.preco_considerado?.total_brl;
-  const reference = settings ? settings.tetoTotal * r0 : null;
-  const scale = hasAdjustment ? Math.max(1, k * Math.max(r0, 1 - r0), Math.abs(adjustment)) : 1;
-  const share = hasAdjustment ? adjustment / scale * 50 : 0;
-  const tone = !hasAdjustment || !adjustment ? undefined : adjustment > 0 ? 'positive' : 'negative';
-  const sum = quality + adjustment;
-  const limited = hasAdjustment && Number.isFinite(quality) && (sum > 10 || sum < 0);
-  const rounded = hasAdjustment && Number.isFinite(quality) && Number.isFinite(final) && !limited && Math.abs(sum - final) >= .005;
-  const priceEffect = !Number.isFinite(quality) ? 'Uma nota de Qualidade é necessária para calcular a Nota Final.'
-    : tone === 'positive' ? 'O preço aumentou a nota.' : tone === 'negative' ? 'O preço reduziu a nota.' : 'O preço não alterou a nota.';
-
-  return <section className="evaluation-block">
-    <div className="evaluation-block-title">
-      <h3>Ajuste por preço</h3>
-      {classification?.provisorio && <div className="evaluation-tags"><span>Provisória</span></div>}
-    </div>
-    <dl className="evaluation-equation">
-      <div className={`tier-${qualityScoreTierOf(listing)}`}><dt>Qualidade</dt><dd className="evaluation-score-ink"><ScoreValue value={quality} /></dd></div>
-      <div data-tone={tone}><dt>Ajuste</dt><dd>{hasAdjustment ? signed.format(adjustment) : '—'}</dd></div>
-      <div><dt>Nota Final</dt><dd className="evaluation-score-ink"><ScoreValue value={final} /></dd></div>
-    </dl>
-    {hasAdjustment ? <>
-      <div className="evaluation-delta" aria-hidden="true">
-        <div className="evaluation-delta-track">
-          <span data-tone={tone} style={{ insetInlineStart: `${50 + Math.min(0, share)}%`, width: `${Math.abs(share)}%` }} />
-        </div>
-        <div className="evaluation-delta-axis"><span>{signed.format(-scale)}</span><span>0</span><span>{signed.format(scale)}</span></div>
-      </div>
-      <p className="evaluation-note">
-        {priceEffect}
-        {limited ? ' O resultado foi limitado à escala de 0 a 10.' : rounded ? ' Os valores exibidos foram arredondados.' : ''}
-      </p>
-    </> : <p className="evaluation-note">{settings ? 'Sem ajuste de preço disponível para esta avaliação.' : 'Esta viagem não calcula ajuste de preço.'}</p>}
-    {Number.isFinite(total) && Number.isFinite(reference) && <dl className="evaluation-prices">
-      <div><dt>Preço avaliado</dt><dd>{brlExact(total)}</dd></div>
-      <div><dt>Preço de ajuste neutro</dt><dd>{brlExact(reference)}</dd></div>
-    </dl>}
-    {settings && <button type="button" className="evaluation-text-button" onClick={() => onSelect('quality')}>Ver fórmula da Qualidade <ChevronRight size={15} aria-hidden="true" /></button>}
-  </section>;
-}
-
-function FinalOpinion({ listing, review, settings, failed, retry, onSelect }) {
+function FinalOpinion({ listing, review, failed, retry, tier }) {
   const opinion = review?.parecer;
   const classification = classificationOf(listing);
+  const final = costBenefitOf(listing);
+  const hasFinal = Number.isFinite(final);
+  const priceEffect = classification?.ajuste_preco_aplicado;
+  const tone = priceEffect > 0 ? 'positive' : priceEffect < 0 ? 'negative' : 'neutral';
   const experience = opinion?.experiencia_esperada || opinion?.resumo || listing.evaluation.summary;
   const reasons = classification?.motivos?.map(readableClassificationReason);
   const alerts = classification?.alertas?.map(readableClassificationReason);
   const pending = classification?.pendencias?.map(readableClassificationReason);
   return <>
-    <PriceAdjustment listing={listing} review={review} settings={settings} onSelect={onSelect} />
+    <div className="evaluation-final-summary">
+      <div className="evaluation-final-primary">
+        <div className={`explore-final evaluation-final-score tier-${tier}`}>
+          <strong>{hasFinal ? <ScoreValue value={final} /> : 'Sem nota'}</strong>
+          {tier === 'estrelado' && <Sparkles className="explore-final-stars" size={18} aria-hidden="true" />}
+        </div>
+        {hasFinal && classification?.provisorio && <div className="evaluation-tags"><span>Provisória</span></div>}
+      </div>
+      {hasFinal && Number.isFinite(priceEffect) && <dl className="evaluation-value">
+        <div>
+          <dt>Custo-benefício</dt>
+          <dd data-tone={tone}>{signed.format(priceEffect)}</dd>
+        </div>
+        <div>
+          <dt className="visually-hidden">Efeito na nota</dt>
+          <dd>{tone === 'positive' ? 'O preço favoreceu a nota.' : tone === 'negative'
+            ? 'O preço pesou contra a nota.' : 'O preço não alterou a nota.'}</dd>
+        </div>
+      </dl>}
+    </div>
     <section className="evaluation-block">
-      <h3>Análise detalhada</h3>
-      {experience && <p>{experience}</p>}
+      <h3>O que esperar da estadia</h3>
+      {experience ? <p>{experience}</p> : review && <p>Sem resumo da estadia.</p>}
       {!review && <ReviewStatus failed={failed} retry={retry} />}
-      {(opinion?.principais_pontos_positivos?.length > 0 || opinion?.principais_pontos_negativos?.length > 0) &&
-        <EvaluationDetails title="Pontos positivos e negativos">
-          <TextList heading="h4" title="Pontos positivos" items={opinion.principais_pontos_positivos} tone="positive" />
-          <TextList heading="h4" title="Pontos negativos" items={opinion.principais_pontos_negativos} tone="negative" />
-        </EvaluationDetails>}
-      {(reasons?.length > 0 || alerts?.length > 0 || pending?.length > 0) &&
-        <EvaluationDetails title="Motivos, alertas e pendências">
-          <TextList heading="h4" title="Fatores da avaliação" items={reasons} />
-          <TextList heading="h4" title="Alertas" items={alerts} tone="negative" />
-          <TextList heading="h4" title="Pendências da fórmula" items={pending} />
-        </EvaluationDetails>}
     </section>
+    {(opinion?.principais_pontos_positivos?.length > 0 || opinion?.principais_pontos_negativos?.length > 0) &&
+      <EvaluationDetails title="Pontos positivos e negativos">
+        <TextList heading="h4" title="Pontos positivos" items={opinion.principais_pontos_positivos} tone="positive" />
+        <TextList heading="h4" title="Pontos negativos" items={opinion.principais_pontos_negativos} tone="negative" />
+      </EvaluationDetails>}
+    {(reasons?.length > 0 || alerts?.length > 0 || pending?.length > 0) &&
+      <EvaluationDetails title="Motivos, alertas e pendências">
+        <TextList heading="h4" title="Fatores da avaliação" items={reasons} />
+        <TextList heading="h4" title="Alertas" items={alerts} tone="negative" />
+        <TextList heading="h4" title="Pendências da fórmula" items={pending} />
+      </EvaluationDetails>}
   </>;
 }
 
@@ -200,7 +175,7 @@ export default function ExploreEvaluation({ listing, review, failed, retry, sele
     <div className="evaluation-content" key={selection} ref={body} tabIndex={0} role="region" aria-label="Detalhes da nota">
       {criterion ? <CriterionOpinion criterion={criterion} listing={listing} review={review} failed={failed} retry={retry} weighted={Boolean(settings)} />
         : selection === 'quality' ? <QualityFormula listing={listing} criteria={criteria} settings={settings} onSelect={onSelect} />
-          : <FinalOpinion listing={listing} review={review} settings={settings} failed={failed} retry={retry} onSelect={onSelect} />}
+          : <FinalOpinion listing={listing} review={review} failed={failed} retry={retry} tier={tier} />}
     </div>
     {criterion ? <footer className="evaluation-footer evaluation-steps">
       <button className="explore-action" type="button" aria-label="Critério anterior" disabled={index === 0}

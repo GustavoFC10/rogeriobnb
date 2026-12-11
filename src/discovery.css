@@ -73,13 +73,13 @@ body:has(.explore-dialog[open]) { overflow: hidden; }
 .explore-main-info h3 { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; overflow-wrap: anywhere; margin-top: 7px; font-size: clamp(22px, 3vw, 37px); line-height: 1.04; letter-spacing: -.045em; }
 .explore-metrics { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 9px; margin-top: 10px; color: #e1ede4; font-size: 13px; }
 .explore-summary { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; overflow-wrap: anywhere; margin-top: 9px; color: #e1ede4; font-size: 14px; line-height: 1.4; }
-:is(.explore-scores li, .explore-score-button, .explore-evaluation, .evaluation-equation > div, .evaluation-formula td).tier-ferro { --note-fill: #efa9b3; --note-accent: #ee8598; --note-ink: #481d28; --note-metal: #97333d; }
-:is(.explore-scores li, .explore-score-button, .explore-evaluation, .evaluation-equation > div, .evaluation-formula td).tier-bronze { --note-fill: #e2b48d; --note-accent: #d59c6f; --note-ink: #492c1a; --note-metal: #8a4828; }
-:is(.explore-scores li, .explore-score-button, .explore-evaluation, .evaluation-equation > div, .evaluation-formula td).tier-prata { --note-fill: #c5cbd5; --note-accent: #adb7c7; --note-ink: #28384f; --note-metal: #52647a; }
-:is(.explore-scores li, .explore-score-button, .explore-evaluation, .evaluation-equation > div, .evaluation-formula td).tier-ouro { --note-fill: #efd184; --note-accent: #e8b94d; --note-ink: #493609; --note-metal: #826009; }
-:is(.explore-scores li, .explore-score-button, .explore-evaluation, .evaluation-equation > div, .evaluation-formula td).tier-diamante { --note-fill: #a9dce2; --note-accent: #83cfdf; --note-ink: #183b49; --note-metal: #176582; }
-:is(.explore-scores li, .explore-score-button, .explore-evaluation, .evaluation-equation > div, .evaluation-formula td).tier-estrelado { --note-fill: #fff5cf; --note-accent: #ffdf16; --note-ink: #372808; --note-metal: #ac7314; }
-:is(.explore-scores li, .explore-score-button, .explore-evaluation, .evaluation-equation > div, .evaluation-formula td).tier-sem-classificacao { --note-fill: #c4c8d2; --note-accent: #afb6c5; --note-ink: #313849; --note-metal: #555d62; }
+:is(.explore-scores li, .explore-score-button, .explore-evaluation, .evaluation-formula td).tier-ferro { --note-fill: #efa9b3; --note-accent: #ee8598; --note-ink: #481d28; --note-metal: #97333d; }
+:is(.explore-scores li, .explore-score-button, .explore-evaluation, .evaluation-formula td).tier-bronze { --note-fill: #e2b48d; --note-accent: #d59c6f; --note-ink: #492c1a; --note-metal: #8a4828; }
+:is(.explore-scores li, .explore-score-button, .explore-evaluation, .evaluation-formula td).tier-prata { --note-fill: #c5cbd5; --note-accent: #adb7c7; --note-ink: #28384f; --note-metal: #52647a; }
+:is(.explore-scores li, .explore-score-button, .explore-evaluation, .evaluation-formula td).tier-ouro { --note-fill: #efd184; --note-accent: #e8b94d; --note-ink: #493609; --note-metal: #826009; }
+:is(.explore-scores li, .explore-score-button, .explore-evaluation, .evaluation-formula td).tier-diamante { --note-fill: #a9dce2; --note-accent: #83cfdf; --note-ink: #183b49; --note-metal: #176582; }
+:is(.explore-scores li, .explore-score-button, .explore-evaluation, .evaluation-formula td).tier-estrelado { --note-fill: #fff5cf; --note-accent: #ffdf16; --note-ink: #372808; --note-metal: #ac7314; }
+:is(.explore-scores li, .explore-score-button, .explore-evaluation, .evaluation-formula td).tier-sem-classificacao { --note-fill: #c4c8d2; --note-accent: #afb6c5; --note-ink: #313849; --note-metal: #555d62; }
 .explore-scores { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 5px; list-style: none; padding: 0; margin: 10px 0 0; }
 .explore-scores > li { grid-column: span 2; min-width: 0; }
 .explore-scores > :is(.explore-score-wide, .explore-score-badge) { grid-column: span 3; }
@@ -108,16 +108,16 @@ body:has(.explore-dialog[open]) { overflow: hidden; }
   box-shadow: inset 0 0 7px #0002;
 }
 .explore-quality strong { font-size: 20px; letter-spacing: -.025em; }
-.explore-scores .explore-final {
+.explore-scores .explore-final, .evaluation-final-score {
   border: 2px solid color-mix(in srgb, var(--note-fill) 65%, #fff);
   background: radial-gradient(ellipse at 50% 44%, #fff7, #fff0 71%) var(--note-accent);
-  box-shadow: inset 0 0 7px color-mix(in srgb, var(--note-metal) 48%, transparent);
+  color: var(--note-ink); box-shadow: inset 0 0 7px color-mix(in srgb, var(--note-metal) 48%, transparent);
 }
 .explore-final strong {
   font-size: clamp(21px, 5.6vw, 26px); letter-spacing: -.045em;
   text-shadow: 0 1px 1px #fff7;
 }
-.explore-scores .explore-final.tier-estrelado {
+.explore-scores .explore-final.tier-estrelado, .evaluation-final-score.tier-estrelado {
   position: relative; border-color: #fff;
   background:
     var(--estrelado-luz), linear-gradient(0deg, #30250712, #0000 55%),
@@ -163,7 +163,6 @@ body:has(.explore-dialog[open]) { overflow: hidden; }
   --evaluation-accent: color-mix(in srgb, var(--note-fill) 82%, white);
   --evaluation-line: color-mix(in srgb, var(--note-accent) 24%, transparent);
   --evaluation-muted: #c2d4c9;
-  --evaluation-delta: var(--evaluation-muted);
   position: fixed; inset: 0; width: min(100% - 32px, 610px); max-width: none;
   max-height: min(88dvh, 760px); margin: auto; padding: 0; overflow: hidden;
   border: 1px solid color-mix(in srgb, var(--note-accent) 55%, #193127); border-radius: 17px;
@@ -193,17 +192,20 @@ body:has(.explore-dialog[open]) { overflow: hidden; }
   padding-block: 8px; border-top: 1px solid var(--evaluation-line);
 }
 .evaluation-steps { justify-content: space-between; }
-.evaluation-metric, .evaluation-block-title, .evaluation-tags { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.evaluation-metric, .evaluation-tags, .evaluation-final-summary { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 .evaluation-metric { gap: 8px 12px; margin-bottom: 13px; }
 .evaluation-metric strong { color: var(--evaluation-accent); font-size: 28px; font-variant-numeric: tabular-nums; line-height: 1.1; }
-.evaluation-metric small, .evaluation-equation small { margin-left: 2px; color: var(--evaluation-muted); font-size: .53em; }
+.evaluation-metric small { margin-left: 2px; color: var(--evaluation-muted); font-size: .53em; }
+.evaluation-final-summary { align-items: flex-start; gap: 8px 11px; margin-bottom: 14px; }
+.evaluation-final-primary { display: grid; gap: 5px; }
+.evaluation-final-score { padding: 7px 14px; border-radius: 8px; }
+.explore-final.evaluation-final-score strong { font-size: clamp(26px, 8.5vw, 36px); line-height: 1.08; font-variant-numeric: tabular-nums; }
+.evaluation-final-score small { margin-left: 3px; font-size: .45em; letter-spacing: 0; }
 .evaluation-tags span {
   padding: 3px 7px; border: 1px solid var(--evaluation-line); border-radius: 6px;
   color: var(--evaluation-muted); font-size: 11px; font-weight: 650;
 }
 .evaluation-block h3, .evaluation-content .text-list h4 { font-size: 15px; }
-.evaluation-block + .evaluation-block { margin-top: 17px; padding-top: 14px; border-top: 1px solid var(--evaluation-line); }
-.evaluation-block-title { justify-content: space-between; }
 .evaluation-block p, .evaluation-status { margin-top: 6px; line-height: 1.45; }
 .evaluation-content .text-list h4 { margin: 0; }
 .evaluation-content .text-list ul, .evaluation-disclosure > ul, .evaluation-content .evaluation-note {
@@ -251,28 +253,13 @@ body:has(.explore-dialog[open]) { overflow: hidden; }
 }
 .evaluation-text-button { min-height: 44px; padding-inline: 4px; }
 .evaluation-formula button:hover, .evaluation-text-button:hover { text-decoration: underline; }
-.evaluation-equation, .evaluation-prices { display: grid; gap: 5px; margin: 8px 0 0; }
-.evaluation-equation { grid-template-columns: repeat(3, minmax(0, 1fr)); text-align: center; }
-.evaluation-equation > div {
-  min-width: 0; padding: 7px 4px; border: 1px solid var(--evaluation-line); border-radius: 8px; background: #11271e;
-}
-.evaluation-equation > div:last-child { border-color: color-mix(in srgb, var(--note-accent) 58%, transparent); }
-.evaluation-equation dt, .evaluation-prices dt { color: var(--evaluation-muted); font-size: 12px; }
-.evaluation-equation dd {
-  margin: 2px 0 0; color: #f6fbf7; font-size: 22px; font-weight: 750;
-  font-variant-numeric: tabular-nums; line-height: 1.1; white-space: nowrap;
-}
-.evaluation-content .evaluation-score-ink { color: color-mix(in srgb, var(--note-fill) 82%, white); }
-.evaluation-equation [data-tone] dd { color: var(--evaluation-delta); }
-.explore-evaluation [data-tone="positive"] { --evaluation-delta: #bce69c; }
-.explore-evaluation [data-tone="negative"] { --evaluation-delta: #ffb9b4; }
-.evaluation-delta { margin-top: 12px; }
-.evaluation-delta-track { position: relative; height: 8px; border-radius: 10px; background: #ffffff1d; }
-.evaluation-delta-track::before { content: ''; position: absolute; z-index: 1; inset: -2px auto -2px 50%; width: 1px; background: #eef8ee; }
-.evaluation-delta-track > span { position: absolute; min-width: 0; height: 100%; border-radius: 10px; background: var(--evaluation-delta); }
-.evaluation-delta-axis { display: flex; justify-content: space-between; color: var(--evaluation-muted); font-size: 11px; }
-.evaluation-prices { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.evaluation-prices dd { margin: 2px 0; font-size: 14px; font-weight: 700; }
+.evaluation-value { flex: 1 1 148px; max-width: 245px; margin: 0; padding: 7px 10px; border: 1px solid var(--evaluation-line); border-radius: 8px; }
+.evaluation-value > :first-child { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; font-weight: 700; }
+.evaluation-value dd { margin: 0; }
+.evaluation-value dd[data-tone] { font-size: 16px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.evaluation-value dd[data-tone="positive"] { color: #bce69c; }
+.evaluation-value dd[data-tone="negative"] { color: #ffb9b4; }
+.evaluation-value > :last-child dd { color: var(--evaluation-muted); font-size: 12px; margin-top: 2px; }
 
 @media (max-width: 750px) {
   .home-list { grid-template-columns: minmax(0, 1fr); }
