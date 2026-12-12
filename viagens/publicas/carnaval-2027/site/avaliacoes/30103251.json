@@ -1,0 +1,193 @@
+{
+  "airbnb_id": "30103251",
+  "titulo": "Morada Oceanos - com vista pro mar",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Texto complementar anuncia capacidade de oito e oferta de R$ 2.850 para 06–09/02/2027, oito hóspedes e três noites, dentro do teto.",
+      "Descrição exige mínimo de cinco diárias no Carnaval, em conflito com oferta de três noites; total utilizável somente se a estadia de três noites for aceita.",
+      "Estacionamento gratuito no local e na rua anunciado, sem número de vagas definido.",
+      "Check-in de 14h a 20h, checkout antes de 12h; cancelamento gratuito antes de 01/02, parcial antes do check-in."
+    ],
+    "pendencias": [
+      "Confirmar aceitação das três noites no Carnaval, total e taxas no fechamento; se a exigência de cinco noites prevalecer, é inelegível.",
+      "Confirmar duas vagas, regras integrais e disponibilidade atual."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2850,
+    "por_pessoa_brl": 356.25,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 8.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Meia quadra da praia e comércio próximo favorecem retornos a pé e compras diárias; a vila de pescadores oferece possibilidade de comprar pescado. Vários hóspedes confirmam acesso muito próximo. Um relato isolado aponta mau cheiro e sujeira na área da vila, sem confirmação de persistência.",
+      "pontos_positivos": [
+        "Praia a poucos passos corroborada",
+        "Comércio e restaurantes próximos",
+        "Possibilidade de compra de peixe fresco"
+      ],
+      "pontos_negativos": [
+        "Relato isolado de mau cheiro e sujeira no entorno da vila de pescadores"
+      ],
+      "evidencias": [
+        "Descrição: meia quadra do mar, área comercial e vila de pescadores.",
+        "Comentários de janeiro de 2026 e abril de 2025: tudo perto, praia a um minuto.",
+        "Comentário de fevereiro de 2025: crítica ao entorno da vila."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Dois quartos e três camas fixas acomodam apenas cinco pessoas considerando compartilhamento das camas de casal. Para oito, pelo menos três colchões extras são necessários, com menor privacidade e provável redução de circulação. Ventilação é elogiada, mas houve queixa específica sobre qualidade dos colchões e ventiladores ineficientes por sujeira.",
+      "pontos_positivos": [
+        "Ventilação natural elogiada",
+        "Ar-condicionado e ventiladores anunciados"
+      ],
+      "pontos_negativos": [
+        "Dependência de colchões extras e concentração em dois quartos",
+        "Relato isolado de colchões de qualidade ruim e ventilação mecânica prejudicada",
+        "Levar enxoval"
+      ],
+      "evidencias": [
+        "Distribuição: quarto 1 com casal e quatro colchões extras; quarto 2 com casal e solteiro.",
+        "Galeria parcial: camas de casal, janelas e ventilador.",
+        "Comentários de janeiro de 2026 e abril de 2025: arejado e ventilado.",
+        "Comentário de fevereiro de 2025: colchões e travesseiros de qualidade ruim e ventiladores que não ventilavam adequadamente.",
+        "Descrição: trazer roupas de cama e banho."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha com geladeira, fogão e utensílios declarados, Wi-Fi, lavadora e ducha externa ajudam na rotina. Um banheiro completo e um lavabo significam provável gargalo de banho para oito. Estacionamento no local e na rua ajuda, mas é preciso esclarecer a quantidade de vagas e o acesso ao apartamento.",
+      "pontos_positivos": [
+        "Cozinha equipada anunciada",
+        "Wi-Fi, lavadora e água quente",
+        "Ducha externa",
+        "Estacionamento gratuito"
+      ],
+      "pontos_negativos": [
+        "Apenas um banheiro completo indicado para oito pessoas"
+      ],
+      "evidencias": [
+        "Capacidade: 1,5 banheiros.",
+        "Comodidades: geladeira, fogão, forno, pratos e talheres, água quente, Wi-Fi, lavadora, estacionamento no local e na rua.",
+        "Galeria obstruída: cozinha com geladeira e bancada, banheiro com área de banho e outro trecho sanitário."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A vista e a brisa do mar dão valor concreto à permanência, com terraço privativo e churrasqueira anunciados, áreas de jantar e sala. Há relatos de apartamento amplo e acolhedor. A galeria revela varanda com mesa e vista, mas não permite confirmar assentos suficientes para oito simultaneamente nem o abrigo de toda a área externa.",
+      "pontos_positivos": [
+        "Terraço e varanda com vista para o mar",
+        "Churrasqueira anunciada",
+        "Sala e áreas de refeições",
+        "Amplitude e ventilação corroboradas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: terraço com guarda-corpo, varanda com cadeiras e vista do mar, sala e mesa de jantar.",
+        "Destaques: terraço privativo e churrasqueira.",
+        "Comentários de janeiro de 2026 e abril de 2025: espaço, vista e ventilação elogiados."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Há relato grave e específico em fevereiro de 2025 de sujeira, objetos encardidos, ventiladores e enxoval em más condições. Outros hóspedes relatam estadias favoráveis, inclusive posteriores, mas sem confirmação explícita de correção desses problemas. A galeria obstruída não permite verificar o estado atual; o desgaste e a higiene exigem confirmação.",
+      "pontos_positivos": [
+        "Relatos posteriores de estadias satisfatórias"
+      ],
+      "pontos_negativos": [
+        "Queixa grave de sujeira e necessidade de manutenção, isolada na amostra",
+        "Ausência de comprovação de resolução da queixa"
+      ],
+      "evidencias": [
+        "Comentário de fevereiro de 2025: itens sujos, encardidos, ventiladores sujos e colchões/travesseiros com odor.",
+        "Texto complementar: limpeza 4,6.",
+        "Comentários de janeiro de 2026: experiências positivas, sem detalhes de higiene.",
+        "Galeria parcialmente encoberta: mobiliário e revestimentos tradicionais."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Experiência longa de anfitriã e relatos de retorno e recepção atenciosa sustentam a expectativa de entrega, mas um hóspede registrou divergência entre fotos e realidade e ausência de contato durante sua estadia. Além disso, o mínimo sazonal conflita com a oferta; são ressalvas concretas, não mera falta de histórico.",
+      "pontos_positivos": [
+        "Histórico amplo e Superhost",
+        "Coanfitriã e comunicação elogiadas",
+        "Hóspede recorrente"
+      ],
+      "pontos_negativos": [
+        "Relato isolado de fotos enganosas e falta de acompanhamento",
+        "Conflito entre mínimo sazonal e oferta exibida"
+      ],
+      "evidencias": [
+        "Comentário de abril de 2025: atendimento e comunicação rápidos.",
+        "Comentário de janeiro de 2026: segundo ano consecutivo de locação.",
+        "Comentário de fevereiro de 2025: fotos enganam e ausência de contato.",
+        "Texto complementar: 36 avaliações, anfitriã com dez anos de hospedagem e 99% de resposta.",
+        "Descrição: mínimo de cinco diárias no Carnaval; quadro de reserva: três noites."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Terraço",
+      "Varanda com vista",
+      "Sala e jantar",
+      "Cozinha",
+      "Quartos",
+      "Banheiro e área sanitária",
+      "Exterior do prédio"
+    ],
+    "observacoes": [
+      "Terraço e varanda mostram vista marítima; mesa e cadeiras aparecem parcialmente, assim como sofá, cozinha e camas.",
+      "Vista e ventilação natural são diferenciais plausíveis, corroborados por comentários."
+    ],
+    "limitacoes": [
+      "Janela de tradução repetida cobre grande parte das fotografias e escurece a captura; não permite verificar toda a distribuição, churrasqueira, vagas, estado de conservação ou lugares de dormir."
+    ]
+  },
+  "parecer": {
+    "resumo": "Apartamento muito próximo do mar com espaços sociais agradáveis, mas descanso coletivo exige concessões e há ressalvas materiais de manutenção e entrega.",
+    "experiencia_esperada": "Favorece praia a pé, refeições e contemplação do mar, porém oito pessoas dependerão de colchões extras e divisão de apenas dois quartos; esclarecer condições reais de limpeza e acomodação.",
+    "principais_pontos_positivos": [
+      "Acesso imediato à praia e comércio",
+      "Vista e terraço privativo",
+      "Cozinha e recursos de apoio",
+      "Ventilação natural corroborada"
+    ],
+    "principais_pontos_negativos": [
+      "Colchões extras necessários",
+      "Um banheiro completo para oito",
+      "Queixa grave de conservação e limpeza sem resolução comprovada",
+      "Necessidade de levar enxoval"
+    ],
+    "diferenciais": [
+      "Vista marítima nos espaços sociais",
+      "Compra de pescado fresco nas proximidades"
+    ],
+    "divergencias": [
+      "Mínimo de cinco diárias de Carnaval em conflito com oferta de três noites.",
+      "Relato de fevereiro de 2025 afirma divergência entre fotos e estado real; relatos posteriores positivos não confirmam reparos."
+    ],
+    "pendencias": [
+      "Confirmar disposição e qualidade dos colchões, climatização por quarto, limpeza e manutenção atuais, lugares à mesa, acesso ao terraço e churrasqueira, duas vagas e aceitação das três noites."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

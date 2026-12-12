@@ -6,7 +6,55 @@ from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import patch
 
+from rpa_base.cache import marcar_como_processado, salvar_checkpoint
 from scraper_chatgpt_avaliacao import PAUSA_ENTRE_CICLOS, bloquear_execucao, executar_freestyle, reservar_lote
+
+
+class CheckpointTest(unittest.TestCase):
+    def test_reaplica_substituicao_apos_winerror_5_e_preserva_dados_se_persistir(self):
+        erro = PermissionError(13, "Acesso negado")
+        erro.winerror = 5
+        anterior = {"processados": ["lote_01"], "falhas": {}}
+        posterior = {"processados": ["lote_01", "lote_02"], "falhas": {}}
+        substituir = Path.replace
+        with tempfile.TemporaryDirectory() as pasta:
+            arquivo = Path(pasta) / "checkpoint.json"
+            arquivo.write_text(json.dumps(anterior), encoding="utf-8")
+            tentativas = 0
+
+            def substituir_apos_liberar(temporario, destino):
+                nonlocal tentativas
+                tentativas += 1
+                self.assertEqual(json.loads(destino.read_text()), anterior)
+                if tentativas < 3:
+                    raise erro
+                return substituir(temporario, destino)
+
+            with patch.object(Path, "replace", substituir_apos_liberar), patch("rpa_base.cache.time.sleep") as espera:
+                salvar_checkpoint(str(arquivo), posterior)
+                self.assertEqual([chamada.args[0] for chamada in espera.call_args_list], [0.2, 0.4])
+            self.assertEqual(json.loads(arquivo.read_text()), posterior)
+
+            with patch.object(Path, "replace", side_effect=erro), patch("rpa_base.cache.time.sleep"):
+                with self.assertRaises(PermissionError):
+                    salvar_checkpoint(str(arquivo), anterior)
+            self.assertEqual(json.loads(arquivo.read_text()), posterior)
+            self.assertEqual(list(arquivo.parent.iterdir()), [arquivo])
+
+    def test_lote_ja_confirmado_so_regrava_quando_ha_falha_para_limpar(self):
+        with tempfile.TemporaryDirectory() as pasta:
+            arquivo = str(Path(pasta) / "checkpoint.json")
+            anterior = {"processados": ["lote_01"], "falhas": {"lote_02": "Saída inacessível"}}
+            salvar_checkpoint(arquivo, anterior)
+            with patch("rpa_base.cache.salvar_checkpoint", wraps=salvar_checkpoint) as salvar:
+                marcar_como_processado(arquivo, "lote_01")
+                salvar.assert_not_called()
+                marcar_como_processado(arquivo, "lote_02")
+                marcar_como_processado(arquivo, "lote_02")
+                salvar.assert_called_once()
+            self.assertEqual(json.loads(Path(arquivo).read_text()), {
+                "processados": ["lote_01", "lote_02"], "falhas": {},
+            })
 
 
 class RitmoLotesTest(unittest.TestCase):

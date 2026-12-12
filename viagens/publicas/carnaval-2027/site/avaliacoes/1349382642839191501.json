@@ -1,0 +1,184 @@
+{
+  "airbnb_id": "1349382642839191501",
+  "titulo": "Casa na praia Itapoá SC",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Texto complementar: oferta com botão Reservar para 8 hóspedes de 06/02/2027 a 09/02/2027, total exibido de R$ 2510.00, dentro do teto de R$ 3.600. Não há taxa obrigatória adicional quantificada na captura.",
+      "Cabeçalho do texto complementar permite 10 hóspedes; oito na consulta.",
+      "Estacionamento gratuito anunciado para até oito carros.",
+      "Check-in flexível e checkout antes das 19h; cancelamento gratuito antes de 01/02/2027."
+    ],
+    "pendencias": [
+      "Confirmar arranjo dos dormitórios (cinco ou seis), sem impedimento documentado à ocupação por oito.",
+      "Reconfirmar disponibilidade e total na reserva; detalhamento de taxas e regras integrais não capturados."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2510,
+    "por_pessoa_brl": 313.75,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Itapoá e o relato de acesso rápido e entorno tranquilo sustentam uma rotina de praia viável, mas não permitem definir se as idas e voltas são confortáveis a pé nem a conveniência de compras.",
+      "pontos_positivos": [
+        "Entorno tranquilo e acesso rápido segundo hóspede"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: Itapoá, SC.",
+        "Comentário de janeiro de 2026: nem perto demais nem longe demais da praia, local tranquilo e acesso rápido."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os cinco dormitórios documentados e seis camas permitem distribuir oito pessoas sem ocupar a sala, com boa separação para descansar. Os ambientes são simples, alguns com pouco espaço junto às camas, e não há ar-condicionado oferecido; o conforto térmico efetivo permanece incerto.",
+      "pontos_positivos": [
+        "Cinco dormitórios no tour",
+        "Camas de casal e solteiro",
+        "Janelas em vários quartos"
+      ],
+      "pontos_negativos": [
+        "Sem ar-condicionado anunciado",
+        "Alguns quartos com circulação reduzida"
+      ],
+      "evidencias": [
+        "Texto complementar: quatro quartos com cama de casal e um com duas de solteiro.",
+        "Galeria: quartos 1 a 5, camas e janelas, paredes de madeira em vários ambientes.",
+        "Descrição menciona cinco quartos de casal mais um de solteiros, divergindo do cabeçalho.",
+        "Lista de não oferecidos: ar-condicionado."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha alongada tem bancadas generosas e espaço para preparar refeições em conjunto; dois banheiros e estacionamento amplo ajudam a rotina de oito. Máquina de lavar e Wi-Fi complementam a operação, mas a indicação de água quente não oferecida merece esclarecimento antes da estadia.",
+      "pontos_positivos": [
+        "Bancadas amplas e cozinha equipada declarada",
+        "Dois banheiros anunciados",
+        "Máquina de lavar e Wi-Fi",
+        "Estacionamento gratuito para até oito carros"
+      ],
+      "pontos_negativos": [
+        "Água quente consta como não oferecida"
+      ],
+      "evidencias": [
+        "Descrição: geladeira, fogão, micro-ondas, utensílios e até oito carros.",
+        "Galeria: cozinha com bancadas e geladeira, terreno com carro e dois registros de banheiro semelhantes.",
+        "Comodidades: máquina de lavar, Wi-Fi e água quente não oferecida."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A cozinha e a área de refeições abrigada, a varanda extensa com rede e o terreno arborizado favorecem longos períodos em casa. A sala tem TV e sofá, mas aparenta oferecer menos assentos confortáveis do que o necessário para os oito simultaneamente; o conjunto externo e coberto amplia as alternativas.",
+      "pontos_positivos": [
+        "Varanda coberta com rede",
+        "Espaço amplo para circular e conviver",
+        "Churrasqueira exclusiva anunciada",
+        "Área de refeições com bancos"
+      ],
+      "pontos_negativos": [
+        "Sala com assentos limitados para oito"
+      ],
+      "evidencias": [
+        "Galeria: varanda frontal, redes, pátio arborizado, mesa e bancos na área coberta, sala com sofá e TV.",
+        "Descrição e destaques: churrasqueira e sala."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "As superfícies e móveis visíveis apresentam acabamento simples e uso normal, sem sinal inequívoco de deterioração grave nas imagens. O único comentário confirma limpeza e correspondência com as fotos, uma corroboração útil, embora limitada.",
+      "pontos_positivos": [
+        "Relato de limpeza",
+        "Pisos e superfícies aparentemente utilizáveis"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: pisos cerâmicos, bancadas, camas e banheiros sem dano grave evidente na resolução disponível.",
+        "Comentário de janeiro de 2026: espaço amplo e limpo."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O relato de entrega conforme as imagens e solução ágil de uma necessidade favorece a confiança. A descrição conta seis dormitórios enquanto o cabeçalho e o tour mostram cinco; isso exige esclarecimento, embora o arranjo de cinco já seja plausível para oito.",
+      "pontos_positivos": [
+        "Hóspede confirma correspondência com imagens",
+        "Atendimento e solução ágil relatados"
+      ],
+      "pontos_negativos": [
+        "Contagem de dormitórios inconsistente",
+        "Taxa de resposta de 67%"
+      ],
+      "evidencias": [
+        "Comentário de janeiro de 2026: como nas imagens e solução com agilidade.",
+        "Texto complementar: 10 hóspedes, 5 quartos, 6 camas; descrição: 5 quartos casal e 1 de solteiros.",
+        "Anfitrião: 67%, até um dia."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala",
+      "Cozinha e área de refeições",
+      "Cinco quartos",
+      "Banheiros",
+      "Varanda",
+      "Terreno externo"
+    ],
+    "observacoes": [
+      "Cozinha com bancadas extensas e área coberta com bancos favorece uso coletivo.",
+      "Quartos simples com camas permanentes.",
+      "Varanda e terreno arborizado oferecem espaço de permanência; veículo visível no pátio.",
+      "Registros dos dois banheiros parecem muito semelhantes."
+    ],
+    "limitacoes": [
+      "Mosaico estreito limita inspeção de detalhes e confirmação de dois banheiros distintos.",
+      "Não confirma temperatura, higiene futura, dimensões ou capacidade exata da mesa."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa espaçosa e simples, com boa separação dos dormitórios e áreas externas úteis para o grupo.",
+    "experiencia_esperada": "A tendência é de estadia doméstica confortável, com refeições em conjunto e descanso distribuído pelos quartos, dependendo da confirmação do acesso à praia e dos banhos.",
+    "principais_pontos_positivos": [
+      "Cinco quartos documentados",
+      "Cozinha ampla",
+      "Varanda e terreno",
+      "Atendimento favorável relatado"
+    ],
+    "principais_pontos_negativos": [
+      "Ar-condicionado não oferecido",
+      "Água quente não oferecida na lista",
+      "Sala com assentos limitados"
+    ],
+    "diferenciais": [
+      "Varanda com redes e espaço arborizado",
+      "Estacionamento para até oito carros declarado"
+    ],
+    "divergencias": [
+      "Descrição contabiliza seis quartos; cabeçalho e tour contabilizam cinco.",
+      "Campo normalizado de máximo indica oito, mas cabeçalho informa dez; ambos permitem oito."
+    ],
+    "pendencias": [
+      "Confirmar número real de quartos, ventiladores, roupa de cama e banho e água quente.",
+      "Confirmar distância e percurso à praia e comércio.",
+      "Confirmar dois banheiros distintos e regras completas."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

@@ -1,0 +1,193 @@
+{
+  "airbnb_id": "1071178664268933872",
+  "titulo": "Casa de Praia Tranquila",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta exibida com botão Reservar para 8 hóspedes, de 06/02/2027 a 09/02/2027, total de R$ 1804.00, dentro do teto de R$ 3.600. Nenhuma taxa adicional de valor conhecido na captura.",
+      "Capacidade de oito explícita. Estacionamento gratuito anunciado; pátio visível. Check-in das 14h às 16h, checkout antes das 11h com self check-in. Silêncio das 22h às 8h30, festas proibidas, convivência normal compatível. Cancelamento gratuito antes de 01/02/2027, depois reembolso parcial antes do check-in."
+    ],
+    "pendencias": [
+      "Confirmar duas vagas e instruções de localização/entrada.",
+      "Conferir regras integrais e eventual cobrança obrigatória adicional no fechamento; detalhamento das taxas não capturado. Oferta restrita ao momento da captura."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1804,
+    "por_pessoa_brl": 225.5,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A praia fica a 1,9 km, cerca de cinco minutos de carro ou vinte a pé segundo anúncio. A rua tranquila é corroborada por hóspedes, mas as idas e voltas com oito pessoas e itens de praia são menos espontâneas e tendem a exigir organização dos carros.",
+      "pontos_positivos": [
+        "Praia acessível de carro e a pé segundo anúncio",
+        "Entorno tranquilo corroborado",
+        "Restaurantes e praias próximos de carro segundo destaque"
+      ],
+      "pontos_negativos": [
+        "Distância de 1,9 km reduz facilidade de retornos rápidos a pé"
+      ],
+      "evidencias": [
+        "Descrição: 1900 m, cinco minutos de carro, vinte a pé.",
+        "Comentários de janeiro de 2026: praia próxima de carro, rua tranquila.",
+        "Destaque: Praia da Enseada e restaurantes a curta distância de carro."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três quartos de casal oferecem seis lugares em camas fixas, complementados por três colchões de solteiro. Para oito, dois lugares extras serão usados; não está demonstrado se cabem nos quartos sem comprometer circulação. O quarto principal tem ar-condicionado e os demais ventiladores de teto declarados.",
+      "pontos_positivos": [
+        "Três dormitórios",
+        "Ar-condicionado no principal e ventiladores nos demais",
+        "Colchões extras disponíveis"
+      ],
+      "pontos_negativos": [
+        "Dois hóspedes precisam de colchões extras",
+        "Distribuição dos colchões pode reduzir circulação"
+      ],
+      "evidencias": [
+        "Descrição: três quartos de casais, três colchões de solteiro; climatização descrita.",
+        "Galeria: quartos com camas e móveis, sem distribuição extra claramente visível.",
+        "Texto complementar: três camas."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha conjugada tem móveis planejados, eletrodomésticos e utensílios corroborados por hóspedes. Um banheiro completo e um lavabo aliviam parcialmente a demanda, mas não eliminam a fila de banho. Houve relato de pressão baixa da água, reconhecido pelo anfitrião; a situação atual merece confirmação.",
+      "pontos_positivos": [
+        "Cozinha equipada e funcional",
+        "Lavabo junto à piscina",
+        "Lavanderia, varal e Wi-Fi",
+        "Estacionamento gratuito e fechadura inteligente"
+      ],
+      "pontos_negativos": [
+        "Um único banheiro completo para oito",
+        "Relato de pressão baixa da água em janeiro de 2026",
+        "Água quente listada como indisponível"
+      ],
+      "evidencias": [
+        "Descrição: fogão, geladeira, forno, micro-ondas, banheiro e lavabo, varal.",
+        "Galeria: bancada, equipamentos e sanitários separados.",
+        "Comentário de janeiro de 2026: fluxo fraco; resposta atribui à demanda da cidade e limitação da caixa.",
+        "Comodidades: máquina de lavar, estacionamento gratuito, água quente indisponível."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A integração de sala e cozinha com mesa de oito lugares permite refeições coletivas, e a área da piscina nos fundos, com churrasqueira e duas mesas, torna a permanência na casa uma atividade própria. Há opções cobertas e TV com streaming; a piscina é de dimensões visualmente moderadas, adequada a relaxamento, não necessariamente a oito pessoas simultaneamente.",
+      "pontos_positivos": [
+        "Piscina e área de churrasqueira de uso integral declarado",
+        "Mesa interna de oito lugares",
+        "Mesas externas de seis e três lugares",
+        "Sala integrada e TV com streaming"
+      ],
+      "pontos_negativos": [
+        "Piscina de porte aparentemente moderado; uso simultâneo por oito pode ser apertado"
+      ],
+      "evidencias": [
+        "Descrição: mesa de oito, mesas externas de seis e três, piscina, churrasqueira e acesso a todos os espaços.",
+        "Galeria: sala integrada, mesa, piscina com deck e área externa.",
+        "Comentário de fevereiro de 2026 elogia área da piscina; comentário de março de 2025 destaca piscina e área gourmet."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A galeria mostra revestimentos e móveis com aparência cuidada e vários hóspedes elogiam limpeza e manutenção. Um relato concreto de piscina parcialmente suja em janeiro de 2026, reconhecido pelo anfitrião, impede afirmar padrão excelente uniforme; não há evidência de recorrência.",
+      "pontos_positivos": [
+        "Ambientes e mobiliário aparentemente bem mantidos",
+        "Relatos de casa limpa e impecável"
+      ],
+      "pontos_negativos": [
+        "Episódio documentado de piscina com limpeza insuficiente"
+      ],
+      "evidencias": [
+        "Galeria: pisos, bancadas, quartos e piscina em aparência geral cuidada.",
+        "Comentários de janeiro de 2026: casa impecável e tudo limpo.",
+        "Comentário de janeiro de 2026 com nota 2: piscina meio suja; anfitrião reconheceu limpeza insuficiente."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A maioria dos relatos corrobora descrição, atendimento rápido e resolução de problemas, incluindo assistência concreta em situações imprevistas. Uma divergência entre localização no aplicativo e endereço real dificultou a chegada de um hóspede; instruções atualizadas devem ser confirmadas. A resposta do anfitrião a problemas foi transparente.",
+      "pontos_positivos": [
+        "Correspondência com descrição relatada",
+        "Respostas rápidas e resolução ágil corroboradas",
+        "Histórico favorável e assistência em imprevistos"
+      ],
+      "pontos_negativos": [
+        "Divergência de localização no aplicativo relatada em uma chegada"
+      ],
+      "evidencias": [
+        "Comentário de janeiro de 2026: descrição correspondente e instruções claras.",
+        "Comentário de fevereiro de 2026: pedidos resolvidos agilmente.",
+        "Comentário de março de 2025: anfitrião acomodou atraso na chegada.",
+        "Comentário de janeiro de 2026: localização não batia com aplicativo; anfitrião respondeu às demais reclamações.",
+        "21 avaliações anunciadas, dez capturadas."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha",
+      "Área de jantar",
+      "Três quartos",
+      "Banheiro completo",
+      "Lavabo",
+      "Exterior",
+      "Piscina e área de churrasco"
+    ],
+    "observacoes": [
+      "Sala e cozinha integradas e mesa visível favorecem refeições em grupo.",
+      "Piscina nos fundos com deck, muros e áreas de apoio; constitui espaço distinto para relaxamento.",
+      "Fachada e pátio pavimentado visíveis, mas sem prova de capacidade de dois veículos."
+    ],
+    "limitacoes": [
+      "Galeria extremamente estreita (178 px de largura); detalhes dos colchões, instalações e assentos não podem ser verificados finamente.",
+      "Não permite aferir dimensões ou condição atual da piscina."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa com estrutura especialmente voltada à permanência, piscina e refeições coletivas, em entorno tranquilo relatado.",
+    "experiencia_esperada": "Permite alternar praia de carro, descanso na piscina e refeições conjuntas; a organização de colchões adicionais e horários de banho exige atenção.",
+    "principais_pontos_positivos": [
+      "Piscina e churrasqueira",
+      "Mesa para oito",
+      "Cozinha integrada",
+      "Histórico favorável de atendimento"
+    ],
+    "principais_pontos_negativos": [
+      "Praia a 1,9 km",
+      "Dois lugares de dormir dependem de colchões adicionais",
+      "Um banheiro completo e relato de baixa pressão"
+    ],
+    "diferenciais": [
+      "Área de piscina integrada à rotina de lazer e espaços de refeição internos e externos"
+    ],
+    "divergencias": [
+      "Relato isolado de endereço divergente do aplicativo; não há confirmação de correção.",
+      "Campo normalizado de banheiros não numérico; descrição e texto esclarecem um banheiro completo e um lavabo."
+    ],
+    "pendencias": [
+      "Confirmar duas vagas, disposição dos colchões, água quente, pressão da água, limpeza da piscina e instruções de acesso atualizadas."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

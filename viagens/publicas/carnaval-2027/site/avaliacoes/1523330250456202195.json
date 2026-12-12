@@ -1,0 +1,175 @@
+{
+  "airbnb_id": "1523330250456202195",
+  "titulo": "Casa MaJu",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta exibida com botão Reservar para 8 hóspedes, de 06/02/2027 a 09/02/2027, total de R$ 1733.00, dentro do teto de R$ 3.600. Nenhuma taxa adicional de valor conhecido na captura.",
+      "Capacidade de oito explícita. Estacionamento gratuito anunciado; portão visível. Check-in após 12h e checkout antes de 10h. Cancelamento gratuito antes de 05/02/2027, depois reembolso parcial até check-in."
+    ],
+    "pendencias": [
+      "Confirmar estacionamento simultâneo dos dois carros.",
+      "Conferir regras integrais e eventual cobrança obrigatória adicional no fechamento; detalhamento das taxas não capturado. Oferta restrita ao momento da captura."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1733,
+    "por_pessoa_brl": 216.63,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Cinco quadras do mar favorecem saídas a pé e retorno para refeições; a oferta declarada de comércio próximo reduz a necessidade de ir ao centro, que fica a 9 km. O comentário corrobora a localização sem detalhar o trajeto.",
+      "pontos_positivos": [
+        "Praia a cinco quadras declaradas",
+        "Comércio cotidiano próximo"
+      ],
+      "pontos_negativos": [
+        "Centro a 9 km, exigindo deslocamento maior para serviços centrais"
+      ],
+      "evidencias": [
+        "Descrição integral: 05 quadras do mar, 09 km do centro, mercado, padaria, farmácia e restaurantes próximos.",
+        "Comentário de janeiro de 2026: localização boa."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três quartos permitem separar o grupo, com sete lugares em camas fixas (duas de casal, beliche e solteiro). O oitavo precisa de colchão adicional ou sofá-cama; usar colchão no quarto preservaria a sala, mas reduz circulação. Há ar-condicionado visível em um quarto e ventiladores em outros, sem confirmação de cobertura térmica completa.",
+      "pontos_positivos": [
+        "Três dormitórios",
+        "Alternativas extras para acomodar o oitavo hóspede",
+        "Ar-condicionado visível no quarto 1"
+      ],
+      "pontos_negativos": [
+        "Um hóspede além das sete vagas em camas fixas",
+        "Colchão extra pode ocupar passagem"
+      ],
+      "evidencias": [
+        "Descrição e distribuição de camas: duas camas de casal, beliche, cama de solteiro, colchões extras e sofá-cama.",
+        "Galeria: quarto 1 com beliche, solteiro e aparelho split; quartos 2 e 3 com camas de casal; ventilador de mesa no quarto 3.",
+        "Comentário: casa muito confortável, sem especificar sono."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha com bancada em L e geladeira de porte usual permite organizar refeições, enquanto dois banheiros completos reduzem filas. Lavanderia e chuveiro externo ajudam após a praia. A água quente consta indisponível e as duas vagas não estão confirmadas.",
+      "pontos_positivos": [
+        "Dois banheiros completos",
+        "Bancada em L e geladeira",
+        "Máquina de lavar, Wi-Fi e chuveiro externo",
+        "Estacionamento gratuito anunciado"
+      ],
+      "pontos_negativos": [
+        "Água quente listada como indisponível"
+      ],
+      "evidencias": [
+        "Galeria: cozinha com armários, bancada e geladeira; dois banheiros com box; portão e acesso de brita.",
+        "Comodidades: máquina de lavar, Wi-Fi, estacionamento gratuito, chuveiro externo.",
+        "Texto complementar: água quente e itens básicos indisponíveis."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Varanda coberta com rede e mesa oferece alternativa agradável à sala estreita e constitui o principal espaço para reunir amigos. Churrasqueira privativa e mesa interna ampliam opções, embora não se veja acomodação simultânea confortável para oito em uma única mesa ou sofá.",
+      "pontos_positivos": [
+        "Varanda coberta e rede",
+        "Churrasqueira privativa declarada",
+        "Alternativas internas e externas"
+      ],
+      "pontos_negativos": [
+        "Sala com sofá de capacidade limitada",
+        "Mesas visíveis aparentemente não acomodam oito juntas"
+      ],
+      "evidencias": [
+        "Galeria: sala comprida com sofá e TV; mesa interna; varanda coberta com mesa, cadeiras e rede.",
+        "Destaques: churrasqueira privativa no pátio."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Pisos, paredes e banheiros têm aparência íntegra e organizada, com revestimentos claros e boxes bem apresentados. Mobiliário simples não aparenta deterioração relevante. A limpeza efetiva não é detalhada no único comentário.",
+      "pontos_positivos": [
+        "Banheiros visualmente bem conservados",
+        "Ambientes organizados e sem avarias evidentes"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: revestimentos dos banheiros, pisos, armários da cozinha e dormitórios sem danos relevantes visíveis.",
+        "Comentário de janeiro de 2026 elogia conforto, sem avaliação específica de limpeza."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A descrição dos quartos e a estrutura visual são coerentes; o único hóspede relata atendimento prestativo e conforto. A amostra é pequena, mas oferece evidência positiva concreta sem divergências materiais identificadas.",
+      "pontos_positivos": [
+        "Coerência entre descrição e galeria",
+        "Atendimento prestativo relatado",
+        "Resposta anunciada de 100%"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentário de janeiro de 2026: Juliana foi solícita em tudo que precisaram.",
+        "Descrição e galeria mostram três quartos e estrutura compatível.",
+        "Texto complementar: um ano de hospedagem e resposta em poucas horas."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha",
+      "Três quartos",
+      "Dois banheiros completos",
+      "Varanda coberta",
+      "Fachada e portão",
+      "Área de refeições"
+    ],
+    "observacoes": [
+      "Sala estreita com um sofá; varanda coberta com rede e mesa favorece permanência ao ar livre.",
+      "Cozinha com bancada em L e geladeira; banheiros com box e revestimentos claros.",
+      "Fotos de praia e trilha são do entorno, não instalações privativas."
+    ],
+    "limitacoes": [
+      "Uma vista principal por dormitório; não permite aferir dimensões ou conforto dos colchões.",
+      "Churrasqueira, lavanderia e duas vagas não ficam suficientemente demonstradas."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa funcional próxima ao mar, com três quartos e varanda que favorece a convivência.",
+    "experiencia_esperada": "Permite alternar praia, refeições e descanso na varanda; será necessário combinar o lugar de dormir do oitavo hóspede e organizar os assentos coletivos.",
+    "principais_pontos_positivos": [
+      "Acesso à praia e comércio",
+      "Dois banheiros completos",
+      "Varanda coberta"
+    ],
+    "principais_pontos_negativos": [
+      "Oitavo lugar depende de acomodação adicional",
+      "Sala com assentos limitados",
+      "Água quente listada como indisponível"
+    ],
+    "diferenciais": [
+      "Varanda com rede e churrasqueira privativa"
+    ],
+    "divergencias": [],
+    "pendencias": [
+      "Confirmar duas vagas, água quente, fornecimento de roupa de cama e banho, climatização dos quartos e mesa para oito."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

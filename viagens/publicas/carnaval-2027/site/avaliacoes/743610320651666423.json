@@ -1,0 +1,195 @@
+{
+  "airbnb_id": "743610320651666423",
+  "titulo": "Casa agradável e confortável com churrasqueira!",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Texto complementar e descrição permitem até 10 hóspedes; oferta capturada de R$ 2.000 para 8 pessoas e 3 noites, abaixo do teto.",
+      "Descrição exige 4 pernoites no Carnaval, incompatíveis com as 3 noites planejadas se a regra prevalecer; botão de reserva para 3 noites contradiz a regra.",
+      "Cobrança declarada de R$ 100 por diária por pessoa adicional sem definição inequívoca de ocupação-base; não somada por falta de aplicabilidade clara.",
+      "Estacionamento gratuito no local; check-in após 12h e checkout antes de 13h. Cancelamento gratuito antes de 07/01, parcial antes de 30/01."
+    ],
+    "pendencias": [
+      "Confirmar expressamente se aceita as três noites de Carnaval e se R$ 2.000 inclui os oito hóspedes e todas as taxas; se o mínimo de quatro noites for confirmado, é inelegível.",
+      "Confirmar duas vagas e regras integrais."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2000,
+    "por_pessoa_brl": 250,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 5.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "A praia a cerca de 900 m é acessível a pé em princípio, mas idas repetidas com itens de praia exigem mais esforço. Mercado e padaria próximos ajudam; rua sem asfalto dificulta acesso sob chuva, e o centro demanda deslocamento de carro.",
+      "pontos_positivos": [
+        "Mercado e padaria próximos corroborados",
+        "Avenida facilita acesso ao centro",
+        "Morro do Cristo a 6 km declarado"
+      ],
+      "pontos_negativos": [
+        "Rua sem asfalto e acesso prejudicado sob chuva",
+        "Praia não imediatamente próxima"
+      ],
+      "evidencias": [
+        "Descrição: Nereidas, 900 m da praia e 6 km do Morro do Cristo.",
+        "Comentário de janeiro de 2025: rua sem asfalto, centro a cerca de 10 min de carro.",
+        "Comentário de fevereiro de 2026: comércio essencial acessível."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Três quartos mostram camas de casal e um beliche, configuração aparentemente suficiente para oito sem uso da sala. A quinta cama anunciada não é identificável com segurança, mas hóspede relata que dez pessoas ficaram bem acomodadas e havia ventiladores em todos os quartos. É necessário levar enxoval próprio.",
+      "pontos_positivos": [
+        "Camas fixas aparentemente suficientes",
+        "Três dormitórios",
+        "Ventilação corroborada"
+      ],
+      "pontos_negativos": [
+        "Levar roupa de cama e travesseiros",
+        "Compartilhamento do quarto maior"
+      ],
+      "evidencias": [
+        "Galeria: quartos 1 e 2 com camas de casal; quarto 3 com cama de casal e beliche, além de estrutura baixa visível; tipo exato da quinta cama a confirmar.",
+        "Capacidade: 3 quartos e 5 camas.",
+        "Comentário de janeiro de 2025: quartos com ventiladores e acomodou dez pessoas.",
+        "Descrição: levar enxoval e travesseiros."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha visivelmente equipada com fogão, geladeira e bancada e segundo espaço de preparo apoiam refeições para oito. Dois banheiros ajudam, mas água quente não é oferecida e houve episódio de falta de água municipal. Sem Wi-Fi ou lavadora; duas vagas ainda não confirmadas.",
+      "pontos_positivos": [
+        "Cozinha e utensílios corroborados",
+        "Dois banheiros",
+        "Ducha externa e estacionamento gratuito"
+      ],
+      "pontos_negativos": [
+        "Água quente não oferecida na lista",
+        "Falta de água municipal registrada uma vez",
+        "Sem Wi-Fi e máquina de lavar"
+      ],
+      "evidencias": [
+        "Galeria: fogão, geladeira, bancada, dois banheiros e acesso amplo pelo pátio.",
+        "Comodidades: água quente, Wi-Fi e lavadora indisponíveis.",
+        "Comentário de janeiro de 2025: falta de água municipal e auxílio com mangueira; utensílios em bom estado.",
+        "Comentário de fevereiro de 2026: utensílios necessários disponíveis."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Sala com sofás e cozinha com mesa, somadas à área de churrasqueira coberta com mesa maior e ao terreno exclusivo, permitem refeições e permanência prolongada com privacidade. O pátio é em parte descoberto, mas há abrigo para convívio.",
+      "pontos_positivos": [
+        "Área de churrasqueira coberta com mesa",
+        "Sala com sofás",
+        "Quintal murado e exclusivo",
+        "Área de refeições adicional"
+      ],
+      "pontos_negativos": [
+        "Assentos da sala não parecem suficientes para todos ao mesmo tempo"
+      ],
+      "evidencias": [
+        "Galeria: sala com dois sofás amarelos, área de jantar e área coberta com churrasqueira e mesa de madeira; quintal amplo.",
+        "Descrição: casa exclusiva, sozinha no terreno e muros altos.",
+        "Comentário de janeiro de 2025: quintal espaçoso e área de churrasco."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Ambientes claros e revestidos parecem funcionais e há relatos de limpeza e utensílios bem conservados. Há ressalva antiga de insetos associados à vegetação vizinha e algumas marcas de uso; não há base para afirmar infestação recorrente.",
+      "pontos_positivos": [
+        "Limpeza e utensílios em bom estado relatados",
+        "Ambientes visualmente organizados"
+      ],
+      "pontos_negativos": [
+        "Relato isolado de pernilongos e outros insetos em janeiro de 2023"
+      ],
+      "evidencias": [
+        "Galeria: quartos e cozinha visualmente organizados; banheiros simples com marcas de uso.",
+        "Comentário de janeiro de 2025: casa limpa e utensílios em bom estado.",
+        "Comentário de fevereiro de 2026: fácil manter limpa.",
+        "Comentário de janeiro de 2023: insetos associados à vegetação do entorno."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Hóspedes confirmam correspondência com fotos e destacam recepção e suporte inclusive durante interrupção de água. A condição mínima de Carnaval, embora expressamente informada, conflita com a oferta de três noites, deixando a condução desta reserva incerta.",
+      "pontos_positivos": [
+        "Atendimento bem corroborado",
+        "Ajuda concreta durante problema externo",
+        "Descrição da simplicidade coerente com fotos"
+      ],
+      "pontos_negativos": [
+        "Contradição entre mínimo sazonal e oferta de três noites"
+      ],
+      "evidencias": [
+        "Comentários de janeiro de 2023: casa igual às fotos; janeiro de 2025: apoio na falta de água; janeiro e fevereiro de 2026: boa recepção.",
+        "Descrição: Carnaval exige quatro pernoites.",
+        "Quadro de reserva: três noites com botão Reservar."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha",
+      "Área de jantar",
+      "Três quartos",
+      "Dois banheiros",
+      "Área de churrasqueira",
+      "Quintal"
+    ],
+    "observacoes": [
+      "Dois sofás e mesas em ambientes distintos; cozinha interna revestida e equipada visualmente.",
+      "Área coberta com churrasqueira e mesa de madeira amplia alternativas de convívio.",
+      "Quintal amplo, parte pavimentada e parte gramada."
+    ],
+    "limitacoes": [
+      "Não é possível confirmar dimensões, conforto de colchões, capacidade exata de estacionamento ou funcionamento da água quente por foto."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa exclusiva e funcional com bom espaço de convivência e relatos favoráveis de atendimento; condições da reserva precisam ser esclarecidas.",
+    "experiencia_esperada": "Boa base para cozinhar, reunir amigos e descansar, com deslocamentos de praia menos imediatos e recursos de apoio básicos.",
+    "principais_pontos_positivos": [
+      "Área de churrasqueira coberta",
+      "Três quartos e dois banheiros",
+      "Quintal privativo",
+      "Atendimento corroborado"
+    ],
+    "principais_pontos_negativos": [
+      "Rua sem asfalto",
+      "Praia a 900 m",
+      "Sem água quente anunciada, Wi-Fi ou lavadora",
+      "Necessidade de levar enxoval"
+    ],
+    "diferenciais": [
+      "Área de refeições interna e coberta externa"
+    ],
+    "divergencias": [
+      "Capacidade normalizada de 8 versus 10 no texto, sem impedimento para oito.",
+      "Mínimo de quatro noites no Carnaval versus oferta de três; divergência não resolvida.",
+      "Taxa por hóspede adicional sem ocupação-base explícita."
+    ],
+    "pendencias": [
+      "Resolver duração mínima e condições da reserva; confirmar água quente, abastecimento, duas vagas, composição das cinco camas e enxoval."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

@@ -1,0 +1,183 @@
+{
+  "airbnb_id": "1336196389637805914",
+  "titulo": "A sua casa de Praia em São Chico",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Texto complementar: total de R$ 2345.00 exibido para 8 hóspedes, de 06/02/2027 a 09/02/2027, com botão Reservar. Dentro do teto de R$ 3.600.",
+      "Capacidade para oito sustentada pelo anúncio. Nenhuma incompatibilidade comprovada com a convivência normal do grupo.",
+      "O total é o valor exibido na captura, sem discriminação das taxas nem indicação de cobrança obrigatória adicional; não foram estimados acréscimos.",
+      "Estacionamento gratuito no local e na rua anunciado; quantidade de vagas internas não informada.",
+      "Check-in depois das 14h, checkout antes das 12h; cancelamento gratuito antes de 01/02.",
+      "Cabeçalho anuncia oito e descrição menciona até dez; ambas as versões permitem oito."
+    ],
+    "pendencias": [
+      "Reconfirmar disponibilidade, total final e regras integrais antes de reservar; captura de 11/12/2026.",
+      "Confirmar configuração de camas, vagas para dois carros e condições de uso do pátio compartilhado."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2345,
+    "por_pessoa_brl": 293.13,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A Praia de Ubatuba fica a 1,1 km segundo o anúncio, com outras duas praias acessíveis de carro. Isso favorece passeios esporádicos, mas torna as idas e voltas menos imediatas; a conveniência de compras e o trajeto a pé não foram detalhados.",
+      "pontos_positivos": [
+        "Três praias com distâncias declaradas",
+        "Deslocamentos de carro aparentemente curtos"
+      ],
+      "pontos_negativos": [
+        "Praia mais próxima a 1,1 km, exigindo caminhada mais longa ou carro"
+      ],
+      "evidencias": [
+        "Descrição: Ubatuba 1,1 km/3 min de carro; Enseada 3,6 km/7 min; Prainha 4,4 km/10 min."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Dois quartos com camas e colchões extras e um sofá-cama permitem acomodação flexível, mas a configuração indicada tende a exigir colchões adicionais e possivelmente a sala para oito. Há ar-condicionado anunciado; as fotos mostram camas em dormitórios, sem resolver a diferença entre os totais de leitos informados.",
+      "pontos_positivos": [
+        "Dois dormitórios com camas",
+        "Ar-condicionado e ventiladores portáteis anunciados"
+      ],
+      "pontos_negativos": [
+        "Uso provável de colchões extras e possível sofá-cama para oito",
+        "Privacidade limitada se a sala for usada para dormir"
+      ],
+      "evidencias": [
+        "Texto complementar: uma cama de casal e colchão extra por quarto, sofá-cama na sala.",
+        "Descrição: quatro camas mais sofá-cama e colchão; cabeçalho da página informa três camas.",
+        "Galeria: quartos com camas e espaço de circulação aparente."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A bancada extensa da cozinha favorece preparo de refeições, com fogão, geladeira e utensílios anunciados. Dois banheiros completos ajudam a rotina; um hóspede sentiu falta de recipientes e travessas. Acesso por escada é visível, água quente não oferecida e duas vagas precisam de confirmação.",
+      "pontos_positivos": [
+        "Bancada longa e cozinha equipada",
+        "Dois banheiros completos",
+        "Wi-Fi, varal e estacionamento gratuito"
+      ],
+      "pontos_negativos": [
+        "Falta de alguns utensílios relatada",
+        "Acesso por escadas",
+        "Água quente listada como indisponível"
+      ],
+      "evidencias": [
+        "Galeria: bancada comprida, banheiros com box, área de lavanderia e escadaria externa.",
+        "Comentário de dezembro de 2025: faltaram vasilhas com tampa e travessas.",
+        "Comodidades: varal, estacionamento no local e rua, água quente indisponível."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A área interna privativa tem sala e cozinha com mesa, enquanto a área coberta com churrasqueira e bilhar dá alternativas de lazer. O quintal é compartilhado com anfitriões e visitas, o que limita a autonomia do grupo. A mesa e sofá aparentam não acomodar oito simultaneamente; uso do sofá-cama pode restringir a sala à noite.",
+      "pontos_positivos": [
+        "Churrasqueira, mesa de bilhar e área coberta",
+        "Sala e mesa interna privativas"
+      ],
+      "pontos_negativos": [
+        "Quintal compartilhado com anfitriões e visitas",
+        "Relato de falta de ventilador na sala",
+        "Mesa e assentos internos aparentemente limitados"
+      ],
+      "evidencias": [
+        "Galeria: sala com sofá, mesa redonda e pátio com mesa de bilhar.",
+        "Descrição e comentário de dezembro de 2025 confirmam compartilhamento do quintal.",
+        "Mesmo comentário relata falta de ventilador na sala.",
+        "Texto complementar: sofá-cama na sala."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Os ambientes apresentam pisos e revestimentos aparentemente cuidados e banheiros organizados. Relatos distintos confirmam limpeza e organização na chegada, sem problemas relevantes de conservação documentados.",
+      "pontos_positivos": [
+        "Limpeza e organização corroboradas",
+        "Banheiros e superfícies aparentemente bem cuidados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: banheiros revestidos com box e cozinha organizada.",
+        "Comentários de janeiro e fevereiro de 2026 relatam casa limpa e organizada."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os quatro comentários corroboram atendimento gentil; três explicitamente indicam correspondência com anúncio ou fotos. O compartilhamento é informado de modo transparente. Há divergência textual entre quantidades de leitos e capacidade anunciada, exigindo confirmação, sem evidência de entrega enganosa.",
+      "pontos_positivos": [
+        "Atendimento reiteradamente elogiado",
+        "Compartilhamento do quintal informado",
+        "Relatos de correspondência às fotos"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentários de fevereiro e janeiro de 2026 e dezembro de 2025 confirmam fidelidade ao anúncio.",
+        "Texto complementar: resposta 100%, até uma hora.",
+        "Descrição e seção onde dormir apresentam contagens diferentes."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha e jantar",
+      "Dois quartos",
+      "Dois banheiros completos",
+      "Pátio",
+      "Área de lavanderia",
+      "Varanda",
+      "Escadas",
+      "Exterior"
+    ],
+    "observacoes": [
+      "Bancada extensa facilita preparo de alimentos.",
+      "Área coberta com mesa de bilhar, churrasqueira e assentos; compartilhamento é textual, não inferido da fachada.",
+      "Acesso externo por escada e pátio amplo visíveis."
+    ],
+    "limitacoes": [
+      "Galeria de 420 × 2047 px com detalhes pequenos; seção quarto 1 inclui fotos de banheiro e seção pátio inclui banheiro, sem comprovar banheiro adicional. Não confirma número de leitos nem vagas exclusivas."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa de dois quartos com boa cozinha e atendimento corroborado, mas autonomia externa e descanso para oito merecem atenção.",
+    "experiencia_esperada": "A convivência interna é privativa e há alternativas de lazer cobertas; parte das atividades externas ocorrerá em área compartilhada e as praias demandam deslocamento.",
+    "principais_pontos_positivos": [
+      "Anfitrião prestativo",
+      "Cozinha ampla e dois banheiros",
+      "Bilhar e churrasqueira"
+    ],
+    "principais_pontos_negativos": [
+      "Quintal compartilhado",
+      "Possível uso de sofá-cama e colchões extras",
+      "Falta pontual de utensílios e ventilação na sala"
+    ],
+    "diferenciais": [
+      "Área de lazer coberta com bilhar"
+    ],
+    "divergencias": [
+      "Cabeçalho informa três camas, estrutura quatro e descrição quatro mais sofá-cama e colchão; seção onde dormir lista dois colchões extras e sofá-cama. Capacidade textual varia entre oito e dez, sem impedir oito."
+    ],
+    "pendencias": [
+      "Confirmar leitos efetivos, água quente, duas vagas, ventilação da sala e regras de uso da área compartilhada."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

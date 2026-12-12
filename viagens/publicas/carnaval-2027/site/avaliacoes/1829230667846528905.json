@@ -1,0 +1,184 @@
+{
+  "airbnb_id": "1829230667846528905",
+  "titulo": "Com ar condicionado Sobradim Itapoá",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Total exibido de R$ 1.930 para oito hóspedes e três noites; descrição afirma que o preço do aplicativo é para quatro e cobra R$ 30 por excedente por dia.",
+      "Composição provisória conservadora: R$ 1.930 + 4 × R$ 30 × 3 = R$ 2.290, caso a cobrança esteja fora do total. Se já incluída, o total seria R$ 1.930. Ambos abaixo do teto.",
+      "Capacidade declarada de dez; oferta exibida nas datas. Uma vaga somente, segundo descrição.",
+      "Check-in 10h–18h; checkout antes das 11h; cancelamento gratuito antes de 05/02/2027."
+    ],
+    "pendencias": [
+      "Confirmar se suplemento de R$ 360 já está incluído ou será cobrado separadamente, e total final.",
+      "Definir estacionamento permitido para o segundo carro.",
+      "Conferir regras integrais do condomínio."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2290,
+    "por_pessoa_brl": 286.25,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Itapema do Norte é descrita como próxima de comércio, rodoviária e Três Pedras, oferecendo conveniência para abastecimento e passeios. Falta distância e rota até a praia para julgar idas e voltas frequentes sem carro.",
+      "pontos_positivos": [
+        "Comércio e alimentação próximos segundo anúncio",
+        "Bairro descrito como tranquilo"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: próximo ao centro, mercado, supermercado, sacolão, rodoviária e Três Pedras.",
+        "Texto complementar: Itapoá, Itapema do Norte, perto de lojas e restaurantes."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "As duas camas de casal e os dois beliches fornecem oito lugares em três quartos sem precisar transformar a sala em dormitório. Dois quartos climatizados, ventiladores e cortinas blackout ajudam no descanso, embora a distribuição concentre quatro pessoas em um dos quartos.",
+      "pontos_positivos": [
+        "Oito lugares fixos em três quartos",
+        "Ar-condicionado em dois quartos e ventiladores",
+        "Cortinas blackout anunciadas"
+      ],
+      "pontos_negativos": [
+        "Quarto com cama de casal e beliche concentra hóspedes",
+        "Não fornece roupa de cama"
+      ],
+      "evidencias": [
+        "Texto complementar: quarto 1 casal e colchão extra; quarto 2 beliche e dois colchões extras; quarto 3 queen e beliche; sala sofá-cama.",
+        "Descrição: ar-condicionado em dois quartos, ventiladores e ausência de roupa de cama.",
+        "Galeria: quartos com circulação limitada ao redor dos leitos, ventiladores e camas."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "A cozinha tem equipamento diversificado e dois banheiros permitem alguma simultaneidade. A bancada e circulação são relativamente compactas, e uma única vaga obriga o grupo a organizar o segundo carro fora da garagem oferecida.",
+      "pontos_positivos": [
+        "Fogão, forno, freezer, micro-ondas e utensílios anunciados",
+        "Dois banheiros e água quente",
+        "Lavadora, Wi-Fi e portão eletrônico"
+      ],
+      "pontos_negativos": [
+        "Uma vaga para dois carros",
+        "Cozinha com circulação aparentemente estreita",
+        "Roupa de banho não fornecida"
+      ],
+      "evidencias": [
+        "Descrição: vaga somente para um carro, portão eletrônico.",
+        "Comodidades: água quente, máquina de lavar, utensílios, refrigerador, freezer e fogão.",
+        "Galeria: cozinha com geladeira e fogão, dois banheiros com box e área de lavanderia."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A sala, mesa e churrasqueira viabilizam refeições e conversas, mas os assentos internos parecem pouco suficientes para oito reunidos simultaneamente. A churrasqueira do condomínio é compartilhada, o que limita a autonomia de uso e reduz a flexibilidade de permanecer em grupo.",
+      "pontos_positivos": [
+        "Sala com TV e sofá",
+        "Churrasqueira grande compartilhada",
+        "Mesa de jantar e rede anunciadas"
+      ],
+      "pontos_negativos": [
+        "Assentos internos aparentemente insuficientes para oito juntos",
+        "Área de churrasco compartilhada com outros moradores"
+      ],
+      "evidencias": [
+        "Galeria: sofá, mesa pequena com cadeiras, rede e churrasqueira em área comum.",
+        "Descrição: 12 sobrados geminados, churrasqueira ao fundo em frente à garagem.",
+        "Destaque: grill ao ar livre compartilhado."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Os interiores mostram mobiliário e revestimentos simples, aparentemente utilizáveis, mas o pátio lateral apresenta marcas de desgaste e os banheiros têm acabamento mais usado. Não há base para inferir infiltração ou higiene inadequada.",
+      "pontos_positivos": [
+        "Cozinha e quartos aparentemente organizados",
+        "Boxes e superfícies funcionais"
+      ],
+      "pontos_negativos": [
+        "Marcas aparentes de desgaste em área externa e revestimentos"
+      ],
+      "evidencias": [
+        "Galeria: corredor externo com manchas na parede, banheiros de cerâmica e móveis de uso doméstico.",
+        "Texto complementar: anúncio novo, sem avaliações próprias."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A descrição é explícita sobre vaga, compartilhamento e roupa de cama. O histórico da anfitriã em outras acomodações dá algum respaldo, mas ainda não comprova entrega nesta unidade; a regra de cobrança por hóspedes extras precisa ser conciliada com a oferta para oito.",
+      "pontos_positivos": [
+        "Limitações principais explicitadas",
+        "22 avaliações em outras acomodações e quatro anos de hospedagem",
+        "Resposta anunciada em até uma hora"
+      ],
+      "pontos_negativos": [
+        "Divergência potencial entre ocupação do quadro de reserva e cobrança descrita"
+      ],
+      "evidencias": [
+        "Descrição: preço para quatro pessoas e adicional por excedente.",
+        "Texto complementar: quadro de reserva para oito; anfitriã tem 22 avaliações de outras acomodações, sem avaliação deste anúncio."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala",
+      "Cozinha",
+      "Jantar",
+      "Três quartos",
+      "Dois banheiros",
+      "Lavanderia",
+      "Garagem e áreas comuns",
+      "Churrasqueira"
+    ],
+    "observacoes": [
+      "Sala comprida com sofá e TV; jantar compacto.",
+      "Cozinha reúne aparelhos em espaço de circulação restrita.",
+      "Churrasqueira e pátio situam-se no condomínio; não inferir exclusividade."
+    ],
+    "limitacoes": [
+      "Mosaico reduzido não permite confirmar climatização em cada quarto nem contagem de assentos.",
+      "Fotos não comprovam disponibilidade simultânea da churrasqueira ou estacionamento externo."
+    ]
+  },
+  "parecer": {
+    "resumo": "Sobrado funcional em condomínio, com bons recursos domésticos e menor autonomia nas áreas sociais.",
+    "experiencia_esperada": "O grupo pode dormir nos quartos e cozinhar normalmente, mas terá de administrar a reunião em espaços compactos, o compartilhamento da churrasqueira e o segundo carro.",
+    "principais_pontos_positivos": [
+      "Distribuição de leitos sem necessidade de usar sala",
+      "Cozinha equipada e dois banheiros",
+      "Comércio próximo"
+    ],
+    "principais_pontos_negativos": [
+      "Uma vaga apenas",
+      "Churrasqueira compartilhada",
+      "Ausência de roupa de cama e banho"
+    ],
+    "diferenciais": [
+      "Dois quartos climatizados e cozinha com equipamentos variados"
+    ],
+    "divergencias": [
+      "Quadro para oito hóspedes, mas descrição afirma que preço do aplicativo se refere a quatro; inclusão do suplemento desconhecida."
+    ],
+    "pendencias": [
+      "Confirmar cobrança, estacionamento do segundo carro, distância à praia e horários de uso da churrasqueira."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

@@ -1,0 +1,180 @@
+{
+  "airbnb_id": "1585506104648015503",
+  "titulo": "sobrado completa com lavanderia 4 quadra da praia",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Texto complementar: total de R$ 2102.00 exibido para 8 hóspedes, de 06/02/2027 a 09/02/2027, com botão Reservar. Dentro do teto de R$ 3.600.",
+      "Capacidade para oito sustentada pelo anúncio. Nenhuma incompatibilidade comprovada com a convivência normal do grupo.",
+      "O total é o valor exibido na captura, sem discriminação das taxas nem indicação de cobrança obrigatória adicional; não foram estimados acréscimos.",
+      "Estacionamento gratuito, descrição de amplo espaço para carro e uma vaga coberta visível; capacidade para dois não confirmada.",
+      "Check-in após 10h; checkout não capturado. Cancelamento gratuito antes de 05/02."
+    ],
+    "pendencias": [
+      "Reconfirmar disponibilidade, total final e regras integrais antes de reservar; captura de 11/12/2026.",
+      "Confirmar duas vagas, checkout e configuração real dos leitos."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2102,
+    "por_pessoa_brl": 262.75,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os 500 m declarados e a proximidade de comércio favorecem as idas e voltas à praia. Um hóspede encontrou a praia próxima inacessível em janeiro de 2026; a descrição posterior informa obras concluídas, mas é importante verificar se o acesso foi normalizado.",
+      "pontos_positivos": [
+        "Praia a distância potencialmente caminhável",
+        "Mercados e farmácia próximos segundo a descrição"
+      ],
+      "pontos_negativos": [
+        "Acesso à praia já sofreu interrupção documentada"
+      ],
+      "evidencias": [
+        "Descrição integral: Itapoá, praia a 500 m e obras de alargamento concluídas.",
+        "Comentário de janeiro de 2026: praia próxima inacessível; visitou outras praias.",
+        "Texto complementar: localização em Itapoá, SC."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Três quartos e climatização corroborada oferecem boa base de descanso. As fotos mostram camas em quartos, porém a distribuição textual concentra cinco camas de casal/queen e sofá-cama na sala, em desacordo com a organização visual. Não é possível assegurar oito lugares confortáveis sem uso de área social.",
+      "pontos_positivos": [
+        "Três dormitórios identificados",
+        "Ar-condicionado nos quartos confirmado por hóspede"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: quartos 1, 2 e 3; camas de casal aparentes e duas camas de solteiro no quarto 2.",
+        "Texto complementar: quarto com duas camas de solteiro; sala com três queen, duas de casal e sofá-cama.",
+        "Comentário de fevereiro de 2026 confirma ar-condicionado nos quartos."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A bancada comprida da cozinha e a confirmação de utensílios ajudam na preparação de refeições. Dois banheiros e meio anunciados, lavanderia, Wi-Fi e chuveiro externo apoiam a rotina; escadas exigem circulação entre níveis. A água quente consta como indisponível e as duas vagas precisam ser verificadas.",
+      "pontos_positivos": [
+        "Cozinha equipada corroborada",
+        "2,5 banheiros anunciados",
+        "Lavanderia e espaço para veículos"
+      ],
+      "pontos_negativos": [
+        "Água quente não oferecida na captura",
+        "Circulação por escada"
+      ],
+      "evidencias": [
+        "Galeria: cozinha com bancada longa, geladeira, escadaria e carro em área coberta.",
+        "Comentário de fevereiro de 2026: cozinha com tudo.",
+        "Comodidades: Wi-Fi, máquina de lavar, chuveiro externo, estacionamento gratuito e água quente indisponível."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A varanda coberta com mesa e cadeiras dá ao grupo uma alternativa de convivência fora da sala, inclusive em chuva moderada. Há churrasqueira e quintal; sala e área de jantar internas aparentam ser mais modestas. A eventual utilização da sala como dormitório pode reduzir sua disponibilidade noturna, mas não está confirmada.",
+      "pontos_positivos": [
+        "Varanda coberta com mobiliário",
+        "Churrasqueira e área externa de jantar",
+        "Alternativas internas e externas"
+      ],
+      "pontos_negativos": [
+        "Mesa interna aparentemente limitada para oito"
+      ],
+      "evidencias": [
+        "Galeria: varanda frontal coberta, mesa, cadeiras, sala com sofá e mesa interna compacta.",
+        "Comodidades: churrasqueira e área de jantar externa.",
+        "Texto complementar: distribuição de camas associa vários leitos à sala."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A estrutura simples aparenta estar cuidada, sem dano relevante identificável na captura. Os relatos de acomodação impecável e bem equipada reforçam a expectativa favorável de higiene, embora a baixa resolução impeça inspeção de detalhes.",
+      "pontos_positivos": [
+        "Relato explícito de acomodação impecável",
+        "Ambientes aparentemente organizados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: cozinha e quartos organizados, banheiros revestidos.",
+        "Comentário de janeiro de 2026: acomodação impecável.",
+        "Descrição: casa bem higienizada."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os dois relatos são favoráveis à estadia e ao atendimento, com resposta declarada de 100%. O arranjo de camas informado na página precisa ser esclarecido para assegurar que a entrega corresponda à configuração esperada; não há comprovação de engano.",
+      "pontos_positivos": [
+        "Anfitriões prestativos em relato",
+        "Dois relatos favoráveis à experiência"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentário de fevereiro de 2026 elogia anfitriões disponíveis e prestativos.",
+        "Comentário de janeiro de 2026 relata estadia sem incômodos.",
+        "Texto complementar: resposta 100%, em poucas horas; distribuição de camas não claramente compatível com a galeria."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha",
+      "Área de jantar",
+      "Três quartos",
+      "Banheiros",
+      "Lavabo (rótulo da galeria)",
+      "Escada",
+      "Varanda",
+      "Quintal",
+      "Garagem"
+    ],
+    "observacoes": [
+      "Varanda longa e coberta favorece permanência fora dos dormitórios.",
+      "Quartos com camas visíveis, inclusive sob teto inclinado; distribuição textual não se concilia claramente com as imagens.",
+      "Cozinha com bancada longa e geladeira; veículo aparece na área coberta.",
+      "Fotos da praia são de entorno, não instalações."
+    ],
+    "limitacoes": [
+      "Galeria de 308 × 2048 px, miniaturas pequenas; não permite verificar detalhes de conservação, contagem integral de camas ou confirmar se a imagem repetida de banheiro corresponde ao lavabo."
+    ]
+  },
+  "parecer": {
+    "resumo": "Sobrado de praia com boa estrutura cotidiana e varanda útil, cuja distribuição de leitos exige esclarecimento.",
+    "experiencia_esperada": "A rotina tende a ser funcional para cozinhar e conviver, com possibilidade de caminhadas à praia se o acesso estiver normalizado.",
+    "principais_pontos_positivos": [
+      "Varanda coberta",
+      "Cozinha corroborada",
+      "Climatização nos quartos"
+    ],
+    "principais_pontos_negativos": [
+      "Água quente listada como indisponível",
+      "Mesa interna aparentemente pequena"
+    ],
+    "diferenciais": [
+      "Três quartos e área externa abrigada"
+    ],
+    "divergencias": [
+      "Distribuição de camas na sala informada pelo anúncio não corresponde claramente à galeria de três quartos.",
+      "Relato antigo de praia inacessível versus descrição posterior de obras concluídas; situação atual não verificada."
+    ],
+    "pendencias": [
+      "Confirmar acesso à praia, distribuição das camas, água quente, duas vagas e checkout."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

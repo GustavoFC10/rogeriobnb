@@ -1,0 +1,172 @@
+{
+  "airbnb_id": "1603912825917778935",
+  "titulo": "Casa de praia confortável",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta exibida com botão Reservar para oito hóspedes de 06/02/2027 a 09/02/2027 (3 noites); capacidade anunciada de 8. Total exibido de R$ 2310.00, dentro do teto de R$ 3.600. Não há cobrança adicional obrigatória quantificada na captura; não se presumiu taxa extra.",
+      "Estacionamento gratuito no local declarado; pátio amplo com veículo visível, duas vagas parecem plausíveis, mas confirmar autorização.",
+      "Check-in após 15h, checkout antes de 12h; limpeza inclusa no checkout segundo descrição.",
+      "Cancelamento gratuito antes de 7 de janeiro. Se você cancelar antes de 30 de janeiro, receberá um reembolso parcial.",
+      "Nenhuma regra capturada incompatível com a convivência normal dos oito hóspedes."
+    ],
+    "pendencias": [
+      "Conferir regras integrais, disponibilidade atual e total final antes de reservar; a captura não discrimina as taxas.",
+      "Confirmar duas vagas, água quente e distribuição das cinco camas."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2310,
+    "por_pessoa_brl": 288.75,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "O anúncio situa a casa em São Francisco do Sul, mas apenas qualifica a localização como excelente, sem bairro, praia, percurso ou acesso a serviços. O cenário litorâneo municipal não permite julgar a conveniência real da hospedagem para idas e voltas à praia.",
+      "pontos_positivos": [],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: São Francisco do Sul, SC",
+        "Descrição: localização excelente, sem distância ou identificação da praia",
+        "Galeria: pátio e rua nas fotos, sem referências geográficas suficientes"
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três quartos, três camas de casal de tipos distintos declaradas e uma cama adicional visível dão boa perspectiva de descanso sem transformar a sala em dormitório. Cortinas, roupas de cama, ventiladores e climatização dos quartos são vantagens. A quinta cama não está claramente identificada e a composição para oito deve ser confirmada.",
+      "pontos_positivos": [
+        "Três dormitórios separados; camas queen, king e casal declaradas",
+        "Cama adicional de solteiro visível junto à cama de casal em um quarto",
+        "Ar-condicionado e ventilador de teto nos quartos, roupas de cama incluídas segundo descrição"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: três quartos (queen, king e casal), climatização e roupas de cama",
+        "Capacidade: cinco camas para oito",
+        "Galeria: três quartos, três camas de casal aparentes e uma cama de solteiro aparente; cortinas e roupas de cama"
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Dois banheiros com boxes, cozinha com bancadas, refrigerador e eletrodomésticos visíveis, lavadora e amplo pátio facilitam o uso por oito. O estacionamento gratuito parece ter espaço físico para dois carros, embora o número de vagas autorizadas não conste. A lista marca água quente como não oferecida, exigindo esclarecimento para avaliar plenamente o banho e o uso cotidiano.",
+      "pontos_positivos": [
+        "Dois banheiros completos visíveis",
+        "Cozinha com bancada, refrigerador e equipamentos visíveis",
+        "Lavadora, Wi-Fi e estacionamento gratuito declarados; pátio amplo"
+      ],
+      "pontos_negativos": [
+        "Água quente consta como não oferecida"
+      ],
+      "evidencias": [
+        "Galeria: dois boxes, cozinha com geladeira, bancada e micro-ondas/aparelhos similares, pátio amplo de brita e cobertura",
+        "Descrição: cozinha completa, terreno amplo",
+        "Comodidades: lavadora e estacionamento; água quente indisponível"
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A varanda coberta com churrasqueira de alvenaria, bancada e mesa longa permite reunir o grupo durante refeições e mesmo com chuva. O pátio amplo oferece espaço aberto e as imagens mostram mais de um sofá/ambiente de estar com TV, dando alternativas internas. A sala não demonstra oito assentos juntos, mas a área coberta reduz essa limitação.",
+      "pontos_positivos": [
+        "Varanda com churrasqueira de alvenaria e mesa longa",
+        "Pátio amplo e alternativas internas com sofá e TV",
+        "Abrigo para refeições e convivência em condições de chuva"
+      ],
+      "pontos_negativos": [
+        "Sala com assentos coletivos limitados nas vistas disponíveis"
+      ],
+      "evidencias": [
+        "Galeria: churrasqueira de alvenaria, mesa comprida sob cobertura, sofás e televisão, pátio de brita",
+        "Descrição: ampla varanda com churrasqueira, sala com sofá, poltrona e TV",
+        "Comodidades: área de jantar externa"
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Quartos com camas arrumadas e pisos conservados, banheiros revestidos e cozinha organizada sugerem manutenção satisfatória. As imagens não mostram problema grave aparente. A limpeza inclusa no checkout é uma condição declarada, não prova de higiene na chegada; não há relatos de hóspedes.",
+      "pontos_positivos": [
+        "Camas arrumadas e superfícies aparentemente bem cuidadas",
+        "Banheiros e área de cozinha em estado visual satisfatório"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: camas com enxoval, boxes, revestimentos, pisos e bancada de cozinha",
+        "Descrição: limpeza inclusa no checkout",
+        "Texto complementar: sem avaliações"
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "As imagens corroboram a existência de três quartos, dois banheiros, churrasqueira, pátio e cozinha, dando consistência à apresentação. Não há histórico de avaliações para verificar entrega ou atendimento. Permanecem dúvidas sobre a quinta cama, a oferta de itens básicos apesar do enxoval declarado e a água quente, sem evidência de promessa descumprida.",
+      "pontos_positivos": [
+        "Fotografias corroboram estrutura principal e área externa",
+        "Descrição informa limpeza no checkout e roupas de cama"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: três quartos, cozinha completa, varanda com churrasqueira, roupa de cama",
+        "Galeria: três quartos, dois banheiros, pátio e churrasqueira",
+        "Texto complementar: sem avaliações; anfitriã há dois anos",
+        "Lista de indisponíveis: itens básicos e água quente"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Três quartos",
+      "Dois banheiros",
+      "Sala com TV",
+      "Cozinha",
+      "Varanda com churrasqueira",
+      "Pátio e área coberta"
+    ],
+    "observacoes": [
+      "Camas de casal arrumadas nos três quartos e cama de solteiro visível em um deles.",
+      "Dois banheiros com box e cozinha com bancada e refrigerador.",
+      "Mesa longa em área coberta com churrasqueira de alvenaria; pátio de brita espaçoso, sofás e televisão."
+    ],
+    "limitacoes": [
+      "Não se identifica de forma inequívoca a quinta cama nem todos os aparelhos de climatização.",
+      "Algumas fotos são pequenas ou repetidas; não demonstram percurso até praia, assentos para oito na sala ou funcionamento da água quente."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa com boa estrutura aparente para descanso, refeições e convivência na varanda, mas localização de praia não caracterizada e histórico de entrega inexistente no anúncio.",
+    "experiencia_esperada": "Pode proporcionar estadia confortável com refeições coletivas abrigadas e quartos separados, desde que sejam confirmados os oito lugares de dormir, climatização e condições de banho. A logística da praia precisa ser esclarecida.",
+    "principais_pontos_positivos": [
+      "Três quartos com climatização declarada",
+      "Dois banheiros visíveis, cozinha e pátio amplo",
+      "Churrasqueira coberta e mesa longa"
+    ],
+    "principais_pontos_negativos": [
+      "Água quente listada como não oferecida"
+    ],
+    "diferenciais": [
+      "Varanda com churrasqueira de alvenaria e mesa para refeições coletivas"
+    ],
+    "divergencias": [
+      "Roupas de cama declaradas, mas itens básicos listados como não oferecidos; não é necessariamente contradição, pois a categoria agrega vários itens."
+    ],
+    "pendencias": [
+      "Confirmar praia mais próxima, distância real e comércio",
+      "Confirmar quinta cama, roupas de banho, água quente, duas vagas e regras integrais",
+      "Validar funcionamento da climatização nos três quartos"
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

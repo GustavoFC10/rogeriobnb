@@ -1,5 +1,7 @@
 import json
 import os
+import time
+from contextlib import suppress
 from pathlib import Path
 from uuid import uuid4
 
@@ -24,9 +26,18 @@ def salvar_checkpoint(caminho_arquivo, checkpoint):
     temporario = destino.with_name(f"{destino.name}.{uuid4().hex}.tmp")
     try:
         temporario.write_text(json.dumps(checkpoint, ensure_ascii=False, indent=2), encoding="utf-8")
-        temporario.replace(destino)
+        # O Windows pode bloquear a substituição enquanto outro processo lê ou sincroniza o arquivo.
+        for espera in (0.2, 0.4, 0.8, 1.6, 3.2, None):
+            try:
+                temporario.replace(destino)
+                break
+            except PermissionError as exc:
+                if espera is None or getattr(exc, "winerror", None) not in {5, 32, 33}:
+                    raise
+                time.sleep(espera)
     finally:
-        temporario.unlink(missing_ok=True)
+        with suppress(PermissionError):
+            temporario.unlink(missing_ok=True)
 
 
 def limpar_checkpoint(caminho_arquivo):
@@ -41,12 +52,17 @@ def obter_ids_processados(caminho_arquivo):
 
 def marcar_como_processado(caminho_arquivo, id_item, erro=None):
     checkpoint = carregar_checkpoint(caminho_arquivo)
-    if id_item not in checkpoint["processados"]:
+    novo = id_item not in checkpoint["processados"]
+    falhas = checkpoint["falhas"]
+    falha_mudou = falhas.get(id_item) != erro if erro else id_item in falhas
+    if not novo and not falha_mudou:
+        return
+    if novo:
         checkpoint["processados"].append(id_item)
     if erro:
-        checkpoint["falhas"][id_item] = erro
+        falhas[id_item] = erro
     else:
-        checkpoint["falhas"].pop(id_item, None)
+        falhas.pop(id_item, None)
     salvar_checkpoint(caminho_arquivo, checkpoint)
 
 

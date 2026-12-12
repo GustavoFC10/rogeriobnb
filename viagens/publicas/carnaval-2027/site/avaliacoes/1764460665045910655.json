@@ -1,0 +1,175 @@
+{
+  "airbnb_id": "1764460665045910655",
+  "titulo": "Alojamento amplo com 05 dormitórios prox a mercado",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Oferta exibida com botão Reservar para 8 hóspedes, de 06/02/2027 a 09/02/2027, total de R$ 612.00, dentro do teto de R$ 3.600. Nenhuma taxa adicional de valor conhecido na captura.",
+      "Texto complementar permite mais de 16 hóspedes; consulta para oito aceita. Vagas gratuitas para três carros pequenos ou dois grandes declaradas. Check-in após 15h; checkout sem horário capturado. Cancelamento gratuito antes de 05/02/2027 e parcial antes do check-in."
+    ],
+    "pendencias": [
+      "Confirmar se a localização em Joinville atende ao recorte litorâneo pretendido; acesso à praia não documentado.",
+      "Conferir regras integrais e eventual cobrança obrigatória adicional no fechamento; detalhamento das taxas não capturado. Oferta restrita ao momento da captura."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 612,
+    "por_pessoa_brl": 76.5,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 4.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A casa fica no bairro Floresta em Joinville, com comércio a 300 m e acesso à BR-101 a cerca de 200 m. Isso facilita compras e deslocamentos rodoviários, mas não há evidência de praia próxima; para um roteiro centrado em praia, a localização residencial urbana tende a exigir deslocamentos planejados, cuja duração não é conhecida.",
+      "pontos_positivos": [
+        "Comércio a 300 m",
+        "Acesso rodoviário próximo",
+        "Parque local citado"
+      ],
+      "pontos_negativos": [
+        "Localização urbana sem acesso à praia demonstrado; provável dependência de carro para o litoral"
+      ],
+      "evidencias": [
+        "Texto complementar: Joinville, SC.",
+        "Descrição: 300 m do centrinho e cerca de 200 m da BR-101.",
+        "Destaque: Área de Lazer Floresta a cerca de 10 minutos a pé."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cinco dormitórios efetivamente fotografados oferecem ampla flexibilidade para distribuir oito pessoas em camas convencionais sem ocupar a sala. Há camas de casal e solteiro e ventiladores visíveis; o conforto térmico em verão não está corroborado e a contagem estruturada de quartos diverge do tour.",
+      "pontos_positivos": [
+        "Cinco quartos visíveis",
+        "Diversas camas convencionais",
+        "Ventiladores em quartos"
+      ],
+      "pontos_negativos": [
+        "Climatização limitada aos recursos de ventilação observados; ar-condicionado listado como indisponível"
+      ],
+      "evidencias": [
+        "Galeria: quartos 1 e 2 com múltiplas camas, quarto 3 com casal, quarto 4 com solteiro, quarto 5 com camas individuais.",
+        "Texto complementar: 5 quartos, 12 camas e mais de 16 hóspedes; campo estruturado: 4 quartos.",
+        "Comodidades: ar-condicionado indisponível."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha tem geladeira, bancada de trabalho e utensílios visíveis, com espaço suficiente para organizar preparo. Dois banheiros anunciados, lavanderia e vagas para os dois carros são vantagens práticas. A falta de imagens de banheiros e a indicação de água quente indisponível impedem afirmar que a rotina esteja inteiramente resolvida.",
+      "pontos_positivos": [
+        "Dois banheiros declarados",
+        "Cozinha com bancadas e geladeira",
+        "Lavanderia e Wi-Fi",
+        "Estacionamento dimensionado para dois carros grandes ou três pequenos"
+      ],
+      "pontos_negativos": [
+        "Água quente listada como indisponível"
+      ],
+      "evidencias": [
+        "Descrição integral: vagas para 3 carros pequenos ou 2 grandes.",
+        "Texto complementar: 2 banheiros.",
+        "Galeria: cozinha com bancadas, geladeira e utensílios; acesso externo coberto.",
+        "Comodidades: máquina de lavar, Wi-Fi; água quente indisponível."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A sala com sofá e televisão permite relaxar, e a área externa coberta e churrasqueira anunciada agregam alternativa. Entretanto, o espaço fotografado é prioritariamente voltado a dormitórios, sem mesa ou conjunto de assentos claramente dimensionado para oito pessoas juntas.",
+      "pontos_positivos": [
+        "Sala com sofá e TV",
+        "Área externa coberta",
+        "Churrasqueira anunciada"
+      ],
+      "pontos_negativos": [
+        "Assentos sociais visíveis limitados para oito; cozinha mostra poucos bancos"
+      ],
+      "evidencias": [
+        "Galeria: sala com sofá e TV; cozinha com bancada e bancos; foto adicional de área coberta externa.",
+        "Comodidades e destaques: churrasqueira."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "As superfícies, camas e móveis visíveis apresentam aspecto básico e geralmente organizado, sem avarias importantes identificáveis. As marcas d’água ocultam parte relevante das imagens, e não há fotografias claras dos banheiros nem comentários do imóvel para verificar higiene.",
+      "pontos_positivos": [
+        "Dormitórios aparentemente arrumados",
+        "Pisos e paredes sem danos expressivos visíveis"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: camas preparadas e pisos de madeira aparentes; marcas d’água centrais em todas as imagens.",
+        "Texto complementar: imóvel sem avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A descrição de alojamento para equipes é compatível com os cinco dormitórios fotografados, e há indicação de anfitriã Superhost com histórico em outras propriedades. A entrega deste imóvel ainda não tem corroboração direta. As diferenças na extração de quartos e capacidade parecem de normalização, não prova de falha do anúncio.",
+      "pontos_positivos": [
+        "Descrição do uso e das vagas é específica",
+        "Galeria compatível com alojamento de muitos dormitórios",
+        "Anfitriã Superhost com histórico em outros imóveis"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: imóvel sem avaliações; 11 avaliações da anfitriã em outras acomodações.",
+        "Descrição e título: alojamento para equipes, cinco dormitórios no título.",
+        "Galeria: cinco quartos distintos."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha",
+      "Cinco dormitórios",
+      "Área externa coberta"
+    ],
+    "observacoes": [
+      "Predomínio de quartos com camas convencionais, favorável à distribuição de oito hóspedes.",
+      "Sala com sofá e TV e cozinha com bancos, sem conjunto social claramente adequado a oito.",
+      "Marca d’água da administradora ocupa o centro das imagens."
+    ],
+    "limitacoes": [
+      "Não há banheiro claramente fotografado; churrasqueira não demonstrada de modo identificável.",
+      "Marcas d’água impedem inspeção fina de móveis e instalações."
+    ]
+  },
+  "parecer": {
+    "resumo": "Alojamento urbano com flexibilidade de dormitórios e logística para carros, mas sem acesso à praia estabelecido.",
+    "experiencia_esperada": "Adequado para dormir com distribuição flexível e fazer refeições; o roteiro de praia dependerá da confirmação dos trajetos e a convivência em grupo poderá exigir organização dos espaços disponíveis.",
+    "principais_pontos_positivos": [
+      "Cinco dormitórios fotografados",
+      "Vagas explicitamente dimensionadas",
+      "Comércio e rodovia próximos"
+    ],
+    "principais_pontos_negativos": [
+      "Localização sem praia próxima comprovada",
+      "Poucos assentos coletivos visíveis",
+      "Água quente listada como indisponível"
+    ],
+    "diferenciais": [
+      "Distribuição de dormitórios ampla para oito"
+    ],
+    "divergencias": [
+      "Campo estruturado indica quatro quartos e oito hóspedes; texto complementar indica cinco quartos e mais de 16 hóspedes, e galeria corrobora cinco quartos. Provável falha de extração, sem impedimento para oito."
+    ],
+    "pendencias": [
+      "Confirmar distância e percurso às praias de interesse, número de dormitórios liberados, condições dos banheiros, água quente, assentos de refeição e horário de checkout."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

@@ -1,0 +1,177 @@
+{
+  "airbnb_id": "1611699608427701530",
+  "titulo": "Casa Itapoá perto da praia",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Texto complementar: oferta de R$ 2.600,00 para oito hóspedes de 06/02/2027 a 09/02/2027, com botão Reservar habilitado; total exibido inferior ao teto de R$ 3.600.",
+      "Cabeçalho anuncia dez hóspedes e oferta para oito.",
+      "Estacionamento gratuito no local, sem número de vagas confirmado.",
+      "Check-in após 11h, checkout antes de 11h. Cancelamento gratuito antes de 05/02.",
+      "Descrição informa R$ 600 por diária e R$ 200 de limpeza (R$ 2.000 em três noites), mas o quadro específico da viagem exibe R$ 2.600. Foi priorizado o total específico, sem somar novamente a limpeza cuja inclusão não está esclarecida."
+    ],
+    "pendencias": [
+      "Reconfirmar disponibilidade e total antes da reserva; a captura não discrimina taxas, mas não demonstra cobrança obrigatória adicional, salvo ressalva específica registrada.",
+      "Consultar regras integrais não capturadas.",
+      "Esclarecer composição de R$ 2.600 e se taxa de limpeza de R$ 200 está incluída ou é adicional; confirmar que nenhuma outra taxa obrigatória incide.",
+      "Confirmar duas vagas."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2600,
+    "por_pessoa_brl": 325,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A descrição indica proximidade da praia e o destaque situa a Praça Vilma Kohler a cerca de cinco minutos a pé. Imagens de mapa e orla apoiam a proposta litorânea, sem comprovar a distância exata da casa ou disponibilidade de serviços cotidianos.",
+      "pontos_positivos": [
+        "Praia próxima declarada",
+        "Praça próxima para passeio",
+        "Entorno litorâneo indicado"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: casa bem perto da praia.",
+        "Destaque: Praça Vilma Kohler a cerca de cinco minutos a pé.",
+        "Galeria: mapa com marcador, fotos de orla e passarela, tratadas como atrações externas."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Quatro quartos e cinco camas fixas, três delas de casal, permitem acomodar oito em dormitórios caso sejam compartilhadas as camas de casal; colchões extras fornecem flexibilidade, sem exigir ocupação da sala. Cortinas e ventiladores anunciados ajudam no descanso.",
+      "pontos_positivos": [
+        "Quatro dormitórios separados",
+        "Camas fixas suficientes com compartilhamento de casal",
+        "Ventiladores e cortinas blackout declarados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Distribuição: três camas de casal, duas de solteiro e dois colchões extras.",
+        "Galeria: quartos com camas e cortinas; quarto 4 com casal e solteiro.",
+        "Comodidades: ventiladores de teto e portáteis, cortinas blackout."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha com bancada em ilha/península, fogão, geladeira e utensílios declarados favorece preparo coletivo; dois banheiros com box, ducha externa e varal apoiam o retorno da praia. Estacionamento gratuito está anunciado sem número de vagas e água quente consta indisponível.",
+      "pontos_positivos": [
+        "Cozinha equipada com superfície adicional de preparo",
+        "Dois banheiros",
+        "Ducha externa, varal, Wi-Fi e estacionamento gratuito"
+      ],
+      "pontos_negativos": [
+        "Água quente listada como não oferecida"
+      ],
+      "evidencias": [
+        "Galeria: bancada escura, geladeira, fogão, dois banheiros com box.",
+        "Comodidades: forno, micro-ondas, liquidificador, pratos, talheres, varal; água quente indisponível.",
+        "Estacionamento gratuito sem quantidade de vagas."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Sala com poltronas e sofá, jantar com mesa de madeira, bancada com banquetas e ambientes integrados permitem distribuir a convivência, enquanto varanda coberta e gramado oferecem alternativa externa. Churrasqueira e rede são anunciadas, porém sua montagem não está demonstrada.",
+      "pontos_positivos": [
+        "Sala e jantar integrados com assentos variados",
+        "Varanda coberta e quintal",
+        "Churrasqueira, rede e TV declaradas"
+      ],
+      "pontos_negativos": [
+        "Não se demonstra acomodação dos oito numa única mesa"
+      ],
+      "evidencias": [
+        "Galeria: sala com assentos de fibra, mesa de madeira, três banquetas amarelas, varanda e gramado.",
+        "Descrição complementar e comodidades: churrasqueira, rede, quintal, pátio."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Os revestimentos, bancadas, banheiros e camas apresentam aspecto organizado e conservação aparentemente satisfatória, sem danos graves identificáveis. A galeria é suficiente para uma avaliação aparente, mas não há comentários para corroborar a limpeza.",
+      "pontos_positivos": [
+        "Banheiros com box e bancadas aparentemente cuidados",
+        "Camas arrumadas e áreas comuns organizadas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: cozinha, camas arrumadas, banheiros revestidos, fachada com gramado.",
+        "Texto complementar: sem avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Fotos sustentam quatro quartos, dois banheiros e áreas internas coerentes com o anúncio; a descrição de equipamentos é detalhada e o perfil indica resposta rápida. Sem avaliações, ainda não há confirmação de entrega ou condução efetiva de estadias.",
+      "pontos_positivos": [
+        "Coerência visual da estrutura central",
+        "Taxa de resposta anunciada de 100% em poucas horas",
+        "Recepção pelo anfitrião declarada"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: quatro quartos identificados, dois banheiros e cozinha.",
+        "Texto complementar: anfitriã há dez meses, sem avaliações, resposta em poucas horas.",
+        "Comodidades: o anfitrião recebe você."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala",
+      "Cozinha",
+      "Área de jantar",
+      "Quatro quartos",
+      "Dois banheiros",
+      "Varanda e gramado",
+      "Fotos de orla e mapa externos"
+    ],
+    "observacoes": [
+      "Bancada e jantar integrados tornam o preparo e a convivência mais fluidos.",
+      "Quatro quartos com camas convencionais e cortinas.",
+      "Varanda frontal coberta e gramado; fotos da praia são externas à hospedagem."
+    ],
+    "limitacoes": [
+      "Imagens reduzidas, algumas com bordas pretas; não comprovam dimensão de garagem, churrasqueira ou distância real à praia.",
+      "Não permitem avaliar temperatura ou funcionamento do chuveiro."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa litorânea com boa distribuição de dormitórios, cozinha funcional e convivência variada entre sala, jantar e varanda, com lacunas de confirmação operacional.",
+    "experiencia_esperada": "O grupo pode cozinhar e permanecer junto sem converter a área social em dormitório. A proximidade efetiva da areia e o estacionamento de dois carros devem ser verificados.",
+    "principais_pontos_positivos": [
+      "Quatro quartos com camas fixas suficientes mediante compartilhamento",
+      "Dois banheiros e cozinha equipada",
+      "Varanda e áreas sociais integradas"
+    ],
+    "principais_pontos_negativos": [
+      "Água quente listada como indisponível",
+      "Mesa única para oito não demonstrada"
+    ],
+    "diferenciais": [
+      "Integração de cozinha, jantar e sala",
+      "Quatro quartos para distribuição flexível"
+    ],
+    "divergencias": [
+      "Cabeçalho anuncia dez hóspedes e campo estruturado oito, ambos compatíveis com a consulta."
+    ],
+    "pendencias": [
+      "Confirmar duas vagas, distância e trajeto até praia, água quente, área de churrasqueira e condições de fornecimento de enxoval."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

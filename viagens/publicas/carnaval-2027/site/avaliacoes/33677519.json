@@ -1,0 +1,184 @@
+{
+  "airbnb_id": "33677519",
+  "titulo": "sobrado um com ar condicionado",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "O texto complementar exibe oferta de 06/02/2027 a 09/02/2027 para 8 hóspedes, com total de R$ 2.243,00 e botão Reservar, dentro do teto de R$ 3.600. Valor total exibido, sem taxa adicional obrigatória identificada; composição não discriminada na captura.",
+      "Capacidade anunciada permite oito hóspedes; nenhuma regra capturada comprova incompatibilidade com a convivência normal prevista.",
+      "Uma vaga coberta e outra no pátio, segundo descrição integral; estacionamento gratuito.",
+      "Check-in após 12h; checkout não capturado. Cancelamento gratuito antes de 05/02; levar roupas de cama e banho.",
+      "Texto complementar anuncia capacidade para dez, embora campo normalizado indique oito."
+    ],
+    "pendencias": [
+      "Revalidar disponibilidade e total final antes de reservar; regras integrais não capturadas.",
+      "Confirmar checkout."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2243,
+    "por_pessoa_brl": 280.38,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Os 600 m declarados permitem caminhar até o mar e voltar sem carro, embora não seja uma saída imediata com equipamento de praia. Rua descrita como tranquila e ônibus próximo ajudam na mobilidade; não há dados concretos sobre comércio.",
+      "pontos_positivos": [
+        "Praia em distância caminhável",
+        "Rua tranquila declarada e ônibus próximo"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição do bairro no texto complementar: 600 m do mar, rua tranquila e deslocamento fácil.",
+        "Destaques: linha de ônibus próxima."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três camas de casal e duas de solteiro distribuem oito pessoas por três quartos sem recorrer a colchões de ar ou sala. Contudo, dois relatos independentes de 2026 mencionam colchões finos ou desconfortáveis, um deles com dor durante a estadia. Climatização e blackout ajudam, mas não resolvem esse problema.",
+      "pontos_positivos": [
+        "Cinco camas convencionais em três quartos",
+        "Ar-condicionado e blackout anunciados",
+        "Colchões extras como alternativa"
+      ],
+      "pontos_negativos": [
+        "Colchões finos ou desconfortáveis em dois relatos"
+      ],
+      "evidencias": [
+        "Distribuição declarada: quarto 1 casal; quartos 2 e 3 casal e solteiro; colchões extras.",
+        "Galeria: três quartos, aparelhos de ar e cortinas visíveis.",
+        "Comentários de março e fevereiro de 2026: colchões finos e desconforto ao dormir."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha tem bancada e recursos de preparo, dois banheiros completos e lavabo reduzem filas, e duas vagas atendem os carros. Há lavanderia e ducha externa. Um relato específico de chuveiros alternando água muito quente e fria limita a experiência; é preciso levar roupas de cama e banho.",
+      "pontos_positivos": [
+        "Cozinha equipada e utensílios elogiados",
+        "Dois banheiros e lavabo",
+        "Uma vaga coberta e uma no pátio",
+        "Lavanderia e ducha externa"
+      ],
+      "pontos_negativos": [
+        "Instabilidade de temperatura dos chuveiros relatada",
+        "Necessidade de levar enxoval",
+        "Escada interna para acesso a parte dos ambientes"
+      ],
+      "evidencias": [
+        "Descrição integral: duas vagas, utensílios, trazer roupas de cama e banho.",
+        "Galeria: cooktop, bancadas, geladeira, dois banheiros, lavabo, máquina de lavar e escada.",
+        "Comentário de fevereiro de 2026: chuveiros muito quentes ou gelados.",
+        "Comentário de março de 2026: utensílios necessários disponíveis."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A sala e as áreas de refeição oferecem alternativas internas, com churrasqueira de alvenaria no pátio para variar a rotina. A área externa tem espaço livre, mas a cobertura parece parcial e não se vê conjunto completo de mesa e assentos para oito junto à churrasqueira.",
+      "pontos_positivos": [
+        "Sala e cozinha com espaços de refeição",
+        "Churrasqueira de alvenaria e pátio",
+        "Uso exclusivo do sobrado declarado"
+      ],
+      "pontos_negativos": [
+        "Área de churrasco com abrigo aparentemente parcial"
+      ],
+      "evidencias": [
+        "Descrição integral: acesso exclusivo ao sobrado de 140 m².",
+        "Galeria: sala com sofás e mesa, cozinha com área de refeição, pátio e churrasqueira sob estrutura de cobertura.",
+        "Comodidades: quintal, churrasqueira, TV e mesa de jantar."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 8,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "O imóvel aparece organizado, com revestimentos e instalações em condição aparentemente satisfatória. Vários hóspedes em 2026 confirmam limpeza e organização, incluindo quem apontou outras limitações funcionais; não há evidência de problema relevante de higiene.",
+      "pontos_positivos": [
+        "Limpeza elogiada por diferentes hóspedes",
+        "Revestimentos e instalações aparentemente cuidados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: cozinha, banheiros revestidos, quartos e lavanderia sem dano evidente.",
+        "Comentários de março de 2026: casa limpa, organizada e muito limpa."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 8.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Os hóspedes confirmam correspondência com o anúncio, instruções claras e atendimento prestativo, inclusive nos relatos com críticas aos colchões e chuveiros. A exigência de levar enxoval está expressa; há histórico substantivo da anfitriã. As críticas são de conforto e funcionamento, não evidências de promessa enganosa.",
+      "pontos_positivos": [
+        "Correspondência com anúncio confirmada",
+        "Instruções claras e contatos rápidos",
+        "Anfitriã prestativa e condições de enxoval transparentes"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentários de abril e fevereiro de 2026: imóvel conforme anunciado.",
+        "Comentários de março e fevereiro de 2026: comunicação clara, ágil e atenciosa.",
+        "Texto complementar: anfitriã com oito anos de hospedagem, 66 avaliações no perfil.",
+        "Descrição integral: levar roupa de cama e banho."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala",
+      "Cozinha",
+      "Três quartos",
+      "Dois banheiros",
+      "Lavabo",
+      "Lavanderia",
+      "Garagem",
+      "Pátio e churrasqueira"
+    ],
+    "observacoes": [
+      "Cozinha com bancadas utilizáveis e circulação longitudinal.",
+      "Três dormitórios com camas e climatização visível em parte do tour.",
+      "Pátio com churrasqueira de alvenaria e garagem coberta.",
+      "Escada interna e ambientes sociais separados."
+    ],
+    "limitacoes": [
+      "Resolução reduzida impede inspeção fina dos colchões e de todos os equipamentos.",
+      "Não se confirma cobertura integral ou assentos para oito junto à churrasqueira."
+    ]
+  },
+  "parecer": {
+    "resumo": "Sobrado funcional e bem corroborado por hóspedes, com ressalvas concretas sobre o descanso e os chuveiros.",
+    "experiencia_esperada": "Boa base para refeições e praia a pé, com espaços internos e churrasco; a qualidade dos colchões é a principal concessão para três noites.",
+    "principais_pontos_positivos": [
+      "Três quartos e cinco camas convencionais",
+      "Dois banheiros e lavabo",
+      "Cozinha equipada e duas vagas",
+      "Atendimento e limpeza elogiados"
+    ],
+    "principais_pontos_negativos": [
+      "Colchões criticados repetidamente",
+      "Temperatura instável dos chuveiros relatada",
+      "Enxoval deve ser levado"
+    ],
+    "diferenciais": [
+      "Lavabo adicional e churrasqueira de alvenaria"
+    ],
+    "divergencias": [
+      "Capacidade normalizada de oito corresponde à consulta, enquanto o texto complementar anuncia dez; ambas permitem o grupo."
+    ],
+    "pendencias": [
+      "Confirmar troca ou melhoria dos colchões e chuveiros, assentos externos e checkout."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

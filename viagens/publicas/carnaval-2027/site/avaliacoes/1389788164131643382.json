@@ -1,0 +1,180 @@
+{
+  "airbnb_id": "1389788164131643382",
+  "titulo": "Casa na praia de Ubatuba",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Total exibido de R$ 2.101,00 para 8 hóspedes, de 06/02/2027 a 09/02/2027, com oferta e botão Reservar na captura; dentro do teto de R$ 3.600.",
+      "Cabeçalho anuncia 9 hóspedes, normalização registra 8 e quadro aceita 8.",
+      "Estacionamento gratuito anunciado, quantidade e condições para dois carros não informadas.",
+      "Cancelamento gratuito antes de 01/02/2027; reembolso parcial antes do check-in em 06/02."
+    ],
+    "pendencias": [
+      "Confirmar a composição do total e eventual cobrança obrigatória adicional: a captura não detalha taxas nem confirma sua inclusão.",
+      "Confirmar disponibilidade e valor no fechamento da reserva, sem presumir que a oferta capturada permanece vigente.",
+      "Consultar regras integrais não capturadas.",
+      "Confirmar horários de entrada e saída.",
+      "Confirmar duas vagas e capacidade das quatro camas para oito adultos."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2101,
+    "por_pessoa_brl": 262.625,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "A identificação de Ubatuba e São Francisco do Sul contextualiza o destino, mas não informa distância da praia, trajeto, serviços próximos ou características do entorno imediato. Não há base mínima para julgar a conveniência cotidiana.",
+      "pontos_positivos": [
+        "Localização litorânea anunciada em São Francisco do Sul"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Título: casa na praia de Ubatuba.",
+        "Texto complementar: São Francisco do Sul, Santa Catarina, localização exata após reserva.",
+        "Destaques: praias e centro histórico da cidade, sem distância ou trajeto do imóvel."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "As fotos mostram três dormitórios, com camas aparentemente de casal e uma cama adicional no terceiro. A distribuição parece permitir oito se as quatro camas tiverem dimensões adequadas, mas o tipo exato não foi registrado. Há ar-condicionado anunciado, cortinas e ventilador visível, sem confirmação da climatização de todos os quartos.",
+      "pontos_positivos": [
+        "Três dormitórios separados",
+        "Quatro camas anunciadas, duas visíveis no terceiro quarto",
+        "Cortinas e climatização anunciada"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: 9 hóspedes, 3 quartos, 4 camas.",
+        "Galeria: quartos 1 e 2 com camas, quarto 3 com duas superfícies de dormir e aparelho de climatização de parede.",
+        "Comodidades: ar-condicionado."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha tem armários, bancada em L e geladeira, com circulação aparentemente suficiente para preparar refeições. Dois banheiros anunciados, lavanderia e Wi-Fi favorecem o grupo. A água quente e os itens básicos não são oferecidos na lista, e o pátio de brita não garante duas vagas reservadas.",
+      "pontos_positivos": [
+        "Cozinha equipada visualmente com geladeira e bancada",
+        "Dois banheiros anunciados",
+        "Wi-Fi e máquina de lavar",
+        "Estacionamento gratuito"
+      ],
+      "pontos_negativos": [
+        "Água quente e itens básicos listados como não oferecidos"
+      ],
+      "evidencias": [
+        "Galeria: geladeira grande, bancada em L, banheiro com box, pátio de brita; foto adicional de banheiro.",
+        "Comodidades: Wi-Fi, cozinha, máquina de lavar, estacionamento gratuito; água quente e itens básicos não oferecidos.",
+        "Texto complementar: 2 banheiros."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Sala e jantar integrados permitem reunir o grupo, mas o sofá e a mesa visíveis parecem acomodar menos de oito simultaneamente. O pátio coberto com rede e churrasqueira anunciada oferece alternativa de descanso, embora a imagem noturna não esclareça mobiliário, abrigo efetivo ou exclusividade.",
+      "pontos_positivos": [
+        "Sala com sofá e televisão",
+        "Mesa de jantar integrada",
+        "Pátio e churrasqueira anunciados; rede visível"
+      ],
+      "pontos_negativos": [
+        "Assentos internos aparentemente insuficientes para oito reunidos com conforto"
+      ],
+      "evidencias": [
+        "Galeria: sofá comprido, mesa de jantar com cadeiras, pátio de brita e foto noturna de área coberta com rede.",
+        "Destaques e comodidades: churrasqueira e espaço ao ar livre."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O mobiliário, pisos e revestimentos visíveis têm aparência simples e cuidada, sem danos graves evidentes. O único comentário é explicitamente favorável à limpeza; não há corroboração suficiente para afirmar padrão excepcional.",
+      "pontos_positivos": [
+        "Relato explícito de boa limpeza",
+        "Pisos, cozinha e banheiro aparentemente cuidados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: pisos de aparência uniforme, cozinha organizada e banheiro revestido com box.",
+        "Comentário de fevereiro de 2026: casa aconchegante e tudo bem limpo."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O relato de uma estadia favorável confirma atenção da anfitriã e uma experiência superior às expectativas. As fotos são compatíveis com a descrição geral, mas a descrição pouco detalhada e o único relato não esclarecem todas as condições de uso; a taxa de resposta de 75% indica alguma limitação de contato.",
+      "pontos_positivos": [
+        "Atendimento atencioso confirmado por hóspede",
+        "Experiência positiva relatada"
+      ],
+      "pontos_negativos": [
+        "Taxa de resposta anunciada de 75%"
+      ],
+      "evidencias": [
+        "Comentário de fevereiro de 2026 elogia atenção da anfitriã e a casa.",
+        "Texto complementar: uma avaliação, dois anos de hospedagem, 75% de resposta.",
+        "Descrição curta e galeria coerentes quanto à presença de áreas internas e externas."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha",
+      "Área de jantar",
+      "Três quartos",
+      "Banheiro completo e foto adicional de banheiro",
+      "Exterior e pátio coberto"
+    ],
+    "observacoes": [
+      "Sala com sofá e TV próxima ao jantar; cozinha com bancada em L.",
+      "Três dormitórios identificáveis; quarto 3 apresenta duas camas.",
+      "Pátio de brita fotografado à noite, área coberta e rede parcialmente visíveis."
+    ],
+    "limitacoes": [
+      "Fotos externas escuras e uma miniatura sem conteúdo visível.",
+      "Não permite verificar número de vagas, dimensões de camas, cobertura da climatização ou capacidade de reunião na área externa."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa de praia aparentemente funcional, com três dormitórios, cozinha e apoio de lavanderia; a convivência é mais simples e a logística externa pouco esclarecida.",
+    "experiencia_esperada": "Pode servir para cozinhar, descansar e conversar após a praia, especialmente se os quatro lugares de cama forem adequados ao grupo. A disposição dos assentos e o acesso à praia precisam de confirmação.",
+    "principais_pontos_positivos": [
+      "Três quartos e dois banheiros",
+      "Wi-Fi, máquina de lavar e cozinha",
+      "Pátio com churrasqueira anunciada",
+      "Limpeza elogiada"
+    ],
+    "principais_pontos_negativos": [
+      "Água quente e itens básicos não oferecidos na lista",
+      "Assentos internos aparentemente limitados"
+    ],
+    "diferenciais": [
+      "Apoio de lavanderia e área externa coberta com rede visível"
+    ],
+    "divergencias": [
+      "Cabeçalho anuncia 9 hóspedes e campo normalizado indica 8; ambos permitem o grupo, sem impedimento comprovado."
+    ],
+    "pendencias": [
+      "Tipos e dimensões das quatro camas",
+      "Climatização por dormitório",
+      "Duas vagas e uso do pátio",
+      "Trajeto até a praia e serviços",
+      "Horários e regras integrais."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

@@ -1,0 +1,177 @@
+{
+  "airbnb_id": "1759024101544171927",
+  "titulo": "Recanto da praia",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "O texto complementar exibe oferta de 06/02/2027 a 09/02/2027 para 8 hóspedes, com total de R$ 2.700,00 e botão Reservar, dentro do teto de R$ 3.600. Valor total exibido, sem taxa adicional obrigatória identificada; composição não discriminada na captura.",
+      "Capacidade anunciada permite oito hóspedes; nenhuma regra capturada comprova incompatibilidade com a convivência normal prevista.",
+      "Garagem declarada e visível; confirmar capacidade e condições de estacionamento para dois carros.",
+      "Horários de entrada e saída não capturados; cancelamento gratuito antes de 05/02.",
+      "Cabeçalho do texto complementar permite doze pessoas, embora capacidade normalizada indique oito."
+    ],
+    "pendencias": [
+      "Revalidar disponibilidade e total final antes de reservar; regras integrais não capturadas.",
+      "Confirmar duas vagas e horários."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2700,
+    "por_pessoa_brl": 337.5,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O destaque situa a praia da Barra do Saí-Mirim a cerca de vinte minutos a pé, deslocamento possível, porém menos conveniente para retornos frequentes com itens de praia. A descrição usa a expressão poucos passos sem especificar se se refere a outro acesso. Não há dados sobre comércio ou trajeto.",
+      "pontos_positivos": [
+        "Praia acessível a pé segundo destaque",
+        "Dois carros tornam alternativas viáveis"
+      ],
+      "pontos_negativos": [
+        "Caminhada de cerca de vinte minutos até a praia indicada"
+      ],
+      "evidencias": [
+        "Destaques: 20 minutos a pé da Praia da Barra do Saí-Mirim, Itapoá.",
+        "Descrição integral: a poucos passos da praia."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Quatro quartos climatizados, com quatro camas de casal de aparência convencional nas fotos, permitem distribuir oito pessoas em ambientes separados sem transformar áreas sociais. Ventiladores de teto, janelas e cortinas oferecem alternativas de ventilação e controle de luz. Não se presume necessidade de camas individuais.",
+      "pontos_positivos": [
+        "Quatro dormitórios separados",
+        "Quatro camas de casal visíveis",
+        "Ar-condicionado e ventiladores de teto nos quartos"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral: quatro quartos climatizados.",
+        "Texto complementar: quatro quartos e quatro camas.",
+        "Galeria: quatro quartos com camas de casal, aparelhos de ar e ventiladores, janelas com cortinas."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Dois banheiros anunciados, cozinha completa com geladeira, utensílios básicos e máquina de lavar dão suporte à rotina. O pátio de brita e a garagem visível parecem permitir estacionamento, mas não se confirma a capacidade de duas vagas ou a bancada da cozinha. Água quente e itens básicos constam como não oferecidos.",
+      "pontos_positivos": [
+        "Dois banheiros anunciados",
+        "Cozinha completa, geladeira e máquina de lavar declaradas",
+        "Entrada ampla e garagem coberta visíveis"
+      ],
+      "pontos_negativos": [
+        "Água quente e itens básicos listados como indisponíveis"
+      ],
+      "evidencias": [
+        "Descrição integral: garagem e cozinha completa.",
+        "Destaques: geladeira, itens básicos para cozinhar e máquina de lavar.",
+        "Galeria: pátio de brita, carro sob cobertura e um banheiro com box.",
+        "Comodidades indisponíveis: água quente e itens básicos."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A varanda coberta ampla com mesa e bancos compridos favorece refeições e conversas mesmo com sol ou chuva moderada. O quintal oferece área livre e a churrasqueira é anunciada. A sala interna e a capacidade exata de assentos não aparecem, deixando incerta a versatilidade em chuva forte.",
+      "pontos_positivos": [
+        "Varanda coberta com mesa comprida e bancos",
+        "Quintal amplo",
+        "Churrasqueira e TV anunciadas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: varanda frontal com mesa e bancos, pátio de brita e cobertura.",
+        "Descrição integral: área com churrasqueira.",
+        "Destaques: área de estar ao ar livre."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os dormitórios e o banheiro exibidos parecem limpos, organizados e com superfícies em condição satisfatória. O acabamento é simples, sem dano relevante discernível. A falta de imagens da cozinha e do segundo banheiro e de relatos impede corroborar o conjunto.",
+      "pontos_positivos": [
+        "Quartos aparentemente organizados",
+        "Piso e revestimentos do banheiro visível em bom estado aparente"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: quatro camas arrumadas, pisos cerâmicos, banheiro revestido e box.",
+        "Texto complementar: sem avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "As fotos corroboram a estrutura de quatro quartos climatizados e a existência de garagem, mas a cozinha e churrasqueira não são visualmente confirmadas. A diferença entre a expressão poucos passos e vinte minutos exige esclarecimento sobre qual acesso é descrito. Não há histórico de entrega, o que limita confiança sem comprovar falha.",
+      "pontos_positivos": [
+        "Quartos e garagem coerentes com a descrição",
+        "Taxa de resposta declarada de 100%"
+      ],
+      "pontos_negativos": [
+        "Distância da praia descrita de forma imprecisa e potencialmente divergente"
+      ],
+      "evidencias": [
+        "Descrição integral: quatro quartos climatizados, garagem, churrasqueira e poucos passos da praia.",
+        "Destaques: vinte minutos a pé da praia indicada.",
+        "Galeria: quatro quartos e garagem visíveis.",
+        "Texto complementar: anfitrião há quatro meses e nenhuma avaliação."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Fachada",
+      "Pátio de brita",
+      "Garagem coberta",
+      "Varanda com mesa e bancos",
+      "Quatro quartos",
+      "Um banheiro"
+    ],
+    "observacoes": [
+      "Quatro camas de casal com climatização e ventiladores visíveis.",
+      "Varanda frontal coberta com mesa longa e bancos.",
+      "Pátio com portão e veículo sob cobertura."
+    ],
+    "limitacoes": [
+      "Cozinha, sala, churrasqueira e segundo banheiro não aparecem na galeria fornecida.",
+      "Não é possível garantir manobra de dois carros, conforto dos colchões ou funcionamento da climatização."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa térrea com forte potencial de descanso e varanda coletiva, mas com infraestrutura interna parcialmente documentada.",
+    "experiencia_esperada": "Oito pessoas podem se distribuir em quatro quartos e aproveitar a varanda; a caminhada até a praia indicada e a estrutura de banhos exigem planejamento.",
+    "principais_pontos_positivos": [
+      "Quatro quartos climatizados",
+      "Varanda coberta com mesa longa",
+      "Quintal e garagem"
+    ],
+    "principais_pontos_negativos": [
+      "Água quente e itens básicos não oferecidos segundo lista",
+      "Caminhada declarada de vinte minutos até praia indicada"
+    ],
+    "diferenciais": [
+      "Quatro dormitórios sem necessidade aparente de improvisar camas"
+    ],
+    "divergencias": [
+      "Poucos passos da praia na descrição versus vinte minutos a pé no destaque; podem corresponder a acessos distintos.",
+      "Capacidade normalizada oito; cabeçalho anuncia doze, ambas suficientes."
+    ],
+    "pendencias": [
+      "Confirmar acesso exato à praia, duas vagas, cozinha, churrasqueira, segundo banheiro, água quente e horários.",
+      "Não há avaliações do imóvel."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

@@ -1,0 +1,187 @@
+{
+  "airbnb_id": "1785785837395445402",
+  "titulo": "Lar acolhedor",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Total exibido de R$ 2.372,00 para 8 hóspedes, de 06/02/2027 a 09/02/2027, com oferta e botão Reservar na captura; dentro do teto de R$ 3.600.",
+      "Cabeçalho anuncia 10 hóspedes e oferta para 8; campo normalizado registra 8, sem impedir o grupo.",
+      "Preço promocional capturado de R$ 2.372 substitui o total anterior de R$ 2.910; não somar desconto ao total.",
+      "Garagem gratuita para dois veículos declarada na descrição; configuração não verificável na galeria.",
+      "Cancelamento gratuito antes de 05/02/2027; reembolso parcial antes do check-in em 06/02."
+    ],
+    "pendencias": [
+      "Confirmar a composição do total e eventual cobrança obrigatória adicional: a captura não detalha taxas nem confirma sua inclusão.",
+      "Confirmar disponibilidade e valor no fechamento da reserva, sem presumir que a oferta capturada permanece vigente.",
+      "Consultar regras integrais não capturadas.",
+      "Confirmar horários de check-in e checkout e condições de uso da garagem."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2372,
+    "por_pessoa_brl": 296.5,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A localização central de Itapoá e a proximidade declarada de mercados, comércio e restaurantes são úteis para cozinhar e resolver compras. Não há dados de distância ou facilidade real de acesso à praia; a conveniência litorânea para idas e voltas permanece por confirmar.",
+      "pontos_positivos": [
+        "Comércio, mercados e restaurantes próximos segundo descrição",
+        "Localização central anunciada"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral: área central de Itapoá, próximo a comércios, mercados e restaurantes.",
+        "Texto complementar: Itapoá, Santa Catarina."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A distribuição declarada de três camas de casal e quatro de solteiro em três dormitórios oferece flexibilidade para oito sem transformar a sala em dormitório. As fotos mostram camas de casal, cortinas e ventilador de teto, mas não documentam as quatro camas de solteiro nem ventilação suficiente em todos os quartos.",
+      "pontos_positivos": [
+        "Sete camas declaradas em três quartos",
+        "Arranjo permite oito sem uso da sala para dormir",
+        "Cortinas e ventilador de teto visível"
+      ],
+      "pontos_negativos": [
+        "Dois dormitórios concentram até quatro lugares cada, com privacidade compartilhada"
+      ],
+      "evidencias": [
+        "Texto complementar: quarto 1 com cama de casal; quartos 2 e 3 com casal e duas de solteiro cada.",
+        "Galeria: dois dormitórios distinguíveis com camas de casal, cortinas e ventilador de teto em um.",
+        "Comodidades: ar-condicionado não oferecido."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três banheiros e garagem declarada para dois veículos são vantagens logísticas, com cozinha e geladeira visíveis, itens básicos de cozinha e Wi-Fi anunciados. A bancada de preparo parece limitada para refeições de oito, e a escada liga os pavimentos. Água quente não é oferecida na lista, apesar de um box ser visível.",
+      "pontos_positivos": [
+        "Três banheiros anunciados",
+        "Garagem para dois carros declarada",
+        "Cozinha com geladeira e utensílios básicos anunciados",
+        "Wi-Fi"
+      ],
+      "pontos_negativos": [
+        "Bancada de cozinha aparentemente reduzida",
+        "Água quente listada como não oferecida"
+      ],
+      "evidencias": [
+        "Descrição: garagem para 2 veículos e cozinha em conceito aberto.",
+        "Texto complementar: 3 banheiros e estacionamento gratuito.",
+        "Galeria: geladeira, bancada de cozinha, escada, um banheiro com box e outro ambiente sanitário.",
+        "Comodidades: itens básicos de cozinha e Wi-Fi; água quente não inclusa."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O ambiente aberto permite conversar enquanto se cozinha e o sofá em L favorece descanso coletivo. A mesa e os assentos visíveis não demonstram capacidade para os oito simultaneamente. Churrasqueira, balanço e rede são declarados e podem ampliar a permanência, mas não aparecem na galeria para avaliar conforto e abrigo.",
+      "pontos_positivos": [
+        "Cozinha e sala abertas",
+        "Sofá em L",
+        "Churrasqueira, balanço e rede anunciados"
+      ],
+      "pontos_negativos": [
+        "Mesa e assentos visíveis parecem limitados para oito reunidos ao mesmo tempo"
+      ],
+      "evidencias": [
+        "Galeria: sala com sofá em L e mesa de jantar pequena junto à escada.",
+        "Descrição integral: churrasqueira, balanço e rede.",
+        "Comodidades: TV anunciada."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "As superfícies, pintura, pisos e banheiros visíveis parecem bem conservados e limpos, sem desgaste importante aparente. A falta de avaliações e a galeria curta impedem verificar a manutenção dos demais espaços e a higiene efetivamente entregue.",
+      "pontos_positivos": [
+        "Revestimentos, pintura e móveis aparentam estar bem cuidados",
+        "Banheiros visíveis sem sinais relevantes de deterioração"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: paredes claras, pisos uniformes, sofá e camas organizados, bancadas e louças sanitárias de bom aspecto.",
+        "Texto complementar: anúncio novo, sem avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A descrição de planta aberta é coerente com as imagens e a distribuição de camas e garagem é explicitada. Há evidência inicial de transparência, mas fotos não corroboram integralmente os quartos, lazer e estacionamento, e ainda não existe relato de entrega. A pontuação não trata a novidade como falha de serviço.",
+      "pontos_positivos": [
+        "Descrição objetiva dos espaços e das vagas",
+        "Planta aberta corroborada visualmente",
+        "Taxa de resposta anunciada de 100%"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição e galeria: cozinha e sala integradas.",
+        "Texto complementar: anúncio novo, anfitriã há um mês, resposta em até um dia.",
+        "Galeria de oito imagens sem cobertura de todos os lugares de dormir e da churrasqueira."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Fachada de dois pavimentos",
+      "Cozinha e jantar integrados",
+      "Sala de estar",
+      "Dormitórios",
+      "Banheiro com box",
+      "Segundo ambiente sanitário",
+      "Escada e sacadas"
+    ],
+    "observacoes": [
+      "Sofá em L e mesa de jantar junto à cozinha e escada; conceito aberto visível.",
+      "Duas imagens à esquerda parecem retratar a mesma cama de casal verde, de ângulos diferentes; não são contadas como camas distintas.",
+      "Dois ambientes sanitários visíveis, apenas um com box claramente identificado."
+    ],
+    "limitacoes": [
+      "Oito fotos sem cobertura integral dos três quartos, sete camas e três banheiros anunciados.",
+      "Garagem, churrasqueira, balanço, rede e TV não são claramente verificáveis visualmente; não se conclui ausência."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa de dois pavimentos com distribuição de descanso promissora e boa logística declarada para dois carros; áreas de convivência e alguns recursos ainda pouco documentados.",
+    "experiencia_esperada": "Potencialmente adequada para refeições e descanso em grupo, com acesso conveniente a comércio. Antes de decidir, convém confirmar camas, ventilação, áreas de lazer e o deslocamento até a praia.",
+    "principais_pontos_positivos": [
+      "Sete camas declaradas sem necessidade de usar sala",
+      "Três banheiros e duas vagas declarados",
+      "Cozinha e sala integradas",
+      "Comércio próximo anunciado"
+    ],
+    "principais_pontos_negativos": [
+      "Água quente não oferecida na lista",
+      "Mesa e assentos visíveis aparentemente limitados"
+    ],
+    "diferenciais": [
+      "Arranjo de camas flexível para oito",
+      "Garagem declarada para os dois carros"
+    ],
+    "divergencias": [
+      "Cabeçalho informa 10 hóspedes e campo normalizado registra 8; ambas as capacidades permitem oito.",
+      "Galeria não documenta todas as camas, banheiros e recursos declarados, sem contradição confirmada."
+    ],
+    "pendencias": [
+      "Confirmar quatro camas de solteiro, ventilação e terceiro dormitório",
+      "Terceiro banheiro, banho quente e equipamentos de cozinha",
+      "Área de churrasqueira, rede, balanço e vagas",
+      "Distância e trajeto à praia",
+      "Horários, regras completas e taxas."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

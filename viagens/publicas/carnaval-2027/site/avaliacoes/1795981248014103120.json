@@ -1,0 +1,188 @@
+{
+  "airbnb_id": "1795981248014103120",
+  "titulo": "Casa com Piscina na Enseada SFS 4 quartos",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Quadro de reserva: R$ 2.975 para oito hóspedes, de 06 a 09/02/2027, com botão Reservar. Contrato limita a oito pessoas.",
+      "Descrição prevê taxa única de limpeza sem valor ou confirmação de inclusão no total; não foi somada.",
+      "Duas vagas declaradas. Vistoria acompanhada na entrada e saída, reposição de danos e silêncio das 00h às 08h. Não há incompatibilidade comprovada com convivência normal.",
+      "Cancelamento gratuito antes de 07/01/2027; reembolso parcial antes de 30/01."
+    ],
+    "pendencias": [
+      "Confirmar aceitação das três noites de Carnaval: descrição menciona condições especiais para pacotes de cinco diárias, sem impor expressamente mínimo.",
+      "Confirmar valor e inclusão da taxa de limpeza e total final.",
+      "Confirmar horários: descrição indica 15h e 11h em frase ambígua, provavelmente entrada e saída.",
+      "Confirmar configuração das duas vagas e interpretação da cláusula de confraternizações para refeições e conversas normais dos oito."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2975,
+    "por_pessoa_brl": 371.875,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A combinação de comércio a poucos passos com duas praias em caminhadas declaradas de 10–15 minutos favorece idas e voltas sem carro. A rua comercial é conveniente, mas não há evidência de como é o movimento ou o acesso exato no feriado.",
+      "pontos_positivos": [
+        "Praia Grande e Prainha acessíveis a pé segundo anúncio",
+        "Mercado, padaria e outros serviços próximos",
+        "Possibilidade declarada de aproveitar Enseada e Rio Acarai sem carro"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: Praia Grande a cerca de 10 min a pé e Prainha a 15 min.",
+        "Descrição: casa de esquina em rua comercial, a poucos passos de supermercado, padaria, açougue e sacolão."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Há potencial para distribuir oito pessoas em dormitórios, mas o inventário contratual e o tour não coincidem. Duas camas queen, solteiro, beliche e sofá-cama no quarto permitem uma organização plausível; o conforto efetivo e a configuração do quarto adicional precisam ser esclarecidos.",
+      "pontos_positivos": [
+        "Quatro quartos declarados",
+        "Ar-condicionado anunciado",
+        "Janelas nos quartos fotografados"
+      ],
+      "pontos_negativos": [
+        "Possível necessidade de colchões extras ou sofá-cama",
+        "Roupa de cama não fornecida"
+      ],
+      "evidencias": [
+        "Descrição: quatro quartos, duas camas de casal, duas de solteiro, dois colchões, dois sofás-cama e nenhum beliche.",
+        "Tour/texto complementar: quarto 1 queen; quarto 2 solteiro e beliche; quarto 3 queen e sofá-cama.",
+        "Galeria: quartos compactos, beliche branco e sofá-cama marrom; quarto 4 não individualizado."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha com bancada contínua, armários e geladeira de porte doméstico favorece refeições coletivas, embora a circulação pareça estreita para várias pessoas cozinharem. Dois banheiros, lavanderia e duas vagas deixam a rotina funcional; a suíte concentra parte do acesso aos banheiros.",
+      "pontos_positivos": [
+        "Cozinha equipada e água quente anunciada",
+        "Lavadora e duas vagas",
+        "Três caixas de água declaradas"
+      ],
+      "pontos_negativos": [
+        "Cozinha relativamente estreita",
+        "Necessidade de levar roupas de banho e mesa"
+      ],
+      "evidencias": [
+        "Galeria: bancada em L, geladeira, armários e lavadora; banheiro com box.",
+        "Descrição: dois banheiros incluindo suíte, duas vagas, três caixas de água.",
+        "Comodidades: itens básicos de cozinha, água quente, Wi-Fi."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Piscina e varanda com rede acrescentam alternativas ao tempo na praia, enquanto sala e jantar permitem convivência interna. A piscina parece compacta e os assentos aparecem distribuídos em ambientes menores, sem comprovação de que todos possam se reunir confortavelmente no mesmo espaço.",
+      "pontos_positivos": [
+        "Piscina junto a pátio pavimentado",
+        "Varanda coberta com rede",
+        "Sala com sofá e poltronas e ambiente de jantar separado"
+      ],
+      "pontos_negativos": [
+        "Área de piscina aparentemente compacta para oito",
+        "Assentos coletivos simultâneos aparentemente limitados"
+      ],
+      "evidencias": [
+        "Galeria: piscina coberta por lona, varanda com rede e cadeira, sala com sofá e poltronas vermelhas, mesa de jantar.",
+        "Descrição: casa familiar, silêncio em nível ambiente entre 00h e 08h; festas proibidas."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Revestimentos, armários e estofados parecem bem cuidados e organizados nas imagens. O banheiro mostrado não apresenta sinais evidentes de deterioração importante, mas a cobertura da piscina impede observar a água e não há comentários sobre higiene.",
+      "pontos_positivos": [
+        "Acabamentos e mobiliário aparentemente íntegros",
+        "Ambientes fotografados organizados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: cozinha com armários alinhados, piso cerâmico, banheiro com bancada e box, piscina com cobertura.",
+        "Texto complementar: anúncio novo, sem avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O contrato explicita ocupação, vistoria, silêncio e itens que precisam ser levados, mas a divergência concreta de camas e a redação inconsistente de horários dificultam saber exatamente o que será entregue. Não há relatos de descumprimento.",
+      "pontos_positivos": [
+        "Regras contratuais e câmera externa explicitadas",
+        "Taxa de resposta de 100% e previsão de resposta em até uma hora"
+      ],
+      "pontos_negativos": [
+        "Inventário de camas incompatível com o tour",
+        "Horários contratuais redigidos de modo ambíguo"
+      ],
+      "evidencias": [
+        "Descrição: nenhum beliche; texto complementar: beliche no quarto 2.",
+        "Descrição: quatro quartos, tour apresenta três.",
+        "Descrição: Check in: as 15 hrs, até as 11hrs.",
+        "Texto complementar: novo anúncio sem avaliações; anfitrião há um ano."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha",
+      "Área de jantar",
+      "Três quartos identificados",
+      "Banheiro",
+      "Lavanderia",
+      "Varanda",
+      "Piscina"
+    ],
+    "observacoes": [
+      "Cozinha compacta, organizada e com boa área de armazenamento aparente.",
+      "Varanda coberta e piscina oferecem usos diferentes, mas o pátio não mostra muitos assentos.",
+      "Dormitórios fotografados não confirmam o inventário contratual."
+    ],
+    "limitacoes": [
+      "Mosaico reduzido; detalhes de climatização e roupas de cama não são verificáveis.",
+      "Quarto adicional, segundo banheiro e vagas não estão claramente individualizados.",
+      "Piscina coberta, sem possibilidade de avaliar água ou profundidade."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa de praia com piscina e comércio próximo, funcional para estadia de amigos, com dúvidas relevantes sobre a configuração dos dormitórios.",
+    "experiencia_esperada": "Facilidade de alternar caminhadas à praia, descanso na piscina e refeições em casa; exige organização de assentos e confirmação prévia da acomodação.",
+    "principais_pontos_positivos": [
+      "Acesso a praias e comércio a pé",
+      "Piscina e varanda",
+      "Duas vagas e lavadora"
+    ],
+    "principais_pontos_negativos": [
+      "Inventário de camas divergente",
+      "Roupa de cama, mesa e banho não fornecida",
+      "Assentos sociais concentrados em ambientes compactos"
+    ],
+    "diferenciais": [
+      "Piscina e rede em localização com acesso declarado a mais de uma praia"
+    ],
+    "divergencias": [
+      "Contrato declara nenhum beliche, mas tour mostra um; quantidades e quartos não coincidem.",
+      "Quatro quartos anunciados, somente três identificados no tour."
+    ],
+    "pendencias": [
+      "Confirmar disposição real dos quatro quartos, leitos e climatização.",
+      "Confirmar capacidade da mesa, uso exclusivo e condições da piscina.",
+      "Confirmar condições do pacote, taxa de limpeza, horários e regras completas."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

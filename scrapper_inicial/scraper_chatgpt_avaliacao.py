@@ -734,12 +734,7 @@ def bloquear_execucao(ritmo: Path):
 
 
 def registrar_ritmo(ritmo: Path, usados: int) -> None:
-    temporario = ritmo.with_name(f"{ritmo.name}.{uuid4().hex}.tmp")
-    try:
-        temporario.write_text(json.dumps({"usados": usados, "ultima_tentativa": time.time()}) + "\n", encoding="utf-8")
-        temporario.replace(ritmo)
-    finally:
-        temporario.unlink(missing_ok=True)
+    salvar_checkpoint(str(ritmo), {"usados": usados, "ultima_tentativa": time.time()})
 
 
 @contextmanager

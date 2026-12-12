@@ -1,0 +1,189 @@
+{
+  "airbnb_id": "1557360738358180917",
+  "titulo": "Casa de Praia Itapoá SC",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Texto complementar: oferta com botão Reservar, total de R$ 1551.00 para oito hóspedes, 06/02/2027 a 09/02/2027, três noites, dentro do teto de R$ 3.600. Nenhuma taxa obrigatória adicional quantificada na captura.",
+      "Capacidade anunciada de oito hóspedes.",
+      "Estacionamento gratuito; duas vagas cobertas confirmadas por comentário de janeiro de 2026.",
+      "Check-in após 15h; checkout não capturado; cancelamento gratuito antes de 23/01."
+    ],
+    "pendencias": [
+      "Confirmar horário efetivo de entrada e checkout; confirmar condição de higiene e configuração de camas.",
+      "Conferir detalhamento do total e regras integrais antes de reservar; disponibilidade refere-se à captura."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1551,
+    "por_pessoa_brl": 193.88,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O comércio próximo e supermercado em frente facilitam bastante a rotina de cozinha. Um hóspede recomenda carro para a praia, limitando retornos espontâneos; outro relata festa noturna no vizinho dos fundos, sem base para tratar o ruído como recorrente.",
+      "pontos_positivos": [
+        "Supermercado em frente, comércio e farmácia próximos",
+        "Centro de Itapoá acessível"
+      ],
+      "pontos_negativos": [
+        "Carro recomendado para a praia por hóspede",
+        "Relato isolado de ruído intenso em imóvel vizinho"
+      ],
+      "evidencias": [
+        "Descrição: condomínio em frente ao Supermercado Verdes Mares e próximo à avenida comercial.",
+        "Comentário de janeiro de 2026: melhor ir de carro à praia.",
+        "Comentário de novembro de 2026: vizinho dos fundos fez festa a noite inteira."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A configuração de casal e dois beliches oferece seis lugares nos quartos; para oito, há dependência de sofás-cama na sala ou arranjo extra na área gourmet. Isso reduz privacidade e exige transformação de espaço social. O relato de novembro aponta ainda interrupção do descanso pelo ruído noturno; não se presume recorrência.",
+      "pontos_positivos": [
+        "Quarto de casal climatizado e ventiladores nos quartos",
+        "Dois beliches e sofás-cama declarados"
+      ],
+      "pontos_negativos": [
+        "Dois quartos para oito, com necessidade de dormir em área social",
+        "Relato isolado de ruído noturno que prejudicou descanso"
+      ],
+      "evidencias": [
+        "Descrição: cama de casal, dois beliches, dois sofás-cama, possibilidade de acomodações extras na área gourmet.",
+        "Galeria: sala com sofás, quarto 1 com cama ampla e quarto 2 com beliches.",
+        "Comentário de novembro de 2026: festa do vizinho durante a noite, em prejuízo do descanso."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha com eletrodomésticos variados, lavanderia e duas vagas cobertas relatadas atende bem à logística de compras e praia. O número de banheiros completos é incerto: a descrição menciona um banheiro e chuveiro na área gourmet, enquanto o cabeçalho e a galeria indicam dois. Isso pode gerar filas.",
+      "pontos_positivos": [
+        "Cozinha equipada e máquina de lavar",
+        "Duas vagas cobertas relatadas",
+        "Ducha adicional e Wi-Fi"
+      ],
+      "pontos_negativos": [
+        "Água quente listada como indisponível",
+        "Possível gargalo de banheiro completo"
+      ],
+      "evidencias": [
+        "Descrição: geladeira, micro-ondas, forno elétrico, liquidificador, sanduicheira, um banheiro e chuveiro na área gourmet.",
+        "Galeria: banheiro 1 com vaso, banheiro 2 com área de chuveiro; cozinha com fogão e prateleiras.",
+        "Comentário de janeiro de 2026: estacionamento coberto para dois carros.",
+        "Texto complementar: dois banheiros."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A área gourmet coberta com mesa, churrasqueira e TV cria alternativa de permanência em chuva e convivência mesmo quando a sala é usada para dormir. A quadra do condomínio amplia possibilidades, mas é compartilhada e o salão depende de disponibilidade. A mesa visível não comprova assentos para os oito ao mesmo tempo.",
+      "pontos_positivos": [
+        "Área gourmet coberta com churrasqueira e TV",
+        "Sala adicional e quadra condominial anunciada"
+      ],
+      "pontos_negativos": [
+        "Salão de festas sujeito à disponibilidade",
+        "Uso da sala para dormir reduz uma opção de convivência à noite",
+        "Capacidade de assentos coletivos não demonstrada integralmente"
+      ],
+      "evidencias": [
+        "Descrição: área gourmet coberta com churrasqueira, TV, mesa e cadeiras; quadra e salão conforme disponibilidade.",
+        "Galeria: sala com sofás, área de jantar com mesa e churrasqueira e assentos adicionais.",
+        "Comentário de fevereiro de 2026: casa aconchegante e espaçosa."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 3.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O relato mais recente, de novembro de 2026, descreve odor intenso de mofo e mofo em camas e sofás, além de falta de lençóis. É uma ocorrência grave de higiene sem evidência de correção; avaliações anteriores elogiam organização, impedindo tratar o problema como recorrente comprovado.",
+      "pontos_positivos": [
+        "Relatos anteriores de organização impecável",
+        "Fotos mostram ambientes arrumados"
+      ],
+      "pontos_negativos": [
+        "Relato recente de mofo intenso em camas e sofás e ausência de lençóis",
+        "Nenhuma solução documentada"
+      ],
+      "evidencias": [
+        "Comentário de novembro de 2026: cheiro forte de mofo, camas e sofás mofados e nenhum lençol disponível.",
+        "Comentários de fevereiro e abril de 2026: organização impecável e casa impecável.",
+        "Galeria: ambientes mobiliados e arrumados; resolução insuficiente para verificar mofo."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Há histórico de atendimento favorável, mas o relato recente de entrada às 17h30 em vez das 15h previstas, por solicitação da proprietária, é uma falha concreta de condução. A falta de esclarecimento posterior e a descrição ambígua dos banheiros exigem confirmação; não se usa a queixa de mofo como segunda penalização.",
+      "pontos_positivos": [
+        "Relatos anteriores de bom atendimento e cumprimento das necessidades",
+        "Taxa de resposta anunciada de 100%"
+      ],
+      "pontos_negativos": [
+        "Atraso de entrada de duas horas e meia relatado",
+        "Número de banheiros completos descrito de modo ambíguo"
+      ],
+      "evidencias": [
+        "Comentário de novembro de 2026: entrada prevista às 15h, realizada às 17h30 por pedido da proprietária.",
+        "Comentário de fevereiro de 2026: atendimento excelente.",
+        "Texto complementar: dois banheiros; descrição detalhada: um banheiro e um chuveiro na área gourmet."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala",
+      "Cozinha",
+      "Área gourmet/jantar",
+      "Dois quartos",
+      "Banheiro e ambiente de chuveiro"
+    ],
+    "observacoes": [
+      "Sala com sofás que também servem de dormitório segundo descrição.",
+      "Cozinha com fogão, geladeira, prateleiras e eletrodomésticos; área gourmet com churrasqueira e mesa.",
+      "Quarto 2 tem dois beliches aparentes; quarto 1 tem cama ampla.",
+      "Fotos de praias são da região, não do condomínio."
+    ],
+    "limitacoes": [
+      "Mosaico estreito e com sobreposição de botões; não permite verificar mofo ou estado atual dos colchões.",
+      "Garagem e quadra não demonstradas com clareza, nem o vaso sanitário do segundo ambiente de banho."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa condominial com comércio conveniente e área gourmet útil, porém com concessões de descanso e relato recente grave de higiene.",
+    "experiencia_esperada": "O grupo pode cozinhar e conviver na área coberta, mas precisará dividir dois quartos e usar sofás-cama ou outra acomodação. A resolução das questões de mofo e entrada é importante antes da reserva.",
+    "principais_pontos_positivos": [
+      "Área gourmet coberta",
+      "Supermercado em frente",
+      "Duas vagas cobertas relatadas"
+    ],
+    "principais_pontos_negativos": [
+      "Mofo relatado recentemente",
+      "Dependência de área social para dormir",
+      "Praia mais conveniente de carro e atraso de entrada relatado"
+    ],
+    "diferenciais": [
+      "Área gourmet climatizada declarada",
+      "Comércio imediato e quadra condominial"
+    ],
+    "divergencias": [
+      "Cabeçalho indica dois banheiros; descrição especifica um banheiro e um chuveiro na área gourmet.",
+      "Relatos anteriores de limpeza favorável contrastam com queixa grave recente; não há evidência de solução."
+    ],
+    "pendencias": [
+      "Confirmar resolução do mofo, roupa de cama, banheiro adicional completo, horário de entrada, regras de áreas compartilhadas, distância à praia e checkout."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

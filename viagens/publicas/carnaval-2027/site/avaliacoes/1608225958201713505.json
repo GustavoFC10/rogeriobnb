@@ -1,0 +1,176 @@
+{
+  "airbnb_id": "1608225958201713505",
+  "titulo": "Apartamento Aconchegante - 600m da praia",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Texto complementar anuncia dez hóspedes, campo estruturado registra oito; ambos permitem oito. Oferta para oito de 06/02 a 09/02/2027 por R$ 2.235 com botão Reservar; sem taxa adicional obrigatória identificada, discriminação não capturada.",
+      "Estacionamento gratuito no local anunciado, sem quantidade de vagas.",
+      "Cancelamento gratuito antes de 01/02; reembolso parcial antes do check-in em 06/02."
+    ],
+    "pendencias": [
+      "Confirmar regras integrais, horários de entrada/saída, duas vagas e composição final do total."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2235,
+    "por_pessoa_brl": 279.38,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Os 600 m declarados e a estimativa de dez minutos a pé permitem praia sem carro, embora retornos com itens de praia exijam caminhada. Há outras praias próximas para passeios, mas a conveniência de compras cotidianas não está demonstrada.",
+      "pontos_positivos": [
+        "Praia acessível a pé segundo anúncio",
+        "Outras praias próximas para passeios"
+      ],
+      "pontos_negativos": [
+        "Caminhada de aproximadamente dez minutos para cada trecho de praia"
+      ],
+      "evidencias": [
+        "Descrição: 600 m da praia.",
+        "Destaques: dez minutos a pé até Praia Grande, Prainha e Sambaqui próximos."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três dormitórios mostram três camas de casal e duas de solteiro, aparentemente suficientes para oito sem converter a sala. Dois aparelhos de ar-condicionado são anunciados; a condição térmica do terceiro quarto merece confirmação.",
+      "pontos_positivos": [
+        "Oito lugares convencionais aparentes em três quartos",
+        "Cortinas e climatização parcial"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: quartos 1 e 2 com cama grande e uma estreita cada; quarto 3 com cama grande.",
+        "Descrição: três quartos e dois aparelhos de ar-condicionado."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Dois banheiros e cozinha com fogão, micro-ondas e bancada fornecem estrutura funcional; o espaço de preparo é relativamente contido para refeições de oito. Água quente e máquina de lavar constam como não oferecidas. Escada e estacionamento demandam organização.",
+      "pontos_positivos": [
+        "Dois banheiros com box",
+        "Cozinha e Wi-Fi",
+        "Estacionamento gratuito anunciado"
+      ],
+      "pontos_negativos": [
+        "Bancada de preparo limitada",
+        "Água quente e máquina de lavar não oferecidas",
+        "Acesso por escada aparente"
+      ],
+      "evidencias": [
+        "Galeria: cozinha com fogão, micro-ondas, balcão e armários; dois banheiros e escada.",
+        "Comodidades: Wi-Fi, estacionamento gratuito; água quente e máquina de lavar não oferecidas."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Sala com dois sofás e área de jantar integrada permite convívio básico; varanda e churrasqueira ampliam as alternativas, mas são estreitas ou têm poucos assentos visíveis. A televisão não é oferecida segundo lista; não há evidência de uma área externa ampla para oito.",
+      "pontos_positivos": [
+        "Dois sofás e mesa de jantar",
+        "Duas varandas e churrasqueira anunciadas",
+        "Ambientes internos conectados"
+      ],
+      "pontos_negativos": [
+        "Poucos lugares externos visíveis",
+        "Churrasqueira em espaço de circulação estreito",
+        "TV não oferecida"
+      ],
+      "evidencias": [
+        "Galeria: sala longitudinal com dois sofás, mesa de jantar, varanda com mesa plástica pequena, churrasqueira em tijolos junto a circulação.",
+        "Descrição: duas varandas e churrasqueira.",
+        "Comodidades: TV não oferecida."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A galeria apresenta ambientes simples, revestimentos íntegros e mobiliário aparentemente funcional; o único comentário reforça a organização, sem evidências concretas de problemas de manutenção.",
+      "pontos_positivos": [
+        "Organização elogiada",
+        "Banheiros e ambientes aparentemente cuidados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: pisos, banheiros, camas e móveis sem danos importantes visíveis.",
+        "Comentário de fevereiro de 2026: local bem organizado e aconchegante."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O relato disponível confirma suporte e flexibilidade, e a estrutura central anunciada aparece nas fotos. A expressão acesso direto à praia nos destaques não é claramente compatível com a distância declarada e deve ser esclarecida; não há evidência de entrega enganosa.",
+      "pontos_positivos": [
+        "Atendimento elogiado",
+        "Estrutura central coerente com fotos"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentário de fevereiro de 2026: anfitriã atenciosa e flexível, deu suporte.",
+        "Descrição e galeria: três quartos, dois banheiros e churrasqueira.",
+        "Destaques: acesso direto da propriedade; descrição: 600 m da praia.",
+        "Texto complementar: taxa de resposta de 70%, até um dia."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala",
+      "Cozinha",
+      "Jantar",
+      "Três quartos",
+      "Dois banheiros",
+      "Varanda",
+      "Churrasqueira",
+      "Escada"
+    ],
+    "observacoes": [
+      "A sala tem dois sofás voltados para o espaço de circulação e jantar.",
+      "As camas visíveis sugerem acomodação de oito nos três dormitórios.",
+      "Varanda com mesa pequena e churrasqueira junto a corredor."
+    ],
+    "limitacoes": [
+      "Uma imagem externa aparece como bloco cinza; baixa resolução limita inspeção de detalhes.",
+      "Garagem, segundo aparelho de climatização e capacidade dos assentos não integralmente verificáveis."
+    ]
+  },
+  "parecer": {
+    "resumo": "Apartamento com distribuição de descanso promissora e estrutura social funcional, sem grande área de lazer demonstrada.",
+    "experiencia_esperada": "Permite cozinhar, ir à praia a pé e reunir amigos na sala; a varanda e a churrasqueira servem como apoio, mas a permanência coletiva parece mais confortável no interior.",
+    "principais_pontos_positivos": [
+      "Três quartos e dois banheiros",
+      "Praia a distância caminhável",
+      "Varandas e churrasqueira"
+    ],
+    "principais_pontos_negativos": [
+      "Espaços externos compactos",
+      "Água quente não oferecida",
+      "Escadas"
+    ],
+    "diferenciais": [
+      "Churrasqueira em apartamento com dois espaços de varanda"
+    ],
+    "divergencias": [
+      "Texto complementar anuncia dez hóspedes e campo estruturado registra oito; ambos permitem oito.",
+      "Destaque de acesso direto à praia não esclarecido frente aos 600 m declarados."
+    ],
+    "pendencias": [
+      "Confirmar distribuição das cinco camas, climatização dos quartos, funcionamento dos chuveiros, duas vagas, horários e natureza do acesso à praia."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}
