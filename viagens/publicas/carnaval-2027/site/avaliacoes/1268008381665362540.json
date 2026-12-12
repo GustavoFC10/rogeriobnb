@@ -1,0 +1,151 @@
+{
+  "airbnb_id": "1268008381665362540",
+  "titulo": "casa para temporada e feriado",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "inelegivel",
+    "motivos": [
+      "Texto complementar identifica expressamente Cananéia, São Paulo, fora do litoral do Paraná e Santa Catarina até Bombinhas; nesta avaliação o recorte geográfico foi interpretado como limite da busca.",
+      "Independentemente do impedimento geográfico, anúncio permite 12 hóspedes (campo normalizado registra 8), oferta para oito de 06/02 a 09/02/2027 e total de R$ 2.850, abaixo do teto; botão Reservar exibido.",
+      "Não há cobrança obrigatória adicional identificada; detalhamento das taxas não capturado. Estacionamento e horários de entrada e saída desconhecidos. Cancelamento gratuito antes de 05/02."
+    ],
+    "pendencias": [
+      "Confirmar se o grupo pretende excepcionalmente ampliar o recorte geográfico a São Paulo.",
+      "Confirmar estacionamento para dois veículos, forma de acesso, horários, regras e detalhamento das taxas."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2850,
+    "por_pessoa_brl": 356.25,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 7,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A comunidade de pescadores é descrita como tranquila e há destaque de acesso direto à praia, o que favoreceria idas e voltas. Porém o tipo de trajeto, a distância real e a disponibilidade de serviços não são detalhados. A localização fora do recorte geográfico é registrada na elegibilidade, sem desconto qualitativo automático.",
+      "pontos_positivos": [
+        "Acesso à praia declarado.",
+        "Entorno descrito como sossegado."
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: Cananéia, SP; destaque do bairro como comunidade de pescadores tranquila perto da praia.",
+        "Destaques do anúncio: acesso direto à praia."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 7,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Quatro quartos e nove camas declarados sugerem distribuição potencialmente confortável para oito, sem necessidade aparente de ocupar a sala. Não se conhece a disposição real das camas, privacidade ou ventilação; ar-condicionado e itens básicos não são oferecidos.",
+      "pontos_positivos": [
+        "Quatro quartos e nove camas declarados."
+      ],
+      "pontos_negativos": [
+        "Sem ar-condicionado anunciado; conforto térmico não corroborado."
+      ],
+      "evidencias": [
+        "Texto complementar: 12 hóspedes, quatro quartos e nove camas.",
+        "Comodidades: ar-condicionado e itens básicos indisponíveis.",
+        "Galeria sem fotos carregadas."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A cozinha declarada, três banheiros e Wi-Fi oferecem uma base doméstica promissora para oito. A falta declarada de água quente é uma concessão concreta, e não há evidência de bancada, equipamentos, abastecimento ou estacionamento. A ausência de fotos impede verificar a funcionalidade efetiva.",
+      "pontos_positivos": [
+        "Três banheiros, cozinha e Wi-Fi declarados."
+      ],
+      "pontos_negativos": [
+        "Água quente e máquina de lavar não oferecidas."
+      ],
+      "evidencias": [
+        "Capacidade e texto complementar: três banheiros.",
+        "Comodidades: cozinha, Wi-Fi, água quente e máquina de lavar indisponíveis."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O anúncio afirma haver espaço para se divertir e descreve uma casa inteira espaçosa, o que permite uma expectativa básica de convivência. Não há imagens úteis nem descrição de assentos, mesa, abrigo ou áreas externas; a ausência declarada de TV limita uma opção de lazer, não as demais desconhecidas.",
+      "pontos_positivos": [
+        "Casa inteira e espaço descrito como amplo."
+      ],
+      "pontos_negativos": [
+        "TV não oferecida."
+      ],
+      "evidencias": [
+        "Descrição integral: lugar com espaço para se divertir.",
+        "Destaques: casa espaçosa.",
+        "Comodidades: TV indisponível."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "A captura da galeria não mostra ambientes ou instalações, e não há comentários sobre limpeza ou manutenção. Não existe base mínima para julgar o estado físico. A ausência de imagens úteis é limitação da captura, não defeito comprovado do imóvel.",
+      "pontos_positivos": [],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: apenas interface em branco e rodapé, sem fotos utilizáveis.",
+        "Texto complementar: sem avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "O anúncio é muito genérico e não há imagens úteis ou experiências de hóspedes para conferir entrega e transparência material. O anfitrião tem histórico temporal e taxa de resposta informada, mas esses indicadores isolados não bastam para avaliar cumprimento.",
+      "pontos_positivos": [
+        "Taxa de resposta declarada de 100%, em poucas horas."
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral breve.",
+        "Texto complementar: dois anos hospedando, sem avaliações do imóvel.",
+        "Galeria sem conteúdo visual do imóvel."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": false,
+    "ambientes_identificados": [],
+    "observacoes": [],
+    "limitacoes": [
+      "O arquivo de galeria correspondente ao ID foi aberto/examinado, mas contém apenas interface praticamente vazia e rodapé; nenhuma fotografia do imóvel carregou.",
+      "O metadado de cobertura completa não corresponde ao conteúdo visual utilizável do anexo.",
+      "Não é possível verificar estrutura, distribuição, aparência ou conservação pelas imagens."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa anunciada com capacidade e quantidade de ambientes promissoras, porém com escassa descrição física e nenhuma fotografia utilizável. A localização declarada está fora do recorte solicitado.",
+    "experiencia_esperada": "Em princípio, oferece espaço de dormir e cozinha para o grupo, com possível acesso conveniente à praia; a experiência de permanecer na casa permanece pouco demonstrada.",
+    "principais_pontos_positivos": [
+      "Quatro quartos, nove camas e três banheiros declarados.",
+      "Acesso à praia e Wi-Fi anunciados."
+    ],
+    "principais_pontos_negativos": [
+      "Água quente e TV não oferecidas."
+    ],
+    "diferenciais": [
+      "Comunidade de pescadores descrita como tranquila."
+    ],
+    "divergencias": [
+      "Galeria normalizada como completa, mas a captura não contém fotos utilizáveis.",
+      "Capacidade normalizada de 8 versus anúncio de 12; ambas suficientes."
+    ],
+    "pendencias": [
+      "Confirmar recorte geográfico, acesso real à praia, serviços, vagas e horários.",
+      "Solicitar imagens utilizáveis, disposição de camas, ventilação, cozinha e espaços sociais.",
+      "Confirmar condições de higiene, regras e taxas."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

@@ -1,0 +1,187 @@
+{
+  "airbnb_id": "1776005074726650835",
+  "titulo": "Casa Santos",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Texto complementar e quadro de reserva: oferta exibida para oito hóspedes. de 06/02/2027 a 09/02/2027. por R$ 2.025,00,",
+      "Total exibido abaixo do teto de R$ 3.600; nenhuma taxa adicional quantificada foi identificada.",
+      "Descrição declara garagem para dois carros; não há cobrança indicada. Galeria não demonstra configuração da garagem.",
+      "Cabeçalho declara oito hóspedes; oferta para oito.",
+      "Cancelamento gratuito por 24 horas, depois não reembolsável.",
+      "Visitas antes da confirmação da reserva não permitidas; não impede a ocupação normal pelos oito hóspedes."
+    ],
+    "pendencias": [
+      "Confirmar composição do total e eventual taxa obrigatória não discriminada na captura.",
+      "Revalidar disponibilidade e regras integrais antes de reservar.",
+      "Confirmar horários de check-in e checkout, configuração da garagem e arranjo de dormir."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2025,
+    "por_pessoa_brl": 253.13,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "As praias da Enseada e Ubatuba a 1,2 km e Prainha a 2,2 km oferecem alternativas de passeio. As distâncias são administráveis com dois carros, embora idas e voltas com pertences de praia não sejam tão imediatas. Não há evidência concreta sobre serviços próximos ou condições dos trajetos.",
+      "pontos_positivos": [
+        "Mais de uma praia em distância declarada administrável."
+      ],
+      "pontos_negativos": [
+        "Deslocamentos até a praia exigem planejamento, especialmente com itens de praia."
+      ],
+      "evidencias": [
+        "Descrição: Enseada/Ubatuba a 1,2 km e Prainha a 2,2 km.",
+        "Texto complementar: São Francisco do Sul, Santa Catarina."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Três quartos anunciados poderiam separar parte do grupo, mas a distribuição diverge entre a descrição e o quadro de camas. Este último indica seis lugares em camas se compartilhada a queen, quatro deles na sala, e a descrição prevê colchões extras. As fotos mostram dormitórios compactos e ao menos uma cama larga, mas não resolvem o arranjo. O ar-condicionado na sala pode ajudar, sem comprovação do alcance térmico.",
+      "pontos_positivos": [
+        "Três quartos anunciados.",
+        "Colchões extras e ar-condicionado na sala declarados."
+      ],
+      "pontos_negativos": [
+        "Possível concentração de vários hóspedes na sala e necessidade de colchões extras.",
+        "Quartos visualmente compactos."
+      ],
+      "evidencias": [
+        "Quadro Onde você vai dormir: uma cama de solteiro em cada um de dois quartos; uma queen e duas de solteiro na sala.",
+        "Descrição: quarto com cama de casal, demais com solteiro; dois colchões de solteiro e um de ar de casal.",
+        "Galeria: sala com sofá, quartos compactos e camas; rótulos não resolvem a distribuição."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A descrição apresenta cozinha com bons recursos para preparar refeições e lava-louças, duas unidades sanitárias completas, Wi-Fi, água quente e garagem para ambos os carros. A cozinha não tem cobertura visual suficiente para avaliar bancadas e circulação. Lavadora e itens básicos de hospedagem não são oferecidos, exigindo organização de roupas e toalhas.",
+      "pontos_positivos": [
+        "Forno, indução, micro-ondas, utensílios e lava-louças declarados.",
+        "Dois banheiros e água quente anunciados.",
+        "Garagem para dois carros."
+      ],
+      "pontos_negativos": [
+        "Lavadora e itens básicos de hospedagem indisponíveis."
+      ],
+      "evidencias": [
+        "Descrição: equipamentos da cozinha e garagem para dois carros.",
+        "Galeria: dois banheiros com revestimentos e chuveiros, geladeira visível em foto interna.",
+        "Comodidades: Wi-Fi, água quente, geladeira; lavadora e itens básicos indisponíveis."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A piscina compacta acrescenta uma alternativa real de lazer e refresco, com pátio e mesa externa. A sala é estreita e os assentos mostrados não parecem suficientes para oito juntos. Não há demonstração de mesa coletiva ampla, e se a sala for utilizada como dormitório, sua disponibilidade para convivência noturna será reduzida.",
+      "pontos_positivos": [
+        "Piscina junto à casa.",
+        "Pátio com mesa e cadeiras e sala com TV e sofá."
+      ],
+      "pontos_negativos": [
+        "Sala estreita e assentos visíveis limitados para oito.",
+        "Piscina e pátio compactos para uso simultâneo do grupo.",
+        "Possível redução da disponibilidade da sala à noite, se a distribuição anunciada de camas for literal."
+      ],
+      "evidencias": [
+        "Galeria: piscina de fibra com borda estreita; pátio com mesa e quatro cadeiras aparentes; sala comprida com sofá e TV.",
+        "Quadro de camas: lugares de dormir na sala."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os ambientes visíveis apresentam revestimentos e acabamentos em bom estado aparente, com banheiros cuidados e sala organizada. A piscina parece visualmente limpa na captura. Não há comentários sobre higiene e a cobertura da cozinha é parcial, o que limita a confirmação de manutenção e limpeza em uso real.",
+      "pontos_positivos": [
+        "Banheiros e sala aparentemente bem conservados.",
+        "Piscina sem sujeira evidente nas imagens."
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: banheiro com nicho e revestimento, sala com mobiliário organizado, piscina.",
+        "Texto complementar: anúncio ainda sem avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O anúncio detalha equipamentos e distâncias, e a galeria corrobora piscina e dois banheiros. Contudo, a disposição das camas na descrição não coincide claramente com o quadro de dormitórios e sala, uma ambiguidade material para oito pessoas. O indicador de comunicação é favorável, mas ainda não há relatos de entrega. Não se presume engano nem descumprimento.",
+      "pontos_positivos": [
+        "Descrição específica dos equipamentos e garagem.",
+        "Resposta declarada em até uma hora e taxa de 94%.",
+        "Piscina e banheiros corroborados visualmente."
+      ],
+      "pontos_negativos": [
+        "Informação de distribuição de camas não é suficientemente clara entre as seções do anúncio."
+      ],
+      "evidencias": [
+        "Texto complementar: sem avaliações, anfitriã com quatro meses de hospedagem.",
+        "Descrição e seção Onde você vai dormir apresentam distribuição distinta.",
+        "Galeria: três quartos rotulados, dois banheiros e piscina."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala",
+      "Três quartos rotulados",
+      "Dois banheiros",
+      "Pátio",
+      "Piscina",
+      "Fotos de praias"
+    ],
+    "observacoes": [
+      "Sala comprida com sofá e televisão, com área central de circulação estreita.",
+      "Dormitórios visualmente compactos; uma cama larga aparece em quarto identificado como de solteiro no tour.",
+      "Piscina compacta e pátio com mesa e cadeiras; fotos de praias são referências externas, não instalações da casa.",
+      "Banheiros com revestimentos aparentemente bem conservados."
+    ],
+    "limitacoes": [
+      "Galeria com largura de 442 px e botões sobrepostos em algumas fotos.",
+      "Cozinha e garagem não aparecem de modo suficiente para avaliar organização e tamanho.",
+      "Distribuição real das camas e capacidade de reunião de oito não comprovadas."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa litorânea com piscina e recursos culinários declarados úteis, mas com distribuição de dormir ambígua e espaços sociais aparentemente compactos.",
+    "experiencia_esperada": "Pode oferecer uma rotina agradável entre praia, piscina e refeições preparadas no imóvel; a configuração de camas e espaço para reunir todos precisam ser esclarecidos.",
+    "principais_pontos_positivos": [
+      "Piscina",
+      "Dois banheiros",
+      "Cozinha detalhada",
+      "Garagem para dois carros"
+    ],
+    "principais_pontos_negativos": [
+      "Dormitórios compactos e possível uso da sala para dormir",
+      "Assentos coletivos limitados",
+      "Itens básicos de hospedagem indisponíveis"
+    ],
+    "diferenciais": [
+      "Piscina e cozinha com lava-louças e vários eletrodomésticos declarados"
+    ],
+    "divergencias": [
+      "Descrição indica cama de casal em quarto, enquanto quadro de camas indica queen e duas camas de solteiro na sala; tour não permite conciliar."
+    ],
+    "pendencias": [
+      "Distribuição de oito lugares de dormir e alcance do ar-condicionado",
+      "Mesa e assentos para oito",
+      "Configuração da cozinha e garagem",
+      "Exclusividade e regras da piscina",
+      "Serviços próximos e condições dos trajetos"
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

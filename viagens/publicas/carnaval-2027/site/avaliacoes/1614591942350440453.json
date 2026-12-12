@@ -1,0 +1,183 @@
+{
+  "airbnb_id": "1614591942350440453",
+  "titulo": "Mar e Sol São Chico",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Texto complementar e quadro de reserva: oferta exibida para oito hóspedes. de 06/02/2027 a 09/02/2027. por R$ 2.357,00,",
+      "Total exibido abaixo do teto de R$ 3.600; nenhuma taxa adicional quantificada foi identificada.",
+      "Três vagas gratuitas na propriedade e estacionamento gratuito na rua anunciados; pátio de brita visível.",
+      "Cabeçalho e descrição declaram nove hóspedes; oferta para oito.",
+      "Check-in flexível e checkout antes de 12h. Cancelamento gratuito antes de 23/01; reembolso parcial antes de 30/01."
+    ],
+    "pendencias": [
+      "Confirmar composição do total e eventual taxa obrigatória não discriminada na captura.",
+      "Revalidar disponibilidade e regras integrais antes de reservar.",
+      "Confirmar arranjo de camas para os oito hóspedes."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2357,
+    "por_pessoa_brl": 294.63,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A descrição e os hóspedes sustentam acesso conveniente a várias praias e serviços cotidianos, com bairro tranquilo e possibilidade de caminhar. Isso favorece uma estadia com alternância entre praia e casa. Sem distâncias ou trajetos detalhados, não é possível afirmar que todas as idas à praia dispensam carro.",
+      "pontos_positivos": [
+        "Fácil acesso relatado a Ubatuba, Itaguaçu, Capri e Forte.",
+        "Mercados, restaurantes e farmácias próximos segundo hóspedes.",
+        "Bairro tranquilo e fácil de localizar, corroborado."
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: poucos minutos de praias, mercado, padaria, farmácia e outros serviços.",
+        "Comentários de abril e maio de 2026: tranquilidade, mercados próximos e acesso às praias."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três dormitórios, incluindo suíte, oferecem separação e privacidade úteis. A galeria permite identificar três camas aparentemente de casal, mas não a quarta anunciada, nem o arranjo dos oito hóspedes. Cortinas blackout e relato de conforto geral são favoráveis; não há climatização por ar-condicionado anunciada nem comprovação de desempenho térmico no verão.",
+      "pontos_positivos": [
+        "Três dormitórios separados, incluindo suíte.",
+        "Cortinas blackout anunciadas; ventilador visível.",
+        "Relato de casa confortável."
+      ],
+      "pontos_negativos": [
+        "Parte dos lugares para dormir não demonstrada visualmente; pode ser necessária acomodação adicional conforme a quarta cama."
+      ],
+      "evidencias": [
+        "Texto complementar: nove hóspedes, três quartos, quatro camas.",
+        "Galeria: três fotos de quartos com camas largas e um ventilador visível.",
+        "Comodidades: ar-condicionado indisponível e blackout disponível.",
+        "Comentário de abril de 2026: casa ampla e confortável."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha integrada tem utensílios e louças corroborados por hóspede, dois banheiros, lavadora, secadora, Wi-Fi e três vagas. A logística de praia e refeições é favorável. A água quente consta explicitamente como indisponível, embora haja chuveiros visíveis; é uma limitação importante a esclarecer, assim como o fornecimento de itens básicos.",
+      "pontos_positivos": [
+        "Dois banheiros e cozinha equipada.",
+        "Lavadora, secadora, Wi-Fi e três vagas gratuitas.",
+        "Casa térrea e circulação direta."
+      ],
+      "pontos_negativos": [
+        "Água quente e itens básicos anunciados como indisponíveis."
+      ],
+      "evidencias": [
+        "Comodidades e texto complementar: fogão, utensílios, lavadora, secadora, três vagas e água quente indisponível.",
+        "Galeria: cozinha integrada, dois banheiros com chuveiros e pátio de brita.",
+        "Comentário de abril de 2026: todos os utensílios de cozinha e louças."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A sala conjugada com a cozinha e mesa comprida proporciona boa integração para refeições e conversa. O sofá amplo e os assentos da mesa permitem distribuir o grupo no mesmo ambiente, com TV e jogos como alternativas sob chuva. O quintal cercado é útil, embora a área externa fotografada seja predominantemente descoberta e sem mobiliário de lazer evidente.",
+      "pontos_positivos": [
+        "Mesa comprida, sofá amplo e sala integrada.",
+        "Quintal privativo cercado.",
+        "TV e jogos anunciados."
+      ],
+      "pontos_negativos": [
+        "Área externa visível de brita, com abrigo e assentos externos não demonstrados."
+      ],
+      "evidencias": [
+        "Galeria: sala conjugada com cozinha e mesa comprida com diversas cadeiras, sofá, TV e pátio de brita.",
+        "Comodidades: jogos de tabuleiro, jogos em tamanho real e quintal privado cercado.",
+        "Descrição: terreno cercado e privacidade."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Fotos mostram pisos, paredes, mobiliário e banheiros em estado aparentemente satisfatório, sem sinais claros de degradação significativa. Os comentários de hóspedes confirmam limpeza em mais de uma estadia. Colchões fotografados sem roupa de cama não permitem concluir sobre a higiene dos enxovais.",
+      "pontos_positivos": [
+        "Ambientes aparentemente bem cuidados.",
+        "Limpeza corroborada por dois comentários."
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: superfícies internas, móveis, quartos e banheiros.",
+        "Comentários de abril e maio de 2026: casa bem limpa."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Os três comentários disponíveis sustentam acolhimento, prontidão na comunicação e boa correspondência da experiência à proposta. A galeria é coerente com a casa térrea, a integração dos espaços e o terreno. A divergência entre capacidade normalizada e cabeçalho parece resultar da extração e não indica falha do anfitrião.",
+      "pontos_positivos": [
+        "Comentários consistentes sobre atenção e respostas prontas.",
+        "Relato de que a casa agrada ainda mais pessoalmente.",
+        "Indicadores de resposta favoráveis."
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentários de abril e maio de 2026: acolhimento, atendimento e respostas prontas.",
+        "Anfitrião: taxa de resposta de 100% e resposta em até uma hora.",
+        "Descrição e galeria: casa térrea, três dormitórios e dois banheiros."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala conjugada",
+      "Cozinha",
+      "Área de jantar",
+      "Corredor",
+      "Três dormitórios aparentes",
+      "Dois banheiros",
+      "Pátio externo e fachada"
+    ],
+    "observacoes": [
+      "Sofá amplo junto à mesa comprida e cozinha, favorecendo reunião no mesmo ambiente.",
+      "Quartos acessados por corredor, com camas largas aparentes.",
+      "Pátio de brita com área aberta e limites laterais; não se vê estrutura externa de lazer mobiliada.",
+      "Banheiros simples e aparentemente íntegros."
+    ],
+    "limitacoes": [
+      "Galeria sem rótulos de ambientes; não permite identificar a quarta cama anunciada.",
+      "Não comprova água quente, ventilação efetiva, capacidade exata da mesa nem funcionamento de equipamentos."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa térrea com espaços integrados, boa logística de praia e atendimento corroborado, adequada à convivência cotidiana do grupo.",
+    "experiencia_esperada": "A integração da sala e cozinha facilita refeições e conversas, com várias praias acessíveis segundo hóspedes. A acomodação efetiva dos oito e as condições de banho precisam ser confirmadas.",
+    "principais_pontos_positivos": [
+      "Sala e mesa integradas",
+      "Dois banheiros e três vagas",
+      "Quintal privativo",
+      "Comentários de limpeza e atendimento"
+    ],
+    "principais_pontos_negativos": [
+      "Água quente e itens básicos indisponíveis no anúncio",
+      "Arranjo de oito lugares de dormir não demonstrado integralmente"
+    ],
+    "diferenciais": [
+      "Quintal cercado, mesa coletiva e acesso a várias praias corroborado por hóspedes"
+    ],
+    "divergencias": [
+      "Capacidade normalizada de oito versus nove no cabeçalho e descrição, sem incompatibilidade para oito."
+    ],
+    "pendencias": [
+      "Distribuição e tipo das quatro camas",
+      "Condições de banho e água quente",
+      "Ventilação dos dormitórios",
+      "Distâncias e trajetos até as praias"
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

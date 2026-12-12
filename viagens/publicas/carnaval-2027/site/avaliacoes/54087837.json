@@ -1,0 +1,180 @@
+{
+  "airbnb_id": "54087837",
+  "titulo": "casa próximo da praia 800m, estacionamento incluso",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Total de R$ 1950.00 exibido para oito hóspedes, de 06/02 a 09/02/2027, com botão de reserva habilitado; abaixo do teto de R$ 3.600. Nenhuma taxa adicional de valor conhecido foi identificada; o detalhamento das taxas não foi capturado.",
+      "Cabeçalho do anúncio informa dez hóspedes; campo normalizado indica oito, ambos compatíveis com o grupo.",
+      "Estacionamento gratuito no local, sem número de vagas informado.",
+      "Cancelamento gratuito antes de 05/02/2027."
+    ],
+    "pendencias": [
+      "Confirmar duas vagas e horários de entrada e saída.",
+      "Confirmar regras integrais e eventual cobrança obrigatória não exibida no total capturado; disponibilidade atual não foi verificada."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1950,
+    "por_pessoa_brl": 243.75,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os 800 m declarados permitem considerar caminhadas à praia, embora as idas e voltas com objetos possam exigir planejamento. A praça próxima oferece uma referência útil de passeio; a conveniência de abastecimento e o trajeto real não estão estabelecidos.",
+      "pontos_positivos": [
+        "Praia a 800 m declarados",
+        "Praça principal próxima segundo anúncio"
+      ],
+      "pontos_negativos": [
+        "Distância pode tornar menos espontâneas as idas repetidas com itens de praia (inferência)."
+      ],
+      "evidencias": [
+        "Título: praia 800m.",
+        "Destaques: Praça Serafim Paese a poucos passos.",
+        "Texto complementar: Itapoá, SC."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Dois quartos e seis camas anunciadas oferecem uma base plausível para oito; a galeria mostra beliche, cama de casal aparente e outros leitos, mas não permite reconstituir a distribuição. Os dormitórios parecem simples e alguns estreitos.",
+      "pontos_positivos": [
+        "Vários leitos fixos visíveis",
+        "Cortinas e janelas nos dormitórios"
+      ],
+      "pontos_negativos": [
+        "Concentração de oito pessoas em dois quartos reduz a privacidade."
+      ],
+      "evidencias": [
+        "Texto complementar: 2 quartos, 6 camas.",
+        "Galeria: beliche de madeira, cama com colcha colorida e leitos com roupa rosa; fotos repetidas.",
+        "Comodidades: ar-condicionado não incluso; conforto térmico não demonstrado."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha compacta tem recursos visíveis para refeições, porém a bancada e a circulação parecem limitadas para preparo simultâneo. Dois banheiros anunciados e lavanderia ajudam; a lista indica água quente não inclusa, questão relevante após a praia, e a escada externa merece esclarecimento.",
+      "pontos_positivos": [
+        "Panelas e louças em quantidade visível, geladeira, fogão aparente",
+        "Dois banheiros declarados, máquina de lavar, Wi-Fi e chuveiro externo",
+        "Estacionamento gratuito no local"
+      ],
+      "pontos_negativos": [
+        "Área de preparo estreita",
+        "Água quente listada como não inclusa",
+        "Escada externa pode dificultar o transporte de bagagem se fizer parte do acesso (inferência)."
+      ],
+      "evidencias": [
+        "Galeria: prateleiras com panelas, cozinha com geladeira, fogão aparente e bancada estreita, lavadora e escada externa.",
+        "Texto complementar: 2 banheiros; comodidades: estacionamento gratuito, Wi-Fi, máquina de lavar, chuveiro externo; indisponíveis: água quente."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O pátio coberto com mesa e churrasqueira é útil para refeições e conversas mesmo com chuva. O interior visto parece mais apertado, com sofá e mesa pequenos, o que torna a área coberta central para reunir o grupo.",
+      "pontos_positivos": [
+        "Churrasqueira coberta",
+        "Pátio com mesa e espaço externo",
+        "TV anunciada"
+      ],
+      "pontos_negativos": [
+        "Sala e mesa internas aparentam oferecer poucos lugares para os oito simultaneamente."
+      ],
+      "evidencias": [
+        "Descrição integral: lugar para fazer churrasco coberto.",
+        "Galeria: pátio com mesa e bancos, área de churrasqueira, sofá laranja e mesa interna pequena."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A casa tem aparência básica, com revestimentos e mobiliário de uso cotidiano; há sinais visuais de uso e armazenamento pouco organizado, sem prova de sujeira grave ou defeitos. A limpeza não é corroborada pelo único comentário.",
+      "pontos_positivos": [
+        "Banheiro revestido e móveis aparentemente utilizáveis"
+      ],
+      "pontos_negativos": [
+        "Acabamentos e móveis com aparência de uso; organização visual irregular."
+      ],
+      "evidencias": [
+        "Galeria: banheiro azulejado, prateleiras abertas com utensílios e ambientes simples com objetos armazenados.",
+        "Único comentário capturado, janeiro de 2023, elogia atendimento, não limpeza."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O anúncio de casa com churrasqueira é compatível com as imagens e há um relato positivo de atendimento, embora muito breve e antigo. As informações sobre distribuição e condições de uso são pouco detalhadas; não há evidência de descumprimento.",
+      "pontos_positivos": [
+        "Churrasqueira anunciada aparece na galeria",
+        "Atendimento elogiado"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral e galeria: churrasqueira coberta.",
+        "Comentário de janeiro de 2023: ótimo atendimento.",
+        "Anfitrião: seis anos de hospedagem, resposta declarada de 100% em poucas horas."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Banheiro completo",
+      "Cozinha",
+      "Lavanderia",
+      "Sala e jantar",
+      "Dormitórios",
+      "Pátio coberto",
+      "Exterior e escada"
+    ],
+    "observacoes": [
+      "Fotos de ambientes internos foram agrupadas sob banheiro e pátio; identificação feita pelo conteúdo visual.",
+      "Área coberta de refeições é mais útil para reunião do grupo que o interior compacto.",
+      "Há escada externa junto à construção, mas não é possível determinar qual unidade atende."
+    ],
+    "limitacoes": [
+      "Fotos pequenas e repetidas, sem visão integral dos quartos ou do segundo banheiro.",
+      "Não é possível confirmar exclusividade do pátio, duas vagas, qualidade dos colchões ou funcionamento das instalações."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa simples com pátio coberto funcional, mas dormitórios concentrados e infraestrutura interna modesta.",
+    "experiencia_esperada": "Praia e refeições caseiras com momentos de reunião sobretudo na área externa coberta; o grupo precisa organizar banho e descanso.",
+    "principais_pontos_positivos": [
+      "Churrasqueira protegida",
+      "Dois banheiros declarados",
+      "Cozinha com utensílios visíveis"
+    ],
+    "principais_pontos_negativos": [
+      "Ambientes internos compactos",
+      "Água quente não inclusa na lista",
+      "Distribuição em dois quartos"
+    ],
+    "diferenciais": [
+      "Área coberta para churrasco e refeições"
+    ],
+    "divergencias": [
+      "Cabeçalho e destaque indicam dez hóspedes, enquanto capacidade normalizada traz oito; parece confusão com ocupação consultada, sem impedir oito.",
+      "Água quente normalizada como desconhecida, porém lista de indisponíveis a indica como não inclusa."
+    ],
+    "pendencias": [
+      "Confirmar água quente, roupa de cama/banho e itens básicos, configuração dos leitos e ventilação.",
+      "Confirmar acesso por escada, exclusividade das áreas, segundo banheiro, duas vagas e eventual acesso ao resort (condições não detalhadas).",
+      "Verificar caminho até a praia, mercados e horários de entrada e saída."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

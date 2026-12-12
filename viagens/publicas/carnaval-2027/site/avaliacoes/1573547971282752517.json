@@ -1,0 +1,179 @@
+{
+  "airbnb_id": "1573547971282752517",
+  "titulo": "Casa Matinhos - balneário Costa Azul",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Texto complementar: anúncio permite 9 hóspedes; consulta para oito pessoas de 06/02 a 09/02/2027 apresenta total de R$ 2.800 e botão Reservar. O campo normalizado de capacidade registra 8, suficiente em ambas as versões.",
+      "Total exibido para o período, abaixo do teto; não há cobrança obrigatória adicional identificada, embora o detalhamento das taxas não tenha sido capturado.",
+      "Estacionamento gratuito no condomínio com portão eletrônico, sem quantidade de vagas confirmada.",
+      "Check-in após 09h e checkout antes das 18h; cancelamento gratuito antes de 05/02."
+    ],
+    "pendencias": [
+      "Obter regimento interno do condomínio, cuja consulta prévia é solicitada expressamente, e verificar eventual restrição relevante à ocupação de oito hóspedes e uso da churrasqueira.",
+      "Confirmar duas vagas e detalhamento final das taxas; oferta não revalidada."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2800,
+    "por_pessoa_brl": 350,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Os 1.000 m declarados permitem ir à praia a pé, embora a caminhada de 15 a 20 minutos torne idas e voltas menos espontâneas com objetos de praia. O balneário é descrito como familiar e tranquilo, sem confirmação independente de serviços próximos.",
+      "pontos_positivos": [
+        "Praia alcançável a pé segundo anúncio.",
+        "Entorno descrito como tranquilo."
+      ],
+      "pontos_negativos": [
+        "Caminhada relativamente longa para retornos frequentes."
+      ],
+      "evidencias": [
+        "Descrição integral: 1.000 m do mar, 15 minutos a pé.",
+        "Destaques: cerca de 20 minutos a pé; Costa Azul.",
+        "Texto complementar: Matinhos, PR."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Há dois dormitórios separados e climatização aparente em ambos, mas a distribuição declarada concentra seis camas em um único quarto. Para oito, a divisão tende a ser bastante desigual, com privacidade e circulação limitadas. As imagens não demonstram todas as camas declaradas.",
+      "pontos_positivos": [
+        "Dois quartos fechados, com cortinas e aparelhos de ar visíveis.",
+        "Diversos lugares de dormir declarados."
+      ],
+      "pontos_negativos": [
+        "Concentração de hóspedes no primeiro dormitório."
+      ],
+      "evidencias": [
+        "Texto complementar: quarto 1 com duas camas de casal e quatro de solteiro; quarto 2 com uma de casal.",
+        "Galeria: quarto 1 com beliche e assento estofado; quarto 2 com cama de casal; aparelhos de ar e cortinas.",
+        "Comodidades: itens básicos não oferecidos."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Fogão, freezer, geladeira e micro-ondas ajudam a preparar e armazenar refeições; a bancada visível é pequena. Dois banheiros e lavanderia são úteis após a praia, mas a água quente não consta como oferecida e a logística dos dois carros precisa de confirmação.",
+      "pontos_positivos": [
+        "Dois banheiros.",
+        "Equipamentos de cozinha e máquina de lavar.",
+        "Wi-Fi e estacionamento gratuito declarados."
+      ],
+      "pontos_negativos": [
+        "Superfície de preparo aparentemente limitada.",
+        "Água quente marcada como não oferecida."
+      ],
+      "evidencias": [
+        "Comodidades: freezer, fogão a gás, geladeira, micro-ondas, máquina de lavar, chuveiro externo, Wi-Fi e estacionamento.",
+        "Galeria: cozinha compacta com pia e fogão, dois banheiros e área de serviço."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A sala com televisão, a mesa de jantar compacta e o pátio coberto oferecem alternativas para permanecer na casa, mas não demonstram assentos confortáveis para os oito juntos. A churrasqueira acrescenta possibilidade de convívio, condicionada à configuração e regras do condomínio.",
+      "pontos_positivos": [
+        "Sala com TV e estofados.",
+        "Área coberta adicional e churrasqueira declarada."
+      ],
+      "pontos_negativos": [
+        "Mesa e sala aparentemente pequenas para oito simultaneamente."
+      ],
+      "evidencias": [
+        "Galeria: mesa encostada à parede, sofás, pátio coberto com banco.",
+        "Descrição: churrasqueira e regimento interno do condomínio."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A casa apresenta superfícies e móveis aparentemente funcionais, com acabamento simples e algum desgaste visível nos revestimentos do banheiro. Não há evidências suficientes de problema grave nem histórico de limpeza que sustente padrão superior.",
+      "pontos_positivos": [
+        "Pisos e ambientes em aparência organizada."
+      ],
+      "pontos_negativos": [
+        "Desgaste aparente em partes do banheiro."
+      ],
+      "evidencias": [
+        "Galeria: pisos cerâmicos, móveis e paredes; banheiro 2 com marcas nas juntas/revestimento.",
+        "Texto complementar: ainda sem avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A estrutura principal declarada coincide com o tour e o anfitrião explicita a existência de regimento. Há sinais positivos de disponibilidade para contato, mas não há relatos de entrega e a distribuição de camas e as condições condominiais precisam ser esclarecidas; não se conclui falha de hospedagem.",
+      "pontos_positivos": [
+        "Coerência visual dos dois quartos, dois banheiros e cozinha.",
+        "Regimento informado antes da reserva.",
+        "Resposta declarada em até uma hora."
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral e galeria.",
+        "Texto complementar: sem avaliações; taxa de resposta de 100%.",
+        "Galeria parcial na visualização das camas."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha",
+      "Área de jantar",
+      "Dois quartos",
+      "Dois banheiros",
+      "Pátio coberto",
+      "Área de serviço"
+    ],
+    "observacoes": [
+      "Mesa compacta e sala mobiliada, com capacidade coletiva limitada.",
+      "Quartos com aparelhos de ar aparentes.",
+      "Pátio coberto amplia as opções de permanência."
+    ],
+    "limitacoes": [
+      "Alguns blocos da captura estão cinza ou não carregados.",
+      "Não é possível conferir todas as sete camas, churrasqueira, quantidade de vagas ou estado de funcionamento das instalações."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa funcional de condomínio, com estrutura doméstica útil, mas concentração de pessoas nos dormitórios e áreas coletivas compactas.",
+    "experiencia_esperada": "Praia a pé é viável com planejamento; a casa permite refeições e descanso, embora reunir oito simultaneamente exija alguma adaptação.",
+    "principais_pontos_positivos": [
+      "Dois banheiros e lavanderia.",
+      "Climatização aparente nos dois quartos.",
+      "Cozinha com armazenamento refrigerado e pátio coberto."
+    ],
+    "principais_pontos_negativos": [
+      "Privacidade limitada pela distribuição dos quartos.",
+      "Mesa e assentos sociais reduzidos.",
+      "Água quente não oferecida segundo listagem."
+    ],
+    "diferenciais": [
+      "Horários de entrada e saída amplos; freezer e chuveiro externo."
+    ],
+    "divergencias": [
+      "Capacidade normalizada de 8 versus cabeçalho de 9; ambas permitem o grupo.",
+      "Distribuição de camas declarada não integralmente verificável nas imagens."
+    ],
+    "pendencias": [
+      "Regimento do condomínio e condições de uso da churrasqueira.",
+      "Duas vagas, disposição real das camas, roupa de cama e funcionamento dos chuveiros.",
+      "Serviços próximos e detalhamento final das taxas."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

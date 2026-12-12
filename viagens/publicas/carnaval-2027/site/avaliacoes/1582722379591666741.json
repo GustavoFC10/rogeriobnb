@@ -1,0 +1,179 @@
+{
+  "airbnb_id": "1582722379591666741",
+  "titulo": "Sobrado na Praia de Itapoá",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Texto complementar e quadro de reserva: oferta para 06 a 09/02/2027. três noites. oito hóspedes. botão Reservar e total de R$ 1.830,00,",
+      "Capacidade anunciada de 8 hóspedes; total exibido inferior ao teto de R$ 3.600.",
+      "Garagem gratuita na propriedade anunciada; pátio amplo visível, sem número de vagas confirmado.",
+      "Check-in após 15:00, checkout antes de 11:00. Cancelamento gratuito antes de 5 de fevereiro. Se você cancelar antes do check-in em 6 de fevereiro, receberá um reembolso parcial."
+    ],
+    "pendencias": [
+      "Confirmar composição do total e eventual cobrança obrigatória adicional: a captura não discrimina taxas nem confirma sua inclusão. Nenhuma cobrança adicional quantificada foi identificada.",
+      "Confirmar regras integrais e revalidar disponibilidade antes da reserva.",
+      "Confirmar dois carros, acesso privativo aos pisos e contexto da placa de venda visível."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1830,
+    "por_pessoa_brl": 228.75,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O parque próximo oferece uma saída a pé e a cidade é identificada, mas não há informação concreta de distância à praia ou aos serviços essenciais. O entorno residencial visível não determina a facilidade das idas e voltas.",
+      "pontos_positivos": [
+        "Parque a cerca de cinco minutos a pé segundo destaque"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: Itapoá e endereço exato após reserva.",
+        "Destaque: Parque Melinda Maria Zagonel a aproximadamente cinco minutos a pé.",
+        "Galeria: rua com imóveis vizinhos e pátio de acesso."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Três quartos e quatro camas anunciadas formam uma base plausível para oito, mas a galeria só permite reconhecer com segurança três camas aparentemente de casal. Ventiladores ajudam, porém a climatização e a configuração do quarto lugar de dormir precisam ser esclarecidas.",
+      "pontos_positivos": [
+        "Três dormitórios separados",
+        "Camas e espaço de armazenamento visíveis",
+        "Ventiladores portáteis anunciados"
+      ],
+      "pontos_negativos": [
+        "Ar-condicionado split listado como indisponível; condições térmicas em fevereiro não corroboradas"
+      ],
+      "evidencias": [
+        "Capacidade: oito hóspedes, três quartos, quatro camas.",
+        "Galeria: três quartos com camas, armário e janelas; aparelho de parede em um quarto não confirma operação.",
+        "Comodidades: ventiladores portáteis; ar-condicionado split indisponível."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha parece ampla, com refrigerador, superfícies de trabalho e equipamentos anunciados, e três banheiros ajudam nos horários de pico. Lavanderia e garagem favorecem a logística, mas a água quente consta como indisponível e a organização das vagas e acesso entre pisos requer confirmação.",
+      "pontos_positivos": [
+        "Três banheiros anunciados",
+        "Cozinha com fogão, forno, micro-ondas e liquidificador",
+        "Máquina de lavar e garagem gratuita"
+      ],
+      "pontos_negativos": [
+        "Água quente listada como indisponível, com potencial impacto nos banhos",
+        "Acesso entre pisos do sobrado implica escadas se os ambientes usados estiverem distribuídos"
+      ],
+      "evidencias": [
+        "Galeria: refrigerador, bancadas, cozinha com estrutura de alvenaria e três imagens de banheiros distintos aparentes.",
+        "Comodidades: máquina de lavar, Wi-Fi e garagem; água quente indisponível.",
+        "Galeria: sobrado e pátio amplo, sem quantidade de vagas identificável."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O pátio amplo, varanda superior e área coberta com churrasqueira e rede oferecem opções variadas para passar tempo juntos. A sala com sofá pequeno e a ausência de uma mesa coletiva claramente identificável limitam a confirmação de conforto simultâneo em dias de chuva.",
+      "pontos_positivos": [
+        "Área externa privativa com churrasqueira e rede declarada",
+        "Varanda coberta e pátio de boa extensão aparente",
+        "TV na sala"
+      ],
+      "pontos_negativos": [
+        "Sofá da sala com capacidade visualmente limitada para oito"
+      ],
+      "evidencias": [
+        "Destaques: pátio coberto, quintal, rede e churrasco privativos.",
+        "Galeria: varanda do sobrado, rede, pátio de brita, sala pequena com sofá e área de churrasco."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A casa aparenta condição utilizável e mobiliário de uso cotidiano, com revestimentos de padrão simples e sinais pontuais de uso. Não há evidência visual suficiente de problemas graves nem relatos que confirmem o estado de higiene.",
+      "pontos_positivos": [
+        "Pisos e banheiros parecem funcionais e íntegros no conjunto"
+      ],
+      "pontos_negativos": [
+        "Áreas de apoio com organização e acabamento visualmente heterogêneos"
+      ],
+      "evidencias": [
+        "Galeria: armários, revestimentos cerâmicos, cozinhas e banheiros em estado aparente de uso.",
+        "Anúncio sem avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Fotos mostram uma casa compatível com a descrição genérica de espaço, porém a descrição esclarece pouco a distribuição e o atendimento tem taxa anunciada de resposta de apenas 50%. A placa de venda na fachada demanda confirmação do contexto, sem constituir prova de falha de reserva.",
+      "pontos_positivos": [
+        "Oferta e fotos de estrutura compatíveis em linhas gerais"
+      ],
+      "pontos_negativos": [
+        "Taxa de resposta de 50% sugere possibilidade de dificuldade de contato",
+        "Descrição pouco específica para esclarecer condições da estadia"
+      ],
+      "evidencias": [
+        "Texto complementar: sem avaliações, anfitriã começou em 2026, taxa de resposta de 50% e prazo de até um dia.",
+        "Descrição integral: frase genérica sobre espaço e tranquilidade.",
+        "Galeria: placa VENDE na varanda superior."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Fachada e pátio",
+      "Varanda superior",
+      "Sala de estar",
+      "Cozinha",
+      "Três quartos aparentes",
+      "Banheiros",
+      "Área de churrasco coberta"
+    ],
+    "observacoes": [
+      "Sobrado com pátio de brita e área coberta no térreo.",
+      "Sala com sofá compacto e área de churrasco com bancada de alvenaria.",
+      "Fotos da fachada incluem placa de venda, sem indicação de atualidade."
+    ],
+    "limitacoes": [
+      "Mosaico sem identificação de ambientes por legenda; não permite confirmar quais pisos ou acessos integram a reserva.",
+      "Quarta cama, capacidade da mesa e equipamentos de climatização não verificáveis integralmente."
+    ]
+  },
+  "parecer": {
+    "resumo": "Sobrado com espaços externos interessantes e boa base de cozinha e banheiros, mas com questões importantes ainda abertas.",
+    "experiencia_esperada": "Há potencial para convivência em varanda e pátio, com necessidade de esclarecer praia, quartos e condições de banho antes de decidir.",
+    "principais_pontos_positivos": [
+      "Três quartos e três banheiros anunciados",
+      "Área externa coberta e churrasqueira",
+      "Lavanderia e pátio"
+    ],
+    "principais_pontos_negativos": [
+      "Água quente indicada como indisponível",
+      "Contato anunciado com taxa de resposta baixa",
+      "Sala com assentos restritos"
+    ],
+    "diferenciais": [
+      "Varanda superior e área de churrasco coberta"
+    ],
+    "divergencias": [],
+    "pendencias": [
+      "Confirmar distância real à praia e comércios",
+      "Confirmar configuração de quatro camas e climatização",
+      "Confirmar água quente, pisos exclusivos e capacidade de mesa",
+      "Confirmar contexto da placa de venda e duas vagas"
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

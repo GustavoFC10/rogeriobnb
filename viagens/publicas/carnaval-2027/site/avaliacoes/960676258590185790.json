@@ -1,0 +1,168 @@
+{
+  "airbnb_id": "960676258590185790",
+  "titulo": "Aluguel temporada, feriados.",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Texto complementar: oferta de R$ 2333.00 para 8 hóspedes, 06/02/2027 a 09/02/2027, botão Reservar exibido; dentro do teto de R$ 3.600. Nenhuma taxa obrigatória adicional identificada; composição do total não discriminada.",
+      "Estacionamento gratuito no local anunciado; quantidade e disposição das vagas não confirmadas.",
+      "Capacidade no texto complementar de 12 e normalizada de 8; check-in após 12h e checkout antes de 12h. Cancelamento gratuito antes de 05/02."
+    ],
+    "pendencias": [
+      "Confirmar arranjo de dormir para oito, vagas para dois carros e regras completas."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2333,
+    "por_pessoa_brl": 291.625,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Os 150 m declarados até o mar favorecem retornos rápidos e deslocamento a pé com itens de praia. O anúncio descreve ambiente tranquilo e outras praias próximas, mas não detalha serviços nem o percurso, limitando a comprovação da conveniência geral.",
+      "pontos_positivos": [
+        "Proximidade declarada do mar",
+        "Outras praias próximas mencionadas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: 150 metros do mar, local tranquilo e perto de outras praias calmas.",
+        "Texto complementar: São Francisco do Sul, SC; endereço exato após reserva."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Três quartos e quatro camas declaradas podem acomodar oito com compartilhamento, dependendo dos tipos. A galeria mostra camas de casal arrumadas, cortinas e aparelho de ar-condicionado, mas não permite distinguir quatro camas nem confirmar a distribuição ou climatização de todos os dormitórios.",
+      "pontos_positivos": [
+        "Três quartos anunciados",
+        "Camas de casal e cortinas visíveis",
+        "Ar-condicionado anunciado"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: 12 hóspedes, 3 quartos, 4 camas.",
+        "Galeria: imagens de camas com enxoval listrado, incluindo ângulos possivelmente repetidos e aparelho de ar-condicionado."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Cinco banheiros declarados seriam uma vantagem expressiva para oito, se funcionais; nenhum aparece na galeria. Cozinha, lavadora, Wi-Fi e estacionamento gratuito são anunciados, mas o espaço de preparo é pouco mostrado. Água quente não oferecida na lista é uma ressalva prática.",
+      "pontos_positivos": [
+        "Cinco banheiros anunciados",
+        "Lavadora, cozinha e Wi-Fi declarados",
+        "Estacionamento gratuito e itens de praia"
+      ],
+      "pontos_negativos": [
+        "Água quente consta como não oferecida"
+      ],
+      "evidencias": [
+        "Texto complementar: 5 banheiros, cozinha, lavadora, Wi-Fi e estacionamento gratuito.",
+        "Galeria: refrigerador, área coberta com pia, cadeiras de praia; sem fotos de banheiros.",
+        "Descrição: carrinho, guarda-sol e cadeiras de praia."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Mesa redonda com cerca de seis cadeiras visíveis, sala com TV e área coberta externa oferecem espaços para relaxar e conversar. O relato de casa espaçosa favorece a permanência; contudo a galeria não demonstra assentos suficientes reunidos nem caracteriza plenamente o quintal e o espaço coberto.",
+      "pontos_positivos": [
+        "Sala com TV",
+        "Área externa coberta",
+        "Mesa de refeições e espaço interno elogiado"
+      ],
+      "pontos_negativos": [
+        "Mesa principal aparentemente não comporta os oito em assentos já montados"
+      ],
+      "evidencias": [
+        "Galeria: mesa redonda com cadeiras, TV, área coberta com bancada e mesa pequena.",
+        "Comentário de fevereiro de 2026: casa muito ampla e espaçosa."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Enxoval arrumado, pisos e móveis parecem bem cuidados nas áreas mostradas. O único comentário menciona limpeza e organização, sustentando impressão favorável; a cobertura limitada não permite comprovar banheiros ou toda a cozinha.",
+      "pontos_positivos": [
+        "Relato de limpeza e organização",
+        "Camas arrumadas e ambientes apresentados organizados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: enxoval dobrado, pisos e sala organizados.",
+        "Comentário de fevereiro de 2026: tudo limpo e organizado."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O único hóspede relata recepção gentil e imóvel espaçoso, evidência favorável de atendimento. A descrição geral é compatível com o que se vê, mas não detalha como se distribuem quatro camas e cinco banheiros; a cobertura fotográfica não permite verificar tais características. Não há falha de entrega documentada.",
+      "pontos_positivos": [
+        "Recepção gentil relatada",
+        "Elementos de praia anunciados aparecem nas fotos"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentário de fevereiro de 2026: anfitriã extremamente gentil na recepção.",
+        "Descrição: itens de praia; galeria mostra cadeiras e carrinho.",
+        "Texto complementar: 1 avaliação, capacidade anunciada 12 e quatro camas, cinco banheiros."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Dormitórios em fotos não rotuladas",
+      "Sala com TV",
+      "Jantar",
+      "Cozinha parcialmente visível",
+      "Fachada",
+      "Área coberta externa",
+      "Área de itens de praia"
+    ],
+    "observacoes": [
+      "Enxoval e camas apresentados arrumados; fotos podem repetir dormitórios.",
+      "Mesa redonda e área coberta com bancada fornecem alternativas de permanência.",
+      "Cadeiras de praia visíveis em área de apoio."
+    ],
+    "limitacoes": [
+      "Galeria sem identificação individual dos quartos e sem imagens dos cinco banheiros anunciados.",
+      "Cozinha, estacionamento e assentos da sala não estão suficientemente mostrados."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa de praia com proximidade do mar, estrutura anunciada ampla e recepção bem relatada, mas cobertura visual incompleta.",
+    "experiencia_esperada": "Pode funcionar bem para refeições e retornos da praia; o conforto coletivo depende de confirmar camas, banheiros e lugares para reunir oito.",
+    "principais_pontos_positivos": [
+      "150 m do mar declarados",
+      "Cinco banheiros anunciados",
+      "Itens de praia e estacionamento gratuito"
+    ],
+    "principais_pontos_negativos": [
+      "Mesa principal aparentemente limitada para oito",
+      "Água quente não oferecida na lista"
+    ],
+    "diferenciais": [
+      "Carrinho, cadeiras e guarda-sol de praia declarados",
+      "Quantidade anunciada de banheiros"
+    ],
+    "divergencias": [
+      "Texto complementar anuncia 12 hóspedes, normalizado 8; ambos permitem oito. Quatro camas não explicam capacidade máxima de 12; distribuição para oito não demonstrada."
+    ],
+    "pendencias": [
+      "Confirmar tipos de camas e quartos, funcionamento dos cinco banheiros e água quente, cozinha, assentos e vagas para dois carros, regras completas."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

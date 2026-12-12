@@ -1,0 +1,173 @@
+{
+  "airbnb_id": "1598124873161813699",
+  "titulo": "Casa - 3 quartos - 2 Banheiros",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Texto complementar: oferta de R$ 2542.00 para 8 hóspedes, 06/02/2027 a 09/02/2027, botão Reservar exibido; dentro do teto de R$ 3.600. Nenhuma taxa obrigatória adicional identificada; composição do total não discriminada.",
+      "Estacionamento não confirmado; fachada com portões não comprova capacidade para dois veículos.",
+      "Capacidade anunciada de 8; check-in após 12h, checkout antes de 12h; cancelamento gratuito antes de 05/02."
+    ],
+    "pendencias": [
+      "Confirmar solução de dormir para oito, estacionamento de dois carros e regras completas."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2542,
+    "por_pessoa_brl": 317.75,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "A cidade costeira é identificada, mas não há informação sobre distância ou trajeto à praia, serviços ou entorno imediato que permita avaliar a conveniência para idas e voltas.",
+      "pontos_positivos": [],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: São Francisco do Sul, SC; endereço exato após reserva.",
+        "Galeria exterior: fachada gradeada, sem contexto suficiente da rua."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 4,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Três dormitórios fechados favorecem privacidade, mas as três camas anunciadas parecem de casal nas imagens, oferecendo aparentemente seis lugares. Para oito, seria necessário arranjo adicional ainda não demonstrado. Há cortinas e climatização anunciada, sem confirmação por quarto.",
+      "pontos_positivos": [
+        "Três quartos separados",
+        "Cortinas nos dormitórios"
+      ],
+      "pontos_negativos": [
+        "Possível necessidade de colchões adicionais ou outra solução de dormir para dois"
+      ],
+      "evidencias": [
+        "Texto complementar: 8 hóspedes, 3 quartos, 3 camas.",
+        "Galeria quartos 1 a 3: uma cama aparentemente de casal por quarto.",
+        "Comodidades: ar-condicionado; imagem da sala mostra aparelho."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha integrada com bancada útil, geladeira e micro-ondas visíveis, corroborada por relato de utensílios suficientes. Dois banheiros anunciados tornam a rotina viável; apenas um foi mostrado. Wi-Fi elogiado. A indicação de água quente não oferecida e a falta de confirmação de estacionamento para dois carros exigem esclarecimento.",
+      "pontos_positivos": [
+        "Bancada de preparo e armários",
+        "Dois banheiros declarados",
+        "Wi-Fi e utensílios elogiados"
+      ],
+      "pontos_negativos": [
+        "Água quente consta como não oferecida",
+        "Máquina de lavar não oferecida"
+      ],
+      "evidencias": [
+        "Galeria cozinha: bancada, banquetas, refrigerador e armários; área de jantar com micro-ondas.",
+        "Comentário de fevereiro de 2026: utensílios necessários e Wi-Fi ótimo.",
+        "Texto complementar: 2 banheiros; água quente indisponível.",
+        "Galeria exterior: área atrás de portões, sem vagas confirmadas."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A integração da sala, cozinha e jantar permite conversar durante o preparo de refeições. Piscina privativa compacta e churrasqueira são boas alternativas de lazer, embora o entorno da piscina seja estreito e não haja demonstração de oito assentos confortáveis em uma única mesa ou sofá.",
+      "pontos_positivos": [
+        "Piscina privativa disponível 24h",
+        "Churrasqueira e áreas sociais integradas",
+        "TV e sala com climatização aparente"
+      ],
+      "pontos_negativos": [
+        "Pouco espaço aparente junto à piscina",
+        "Assentos distribuídos entre ambientes"
+      ],
+      "evidencias": [
+        "Descrição: sala e cozinha conjugadas com churrasqueira e piscina.",
+        "Galeria: bancada com três banquetas, sofá, cadeiras junto à área envidraçada e piscina compacta murada.",
+        "Comentário recente: casa espaçosa."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Revestimentos, mobiliário e banheiro fotografados aparentam bom cuidado; relato específico de limpeza impecável e ausência de reclamações na amostra reforçam a impressão, sem comprovar o estado futuro.",
+      "pontos_positivos": [
+        "Acabamentos e mobiliário aparentemente bem cuidados",
+        "Relato explícito de limpeza impecável"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: pisos claros, armários e box de vidro aparentemente íntegros.",
+        "Comentário de fevereiro de 2026: imóvel impecável e limpo.",
+        "Texto complementar: três avaliações, limpeza 5/5."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Há confirmação explícita de correspondência às fotos e atendimento rápido, com três experiências favoráveis. A oferta para oito, porém, não explica onde os oito dormem em três camas, ponto de transparência material a esclarecer, sem presumir propaganda enganosa.",
+      "pontos_positivos": [
+        "Comunicação clara e rápida relatada",
+        "Correspondência às fotografias confirmada por hóspede"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentário de fevereiro de 2026: exatamente como nas fotos e anfitrião atencioso.",
+        "Texto complementar: resposta de 100% em até uma hora.",
+        "Descrição e galeria: três quartos; anúncio não detalha lugares adicionais."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha",
+      "Jantar",
+      "Três quartos",
+      "Um banheiro fotografado",
+      "Exterior gradeado",
+      "Piscina",
+      "Corredor"
+    ],
+    "observacoes": [
+      "Sala e cozinha abertas, com bancada e piso livre.",
+      "Três dormitórios aparentam ter camas de casal.",
+      "Piscina compacta em pátio murado, com pouco espaço lateral visível."
+    ],
+    "limitacoes": [
+      "Segundo banheiro não mostrado.",
+      "Não há confirmação visual de vagas ou camas extras.",
+      "Fotos não permitem avaliar qualidade dos colchões ou limpeza atual."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa com áreas sociais integradas e piscina privativa; arranjo de descanso para oito ainda incerto.",
+    "experiencia_esperada": "Boa permanência em casa e refeições compartilhadas; será necessário esclarecer a acomodação de todos e os deslocamentos à praia.",
+    "principais_pontos_positivos": [
+      "Piscina privativa",
+      "Cozinha funcional",
+      "Conservação favorável"
+    ],
+    "principais_pontos_negativos": [
+      "Possível insuficiência de lugares convencionais para dormir",
+      "Água quente não oferecida na listagem"
+    ],
+    "diferenciais": [
+      "Piscina de uso privativo 24h"
+    ],
+    "divergencias": [
+      "Capacidade de oito declarada, mas três camas sem explicação de lugares adicionais; segundo banheiro não fotografado (não implica inexistência)."
+    ],
+    "pendencias": [
+      "Confirmar camas e climatização por quarto, vagas para dois carros, água quente, acesso à praia e serviços e regras integrais."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}
