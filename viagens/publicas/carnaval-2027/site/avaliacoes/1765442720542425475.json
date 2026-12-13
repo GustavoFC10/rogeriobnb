@@ -1,0 +1,180 @@
+{
+  "airbnb_id": "1765442720542425475",
+  "titulo": "Casa completa e aconchegante em Joinville/SC",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Total exibido de R$ 560.00 para 8 hóspedes, de 06/02 a 09/02/2027, dentro do teto de R$ 3.600; botão Reservar disponível na captura. Nenhuma cobrança adicional obrigatória quantificada foi identificada.",
+      "Cabeçalho e oferta permitem oito, porém descrição diz acomodar confortavelmente até sete; sofá-cama anunciado é a alternativa para o oitavo, sem limite inferior explicitamente imposto.",
+      "Estacionamento gratuito anunciado; acesso por escada documentado. Check-in após 15h com cofre de chaves; cancelamento gratuito antes de 05/02."
+    ],
+    "pendencias": [
+      "Confirmar aceitação de oito diante da descrição, vagas para dois carros e horário de checkout.",
+      "Confirmar trajeto à praia compatível com o roteiro.",
+      "Confirmar disponibilidade atual, regras integrais e composição do total antes de reservar; detalhamento das taxas não capturado."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 560,
+    "por_pessoa_brl": 70,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 4,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O imóvel está em bairro urbano de Joinville, com acesso ao centro, comércio e passeio a mirante relatados. Não há praia próxima ou percurso ao litoral documentados; inferência de dependência de deslocamentos motorizados para a praia reduz a conveniência para o objetivo central, sem estimar distâncias.",
+      "pontos_positivos": [
+        "Comércio e vias urbanas acessíveis",
+        "Passeio ao mirante mencionado"
+      ],
+      "pontos_negativos": [
+        "Localização urbana, sem evidência de acesso prático à praia; provável necessidade de carro"
+      ],
+      "evidencias": [
+        "Descrição: Boa Vista, a cerca de dez minutos do centro, mercados e restaurantes.",
+        "Comentário de outubro de 2026 cita centro e mirante."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Sete pessoas cabem nas camas dos quartos; o oitavo depende do sofá-cama na sala. A distribuição é clara, mas a privacidade desse hóspede e o descanso são menos adequados. Quartos têm camas agrupadas e não há ar-condicionado anunciado.",
+      "pontos_positivos": [
+        "Sete lugares em camas dos quartos",
+        "Sofá-cama adicional",
+        "Enxoval básico anunciado"
+      ],
+      "pontos_negativos": [
+        "Oitavo hóspede na sala",
+        "Quartos com camas próximas"
+      ],
+      "evidencias": [
+        "Descrição: acomoda confortavelmente até sete.",
+        "Distribuição: quarto 1 solteiro e beliche; quarto 2 casal e duas solteiro; sala com sofá-cama.",
+        "Galeria confirma camas e sofá; comodidades: ar-condicionado indisponível."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha equipada com fogão, geladeira, micro-ondas e utensílios atende refeições simples. Um banheiro exige turnos para oito e a escada externa adiciona logística com bagagem. Estacionamento e self check-in ajudam, mas não se comprova capacidade para dois carros.",
+      "pontos_positivos": [
+        "Cozinha com equipamentos e utensílios",
+        "Água quente, Wi-Fi e estacionamento",
+        "Self check-in"
+      ],
+      "pontos_negativos": [
+        "Um banheiro para oito",
+        "Acesso por escada",
+        "Sem lavadora"
+      ],
+      "evidencias": [
+        "Galeria: cozinha com bancada e armários, banheiro com box, escada externa.",
+        "Comodidades: fogão, refrigerador, micro-ondas, água quente, estacionamento gratuito.",
+        "Texto complementar: deve subir escadas."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 3.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A sala tem um sofá e TV; a mesa próxima à cozinha parece pequena para oito. Não há área externa de permanência demonstrada. Quando o sofá-cama for aberto, a única sala perde disponibilidade para quem permanecer acordado, consequência distinta da privacidade do dormitório.",
+      "pontos_positivos": [
+        "TV e sofá",
+        "Ambientes sociais próximos"
+      ],
+      "pontos_negativos": [
+        "Poucos assentos para oito",
+        "Única sala também utilizada para dormir",
+        "Poucas alternativas sociais demonstradas"
+      ],
+      "evidencias": [
+        "Galeria: sofá azul, TV em móvel pequeno e mesa junto à cozinha.",
+        "Distribuição anunciada: sofá-cama na sala.",
+        "Exterior mostra acesso por escada e corredor."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "As superfícies, revestimentos e móveis simples parecem organizados e conservados, sem falha grave aparente. Um relato de estadia superior a uma semana descreve acomodação impecável, corroborando o cuidado visual.",
+      "pontos_positivos": [
+        "Relato de acomodação impecável",
+        "Ambientes organizados nas imagens"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentário de setembro de 2026 após mais de uma semana: acomodação impecável.",
+        "Galeria: camas arrumadas, banheiro revestido e cozinha organizada."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os relatos de exatidão e atenção da anfitriã são favoráveis, e a descrição reconhece a capacidade confortável de sete. O cabeçalho admite oito, exigindo confirmar a configuração para o oitavo; não há comprovação de reserva descumprida.",
+      "pontos_positivos": [
+        "Relato explícito de correspondência",
+        "Atendimento elogiado",
+        "Acesso com cofre de chaves"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentários de setembro de 2026: correspondente às informações e anfitriã atenciosa.",
+        "Texto complementar: três comentários favoráveis; resposta 100% em até uma hora.",
+        "Descrição e distribuição mostram sete em camas e sofá-cama."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala",
+      "Cozinha/jantar",
+      "Dois quartos",
+      "Banheiro",
+      "Escada e corredor externos"
+    ],
+    "observacoes": [
+      "Sala pequena e sofá-cama próximo aos dormitórios.",
+      "Cozinha compacta equipada; mesa de refeições reduzida.",
+      "Quarto de beliche e quarto com três camas, com circulação limitada.",
+      "Acesso externo por escada."
+    ],
+    "limitacoes": [
+      "Estacionamento efetivo não mostrado em toda extensão.",
+      "Ventilação, conforto dos colchões e capacidade do sofá-cama não verificáveis pelas fotos."
+    ]
+  },
+  "parecer": {
+    "resumo": "Acomodação urbana básica e bem avaliada, com restrições para um grupo de oito que pretende passar boa parte do tempo em casa e na praia.",
+    "experiencia_esperada": "Adequada para uma rotina de passeios urbanos e refeições simples; para praia, exige planejamento de deslocamento. O oitavo hóspede precisa utilizar a sala para dormir.",
+    "principais_pontos_positivos": [
+      "Cozinha equipada",
+      "Relatos favoráveis de limpeza e anfitriã",
+      "Comércio acessível"
+    ],
+    "principais_pontos_negativos": [
+      "Praia sem acesso documentado",
+      "Sofá-cama necessário",
+      "Banheiro único e sala pequena"
+    ],
+    "diferenciais": [
+      "Self check-in e proximidade de atrações urbanas"
+    ],
+    "divergencias": [
+      "Cabeçalho permite oito e descrição indica conforto até sete, sem evidência de proibição de oito."
+    ],
+    "pendencias": [
+      "Confirmar aceitação do grupo, sofá-cama, deslocamentos à praia, duas vagas e checkout."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

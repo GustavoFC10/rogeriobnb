@@ -1,0 +1,181 @@
+{
+  "airbnb_id": "1673886405517730257",
+  "titulo": "Casa próximo ao canal de embarque para ilha do mel",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Texto complementar e quadro de reserva: total de R$ 1430.00 para oito hóspedes, de 06/02/2027 a 09/02/2027, com botão Reservar e parâmetros confirmados; dentro do teto de R$ 3.600.",
+      "Nenhuma incompatibilidade com a convivência normal dos oito hóspedes demonstrada. O total exibido foi adotado sem acrescentar taxas não documentadas.",
+      "Texto complementar anuncia oito hóspedes e reserva para oito. Check-in após 15h; cancelamento gratuito antes de 07/01; reembolso parcial se cancelado antes de 30/01."
+    ],
+    "pendencias": [
+      "Reconfirmar disponibilidade e total no fechamento; discriminação de taxas não capturada, sem cobrança obrigatória adicional identificada.",
+      "Consultar regras integrais não capturadas.",
+      "Confirmar duas vagas gratuitas e horário de checkout.",
+      "Confirmar limite cadastral se necessário; texto visível anuncia oito, normalização indica dez."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1430,
+    "por_pessoa_brl": 178.75,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A caminhada anunciada de 25 minutos até Pontal do Sul é viável, porém pouco conveniente para repetidas idas e voltas carregando itens de praia. A proximidade do canal de embarque é útil para um passeio esporádico, sem medida de distância.",
+      "pontos_positivos": [
+        "Acesso a Pontal do Sul a pé",
+        "Canal de embarque para Ilha do Mel mencionado"
+      ],
+      "pontos_negativos": [
+        "Caminhada relativamente longa para a rotina de praia"
+      ],
+      "evidencias": [
+        "Destaques: praia a cerca de 25 minutos a pé.",
+        "Título: próximo ao canal de embarque.",
+        "Texto complementar: Pontal do Paraná, sem endereço exato."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Seis camas em dois quartos podem acomodar os oito, mas concentrar o descanso em apenas dois ambientes limita a privacidade. A galeria mostra camas de casal, beliche e ventiladores, sem esclarecer todos os leitos nem suas condições térmicas.",
+      "pontos_positivos": [
+        "Camas convencionais e beliche visíveis",
+        "Ventiladores portáteis visíveis"
+      ],
+      "pontos_negativos": [
+        "Concentração de oito pessoas em dois quartos",
+        "Ar-condicionado não oferecido"
+      ],
+      "evidencias": [
+        "Texto complementar: 2 quartos, 6 camas.",
+        "Galeria: cama de casal com cabeceira de madeira, beliche e ventiladores de pedestal.",
+        "Comodidades: ar-condicionado não incluso."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Dois banheiros ajudam a dividir a demanda após a praia. A cozinha tem geladeira, pia, fogão e prateleiras, mas superfícies de preparo e organização são básicas para cozinhar para oito. O terreno permite acesso veicular aparente, sem confirmação de duas vagas.",
+      "pontos_positivos": [
+        "Dois banheiros declarados",
+        "Wi-Fi e estacionamento gratuito",
+        "Equipamentos básicos de cozinha visíveis"
+      ],
+      "pontos_negativos": [
+        "Bancada de preparo limitada",
+        "Água quente e itens básicos não oferecidos na lista"
+      ],
+      "evidencias": [
+        "Galeria: geladeira, pia, fogão, bancada e banhos com revestimento cerâmico.",
+        "Comodidades: cozinha, Wi-Fi e estacionamento gratuito; água quente indisponível.",
+        "Texto complementar: dois banheiros."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O terreno amplo e a varanda oferecem espaço para relaxar ao ar livre, mas há pouca estrutura social mobiliada demonstrada. Para oito pessoas permanecerem juntas por bastante tempo, especialmente com chuva, as alternativas internas parecem básicas.",
+      "pontos_positivos": [
+        "Quintal amplo com vegetação",
+        "Varanda junto à fachada"
+      ],
+      "pontos_negativos": [
+        "Poucos assentos e mesa coletiva demonstrados",
+        "TV listada como não oferecida"
+      ],
+      "evidencias": [
+        "Galeria: gramado amplo, fachada com varanda, interior com cadeiras e ventilador, cozinha com mesa pequena.",
+        "Comodidades: TV não inclusa.",
+        "Fotos do litoral ilustram o entorno, não uma área de lazer privativa."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Revestimentos e móveis simples parecem utilizáveis e não se observam problemas graves claros. As imagens têm resolução limitada e não há relatos de limpeza que permitam corroborar o estado de conservação.",
+      "pontos_positivos": [
+        "Pisos e paredes internas aparentemente utilizáveis",
+        "Banhos revestidos"
+      ],
+      "pontos_negativos": [
+        "Desgaste superficial aparente em áreas externas"
+      ],
+      "evidencias": [
+        "Galeria: fachada e terreno com áreas de solo exposto, cozinha e quartos de acabamento simples, imagens pequenas.",
+        "Texto complementar: anúncio sem avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "A descrição é genérica e parte da estrutura anunciada aparece na galeria, mas não há histórico de entrega deste imóvel nem detalhamento suficiente das condições de uso para sustentar uma nota de confiabilidade. O tempo de hospedagem do anfitrião é apenas um sinal indireto.",
+      "pontos_positivos": [
+        "Cozinha, pátio e dormitórios têm respaldo visual"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral: apenas convite a relaxar em lugar tranquilo.",
+        "Texto complementar: sem avaliações; anfitrião desde 2020, resposta de 100% em até um dia.",
+        "Galeria: estrutura física parcialmente corroborada."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Fachada",
+      "Varanda",
+      "Quintal",
+      "Cozinha",
+      "Dormitórios",
+      "Banheiros",
+      "Imagens do litoral"
+    ],
+    "observacoes": [
+      "Terreno aberto com gramado e espaço de acesso à casa.",
+      "Cozinha e mobiliário simples; fotos não mostram uma área coletiva ampla equipada.",
+      "Beliche e camas convencionais visíveis, sem reconstrução segura da distribuição."
+    ],
+    "limitacoes": [
+      "Resolução baixa e lacunas entre fotos.",
+      "Não se confirmam leitos completos, capacidade de assentos ou exclusividade de todo o terreno.",
+      "Fotos costeiras não provam acesso direto ao mar."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa simples com terreno amplo e acesso ao entorno de Pontal do Sul, mas com estrutura social pouco demonstrada.",
+    "experiencia_esperada": "A estadia pode atender ao básico, com deslocamentos planejados à praia, uso do quintal e divisão de dois dormitórios; o conforto coletivo precisa de esclarecimentos.",
+    "principais_pontos_positivos": [
+      "Quintal",
+      "Dois banheiros",
+      "Proximidade declarada do canal"
+    ],
+    "principais_pontos_negativos": [
+      "Praia a 25 minutos a pé",
+      "Dois quartos para oito",
+      "Pouca estrutura social demonstrada"
+    ],
+    "diferenciais": [
+      "Terreno amplo e possibilidade de passeio pelo canal de embarque"
+    ],
+    "divergencias": [
+      "Capacidade normalizada de 10, enquanto o texto complementar anuncia 8; ambos comportam o grupo e o quadro de reserva aceita oito. Divergência de normalização não atribuída ao anfitrião."
+    ],
+    "pendencias": [
+      "Confirmar leitos, equipamentos de cozinha, água quente, mobiliário social, regras e checkout, duas vagas e uso exclusivo do quintal."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

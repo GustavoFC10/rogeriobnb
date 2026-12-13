@@ -1,0 +1,184 @@
+{
+  "airbnb_id": "1355143882286746282",
+  "titulo": "Apartamento em Matinhos segundo Andar",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Total exibido de R$ 1500.00 para oito hóspedes, de 06/02 a 09/02/2027, com botão Reservar habilitado; abaixo do teto de R$ 3.600.",
+      "Texto complementar informa nove hóspedes; descrição diz acomodar nove e permitir até doze. O campo normalizado de oito não contradiz a possibilidade de reservar para o grupo.",
+      "Descrição condiciona a reserva a mensagem e menciona contratação direta; o total da plataforma é a referência, não a diária direta de alta temporada.",
+      "Estacionamento gratuito na rua anunciado; pátio com portões visível, sem confirmação de direito de uso.",
+      "Cancelamento gratuito antes de 05/02/2027."
+    ],
+    "pendencias": [
+      "Confirmar reserva pela plataforma, condições de contratação e total final com taxas.",
+      "Confirmar horários de entrada/saída, regras integrais e alternativa para os dois carros."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1500,
+    "por_pessoa_brl": 187.5,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A distância declarada de 60 m favorece repetidas idas à praia sem mobilizar os carros. É uma vantagem relevante para alternar praia e descanso; comércio e trajeto efetivo não estão documentados.",
+      "pontos_positivos": [
+        "Praia muito próxima segundo descrição"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral: Balneário Albatroz, 60 metros da praia.",
+        "Texto complementar: apartamento em Matinhos."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Três dormitórios dão separação útil, mas as fotos não esclarecem como as cinco camas acomodam oito sem improvisação. Camas de casal e de solteiro aparentes, cortinas leves e necessidade de levar travesseiros e roupas de cama limitam a praticidade do descanso.",
+      "pontos_positivos": [
+        "Três quartos separados",
+        "Janelas com cortinas"
+      ],
+      "pontos_negativos": [
+        "Roupas de cama e travesseiros não fornecidos"
+      ],
+      "evidencias": [
+        "Capacidade: três quartos e cinco camas.",
+        "Galeria: quartos 1, 2 e 3, com camas e cortinas; segunda cama parcialmente visível no quarto 2.",
+        "Descrição: não fornece roupas de cama, travesseiros ou toalhas.",
+        "Comodidades: ar-condicionado indisponível."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha tem bancada e fogão para refeições, mas armazenamento aberto e um único banheiro tornam a rotina coletiva menos fluida. Lavanderia e ducha externa ajudam na volta da praia; água quente consta indisponível e o acesso ao segundo andar e a logística de dois carros exigem confirmação.",
+      "pontos_positivos": [
+        "Cozinha e utensílios anunciados",
+        "Máquina de lavar, Wi-Fi e ducha externa"
+      ],
+      "pontos_negativos": [
+        "Um banheiro para oito",
+        "Água quente marcada como não inclusa",
+        "Estacionamento anunciado apenas na rua"
+      ],
+      "evidencias": [
+        "Galeria da cozinha: bancada com cooktop e utensílios abaixo da pia.",
+        "Descrição: segundo andar, lavanderia e um banheiro.",
+        "Comodidades: estacionamento gratuito na rua, água quente indisponível."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Sala e sacada com churrasqueira oferecem duas opções de convivência, inclusive espaço protegido na varanda. O sofá e a mesa visíveis não demonstram assentos confortáveis para oito, e a sacada é relativamente estreita; funciona melhor em pequenos subgrupos.",
+      "pontos_positivos": [
+        "Sacada coberta com churrasqueira",
+        "Sala integrada à mesa"
+      ],
+      "pontos_negativos": [
+        "Assentos coletivos aparentemente limitados",
+        "Varanda estreita, sem conjunto de mesa visível",
+        "TV não inclusa"
+      ],
+      "evidencias": [
+        "Galeria sala de estar: sofá e mesa de madeira.",
+        "Galeria exterior: sacada coberta com churrasqueira embutida.",
+        "Comodidades: TV indisponível."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 4,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Interiores parecem utilizáveis, com acabamento simples e alguns elementos externos sem acabamento aparente. O relato de maio sobre limpeza e manutenção é uma ressalva concreta, sem evidência de recorrência ou correção; outro hóspede teve experiência positiva.",
+      "pontos_positivos": [
+        "Ambientes internos aparentemente funcionais"
+      ],
+      "pontos_negativos": [
+        "Reclamação de limpeza e manutenção",
+        "Acabamentos externos brutos visíveis"
+      ],
+      "evidencias": [
+        "Comentário de maio/2026: falta de manutenção e limpeza inadequada.",
+        "Comentário de abril/2026: estadia aconchegante.",
+        "Galeria: fachada e pátio com superfícies brutas."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Um hóspede relata divergência entre fotos e entrega, enquanto outro confirma correspondência. A orientação para reservar por mensagem apesar do botão ativo e a taxa de resposta de 50% dificultam esclarecer a contratação e as condições antes da viagem.",
+      "pontos_positivos": [
+        "Um relato confirma correspondência às fotos"
+      ],
+      "pontos_negativos": [
+        "Relato de divergência visual",
+        "Procedimento de reserva pouco claro",
+        "Taxa de resposta de 50%"
+      ],
+      "evidencias": [
+        "Comentários de abril e maio/2026 com relatos opostos sobre exatidão.",
+        "Descrição integral: reserva apenas por mensagem.",
+        "Perfil: responde em até um dia, taxa de resposta 50%."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar/jantar",
+      "Cozinha",
+      "Três quartos",
+      "Sacada com churrasqueira",
+      "Fachada",
+      "Pátio com portões"
+    ],
+    "observacoes": [
+      "Sala com sofá e mesa; a circulação e os assentos não demonstram capacidade social simultânea para oito.",
+      "Cozinha com fogão embutido e armazenamento aberto.",
+      "Sacada coberta com churrasqueira e faixa de circulação estreita."
+    ],
+    "limitacoes": [
+      "Banheiro, climatização e configuração integral das camas não estão demonstrados.",
+      "Não é possível atribuir o pátio ao apartamento nem contar vagas."
+    ]
+  },
+  "parecer": {
+    "resumo": "Apartamento de praia com três quartos e sacada, mas com ressalvas de manutenção, conforto coletivo e clareza da contratação.",
+    "experiencia_esperada": "Favorece alternar praia e imóvel; refeições e descanso são possíveis, com gargalo de banheiro e preparação prévia de enxoval.",
+    "principais_pontos_positivos": [
+      "Proximidade declarada da praia",
+      "Churrasqueira na sacada",
+      "Três dormitórios"
+    ],
+    "principais_pontos_negativos": [
+      "Um banheiro",
+      "Enxoval não fornecido",
+      "Relato de conservação e limpeza inadequadas"
+    ],
+    "diferenciais": [
+      "Praia a 60 m segundo anúncio"
+    ],
+    "divergencias": [
+      "Relatos conflitantes sobre correspondência às fotos.",
+      "Descrição menciona reserva por mensagem apesar de oferta na plataforma."
+    ],
+    "pendencias": [
+      "Distribuição de camas, conforto térmico e água quente.",
+      "Limpeza e manutenção atuais, estacionamento e condições de uso da sacada.",
+      "Comércio próximo e percurso à praia."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

@@ -1,0 +1,182 @@
+{
+  "airbnb_id": "1355196694513655006",
+  "titulo": "Apartamento em Matinhos andar térreo",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Quadro de reserva capturado para 8 hóspedes, 06 a 09/02/2027, três noites: total R$ 1500.00, inferior ao teto de R$ 3.600, com botão Reservar habilitado. Não há taxa adicional quantificada.",
+      "Cabeçalho permite nove, descrição informa acomodar nove e permitir até doze, campo estruturado registra oito; todos permitem oito.",
+      "Área com portão aparece nas fotos, mas estacionamento e vagas não são confirmados.",
+      "Não fornece roupas de cama, travesseiros ou toalhas; cancelamento gratuito antes de 05/02.",
+      "Descrição cita pacote mínimo de dez diárias no Réveillon, não aplicável automaticamente ao Carnaval. Valor de diária direta não substitui o total da plataforma."
+    ],
+    "pendencias": [
+      "Confirmar horários de entrada e saída, estacionamento para dois carros, distribuição das camas e regras integrais.",
+      "Conferir taxas no fechamento; não há adicional quantificado."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1500,
+    "por_pessoa_brl": 187.5,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A distância declarada de 60 m do mar, corroborada por hóspede, favorece retornar a pé para comer ou descansar. Há relato de bairro tranquilo; serviços específicos não foram detalhados, impedindo afirmar conveniência completa.",
+      "pontos_positivos": [
+        "Praia a 60 m declarados",
+        "Bairro tranquilo relatado",
+        "Acesso à praia anunciado"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: Balneário Albatroz, 60 metros da praia.",
+        "Comentários de maio e março de 2026: perto do mar e bairro tranquilo."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três quartos separados oferecem privacidade razoável. Há camas maiores e colchões ou camas estreitas visíveis, mas quatro camas anunciadas não permitem confirmar a disposição adulta completa. Não há ar-condicionado nem fornecimento de travesseiros e roupa de cama; o grupo precisará levar enxoval.",
+      "pontos_positivos": [
+        "Três quartos com armários",
+        "Cortinas em quartos visíveis"
+      ],
+      "pontos_negativos": [
+        "Enxoval e travesseiros não fornecidos",
+        "Ar-condicionado não oferecido"
+      ],
+      "evidencias": [
+        "Descrição integral: três quartos e não fornecimento de roupa de cama, travesseiros e toalhas.",
+        "Galeria: cama maior no quarto 1, superfícies de dormir distintas nos quartos 2 e 3.",
+        "Texto complementar: quatro camas e nove hóspedes."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha com bancada em L, fogão de bancada e refrigerador permite preparar refeições, porém um único banheiro limita uso simultâneo. Wi-Fi e máquina de lavar ajudam; água quente não oferecida e estacionamento não confirmado exigem esclarecimento.",
+      "pontos_positivos": [
+        "Cozinha com bancada e utensílios declarados",
+        "Wi-Fi e máquina de lavar",
+        "Acesso térreo"
+      ],
+      "pontos_negativos": [
+        "Um banheiro para oito",
+        "Água quente consta como indisponível"
+      ],
+      "evidencias": [
+        "Galeria: cozinha com bancada escura, cooktop e refrigerador.",
+        "Descrição: um banheiro e cozinha com utensílios.",
+        "Comodidades: Wi-Fi, máquina de lavar; água quente indisponível."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Sala com sofá e espaço livre, mesa interna com bancos e área externa com churrasqueira e mesa oferecem convivência funcional, mas não há demonstração de assentos simultâneos para oito nem abrigo externo amplo. A área de pátio parece predominantemente de circulação.",
+      "pontos_positivos": [
+        "Sala com sofá e mesa",
+        "Churrasqueira e mesa externa",
+        "Pátio térreo"
+      ],
+      "pontos_negativos": [
+        "Assentos e mesas visíveis aparentemente insuficientes para oito confortavelmente reunidos",
+        "TV não oferecida"
+      ],
+      "evidencias": [
+        "Galeria: sala com sofá, mesa com bancos, pátio com mesa plástica e churrasqueira embutida.",
+        "Comodidades: churrasqueira; TV indisponível."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Interior simples com móveis aparentemente funcionais, mas exterior de acabamento irregular e marcas de uso. Há relatos concretos de limpeza e organização; não se identificam problemas graves de conservação comprovados.",
+      "pontos_positivos": [
+        "Relatos de casa limpa e organizada",
+        "Interior aparentemente funcional"
+      ],
+      "pontos_negativos": [
+        "Acabamento externo irregular e desgaste aparente no pátio"
+      ],
+      "evidencias": [
+        "Galeria: revestimentos e móveis internos simples, muros e piso externo com acabamento irregular.",
+        "Comentários de fevereiro e março de 2026: casa limpa e organizada."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Há relatos de atendimento rápido e imóvel conforme descrição, com informação explícita sobre enxoval. O indicador de resposta de 50% e exatidão menos favorável merecem atenção, embora os comentários não expliquem divergência concreta grave.",
+      "pontos_positivos": [
+        "Hóspedes relatam atendimento prestativo e conformidade com descrição",
+        "Não fornecimento de enxoval claramente informado"
+      ],
+      "pontos_negativos": [
+        "Taxa de resposta atual capturada de 50%",
+        "Exatidão da plataforma de 4,3/5, sem detalhes suficientes sobre a causa"
+      ],
+      "evidencias": [
+        "Comentário de maio de 2026: casa conforme descrição e atendimento rápido.",
+        "Texto complementar: taxa de resposta 50%, exatidão 4,3/5, check-in 5/5.",
+        "Comentário de fevereiro de 2026: avaliação razoável sem especificar motivo."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha",
+      "Quartos 1 a 3",
+      "Exterior",
+      "Pátio e churrasqueira"
+    ],
+    "observacoes": [
+      "Sala com sofá e mesa com bancos, circulação livre em parte do ambiente.",
+      "Cozinha com bancada em L e refrigerador.",
+      "Três quartos com móveis e camas/colchões visíveis.",
+      "Pátio com mesa, churrasqueira e portões; área de manobra não demonstrada."
+    ],
+    "limitacoes": [
+      "Banheiro não aparece na galeria; condição e chuveiro não verificáveis.",
+      "Não é possível validar quatro camas, tamanho dos colchões, vagas ou exclusividade do pátio."
+    ]
+  },
+  "parecer": {
+    "resumo": "Apartamento térreo próximo à praia, adequado à rotina básica com limitações de enxoval, banheiro e convivência.",
+    "experiencia_esperada": "Permite voltar frequentemente da praia e fazer refeições no imóvel; o grupo deve levar enxoval e organizar uso do único banheiro e dos assentos.",
+    "principais_pontos_positivos": [
+      "Praia muito próxima",
+      "Três quartos",
+      "Churrasqueira e sala"
+    ],
+    "principais_pontos_negativos": [
+      "Um banheiro",
+      "Enxoval não fornecido",
+      "Sem ar-condicionado anunciado"
+    ],
+    "diferenciais": [
+      "Acesso térreo a 60 m do mar declarado"
+    ],
+    "divergencias": [
+      "Cabeçalho nove, descrição permite doze e normalização oito; todos contemplam o grupo.",
+      "Diária para locação direta difere do total da plataforma, que é o considerado."
+    ],
+    "pendencias": [
+      "Confirmar duas vagas, horários, camas adultas, água quente, exclusividade do pátio e regras."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

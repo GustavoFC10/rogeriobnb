@@ -1,0 +1,168 @@
+{
+  "airbnb_id": "1821735828969173309",
+  "titulo": "Casa perfeito da praia com piscina",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta com botão Reservar, 06/02 a 09/02/2027, oito hóspedes e total exibido de R$ 2.074 após desconto de R$ 519; dentro de R$ 3.600. Nenhuma taxa adicional quantificada ou cobrança obrigatória externa foi identificada.",
+      "Cabeçalho do anúncio informa dez hóspedes; campo normalizado registra oito, ambos suficientes para o grupo. Estacionamento gratuito no local, sem quantidade informada.",
+      "Cancelamento gratuito antes de 05/02/2027; reembolso parcial se cancelado depois desse limite e antes do check-in."
+    ],
+    "pendencias": [
+      "Confirmar duas vagas, horários de entrada e saída e regras integrais; verificar detalhamento do total exibido, pois a discriminação de taxas não foi capturada. Revalidar oferta antes de reservar."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2074,
+    "por_pessoa_brl": 259.25,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O acesso declarado a uma praia próxima é favorável, mas a ausência de trajeto, distância e serviços identificados impede assegurar idas e voltas convenientes sem carro. A localização em Pontal do Paraná é conhecida pelo texto, não o balneário específico.",
+      "pontos_positivos": [
+        "Acesso à praia anunciado"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: Pontal do Paraná, Paraná.",
+        "Destaques: distância a pé não informada; comodidade acesso à praia."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Sete camas em dois quartos parecem permitir acomodar o grupo em dormitórios, com compartilhamento considerável e circulação estreita junto a camas e beliches. Não há ar-condicionado anunciado; as janelas visíveis ajudam, mas o conforto térmico de verão não está demonstrado.",
+      "pontos_positivos": [
+        "Camas convencionais e beliches em dormitórios separados da sala",
+        "Janelas em quartos"
+      ],
+      "pontos_negativos": [
+        "Concentração de oito pessoas em dois dormitórios; menor privacidade"
+      ],
+      "evidencias": [
+        "Capacidade: dois quartos, sete camas.",
+        "Galeria: quarto com cama azul e cama estreita; quarto com cama de casal aparente e beliche, visto de dois ângulos.",
+        "Comodidades: ar-condicionado não oferecido."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Dois banheiros com chuveiros, lavadora e cozinha básica favorecem a rotina. A área de preparo visível é compacta para refeições de oito e sua configuração de cocção não é clara. O estacionamento está anunciado, mas não se sabe se recebe os dois carros.",
+      "pontos_positivos": [
+        "Dois banheiros",
+        "Geladeira, utensílios básicos e água quente anunciados",
+        "Lavadora, Wi-Fi e estacionamento gratuito"
+      ],
+      "pontos_negativos": [
+        "Bancada de preparo aparentemente pequena"
+      ],
+      "evidencias": [
+        "Galeria: dois banheiros azulejados, geladeira, pia/bancada e lavadora na área externa.",
+        "Comodidades: cozinha, itens básicos de cozinha, água quente, Wi-Fi, estacionamento."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A piscina acrescenta uma alternativa concreta à praia e o pátio de churrasqueira permite refeições informais, embora seja estreito e descoberto. A sala integrada à mesa oferece convivência protegida da chuva, mas sofá e assentos visíveis não demonstram oito lugares confortáveis simultaneamente. A exclusividade da piscina precisa ser confirmada.",
+      "pontos_positivos": [
+        "Piscina visível e anunciada",
+        "Churrasqueira de alvenaria",
+        "Sala com TV e mesa de refeições"
+      ],
+      "pontos_negativos": [
+        "Área da churrasqueira pequena e sem cobertura aparente",
+        "Poucos assentos estofados e área da piscina com espaço limitado ao redor"
+      ],
+      "evidencias": [
+        "Galeria: piscina retangular com deck, pátio murado com churrasqueira, sala com sofá e mesa.",
+        "Comodidades: piscina e móveis externos; tipo de piscina não informado."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Pisos claros, revestimentos dos banheiros e mobiliário aparentam condição satisfatória. Há acabamento externo ainda simples, mas sem sinais inequívocos de falha importante. As imagens não certificam higiene e não há relatos de hóspedes.",
+      "pontos_positivos": [
+        "Revestimentos internos com boa aparência",
+        "Ambientes visualmente organizados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: pisos e azulejos íntegros à vista, sala e quartos arrumados; trecho externo com tijolos aparentes.",
+        "Avaliações: nenhuma."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "As fotografias confirmam os elementos principais do anúncio, mas a resposta de apenas 30% e o prazo de alguns dias ou mais são ressalvas concretas para esclarecer acesso e resolver imprevistos. O anúncio novo não é por si só um defeito; ainda não há confirmação independente de entrega.",
+      "pontos_positivos": [
+        "Piscina, cozinha e TV coerentes com imagens"
+      ],
+      "pontos_negativos": [
+        "Taxa de resposta baixa e tempo de resposta longo"
+      ],
+      "evidencias": [
+        "Texto complementar: anfitriã há dois meses; taxa 30%, resposta em alguns dias ou mais; sem avaliações.",
+        "Galeria: piscina e interiores compatíveis com o anúncio."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Dois dormitórios aparentes",
+      "Sala e jantar integrados",
+      "Cozinha",
+      "Dois banheiros",
+      "Pátio de churrasqueira",
+      "Piscina e deck"
+    ],
+    "observacoes": [
+      "Sala comprida com sofá e mesa; cozinha compacta.",
+      "Beliches e camas ocupam boa parte dos dormitórios.",
+      "Pátio murado e aberto ao céu; piscina próxima à fachada."
+    ],
+    "limitacoes": [
+      "Não há visão suficiente da garagem, de todos os equipamentos da cozinha, do total de camas ou do entorno.",
+      "Não é possível confirmar privacidade/exclusividade da piscina, ventilação efetiva ou higiene futura."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa funcional com piscina e espaços internos simples, adequada à permanência entre saídas à praia, com concessões no descanso coletivo.",
+    "experiencia_esperada": "O grupo pode alternar piscina, refeições e televisão; quartos compartilhados e espaços externos compactos limitam a dispersão dos oito.",
+    "principais_pontos_positivos": [
+      "Piscina e churrasqueira",
+      "Dois banheiros e lavanderia",
+      "Sala integrada"
+    ],
+    "principais_pontos_negativos": [
+      "Apenas dois dormitórios",
+      "Comunicação do anfitrião potencialmente lenta",
+      "Área de churrasqueira descoberta"
+    ],
+    "diferenciais": [
+      "Piscina no próprio conjunto fotografado"
+    ],
+    "divergencias": [
+      "Capacidade: cabeçalho dez hóspedes versus oito no campo normalizado; provável mistura com a ocupação consultada, sem impedimento para oito."
+    ],
+    "pendencias": [
+      "Confirmar localização exata e distância à praia, configuração de camas e ventilação, uso exclusivo da piscina, fogão e duas vagas. Confirmar horários, regras e detalhamento do total."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

@@ -1,0 +1,191 @@
+{
+  "airbnb_id": "1602869146039919226",
+  "titulo": "Casa de praia em Itapoa 1",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta habilitada para oito pessoas de 06 a 09/02/2027; total exibido de R$ 1.572, dentro do teto.",
+      "Cabeçalho anuncia 12 hóspedes; descrição menciona 10 com conforto. Ambos permitem oito; campo normalizado parece reproduzir ocupação consultada.",
+      "Estacionamento gratuito no local; pátio de brita e garagem coberta visíveis.",
+      "Check-in após 12h e checkout antes de 12h; cancelamento gratuito antes de 05/02."
+    ],
+    "pendencias": [
+      "Confirmar disposição de duas vagas, composição das camas, regras integrais e detalhamento do total; nenhuma taxa extra específica identificada."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1572,
+    "por_pessoa_brl": 196.5,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A caminhada declarada de dez minutos permite alternar praia e casa sem carro, e a proximidade da foz oferece passeio pertinente. O afastamento do centro pode exigir deslocamento para abastecimento; a tranquilidade tem respaldo em relato, mas a logística de serviços não está detalhada.",
+      "pontos_positivos": [
+        "Praia a dez minutos a pé, segundo anfitrião",
+        "Proximidade da Foz do Rio Saí Mirim",
+        "Relato favorável de tranquilidade"
+      ],
+      "pontos_negativos": [
+        "Afastamento declarado do centro"
+      ],
+      "evidencias": [
+        "Descrição integral: dez minutos a pé, região isolada e próxima da foz.",
+        "Comentário de fevereiro de 2026: local tranquilo.",
+        "Galeria: pátio de brita com vegetação, sem comprovação do percurso até a praia."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Dois dormitórios concentram o grupo. As imagens mostram camas convencionais e beliche, com espaço de circulação razoável em alguns ângulos. A configuração pode funcionar, mas o número exato de lugares para oito sem improviso não está demonstrado; a ventilação natural recebeu elogio.",
+      "pontos_positivos": [
+        "Dormitórios separados",
+        "Camas e beliche visíveis",
+        "Relato de casa arejada e confortável"
+      ],
+      "pontos_negativos": [
+        "Concentração de quatro pessoas por quarto se distribuídos igualmente",
+        "Roupas de cama não fornecidas"
+      ],
+      "evidencias": [
+        "Cabeçalho: dois quartos, quatro camas.",
+        "Galeria: quarto amarelo com duas superfícies de dormir; outro com cama e beliche.",
+        "Comodidades: ar-condicionado não incluso.",
+        "Comentário de fevereiro de 2026: casa bem arejada e confortável."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha separada com fogão, geladeira, pia e mesa de apoio permite cozinhar sem ocupar a sala. Dois banheiros e lavanderia aliviam a rotina após a praia. A área de estacionamento parece útil, mas a acomodação simultânea dos dois carros precisa ser confirmada; Wi-Fi e água quente aparecem como não inclusos.",
+      "pontos_positivos": [
+        "Dois banheiros com áreas de banho visíveis",
+        "Cozinha com superfícies e armazenamento",
+        "Máquina de lavar e chuveiro externo",
+        "Estacionamento no local"
+      ],
+      "pontos_negativos": [
+        "Wi-Fi não oferecido",
+        "Água quente não oferecida na lista; confirmar funcionamento dos chuveiros",
+        "Toalhas devem ser levadas"
+      ],
+      "evidencias": [
+        "Galeria: cozinha com fogão e geladeira; banheiro com box e segundo banheiro simples; tanque e lavadora; garagem e pátio.",
+        "Comodidades e descrição integral: cozinha, lavadora, estacionamento gratuito, chuveiro externo; Wi-Fi e água quente indisponíveis."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A varanda coberta com mesa comprida e a churrasqueira com pia são particularmente úteis para almoços e conversas de oito pessoas, inclusive quando o tempo muda. A sala com sofás e TV complementa o exterior, embora não haja evidência de assentos confortáveis para todos simultaneamente dentro da sala.",
+      "pontos_positivos": [
+        "Varanda coberta utilizável",
+        "Mesa longa externa",
+        "Churrasqueira com apoio",
+        "Sala independente"
+      ],
+      "pontos_negativos": [
+        "Sala não demonstra oito assentos confortáveis simultâneos",
+        "Acabamento aberto da varanda deixa exposição lateral ao tempo"
+      ],
+      "evidencias": [
+        "Galeria: mesa comprida junto à fachada amarela, churrasqueira de alvenaria e pia sob cobertura, sala com sofás e TV.",
+        "Descrição: sala espaçosa e área de churrasqueira completa."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Os revestimentos internos e mobiliário parecem funcionais e conservados para uma casa simples. A área externa e o segundo banheiro têm acabamento mais modesto, sem evidência clara de deterioração grave. Há relato explícito de limpeza e funcionamento, embora antigo.",
+      "pontos_positivos": [
+        "Banheiro principal revestido e com box",
+        "Relato de casa limpa e tudo funcionando"
+      ],
+      "pontos_negativos": [
+        "Algumas superfícies externas e instalações secundárias têm desgaste aparente moderado"
+      ],
+      "evidencias": [
+        "Galeria: pisos, cozinha, banheiros e móveis de aparência usada mas funcional.",
+        "Comentário de janeiro de 2026: casa limpa e tudo funcionando."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os três comentários são favoráveis, incluindo recepção e funcionamento. A descrição informa a necessidade de levar enxoval e as imagens são compatíveis com uma casa simples. A taxa de resposta de 54% é uma ressalva concreta para acertar detalhes antes da estadia, sem evidência de falha de entrega.",
+      "pontos_positivos": [
+        "Recepção elogiada",
+        "Relatos de funcionamento e conforto",
+        "Aviso explícito sobre enxoval"
+      ],
+      "pontos_negativos": [
+        "Taxa de resposta de 54%, prazo de até um dia"
+      ],
+      "evidencias": [
+        "Três comentários de janeiro e fevereiro de 2026, todos favoráveis.",
+        "Texto complementar: anfitrião com 18 avaliações em seu perfil, taxa de resposta de 54%.",
+        "Descrição e galeria coerentes quanto à churrasqueira e sala."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Pátio",
+      "Garagem coberta",
+      "Varanda com mesa",
+      "Sala de estar",
+      "Cozinha",
+      "Dois dormitórios",
+      "Dois banheiros",
+      "Churrasqueira",
+      "Lavanderia"
+    ],
+    "observacoes": [
+      "A varanda e a churrasqueira ampliam a convivência além da sala.",
+      "O pátio oferece espaço de manobra aparente, mas não permite contar vagas com segurança.",
+      "Dormitórios concentram vários lugares de dormir."
+    ],
+    "limitacoes": [
+      "Fotos repetidas e perspectiva não permitem contagem inequívoca de camas e vagas.",
+      "Não mostram o percurso à praia nem comprovam funcionamento de chuveiros."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa de praia simples, com boa estrutura de convivência coberta e acesso caminhável declarado à praia.",
+    "experiencia_esperada": "A rotina tende a se concentrar na varanda, churrasqueira e cozinha, com descanso coletivo em dois quartos e deslocamentos pontuais para serviços.",
+    "principais_pontos_positivos": [
+      "Varanda e churrasqueira",
+      "Dois banheiros",
+      "Praia caminhável declarada",
+      "Comentários favoráveis"
+    ],
+    "principais_pontos_negativos": [
+      "Dormitórios concentrados",
+      "Wi-Fi e água quente não oferecidos",
+      "Resposta do anfitrião irregular"
+    ],
+    "diferenciais": [
+      "Mesa externa longa e área de churrasqueira coberta",
+      "Proximidade declarada da foz"
+    ],
+    "divergencias": [
+      "Capacidade normalizada de oito corresponde à consulta; cabeçalho indica 12 e descrição conforto para dez. Não há impedimento para oito, mas a distribuição precisa ser esclarecida."
+    ],
+    "pendencias": [
+      "Confirmar oito lugares de dormir, duas vagas, chuveiros, serviços próximos e regras completas."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

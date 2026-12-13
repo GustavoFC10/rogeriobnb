@@ -1,0 +1,176 @@
+{
+  "airbnb_id": "1831178106718711779",
+  "titulo": "Apartamento familiar",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Texto complementar: apartamento inteiro em Guaratuba, capacidade de oito; oferta para oito hóspedes, três noites de 06 a 09/02/2027.",
+      "Total exibido de R$ 2.663 dentro do teto, sem taxa obrigatória adicional identificada.",
+      "Estacionamento gratuito no local explicitamente listado, apesar de o resumo não esclarecer gratuidade.",
+      "Cancelamento gratuito antes de 05/02/2027, parcial antes do check-in em 06/02/2027."
+    ],
+    "pendencias": [
+      "Confirmar duas vagas e regras do condomínio.",
+      "Confirmar horários de entrada e saída e funcionamento do segundo banheiro."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2663,
+    "por_pessoa_brl": 332.88,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "A cidade e o acesso à praia são informados, mas sem praia específica, distância ou trajeto. A fachada do edifício não permite avaliar a rotina de deslocamento, serviços ou dependência dos carros.",
+      "pontos_positivos": [
+        "Acesso à praia declarado"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: Guaratuba, Paraná.",
+        "Destaque: acesso à praia sem distância confirmada.",
+        "Galeria: fachada de prédio e área de estacionamento, sem vistas do entorno."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três quartos e seis camas oferecem potencial para distribuir oito pessoas sem utilizar a sala como dormitório. A galeria mostra camas de casal, solteiro e beliche em ambientes compactos. As camas compartilham pouco espaço de circulação; a ventilação e o escurecimento não estão completamente demonstrados, embora haja cortinas.",
+      "pontos_positivos": [
+        "Três dormitórios separados no tour",
+        "Variedade de camas fixas",
+        "Cortinas nos quartos"
+      ],
+      "pontos_negativos": [
+        "Circulação reduzida entre camas em um dos quartos"
+      ],
+      "evidencias": [
+        "Capacidade: três quartos, seis camas, oito hóspedes.",
+        "Galeria: quarto 1 com duas vistas de camas, quarto 2 com beliche, quarto 3 com duas camas próximas.",
+        "Comodidades: ar-condicionado e itens básicos não inclusos."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha estreita com bancadas, fogão e micro-ondas permite preparar refeições, mas tende a funcionar melhor com poucos cozinheiros simultâneos. Há um banheiro completo claramente visível, enquanto a imagem rotulada como segundo banheiro mostra churrasqueira e pia. O segundo banheiro declarado e as duas vagas precisam ser confirmados para evitar gargalos.",
+      "pontos_positivos": [
+        "Cozinha equipada com geladeira e itens básicos de preparo anunciados",
+        "Água quente e Wi-Fi anunciados",
+        "Estacionamento gratuito declarado e área demarcada visível"
+      ],
+      "pontos_negativos": [
+        "Cozinha estreita, pouco espaço para trabalho simultâneo",
+        "Máquina de lavar não inclusa"
+      ],
+      "evidencias": [
+        "Galeria: cozinha e jantar com bancada e mesa próximas; banheiro 1 com box e louças.",
+        "Galeria: seção banheiro completo 2 exibe churrasqueira e pia.",
+        "Comodidades: água quente, refrigerador, itens básicos de cozinha, estacionamento gratuito; máquina de lavar indisponível."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A sala com sofá e TV e a mesa de jantar atendem à convivência básica, mas são compactas para oito pessoas. Uma churrasqueira aparece em imagem cuja classificação é inconsistente, sem contexto suficiente para determinar se constitui área social de uso privativo. Não há base para esperar uma área de reunião ampla.",
+      "pontos_positivos": [
+        "Sofá e TV",
+        "Mesa de refeições",
+        "Churrasqueira visível, uso a confirmar"
+      ],
+      "pontos_negativos": [
+        "Capacidade de assentos aparentemente inferior a oito na sala",
+        "Mesa de jantar e circulação limitadas"
+      ],
+      "evidencias": [
+        "Galeria: sala com um sofá e televisão; mesa de vidro em cozinha/jantar estreita.",
+        "Imagem rotulada banheiro completo 2 mostra churrasqueira e pia; integração não demonstrada."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Aparentemente há cuidado básico com pisos, revestimentos, sofá e louças. Camas e mobiliário simples não demonstram problemas graves. A galeria não permite verificar limpeza detalhada e não existem relatos de hóspedes.",
+      "pontos_positivos": [
+        "Pisos e louças aparentam estar íntegros",
+        "Cozinha e sala organizadas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: sala, cozinha e banheiro 1 de aparência organizada e funcional.",
+        "Texto complementar: anúncio novo, ainda sem avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Há coerência entre as imagens e a estrutura básica declarada, e o perfil informa boa disponibilidade de resposta. A descrição é muito genérica e a classificação visual do segundo banheiro não permite verificar a configuração prometida. Não há prova de descumprimento; a inconsistência pode decorrer da organização do tour, devendo ser esclarecida.",
+      "pontos_positivos": [
+        "Quartos e cozinha compatíveis com o anúncio",
+        "Resposta de 100% em poucas horas informada"
+      ],
+      "pontos_negativos": [
+        "Descrição pouco detalhada sobre configuração e condições de uso"
+      ],
+      "evidencias": [
+        "Descrição: texto genérico sobre acomodação tranquila.",
+        "Galeria: churrasqueira e pia em seção identificada como banheiro completo 2, sem confirmação de origem do erro.",
+        "Texto complementar: anfitriã há três meses e nenhuma avaliação."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha e jantar",
+      "Três quartos",
+      "Banheiro completo 1",
+      "Churrasqueira e pia",
+      "Fachada e estacionamento"
+    ],
+    "observacoes": [
+      "Sala e mesa compactas para oito; cozinha com circulação estreita.",
+      "Quartos com camas fixas variadas, inclusive beliche.",
+      "Segundo banheiro não identificado visualmente: seção exibe churrasqueira e pia.",
+      "Estacionamento demarcado na área comum do prédio."
+    ],
+    "limitacoes": [
+      "Não é possível confirmar segundo banheiro, todas as camas, uso da churrasqueira nem número de vagas atribuídas à unidade.",
+      "Galeria não mostra acesso à praia."
+    ]
+  },
+  "parecer": {
+    "resumo": "Apartamento funcional para dormir e realizar refeições, com áreas sociais compactas.",
+    "experiencia_esperada": "Pode servir como base de praia e convivência simples, mas o grupo tende a precisar dividir-se entre espaços internos.",
+    "principais_pontos_positivos": [
+      "Três quartos e seis camas declaradas",
+      "Cozinha com itens básicos",
+      "Estacionamento gratuito anunciado"
+    ],
+    "principais_pontos_negativos": [
+      "Sala e jantar pequenos para oito",
+      "Descrição genérica"
+    ],
+    "diferenciais": [],
+    "divergencias": [
+      "Segundo banheiro declarado não corresponde à imagem com essa legenda; não há prova de ausência física.",
+      "Resumo de estacionamento não esclarece gratuidade, mas a lista de comodidades a confirma."
+    ],
+    "pendencias": [
+      "Confirmar segundo banheiro completo, acesso e distância da praia, duas vagas, churrasqueira e regras do condomínio.",
+      "Confirmar distribuição de camas, ventilação, enxoval e horários."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

@@ -1,0 +1,177 @@
+{
+  "airbnb_id": "1834835881166395622",
+  "titulo": "Repouso das tartarugas",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Total exibido de R$ 2432.00 para oito hóspedes e três noites (06–09/02/2027), com botão de reserva habilitado; abaixo do teto de R$ 3.600. Nenhuma taxa adicional quantificada na captura.",
+      "Texto complementar permite dez hóspedes; campo normalizado registra oito, ambos suficientes.",
+      "Estacionamento gratuito no local; número de vagas não confirmado.",
+      "Check-in entre 08h e 10h, checkout antes de 10h; janela de chegada estreita exige planejamento. Cancelamento gratuito antes de 01/02."
+    ],
+    "pendencias": [
+      "Confirmar duas vagas e arranjo dos dormitórios; alinhar chegada na janela informada.",
+      "Revalidar oferta, composição do total e regras integrais antes da contratação."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2432,
+    "por_pessoa_brl": 304,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A casa em Matinhos oferece acesso à praia declarado, alinhado ao roteiro, mas não se conhece distância ou trajeto. A descrição de região tranquila é genérica; não é possível confirmar conveniência de retornos frequentes ou serviços.",
+      "pontos_positivos": [
+        "Acesso à praia declarado",
+        "Município litorâneo identificado"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: Matinhos e acesso à praia",
+        "Descrição: região tranquila, sem informações específicas de percurso"
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Treze camas são anunciadas em apenas dois quartos, o que sugere uma concentração elevada de hóspedes e potencial compartilhamento intenso dos ambientes. Não há imagens identificáveis dos dormitórios nem discriminação dos tipos de camas; o conforto real é incerto.",
+      "pontos_positivos": [
+        "Número de camas anunciado suficiente em princípio"
+      ],
+      "pontos_negativos": [
+        "Apenas dois dormitórios para oito",
+        "Ar-condicionado não oferecido"
+      ],
+      "evidencias": [
+        "Texto complementar: dois quartos e 13 camas",
+        "Comodidades: ar-condicionado indisponível",
+        "Galeria: não mostra dormitórios de forma identificável"
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três banheiros são uma vantagem para os horários de retorno da praia. Geladeira e freezer aparente, utensílios declarados e bancada externa complementam a cozinha interna, favorecendo refeições coletivas. A cozinha interna parece ter superfície de trabalho modesta; vagas e condições de uso dos banheiros precisam ser verificadas.",
+      "pontos_positivos": [
+        "Três banheiros anunciados",
+        "Água quente, Wi-Fi e cozinha",
+        "Refrigerador e freezer aparente",
+        "Estacionamento gratuito"
+      ],
+      "pontos_negativos": [
+        "Bancada interna aparentemente limitada"
+      ],
+      "evidencias": [
+        "Capacidade: três banheiros",
+        "Comodidades: refrigerador, itens básicos de cozinha, água quente, Wi-Fi e estacionamento",
+        "Galeria: refrigerador alto, freezer aparente, armários e bancada externa"
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A piscina e a área coberta com churrasqueira de alvenaria formam uma estrutura atrativa para passar horas no imóvel. Há pátio amplo, assentos em diferentes ambientes e sala com TV; a mesa interna parece pequena para oito, e a quantidade de assentos na área coberta e a exclusividade da piscina não estão esclarecidas.",
+      "pontos_positivos": [
+        "Piscina visível",
+        "Área coberta ampla com churrasqueira e bancada",
+        "Pátio e diferentes espaços de estar"
+      ],
+      "pontos_negativos": [
+        "Mesa interna aparentemente para quatro",
+        "Assentos coletivos da área coberta pouco demonstrados"
+      ],
+      "evidencias": [
+        "Galeria: piscina, churrasqueira de alvenaria sob telhado, pátio pavimentado, sofás e mesa pequena",
+        "Comodidades: piscina, TV e móveis externos"
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "As áreas sociais e externas mostram pisos revestidos, pintura e móveis aparentemente funcionais, com algum desgaste de uso em superfícies externas. Não se observa problema grave inequívoco, mas dormitórios e banheiros não estão suficientemente documentados para avaliar todo o imóvel.",
+      "pontos_positivos": [
+        "Áreas sociais visualmente organizadas",
+        "Pisos e bancada externa aparentemente conservados"
+      ],
+      "pontos_negativos": [
+        "Desgaste superficial aparente em partes externas"
+      ],
+      "evidencias": [
+        "Galeria: paredes coloridas, sofás, cozinha e área de piscina",
+        "Avaliações: anúncio novo sem comentários"
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "As imagens sustentam a oferta de cozinha, piscina e área externa, mas a disposição das treze camas não está esclarecida. A resposta informada em alguns dias ou mais é uma limitação concreta para alinhamentos de chegada e resolução de dúvidas, sem constituir prova de falhas de entrega.",
+      "pontos_positivos": [
+        "Piscina e cozinha corroboradas visualmente",
+        "Sete anos de experiência da anfitriã"
+      ],
+      "pontos_negativos": [
+        "Tempo de resposta declarado de alguns dias ou mais"
+      ],
+      "evidencias": [
+        "Texto complementar: anúncio novo, 14 avaliações de outras acomodações, média 4,5 e resposta em alguns dias ou mais",
+        "Galeria: piscina e cozinha"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Salas de estar",
+      "Cozinha e jantar",
+      "Pátio",
+      "Piscina",
+      "Área coberta com churrasqueira",
+      "Portão"
+    ],
+    "observacoes": [
+      "Piscina contígua à área coberta; churrasqueira e bancada de alvenaria favorecem permanência coletiva.",
+      "Mesa interna pequena, sofá e bancos em espaços distintos."
+    ],
+    "limitacoes": [
+      "Não aparecem dormitórios nem os três banheiros de modo verificável.",
+      "Não é possível verificar exclusividade, funcionamento e regras de piscina, ou número de vagas."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa com estrutura de lazer externa relevante e dúvidas substanciais sobre descanso.",
+    "experiencia_esperada": "A piscina e a churrasqueira favorecem o tempo em casa, enquanto a concentração dos oito em dois quartos e a janela de chegada exigem organização.",
+    "principais_pontos_positivos": [
+      "Piscina",
+      "Área de churrasqueira coberta",
+      "Três banheiros anunciados"
+    ],
+    "principais_pontos_negativos": [
+      "Dois quartos para oito",
+      "Mesa interna pequena",
+      "Comunicação potencialmente demorada"
+    ],
+    "diferenciais": [
+      "Área externa coberta integrada ao lazer"
+    ],
+    "divergencias": [
+      "Capacidade normalizada oito, texto complementar dez; ambos suficientes."
+    ],
+    "pendencias": [
+      "Confirmar camas, ventilação, banheiros, exclusividade da piscina e assentos para oito.",
+      "Confirmar distância da praia, duas vagas e logística de chegada.",
+      "Sem avaliações específicas."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

@@ -1,0 +1,187 @@
+{
+  "airbnb_id": "1761731412865885239",
+  "titulo": "Casa com piscina no bairro costa e silva",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Total exibido de R$ 2.403,00 para 8 hóspedes, de 06/02/2027 a 09/02/2027, com oferta e botão Reservar na captura; abaixo do teto de R$ 3.600.",
+      "Texto complementar anuncia 15 hóspedes, mas descrição distingue eventos sem pernoite de locação com pernoite; capacidade noturna para oito não confirmada.",
+      "Estacionamento gratuito no local, quantidade de vagas desconhecida.",
+      "Cancelamento gratuito por 24 horas, depois não reembolsável."
+    ],
+    "pendencias": [
+      "Confirmar se o total exibido cobre três pernoites para oito, não day use ou orçamento diferente.",
+      "Confirmar lugares de dormir, acesso exclusivo às áreas e capacidade de pernoite.",
+      "Confirmar check-in 10h–12h ou 12h e checkout ao fim de três noites; descrição fala em saída no dia seguinte.",
+      "Confirmar vagas para dois carros, regras integrais e eventuais taxas."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2403,
+    "por_pessoa_brl": 300.38,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 4,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O imóvel fica em bairro de Joinville, com praça próxima, sem acesso a praia ou percurso litorâneo documentado. Para uma rotina centrada na praia, a localização sugere deslocamentos de carro menos convenientes, sem base para estimar duração.",
+      "pontos_positivos": [
+        "Praça do bairro a cerca de cinco minutos a pé declarada"
+      ],
+      "pontos_negativos": [
+        "Provável dependência de deslocamento motorizado para a praia"
+      ],
+      "evidencias": [
+        "Texto complementar: Joinville, Santa Catarina.",
+        "Destaques: Pracinha do Willy Schossland a cerca de cinco minutos a pé.",
+        "Nenhum acesso à praia especificado nos dados."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 4.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Os dois dormitórios e três camas anunciados não demonstram como oito dormiriam confortavelmente. As imagens mostram camas largas e estreitas, mas há fotos repetidas entre quartos. O ar-condicionado é anunciado, sem cobertura por dormitório comprovada.",
+      "pontos_positivos": [
+        "Dois dormitórios",
+        "Ar-condicionado anunciado"
+      ],
+      "pontos_negativos": [
+        "Distribuição para oito provavelmente exige lugares adicionais ou compartilhamento concentrado"
+      ],
+      "evidencias": [
+        "Capacidade: 2 dormitórios, 3 camas.",
+        "Galeria: cama de casal e cama estreita visíveis, com repetição de imagem entre quartos.",
+        "Descrição de pernoite: dois dormitórios."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha tem bancada longa e armários, e a estrutura anunciada de quatro banheiros favorece oito pessoas; há banheiros em áreas distintas nas imagens. Lavadora, Wi-Fi e estacionamento são anunciados, mas água quente aparece indisponível e a modalidade de pernoite precisa assegurar acesso a toda a estrutura.",
+      "pontos_positivos": [
+        "Bancada de preparo e armários",
+        "Quatro banheiros declarados",
+        "Lavadora, Wi-Fi e estacionamento"
+      ],
+      "pontos_negativos": [
+        "Água quente listada como indisponível"
+      ],
+      "evidencias": [
+        "Descrição: quatro banheiros na modalidade pernoite.",
+        "Galeria: cozinha e banheiros internos e de apoio à área externa.",
+        "Comodidades: lavadora, Wi-Fi, estacionamento; água quente indisponível."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 9,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A área externa é claramente pensada para reunir grupos: piscina, churrasqueira de alvenaria, mesas e área coberta integrada permitem convivência durante o dia e sob chuva. A variedade de espaços é uma vantagem concreta para oito, condicionada ao acesso integral na modalidade com pernoite.",
+      "pontos_positivos": [
+        "Piscina com entorno de lazer",
+        "Área coberta ampla com mesas e cadeiras",
+        "Churrasqueira e bancadas",
+        "Relato favorável ao uso coletivo"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: área de eventos coberta, conjunto de mesas, piscina, guarda-sol e churrasqueira.",
+        "Comentário de hóspede que ficou uma noite: excelente área coberta, piscina e churrasqueira.",
+        "Descrição: espaço para eventos e opção de casa completa com pernoite."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha e banheiros têm aparência organizada, piscina e área externa aparentam receber manutenção. Não se veem problemas graves nas fotos, mas não há relato específico de limpeza e algumas imagens são pequenas.",
+      "pontos_positivos": [
+        "Bancadas e revestimentos aparentemente bem cuidados",
+        "Área externa organizada"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: piscina, churrasqueira de alvenaria, banheiros e cozinha.",
+        "Comentário único elogia espaço sem menção específica à higiene."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O comentário sobre uma noite confirma a área de lazer e atendimento solícito, mas a apresentação de day use junto com pernoite, a necessidade de orçamento por modalidade e os horários diferentes deixam condições contratuais importantes sem clareza. Não se presume falha de entrega.",
+      "pontos_positivos": [
+        "Relato de atendimento solícito em estadia de uma noite",
+        "Descrição distingue modalidades"
+      ],
+      "pontos_negativos": [
+        "Modalidade efetiva da oferta não está clara",
+        "Horários distintos na descrição e nas regras"
+      ],
+      "evidencias": [
+        "Descrição: day use sem pernoite, locação com pernoite mediante valor diferenciado e orçamento por modalidade.",
+        "Texto complementar: check-in 10h–12h; descrição de pernoite entrada e saída às 12h.",
+        "Comentário único: anfitriã muito solícita."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Cozinha",
+      "Dois dormitórios",
+      "Banheiros",
+      "Fachada e pátio",
+      "Piscina",
+      "Área de eventos coberta",
+      "Churrasqueira",
+      "Mesas e assentos"
+    ],
+    "observacoes": [
+      "Área social coberta com integração à piscina e churrasqueira.",
+      "Vários assentos e superfícies para refeições.",
+      "Cozinha com bancada alongada; dormitórios aparecem em imagens repetidas."
+    ],
+    "limitacoes": [
+      "Resolução reduzida em parte da galeria; não identifica configuração completa de camas, quatro banheiros independentes ou acesso integral durante pernoite."
+    ]
+  },
+  "parecer": {
+    "resumo": "Estrutura de lazer muito favorável à convivência, mas com definição insuficiente de pernoite e localização menos alinhada à rotina de praia.",
+    "experiencia_esperada": "Permanecer no imóvel tende a ser agradável se todas as áreas forem incluídas na locação noturna; descanso e deslocamento à praia exigem planejamento.",
+    "principais_pontos_positivos": [
+      "Área coberta ampla",
+      "Piscina e churrasqueira",
+      "Quatro banheiros anunciados"
+    ],
+    "principais_pontos_negativos": [
+      "Distribuição noturna incerta",
+      "Acesso à praia não documentado",
+      "Modalidade de locação ambígua"
+    ],
+    "diferenciais": [
+      "Estrutura de convivência e lazer de grande versatilidade"
+    ],
+    "divergencias": [
+      "Capacidade normalizada 8 versus 15 no texto, sem discriminar modalidade noturna.",
+      "Check-in 10h–12h nas regras versus 12h na descrição de pernoite.",
+      "Oferta de três noites, mas descrição exige orçamento diferenciado para pernoite."
+    ],
+    "pendencias": [
+      "Modalidade e capacidade para pernoite",
+      "Camas e climatização",
+      "Horários e acesso às áreas",
+      "Água quente",
+      "Distância à praia",
+      "Duas vagas",
+      "Regras integrais"
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

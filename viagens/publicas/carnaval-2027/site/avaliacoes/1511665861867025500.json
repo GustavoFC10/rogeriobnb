@@ -1,0 +1,176 @@
+{
+  "airbnb_id": "1511665861867025500",
+  "titulo": "Aluguel temporada na praia",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta com botão Reservar, oito hóspedes, três noites de 06/02 a 09/02/2027 e total de R$ 1.650, dentro do teto de R$ 3.600. Nenhuma taxa obrigatória externa quantificada.",
+      "Cabeçalho permite quinze hóspedes e campo normalizado registra oito; ambos permitem o grupo. Check-in após 12h e checkout antes de 12h. Cancelamento gratuito antes de 05/02/2027; reembolso parcial até antes do check-in.",
+      "Carro aparece junto à fachada na fotografia, mas não há estacionamento anunciado nem confirmação de permissão ou capacidade para dois veículos."
+    ],
+    "pendencias": [
+      "Confirmar duas vagas, distribuição das camas, regras integrais e discriminação de taxas do total exibido; revalidar oferta."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1650,
+    "por_pessoa_brl": 206.25,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "O município está identificado, mas não há praia específica, distância, trajeto ou serviços próximos documentados. O comentário de ambiente tranquilo é favorável, mas não basta para julgar a conveniência da rotina de praia.",
+      "pontos_positivos": [
+        "Relato de tranquilidade"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: Guaratuba, Paraná.",
+        "Comentário de janeiro de 2026: tranquilo, tudo como esperado.",
+        "Localização estruturada: sem distância, coordenadas ou pontos próximos."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Dois quartos com várias superfícies de dormir permitem arranjo plausível para oito, mas exigem compartilhamento expressivo e a dimensão de cada cama não é clara. As janelas oferecem abertura para ventilação, porém não há ar-condicionado anunciado e o conforto térmico não está demonstrado. Não se identifica necessidade certa de usar áreas sociais como dormitório.",
+      "pontos_positivos": [
+        "Camas em dormitórios distintos",
+        "Janelas nos quartos"
+      ],
+      "pontos_negativos": [
+        "Concentração de oito pessoas em dois quartos e privacidade limitada"
+      ],
+      "evidencias": [
+        "Capacidade: dois quartos e cinco camas.",
+        "Galeria: quarto com duas camas de coberta azul; outro com três superfícies de dormir aparentes, incluindo uma junto ao fundo.",
+        "Comodidades: ar-condicionado não incluído."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha com fogão, geladeira, micro-ondas aparente e armário aberto é útil para cozinhar, com bancada de apoio externa. Um hóspede confirma bom equipamento. Há dois banheiros declarados e chuveiro externo, mas sem imagens dos banheiros internos; água quente e itens básicos constam como não incluídos. A logística de dois carros não está estabelecida.",
+      "pontos_positivos": [
+        "Cozinha equipada de forma básica com fogão e geladeira visíveis",
+        "Dois banheiros e chuveiro externo anunciados",
+        "Relato favorável sobre equipamento"
+      ],
+      "pontos_negativos": [
+        "Sem água quente, itens básicos, Wi-Fi ou lavadora na listagem de oferecidos"
+      ],
+      "evidencias": [
+        "Galeria: cozinha com fogão, geladeira, micro-ondas aparente e armários; bancada externa com pia.",
+        "Comodidades: água quente, itens básicos, Wi-Fi e máquina de lavar não inclusos.",
+        "Comentário de dezembro de 2025: casa equipada com tudo o que precisa para a estadia."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A varanda ampla e coberta com bancada e churrasqueira oferece espaço promissor para permanecer e conversar, inclusive sob chuva moderada. Contudo, há poucas cadeiras e mesa pequena visíveis; a área exige confirmar mobiliário coletivo para oito. Não se vê sala de estar estruturada e TV é declarada não incluída, reduzindo as alternativas internas demonstradas, sem pressupor inexistência de sala.",
+      "pontos_positivos": [
+        "Varanda coberta com boa circulação aparente",
+        "Churrasqueira e bancada de apoio",
+        "Relatos de diversão e ambiente agradável"
+      ],
+      "pontos_negativos": [
+        "Poucos assentos e superfícies de refeição coletiva visíveis",
+        "TV não incluída"
+      ],
+      "evidencias": [
+        "Galeria: varanda comprida com churrasqueira, balcão, mesa pequena e abertura lateral; área gramada à frente.",
+        "Comodidades: churrasqueira; TV não inclusa.",
+        "Comentários de dezembro de 2025: nos divertimos muito; local agradável."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Os interiores mostram pisos e forros aparentemente íntegros e organização básica. Na fachada e paredes da varanda há escurecimento e manchas aparentes, sem base para diagnosticar infiltração ou mofo. A limpeza recebeu avaliação agregada favorável, mas os comentários não descrevem higiene específica.",
+      "pontos_positivos": [
+        "Pisos e forro internos aparentemente bem conservados",
+        "Avaliação de limpeza favorável na plataforma"
+      ],
+      "pontos_negativos": [
+        "Manchas e marcas de desgaste aparente em alvenaria externa"
+      ],
+      "evidencias": [
+        "Galeria: fachada com manchas escuras, varanda com alvenaria aparente; cozinha e quartos com piso e forro íntegros à vista.",
+        "Texto complementar: limpeza 4,5/5 em quatro avaliações; comentários sem queixas específicas de higiene."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Os quatro relatos são favoráveis, incluindo confirmação de que tudo ocorreu como esperado e elogio ao serviço. A anfitriã responde em até um dia segundo o anúncio; não há divergência de entrega relatada. A amostra é pequena e predominantemente de estadias curtas, sem evidência robusta de execução para grupos maiores.",
+      "pontos_positivos": [
+        "Relato explícito de correspondência ao esperado",
+        "Elogio ao serviço e equipamento",
+        "Histórico de quatro avaliações positivas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentário de janeiro de 2026: tudo como esperado.",
+        "Comentário de dezembro de 2025: excelente serviço e casa equipada.",
+        "Outros comentários: boa e local agradável.",
+        "Texto complementar: taxa de resposta 83%, até um dia; exatidão 4,5/5 e comunicação 4,8/5."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Fachada e área gramada",
+      "Varanda coberta",
+      "Área de churrasqueira e bancada",
+      "Dois dormitórios aparentes",
+      "Cozinha",
+      "Divisórias de área externa"
+    ],
+    "observacoes": [
+      "Varanda longa com churrasqueira e balcão, pouca mobília visível para reunião.",
+      "Cozinha com geladeira, fogão e superfícies de apoio.",
+      "Dois quartos com camas próximas entre si; fachada com manchas superficiais aparentes.",
+      "Carro fotografado sobre área gramada junto à fachada, sem prova de vaga pertencente à locação."
+    ],
+    "limitacoes": [
+      "Não há fotos dos banheiros completos, nem visão conclusiva de sala de estar, estacionamento ou todas as camas.",
+      "Não é possível confirmar dimensões de camas, condições térmicas, fornecimento de água quente ou origem de manchas externas."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa básica de praia com varanda de churrasqueira ampla e cozinha funcional, apoiada por relatos positivos, mas com limitações de descanso e estrutura pouco documentada.",
+    "experiencia_esperada": "O grupo pode aproveitar o espaço coberto para churrasco e refeições se houver mobiliário suficiente. Dois quartos exigirão compartilhamento e ainda não se sabe a facilidade real de ir à praia.",
+    "principais_pontos_positivos": [
+      "Varanda coberta e churrasqueira",
+      "Cozinha com equipamentos visíveis",
+      "Relatos de entrega e atendimento favoráveis"
+    ],
+    "principais_pontos_negativos": [
+      "Apenas dois quartos",
+      "Água quente e itens básicos não incluídos na listagem",
+      "Poucos assentos coletivos demonstrados"
+    ],
+    "diferenciais": [
+      "Varanda comprida com bancada e churrasqueira"
+    ],
+    "divergencias": [
+      "Cabeçalho quinze hóspedes versus oito no campo normalizado, sem impedir oito; provável confusão com ocupação pesquisada."
+    ],
+    "pendencias": [
+      "Confirmar distância e acesso à praia, duas vagas, camas, ventilação, banheiros, água quente e assentos para oito. Verificar regras e total discriminado."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

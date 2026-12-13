@@ -1,0 +1,184 @@
+{
+  "airbnb_id": "1323286662906981238",
+  "titulo": "Apartamento 42 na Praia da Enseada",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Quadro de reserva exibe total de R$ 2860.00 para oito hóspedes, de 06/02/2027 a 09/02/2027, três noites, com botão Reservar habilitado. Dentro do teto de R$ 3.600.",
+      "Cabeçalho permite nove hóspedes; consulta de oito aceita.",
+      "Uma vaga coberta gratuita; segundo carro precisa de solução externa ainda não confirmada.",
+      "Check-in depois das 15h, checkout antes das 11h, self check-in. Enxoval não fornecido. Cancelamento gratuito antes de 05/02."
+    ],
+    "pendencias": [
+      "Detalhamento das taxas não capturado; verificar o total no fechamento da reserva, sem cobrança adicional obrigatória identificada na captura.",
+      "Consultar regras integrais e disponibilidade atual antes de reservar.",
+      "Verificar alternativa de estacionamento para o segundo carro."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2860,
+    "por_pessoa_brl": 357.5,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 9,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A distância declarada de 80 m do mar favorece retornos rápidos ao imóvel, e a proximidade informada de mercado, restaurante e farmácia atende à rotina. Há ainda outras praias a distâncias caminháveis segundo o destaque, compondo localização especialmente conveniente.",
+      "pontos_positivos": [
+        "Uma quadra do mar",
+        "Mercado, restaurante e farmácia próximos",
+        "Alternativas de praia a pé"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: 80 m do mar, próximo a mercado, restaurante e farmácia.",
+        "Destaques: Prainha a cerca de 10 min e Praia Grande a cerca de 15 min a pé.",
+        "Galeria: vistas do entorno a partir da sacada."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Dois quartos de casal e um com treliche permitem sete pessoas em camas fixas, exigindo para oito o colchão de casal adicional ou sofá-cama. Isso é administrável, mas implica ocupação densa do terceiro quarto ou uso da sala. Um quarto climatizado e dois ventilados ajudam no descanso.",
+      "pontos_positivos": [
+        "Três quartos",
+        "Ar-condicionado em um quarto, ventiladores nos demais"
+      ],
+      "pontos_negativos": [
+        "Oitavo hóspede depende de lugar adicional além das camas fixas descritas",
+        "Enxoval não fornecido"
+      ],
+      "evidencias": [
+        "Descrição: dois quartos de casal, treliche e colchão de casal no terceiro, sofá-cama na sala.",
+        "Galeria: quartos com camas, cortinas e aparelho de ar-condicionado visível; treliche não claramente identificável."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha possui geladeira, fogão aparente, armários, bancada e recursos básicos declarados, com espaço de circulação razoável. Um banheiro para oito e apenas uma vaga para dois carros geram gargalos. Lavadora e acesso eletrônico ajudam; Wi-Fi e água quente constam como não oferecidos.",
+      "pontos_positivos": [
+        "Cozinha com recursos básicos",
+        "Lavadora e acesso por senha",
+        "Uma vaga coberta numerada"
+      ],
+      "pontos_negativos": [
+        "Um banheiro para oito",
+        "Segunda vaga não incluída",
+        "Wi-Fi e água quente não oferecidos"
+      ],
+      "evidencias": [
+        "Descrição: louças básicas, micro-ondas, geladeira, lavadora, uma vaga coberta e sem Wi-Fi.",
+        "Texto complementar: um banheiro, água quente indisponível, self check-in.",
+        "Galeria: cozinha, lavanderia/sacada de serviço e banheiro."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A sacada com vista aberta e churrasqueira portátil possibilita momentos de lazer, mas tem dois assentos declarados e a sala mostra um sofá de tamanho doméstico. A mesa de seis exige acomodar parte do grupo de outra forma. Se o sofá-cama for escolhido, a sala perde disponibilidade para convivência noturna; é consequência distinta e evitável com outro arranjo.",
+      "pontos_positivos": [
+        "Sacada com vista e churrasqueira portátil",
+        "Sala com TV",
+        "Mesa de jantar de seis lugares"
+      ],
+      "pontos_negativos": [
+        "Assentos e mesa insuficientes para reunir oito confortavelmente"
+      ],
+      "evidencias": [
+        "Descrição: mesa de seis, duas poltronas na sacada e sofá-cama na sala.",
+        "Galeria: sacada comprida, cadeiras e vista do entorno, sala de TV com sofá."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O apartamento mostra pisos, paredes, cozinha e banheiro aparentemente bem cuidados, sem sinais evidentes de problemas graves nas fotos. Um hóspede de janeiro de 2026 elogia explicitamente a limpeza, corroborando a aparência, embora seja um relato único.",
+      "pontos_positivos": [
+        "Ambientes visualmente bem cuidados",
+        "Relato explícito de limpeza"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: pisos de madeira e cerâmica, paredes e instalações em aparência satisfatória.",
+        "Comentário de janeiro de 2026: lugar simples, aconchegante e limpo."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A descrição informa limitações concretas, acesso, enxoval, Wi-Fi e vaga, e o comentário disponível relata anfitrião atencioso e prestativo. O histórico geral do anfitrião é amplo, mas a taxa de resposta de 70% e a única avaliação desta unidade limitam a segurança da conclusão; convém esclarecer a disposição de camas não demonstrada na galeria.",
+      "pontos_positivos": [
+        "Descrição transparente de limitações e acesso",
+        "Relato favorável de atendimento",
+        "Histórico geral de oito anos e 118 avaliações"
+      ],
+      "pontos_negativos": [
+        "Taxa de resposta de 70%"
+      ],
+      "evidencias": [
+        "Comentário de janeiro de 2026: anfitrião atencioso e prestativo.",
+        "Texto complementar: anfitrião com 118 avaliações, média 4,6, oito anos; responde em até um dia, 70%.",
+        "Descrição: entrada eletrônica, vaga numerada e ausência de Wi-Fi e enxoval."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Fachada do edifício",
+      "Sala de TV",
+      "Dormitórios",
+      "Cozinha",
+      "Sacadas",
+      "Lavanderia",
+      "Banheiro",
+      "Corredor e entrada"
+    ],
+    "observacoes": [
+      "Sacada de vista aberta e assentos pontuais; sala com sofá e TV.",
+      "Cozinha com circulação visível e área de serviço separada.",
+      "Quartos simples com cortinas; ar-condicionado em um deles."
+    ],
+    "limitacoes": [
+      "Mosaico estreito e fotos sem rótulos de ambientes; não confirma treliche nem todas as camas adicionais.",
+      "Garagem e elevador não são verificáveis nas imagens."
+    ]
+  },
+  "parecer": {
+    "resumo": "Apartamento bem localizado e aparentemente cuidado, com limitações de uso coletivo e logística dos dois carros.",
+    "experiencia_esperada": "Muito conveniente para passar o dia alternando praia e apartamento, mas a mesa, a sala e o banheiro impõem concessões ao grupo durante permanências longas.",
+    "principais_pontos_positivos": [
+      "Praia a 80 m e serviços próximos",
+      "Sacada com vista",
+      "Relato de limpeza e atendimento"
+    ],
+    "principais_pontos_negativos": [
+      "Um banheiro e uma vaga",
+      "Mesa de seis lugares",
+      "Arranjo adicional de dormir para o oitavo hóspede"
+    ],
+    "diferenciais": [
+      "Acesso eletrônico e localização próxima a diferentes praias"
+    ],
+    "divergencias": [
+      "Cabeçalho permite nove hóspedes; campo normalizado registra oito da consulta.",
+      "Treliche descrita não identificada com clareza nas fotos, sem comprovação de ausência."
+    ],
+    "pendencias": [
+      "Confirmar lugar de dormir adicional e disposição da treliche.",
+      "Providenciar estacionamento do segundo carro e verificar elevador/escadas.",
+      "Confirmar água quente e regras do condomínio."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

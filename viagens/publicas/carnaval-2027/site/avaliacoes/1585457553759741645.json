@@ -1,0 +1,183 @@
+{
+  "airbnb_id": "1585457553759741645",
+  "titulo": "Casa de praia",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta habilitada para oito, três noites nas datas e total exibido R$ 2.900, dentro do teto.",
+      "Cabeçalho permite nove hóspedes; oito constam da consulta. A adequação do arranjo de camas precisa ser verificada, sem proibição confirmada de oito.",
+      "Estacionamento gratuito anunciado sem número de vagas.",
+      "Check-in das 13h às 18h e checkout antes de 15h; cancelamento gratuito antes de 05/02."
+    ],
+    "pendencias": [
+      "Confirmar lugares de dormir para oito, vagas para dois carros, regras integrais e detalhamento do total; nenhuma taxa extra específica identificada."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2900,
+    "por_pessoa_brl": 362.5,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "A identificação de São Francisco do Sul não permite avaliar a conveniência específica da praia, abastecimento ou passeios. Não há distância ou caminho documentado até a praia nem informações sobre serviços próximos do imóvel. A localização costeira do município, isoladamente, não sustenta uma nota. ",
+      "pontos_positivos": [],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: São Francisco do Sul, Santa Catarina.",
+        "Descrição: acomodação tranquila, sem localização específica ou evidências do entorno.",
+        "Galeria: áreas internas e quintal, sem percurso até a praia."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Há três quartos, mas as três camas de casal declaradas acomodam seis pessoas. A imagem de um quarto mostra superfície inferior adicional semelhante a cama auxiliar, cuja capacidade não está documentada. Não é possível demonstrar oito lugares adequados sem arranjo extra; a sala tem ar-condicionado visível, sem confirmação de climatização dos dormitórios.",
+      "pontos_positivos": [
+        "Três quartos separados",
+        "Camas de casal convencionais",
+        "Ventilador portátil visível em um quarto"
+      ],
+      "pontos_negativos": [
+        "Camas declaradas sustentam apenas seis lugares",
+        "Quartos aparentam espaço limitado para adicionar colchões"
+      ],
+      "evidencias": [
+        "Texto complementar: três quartos com uma cama de casal cada, capacidade anunciada de nove.",
+        "Galeria: cama auxiliar azul aparente ao lado de cama branca em um quarto; cama vermelha e ventilador em outro; split na sala."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha tem bancada ampla, geladeira grande e superfícies úteis para cozinhar em grupo. Um banheiro com box e outro sanitário simples fotografado oferecem alguma divisão de uso, mas não está claro se ambos permitem banho completo. A lavadora, Wi-Fi e estacionamento são declarados; a água quente está listada como indisponível.",
+      "pontos_positivos": [
+        "Cozinha com bancada e equipamentos",
+        "Dois banheiros anunciados",
+        "Lavadora e Wi-Fi",
+        "Estacionamento gratuito no local"
+      ],
+      "pontos_negativos": [
+        "Água quente não oferecida",
+        "Segundo sanitário apresenta acabamento simples e banho não demonstrado"
+      ],
+      "evidencias": [
+        "Galeria: cozinha com bancada em L, geladeira, banheiro com box e outro sanitário com vaso.",
+        "Comodidades: micro-ondas, forno, itens de cozinha, máquina de lavar e estacionamento; água quente indisponível.",
+        "Cabeçalho: dois banheiros."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Piscina de fibra em quintal murado e churrasqueira com bancada extensa tornam o imóvel interessante para permanecer entre idas à praia. Há sala climatizada e mesa interna, mas sofá e área de jantar não demonstram conforto simultâneo para oito; o entorno imediato da piscina tem brita e pouca área de estar equipada visível.",
+      "pontos_positivos": [
+        "Piscina no quintal",
+        "Churrasqueira com bancada coberta",
+        "Sala climatizada e TV",
+        "Área de jantar externa anunciada"
+      ],
+      "pontos_negativos": [
+        "Assentos internos aparentemente insuficientes para oito juntos",
+        "Área da piscina com pouca estrutura de assentos e sombra visível"
+      ],
+      "evidencias": [
+        "Galeria: piscina de fibra, pátio murado com brita, churrasqueira sob cobertura, sofá e TV, mesa interna.",
+        "Comodidades: piscina, churrasqueira e área de jantar externa."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A cozinha e o banheiro principal têm superfícies aparentemente cuidadas, e a piscina parece visualmente utilizável. O segundo sanitário e partes do quintal apresentam acabamento bruto ou incompleto, ressalvas de conservação aparente sem evidência de sujeira grave ou falha funcional.",
+      "pontos_positivos": [
+        "Cozinha e banheiro principal de aparência íntegra",
+        "Piscina com água visualmente clara"
+      ],
+      "pontos_negativos": [
+        "Segundo sanitário e muros do quintal com acabamento bruto visível"
+      ],
+      "evidencias": [
+        "Galeria: bancada preta, revestimentos claros, banheiro principal com box; sanitário secundário com paredes de acabamento bruto e cobertura aparente; quintal em brita.",
+        "Texto complementar: sem avaliações próprias."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A galeria sustenta a existência da cozinha, piscina e churrasqueira, e a anfitriã informa resposta geralmente rápida. A descrição muito genérica e a capacidade anunciada de nove sem explicação dos lugares além das três camas de casal deixam uma lacuna material sobre o que será entregue para oito. Não há demonstração de falha de reserva ou engano deliberado.",
+      "pontos_positivos": [
+        "Galeria confirma recursos centrais",
+        "Resposta anunciada em até uma hora"
+      ],
+      "pontos_negativos": [
+        "Arranjo dos lugares adicionais não explicado apesar da capacidade anunciada",
+        "Descrição pouco específica"
+      ],
+      "evidencias": [
+        "Texto complementar: nove hóspedes, três camas de casal, sem avaliações; anfitriã com taxa de resposta de 83% e prazo de até uma hora.",
+        "Descrição integral genérica; galeria mostra uma possível cama auxiliar, sem esclarecer todas as vagas."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Cozinha",
+      "Sala com TV",
+      "Área de jantar",
+      "Três quartos aparentes",
+      "Banheiro com box",
+      "Sanitário secundário",
+      "Área de churrasqueira",
+      "Piscina",
+      "Quintal murado"
+    ],
+    "observacoes": [
+      "A bancada de cozinha e a churrasqueira permitem preparo e uso social em espaços distintos.",
+      "Piscina ocupa área externa murada, com brita ao redor.",
+      "Uma superfície auxiliar azul parece existir em um quarto, sem confirmação de capacidade.",
+      "Banheiro interno e sanitário secundário têm acabamento bastante diferente."
+    ],
+    "limitacoes": [
+      "Não há fotografia clara da entrada de carros ou da rua.",
+      "Não se confirma se o sanitário secundário possui chuveiro.",
+      "Não é possível comprovar exclusividade da piscina, todas as camas ou climatização de quartos."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa com piscina e churrasqueira atraentes para a permanência, mas com arranjo de descanso incompleto para oito nas informações disponíveis.",
+    "experiencia_esperada": "A convivência tende a ocorrer entre cozinha, churrasqueira e piscina. É necessário esclarecer a solução de descanso para os dois hóspedes não contemplados pelas camas de casal declaradas e a logística de praia.",
+    "principais_pontos_positivos": [
+      "Piscina e churrasqueira",
+      "Cozinha com bancada ampla",
+      "Três quartos separados",
+      "Sala com ar-condicionado visível"
+    ],
+    "principais_pontos_negativos": [
+      "Apenas seis lugares em camas de casal declarados",
+      "Segundo banheiro pouco esclarecido",
+      "Assentos coletivos limitados"
+    ],
+    "diferenciais": [
+      "Área de piscina murada e bancada coberta de churrasqueira"
+    ],
+    "divergencias": [
+      "Cabeçalho anuncia nove hóspedes, campo normalizado indica oito (ocupação consultada), mas distribuição declarada tem apenas seis lugares. A galeria sugere uma cama auxiliar sem resolver a capacidade total."
+    ],
+    "pendencias": [
+      "Confirmar oito lugares de dormir, distância e trajeto à praia, mercados, duas vagas, segundo chuveiro, água quente, climatização dos quartos, exclusividade da piscina e regras completas."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

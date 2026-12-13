@@ -1,0 +1,184 @@
+{
+  "airbnb_id": "726103168169225187",
+  "titulo": "Sobrado 1 quadra do mar. Acomoda até 10 pessoas.",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Quadro de reserva: total de R$ 2400.00 para oito hóspedes, de 06/02 a 09/02/2027, com botão Reservar exibido; abaixo do teto de R$ 3.600. Nenhuma taxa adicional quantificada na captura.",
+      "Cabeçalho do texto complementar permite dez hóspedes; o campo normalizado registra oito, ambos suficientes para a consulta.",
+      "Estacionamento gratuito no local; quantidade não informada.",
+      "Cancelamento gratuito antes de 05/02, reembolso parcial antes do check-in. Checkout rápido mencionado, horários não capturados."
+    ],
+    "pendencias": [
+      "Confirmar horários, duas vagas e regras completas.",
+      "Confirmar praia acessível a pé e distância efetiva.",
+      "Conferir detalhamento do total e regras integrais antes de contratar; disponibilidade registrada somente na captura."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2400,
+    "por_pessoa_brl": 300,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O título promete uma quadra do mar, enquanto o destaque identifica a praia mais próxima a cerca de 30 minutos a pé. A diferença é material para idas e voltas e não se sabe se existe acesso à praia em uma quadra. Guaratuba está confirmada, mas comércio e serviços não foram detalhados. A nota é uma leitura provisória da possibilidade de acesso, não uma média das distâncias.",
+      "pontos_positivos": [
+        "Proximidade do litoral declarada",
+        "Entorno residencial visível"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Título: uma quadra do mar.",
+        "Destaques: praia da Barra do Saí-Mirim mais próxima, cerca de 30 minutos a pé.",
+        "Galeria: rua e terrenos residenciais; texto complementar: Guaratuba."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Quatro quartos anunciados e três camas de casal mais dois beliches permitem acomodar oito em leitos fixos sem usar colchões extras necessariamente. As fotos mostram dormitórios com janelas e camas convencionais, mas alguns são estreitos e não há comprovação de ventilação eficaz no verão. A distribuição por quarto está agrupada num único rótulo.",
+      "pontos_positivos": [
+        "Quatro quartos anunciados",
+        "Leitos fixos suficientes pela distribuição declarada",
+        "Janelas nos dormitórios fotografados"
+      ],
+      "pontos_negativos": [
+        "Beliches e circulação apertada em alguns quartos",
+        "Ar-condicionado não oferecido"
+      ],
+      "evidencias": [
+        "Texto complementar: quatro quartos, três camas de casal, dois beliches e dois colchões extras.",
+        "Galeria: quartos com camas e beliche, janelas com venezianas.",
+        "Comodidades: ar-condicionado indisponível."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os 2,5 banheiros e o estacionamento anunciado favorecem a logística, mas a cozinha fotografada parece estreita, com pouca superfície de trabalho claramente demonstrada. Não há detalhamento dos utensílios; água quente e lavadora constam como indisponíveis. Escadas e corredores exigem deslocamentos internos.",
+      "pontos_positivos": [
+        "2,5 banheiros anunciados",
+        "Wi-Fi, cozinha e estacionamento gratuito"
+      ],
+      "pontos_negativos": [
+        "Cozinha aparentemente estreita",
+        "Água quente e lavadora não oferecidas",
+        "Circulação por escadas"
+      ],
+      "evidencias": [
+        "Galeria: cozinha em corredor, refrigerador, pia, escadaria e banheiros.",
+        "Texto complementar: 2,5 banheiros.",
+        "Comodidades: cozinha, Wi-Fi, estacionamento; água quente e máquina de lavar indisponíveis."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Varandas cobertas, rede, espaço aberto e churrasqueira anunciada permitem passar tempo fora dos quartos. A sala tem sofá e cadeiras plásticas, mas a disposição e a largura das varandas não demonstram reunião confortável dos oito nem mesa coletiva ampla. Em chuva há abrigo, embora parte da circulação seja estreita.",
+      "pontos_positivos": [
+        "Varandas cobertas e rede",
+        "Churrasqueira e TV declaradas",
+        "Área gramada visível"
+      ],
+      "pontos_negativos": [
+        "Sala pequena, assentos sociais básicos",
+        "Varandas estreitas e mesa pequena nas imagens"
+      ],
+      "evidencias": [
+        "Galeria: sofá e cadeiras empilhadas, varandas com rede e mesas pequenas, área gramada.",
+        "Comodidades: churrasqueira e TV."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Revestimentos cerâmicos e alvenaria aparente parecem utilizáveis. Há mobiliário e peças sanitárias com aspecto de uso, e camas com apresentação irregular; não se confirma mofo ou sujeira grave. A rusticidade não é, por si, falta de cuidado.",
+      "pontos_positivos": [
+        "Pisos revestidos e estrutura aparentemente íntegra"
+      ],
+      "pontos_negativos": [
+        "Sinais visuais moderados de uso em móveis e acabamentos"
+      ],
+      "evidencias": [
+        "Galeria: sofá com marcas aparentes, móveis de madeira usados, banheiros simples e pisos cerâmicos.",
+        "Texto complementar: sem avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A informação operacional é sucinta e há divergência material entre o título e o destaque sobre a praia. A taxa de resposta de 25% e prazo de dias ou mais são ressalvas concretas para combinar chegada e resolver dúvidas. Não há relatos de falha de entrega; a ausência de histórico não é a razão da nota.",
+      "pontos_positivos": [
+        "Fotos mostram ambientes variados e são compatíveis com uma casa de dois níveis",
+        "Quatro anos de hospedagem declarados"
+      ],
+      "pontos_negativos": [
+        "Taxa de resposta de 25% e demora de dias ou mais",
+        "Referências conflitantes ao acesso à praia"
+      ],
+      "evidencias": [
+        "Texto complementar: 25% de resposta, em alguns dias ou mais; sem avaliações.",
+        "Título: uma quadra do mar; destaque: praia mais próxima a 30 minutos a pé."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala",
+      "Quartos",
+      "Cozinha",
+      "Banheiros",
+      "Varandas",
+      "Escada",
+      "Área gramada"
+    ],
+    "observacoes": [
+      "Varandas com rede e cadeiras dão alternativas ao interior.",
+      "Cozinha e corredores aparentam estreitos; escadas ligam níveis.",
+      "Quartos com camas e beliche; banheiros simples."
+    ],
+    "limitacoes": [
+      "Metadados programáticos registram zero fotos, mas a captura visual do tour está disponível e foi examinada.",
+      "Não é possível vincular todas as camas a quartos específicos, confirmar vagas ou verificar a churrasqueira com clareza."
+    ]
+  },
+  "parecer": {
+    "resumo": "Sobrado de estrutura simples, com dormitórios e varandas que permitem estadia funcional, mas com ressalvas de cozinha, conforto e comunicação.",
+    "experiencia_esperada": "O grupo pode se dividir entre varandas e sala para descansar; refeições coletivas e confirmação dos detalhes de chegada merecem planejamento.",
+    "principais_pontos_positivos": [
+      "Quatro quartos e 2,5 banheiros anunciados",
+      "Varandas cobertas",
+      "Churrasqueira e estacionamento anunciados"
+    ],
+    "principais_pontos_negativos": [
+      "Cozinha estreita",
+      "Água quente não oferecida",
+      "Comunicação historicamente lenta",
+      "Espaços sociais compactos"
+    ],
+    "diferenciais": [
+      "Varandas com rede"
+    ],
+    "divergencias": [
+      "Título de uma quadra do mar versus destaque de 30 minutos a pé até a praia mais próxima; não resolvido.",
+      "Capacidade normalizada de oito versus dez anunciados; ambas atendem a consulta.",
+      "Metadados de fotos vazios apesar da galeria visível."
+    ],
+    "pendencias": [
+      "Confirmar acesso à praia, distribuição dos leitos, ventilação dos quartos, utensílios, água quente, roupas de cama, duas vagas, churrasqueira e horários."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

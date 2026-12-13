@@ -1,0 +1,186 @@
+{
+  "airbnb_id": "1764644710756035841",
+  "titulo": "Sobrado",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Texto complementar e quadro de reserva: oferta com botão Reservar para 06/02/2027 a 09/02/2027, três noites e oito hóspedes; total exibido de R$ 1950.00 dentro do teto de R$ 3.600.",
+      "Capacidade anunciada no cabeçalho do texto complementar: 8 hóspedes; a consulta para oito é aceita.",
+      "Estacionamento gratuito no local; imagem mostra um carro na frente, sem confirmar disponibilidade de duas vagas.",
+      "Check-in após 15h; checkout antes das 16h, permitindo saída mais tarde dentro do horário divulgado.",
+      "Cancelamento gratuito antes de 7 de janeiro. Se você cancelar antes de 30 de janeiro, receberá um reembolso parcial.",
+      "Não foi identificada regra capturada incompatível com a convivência normal dos oito hóspedes."
+    ],
+    "pendencias": [
+      "Conferir disponibilidade e total na reserva efetiva; a captura não garante oferta atual. O total exibido não tem discriminação das taxas, e não há cobrança adicional obrigatória identificada nos anexos.",
+      "Consultar regras integrais não capturadas e condições de fornecimento de itens básicos de cama e banho.",
+      "Confirmar duas vagas e organização dos colchões."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1950,
+    "por_pessoa_brl": 243.75,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A praia de Guaratuba aparece a cerca de 25 minutos a pé, tornando retornos frequentes menos convenientes e favorecendo o uso dos carros. Mercados e farmácias próximos e tranquilidade são declarados, mas sem trajetos ou distâncias específicas.",
+      "pontos_positivos": [
+        "Mercados e farmácias próximos segundo a descrição",
+        "Acesso à praia anunciado"
+      ],
+      "pontos_negativos": [
+        "Caminhada de cerca de 25 minutos até a Praia de Guaratuba, conforme destaque"
+      ],
+      "evidencias": [
+        "Descrição integral: região tranquila, próxima a praia, mercados e farmácias.",
+        "Destaque do anúncio: Praia de Guaratuba a cerca de 25 minutos a pé.",
+        "Texto complementar: Guaratuba, Paraná."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os dois quartos acomodam seis pessoas em duas camas de casal e um beliche; para oito serão necessários pelo menos dois dos colchões extras. Há ar-condicionado em um quarto e ventilador de teto em outro nas fotos, mas falta confirmar a distribuição dos colchões e se uma sala será usada para dormir.",
+      "pontos_positivos": [
+        "Dois dormitórios com camas fixas",
+        "Ar-condicionado e ventilador de teto visíveis",
+        "Três colchões de solteiro declarados"
+      ],
+      "pontos_negativos": [
+        "Necessidade de colchões extras para ao menos dois hóspedes",
+        "Concentração de hóspedes em apenas dois quartos"
+      ],
+      "evidencias": [
+        "Descrição integral: dois quartos, duas camas de casal, um beliche e três colchões de solteiro.",
+        "Galeria: quarto com cama de casal e ar-condicionado; outro com cama, beliche e ventilador de teto."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha térrea e a área superior equipada com pia e fogão favorecem o preparo de refeições, e há dois banheiros anunciados, máquina de lavar e Wi-Fi. A escada longa e estreita torna o transporte de alimentos e objetos entre os pavimentos menos prático. Estacionamento gratuito existe, mas duas vagas não estão confirmadas.",
+      "pontos_positivos": [
+        "Cozinha e apoio de preparo no pavimento superior",
+        "Dois banheiros anunciados, água quente e máquina de lavar",
+        "Wi-Fi e estacionamento gratuito"
+      ],
+      "pontos_negativos": [
+        "Escada estreita entre os pavimentos"
+      ],
+      "evidencias": [
+        "Descrição: sala superior com pia, fogão e banheiro; um quarto suíte.",
+        "Cabeçalho: dois banheiros.",
+        "Galeria: escada com corrimão, cozinha térrea e bancada superior.",
+        "Comodidades: água quente, máquina de lavar, Wi-Fi e estacionamento."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Duas salas, especialmente a superior ampla e integrada à churrasqueira, oferecem alternativas de reunião e descanso. O sofá em L, mesa, TV e aberturas para varanda tornam o andar superior versátil mesmo com chuva; a sala térrea permite separar atividades. A quantidade exata de lugares à mesa e o eventual uso de uma sala como dormitório ainda precisam ser esclarecidos.",
+      "pontos_positivos": [
+        "Sala superior ampla com churrasqueira, mesa e sofá em L",
+        "Duas áreas sociais separadas",
+        "Varanda e grandes aberturas para iluminação e ventilação",
+        "TV e possibilidade de lazer abrigado"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral: duas salas, área superior com churrasqueira.",
+        "Galeria: sala superior com telhado aparente, sofá em L, mesa, TV e acesso à varanda; sala térrea com sofás."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Os ambientes fotografados apresentam bancadas e móveis aparentemente íntegros, revestimentos em condições satisfatórias e organização geral favorável. O telhado aparente não indica por si só problema de conservação. A avaliação é visual, sem confirmação independente da limpeza.",
+      "pontos_positivos": [
+        "Ambientes aparentemente bem cuidados",
+        "Bancadas, pisos e mobiliário em estado visual satisfatório"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: cozinhas com armários, sala com sofás, quarto arrumado e banheiro revestido.",
+        "Texto complementar: ainda sem avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A descrição das duas salas, da churrasqueira e dos dormitórios é coerente com as imagens. A taxa de resposta de 67% e o prazo de até um dia são ressalvas concretas para a facilidade de comunicação, embora não comprovem falhas de hospedagem. Não há comentários de entrega, e a configuração sanitária precisa ser esclarecida.",
+      "pontos_positivos": [
+        "Descrição central corroborada por imagens",
+        "Horários de entrada e saída explicitados"
+      ],
+      "pontos_negativos": [
+        "Indicador de resposta de 67% e prazo de até um dia"
+      ],
+      "evidencias": [
+        "Texto complementar: anfitrião há três meses, taxa de resposta 67%, responde em até um dia, sem avaliações.",
+        "Descrição integral e galeria: duas salas, cozinha e área superior de convivência.",
+        "Descrição menciona suíte e banheiro superior; cabeçalho informa dois banheiros."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Fachada e acesso de veículos",
+      "Cozinha térrea",
+      "Sala térrea",
+      "Dois quartos",
+      "Escada",
+      "Sala superior com cozinha e churrasqueira",
+      "Varanda superior",
+      "Banheiro fotografado"
+    ],
+    "observacoes": [
+      "A sala superior é ampla e integra áreas de estar e refeições.",
+      "A escada estreita conecta as áreas sociais e torna a circulação entre andares menos imediata.",
+      "Os dormitórios têm recursos distintos de climatização visíveis."
+    ],
+    "limitacoes": [
+      "Não se identifica com segurança a configuração dos dois banheiros nem a posição dos colchões extras.",
+      "A foto da frente com um carro não confirma duas vagas privativas.",
+      "Sem comentários sobre entrega e higiene."
+    ]
+  },
+  "parecer": {
+    "resumo": "Sobrado com áreas sociais versáteis e bem configuradas para permanecer no imóvel, mas descanso dependente de colchões adicionais.",
+    "experiencia_esperada": "A sala superior favorece refeições e conversas prolongadas; a praia exige deslocamento mais longo e os dois dormitórios pedem arranjo de camas.",
+    "principais_pontos_positivos": [
+      "Duas salas e churrasqueira integrada",
+      "Dois banheiros declarados",
+      "Cozinha e lavanderia"
+    ],
+    "principais_pontos_negativos": [
+      "Colchões extras necessários",
+      "Praia a cerca de 25 minutos a pé",
+      "Escada entre os pavimentos"
+    ],
+    "diferenciais": [
+      "Área social superior ampla com varanda",
+      "Checkout antes das 16h"
+    ],
+    "divergencias": [
+      "Descrição menciona uma suíte e banheiro superior, enquanto o cabeçalho informa dois banheiros no total; não há informação suficiente para determinar sua distribuição, sem afirmar contradição numérica."
+    ],
+    "pendencias": [
+      "Confirmar onde serão colocados os colchões extras e se a sala permanecerá disponível à noite.",
+      "Confirmar distribuição dos banheiros, duas vagas e fornecimento de roupa de cama.",
+      "Validar comunicação e acesso com o anfitrião."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

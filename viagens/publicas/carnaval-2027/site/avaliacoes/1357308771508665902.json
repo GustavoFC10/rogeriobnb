@@ -1,0 +1,179 @@
+{
+  "airbnb_id": "1357308771508665902",
+  "titulo": "Casa Mar Azul Matinhos",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Quadro de reserva: total de R$ 2333.00 para oito hóspedes, de 06/02 a 09/02/2027, com botão Reservar exibido; abaixo do teto de R$ 3.600. Nenhuma taxa adicional quantificada na captura.",
+      "Cabeçalho anuncia dez hóspedes, campo normalizado oito; ambos atendem à ocupação.",
+      "Descrição declara uma vaga coberta e duas abertas, sem cobrança; a normalização de vagas registrou divergência, confirmar a configuração.",
+      "Check-in 12h–15h; checkout antes das 12h. Cancelamento gratuito antes de 07/01; parcial antes de 30/01."
+    ],
+    "pendencias": [
+      "Confirmar duas vagas utilizáveis e a disposição das áreas de estacionamento.",
+      "Confirmar roupa de cama e condições de banho.",
+      "Conferir detalhamento do total e regras integrais antes de contratar; disponibilidade registrada somente na captura."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2333,
+    "por_pessoa_brl": 291.625,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Supermercados, farmácia, posto e rodoviária próximos dão praticidade para compras; o comentário corrobora tranquilidade. A descrição menciona centro de Matinhos e Caiobá, mas não fornece distância nem rota para a praia. A conveniência do cotidiano é perceptível, embora a necessidade de carro para o banho de mar permaneça aberta.",
+      "pontos_positivos": [
+        "Comércio e serviços próximos declarados",
+        "Entorno tranquilo corroborado por hóspede"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição e texto complementar: supermercados, farmácia, posto, rodoviária e proximidade ao centro/Caiobá.",
+        "Comentário de janeiro de 2026: local tranquilo."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três quartos com camas king, queen e casal, além de solteiro e colchão extra, acomodam oito em camas fixas sem converter a sala. Há ventiladores declarados em todos os quartos, alguns visíveis, e janelas com cortinas. Quatro pessoas podem dividir o quarto maior, mas a distribuição é flexível; conforto térmico em fevereiro não foi corroborado.",
+      "pontos_positivos": [
+        "Três dormitórios com leitos de casal grandes",
+        "Ventiladores nos quartos e blackout declarados",
+        "Capacidade em camas fixas suficiente"
+      ],
+      "pontos_negativos": [
+        "Ar-condicionado não oferecido"
+      ],
+      "evidencias": [
+        "Descrição: quarto 1 king e queen; quarto 2 queen; quarto 3 casal, solteiro e colchão extra.",
+        "Galeria: quarto 1 com duas camas, quartos 2 e 3 com camas e janelas.",
+        "Comodidades: ventiladores e cortinas blackout."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha aberta, geladeira, fogão, utensílios e bancada gourmet oferecem apoio ao preparo de refeições. A ducha externa ajuda no retorno da praia, e a descrição oferece vagas suficientes. O banheiro único exige revezamento e a lista não oferece água quente, lavadora ou itens básicos; a contagem de vagas precisa de confirmação.",
+      "pontos_positivos": [
+        "Cozinha equipada com apoio de pia e bancada gourmet",
+        "Ducha externa e Wi-Fi",
+        "Uma vaga coberta e duas abertas descritas"
+      ],
+      "pontos_negativos": [
+        "Banheiro único",
+        "Água quente e lavadora indicadas como indisponíveis"
+      ],
+      "evidencias": [
+        "Descrição: fogão, geladeira, utensílios, pia, bancada, garagem coberta para um carro e aberta para dois.",
+        "Galeria: cozinha e jantar, banheiro com box, churrasqueira com bancada e refrigerador.",
+        "Comodidades: ducha externa, água quente e lavadora indisponíveis; divergência de normalização das vagas."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Sala com sofá grande, outros assentos, jantar integrado e área gourmet coberta com mesa, bancos e churrasqueira oferecem alternativas complementares para oito amigos, inclusive em chuva. A integração facilita refeições prolongadas e conversa; o espaço externo lateral é modesto e a capacidade exata de assentos não está comprovada.",
+      "pontos_positivos": [
+        "Sala com sofá grande e assentos adicionais",
+        "Área gourmet coberta com churrasqueira, bancada e mesa",
+        "Redes, TV e itens de praia declarados",
+        "Integração de sala, cozinha e área gourmet"
+      ],
+      "pontos_negativos": [
+        "Área verde lateral de extensão aparentemente limitada"
+      ],
+      "evidencias": [
+        "Galeria: dois conjuntos de assentos na sala, mesa interna, área coberta com churrasqueira, bancos e mesa.",
+        "Descrição: duas redes, cadeiras de praia e guarda-sol; área gourmet com mesa e cadeiras."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A casa tem superfícies e móveis aparentemente bem mantidos, apesar de mobiliário de estilos variados. O único comentário descreve organização e não há sinal visual inequívoco de problema grave. A amostra é pequena e não permite verificar padrão recorrente de limpeza.",
+      "pontos_positivos": [
+        "Organização corroborada por hóspede",
+        "Revestimentos e instalações aparentam cuidado satisfatório"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: piso, banheiro revestido com box, sala e área gourmet em estado aparentemente satisfatório.",
+        "Comentário de janeiro de 2026: espaço organizado."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A descrição é detalhada quanto aos dormitórios, equipamentos e áreas sociais, e as fotos são coerentes em aspectos centrais. O único relato confirma correspondência ao anúncio e comunicação sem problemas. A inconsistência de vagas está registrada na extração, enquanto o texto é específico; não é evidência de engano.",
+      "pontos_positivos": [
+        "Descrição detalhada e coerente com galeria",
+        "Comentário confirma entrega conforme anunciado e anfitriã atenciosa"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral: dormitórios, garagem, área gourmet e equipamentos.",
+        "Comentário de janeiro de 2026: conforme anunciado, anfitriã atenciosa, comunicação sem problemas.",
+        "Captura: um comentário e divergência no campo normalizado de vagas."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha e jantar",
+      "Três quartos",
+      "Banheiro",
+      "Área gourmet coberta",
+      "Varanda e área externa",
+      "Fachada"
+    ],
+    "observacoes": [
+      "Sala com múltiplos assentos e passagem para jantar.",
+      "Churrasqueira de alvenaria com bancada e área coberta utilizável.",
+      "Quartos com leitos de casal de tamanhos variados e ventilação por janelas e ventiladores declarados."
+    ],
+    "limitacoes": [
+      "Não há confirmação visual inequívoca das três vagas declaradas, da quantidade total de assentos ou de água quente.",
+      "Fotos do tour mostram ambientes, mas não permitem verificar operação dos equipamentos."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa de perfil residencial com boa capacidade de descanso e áreas sociais versáteis, especialmente a churrasqueira coberta.",
+    "experiencia_esperada": "Adequada para cozinhar, conversar e permanecer no imóvel por períodos longos, com revezamento no banheiro e deslocamentos à praia a confirmar.",
+    "principais_pontos_positivos": [
+      "Área gourmet coberta",
+      "Dormitórios com camas grandes",
+      "Comércio próximo",
+      "Ducha externa"
+    ],
+    "principais_pontos_negativos": [
+      "Banheiro único",
+      "Água quente não oferecida",
+      "Lavadora não oferecida"
+    ],
+    "diferenciais": [
+      "Integração das áreas sociais e itens de praia disponíveis"
+    ],
+    "divergencias": [
+      "Normalização de vagas inconsistente; descrição declara uma coberta e duas abertas.",
+      "Capacidade normalizada de oito versus dez no cabeçalho, ambas suficientes.",
+      "Sufixo de interface 'Tradução ativada' removido do título."
+    ],
+    "pendencias": [
+      "Confirmar distância e acesso à praia, duas vagas utilizáveis, água quente, roupa de cama, eficácia dos ventiladores e assentos para oito."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

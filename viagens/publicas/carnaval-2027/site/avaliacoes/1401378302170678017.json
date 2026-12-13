@@ -1,0 +1,185 @@
+{
+  "airbnb_id": "1401378302170678017",
+  "titulo": "Casa grande em Itapoá, SC",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Total exibido de R$ 2970.00 para 8 hóspedes, 06/02/2027 a 09/02/2027, com botão Reservar habilitado; dentro do teto de R$ 3.600. Nenhuma taxa obrigatória adicional identificada na captura; composição do total não discriminada.",
+      "Cabeçalho permite oito hóspedes; casa inteira.",
+      "Até seis veículos segundo descrição e estacionamento gratuito anunciado.",
+      "Cancelamento gratuito antes de 05/02."
+    ],
+    "pendencias": [
+      "Revalidar disponibilidade e total antes da reserva; o detalhamento das taxas e as regras integrais não foram capturados.",
+      "Horários de check-in e checkout não capturados."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2970,
+    "por_pessoa_brl": 371.25,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 5.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "A duas quadras do mar e da rua principal, a localização tem conveniência cotidiana, mas a praia imediatamente próxima é de pedras e, segundo hóspede, não serviu para banho. O grupo precisou dirigir diariamente a outras praias. Isso reduz a espontaneidade das idas e voltas, ainda que dois carros viabilizem a rotina.",
+      "pontos_positivos": [
+        "Rua principal a duas quadras, segundo descrição",
+        "Praias alternativas acessíveis de carro segundo relato"
+      ],
+      "pontos_negativos": [
+        "Praia próxima inadequada ao banho segundo relato",
+        "Deslocamento diário de carro para banho de mar relatado"
+      ],
+      "evidencias": [
+        "Descrição integral: duas quadras do mar e da rua principal.",
+        "Comentário de janeiro de 2026: praia de pedras, deslocamentos diários de carro para a Praia da Rainha.",
+        "Comentário de maio de 2025 elogia a localização."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "As oito camas anunciadas, imagens de diferentes dormitórios e relatos de vários quartos e conforto sustentam uma acomodação adequada. A configuração exata permanece incerta porque o cabeçalho apresenta estúdio, apesar da existência aparente de ambientes de dormir distintos; não há confirmação de ventilação em todos.",
+      "pontos_positivos": [
+        "Várias camas e quartos descritos por hóspedes",
+        "Camas de casal e solteiro aparentes",
+        "Relato favorável de conforto"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: estúdio, 8 camas.",
+        "Galeria: camas em ambientes distintos, incluindo quarto com porta ou abertura para varanda.",
+        "Comentário de janeiro de 2026: vários quartos e camas, estadia confortável.",
+        "Ar-condicionado listado como não oferecido."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Há cozinha anunciada e visualmente equipada, lavanderia, Wi-Fi e estacionamento amplo. Os 2,5 banheiros são promissores, mas o relato de apenas um chuveiro satisfatório cria gargalo concreto para oito. A água quente aparece como não oferecida na lista; a situação efetiva precisa ser esclarecida.",
+      "pontos_positivos": [
+        "Até seis veículos anunciados",
+        "Lavadora e Wi-Fi",
+        "Cozinha e chuveiro externo"
+      ],
+      "pontos_negativos": [
+        "Pressão fraca em parte dos chuveiros relatada",
+        "Escadas na casa"
+      ],
+      "evidencias": [
+        "Descrição: até 6 veículos e chuveiro externo.",
+        "Cabeçalho: 2,5 banheiros.",
+        "Comentário de janeiro de 2026: somente um chuveiro era bom, demais fracos.",
+        "Comodidades: água quente não oferecida.",
+        "Galeria: acesso pavimentado, banheiros e bancada de cozinha."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 9,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Jardim arborizado, redes, varandas e áreas cobertas mobiliadas oferecem alternativas de convivência efetivamente distintas. O grupo consegue alternar entre refeições, descanso ao ar livre e permanência abrigada; hóspedes confirmaram que dias chuvosos foram agradáveis dentro da casa.",
+      "pontos_positivos": [
+        "Jardim amplo com redes e sombra",
+        "Varandas mobiliadas e áreas internas acolhedoras",
+        "Churrasqueira e fogo de chão declarados",
+        "Uso confortável em dias de chuva corroborado"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: gramado, árvores, redes, sofás em varanda coberta, mesa e cadeiras externas.",
+        "Descrição: redário, churrasqueira, fogo de chão, varandas e kit praia.",
+        "Comentários de janeiro de 2026 e maio de 2025 elogiam a permanência mesmo com chuva."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Os espaços aparecem cuidados, com móveis e revestimentos em estado visual satisfatório e jardim mantido. O retorno positivo dos hóspedes reforça a impressão; a resolução limitada impede inspeção fina. A pressão dos chuveiros já foi tratada como questão funcional, sem evidência separada de deterioração.",
+      "pontos_positivos": [
+        "Jardim aparentemente cuidado",
+        "Ambientes mobiliados e organizados",
+        "Avaliações favoráveis de conservação geral, sem reclamação específica de higiene nos relatos"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: jardim verde, varandas organizadas, banheiros revestidos e dormitórios arrumados.",
+        "Texto complementar: limpeza 4,7/5; comentários elogiam a casa e seu funcionamento geral."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os três relatos confirmam a amplitude e a boa experiência, com elogio ao atendimento. A descrição de estúdio não esclarece os dormitórios observados e relatados; a proximidade do mar é verdadeira, mas não explicita a ressalva sobre banho na praia próxima. A confirmação desses pontos melhoraria a transparência, sem evidência de descumprimento de reserva.",
+      "pontos_positivos": [
+        "Relatos confirmam características sociais e amplitude",
+        "Anfitriã e familiar elogiados pelo atendimento"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentários de janeiro de 2026 e maio de 2025: casa espaçosa, agradável e anfitriões atenciosos.",
+        "Cabeçalho: estúdio; relatos: vários quartos.",
+        "Texto complementar: exatidão 4,0/5 e comunicação 5,0/5; descrição não especifica a praia de pedras."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Jardim",
+      "Redário",
+      "Varandas cobertas",
+      "Áreas de estar",
+      "Área de refeições",
+      "Cozinha ou área de preparo",
+      "Banheiros",
+      "Lavabo",
+      "Lavanderia",
+      "Dormitórios",
+      "Entrada de veículos"
+    ],
+    "observacoes": [
+      "Áreas externas sombreadas e espaços cobertos permitem uso em condições climáticas diferentes.",
+      "Vários ambientes decorados com assentos e mobiliário de apoio.",
+      "Banheiros e lavabo aparecem em seções distintas do tour."
+    ],
+    "limitacoes": [
+      "Mosaico de baixa resolução e algumas lacunas cinzas.",
+      "Não é possível confirmar distribuição integral de leitos, capacidade de cada mesa nem pressão dos chuveiros pelas fotos."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa ampla voltada à permanência prolongada, com jardim e espaços abrigados bem aproveitáveis.",
+    "experiencia_esperada": "O grupo tende a desfrutar muito do imóvel, inclusive com chuva, mas deve organizar deslocamentos para praias de banho e eventual fila de chuveiros.",
+    "principais_pontos_positivos": [
+      "Jardim, redes e varandas",
+      "Espaços internos e externos corroborados",
+      "Estacionamento amplo"
+    ],
+    "principais_pontos_negativos": [
+      "Praia próxima de pedras segundo hóspede",
+      "Chuveiros fracos em parte dos banheiros"
+    ],
+    "diferenciais": [
+      "Convivência em ambiente arborizado e alternativas reais para chuva"
+    ],
+    "divergencias": [
+      "Cabeçalho estúdio versus diversos dormitórios relatados e fotografados; não se conhece a origem da classificação."
+    ],
+    "pendencias": [
+      "Confirmar quantidade de quartos, leitos e ventilação.",
+      "Confirmar situação atual dos chuveiros e água quente.",
+      "Confirmar horários de entrada e saída e regras completas."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

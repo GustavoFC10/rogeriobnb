@@ -1,0 +1,175 @@
+{
+  "airbnb_id": "1810896116157318113",
+  "titulo": "Casa balneário Albatroz",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Anúncio capturado: oferta de 06/02/2027 a 09/02/2027 para oito hóspedes, três noites, total de R$ 1712.00, abaixo do teto de R$ 3.600.",
+      "Texto complementar anuncia dez hóspedes; campo estruturado indica oito, ambos suficientes para o grupo.",
+      "Garagem descrita, quantidade e facilidade de vagas para dois carros não informadas.",
+      "Total promocional exibido de R$ 1.712 em vez de R$ 2.140; cancelamento gratuito antes de 05/02/2027."
+    ],
+    "pendencias": [
+      "Confirmar horários de entrada e saída, duas vagas e regras integrais.",
+      "Detalhamento de taxas não capturado, sem taxa adicional conhecida."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1712,
+    "por_pessoa_brl": 214,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O acesso anunciado a pé em cinco minutos permite alternar praia e casa sem mobilizar os carros a cada saída. A fachada em rua pavimentada e o mapa costeiro apoiam essa leitura, mas serviços e percurso efetivo não estão detalhados.",
+      "pontos_positivos": [
+        "Praia próxima a pé",
+        "Rua frontal pavimentada"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Destaques: Praia de Matinhos a cerca de cinco minutos a pé.",
+        "Galeria: mapa esquemático próximo à costa e fachada junto à rua pavimentada."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três quartos e a distribuição de três camas de casal e dois beliches permitem acomodar oito sem depender da sala segundo o anúncio. Há concentração de camas em um quarto; as fotos mostram dormitórios simples, ventilador e cortinas, sem demonstrar todos os beliches ou condições térmicas.",
+      "pontos_positivos": [
+        "Três dormitórios declarados",
+        "Distribuição de camas permite organizar oito sem improviso previsto",
+        "Ventilador visível"
+      ],
+      "pontos_negativos": [
+        "Um quarto concentra até seis lugares, com menor privacidade para seus ocupantes"
+      ],
+      "evidencias": [
+        "Texto complementar: quarto 1 e 3 com cama de casal, quarto 2 com cama de casal e dois beliches.",
+        "Galeria: camas convencionais, ventilador de mesa e cortinas.",
+        "Comodidades: ar-condicionado não oferecido."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A duplicidade de cozinhas e a bancada externa ajudam a dividir o preparo das refeições. Geladeira, fogão e itens básicos são declarados, com Wi-Fi. Um banheiro para oito e água quente listada como não oferecida exigem concessões; a garagem existe segundo a descrição, mas não se conhece sua capacidade.",
+      "pontos_positivos": [
+        "Duas cozinhas e bancada de preparo",
+        "Geladeira, fogão e Wi-Fi",
+        "Garagem declarada"
+      ],
+      "pontos_negativos": [
+        "Um banheiro",
+        "Água quente não oferecida segundo lista de comodidades"
+      ],
+      "evidencias": [
+        "Descrição: duas cozinhas, banheiro e garagem.",
+        "Galeria: cozinha interna e bancada externa com pia.",
+        "Comodidades: refrigerador, fogão a gás, itens básicos de cozinha e Wi-Fi; água quente indisponível."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A varanda coberta comprida e a churrasqueira com balcão proporcionam área de convivência protegida e útil mesmo com chuva. A sala e mesa interna são mais modestas; faltam evidências de assentos para oito reunidos e de conforto da varanda mobiliada.",
+      "pontos_positivos": [
+        "Área coberta com churrasqueira e bancada",
+        "Sala com TV e espaço externo para reunir o grupo"
+      ],
+      "pontos_negativos": [
+        "Poucos assentos externos visíveis; mesa interna aparentemente pequena"
+      ],
+      "evidencias": [
+        "Galeria: varanda ampla coberta com churrasqueira, pia e balcão, sala com TV e sofá, mesa interna pequena.",
+        "Descrição: churrasqueira e fogão a lenha."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O interior mostra pisos e bancadas de aparência utilizável e a área de churrasqueira tem acabamento relativamente organizado. Há ressalvas visuais em trechos de piso externo e paredes com marcas; não há evidência clara de higiene deficiente nem histórico para corroborar o estado.",
+      "pontos_positivos": [
+        "Cozinha e área de churrasqueira visualmente organizadas"
+      ],
+      "pontos_negativos": [
+        "Trechos externos com acabamento irregular e marcas em paredes"
+      ],
+      "evidencias": [
+        "Galeria: varanda com piso de acabamentos diferentes e quarto com pequenos sinais na parede; cozinha com revestimentos aparentemente íntegros.",
+        "Texto complementar: anúncio novo, sem avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A descrição é objetiva sobre cômodos e a distribuição de camas, e as fotos corroboram a presença das cozinhas, churrasqueira e dormitórios, embora não confirmem a configuração inteira. A informação de resposta em poucas horas é favorável; não há ainda histórico de entrega.",
+      "pontos_positivos": [
+        "Distribuição de camas explicitada",
+        "Estruturas centrais da descrição reconhecíveis nas fotos",
+        "Resposta anunciada em poucas horas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral e texto complementar: três quartos, duas cozinhas, garagem e churrasqueira.",
+        "Galeria: cozinha interna, espaço de preparo externo e dormitórios.",
+        "Anfitrião: 100% de resposta; um mês hospedando.",
+        "Texto complementar: novo anúncio sem avaliações."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Fachada",
+      "Cozinha interna",
+      "Sala",
+      "Varanda coberta e churrasqueira",
+      "Dormitórios"
+    ],
+    "observacoes": [
+      "Área externa longitudinal protegida por telhado, com pia e balcão.",
+      "Sala com TV e cozinha interna com mesa.",
+      "Mapa esquemático mostra proximidade da costa, sem escala útil."
+    ],
+    "limitacoes": [
+      "Partes da galeria estão em branco ou incompletas.",
+      "Banheiro, total de camas e vagas não confirmados visualmente."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa com configuração de dormitórios promissora e área coberta útil para convivência.",
+    "experiencia_esperada": "A proximidade anunciada da praia e o espaço de churrasqueira favorecem dias divididos entre mar e casa; o banheiro único e o mobiliário social limitado exigem organização.",
+    "principais_pontos_positivos": [
+      "Três quartos e distribuição de camas",
+      "Duas cozinhas",
+      "Varanda coberta"
+    ],
+    "principais_pontos_negativos": [
+      "Banheiro único",
+      "Água quente não oferecida na lista",
+      "Assentos coletivos pouco demonstrados"
+    ],
+    "diferenciais": [
+      "Churrasqueira integrada a uma segunda cozinha coberta."
+    ],
+    "divergencias": [
+      "Campo estruturado de capacidade aponta oito, enquanto texto complementar informa dez; ambas as versões permitem oito."
+    ],
+    "pendencias": [
+      "Confirmar água quente, dimensões e vagas da garagem, assentos externos e configuração dos quartos.",
+      "Confirmar horários e regras integrais; verificar serviços próximos."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

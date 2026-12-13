@@ -1,0 +1,167 @@
+{
+  "airbnb_id": "1808245078955632113",
+  "titulo": "Casa Primeiro 1 Andar - Leia a Descrição",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Texto complementar e descrição permitem oito hóspedes; quadro confirma 06–09/02/2027, três noites, oito pessoas e total de R$ 1.180, com oferta de reserva. Nenhuma taxa obrigatória adicional identificada.",
+      "Estacionamento gratuito anunciado; descrição menciona espaço para estacionar o carro, sem confirmar dois veículos. Check-in depois das 15h; cancelamento gratuito antes de 07/01, parcial antes de 30/01.",
+      "Área de churrasqueira de uso exclusivo do primeiro andar, conforme descrição; coexistência com outra unidade no terreno não impede convivência normal."
+    ],
+    "pendencias": [
+      "Confirmar duas vagas e circulação compartilhada, checkout, regras integrais e disponibilidade atual."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1180,
+    "por_pessoa_brl": 147.5,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "Sabe-se que a casa está em São Francisco do Sul, mas não há bairro, endereço ou distância à praia e aos serviços. A localização municipal por si só não permite julgar as idas e voltas à praia; a foto da fachada não demonstra o trajeto.",
+      "pontos_positivos": [],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: São Francisco do Sul, SC",
+        "Galeria: fachada e rua, sem pontos de referência suficientes",
+        "Localização: distância à praia não informada"
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Dois quartos com quatro camas aparentemente de casal permitem acomodar oito mediante compartilhamento, sem evidência de necessidade de usar a sala. Os quartos têm janelas e ventiladores visíveis; a concentração de quatro pessoas por dormitório limita a privacidade e não há comprovação de conforto térmico em dias quentes.",
+      "pontos_positivos": [
+        "Quatro camas em dois dormitórios dedicados",
+        "Ventiladores e janelas visíveis",
+        "Circulação razoável em um dos quartos"
+      ],
+      "pontos_negativos": [
+        "Privacidade limitada a dois quartos para oito"
+      ],
+      "evidencias": [
+        "Descrição: dois quartos, quatro camas",
+        "Galeria: dois quartos com duas camas aparentes em cada, ventiladores e janela",
+        "Comodidades: ar-condicionado não oferecido"
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha alongada com bancada, eletrodomésticos, geladeira e utensílios permite organizar o preparo de refeições. Banheiro interno, banheiro externo, chuveirão e máquina de lavar ajudam na rotina de praia. A existência de outra unidade exige esclarecer vagas e acessos; o segundo banheiro não foi inspecionado em detalhe.",
+      "pontos_positivos": [
+        "Cozinha com ampla bancada aparente",
+        "Dois banheiros declarados e chuveirão",
+        "Máquina de lavar, Wi-Fi e água quente",
+        "Estacionamento gratuito"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: cozinha completa, banheiro interno e externo, chuveirão, máquina de lavar",
+        "Galeria: cozinha com refrigerador e micro-ondas, banheiro com box, entrada com portão",
+        "Comodidades: água quente e itens básicos de cozinha"
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A área coberta exclusiva é especialmente útil para oito amigos: há mesas com bancos, churrasqueira, bancada e pebolim visível, permitindo convívio prolongado mesmo com chuva. A sala interna é mais estreita e tem poucos assentos, mas a área externa compensa com espaço funcional. Outra unidade no terreno limita a sensação de isolamento, sem implicar compartilhamento da churrasqueira.",
+      "pontos_positivos": [
+        "Área coberta exclusiva com mesas e bancos",
+        "Churrasqueira e pebolim visíveis",
+        "Alternativa para chuva"
+      ],
+      "pontos_negativos": [
+        "Sala interna de capacidade limitada",
+        "Outra unidade no terreno, com privacidade externa condicionada à configuração"
+      ],
+      "evidencias": [
+        "Descrição: área de festa exclusiva do primeiro andar",
+        "Galeria: área coberta ampla, churrasqueira, pebolim, bancos e mesa; sofá interno",
+        "Comodidades: TV não oferecida"
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Pisos, revestimentos, banheiro e mobiliário parecem bem conservados, sem indícios claros de umidade ou problemas graves. A cobertura visual é suficiente para uma impressão favorável, mas ainda não há relatos de higiene de estadias.",
+      "pontos_positivos": [
+        "Revestimentos e áreas sociais aparentemente cuidados",
+        "Banheiro com box e superfícies organizadas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: pisos uniformes, cozinha, dormitórios e área de churrasqueira",
+        "Texto complementar: anúncio novo, sem avaliações"
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A descrição esclarece de forma útil que existem duas casas no terreno e delimita a exclusividade da área de churrasco. As fotos sustentam boa parte do layout. É um anúncio novo, sem histórico de entrega verificável, mas a transparência atual permite uma avaliação favorável provisória.",
+      "pontos_positivos": [
+        "Uso exclusivo da área de churrasco explicado",
+        "Estrutura fotografada coerente com descrição",
+        "Resposta em até uma hora declarada"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: cada andar destinado a uma família; área de festa exclusiva",
+        "Galeria: fachada de dois pavimentos e churrasqueira",
+        "Texto complementar: anúncio novo, anfitrião há um mês, taxa de resposta 96%"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Área coberta com churrasqueira",
+      "Fachada e acesso com portão",
+      "Cozinha e sala integradas",
+      "Dois quartos",
+      "Banheiro interno",
+      "Pebolim"
+    ],
+    "observacoes": [
+      "Área externa coberta tem espaço de circulação e bancos para refeições em grupo.",
+      "Dormitórios têm camas e ventiladores; cozinha é alongada com bancada.",
+      "Fachada confirma construção de dois pavimentos, compatível com a descrição."
+    ],
+    "limitacoes": [
+      "Não se verifica o segundo banheiro, a máquina de lavar nem a solução para dois carros.",
+      "Não é possível identificar percurso à praia pelas imagens."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa com área social coberta bem dimensionada e quatro camas, em terreno com duas unidades.",
+    "experiencia_esperada": "Boa estrutura para cozinhar e permanecer reunidos, inclusive em dias chuvosos. O roteiro de praia depende de descobrir a localização mais precisa e organizar os dois carros.",
+    "principais_pontos_positivos": [
+      "Churrasqueira exclusiva com área coberta",
+      "Dois banheiros declarados",
+      "Quatro camas e cozinha funcional"
+    ],
+    "principais_pontos_negativos": [
+      "Dois dormitórios para oito",
+      "Privacidade externa condicionada à segunda unidade"
+    ],
+    "diferenciais": [
+      "Pebolim e área social coberta com mesas e bancos"
+    ],
+    "divergencias": [],
+    "pendencias": [
+      "Confirmar bairro e acesso à praia, tamanho das camas, segundo banheiro, enxoval, duas vagas, circulação e checkout."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

@@ -1,0 +1,189 @@
+{
+  "airbnb_id": "804182299935704575",
+  "titulo": "Casa em Matinhos",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Texto complementar: casa inteira em Matinhos para até dez pessoas, com oferta para oito de 06 a 09/02/2027.",
+      "Total exibido de R$ 1.996, sem taxa obrigatória adicional identificada.",
+      "Estacionamento gratuito no local; acesso por portão visível, sem contagem de vagas.",
+      "Check-in depois das 15h, checkout antes das 10h; saída exige organização na manhã final. Cancelamento gratuito antes de 07/01/2027 e parcial antes de 30/01/2027."
+    ],
+    "pendencias": [
+      "Confirmar espaço para dois carros, regras integrais e condição dos chuveiros."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1996,
+    "por_pessoa_brl": 249.5,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O anúncio menciona cinco minutos do mar, mas não define o meio de transporte, e o destaque informa cerca de vinte minutos a pé até Praia do Leste. Um hóspede confirma proximidade em termos gerais. Assim, a praia parece acessível, mas as idas e voltas podem demandar caminhada ou carro; os serviços próximos não estão esclarecidos.",
+      "pontos_positivos": [
+        "Proximidade do mar relatada por hóspede",
+        "Referência a praias próximas no destaque"
+      ],
+      "pontos_negativos": [
+        "Caminhada de cerca de vinte minutos até Praia do Leste segundo destaque, pouco conveniente para retornos frequentes"
+      ],
+      "evidencias": [
+        "Descrição: cinco minutos do mar, sem modalidade.",
+        "Destaque: Praia do Leste a cerca de vinte minutos a pé.",
+        "Comentário de fevereiro de 2026: próximo da praia."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três camas de casal e uma de solteiro acomodam sete pessoas em camas fixas quando compartilhadas; ao menos um colchão extra é necessário para oito. Os dois quartos mostrados têm camas próximas, com privacidade e circulação reduzidas para um grupo grande. Ventiladores são oferecidos, mas não há confirmação de conforto térmico com ocupação completa.",
+      "pontos_positivos": [
+        "Camas fixas e colchões extras declarados",
+        "Ventiladores de teto e portáteis"
+      ],
+      "pontos_negativos": [
+        "Ao menos um hóspede depende de colchão extra",
+        "Concentração de oito pessoas em dois quartos, com circulação limitada"
+      ],
+      "evidencias": [
+        "Texto complementar: três camas de casal, uma de solteiro e cinco colchões extras.",
+        "Galeria: dois quartos com duas camas visíveis em cada, próximas entre si.",
+        "Comodidades: ventiladores; ar-condicionado não incluso."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Fogão, micro-ondas, utensílios e geladeira anunciados sustentam refeições caseiras; a bancada visível é de tamanho modesto para trabalho simultâneo. Dois banheiros com box, máquina de lavar, varal e ducha externa ajudam a atender o grupo. A lista exclui água quente, e não se conhece a capacidade do estacionamento.",
+      "pontos_positivos": [
+        "Dois banheiros com box visíveis",
+        "Cozinha com utensílios e equipamentos essenciais",
+        "Lavanderia, varal e ducha externa anunciados",
+        "Wi-Fi e estacionamento gratuito"
+      ],
+      "pontos_negativos": [
+        "Água quente não oferecida na lista",
+        "Área de preparo aparentemente limitada"
+      ],
+      "evidencias": [
+        "Galeria: cozinha com armários, bancada e micro-ondas; dois boxes; portão.",
+        "Comodidades: refrigerador, fogão a gás, utensílios, máquina de lavar, varal, ducha externa, Wi-Fi e estacionamento gratuito; água quente não inclusa."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O pátio coberto com mesa comprida, rede e churrasqueira cria um espaço útil para reuniões e refeições em grupo. A área aberta com outra churrasqueira e o quintal declarado acrescentam alternativas ao lazer. A sala com poucos sofás parece menos confortável para oito em conjunto, mas o pátio oferece abrigo e espaço complementar.",
+      "pontos_positivos": [
+        "Pátio coberto com mesa comprida e rede",
+        "Churrasqueiras e área externa",
+        "Quintal cercado privativo anunciado",
+        "TV"
+      ],
+      "pontos_negativos": [
+        "Assentos da sala parecem insuficientes para oito simultaneamente"
+      ],
+      "evidencias": [
+        "Galeria: pátio com mesa, cadeiras, rede e churrasqueira; área externa elevada com churrasqueira de alvenaria; sofás na sala.",
+        "Comodidades: quintal privado cercado, churrasqueira e TV.",
+        "Comentário de fevereiro de 2026: área verde nos fundos."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O imóvel apresenta acabamento simples, móveis de aparência antiga e marcas de uso, mas as imagens não comprovam deterioração grave ou insalubridade. A limpeza recebeu avaliação agregada de 4,0/5, sugerindo satisfação menos uniforme; os comentários capturados não descrevem sujeira específica.",
+      "pontos_positivos": [
+        "Revestimentos e instalações aparentemente utilizáveis",
+        "Não há reclamação concreta de higiene nos comentários capturados"
+      ],
+      "pontos_negativos": [
+        "Marcas de uso e desgaste aparente em partes do mobiliário"
+      ],
+      "evidencias": [
+        "Galeria: sofás, camas e revestimentos de apresentação simples, com sinais de uso.",
+        "Texto complementar: limpeza 4,0/5 em quatro avaliações; sem detalhe de problema.",
+        "Comentários capturados não descrevem problemas de conservação."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Há relatos de estadia satisfatória e de orientação prestativa pela anfitriã, além de avaliações favoráveis de exatidão, check-in e comunicação. O perfil atualmente informa resposta em alguns dias ou mais, diferente do atendimento rápido relatado em 2024, portanto é prudente não presumir a mesma agilidade. A diferença entre tempos de praia não demonstra engano sem esclarecer o transporte.",
+      "pontos_positivos": [
+        "Hóspede confirma experiência satisfatória",
+        "Atendimento e esclarecimento de dúvidas elogiados",
+        "Exatidão e check-in bem avaliados"
+      ],
+      "pontos_negativos": [
+        "Prazo de resposta atualmente informado como alguns dias ou mais"
+      ],
+      "evidencias": [
+        "Comentário de janeiro de 2024: anfitriã simpática, respondia rapidamente e esclareceu dúvidas.",
+        "Comentário de fevereiro de 2026: excelente estadia.",
+        "Texto complementar: exatidão 4,8/5, check-in e comunicação 5/5; quatro avaliações, duas capturadas; resposta em alguns dias ou mais."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala",
+      "Cozinha",
+      "Dois quartos",
+      "Dois banheiros",
+      "Pátio coberto",
+      "Rede",
+      "Churrasqueiras",
+      "Área externa elevada",
+      "Fachada e portão"
+    ],
+    "observacoes": [
+      "Dois quartos com camas muito próximas; colchões adicionais não aparecem claramente.",
+      "Pátio coberto tem mesa comprida, cadeiras e rede, ampliando a convivência.",
+      "Área externa elevada tem churrasqueira e vegetação ao redor.",
+      "Cozinha compacta e dois boxes visíveis."
+    ],
+    "limitacoes": [
+      "Capacidade do estacionamento, condições dos colchões extras, água quente e dimensões do quintal não verificáveis.",
+      "Galeria não mostra trajeto até a praia."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa simples com área externa adequada para convívio, mas com concessões importantes de descanso para oito.",
+    "experiencia_esperada": "O pátio e o churrasco podem sustentar boa parte da permanência; a divisão dos quartos e o uso de colchão extra serão as principais concessões.",
+    "principais_pontos_positivos": [
+      "Pátio coberto e churrasqueira",
+      "Quintal privativo declarado",
+      "Relatos de atendimento e estadia favoráveis"
+    ],
+    "principais_pontos_negativos": [
+      "Ao menos um colchão extra necessário",
+      "Dois quartos concentrando oito pessoas",
+      "Água quente não oferecida na lista"
+    ],
+    "diferenciais": [
+      "Rede e mesa longa em pátio coberto",
+      "Mais de um espaço aparente para churrasco"
+    ],
+    "divergencias": [
+      "Cinco minutos do mar na descrição versus vinte minutos a pé até Praia do Leste no destaque; destinos/modalidades precisam ser esclarecidos.",
+      "Cabeçalho anuncia dez hóspedes e campo estruturado registra oito; ambas as informações comportam o grupo."
+    ],
+    "pendencias": [
+      "Confirmar trajeto até a praia, serviços, distribuição e estado dos colchões extras, água quente, enxoval, vagas e regras integrais."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

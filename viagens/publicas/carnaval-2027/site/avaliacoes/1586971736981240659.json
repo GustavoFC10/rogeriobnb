@@ -1,0 +1,189 @@
+{
+  "airbnb_id": "1586971736981240659",
+  "titulo": "Casa na Divisa da enseada e Ubatuba",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Texto complementar e quadro de reserva: oferta com botão Reservar para 06/02/2027 a 09/02/2027, três noites e oito hóspedes; total exibido de R$ 1984.00 dentro do teto de R$ 3.600.",
+      "Capacidade anunciada no cabeçalho do texto complementar: 12 hóspedes; a consulta para oito é aceita.",
+      "Estacionamento gratuito para até cinco carros declarado; galeria mostra dois veículos simultaneamente, um sob cobertura.",
+      "Check-in depois das 9h; horário de checkout não capturado.",
+      "Cancelamento gratuito antes de 5 de fevereiro. Se você cancelar antes do check-in em 6 de fevereiro, receberá um reembolso parcial.",
+      "Não foi identificada regra capturada incompatível com a convivência normal dos oito hóspedes."
+    ],
+    "pendencias": [
+      "Conferir disponibilidade e total na reserva efetiva; a captura não garante oferta atual. O total exibido não tem discriminação das taxas, e não há cobrança adicional obrigatória identificada nos anexos.",
+      "Consultar regras integrais não capturadas e condições de fornecimento de itens básicos de cama e banho.",
+      "Confirmar a configuração efetiva para dormir oito pessoas, pois a capacidade autorizada não esclarece se existem superfícies de dormir suficientes.",
+      "Confirmar checkout e condições de banho."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1984,
+    "por_pessoa_brl": 248,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "O título situa a casa na divisa de Enseada e Ubatuba, e o destaque menciona uma praça próxima, mas não informa distância à praia ou mercados, nem condições de percurso. Esses dados não bastam para julgar a conveniência da rotina de praia.",
+      "pontos_positivos": [
+        "Referência a duas localidades no título",
+        "Praça São Francisco de Assis a cerca de cinco minutos a pé segundo destaque"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Título: Casa na Divisa da enseada e Ubatuba.",
+        "Texto complementar: São Francisco do Sul, SC; destaque de cinco minutos a pé da praça.",
+        "Campos de distância à praia e endereço exato não capturados."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Três quartos e climatização declarada em todos são favoráveis, mas as três camas de casal inferíveis comportam seis pessoas. O texto menciona três colchões de casal sem esclarecer se são adicionais ou correspondem às camas fotografadas. Se adicionais, podem acomodar os demais com concessões de circulação; sem confirmação, o arranjo para oito continua incerto.",
+      "pontos_positivos": [
+        "Três quartos declarados",
+        "Dois quartos com ar-condicionado e um com ventilador de teto declarados"
+      ],
+      "pontos_negativos": [
+        "Possível necessidade de colchões no chão para parte dos hóspedes; configuração não esclarecida"
+      ],
+      "evidencias": [
+        "Descrição integral: três quartos, dois com ar-condicionado e um com ventilador de teto; '3 colchão de casal'.",
+        "Cabeçalho: três camas.",
+        "Galeria: camas de casal, aparelho de parede e ventilador de teto visíveis."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Duas geladeiras, dois banheiros declarados e estacionamento para até cinco carros ajudam na logística. Entretanto, a cozinha fotografada tem bancada e mesa pequenas, dificultando preparo coletivo, e água quente é explicitamente listada como não oferecida. A galeria não mostra os banheiros, limitando a confirmação de sua funcionalidade.",
+      "pontos_positivos": [
+        "Duas geladeiras",
+        "Dois banheiros e ducha externa declarados",
+        "Estacionamento gratuito para até cinco carros",
+        "Wi-Fi"
+      ],
+      "pontos_negativos": [
+        "Água quente não oferecida no anúncio",
+        "Área de preparo aparentemente pequena"
+      ],
+      "evidencias": [
+        "Descrição integral: duas geladeiras, garagem até cinco carros e dois banheiros.",
+        "Comodidades: ducha externa e Wi-Fi; água quente indisponível.",
+        "Galeria: duas geladeiras lado a lado, fogão, pia pequena e dois carros estacionados."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O pátio e a churrasqueira coberta com pia oferecem espaço externo utilizável, mas há pouco mobiliário de apoio visível e piso de brita. A sala com sofás e TV e a mesa pequena permitem convívio básico, sem evidência de assentos confortáveis para reunir oito ou fazer refeições juntos.",
+      "pontos_positivos": [
+        "Churrasqueira coberta com pia de apoio",
+        "Pátio aberto",
+        "Sala com sofás e TV"
+      ],
+      "pontos_negativos": [
+        "Poucos assentos e mesas visíveis para oito",
+        "Área de churrasco com mobiliário limitado"
+      ],
+      "evidencias": [
+        "Galeria: churrasqueira sob telhado com pia e poucos bancos; pátio de brita; sofás e cadeiras na sala; pequena mesa redonda.",
+        "Descrição integral: TV Smart e churrasqueira."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Os ambientes exibem acabamento simples, móveis com aparência de uso e colchões expostos, mas não há indício inequívoco de problema grave de manutenção ou higiene. As imagens não mostram os banheiros e são pouco detalhadas, impedindo avaliar seu estado e o padrão de limpeza.",
+      "pontos_positivos": [
+        "Revestimentos e instalações visíveis aparentemente utilizáveis"
+      ],
+      "pontos_negativos": [
+        "Alguns móveis e colchões apresentam aparência de uso; gravidade do desgaste não determinável"
+      ],
+      "evidencias": [
+        "Galeria: sofás, colchões à vista, cozinha e área externa de brita.",
+        "Texto complementar: sem avaliações do imóvel."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "As fotos corroboram garagem, churrasqueira, refrigeração e parte da climatização. O anfitrião tem resposta anunciada de 100% em até uma hora, porém não está claro como a capacidade pública de 12 se relaciona com três camas e três colchões de casal descritos. A ressalva é a falta de transparência sobre o arranjo de dormir, não a ausência de avaliações do imóvel.",
+      "pontos_positivos": [
+        "Vários elementos descritos são corroborados visualmente",
+        "Indicadores de resposta favoráveis"
+      ],
+      "pontos_negativos": [
+        "Descrição não esclarece se os colchões são adicionais às três camas, informação material para o grupo"
+      ],
+      "evidencias": [
+        "Cabeçalho: 12 hóspedes, três camas; descrição: três colchões de casal.",
+        "Galeria: camas, duas geladeiras, churrasqueira e garagem.",
+        "Texto complementar: duas avaliações do anfitrião em outras acomodações, não deste imóvel; taxa de resposta 100%, até uma hora."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Fachada e garagem",
+      "Pátio de brita",
+      "Cozinha",
+      "Sala",
+      "Dormitórios",
+      "Área de churrasqueira coberta"
+    ],
+    "observacoes": [
+      "Dois carros aparecem simultaneamente estacionados.",
+      "Duas geladeiras são visíveis, favorecendo armazenamento para o grupo.",
+      "A churrasqueira possui pia, mas poucos lugares para sentar.",
+      "As camas visíveis e o texto não permitem determinar o arranjo de oito pessoas."
+    ],
+    "limitacoes": [
+      "Banheiros não aparecem no mosaico.",
+      "Fotos pequenas e parcialmente espaçadas; não permitem verificar detalhadamente higiene, colchões e todos os quartos.",
+      "Metadados da galeria registram zero fotos individualizadas, mas a captura anexada contém imagens efetivamente analisadas."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa simples com pátio, churrasqueira e logística de carros favorável, mas com acomodação de dormir e acesso à praia ainda indefinidos.",
+    "experiencia_esperada": "Pode funcionar para refeições e descanso entre idas à praia se os lugares adicionais de dormir forem confirmados; convivência coletiva tem estrutura básica e água quente não é oferecida.",
+    "principais_pontos_positivos": [
+      "Garagem para até cinco carros",
+      "Duas geladeiras e dois banheiros declarados",
+      "Climatização declarada nos três quartos"
+    ],
+    "principais_pontos_negativos": [
+      "Arranjo de dormir para oito não confirmado",
+      "Água quente não oferecida",
+      "Poucos assentos coletivos visíveis"
+    ],
+    "diferenciais": [
+      "Churrasqueira coberta com pia",
+      "Check-in depois das 9h"
+    ],
+    "divergencias": [
+      "Campo estruturado indica oito hóspedes, enquanto o cabeçalho anuncia 12; oito corresponde à consulta.",
+      "Cabeçalho informa três camas e descrição menciona três colchões de casal sem esclarecer se são extras; não se pode concluir capacidade real de dormir.",
+      "Metadados não enumeram as fotos, embora o mosaico anexado esteja acessível."
+    ],
+    "pendencias": [
+      "Confirmar configuração de dormir para oito, incluindo dimensões, posição e quantidade de colchões extras.",
+      "Confirmar distância e trajeto à praia e aos mercados, condições de banho e checkout.",
+      "Confirmar exclusividade e assentos da área externa."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

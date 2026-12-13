@@ -1,0 +1,159 @@
+{
+  "airbnb_id": "1754487202914687328",
+  "titulo": "Casa de praia",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Quadro de reserva exibe total de R$ 1362.00 para oito hóspedes, de 06/02/2027 a 09/02/2027, três noites, com botão Reservar habilitado. Dentro do teto de R$ 3.600.",
+      "Cabeçalho permite dez hóspedes; mínimo de duas diárias satisfeito.",
+      "Estacionamento gratuito anunciado, sem número de vagas.",
+      "Cancelamento gratuito antes de 05/02."
+    ],
+    "pendencias": [
+      "Detalhamento das taxas não capturado; verificar o total no fechamento da reserva, sem cobrança adicional obrigatória identificada na captura.",
+      "Consultar regras integrais e disponibilidade atual antes de reservar.",
+      "Confirmar acomodação efetiva dos oito e espaço para os dois carros.",
+      "Horários de entrada e saída não capturados."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1362,
+    "por_pessoa_brl": 170.25,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A indicação de Praia de Barrancos como praia mais próxima torna plausível o roteiro litorâneo, mas não informa distância, acesso a pé ou proximidade de mercados. A menção ao deslocamento de carro sugere que a conveniência pode depender do veículo, sem comprovar essa dependência.",
+      "pontos_positivos": [
+        "Praia de Barrancos indicada como referência"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: casa em Pontal do Paraná, Praia de Barrancos mais próxima; destaque menciona ida de carro até a costa."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A oferta prevê três quartos e três camas para até dez pessoas. Para oito, é plausível a necessidade de lugares adicionais ou camas compartilhadas de configuração não esclarecida; não há base para afirmar que sejam colchões ou sofás. A avaliação é preliminar e depende fortemente da distribuição real.",
+      "pontos_positivos": [
+        "Três quartos declarados",
+        "Capacidade permitida superior a oito"
+      ],
+      "pontos_negativos": [
+        "Possível concessão de distribuição diante das três camas anunciadas, a confirmar"
+      ],
+      "evidencias": [
+        "Texto complementar: 10 hóspedes, 3 quartos, 3 camas.",
+        "Comodidades: ar-condicionado e itens básicos não oferecidos.",
+        "Galeria sem fotografias."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Dois banheiros, cozinha declarada completa, lavanderia e Wi-Fi compõem uma base promissora para oito. Não é possível verificar área de preparo, equipamentos, funcionamento dos banheiros ou capacidade do estacionamento. Água quente está listada como indisponível.",
+      "pontos_positivos": [
+        "Dois banheiros",
+        "Cozinha, máquina de lavar e Wi-Fi anunciados",
+        "Estacionamento gratuito no local"
+      ],
+      "pontos_negativos": [
+        "Água quente não oferecida"
+      ],
+      "evidencias": [
+        "Texto complementar: dois banheiros, cozinha, Wi-Fi, máquina de lavar, estacionamento.",
+        "Lista de indisponíveis: água quente e itens básicos."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 8,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Piscina descrita como privativa, churrasqueira e espaço de jantar externo formam um conjunto particularmente pertinente a um grupo que pretende permanecer na casa. A nota reflete o potencial anunciado, sem comprovação de tamanho, assentos, abrigo ou integração.",
+      "pontos_positivos": [
+        "Piscina privativa anunciada",
+        "Churrasqueira e jantar externo",
+        "TV"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Destaques do anúncio: piscina privativa e churrasqueira ao ar livre.",
+        "Comodidades: área de jantar externa, piscina, churrasqueira e TV."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "Não há fotografias utilizáveis, avaliações de hóspedes nem descrição específica sobre manutenção ou higiene. Não é possível julgar conservação sem substituir evidências por suposições. ",
+      "pontos_positivos": [],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: captura em branco com rodapé da plataforma.",
+        "Texto complementar: sem avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A lista de comodidades e o mínimo de duas diárias informam parte das condições, mas a descrição é genérica e a taxa de resposta de 50% constitui ressalva concreta à comunicação. A captura vazia da galeria não é tratada como falha do anfitrião; inexiste histórico de entrega do imóvel.",
+      "pontos_positivos": [
+        "Mínimo de estadia informado",
+        "Comodidades explicitadas"
+      ],
+      "pontos_negativos": [
+        "Taxa de resposta de 50%"
+      ],
+      "evidencias": [
+        "Texto complementar: anfitriã responde em até um dia, taxa de resposta 50%, hospeda há três meses.",
+        "Descrição integral: mínimo de duas diárias.",
+        "Sem avaliações do imóvel."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": false,
+    "ambientes_identificados": [],
+    "observacoes": [
+      "O arquivo de galeria foi aberto e contém interface branca com rodapé, sem fotografias do imóvel."
+    ],
+    "limitacoes": [
+      "Não é possível analisar visualmente qualquer ambiente; as notas físicas possíveis são exclusivamente textuais e provisórias."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa com lazer privativo anunciado, mas sem suporte visual para verificar a estrutura e o conforto.",
+    "experiencia_esperada": "A piscina e a churrasqueira podem favorecer longos períodos de convivência, enquanto a distribuição das camas e a logística de praia ainda precisam ser esclarecidas.",
+    "principais_pontos_positivos": [
+      "Piscina privativa declarada",
+      "Dois banheiros",
+      "Cozinha e lavanderia"
+    ],
+    "principais_pontos_negativos": [
+      "Três camas anunciadas para ocupação ampla, com distribuição desconhecida",
+      "Água quente não oferecida",
+      "Taxa de resposta limitada"
+    ],
+    "diferenciais": [
+      "Piscina privativa e área de jantar externa anunciadas"
+    ],
+    "divergencias": [
+      "Cabeçalho permite dez hóspedes; campo normalizado registra oito, coincidente com a consulta."
+    ],
+    "pendencias": [
+      "Solicitar galeria utilizável e configuração de camas.",
+      "Confirmar estrutura da piscina, assentos, áreas cobertas, cozinha e vagas para dois carros.",
+      "Confirmar acesso à praia e comércio, horários e regras."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

@@ -1,0 +1,177 @@
+{
+  "airbnb_id": "1574278755404324656",
+  "titulo": "Mar doce lar",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Quadro de reserva capturado para 8 hóspedes, 06 a 09/02/2027, três noites: total R$ 1752.00, inferior ao teto de R$ 3.600, com botão Reservar habilitado. Não há taxa adicional quantificada.",
+      "Cabeçalho permite nove hóspedes; campo estruturado registra oito, ambos suficientes.",
+      "Estacionamento gratuito no local, sem número de vagas.",
+      "Check-in 15h–21h, checkout antes de 12h; cancelamento gratuito antes de 23/01."
+    ],
+    "pendencias": [
+      "Confirmar lugares adultos adicionais além das três camas, duas vagas e regras integrais.",
+      "Conferir detalhamento de taxas no fechamento; nenhum adicional identificado."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1752,
+    "por_pessoa_brl": 219,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Rua sem saída e relatos de tranquilidade, acesso fácil à praia e comércio próximo favorecem a rotina. Não há distância ou rota suficiente para garantir deslocamentos a pé em todas as idas e voltas.",
+      "pontos_positivos": [
+        "Praia e comércio próximos segundo hóspedes",
+        "Rua sem saída e tranquilidade corroborada"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral: casa em rua sem saída.",
+        "Comentários de fevereiro e março de 2026: fácil acesso à praia, comércio próximo e lugar calmo."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Dois quartos e três camas, aparentemente duas de casal e uma de solteiro, não demonstram lugares fixos suficientes para oito. Os quartos foram elogiados por serem arejados e há ventiladores, mas a distribuição adicional e privacidade para quatro por quarto ou outra configuração precisam de confirmação.",
+      "pontos_positivos": [
+        "Quartos arejados segundo hóspede",
+        "Ventiladores portáteis e roupas de cama anunciados"
+      ],
+      "pontos_negativos": [
+        "Apenas dois quartos e três camas anunciadas para oito; arranjo complementar não esclarecido"
+      ],
+      "evidencias": [
+        "Galeria: quarto 1 com cama maior e cama estreita; quarto 2 com cama maior aparente.",
+        "Texto complementar: nove hóspedes, dois quartos, três camas.",
+        "Comentário de março de 2026: quartos arejados."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha organizada, equipamentos de preparo e bancada útil sustentam refeições caseiras. Um banheiro para oito tende a criar fila nos retornos da praia, parcialmente aliviada pelo chuveiro externo; não há Wi-Fi nem máquina de lavar anunciados.",
+      "pontos_positivos": [
+        "Cozinha com fogão, forno, geladeira e utensílios",
+        "Água quente, chuveiro externo e varal",
+        "Estacionamento gratuito"
+      ],
+      "pontos_negativos": [
+        "Um banheiro para oito",
+        "Wi-Fi e máquina de lavar não oferecidos"
+      ],
+      "evidencias": [
+        "Galeria: bancada contínua, armários, fogão, pequenos eletrodomésticos.",
+        "Comodidades: água quente, chuveiro externo, estacionamento; Wi-Fi e máquina de lavar indisponíveis.",
+        "Comentário de março de 2026: cozinha bem equipada."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Terreno privativo, churrasqueira, rede e mesa com bancos permitem encontros e refeições ao ar livre. A mesa interna parece pequena para oito e a cobertura externa e capacidade de assentos em chuva não estão bem documentadas; a casa isolada no terreno favorece autonomia.",
+      "pontos_positivos": [
+        "Quintal privativo cercado",
+        "Churrasqueira e mesa com bancos",
+        "Rede e área de jantar externa"
+      ],
+      "pontos_negativos": [
+        "Mesa interna de capacidade aparentemente limitada",
+        "Permanência dos oito reunidos em ambiente coberto não demonstrada"
+      ],
+      "evidencias": [
+        "Descrição: casa sozinha no terreno.",
+        "Galeria: churrasqueira de alvenaria, mesa com bancos e mesa interna compacta.",
+        "Comentário de março de 2026: quintal bem amplo."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 8.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Cozinha, quartos e banheiro visíveis parecem organizados e bem cuidados, com relatos independentes de higiene impecável e correspondência às fotos, inclusive avaliação recente. Não há sinal material de desgaste problemático na amostra.",
+      "pontos_positivos": [
+        "Organização visual da cozinha e dormitórios",
+        "Limpeza reiteradamente elogiada"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: armários, revestimentos e mobiliário em condição aparente satisfatória.",
+        "Comentários: avaliação recente diz casa limpa; março de 2026 descreve lugar impecável e organizado."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os relatos de atendimento atencioso, recepção e correspondência com anúncio sustentam confiança elevada. A descrição breve e a falta de distribuição completa dos lugares para dormir impedem concluir que a entrega para oito estará igualmente bem esclarecida.",
+      "pontos_positivos": [
+        "Correspondência ao anúncio explicitada por hóspede",
+        "Recepção e comunicação elogiadas",
+        "Oito anos de hospedagem e resposta de 100% declarados"
+      ],
+      "pontos_negativos": [
+        "Descrição pouco detalhada sobre arranjo para ocupação máxima"
+      ],
+      "evidencias": [
+        "Texto complementar: oito avaliações, preferência dos hóspedes, comunicação e exatidão favoráveis.",
+        "Comentários capturados: casa exatamente como anúncio e anfitriãs atenciosas.",
+        "Cabeçalho: nove hóspedes, três camas."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Cozinha",
+      "Área de jantar",
+      "Quartos 1 e 2",
+      "Banheiro",
+      "Exterior e churrasqueira"
+    ],
+    "observacoes": [
+      "Cozinha com armários e bancada organizada.",
+      "Mesa interna relativamente compacta.",
+      "Churrasqueira em alvenaria e mesa externa com bancos.",
+      "Terreno cercado e portão visíveis."
+    ],
+    "limitacoes": [
+      "Galeria não esclarece todas as camas adicionais, dimensões de vagas ou assentos da sala.",
+      "Banheiro mostrado principalmente pela bancada e espelho; área de banho pouco documentada."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa privativa agradável para churrasco e convivência, com descanso coletivo dependente de arranjo adicional.",
+    "experiencia_esperada": "Boa base para alternar praia e quintal, preparar refeições e descansar em entorno calmo; os oito precisam combinar previamente lugares de dormir e uso do banheiro.",
+    "principais_pontos_positivos": [
+      "Quintal privativo e churrasqueira",
+      "Cozinha equipada",
+      "Limpeza e atendimento elogiados"
+    ],
+    "principais_pontos_negativos": [
+      "Dois quartos e três camas",
+      "Um banheiro",
+      "Sem Wi-Fi anunciado"
+    ],
+    "diferenciais": [
+      "Casa isolada no terreno e rua sem saída"
+    ],
+    "divergencias": [
+      "Cabeçalho permite nove, campo normalizado registra oito; nenhum impede o grupo."
+    ],
+    "pendencias": [
+      "Confirmar camas adultas, duas vagas, espaço coberto para oito e regras."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

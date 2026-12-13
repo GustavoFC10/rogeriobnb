@@ -1,0 +1,178 @@
+{
+  "airbnb_id": "1586447283054203348",
+  "titulo": "Casa com 2 quartos em Pontal do Paraná (fundos)",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Anúncio capturado: oferta de 06/02/2027 a 09/02/2027 para oito hóspedes, três noites, total de R$ 1725.00, abaixo do teto de R$ 3.600.",
+      "Capacidade de oito expressamente declarada, oferta com botão Reservar.",
+      "Garagem para dois carros e estacionamento gratuito declarados.",
+      "Check-in flexível; checkout antes das 16h; cancelamento gratuito antes de 01/02/2027."
+    ],
+    "pendencias": [
+      "Confirmar qual configuração de quartos corresponde à casa de fundos ofertada.",
+      "Regras integrais e detalhamento de taxas não capturados; nenhuma taxa adicional identificada."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1725,
+    "por_pessoa_brl": 215.63,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A distância declarada de 200 metros da praia torna viáveis idas e voltas frequentes a pé. O destaque de 15 minutos até Ipanema pode se referir a outro trecho de areia, não necessariamente contradizendo a descrição. Serviços e condição do trajeto não foram estabelecidos.",
+      "pontos_positivos": [
+        "Praia a 200 m segundo a descrição",
+        "Localidade identificada como balneário Grajaú"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: 200 m da praia e 600 m do Centro de Eventos do Marisol.",
+        "Destaques: 15 minutos a pé da Praia de Ipanema."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 4.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A galeria mostra camas em um quarto estreito e em ambiente alongado que também parece ter sofá; colchões adicionais e beliche aparecem nesse espaço. O anúncio diverge entre dois e três quartos, de modo que a separação efetiva dos oito e o uso de áreas sociais para dormir precisam ser esclarecidos.",
+      "pontos_positivos": [
+        "Camas de casal e solteiro e beliche aparentes",
+        "Ventilador de teto visível em ambiente alongado"
+      ],
+      "pontos_negativos": [
+        "Possível necessidade de dormir em ambiente com sofá, reduzindo privacidade",
+        "Quarto fotografado com circulação limitada entre camas"
+      ],
+      "evidencias": [
+        "Descrição: dois quartos; texto complementar: três quartos e seis camas.",
+        "Galeria: quarto com duas camas; ambiente alongado com beliche, sofá e colchões; ventilador de teto.",
+        "Comodidades: ar-condicionado não oferecido."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha com bancada, pia, louças e geladeira oferece base para cozinhar, mas é estreita e tem armazenamento aberto. Ducha externa e lavadora ajudam após a praia; duas vagas são declaradas. O banheiro único e água quente listada como indisponível são gargalos relevantes.",
+      "pontos_positivos": [
+        "Geladeira, pia, louças e bancada visíveis",
+        "Garagem para dois carros, lavadora, Wi-Fi e ducha externa declarados"
+      ],
+      "pontos_negativos": [
+        "Cozinha estreita para preparo simultâneo",
+        "Um banheiro e água quente não oferecida"
+      ],
+      "evidencias": [
+        "Galeria: cozinha comprida com geladeira, bancada e prateleiras; banheiro com chuveiro sem box aparente.",
+        "Descrição: garagem para dois carros e um banheiro.",
+        "Comodidades: máquina de lavar, ducha externa, Wi-Fi; água quente indisponível."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A sala tem área livre e vários assentos, inclusive sofá e cadeiras plásticas, e abre para cozinha. Jardim frontal e varanda agregam permanência ao ar livre. Churrasqueira e jantar externo são anunciados, mas a montagem de uma mesa para oito e a privacidade de uma casa de fundos não estão demonstradas.",
+      "pontos_positivos": [
+        "Sala relativamente ampla com assentos variados",
+        "Jardim e varanda",
+        "Churrasqueira e jantar externo declarados"
+      ],
+      "pontos_negativos": [
+        "Assentos de diferentes tipos, sem disposição coletiva claramente resolvida"
+      ],
+      "evidencias": [
+        "Galeria: sala com sofás e cadeiras plásticas, jardim com bancos de tronco e varanda.",
+        "Comodidades: TV, área de jantar externa e churrasqueira.",
+        "Título: imóvel de fundos."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os pisos internos e revestimentos do banheiro parecem funcionais. Há áreas externas de alvenaria aparente, sinais de desgaste nas paredes e objetos armazenados junto à lateral, sem confirmação de sujeira grave ou mofo. A falta de histórico impede corroborar a higiene.",
+      "pontos_positivos": [
+        "Banheiro revestido e piso interno aparentemente utilizável"
+      ],
+      "pontos_negativos": [
+        "Trechos externos com acabamento incompleto e objetos acumulados; marcas em paredes"
+      ],
+      "evidencias": [
+        "Galeria: fachada verde, lateral com alvenaria sem acabamento e objetos, interiores com paredes marcadas.",
+        "Texto complementar: sem avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Há descrição concreta de distâncias, vagas e estrutura, mas a diferença entre dois e três quartos é material para a organização do grupo. A indicação de resposta em alguns dias ou mais também limita a agilidade para esclarecer dúvidas. Não há evidência de falha em estadias realizadas.",
+      "pontos_positivos": [
+        "Descrição específica sobre garagem, praia e capacidade"
+      ],
+      "pontos_negativos": [
+        "Divergência de número de quartos",
+        "Tempo de resposta anunciado de alguns dias ou mais"
+      ],
+      "evidencias": [
+        "Título e descrição: dois quartos; texto complementar: três quartos.",
+        "Anfitrião: responde em alguns dias ou mais.",
+        "Texto complementar: sem avaliações."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Jardim frontal",
+      "Varanda",
+      "Sala",
+      "Cozinha",
+      "Quarto",
+      "Banheiro",
+      "Ambiente alongado com camas e sofá"
+    ],
+    "observacoes": [
+      "Sala com espaço livre e assentos variados; cozinha estreita com prateleiras abertas.",
+      "Ambiente de dormir alongado apresenta beliche, sofá e colchões, sem prova de separação física dos demais cômodos.",
+      "Banheiro com chuveiro, vaso e pia; jardim com bancos rústicos."
+    ],
+    "limitacoes": [
+      "Churrasqueira, duas vagas e área de jantar externa não claramente demonstradas.",
+      "Não se consegue identificar de maneira inequívoca dois ou três quartos independentes."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa de praia de fundos com acesso a pé atrativo e estrutura básica para cozinhar e conviver.",
+    "experiencia_esperada": "Pode funcionar para dias de praia com permanência na sala e jardim, mas a acomodação noturna e o uso do espaço externo precisam ser esclarecidos para oito.",
+    "principais_pontos_positivos": [
+      "Proximidade declarada da praia",
+      "Duas vagas",
+      "Sala e jardim"
+    ],
+    "principais_pontos_negativos": [
+      "Banheiro único",
+      "Configuração de dormitórios ambígua",
+      "Água quente não oferecida na lista"
+    ],
+    "diferenciais": [
+      "Checkout anunciado até 16h e ducha externa."
+    ],
+    "divergencias": [
+      "Título e descrição indicam dois quartos; resumo do anúncio indica três."
+    ],
+    "pendencias": [
+      "Confirmar dormitórios fechados, distribuição das camas, uso exclusivo ou compartilhado de pátio e churrasqueira.",
+      "Confirmar água quente, assentos para oito e regras integrais."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

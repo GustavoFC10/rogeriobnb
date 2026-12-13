@@ -1,0 +1,184 @@
+{
+  "airbnb_id": "1615414641750772354",
+  "titulo": "Casa em Balneário Shangrilá com piscina",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Total exibido de R$ 2.355,00 para 8 hóspedes, de 06/02/2027 a 09/02/2027, com oferta e botão Reservar na captura; abaixo do teto de R$ 3.600.",
+      "Texto complementar anuncia capacidade de 9; consulta de 8 aceita. Campo normalizado 8 não impede o grupo.",
+      "Estacionamento gratuito no local, em área coberta de uso misto; um carro visível.",
+      "Check-in após 14h, checkout antes de 12h; cancelamento gratuito antes de 05/02."
+    ],
+    "pendencias": [
+      "Confirmar acomodação dos dois carros sem inviabilizar a área de convivência.",
+      "Consultar regras integrais e eventual detalhamento de taxas; não há taxa adicional identificada."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2355,
+    "por_pessoa_brl": 294.38,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Shangrilá situa a estadia em contexto balneário, com duas praias citadas, mas a facilidade efetiva de ir e voltar e de abastecer a casa não está documentada.",
+      "pontos_positivos": [
+        "Praias de Barrancos e Ipanema mencionadas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: Pontal do Paraná; Barrancos é a praia mais próxima e Ipanema fica nas proximidades.",
+        "Título: Balneário Shangrilá."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três dormitórios parecem permitir distribuir os oito sem ocupar necessariamente a área social: veem-se camas largas e estreitas e um sofá em um quarto. O mobiliário é básico e há ventilação por janela e ventilador visível, sem climatização anunciada.",
+      "pontos_positivos": [
+        "Três quartos separados",
+        "Diversidade de lugares para dormir",
+        "Ventilador visível"
+      ],
+      "pontos_negativos": [
+        "Alguns quartos têm circulação reduzida entre camas"
+      ],
+      "evidencias": [
+        "Capacidade: 3 quartos, 6 camas.",
+        "Imagens dos três quartos: camas de larguras variadas, sofá em um deles, cortinas e ventilador.",
+        "Descrição: quartos bem ventilados; ar-condicionado listado como não incluso."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha comprida oferece bancada e armários para refeições caseiras, mas o único banheiro será um gargalo nas voltas da praia. O estacionamento usa o mesmo espaço coberto destinado a outros usos; água quente não consta como disponível.",
+      "pontos_positivos": [
+        "Cozinha equipada declarada e bancada visível",
+        "Wi-Fi",
+        "Estacionamento gratuito"
+      ],
+      "pontos_negativos": [
+        "Um banheiro para oito",
+        "Água quente listada como não inclusa",
+        "Garagem de uso multifuncional"
+      ],
+      "evidencias": [
+        "Imagem da cozinha: bancada longitudinal, armários e mesa.",
+        "Imagem do banheiro: box, vaso e pia próximos.",
+        "Descrição: área coberta também usada como garagem.",
+        "Comodidades: Wi-Fi, estacionamento; água quente indisponível."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A piscina privativa e o piso externo aberto favorecem tardes no imóvel. A cobertura alongada dá abrigo para churrasco, porém sua função de garagem concorre pelo espaço e não se vê uma mesa ampla ou assentos suficientes para todos.",
+      "pontos_positivos": [
+        "Piscina privativa",
+        "Área coberta",
+        "Churrasqueira e TV anunciadas"
+      ],
+      "pontos_negativos": [
+        "Espaço coberto pode ser ocupado pelos veículos",
+        "Assentos visíveis limitados para oito"
+      ],
+      "evidencias": [
+        "Imagem da piscina: tanque cercado por piso e muro alto.",
+        "Imagem da área coberta: carro e pequena mesa.",
+        "Descrição: área para churrasco, confraternizações e garagem."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Revestimentos internos parecem utilizáveis e não se vê dano grave nos ambientes internos. O muro da piscina tem manchas e fissuras aparentes, e colchões e móveis apresentam aspecto usado; não é possível diagnosticar umidade ou verificar higiene.",
+      "pontos_positivos": [
+        "Pisos e banheiro revestidos",
+        "Interior aparentemente funcional"
+      ],
+      "pontos_negativos": [
+        "Muro externo com manchas e fissuras aparentes",
+        "Mobiliário visivelmente usado"
+      ],
+      "evidencias": [
+        "Galeria: parede ao lado da piscina com marcas e linhas irregulares; fotos dos quartos e banheiro.",
+        "Texto complementar: ainda sem avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Descrição e fotos são coerentes quanto à piscina, quartos e área coberta. O prazo de resposta de alguns dias ou mais é uma ressalva concreta para resolver dúvidas; não há histórico de entrega para corroborar a experiência.",
+      "pontos_positivos": [
+        "Estrutura principal coerente entre texto e fotos"
+      ],
+      "pontos_negativos": [
+        "Prazo de resposta informado de alguns dias ou mais"
+      ],
+      "evidencias": [
+        "Descrição integral e galeria: piscina e espaço coberto.",
+        "Anfitriã: hospeda há 10 meses; responde em alguns dias ou mais.",
+        "Texto complementar: sem avaliações."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Piscina",
+      "Área coberta/garagem",
+      "Cozinha com mesa",
+      "Três dormitórios",
+      "Banheiro"
+    ],
+    "observacoes": [
+      "Piscina integrada a pátio pavimentado murado.",
+      "Cozinha alongada com circulação central.",
+      "Quartos simples com camas e janelas.",
+      "Garagem coberta em formato comprido."
+    ],
+    "limitacoes": [
+      "Fotos noturnas e cobertura parcial; não permitem verificar tamanho exato, funcionamento, higiene, todos os assentos ou capacidade da garagem."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa de praia básica com lazer externo relevante, mas banheiro único e espaços de descanso simples.",
+    "experiencia_esperada": "O grupo pode alternar praia e piscina, preparar refeições e usar a cobertura, com organização dos banhos e do estacionamento.",
+    "principais_pontos_positivos": [
+      "Piscina exclusiva",
+      "Três quartos",
+      "Área coberta"
+    ],
+    "principais_pontos_negativos": [
+      "Banheiro único",
+      "Assentos coletivos pouco demonstrados",
+      "Resposta lenta informada"
+    ],
+    "diferenciais": [
+      "Piscina privativa e cobertura de uso múltiplo"
+    ],
+    "divergencias": [
+      "Capacidade normalizada 8 versus 9 no texto do anúncio; ambos permitem oito."
+    ],
+    "pendencias": [
+      "Distância real da praia e mercados",
+      "Distribuição exata de camas e conforto térmico",
+      "Água quente",
+      "Vagas para dois carros",
+      "Estado do muro e limpeza",
+      "Regras integrais"
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

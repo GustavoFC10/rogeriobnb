@@ -1,0 +1,176 @@
+{
+  "airbnb_id": "1618110516877984295",
+  "titulo": "Casa a uma quadra do mar e do centro de eventos!",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Quadro de reserva exibe total de R$ 2950.00 para oito hóspedes, de 06/02/2027 a 09/02/2027, três noites, com botão Reservar habilitado. Dentro do teto de R$ 3.600.",
+      "Cabeçalho permite oito hóspedes.",
+      "Garagem e estacionamento gratuito anunciados, quantidade de vagas não informada. Cancelamento gratuito antes de 05/02."
+    ],
+    "pendencias": [
+      "Detalhamento das taxas não capturado; verificar o total no fechamento da reserva, sem cobrança adicional obrigatória identificada na captura.",
+      "Consultar regras integrais e disponibilidade atual antes de reservar.",
+      "Confirmar vagas para os dois carros e horários de entrada/saída."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2950,
+    "por_pessoa_brl": 368.75,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O título indica uma quadra do mar, enquanto o destaque menciona cerca de 20 minutos a pé da Praia de Ipanema. Podem ser referências a pontos diferentes da costa, mas o acesso exato não é resolvido. Há indicação de proximidade de praia, sem base para avaliar comércio ou condições da caminhada.",
+      "pontos_positivos": [
+        "Proximidade do mar declarada",
+        "Praia de Ipanema indicada como referência"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Título: uma quadra do mar e do centro de eventos.",
+        "Destaque: aproximadamente 20 minutos a pé da Praia de Ipanema.",
+        "Captura registra divergência de proximidade."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "As duas camas de casal e seis de solteiro declaradas permitem distribuir oito entre três quartos sem usar a sala. A galeria mostra beliche, cama de casal e camas/estruturas simples; um dos quartos não está legível e uma estrutura aparece sem colchão visível, de modo que a configuração pronta e ventilação requerem confirmação.",
+      "pontos_positivos": [
+        "Três quartos e oito camas anunciadas",
+        "Possibilidade de não ocupar a sala para dormir"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: 2 camas de casal e 6 de solteiro.",
+        "Galeria: quarto 2 com beliche e cama de casal; quarto 3 com uma cama de colchão azul e estrutura de outra.",
+        "Ar-condicionado não oferecido."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A casa tem cozinha com geladeira e apoio de lavanderia, Wi-Fi e garagem, mas apenas um banheiro para oito. A cozinha aparenta espaço de preparo básico e a área de serviço não oferece máquina de lavar segundo a lista; água quente também consta como não oferecida. A capacidade da garagem permanece desconhecida.",
+      "pontos_positivos": [
+        "Cozinha e geladeira",
+        "Wi-Fi e lavanderia",
+        "Estacionamento gratuito anunciado"
+      ],
+      "pontos_negativos": [
+        "Um banheiro para oito",
+        "Sem máquina de lavar e água quente segundo anúncio"
+      ],
+      "evidencias": [
+        "Descrição: cozinha, banheiro, lavanderia e garagem.",
+        "Galeria: geladeira, área de cozinha e área de serviço com tanque.",
+        "Texto complementar: um banheiro, água quente indisponível; comodidades: máquina de lavar indisponível."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A varanda coberta ampla e o gramado abrem alternativas para conversar e descansar fora da sala. A churrasqueira é anunciada, mas sua montagem não é verificável. A sala tem sofá em L, enquanto a mesa de jantar parece servir apenas parte do grupo; o espaço físico externo é favorável, sem confirmação de mobiliário suficiente para oito.",
+      "pontos_positivos": [
+        "Varanda coberta",
+        "Gramado e área externa",
+        "Churrasqueira anunciada",
+        "Sofá em L e TV"
+      ],
+      "pontos_negativos": [
+        "Mesa e assentos internos aparentemente limitados para oito"
+      ],
+      "evidencias": [
+        "Galeria: varanda coberta longa e livre, gramado frontal, sofá em L e mesa pequena.",
+        "Descrição: área externa e gramado; destaque: pátio com churrasqueira."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Pisos e paredes visíveis parecem utilizáveis e razoavelmente conservados, com móveis simples e uma área de serviço de acabamento mais rústico. Não há indícios claros de problema grave, mas as fotos ausentes do banheiro e parte dos quartos impedem uma inspeção abrangente.",
+      "pontos_positivos": [
+        "Pisos e paredes visíveis aparentemente em estado funcional"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: sala, cozinha, varanda e área de serviço sem dano grave claramente identificável.",
+        "Blocos cinza no banheiro e quarto 1.",
+        "Texto complementar: sem avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A descrição de ambientes, camas e áreas externas é compatível com boa parte das fotos e existe um histórico favorável muito pequeno do anfitrião em outra acomodação. A indicação divergente de proximidade do mar é ressalva concreta de precisão, embora possa se referir a praias distintas; não há evidência de falha de entrega.",
+      "pontos_positivos": [
+        "Descrição objetiva de estrutura",
+        "Uma avaliação favorável do anfitrião em outra acomodação"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Título: uma quadra do mar; destaque: 20 minutos a pé da Praia de Ipanema; captura aponta divergência.",
+        "Texto complementar: anfitrião com uma avaliação em outro imóvel, média 5,0, dez meses de hospedagem.",
+        "Galeria: sala, cozinha, quartos parcialmente mostrados e área externa compatíveis com a descrição."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala",
+      "Cozinha",
+      "Jantar",
+      "Quartos 2 e 3",
+      "Fachada",
+      "Gramado",
+      "Varanda coberta",
+      "Área de serviço"
+    ],
+    "observacoes": [
+      "Varanda coberta com área livre expressiva; gramado sem mobiliário de lazer identificado.",
+      "Sofá em L e mesa de jantar de porte doméstico.",
+      "Quarto 2 com beliche e cama de casal, quarto 3 com camas/estruturas simples."
+    ],
+    "limitacoes": [
+      "Quarto 1 e banheiro apresentam blocos cinza nas imagens principais, sem inspeção confiável.",
+      "Churrasqueira, número de vagas, ventilação dos dormitórios e total de camas prontas não confirmados visualmente."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa térrea de estrutura simples com varanda e gramado úteis para o grupo, mas com gargalo sanitário e cobertura fotográfica incompleta.",
+    "experiencia_esperada": "Permite alternar sala e varanda durante a convivência; o conforto efetivo depende da montagem das camas e do mobiliário externo, e o acesso real à praia deve ser esclarecido.",
+    "principais_pontos_positivos": [
+      "Três quartos e oito camas declaradas",
+      "Varanda coberta e gramado",
+      "Garagem e Wi-Fi"
+    ],
+    "principais_pontos_negativos": [
+      "Um banheiro",
+      "Água quente não oferecida",
+      "Mesa interna aparentemente pequena"
+    ],
+    "diferenciais": [
+      "Varanda coberta com área livre para permanência"
+    ],
+    "divergencias": [
+      "Título indica uma quadra do mar, destaque indica 20 minutos a pé da Praia de Ipanema; destinos podem diferir."
+    ],
+    "pendencias": [
+      "Confirmar praia mais próxima e trajeto, comércio, configuração das camas e ventilação.",
+      "Solicitar fotos do banheiro e quarto 1; confirmar churrasqueira, assentos externos e vagas para dois carros.",
+      "Confirmar horários, água quente e regras integrais."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

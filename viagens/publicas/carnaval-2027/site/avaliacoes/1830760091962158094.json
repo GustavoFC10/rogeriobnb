@@ -1,0 +1,177 @@
+{
+  "airbnb_id": "1830760091962158094",
+  "titulo": "Sobrado amplo com churrasqueira e 6 vagas",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Captura de 10/12: novo total de R$ 2.081 (anterior R$ 2.601), para oito hóspedes e três noites, com botão Reservar. Nenhuma taxa adicional de valor conhecido.",
+      "Cabeçalho informa 10 hóspedes e campo normalizado indica 8; ambos permitem o grupo, mas a distribuição de camas só documenta sete lugares.",
+      "Descrição e destaques informam duas vagas cobertas e quatro no quintal, estacionamento gratuito. Cancelamento gratuito antes de 05/02; parcial antes do check-in em 06/02."
+    ],
+    "pendencias": [
+      "Confirmar acomodação do oitavo hóspede e capacidade máxima real.",
+      "Confirmar horários, regras integrais, acesso aos dois carros e detalhamento final de taxas."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2081,
+    "por_pessoa_brl": 260.13,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Os 35 minutos a pé até a praia de Guaratuba são administráveis em saídas pontuais, mas tornam pouco espontâneas as idas e voltas durante o dia. Os dois carros ajudam; serviços próximos não foram especificados.",
+      "pontos_positivos": [
+        "Praia alcançável por caminhada ou deslocamento motorizado"
+      ],
+      "pontos_negativos": [
+        "Caminhada declarada de cerca de 35 minutos até a praia"
+      ],
+      "evidencias": [
+        "Destaque do anúncio: praia de Guaratuba a cerca de 35 minutos a pé.",
+        "Texto complementar: Guaratuba, Paraná."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três quartos oferecem divisão favorável e as fotos mostram camas convencionais em ambientes separados. Contudo, duas camas de casal, uma queen e uma de solteiro documentam apenas sete lugares. Sem ar-condicionado anunciado, o conforto térmico e a solução do oitavo permanecem incertos.",
+      "pontos_positivos": [
+        "Três quartos independentes",
+        "Camas convencionais e uma queen"
+      ],
+      "pontos_negativos": [
+        "Oitavo lugar de dormir não descrito",
+        "Ar-condicionado indisponível"
+      ],
+      "evidencias": [
+        "Descrição e texto complementar: três quartos, um deles suíte; camas de casal, solteiro e queen.",
+        "Galeria: camas arrumadas, cortinas e quartos separados.",
+        "Comodidades: ar-condicionado não oferecido."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha e a longa mesa aparecem em um ambiente de boas proporções; fogão, geladeira, lavanderia e dois banheiros sustentam uma rotina de oito pessoas. A descrição oferece ampla capacidade de estacionamento, suficiente para dois carros, mas o acesso e a água quente precisam ser confirmados.",
+      "pontos_positivos": [
+        "Dois banheiros",
+        "Cozinha com fogão e refrigerador declarados",
+        "Máquina de lavar e Wi-Fi",
+        "Duas vagas cobertas mais quintal para veículos"
+      ],
+      "pontos_negativos": [
+        "Água quente listada como não oferecida"
+      ],
+      "evidencias": [
+        "Descrição: cozinha espaçosa, garagem para dois e quintal para quatro.",
+        "Galeria: cozinha, dois banheiros e entrada gradeada.",
+        "Comodidades: máquina de lavar, fogão a gás, refrigerador; água quente indisponível."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Há sala com sofás, uma mesa comprida e espaços amplos de circulação e varanda. A área gourmet declarada pode proporcionar boa permanência coletiva inclusive com abrigo; a galeria não permite confirmar toda a churrasqueira ou os assentos desse espaço.",
+      "pontos_positivos": [
+        "Mesa comprida para refeições coletivas",
+        "Sala com sofás e varanda",
+        "Área gourmet com churrasqueira declarada"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: sofá, mesa comprida, varanda ampla e espaço coberto com mesas.",
+        "Descrição: espaço gourmet com churrasqueira; móveis externos na lista."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Os quartos parecem arrumados, os pisos e banheiros apresentam condição visual satisfatória e não se observam defeitos graves evidentes. O imóvel é antigo em aparência, o que não equivale a má manutenção. As imagens são insuficientes para confirmar a higiene ou os detalhes de conservação.",
+      "pontos_positivos": [
+        "Camas arrumadas e banheiros aparentemente organizados",
+        "Superfícies de fácil limpeza"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: camas com colchas, banheiros revestidos e ambientes internos organizados.",
+        "Texto complementar: anúncio novo, sem avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O anúncio informa estrutura e estacionamento de maneira relativamente específica, com imagens compatíveis com parte da descrição. A capacidade de dez no cabeçalho não coincide com o campo normalizado de oito e o leito adicional não foi explicado. A taxa de resposta de 73% sugere comunicação menos previsível, sem provar falha de entrega.",
+      "pontos_positivos": [
+        "Descrição detalha quartos, banheiros e vagas",
+        "Imagens corroboram quartos e espaços comuns"
+      ],
+      "pontos_negativos": [
+        "Taxa de resposta de 73%",
+        "Distribuição de leitos incompleta em relação à capacidade anunciada"
+      ],
+      "evidencias": [
+        "Texto complementar: novo anúncio, 10 hóspedes, 4 camas, resposta de 73%.",
+        "Campo capacidade.hospedes_max: 8; provável limitação de normalização.",
+        "Descrição: duas vagas cobertas e quatro extras; galeria mostra portão e área frontal."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala",
+      "Área de jantar/cozinha",
+      "Três quartos",
+      "Dois banheiros",
+      "Varanda",
+      "Exterior e entrada gradeada"
+    ],
+    "observacoes": [
+      "Mesa longa e áreas cobertas ampliam a possibilidade de reunir o grupo.",
+      "Piso e circulação interna parecem desimpedidos em vários espaços.",
+      "O portão é visível, mas o número de vagas não pode ser contado com segurança."
+    ],
+    "limitacoes": [
+      "Galeria de 439 px; churrasqueira e equipamentos de cozinha não são integralmente identificáveis.",
+      "Sem comentários de hóspedes para corroborar condições reais."
+    ]
+  },
+  "parecer": {
+    "resumo": "Sobrado com boas proporções e potencial de convivência, mas praia menos conveniente a pé e configuração de descanso incompleta.",
+    "experiencia_esperada": "Adequado para passar períodos na casa e fazer refeições coletivas, com deslocamentos planejados à praia. A experiência depende de confirmação dos leitos e da área gourmet.",
+    "principais_pontos_positivos": [
+      "Varandas e ambientes sociais amplos",
+      "Dois banheiros",
+      "Estacionamento amplo declarado"
+    ],
+    "principais_pontos_negativos": [
+      "Caminhada longa para a praia",
+      "Oitavo leito não esclarecido",
+      "Água quente não oferecida"
+    ],
+    "diferenciais": [
+      "Garagem coberta para dois carros e quintal extra",
+      "Mesa comprida e área gourmet declarada"
+    ],
+    "divergencias": [
+      "Cabeçalho permite dez, campo normalizado oito; ambos permitem oito.",
+      "Captura sinaliza divergência no número normalizado de vagas, mas texto descreve seis.",
+      "Camas descritas comportam sete."
+    ],
+    "pendencias": [
+      "Confirmar leitos, vagas reais, churrasqueira, condições térmicas, água quente e regras."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}
