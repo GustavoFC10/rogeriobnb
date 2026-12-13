@@ -178,13 +178,16 @@ a.city-row[aria-current="true"] { background: #e8f3e5; box-shadow: inset 0 0 0 1
 .tier-chart-label i { flex: 0 0 11px; height: 11px; border-radius: 3px; background: var(--tier-track); }
 .tier-row strong { font-size: 12px; text-align: right; }
 .tier-track span { background: var(--tier-track); }
+.chart-filters { display: flex; flex-wrap: wrap; gap: 8px 10px; margin-block: 8px 14px; }
+.chart-filter-trigger svg { color: var(--green); }
 .scatter-wrap { display: grid; grid-template-columns: 24px minmax(0, 1fr); padding-right: 13px; margin-top: 12px; }
 .scatter-y { display: flex; justify-content: space-between; flex-direction: column; color: var(--muted); font-size: 10px; margin: -6px 0; }
 .scatter-grid { position: relative; height: clamp(165px, 24vw, 280px); border: 1px solid #e0e9df; background: repeating-linear-gradient(to bottom, #e8eee7 0 1px, transparent 1px 20%); }
 .scatter-budget { position: absolute; inset-block: 0; border-left: 1px dashed #96652e; pointer-events: none; }
-.scatter-point { position: absolute; display: block; width: 12px; height: 12px; border-radius: 50%; background: #438354be; border: 2px solid white; transform: translate(-50%, 50%); }
-.scatter-point:hover, .scatter-point:focus-visible { background: var(--forest); z-index: 1; }
+.scatter-point { position: absolute; display: block; width: var(--point-size); height: var(--point-size); border-radius: 50%; background: var(--tier-track); border: 1px solid var(--tier-ink); transform: translate(-50%, 50%); }
+.scatter-point:hover, .scatter-point:focus-visible { outline: 2px solid var(--tier-ink); outline-offset: 1px; z-index: 1; }
 .scatter-x { grid-column: 2; display: flex; justify-content: space-between; font-size: 10px; color: var(--muted); margin-top: 7px; }
+.scatter-legend { display: flex; flex-wrap: wrap; gap: 5px 12px; margin: 9px 0 0; padding: 0; list-style: none; }
 .scatter-caption { min-height: 29px; margin-top: 13px; font-size: 12px; line-height: 1.35; color: var(--muted); }
 
 .method-page { max-width: 1100px; margin-inline: auto; }
@@ -316,6 +319,18 @@ details[open] > summary > svg { transform: rotate(180deg); }
 .amenities-sheet-header h2 { font-size: clamp(20px, 3vw, 25px); letter-spacing: -.035em; }
 .amenities-sheet-header .icon-button { flex-shrink: 0; }
 .amenities-sheet-content { overflow-y: auto; overscroll-behavior: contain; background: #f3f7f1; padding: 13px 20px; }
+.amenities-dialog.chart-filter-dialog { max-width: 464px; margin-inline: auto; }
+.chart-filter-content { display: flex; flex-direction: column; gap: 8px; overflow: hidden; }
+.chart-filter-content > .search-box, .chart-filter-toolbar { flex-shrink: 0; }
+.chart-filter-toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px; }
+.chart-filter-toolbar p { color: var(--muted); font-size: 13px; }
+.chart-filter-toolbar .button { min-height: 34px; padding: 5px 9px; font-size: 12px; }
+.chart-filter-options { min-height: 0; max-height: 343px; overflow-y: auto; overscroll-behavior: contain; padding: 2px; }
+.chart-filter-options label { display: flex; align-items: center; gap: 10px; min-height: 44px; padding: 6px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); cursor: pointer; }
+.chart-filter-options label + label { margin-top: 4px; }
+.chart-filter-options label:has(input:checked) { border-color: #bad4bc; background: #e8f3e5; }
+.chart-filter-options input { flex-shrink: 0; width: 16px; height: 16px; margin: 0; accent-color: var(--green); cursor: pointer; }
+.chart-filter-options span { overflow-wrap: anywhere; }
 .filter-city { display: grid; gap: 6px; margin: 0 0 14px; color: var(--ink); font-size: 13px; font-weight: 700; }
 .filter-city select { width: 100%; background-color: var(--surface); }
 .amenities-heading { font-size: 15px; }
@@ -564,6 +579,7 @@ body:has(.property-photo-dialog[open]) { overflow: hidden; }
   .amenities-dialog { width: 100%; margin: auto 0 0; border-radius: 20px 20px 0 0; }
   .amenities-sheet { max-height: 92dvh; }
   .amenities-sheet-content { padding: 12px; }
+  .chart-filter-content .search-box input { font-size: 16px; }
   .amenities-grid { grid-template-columns: minmax(0, 1fr); gap: 7px; }
   .amenities-sheet-header, .amenities-sheet-footer { padding-inline: 14px; }
   .amenities-sheet-footer { padding-bottom: max(12px, env(safe-area-inset-bottom)); }

@@ -7,7 +7,7 @@ import { brl, costBenefitOf, number, quantile } from './data/catalogo';
 import { useTrip } from './data/viagens';
 
 export default function Analysis() {
-  const { path, cities, listings, hasClassification } = useTrip();
+  const { id, path, cities, listings, hasClassification } = useTrip();
   const [params, setParams] = useSearchParams();
   const hasUnknownCity = listings.some((listing) => !listing.city);
   const requestedCity = params.get('cidade');
@@ -55,7 +55,7 @@ export default function Analysis() {
           <CityChart city={city} />
           <div className="analysis-chart-stack">
             <BudgetChart items={items} />
-            {hasClassification && <RankChart items={items} />}
+            {hasClassification && <RankChart key={`${id}:${city}`} initialCity={city} />}
             <CoverageChart items={items} evaluated={evaluated} scored={scored.length} hasClassification={hasClassification} />
           </div>
         </div>
@@ -63,7 +63,7 @@ export default function Analysis() {
 
       {hasClassification && <section className="page-section">
         <SectionTitle title="Comparação dos imóveis" />
-        <PriceScoreChart items={items} />
+        <PriceScoreChart key={`${id}:${city}`} initialCity={city} />
       </section>}
     </> : <div className="surface empty-state">
       <SectionTitle title="Ainda não há imóveis nesta viagem" description="Os gráficos serão exibidos após a importação do catálogo." />

@@ -20,6 +20,7 @@ const linkLines = existsSync(linkFile) ? readFileSync(linkFile, 'utf8').split(/\
 const hasLinks = linkLines && (!existsSync(sourceFile) || linkLines.some((line) => line.trim() && !line.trim().startsWith('#')));
 const site = pathToFileURL(`${selected.site}/`);
 const reviewOutput = new URL('avaliacoes/', site);
+const packagesDirectory = join(selected.folder, 'pacotes');
 
 function writeJson(file, value) {
   const content = JSON.stringify(value, null, 2) + '\n';
@@ -87,17 +88,34 @@ function linkCollection() {
   return { metadados: { local, checkin, checkout, hospedes, teto_total_brl, total_registros_unicos: records.length }, imoveis: records };
 }
 
-function readReviews() {
+function readQueuedLots() {
+  const file = join(packagesDirectory, 'fila-avaliacao.json');
+  let queue;
+  try {
+    queue = readJson(file);
+  } catch (error) {
+    if (!['ENOENT', 'EACCES', 'EPERM'].includes(error.code)) throw error;
+    return null;
+  }
+  return new Map(Object.entries(queue.lotes)
+    .flatMap(([lot, rooms]) => Object.keys(rooms).map((id) => [id, lot])));
+}
+
+function readReviews(lots) {
   const directory = pathToFileURL(`${join(selected.folder, 'avaliacoes')}/`);
   const results = new Map();
   const unreadable = [];
   if (existsSync(directory)) {
     for (const file of readdirSync(directory).sort()) {
-      if (!/^avaliacao_lote_\d+(?:_\d+)?\.json$/.test(file)) continue;
+      const lot = /^avaliacao_(lote_\d+)(?:_\d+)?\.json$/.exec(file)?.[1];
+      if (!lot) continue;
       try {
         const batch = readJson(new URL(file, directory));
         if (trip.metodologia && batch.metodologia_version !== trip.metodologia) continue;
-        for (const review of batch.avaliacoes) results.set(review.airbnb_id, review);
+        for (const review of batch.avaliacoes) {
+          results.set(review.airbnb_id, review);
+          lots.set(review.airbnb_id, lot);
+        }
       } catch (error) {
         if (!['EACCES', 'EPERM'].includes(error.code)) throw error;
         unreadable.push(file);
@@ -147,7 +165,7 @@ if (hasCaptures) {
   const python = process.env.ROGERIO_PYTHON || 'python';
   const galleries = spawnSync(python, [
     fileURLToPath(new URL('../scrapper_inicial/preparar_lotes_gpt.py', import.meta.url)),
-    '--capturas', captures, '--entrada', fileURLToPath(sourceFile), '--saida', join(selected.folder, 'pacotes'),
+    '--capturas', captures, '--entrada', fileURLToPath(sourceFile), '--saida', packagesDirectory,
     '--indice-fotos', join(selected.site, 'galerias.json'), '--somente-fotos', '--completar-indice',
   ], { stdio: 'inherit' });
   if (galleries.error) throw galleries.error;
@@ -161,8 +179,10 @@ if (process.platform === 'win32' && hasCaptures) {
   if (photos.error) throw photos.error;
   if (photos.status !== 0) throw new Error(`A geração de fotos falhou para ${trip.nome}.`);
 }
-const batches = readReviews();
-const packages = packageData(relative(fileURLToPath(root), join(selected.folder, 'pacotes')).replaceAll('\\', '/'));
+const queuedLots = readQueuedLots();
+const lots = queuedLots ?? new Map();
+const batches = readReviews(lots);
+const packages = packageData(relative(fileURLToPath(root), packagesDirectory).replaceAll('\\', '/'));
 const { properties, count, detailed } = refreshProperties(source.imoveis, packages);
 if (hasLinks) writeJson(sourceFile, source);
 
@@ -182,6 +202,7 @@ const listings = source.imoveis.map((record) => {
   const capturedPrice = confirmedPrice(record, packages.get(id)?.reserva, source.metadados);
   const comodidades = packages.get(id)?.comodidades;
   const previous = previousById.get(id);
+  const lot = lots.get(id) ?? (review || !queuedLots ? previous?.lot : undefined);
   const reportedAmenities = comodidades?.destaques_normalizados ?? previous?.amenities;
   const amenities = Object.fromEntries(Object.keys(amenityLabels)
     .filter((key) => typeof reportedAmenities?.[key] === 'boolean')
@@ -200,6 +221,7 @@ const listings = source.imoveis.map((record) => {
     id,
     title: record.titulo || property.titulo || review?.titulo || `Imóvel ${id}`,
     city: record.localidade || record.municipio || property.localidade || previous?.city || (hasCaptures ? capturedCity(captures, id) : null),
+    ...(lot ? { lot } : {}),
     type: record.tipo || property.tipo || null,
     price,
     perPerson,

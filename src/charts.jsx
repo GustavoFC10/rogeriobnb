@@ -1,12 +1,14 @@
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import { MapPin, Wallet } from 'lucide-react';
 import { Link } from 'react-router';
+import ChartScopeFilters, { useChartScope } from './ChartScopeFilters';
 import { searchMunicipalities, unknownCity, unknownCityLabel } from './data/analise';
 import { absoluteScoreOf, brl, classificationOf, number, tierOf } from './data/catalogo';
 import { RANKS } from './data/classificacao.mjs';
 import { useTrip } from './data/viagens';
 
 const percent = (count, total) => total ? count / total * 100 : 0;
+const tierLabel = (tier) => tier === 'sem-classificacao' ? 'Sem classificação' : tier[0].toUpperCase() + tier.slice(1);
 
 export function CityChart({ city }) {
   const { path, listings, metadata } = useTrip();
@@ -69,7 +71,9 @@ export function BudgetChart({ items }) {
   </section>;
 }
 
-export function RankChart({ items }) {
+export function RankChart({ initialCity }) {
+  const { listings } = useTrip();
+  const { items, scope, setScope, lotIds } = useChartScope(listings, initialCity);
   const counts = new Map(RANKS.map((rank) => [rank, 0]));
   let classified = 0;
   let provisional = 0;
@@ -83,13 +87,14 @@ export function RankChart({ items }) {
   return <section className="surface chart-panel" aria-labelledby="rank-chart-title">
     <div className="chart-heading"><div>
       <h3 id="rank-chart-title">Distribuição por faixa</h3>
-      <p>{number(classified)} com faixa · {number(items.length - classified)} sem classificação</p>
+      <p role="status">{number(classified)} com faixa · {number(items.length - classified)} sem classificação</p>
     </div></div>
+    <ChartScopeFilters scope={scope} onChange={setScope} lotIds={lotIds} />
     <ul className="tier-bars" role="list">
       {RANKS.map((rank) => {
         const count = counts.get(rank);
         return <li key={rank} className={`tier-row tier-${rank}`}>
-          <span className="tier-chart-label"><i aria-hidden="true" />{rank[0].toUpperCase() + rank.slice(1)}</span>
+          <span className="tier-chart-label"><i aria-hidden="true" />{tierLabel(rank)}</span>
           <span className="tier-track" aria-hidden="true"><span style={{ width: `${percent(count, classified)}%` }} /></span>
           <strong>{number(count)}</strong>
         </li>;
@@ -119,34 +124,47 @@ export function CoverageChart({ items, evaluated, scored, hasClassification }) {
   </section>;
 }
 
-export function PriceScoreChart({ items }) {
-  const { path, metadata } = useTrip();
+export function PriceScoreChart({ initialCity }) {
+  const { path, metadata, listings } = useTrip();
   const [selected, setSelected] = useState(null);
   const budget = metadata.teto_total_brl;
-  const points = items.map((listing) => ({ listing, quality: absoluteScoreOf(listing) }))
-    .filter(({ listing, quality }) => Number.isFinite(listing.price) && Number.isFinite(quality));
+  const plottable = useMemo(() => listings.filter((listing) =>
+    Number.isFinite(listing.price) && Number.isFinite(absoluteScoreOf(listing))), [listings]);
+  const { items, scope, setScope, lotIds } = useChartScope(plottable, initialCity);
+  const points = useMemo(() => items.map((listing) => ({
+    listing, quality: absoluteScoreOf(listing), tier: tierOf(listing),
+  })), [items]);
+  const presentTiers = new Set(points.map(({ tier }) => tier));
+  // Reduz o diâmetro conforme a densidade sem perder os pontos em recortes grandes.
+  const pointSize = 4 + 12 / (1 + Math.sqrt(points.length / 10));
   const maxPrice = Math.max(budget ?? 1, 1, ...points.map(({ listing }) => listing.price));
   const active = points.find(({ listing }) => listing.id === selected);
   return <section className="surface chart-panel scatter-panel" aria-labelledby="price-quality-title">
     <div className="chart-heading"><div>
       <h3 id="price-quality-title">Preço e Qualidade</h3>
-      <p>{number(points.length)} imóveis com preço da busca e nota de Qualidade.</p>
+      <p role="status">{number(points.length)} {points.length === 1 ? 'imóvel' : 'imóveis'} com preço da busca e nota de Qualidade.</p>
     </div></div>
+    <ChartScopeFilters scope={scope} lotIds={lotIds} onChange={(next) => { setScope(next); setSelected(null); }} />
     {points.length === 0 ? <p className="muted">Nenhum imóvel com os dois dados neste recorte.</p> : <>
       <div className="scatter-wrap">
         <div className="scatter-y" aria-hidden="true">{[10, 8, 6, 4, 2, 0].map((value) => <span key={value}>{value}</span>)}</div>
-        <div className="scatter-grid" role="group" aria-label="Qualidade de 0 a 10 por preço total da estadia" onMouseLeave={() => setSelected(null)}>
+        <div className="scatter-grid" role="group" aria-label="Qualidade de 0 a 10 por preço total da estadia"
+          onMouseLeave={() => setSelected(null)} style={{ '--point-size': `${pointSize}px` }}>
           {budget > 0 && <span className="scatter-budget" aria-hidden="true" style={{ left: `${percent(budget, maxPrice)}%` }} />}
-          {points.map(({ listing, quality }) => {
-            const detail = `${listing.title}, ${brl(listing.price)}, qualidade ${number(quality)} de 10`;
-            return <Link key={listing.id} className="scatter-point" to={path(`/imoveis/${listing.id}`)}
+          {points.map(({ listing, quality, tier }) => {
+            const detail = `${listing.title}, ${brl(listing.price)}, qualidade ${number(quality)} de 10, ${tierLabel(tier)}`;
+            return <Link key={listing.id} className={`scatter-point tier-${tier}`} to={path(`/imoveis/${listing.id}`)}
               title={detail} aria-label={detail} onMouseEnter={() => setSelected(listing.id)} onFocus={() => setSelected(listing.id)}
               onBlur={() => setSelected(null)} style={{ left: `${percent(listing.price, maxPrice)}%`, bottom: `${quality * 10}%` }} />;
           })}
         </div>
         <div className="scatter-x" aria-hidden="true">{[0, .5, 1].map((value) => <span key={value}>{brl(value * maxPrice)}</span>)}</div>
       </div>
-      <p className="scatter-caption">{active ? `${active.listing.title} · ${brl(active.listing.price)} · ${number(active.quality)}/10`
+      <ul className="scatter-legend" aria-label="Faixas dos imóveis" role="list">
+        {[...RANKS, 'sem-classificacao'].filter((tier) => presentTiers.has(tier)).map((tier) =>
+          <li key={tier} className={`tier-chart-label tier-${tier}`}><i aria-hidden="true" />{tierLabel(tier)}</li>)}
+      </ul>
+      <p className="scatter-caption">{active ? `${active.listing.title} · ${brl(active.listing.price)} · ${number(active.quality)}/10 · ${tierLabel(active.tier)}`
         : budget > 0 ? `A linha tracejada marca o teto de ${brl(budget)}. Cada ponto abre um imóvel.` : 'Cada ponto abre o imóvel correspondente.'}</p>
     </>}
   </section>;
