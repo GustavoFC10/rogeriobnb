@@ -1,0 +1,189 @@
+{
+  "airbnb_id": "53977097",
+  "titulo": "Sobrado em Pontal do Paraná",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta exibida com botão Reservar para 8 hóspedes, 06/02/2027 a 09/02/2027, total capturado de R$ 2400.00, abaixo de R$ 3.600.",
+      "Capacidade de 14 no cabeçalho; oferta para oito. Até 10 carros segundo descrição, estacionamento gratuito e amplo segundo comentário.",
+      "Check-in flexível, checkout antes de 19:00; cancelamento gratuito antes de 05/02."
+    ],
+    "pendencias": [
+      "Reconferir disponibilidade, total e composição das taxas na reserva; a captura não discrimina taxas.",
+      "Consultar regras integrais, não capturadas.",
+      "Confirmar quantidade de quartos disponíveis e condições de acesso ao imóvel."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2400,
+    "por_pessoa_brl": 300,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A distância declarada de 600 m e o relato de caminho reto na própria rua favorecem praia a pé. Comércio útil e possibilidades de passeio são corroborados por comentário, embora parte das informações seja de 2022.",
+      "pontos_positivos": [
+        "Praia de Leste acessível a pé",
+        "Mercado, padaria e farmácias relatados",
+        "Acesso fácil corroborado em 2026"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: 600 m da praia.",
+        "Destaque: cerca de 10 minutos a pé e Praça do Privê próxima.",
+        "Comentário de janeiro de 2022: caminho reto, comércio e acesso a Pontal do Sul e Matinhos.",
+        "Comentário de janeiro de 2026: localização ótima e acesso fácil."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 7,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A configuração de seis quartos e seis camas no cabeçalho sugere boa separação para oito, corroborada por relato de quartos espaçosos. Contudo só três camas de casal estão detalhadas e a descrição menciona sete quartos. Não se confirma a disposição restante; sem ar-condicionado, com andar superior descrito como arejado.",
+      "pontos_positivos": [
+        "Vários dormitórios e quartos espaçosos relatados",
+        "Ventilação favorável no piso superior relatada"
+      ],
+      "pontos_negativos": [
+        "Andar inferior descrito como pouco iluminado"
+      ],
+      "evidencias": [
+        "Texto complementar: 6 quartos e 6 camas; lista detalhada de três camas de casal.",
+        "Descrição: 7 quartos, 2 suítes.",
+        "Comentário de 2022: 2 quartos embaixo e 4 em cima, espaçosos e piso superior arejado.",
+        "Galeria: quarto com cama de casal.",
+        "Comodidades: ar-condicionado indisponível."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Quantidade anunciada de banheiros e estacionamento amplo favorecem fortemente a rotina de oito, com cozinha equipada e freezer. A casa tem escadas e não oferece Wi-Fi; a quantidade e funcionalidade atuais dos banheiros merecem confirmação.",
+      "pontos_positivos": [
+        "5,5 banheiros anunciados",
+        "Estacionamento amplo",
+        "Freezer, fogão, geladeira e utensílios",
+        "Chuveiro externo"
+      ],
+      "pontos_negativos": [
+        "Wi-Fi indisponível",
+        "Circulação entre dois pavimentos"
+      ],
+      "evidencias": [
+        "Texto complementar: 5,5 banheiros; descrição: até 10 carros.",
+        "Galeria: garagem comprida, cozinha com fogão e refrigerador.",
+        "Comentário de 2022: quatro banheiros internos, um externo, freezer horizontal e amplo estacionamento.",
+        "Comodidades: água quente, freezer, itens básicos de cozinha, Wi-Fi indisponível."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Sobrado oferece sala espaçosa, varanda comprida e área de churrasqueira com banco e mesa, permitindo reunir o grupo sob abrigo. A mobília social parece básica e a ausência anunciada de TV reduz alternativas de lazer interno.",
+      "pontos_positivos": [
+        "Sala ampla relatada",
+        "Varanda coberta",
+        "Churrasqueira e mesa com bancos"
+      ],
+      "pontos_negativos": [
+        "Assentos internos de conforto aparentemente básico",
+        "TV indisponível"
+      ],
+      "evidencias": [
+        "Galeria: varanda, bancos na sala, churrasqueira e mesa com bancos.",
+        "Comentário de 2022: sala superior espaçosa.",
+        "Comodidades: área de jantar externa e churrasqueira a carvão; TV indisponível."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A galeria mostra revestimentos e móveis de aspecto antigo, mas não comprova deterioração relevante. Há ressalva concreta sobre limpeza em 2022, sem repetição documentada na avaliação de 2026, o que impede concluir que persista.",
+      "pontos_positivos": [
+        "Áreas fotografadas aparentemente utilizáveis"
+      ],
+      "pontos_negativos": [
+        "Limpeza poderia ser melhor segundo relato antigo"
+      ],
+      "evidencias": [
+        "Comentário de janeiro de 2022: limpeza poderia ser melhor.",
+        "Galeria: pisos, armários e bancada da churrasqueira.",
+        "Comentário de janeiro de 2026: experiência favorável sem menção específica à limpeza."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Há evidência de estadias realizadas e de correspondência quanto ao porte e acesso. A comunicação anunciada é uma ressalva concreta (14% de resposta e demora de dias), e a diferença de contagem de quartos exige esclarecimento, sem concluir fraude.",
+      "pontos_positivos": [
+        "Dois relatos de estadias efetivas",
+        "Porte e acesso corroborados"
+      ],
+      "pontos_negativos": [
+        "Taxa de resposta de 14% e prazo de dias ou mais",
+        "Número de quartos inconsistente no anúncio"
+      ],
+      "evidencias": [
+        "Texto complementar: 14% de resposta, responde em alguns dias ou mais; 6 quartos no cabeçalho.",
+        "Descrição: 7 quartos.",
+        "Comentários de 2022 e 2026: casa grande e acesso fácil."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Fachada do sobrado",
+      "Varanda superior",
+      "Cozinha",
+      "Dormitório",
+      "Sala",
+      "Garagem coberta",
+      "Churrasqueira e mesa externa"
+    ],
+    "observacoes": [
+      "Varanda longa e garagem extensa, com área de refeições independente da sala.",
+      "Cama de casal sobre base revestida, sem confirmação de colchão."
+    ],
+    "limitacoes": [
+      "Apenas um dormitório claramente fotografado; banheiros não aparecem na galeria.",
+      "Não se confirma quais quartos e instalações estarão liberados para oito hóspedes."
+    ]
+  },
+  "parecer": {
+    "resumo": "Sobrado amplo com estrutura coletiva promissora, sujeito a confirmação de distribuição e comunicação.",
+    "experiencia_esperada": "Praia a pé, refeições coletivas e espaço para se espalhar são plausíveis. A organização da reserva requer atenção à resposta do anfitrião e à preparação do imóvel.",
+    "principais_pontos_positivos": [
+      "Acesso à praia e serviços",
+      "Múltiplos banheiros e estacionamento amplo",
+      "Varanda e churrasqueira"
+    ],
+    "principais_pontos_negativos": [
+      "Comunicação anunciada lenta e pouco responsiva",
+      "Ressalva antiga de limpeza",
+      "Sem Wi-Fi nem TV"
+    ],
+    "diferenciais": [
+      "Porte e quantidade anunciada de banheiros"
+    ],
+    "divergencias": [
+      "Descrição menciona 7 quartos; cabeçalho e relato de 2022 indicam 6. Só três camas estão detalhadas.",
+      "Cabeçalho indica 5,5 banheiros; relato de 2022 enumera cinco, sem esclarecer lavabo."
+    ],
+    "pendencias": [
+      "Confirmar quartos liberados e oito lugares de dormir",
+      "Confirmar configuração e funcionamento atual dos banheiros",
+      "Confirmar limpeza e condições térmicas"
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

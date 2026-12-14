@@ -136,17 +136,17 @@ Troque `--limite 1` por `--airbnb-id <id>` para escolher um imóvel. Use `--limi
 
 `atualizar` importa os pareceres e completa o índice de galerias a partir das capturas locais. As galerias já registradas são preservadas. No Windows, o comando também gera as capas e imagens das capturas novas ou alteradas antes de montar o catálogo, usando PowerShell. A primeira atualização funciona antes da coleta. Use `npm run viagem -- fotos <viagem>` para refazer as capas e imagens manualmente.
 
-### Fluxo premium
+### Fluxo premium com OpenRouter
 
-Para selecionar a Groq em uma viagem, defina `"fluxoAvaliacao": "premium"` no `viagem.json` e forneça `GROQ_API_KEY` no ambiente do terminal que executará `avaliar`. O valor padrão de `fluxoAvaliacao` é `"padrao"`. Use `--fluxo padrao` ou `--fluxo premium` para sobrescrever a escolha em um comando.
+Copie `scrapper_inicial/.env.example` para `scrapper_inicial/.env.openrouter.local` e cole sua chave após `OPENROUTER_API_KEY=`. O arquivo local é ignorado pelo Git. `OPENROUTER_MODEL` é opcional e usa `openai/gpt-4.1-mini` por padrão. Se escolher outro modelo, use um que aceite imagens e saída estruturada em JSON. [Chaves do OpenRouter](https://openrouter.ai/settings/keys) · [Modelo padrão](https://openrouter.ai/openai/gpt-4.1-mini)
 
-O fluxo premium usa `qwen/qwen3.8-27b` no modo instruct. Cada chamada recebe o JSON do imóvel e até três imagens obtidas da galeria capturada. O avaliador trabalha com até quatro chamadas simultâneas e respeita o tempo de espera sinalizado pela Groq. Os pareceres validados ficam disponíveis para a retomada, e cada lote completo usa o mesmo formato que `atualizar` já importa. A duração depende da cota ativa da conta. [Modelo e cota da Groq](https://console.groq.com/docs/models)
+Use `--fluxo premium` para uma execução ou defina `"fluxoAvaliacao": "premium"` no `viagem.json` para tornar esse fluxo o padrão da viagem. `openrouter` também é aceito como alias de `premium`.
 
-Para comparar um lote, use uma rodada própria. `planejar` é uma prévia local e dispensa a chave. `avaliar` envia dados e imagens à Groq e está sujeito à cobrança da conta. Os resultados da rodada de comparação ficam em `avaliacoes/rodadas/piloto-groq/`.
+`planejar` é uma prévia local e dispensa a chave. `avaliar` envia o JSON do imóvel e até três imagens da galeria por chamada e consome créditos da conta. O avaliador faz até quatro chamadas simultâneas e guarda os pareceres validados para retomar a execução. Use uma rodada própria para comparar um lote. As avaliações da rodada ficam em `avaliacoes/rodadas/piloto-openrouter/`.
 
 ```powershell
-npm run viagem -- planejar carnaval-2027 --fluxo premium --rodada piloto-groq --lote lote_01
-npm run viagem -- avaliar carnaval-2027 --fluxo premium --rodada piloto-groq --lote lote_01
+npm run viagem -- planejar carnaval-2027 --fluxo premium --rodada piloto-openrouter --lote lote_01
+npm run viagem -- avaliar carnaval-2027 --fluxo premium --rodada piloto-openrouter --lote lote_01
 ```
 
 ## Site e Vercel

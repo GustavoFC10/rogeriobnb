@@ -1,0 +1,185 @@
+{
+  "airbnb_id": "1612507395777916627",
+  "titulo": "alugo casa por diária R$800 + taxa de limpeza.",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Quadro de reserva: R$ 2.000 para oito hóspedes de 06/02 a 09/02/2027, com botão Reservar habilitado.",
+      "Descrição exige R$ 200 na saída; considerados adicionalmente por prudência, resultando em R$ 2.200 provisórios. O título menciona R$ 800 por diária, divergente do total específico das datas; três diárias nessa tarifa mais a taxa seriam R$ 2.600, não adotados como total principal.",
+      "Texto complementar anuncia dez hóspedes; campo normalizado registra oito. Ambas as informações permitem o grupo de oito.",
+      "Estacionamento gratuito anunciado; quintal e varanda mostram veículos em posições distintas, sem confirmação de duas vagas simultâneas.",
+      "Cancelamento gratuito antes de 07/01/2027; reembolso parcial antes de 30/01. Exige trazer roupa de cama, pano de louça e saco de lixo e devolver o imóvel limpo."
+    ],
+    "pendencias": [
+      "Confirmar se os R$ 200 já integram o total, valor final e eventual outra taxa obrigatória.",
+      "Confirmar duas vagas simultâneas, horários de entrada/saída e regras integrais.",
+      "Confirmar a lotação anunciada e os oito lugares para dormir."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2200,
+    "por_pessoa_brl": 275,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A frente voltada para o mar e o acesso direto anunciado favorecem retornos rápidos para refeições e descanso, sem mobilizar os carros a cada ida à praia. A conveniência de compras e passeios ainda não é conhecida.",
+      "pontos_positivos": [
+        "Acesso direto à praia declarado",
+        "Vista marítima e proximidade corroboradas pela varanda"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: casa em Itapoá, com acesso direto à praia.",
+        "Galeria: varanda com grade e mar imediatamente ao fundo."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Há três quartos declarados e indícios de beliche e camas convencionais, permitindo alguma separação entre hóspedes. Contudo, a distribuição completa das três camas registradas não está demonstrada para oito; os dormitórios visíveis são simples, com pouco espaço livre e cortinas leves. É necessário levar roupa de cama.",
+      "pontos_positivos": [
+        "Três quartos anunciados",
+        "Beliche e camas convencionais visíveis",
+        "Janelas nos quartos fotografados"
+      ],
+      "pontos_negativos": [
+        "Roupa de cama a cargo do grupo",
+        "Pouco espaço livre em quarto com beliche"
+      ],
+      "evidencias": [
+        "Capacidade: 3 quartos e 3 camas; sem distribuição.",
+        "Galeria Quarto 1: estrutura de beliche e outra cama; Quarto 2: cama junto à janela.",
+        "Descrição exige roupa de cama; lista informa ar-condicionado indisponível."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha integrada com geladeira, micro-ondas, armários e bancada de apoio permite preparar refeições, embora o espaço de trabalho não pareça amplo para vários cozinheiros. Dois banheiros e ducha externa ajudam na volta da praia; a água quente não é oferecida. Há espaço de estacionamento aparente, mas a operação dos dois carros precisa ser confirmada.",
+      "pontos_positivos": [
+        "Dois banheiros declarados",
+        "Cozinha com equipamentos visíveis e bancada",
+        "Máquina de lavar, ducha externa e Wi-Fi anunciados",
+        "Estacionamento gratuito"
+      ],
+      "pontos_negativos": [
+        "Água quente indicada como indisponível",
+        "Necessidade de levar insumos de limpeza e entregar a casa limpa",
+        "Superfície de preparo relativamente limitada"
+      ],
+      "evidencias": [
+        "Galeria Cozinha completa: geladeira, micro-ondas, armários e bancada.",
+        "Comodidades: máquina de lavar, ducha externa, Wi-Fi, estacionamento; água quente indisponível.",
+        "Descrição: trazer pano de louça e saco de lixo; entregar limpo."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A varanda coberta com mesa longa e vista do mar é uma área de permanência particularmente útil para o grupo, inclusive em chuva moderada. Jantar interno, sala integrada e quintal ampliam as alternativas; a sala tem assentos limitados e a varanda também aparece utilizada para estacionar, podendo reduzir o espaço social.",
+      "pontos_positivos": [
+        "Varanda coberta com mesa comprida e vista marítima",
+        "Quintal e áreas internas integradas",
+        "Churrasqueira e jantar externo anunciados"
+      ],
+      "pontos_negativos": [
+        "Assentos internos não aparentam atender oito simultaneamente",
+        "Possível disputa de espaço entre estacionamento e convivência na varanda"
+      ],
+      "evidencias": [
+        "Galeria Fotos adicionais: mesa longa, cadeiras de praia, carro e vista marítima na varanda.",
+        "Galeria Área de jantar e Sala de estar: mesa interna, sofá e televisão.",
+        "Comodidades: churrasqueira e área de jantar externa."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Revestimentos, mobiliário e cozinha parecem utilizáveis, com padrão doméstico simples. Há sinais de uso cotidiano e objetos espalhados nas fotografias, mas isso não demonstra sujeira na entrega. Sem imagens dos banheiros nem relatos de hóspedes, o padrão de higiene permanece pouco corroborado.",
+      "pontos_positivos": [
+        "Pisos e paredes aparentemente íntegros nas áreas mostradas",
+        "Não se identificam danos graves nas imagens"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: áreas ocupadas por pessoas, utensílios e objetos de uso cotidiano.",
+        "Texto complementar: nenhuma avaliação de hóspedes."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A exigência de materiais próprios e de devolução limpa é explícita, e a galeria sustenta parte da estrutura. A taxa de resposta de 33% e a demora de dias constituem fragilidade concreta de comunicação para esclarecer a chegada e resolver eventuais problemas. Não há relatos de falha efetiva de hospedagem.",
+      "pontos_positivos": [
+        "Exigências de preparação e limpeza declaradas",
+        "Fotos coerentes com cozinha, varanda e acesso costeiro"
+      ],
+      "pontos_negativos": [
+        "Taxa de resposta baixa e prazo de resposta longo"
+      ],
+      "evidencias": [
+        "Texto complementar: taxa de resposta 33%, responde em alguns dias ou mais.",
+        "Descrição integral: obrigações do hóspede explicitadas.",
+        "Avaliações: zero comentários."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha",
+      "Área de jantar",
+      "Quartos 1 e 2",
+      "Fachada e quintal",
+      "Varanda coberta"
+    ],
+    "observacoes": [
+      "Casa térrea com espaços internos integrados.",
+      "Varanda com mesa longa voltada ao mar, também utilizada como abrigo de veículo.",
+      "Quarto com beliche e cama adicional visíveis."
+    ],
+    "limitacoes": [
+      "Terceiro quarto e dois banheiros não demonstrados.",
+      "Não é possível contar todos os lugares para dormir nem comprovar duas vagas simultâneas.",
+      "Churrasqueira não identificada com segurança nas imagens."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa de praia simples, com forte vocação para convivência junto ao mar.",
+    "experiencia_esperada": "O grupo pode alternar praia, refeições e varanda com facilidade; o descanso e a logística exigem esclarecimento prévio e preparação de roupas de cama e materiais próprios.",
+    "principais_pontos_positivos": [
+      "Acesso costeiro muito conveniente",
+      "Varanda ampla e coberta",
+      "Cozinha e dois banheiros anunciados"
+    ],
+    "principais_pontos_negativos": [
+      "Comunicação do anfitrião pouco responsiva",
+      "Água quente não oferecida",
+      "Obrigação de levar materiais e devolver limpa"
+    ],
+    "diferenciais": [
+      "Mesa externa sob cobertura com vista do mar"
+    ],
+    "divergencias": [
+      "Capacidade de dez no texto e oito no campo normalizado; não implica impedimento para oito."
+    ],
+    "pendencias": [
+      "Distribuição completa das camas e climatização efetiva",
+      "Dois carros simultâneos e horários de entrada/saída",
+      "Comércio próximo, banheiros, churrasqueira e regras integrais"
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

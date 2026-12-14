@@ -1,0 +1,159 @@
+{
+  "airbnb_id": "1688731701077210010",
+  "titulo": "casa em Pontal do Paraná",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Total de R$ 2.036 explicitamente exibido para oito hóspedes de 06/02 a 09/02/2027; oferta e botão Reservar ativos.",
+      "Capacidade anunciada de dez hóspedes. Estacionamento gratuito no local anunciado, sem número de vagas.",
+      "Check-in entre 16h e 18h, janela curta que exige planejamento da chegada; checkout antes das 10h. Cancelamento gratuito antes de 05/02/2027 e parcial antes do check-in de 06/02. Não há taxa obrigatória adicional identificada."
+    ],
+    "pendencias": [
+      "Confirmar estacionamento para dois veículos, regras completas e localização exata.",
+      "Detalhamento das taxas não capturado; validar total na reserva.",
+      "Solicitar fotos efetivamente carregadas e distribuição dos lugares de dormir."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2036,
+    "por_pessoa_brl": 254.5,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Há acesso à praia anunciado, mas não há distância ao acesso mais próximo. A referência de 30 minutos de caminhada até Praia do Leste sugere uma opção de passeio a pé, sem comprovar conveniência das idas e voltas diárias. O resumo menciona Matinhos enquanto o anúncio identifica Pontal do Paraná.",
+      "pontos_positivos": [
+        "Acesso à praia anunciado",
+        "Descrição menciona vizinhança tranquila, sem corroboração independente"
+      ],
+      "pontos_negativos": [
+        "Caminhada de cerca de 30 minutos até a praia especificamente citada, caso seja a escolhida"
+      ],
+      "evidencias": [
+        "Texto complementar: casa em Pontal do Paraná; destaque menciona Matinhos e 30 minutos a pé até Praia do Leste.",
+        "Descrição: vizinhança tranquila."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "Três quartos e três camas são declarados, sem tipos, distribuição, lugares adicionais ou imagens utilizáveis. Não é possível avaliar se oito pessoas dormirão confortavelmente. A indisponibilidade de ar-condicionado é conhecida, mas a ventilação alternativa não.",
+      "pontos_positivos": [
+        "Três quartos declarados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Capacidade: dez hóspedes, três quartos, três camas, distribuição vazia.",
+        "Comodidades: ar-condicionado indisponível.",
+        "Galeria anexada não exibe fotografias."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A estrutura anunciada de cozinha, dois banheiros, Wi-Fi e ducha externa sustenta uma rotina básica para oito. Água quente não é oferecida, e não há máquina de lavar. Sem fotos, não é possível verificar bancada, equipamentos, circulação, instalações ou acomodação dos dois carros.",
+      "pontos_positivos": [
+        "Dois banheiros, cozinha e ducha externa anunciados",
+        "Wi-Fi e estacionamento gratuito anunciados"
+      ],
+      "pontos_negativos": [
+        "Água quente não oferecida",
+        "Máquina de lavar indisponível"
+      ],
+      "evidencias": [
+        "Comodidades: cozinha, Wi-Fi, ducha externa, estacionamento; água quente e máquina de lavar indisponíveis.",
+        "Capacidade: dois banheiros."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Piscina, churrasqueira, pátio e TV anunciados indicam possibilidades úteis de permanência no imóvel. A ausência de fotografias utilizáveis impede avaliar a escala, o abrigo, a quantidade de assentos ou a exclusividade dos espaços; a nota é uma estimativa preliminar baseada apenas nos recursos declarados.",
+      "pontos_positivos": [
+        "Piscina e churrasqueira anunciadas",
+        "Pátio e TV mencionados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Destaques: piscina, churrasqueira e pátio.",
+        "Comodidades: piscina, churrasqueira e TV.",
+        "Galeria: captura em branco."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "Não há fotografias dos ambientes nem relatos de hóspedes. A descrição genérica não sustenta avaliação do estado físico ou de higiene.",
+      "pontos_positivos": [],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria anexada sem fotografias visíveis.",
+        "Avaliações: zero comentários."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "Há indicadores favoráveis de resposta, mas a descrição é genérica e não há fotos utilizáveis ou histórico de estadias para confrontar as características anunciadas. A divergência entre municípios no resumo e no texto exige esclarecimento, sem evidência de que decorra de conduta do anfitrião.",
+      "pontos_positivos": [
+        "Taxa de resposta de 90% e prazo de poucas horas",
+        "Horários de entrada e saída explicitados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: taxa de resposta de 90%, responde em poucas horas; zero avaliações.",
+        "Descrição integral genérica; resumo cita Matinhos, identificação principal Pontal do Paraná.",
+        "Galeria em branco; metadados registram cinco fotos, sem conteúdo visual disponível."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": false,
+    "ambientes_identificados": [],
+    "observacoes": [
+      "A captura foi examinada, mas mostra apenas a interface, botão Reservar e rodapé, sem imagens da propriedade."
+    ],
+    "limitacoes": [
+      "Não foi possível realizar análise visual dos ambientes.",
+      "O JSON declara cinco fotos capturadas, porém nenhuma está visível no anexo.",
+      "Nenhuma conclusão física foi derivada dos metadados das fotos."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa com lazer anunciado e dados insuficientes para caracterizar a experiência física.",
+    "experiencia_esperada": "Em tese, permite combinar praia, refeições e piscina; a adequação real para oito amigos depende de imagens e esclarecimentos sobre distribuição, espaços sociais e deslocamentos.",
+    "principais_pontos_positivos": [
+      "Piscina e churrasqueira declaradas",
+      "Dois banheiros e cozinha anunciados",
+      "Estacionamento gratuito"
+    ],
+    "principais_pontos_negativos": [
+      "Água quente não oferecida",
+      "Janela de entrada estreita e saída antes das 10h"
+    ],
+    "diferenciais": [
+      "Combinação anunciada de piscina, churrasqueira e pátio"
+    ],
+    "divergencias": [
+      "Identificação principal em Pontal do Paraná, destaque menciona Matinhos.",
+      "Metadados indicam galeria completa com cinco fotos, mas a captura é vazia; falha da extração, não atribuída ao anfitrião."
+    ],
+    "pendencias": [
+      "Solicitar galeria utilizável",
+      "Confirmar tipos de camas, ventilação e distribuição para oito",
+      "Confirmar dimensões funcionais da piscina, assentos, exclusividade e abrigo",
+      "Confirmar acesso à praia, serviços, duas vagas e regras completas"
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

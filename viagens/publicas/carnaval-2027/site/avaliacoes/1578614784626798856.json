@@ -1,0 +1,188 @@
+{
+  "airbnb_id": "1578614784626798856",
+  "titulo": "Casa na praia",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Texto complementar: oferta de R$ 2787.00 para 8 hóspedes, 06/02/2027 a 09/02/2027, com botão Reservar; total exibido inferior a R$ 3.600.",
+      "Cabeçalho e descrição permitem até 12 hóspedes, consulta aceita para oito.",
+      "Garagem declarada para até três carros, gratuita.",
+      "Check-in após 13h e checkout antes de 13h; cancelamento gratuito antes de 23/01."
+    ],
+    "pendencias": [
+      "Confirmar lugares para dormir além das três camas de casal; capacidade confortável de oito não demonstrada.",
+      "Confirmar composição do total e eventual cobrança obrigatória adicional: detalhamento de taxas não capturado.",
+      "Reconferir disponibilidade e regras integrais antes da reserva."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2787,
+    "por_pessoa_brl": 348.38,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A distância declarada de 850 m ao mar permite caminhadas razoáveis, com mercado grande na esquina e acesso descrito como fácil. Isso favorece refeições em casa e idas à praia sem uso obrigatório dos carros; o percurso não foi corroborado por hóspedes.",
+      "pontos_positivos": [
+        "Praia a 850 m declarados",
+        "Mercado grande na esquina",
+        "Acesso fácil e tranquilidade declarados"
+      ],
+      "pontos_negativos": [
+        "Caminhada com itens de praia requer algum esforço"
+      ],
+      "evidencias": [
+        "Descrição: Praia de Leste, 850 m do mar, mercado grande na esquina",
+        "Destaques: aproximadamente 10 minutos a pé"
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Três quartos com camas de casal permitem descanso separado para seis pessoas. A galeria mostra outras superfícies de dormir cuja identidade e disponibilidade não são claras, portanto não se pode garantir como os dois hóspedes restantes dormirão. Não há ar-condicionado oferecido.",
+      "pontos_positivos": [
+        "Três quartos independentes",
+        "Camas convencionais visíveis"
+      ],
+      "pontos_negativos": [
+        "Três camas de casal documentadas acomodam apenas seis; arranjo adicional indefinido"
+      ],
+      "evidencias": [
+        "Texto complementar: três camas de casal",
+        "Galeria: quartos com camas e imagens adicionais de cama sem inventário conclusivo",
+        "Comodidades: ar-condicionado não oferecido"
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Três banheiros e garagem para três carros são vantagens concretas para oito pessoas. A cozinha com geladeira, bancada e armários e a lavanderia com máquina permitem rotina doméstica; a água quente consta como não oferecida, apesar de banheiros completos.",
+      "pontos_positivos": [
+        "Três banheiros, uma suíte",
+        "Cozinha equipada declarada",
+        "Lavadora e Wi-Fi",
+        "Garagem para três carros"
+      ],
+      "pontos_negativos": [
+        "Água quente listada como não oferecida"
+      ],
+      "evidencias": [
+        "Descrição: cozinha equipada, lavadora, três banheiros e garagem até três carros",
+        "Galeria: três banheiros, cozinha com geladeira e área de bancada",
+        "Comodidades: água quente indisponível"
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A sala ampla com sofás, mesa de jantar e varanda coberta oferecem possibilidades de reunião em clima seco ou chuva, e o gramado amplia o espaço de descanso. A mesa e os assentos visíveis parecem modestos para oito de uma vez; não há TV oferecida.",
+      "pontos_positivos": [
+        "Sala ampla",
+        "Varanda coberta e gramado",
+        "Mesa para refeições e rede visível"
+      ],
+      "pontos_negativos": [
+        "Assentos coletivos limitados no enquadramento",
+        "TV não oferecida"
+      ],
+      "evidencias": [
+        "Galeria: sofás na sala, mesa de jantar, varanda, gramado e rede",
+        "Descrição: sala grande e bom quintal",
+        "Comodidades: TV indisponível"
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Os cômodos e instalações aparentam conservação doméstica satisfatória, embora simples, com algumas superfícies de acabamento modesto. A correspondência às fotos é corroborada por hóspede e o resumo indica limpeza favorável, sem relatos específicos de problemas.",
+      "pontos_positivos": [
+        "Conservação aparente satisfatória",
+        "Resumo do anúncio favorável à limpeza"
+      ],
+      "pontos_negativos": [
+        "Nenhum problema relevante de manutenção confirmado"
+      ],
+      "evidencias": [
+        "Galeria: pisos, camas, paredes e banheiros de acabamento simples",
+        "Comentário de janeiro de 2026: casa conforme fotos",
+        "Destaques: limpeza com nota 5,0"
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Um dos dois comentários confirma a correspondência às fotos e boa comunicação, e o outro recomenda a casa. A capacidade anunciada é superior aos lugares convencionais de dormir descritos; confirmar o arranjo é importante para transparência, sem concluir que o anúncio seja enganoso.",
+      "pontos_positivos": [
+        "Correspondência às fotos relatada",
+        "Boa comunicação relatada"
+      ],
+      "pontos_negativos": [
+        "Inventário de camas não esclarece acomodação de oito"
+      ],
+      "evidencias": [
+        "Comentários de janeiro de 2026: recomendação, casa conforme fotos e boa comunicação",
+        "Texto complementar: capacidade 12 e três camas de casal",
+        "Anfitrião: 100% de resposta"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Área de jantar e cozinha",
+      "Três quartos",
+      "Três banheiros",
+      "Varanda",
+      "Quintal",
+      "Área de armazenamento"
+    ],
+    "observacoes": [
+      "Sala com sofás e circulação ampla.",
+      "Mesa de jantar próxima à cozinha.",
+      "Varanda coberta com acesso ao gramado e rede.",
+      "Banheiros com acabamentos simples e louças visíveis."
+    ],
+    "limitacoes": [
+      "Resolução reduzida e fotos adicionais não permitem identificar todas as camas como distintas.",
+      "Garagem de três carros é declaração, não mensuração visual.",
+      "Não é possível confirmar o funcionamento de chuveiros."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa espaçosa de Praia de Leste, com boa logística doméstica e ambientes sociais agradáveis, mas arranjo de sono incompleto para oito.",
+    "experiencia_esperada": "Compras e praia tendem a ser práticas; três banheiros reduzem filas e varanda e quintal ajudam a descansar. A organização das camas é a principal condição a esclarecer.",
+    "principais_pontos_positivos": [
+      "Três banheiros",
+      "Garagem declarada para três carros",
+      "Mercado na esquina",
+      "Varanda e quintal"
+    ],
+    "principais_pontos_negativos": [
+      "Só seis lugares em camas documentadas",
+      "Água quente não oferecida na lista"
+    ],
+    "diferenciais": [
+      "Combinação de três banheiros, lavanderia e localização próxima ao comércio"
+    ],
+    "divergencias": [
+      "Capacidade estruturada 8, cabeçalho e descrição 12.",
+      "Três camas de casal não explicam a lotação total."
+    ],
+    "pendencias": [
+      "Confirmar camas/colchões adicionais e ventilação.",
+      "Confirmar funcionamento e temperatura dos chuveiros."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

@@ -1,0 +1,167 @@
+{
+  "airbnb_id": "1804428361323321765",
+  "titulo": "Casa para locação Temporada",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Total de R$ 1959.00 exibido para 8 hóspedes, de 06/02/2027 a 09/02/2027, com botão Reservar; abaixo de R$ 3.600. Nenhuma taxa obrigatória adicional quantificada na captura.",
+      "Cabeçalho permite 10 hóspedes; consulta e campo normalizado indicam 8.",
+      "Estacionamento gratuito anunciado; cancelamento gratuito antes de 05/02 e parcial antes do check-in."
+    ],
+    "pendencias": [
+      "Confirmar camas para oito, pois cabeçalho anuncia somente uma cama apesar das fotos.",
+      "Confirmar duas vagas, horários e regras integrais."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1959,
+    "por_pessoa_brl": 244.88,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O acesso à praia próxima e a possibilidade de passeio pela orla colonial de São Francisco do Sul são úteis, mas não há distância, rota ou serviços próximos documentados. A conveniência diária permanece preliminar.",
+      "pontos_positivos": [
+        "Acesso à praia declarado",
+        "Possibilidade de passeios pela orla colonial"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: São Francisco do Sul, acesso à praia e orla colonial nas proximidades.",
+        "Galeria exterior mostra terreno cercado, sem rota para praia ou comércio."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Quatro quartos declarados sugerem boa divisão, e as fotos mostram múltiplas superfícies de dormir e ar-condicionado em pelo menos um quarto. Contudo, uma imagem é repetida entre quartos 2 e 3 e o cabeçalho informa uma única cama; não se consegue validar oito lugares independentes das áreas sociais.",
+      "pontos_positivos": [
+        "Quatro quartos declarados",
+        "Ar-condicionado anunciado e visível em um quarto",
+        "Quarto com duas camas aparentes"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: quarto 1 com duas camas aparentes; quartos 2 e 3 com mesma imagem de cama de casal; quarto 4 com outra cama.",
+        "Texto complementar: 10 hóspedes, 4 quartos, 1 cama."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A bancada extensa e a cozinha bem integrada favorecem cozinhar para oito. Dois banheiros, água quente, máquina de lavar, Wi-Fi e estacionamento declarado aliviam gargalos típicos. A quantidade de vagas e a configuração dos banheiros ainda precisam ser verificadas.",
+      "pontos_positivos": [
+        "Bancada extensa e geladeira",
+        "Dois banheiros e água quente declarados",
+        "Lavadora e estacionamento gratuito anunciados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria área de jantar: cozinha comprida com armários, bancada e refrigerador.",
+        "Comodidades: água quente, máquina de lavar, Wi-Fi, itens básicos de cozinha.",
+        "Cabeçalho: dois banheiros."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Sala mobiliada, mesa coletiva ampla e varanda coberta com assentos e rede formam ambientes complementares para o grupo. O espaço coberto permite refeições e conversas mesmo com chuva; não é possível confirmar se todos se acomodam simultaneamente no mesmo conjunto de assentos.",
+      "pontos_positivos": [
+        "Sala com sofás e TV",
+        "Mesa ampla integrada à cozinha",
+        "Varanda coberta com assentos e rede"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria sala e jantar: sofá, poltronas e mesa de várias cadeiras.",
+        "Galeria exterior: área coberta mobiliada e circulação lateral.",
+        "Comodidades: móveis externos e TV."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Revestimentos, bancadas e móveis parecem bem mantidos e organizados. O pátio aparenta cuidado; não há fotos dos banheiros nem comentários de limpeza para corroborar o padrão de entrega.",
+      "pontos_positivos": [
+        "Acabamentos aparentemente conservados",
+        "Ambientes organizados nas fotos"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria sala, cozinha e pátio: pisos e móveis aparentemente íntegros.",
+        "Anúncio novo sem avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A descrição é genérica e a apresentação das camas não esclarece a capacidade anunciada. As fotos comprovam parte da estrutura e as comodidades são detalhadas, mas taxa de resposta de 70% e prazo de até um dia indicam menor previsibilidade de comunicação, sem comprovar falhas de entrega.",
+      "pontos_positivos": [
+        "Comodidades detalhadas",
+        "Fotos de ambientes sociais e dormitórios"
+      ],
+      "pontos_negativos": [
+        "Taxa de resposta de 70% e prazo de até um dia",
+        "Apresentação pouco esclarecedora da configuração de camas"
+      ],
+      "evidencias": [
+        "Texto complementar: anúncio novo, 70% de resposta, até um dia.",
+        "Cabeçalho informa 1 cama, galeria mostra várias e repete foto entre quartos 2 e 3."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala",
+      "Cozinha e jantar",
+      "Quartos anunciados 1 a 4",
+      "Varanda coberta",
+      "Pátio e corredor lateral"
+    ],
+    "observacoes": [
+      "Cozinha com superfície de trabalho extensa e mesa próxima.",
+      "Sala com mobiliário para relaxar e varanda coberta mobiliada.",
+      "Quartos 2 e 3 são ilustrados pela mesma foto; não contar duas vezes."
+    ],
+    "limitacoes": [
+      "Banheiros não fotografados.",
+      "Não é possível confirmar todos os quartos, camas, climatização ou duas vagas."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa com espaços sociais versáteis e infraestrutura declarada favorável ao grupo; distribuição efetiva de camas precisa de confirmação.",
+    "experiencia_esperada": "Refeições e permanência na casa tendem a funcionar bem, com alternativas internas e cobertas; a conveniência da praia e a divisão dos oito ainda são incertas.",
+    "principais_pontos_positivos": [
+      "Cozinha extensa",
+      "Dois banheiros declarados",
+      "Varanda coberta e sala confortável"
+    ],
+    "principais_pontos_negativos": [
+      "Comunicação menos previsível",
+      "Configuração de camas não esclarecida"
+    ],
+    "diferenciais": [
+      "Integração de áreas internas e externas cobertas"
+    ],
+    "divergencias": [
+      "Cabeçalho de 10 hóspedes e uma cama; campo normalizado 8 hóspedes; fotos mostram várias camas e duplicação entre quartos."
+    ],
+    "pendencias": [
+      "Confirmar camas e quartos distintos, banheiros e climatização",
+      "Distância da praia e comércio",
+      "Dois carros e regras"
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

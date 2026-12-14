@@ -1,0 +1,183 @@
+{
+  "airbnb_id": "1552796640561772412",
+  "titulo": "Sua casa na Praia",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Oferta exibida com botão de reserva para oito hóspedes, de 06/02/2027 a 09/02/2027, por R$ 2254.00, abaixo de R$ 3.600.",
+      "Garagem gratuita declarada para pelo menos seis carros; pátio amplo visível.",
+      "Check-in entre 15:00 e 22:00; checkout antes de 11:00.",
+      "Cancelamento gratuito antes de 5 de fevereiro. Se você cancelar antes do check-in em 6 de fevereiro, receberá um reembolso parcial."
+    ],
+    "pendencias": [
+      "Confirmar inclusão de todas as taxas obrigatórias no total: a captura não apresenta composição nem confirma sua inclusão.",
+      "Conferir regras integrais e disponibilidade antes de reservar.",
+      "Confirmar solução de acomodação para os oito; oferta para oito e cabeçalho para dez, mas descrição informa seis lugares em camas."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2254,
+    "por_pessoa_brl": 281.75,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os 300 m declarados até o mar favorecem a rotina a pé; um hóspede confirma proximidade de praia e serviços. As opções de passeios de carro ampliam a flexibilidade, mas não se conhece o trajeto exato nem a oferta de comércio.",
+      "pontos_positivos": [
+        "Praia próxima declarada e corroborada qualitativamente",
+        "Opções de outras praias de carro"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: 300 m do mar.",
+        "Destaque: Prainha e Praia Grande a curta distância de carro.",
+        "Comentário de janeiro de 2026: perto da praia e tudo próximo.",
+        "Galeria: imagem aérea contextualiza o litoral."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três quartos separados com camas de casal permitem boa divisão para seis, mas não há solução documentada para os outros dois. O ar-condicionado anunciado e os dormitórios fixos são favoráveis, porém não se pode presumir colchões extras ou sofá-cama.",
+      "pontos_positivos": [
+        "Três dormitórios separados",
+        "Ar-condicionado anunciado"
+      ],
+      "pontos_negativos": [
+        "Somente seis lugares de dormir documentados para oito"
+      ],
+      "evidencias": [
+        "Descrição: três camas de casal e conforto para até seis.",
+        "Galeria quartos 1 a 3: camas de casal; foto adicional mostra aparelho de ar-condicionado sem confirmar cobertura dos quartos.",
+        "Texto complementar: três camas e dez hóspedes; reserva consultada para oito."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha com armários, bancada, refrigerador e aparelhos visíveis tem boa base para cozinhar, e o pátio amplo resolve a logística dos carros. Um único banheiro limita o uso simultâneo; há chuveiro externo, mas água quente não é oferecida segundo a lista.",
+      "pontos_positivos": [
+        "Cozinha equipada e armazenamento",
+        "Garagem declarada para pelo menos seis carros",
+        "Wi-Fi e chuveiro externo"
+      ],
+      "pontos_negativos": [
+        "Um banheiro completo",
+        "Água quente listada como indisponível",
+        "Máquina de lavar não oferecida"
+      ],
+      "evidencias": [
+        "Descrição: cozinha completa, um banheiro, garagem para pelo menos seis carros.",
+        "Galeria cozinha: armários, pia, refrigerador e aparelhos; exterior: pátio amplo.",
+        "Comodidades: chuveiro externo, Wi-Fi; água quente e máquina de lavar indisponíveis."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Sala, área de jantar e extensa varanda coberta oferecem alternativas para o grupo ficar junto mesmo com chuva. Churrasqueira e piscina circular acima do solo permitem lazer adicional; a piscina parece pequena para oito simultaneamente, mas o conjunto é versátil.",
+      "pontos_positivos": [
+        "Área gourmet coberta e pátio espaçoso",
+        "Sala e mesa de jantar separadas funcionalmente",
+        "Piscina e churrasqueira"
+      ],
+      "pontos_negativos": [
+        "Piscina de porte aparentemente limitado para uso simultâneo por oito"
+      ],
+      "evidencias": [
+        "Descrição: área gourmet, piscina e acesso a toda casa.",
+        "Galeria sala e jantar: sofá e mesa; exterior: varanda, rede e mesa; fotos adicionais: piscina circular e pátio.",
+        "Comentário de janeiro de 2026: espaço bem reservado."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Revestimentos, armários e móveis visíveis parecem em condição satisfatória, com ambientes organizados. Não se identificam danos graves, mas a resolução da captura e o único comentário não permitem comprovar higiene ou manutenção excepcional.",
+      "pontos_positivos": [
+        "Ambientes visualmente organizados",
+        "Revestimentos e cozinha aparentemente íntegros"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: pisos, cozinha, quartos e banheiro sem sinais graves evidentes.",
+        "Descrição afirma banheiro limpo e funcional; comentário não detalha limpeza."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A descrição é específica sobre estrutura, garagem e capacidade confortável de seis, corroborada pelas fotos. O hóspede relata atenção do anfitrião; entretanto, a oferta para oito e o cabeçalho para dez não esclarecem como os excedentes dormem. É uma lacuna material de entrega, não prova de engano.",
+      "pontos_positivos": [
+        "Descrição detalhada e coerente com a estrutura visual",
+        "Comentário elogia anfitrião",
+        "Resposta anunciada de 100%"
+      ],
+      "pontos_negativos": [
+        "Oferta para oito sem detalhar acomodação além de seis"
+      ],
+      "evidencias": [
+        "Descrição: três quartos de casal, seis hóspedes com conforto.",
+        "Texto complementar: dez hóspedes; campo normalizado: oito.",
+        "Comentário de janeiro de 2026: anfitrião super atencioso."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala",
+      "Cozinha",
+      "Área de jantar",
+      "Três quartos",
+      "Banheiro",
+      "Varanda coberta",
+      "Pátio",
+      "Piscina circular",
+      "Chuveiro externo"
+    ],
+    "observacoes": [
+      "Áreas sociais amplas, com alternativas cobertas e abertas.",
+      "Três quartos com camas de casal; nenhum leito extra confirmado.",
+      "Pátio pavimentado amplo e piscina circular elevada."
+    ],
+    "limitacoes": [
+      "Mosaico estreito e algumas imagens pequenas ou incompletas; não se confirma capacidade da mesa, distribuição de climatização ou estado da piscina."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa com espaços de convivência muito favoráveis, mas acomodação dos oito ainda precisa ser esclarecida.",
+    "experiencia_esperada": "O grupo pode aproveitar praia, refeições e área gourmet, alternando entre varanda e sala; descanso de dois hóspedes é a principal questão não resolvida.",
+    "principais_pontos_positivos": [
+      "Praia próxima",
+      "Área coberta e piscina",
+      "Estacionamento amplo"
+    ],
+    "principais_pontos_negativos": [
+      "Apenas seis lugares de dormir documentados",
+      "Banheiro único",
+      "Água quente não oferecida na lista"
+    ],
+    "diferenciais": [
+      "Varanda gourmet e pátio com piscina",
+      "Garagem declarada para seis carros"
+    ],
+    "divergencias": [
+      "Cabeçalho de dez hóspedes, capacidade normalizada de oito e descrição de conforto para seis; lugares extras não documentados."
+    ],
+    "pendencias": [
+      "Confirmar camas para dois hóspedes adicionais, água quente, itens básicos, climatização e condições de uso da piscina."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

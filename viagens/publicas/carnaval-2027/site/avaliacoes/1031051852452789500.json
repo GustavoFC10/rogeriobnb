@@ -1,0 +1,187 @@
+{
+  "airbnb_id": "1031051852452789500",
+  "titulo": "Casa de Praia Balneário Gaivotas",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Total exibido de R$ 2856.00 para 06/02/2027 a 09/02/2027, oito hóspedes, três noites; botão Reservar habilitado na captura.",
+      "Cabeçalho anuncia 10 hóspedes, campo normalizado informa 8; ambos permitem oito.",
+      "Total explícito dentro do teto; discriminação de taxas não capturada, sem cobrança extra identificada.",
+      "Estacionamento gratuito no local; quantidade não indicada.",
+      "Check-in após 14h, checkout antes de 12h; combinar entrega de chaves previamente.",
+      "Cancelamento gratuito antes de 07/01; reembolso parcial se cancelado antes de 30/01.",
+      "Levar roupas de cama e banho, cadeiras de praia e guarda-sol."
+    ],
+    "pendencias": [
+      "Confirmar solução de descanso para oito: descrição das camas acomoda seis sem complementos.",
+      "Confirmar duas vagas e regras integrais."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2856,
+    "por_pessoa_brl": 357,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A descrição situa a praia a duas quadras, mercado e farmácia a três e dois bares a duas, favorecendo a rotina a pé. Os comentários confirmam proximidade e tranquilidade do balneário. O destaque de dez minutos até Praia do Leste não identifica necessariamente o mesmo trecho de praia.",
+      "pontos_positivos": [
+        "Praia e serviços cotidianos próximos",
+        "Tranquilidade relatada",
+        "Acesso a outras praias declarado"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral: duas quadras da praia, três de mercado e farmácia; acesso a Caiobá, Praia de Leste e Pontal do Paraná.",
+        "Comentário de fevereiro de 2024: próxima da praia e balneário tranquilo.",
+        "Destaque: 10 minutos a pé até Praia do Leste."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 4,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A descrição e as fotos mostram duas camas de casal e um beliche, acomodando seis sem complementos. Oito exigem uma solução adicional que não está descrita; não se presume que o sofá seja cama. O segundo dormitório é compacto e não há ar-condicionado anunciado, embora não exista relato de calor.",
+      "pontos_positivos": [
+        "Dois quartos separados",
+        "Camas fixas visíveis"
+      ],
+      "pontos_negativos": [
+        "Dois lugares para dormir sem solução demonstrada",
+        "Quarto com beliche e cama de casal tem circulação aparentemente limitada",
+        "Enxoval deve ser levado"
+      ],
+      "evidencias": [
+        "Descrição: quarto com cama de casal e outro com cama de casal e beliche.",
+        "Galeria: quarto 1 com cama de casal e beliche; quarto 2 com cama de casal.",
+        "Comodidades: ar-condicionado indisponível."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Fogão, geladeira, pia e utensílios básicos permitem preparar refeições, mas a bancada é estreita para vários cozinheiros. Um banheiro gera espera para oito e água quente consta como não oferecida. Chuveiro externo e Wi-Fi são úteis; há portão e área frontal acessível a carro, sem confirmação de duas vagas.",
+      "pontos_positivos": [
+        "Cozinha com equipamentos essenciais visíveis",
+        "Wi-Fi e chuveiro externo",
+        "Estacionamento gratuito anunciado"
+      ],
+      "pontos_negativos": [
+        "Um banheiro",
+        "Água quente não oferecida",
+        "Superfície de preparo limitada"
+      ],
+      "evidencias": [
+        "Galeria: cozinha linear, fogão, geladeira, pia; banheiro com box; carro junto ao portão.",
+        "Descrição: utensílios básicos.",
+        "Comodidades: água quente indisponível, chuveiro externo e estacionamento gratuito."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A varanda coberta com churrasqueira, bancada e várias cadeiras de praia é um espaço efetivo para reunir o grupo mesmo com chuva, complementada pela sala com sofá e TV. A mesa interna pequena e a possível necessidade de retirar carros para liberar área são concessões de uso, não impedimentos demonstrados.",
+      "pontos_positivos": [
+        "Varanda coberta ampla em relação aos ambientes internos",
+        "Churrasqueira com bancada",
+        "Sala com TV e Chromecast"
+      ],
+      "pontos_negativos": [
+        "Mesa interna aparentemente pequena para oito",
+        "Estacionamento e convivência podem disputar a área frontal"
+      ],
+      "evidencias": [
+        "Galeria: varanda com churrasqueira, cadeiras de praia e cadeiras comuns; carro próximo ao portão; sala com sofá em L e mesa pequena.",
+        "Descrição: TV, Chromecast e varanda com churrasqueira."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A estrutura visível tem acabamento simples e aparência organizada, com móveis funcionais. As avaliações de limpeza exibidas são favoráveis, embora os dois comentários capturados não detalhem higiene. Não há evidência concreta de deterioração grave.",
+      "pontos_positivos": [
+        "Aparência organizada",
+        "Histórico de limpeza favorável na plataforma"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: revestimentos, sofá, bancada e banheiro aparentemente íntegros.",
+        "Texto complementar: limpeza 5,0 nas quatro avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os relatos são positivos quanto à casa, localização e anfitriã; as condições de entrega de chaves e enxoval estão expressas. Contudo, a capacidade anunciada não vem acompanhada de solução de descanso para oito, uma lacuna material de transparência que deve ser esclarecida, sem afirmar descumprimento ocorrido.",
+      "pontos_positivos": [
+        "Anfitriã elogiada",
+        "Entrega de chaves e necessidade de enxoval informadas",
+        "Taxa de resposta 100%"
+      ],
+      "pontos_negativos": [
+        "Descrição não esclarece acomodação de todos os hóspedes admitidos"
+      ],
+      "evidencias": [
+        "Comentário de fevereiro de 2024: anfitriã super querida.",
+        "Texto complementar: exatidão e comunicação 5,0; perfil responde em poucas horas.",
+        "Descrição de camas para seis versus consulta de oito."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha",
+      "Dois quartos",
+      "Banheiro",
+      "Varanda frontal coberta",
+      "Churrasqueira",
+      "Área de acesso de veículos"
+    ],
+    "observacoes": [
+      "Varanda com várias cadeiras e churrasqueira permite uso coletivo prolongado.",
+      "Cozinha linear e mesa interna compacta.",
+      "As camas observadas corroboram a distribuição descrita, suficiente para seis sem complementos."
+    ],
+    "limitacoes": [
+      "Não se confirma capacidade para dormir oito, dimensões ou número de vagas.",
+      "Fotos não comprovam disponibilidade de água quente nem conforto térmico."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa de praia com entorno favorável e varanda social funcional, mas com lacuna importante na acomodação para oito.",
+    "experiencia_esperada": "Praia, compras e churrasco podem ocupar boa parte da estadia; a definição de onde dois hóspedes adicionais dormirão é necessária antes de confirmar a reserva.",
+    "principais_pontos_positivos": [
+      "Praia e serviços próximos",
+      "Varanda coberta com churrasqueira",
+      "Atendimento elogiado"
+    ],
+    "principais_pontos_negativos": [
+      "Lugares de dormir demonstrados insuficientes para oito",
+      "Um banheiro",
+      "Mesa interna pequena"
+    ],
+    "diferenciais": [
+      "Varanda equipada para convivência",
+      "Mercado e farmácia a poucas quadras"
+    ],
+    "divergencias": [
+      "Capacidade de 8 no campo estruturado e 10 no cabeçalho, mas descrição de camas para seis.",
+      "Duas quadras até a praia segundo descrição; destaque cita dez minutos até Praia do Leste, possivelmente outro acesso."
+    ],
+    "pendencias": [
+      "Confirmar acomodação dos dois hóspedes adicionais sem presumir uso do sofá, duas vagas, regras integrais, água quente, ventilação e trajeto efetivo à praia."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

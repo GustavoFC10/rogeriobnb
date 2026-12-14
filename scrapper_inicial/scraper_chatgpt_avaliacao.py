@@ -32,7 +32,7 @@ from prioridade_imoveis import Prioridade, calcular_prioridade
 
 if TYPE_CHECKING:
     from playwright.sync_api import Locator, Page
-    from avaliacao_groq import AvaliadorGroq
+    from avaliacao_api import AvaliadorOpenRouter
     from rpa_base.edge_gui import Controle, EdgeAberto
 
 
@@ -41,6 +41,7 @@ NAVEGADOR_PADRAO = "msedge" if os.name == "nt" else "chromium"
 URL_CHATGPT = "https://chatgpt.com/"
 LOTES_POR_CICLO = 8
 PAUSA_ENTRE_CICLOS = 3 * 3600 + 15 * 60
+FLUXOS = ("padrao", "freestyle", "premium", "openrouter")
 
 SELETOR_COMPOSITOR = '#prompt-textarea[contenteditable="true"], textarea#prompt-textarea'
 SELETOR_TURNO_USUARIO = '[data-message-author-role="user"]'
@@ -77,7 +78,7 @@ def argumentos() -> argparse.Namespace:
     parser.add_argument("--saida", type=Path, required=True)
     parser.add_argument("--prompt", type=Path, required=True)
     parser.add_argument("--viagem", type=Path, help="Configuração da viagem para priorizar a fila.")
-    parser.add_argument("--fluxo", choices=("padrao", "premium", "freestyle"),
+    parser.add_argument("--fluxo", choices=FLUXOS,
                         help="Sobrescreve fluxoAvaliacao da viagem nesta execução.")
     parser.add_argument("--ordem-lotes", action="store_true", help="Segue a ordem numérica dos lotes preparados.")
     parser.add_argument("--checkpoint", type=Path, help="Padrão: checkpoint.json na pasta de saída.")
@@ -877,7 +878,7 @@ def selecionar_pendentes(grupos, pasta_resultados: Path, checkpoint: Path, model
                         salvar_checkpoint(str(checkpoint), estado)
                     marcar_como_processado(str(checkpoint), chave)
                 continue
-        envio = f"{len(itens)} chamadas à Groq" if fluxo == "premium" else f"{2 * len(itens)} anexos"
+        envio = f"{len(itens)} chamadas via OpenRouter" if fluxo == "premium" else f"{2 * len(itens)} anexos"
         print(f"{saida.name}: {len(itens)} imóveis e {envio}.")
         if not args.executar and not args.ordem_lotes:
             for item in itens:
@@ -902,8 +903,10 @@ def main() -> None:
 def executar_fila(args, ritmo: Path) -> None:
     viagem = json.loads(args.viagem.read_text(encoding="utf-8-sig")) if args.viagem else {}
     fluxo = args.fluxo or viagem.get("fluxoAvaliacao", "padrao")
-    if fluxo not in ("padrao", "premium", "freestyle"):
-        raise ValueError('Use "padrao", "premium" ou "freestyle" em fluxoAvaliacao no viagem.json.')
+    if fluxo not in FLUXOS:
+        raise ValueError(f"Use {', '.join(FLUXOS)} em fluxoAvaliacao no viagem.json.")
+    if fluxo == "openrouter":
+        fluxo = "premium"
     if args.reenviar_pendente and (fluxo != "freestyle" or not args.executar):
         raise ValueError("--reenviar-pendente exige uma execução com --fluxo freestyle.")
     if fluxo == "freestyle" and args.executar and (os.name != "nt" or args.playwright or args.navegador != "msedge"):
@@ -938,7 +941,7 @@ def executar_fila(args, ritmo: Path) -> None:
         print("Prévia concluída. Use --executar para iniciar as avaliações.")
     elif pendentes:
         if fluxo == "premium":
-            executar_com_groq(args, pendentes, checkpoint, prompt, modelo)
+            executar_premium(args, pendentes, checkpoint, prompt, modelo)
         elif fluxo == "freestyle":
             try:
                 executar_freestyle(args, pendentes, checkpoint, ritmo, prompt, modelo)
@@ -948,7 +951,7 @@ def executar_fila(args, ritmo: Path) -> None:
             executar_com_navegador(args, pendentes, checkpoint, ritmo, prompt, modelo)
 
 
-def avaliar_par_groq(par: ParAvaliacao, pasta: Path, cliente: AvaliadorGroq, modelo: dict) -> dict:
+def avaliar_par_api(par: ParAvaliacao, pasta: Path, cliente: AvaliadorOpenRouter, modelo: dict) -> dict:
     dados = json.loads(acessar_anexo(par.dados_json.read_text, encoding="utf-8-sig"))
     dados = json.dumps(dados, ensure_ascii=False, separators=(",", ":"))
     galeria = acessar_anexo(par.imagem_galeria.read_bytes)
@@ -968,20 +971,21 @@ def avaliar_par_groq(par: ParAvaliacao, pasta: Path, cliente: AvaliadorGroq, mod
     return resultado
 
 
-def executar_com_groq(args, pendentes, checkpoint: Path, prompt: str, modelo: dict) -> None:
+def executar_premium(args, pendentes, checkpoint: Path, prompt: str, modelo: dict) -> None:
     from concurrent.futures import ThreadPoolExecutor
 
-    from avaliacao_groq import MODELO_GROQ, AvaliadorGroq
+    from avaliacao_api import MODELO_OPENROUTER, AvaliadorOpenRouter
 
-    chave = os.environ.get("GROQ_API_KEY", "").strip()
+    chave = os.environ.get("OPENROUTER_API_KEY", "").strip()
     if not chave:
-        raise RuntimeError("Defina GROQ_API_KEY no ambiente para executar o fluxo premium.")
-    cliente = AvaliadorGroq(chave, prompt, modelo_de_avaliacao(modelo), args.timeout_resposta)
-    print(f"Fluxo premium com {MODELO_GROQ}.", flush=True)
+        raise RuntimeError("Preencha OPENROUTER_API_KEY em scrapper_inicial/.env.openrouter.local.")
+    modelo_router = os.environ.get("OPENROUTER_MODEL", "").strip() or MODELO_OPENROUTER
+    cliente = AvaliadorOpenRouter(chave, prompt, modelo_de_avaliacao(modelo), args.timeout_resposta, modelo=modelo_router)
+    print(f"Fluxo premium com {cliente.modelo} via OpenRouter.", flush=True)
 
     def processar(itens, saida: Path, _registrar_envio) -> bool:
-        pasta = saida.parent / ".groq"
-        resultados = executor.map(lambda item: avaliar_par_groq(item, pasta, cliente, modelo), itens)
+        pasta = saida.parent / ".openrouter"
+        resultados = executor.map(lambda item: avaliar_par_api(item, pasta, cliente, modelo), itens)
         lote = {**modelo, "avaliacoes": [resultado["avaliacoes"][0] for resultado in resultados]}
         ids = {item.airbnb_id for item in itens}
         with TemporaryDirectory(dir=saida.parent) as temporaria:

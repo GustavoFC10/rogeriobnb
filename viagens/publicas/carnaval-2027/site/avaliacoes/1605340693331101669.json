@@ -1,0 +1,173 @@
+{
+  "airbnb_id": "1605340693331101669",
+  "titulo": "Sobrado na praia",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Total de R$ 2100.00 exibido para 8 hóspedes, de 06/02/2027 a 09/02/2027, com botão Reservar; abaixo de R$ 3.600. Nenhuma taxa obrigatória adicional quantificada na captura.",
+      "Cabeçalho e consulta permitem oito hóspedes.",
+      "Cancelamento gratuito antes de 05/02 e parcial antes do check-in."
+    ],
+    "pendencias": [
+      "Confirmar quatro camas e arranjo para oito, pois galeria repete foto e não mostra toda a distribuição.",
+      "Estacionamento não informado; confirmar solução para dois carros.",
+      "Horários e regras integrais não capturados."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2100,
+    "por_pessoa_brl": 262.5,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A descrição situa a casa a 50 m da praia, enquanto o destaque menciona dez minutos a pé até a Praia de Ipanema. Ambas as indicações favorecem acesso a pé, mas não é possível determinar se se referem ao mesmo ponto; comércio não documentado.",
+      "pontos_positivos": [
+        "Acesso à praia a pé indicado",
+        "Praia de Ipanema identificada"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: 50 metros da praia.",
+        "Destaque: cerca de dez minutos a pé da Praia de Ipanema, em Pontal do Paraná."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Três quartos e quatro camas declaradas oferecem potencial de divisão, mas as fotos não permitem verificar se as quatro camas comportam oito pessoas. Há colchões simples e um quarto com ar-condicionado visível; a repetição da foto impede confirmar os quartos distintos.",
+      "pontos_positivos": [
+        "Três quartos anunciados",
+        "Ar-condicionado visível em um dormitório"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Cabeçalho: três quartos, quatro camas, oito hóspedes.",
+        "Galeria: quarto 1 e 3 com a mesma imagem; quarto 2 com colchão sem enxoval aparente; foto adicional com ar-condicionado."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha comprida com bancada, duas cubas e refrigerador oferece base para cozinhar. Um banheiro completo e lavabo declarados, somados à ducha externa, ajudam a rotina, mas só um banho interno e água quente não oferecida são concessões; estacionamento não está confirmado.",
+      "pontos_positivos": [
+        "Cozinha com bancada e geladeira",
+        "Lavabo declarado e ducha externa",
+        "Wi-Fi anunciado"
+      ],
+      "pontos_negativos": [
+        "Apenas um banheiro completo",
+        "Água quente e lavadora não oferecidas"
+      ],
+      "evidencias": [
+        "Galeria: cozinha com duas cubas e refrigerador; banheiro com box.",
+        "Cabeçalho: 1,5 banheiros.",
+        "Comodidades: ducha externa, Wi-Fi; água quente e máquina de lavar indisponíveis."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A sala parece ter circulação e TV, mas os assentos e mesa não demonstram acomodar confortavelmente oito. Varanda, pátio e churrasqueira declarada ampliam possibilidades, embora não se veja uma área externa mobiliada para refeições coletivas.",
+      "pontos_positivos": [
+        "Pátio e varanda visíveis",
+        "Churrasqueira e TV declaradas"
+      ],
+      "pontos_negativos": [
+        "Conjunto de assentos coletivos aparentemente limitado"
+      ],
+      "evidencias": [
+        "Galeria fotos adicionais: sala com TV e mesa, pátio pavimentado e varanda envidraçada.",
+        "Comodidades: churrasqueira e TV."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha e áreas comuns têm revestimentos aparentemente íntegros, mas banheiro e mobiliário de dormir exibem acabamento básico e uso perceptível. Sem comentários, a higiene real e manutenção não podem ser corroboradas.",
+      "pontos_positivos": [
+        "Bancadas e pisos aparentemente íntegros"
+      ],
+      "pontos_negativos": [
+        "Desgaste aparente em banheiro e mobiliário"
+      ],
+      "evidencias": [
+        "Galeria banheiro: box e revestimentos usados; quartos: colchões simples; cozinha com bancada escura.",
+        "Anúncio sem avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Fotos corroboram a presença de cozinha e quartos e o perfil indica resposta rápida. A descrição curta não esclarece camas, e a diferença entre as referências de distância exige esclarecer o ponto de praia; não há evidência de promessa descumprida.",
+      "pontos_positivos": [
+        "Resposta de 100% em até uma hora",
+        "Fotos de diversos ambientes"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: 50 m da praia; destaque: dez minutos até Praia de Ipanema.",
+        "Galeria repete fotografia entre quartos 1 e 3.",
+        "Perfil: dez meses hospedando, sem avaliações."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Três quartos rotulados",
+      "Banheiro completo",
+      "Cozinha",
+      "Sala",
+      "Varanda",
+      "Pátio"
+    ],
+    "observacoes": [
+      "Cozinha comprida com bancada dupla e geladeira.",
+      "Pátio pavimentado e varanda visíveis.",
+      "Quartos 1 e 3 usam imagem idêntica; seção lavabo mostra pia de cozinha, não comprova lavabo."
+    ],
+    "limitacoes": [
+      "Não se verifica a quarta cama nem os oito lugares de dormir.",
+      "Não há foto inequívoca do lavabo, garagem ou churrasqueira.",
+      "Não se confirma exclusividade de toda área externa pela foto."
+    ]
+  },
+  "parecer": {
+    "resumo": "Sobrado com potencial de acesso fácil à praia e cozinha funcional, mas documentação incompleta da acomodação e convivência.",
+    "experiencia_esperada": "Pode funcionar como base de praia com refeições no imóvel; confirmar camas e logística dos carros antes de contar com a permanência de oito.",
+    "principais_pontos_positivos": [
+      "Praia próxima segundo anúncio",
+      "Cozinha com boa bancada",
+      "Ducha externa anunciada"
+    ],
+    "principais_pontos_negativos": [
+      "Um banho interno e água quente não oferecida",
+      "Assentos coletivos limitados"
+    ],
+    "diferenciais": [
+      "Ducha externa e churrasqueira anunciadas"
+    ],
+    "divergencias": [
+      "50 m da praia na descrição versus dez minutos até Ipanema no destaque, possivelmente pontos diferentes.",
+      "Foto duplicada entre quartos e lavabo ilustrado por cozinha."
+    ],
+    "pendencias": [
+      "Confirmar distância ao acesso real",
+      "Camas e ar-condicionado por quarto",
+      "Vagas, lavabo, churrasqueira e água quente",
+      "Regras integrais"
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

@@ -1,0 +1,182 @@
+{
+  "airbnb_id": "1102951887314561136",
+  "titulo": "Casa de praia com piscina.",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Quadro de reserva capturado para 8 hóspedes, de 06/02/2027 a 09/02/2027, com botão Reservar e total de R$ 1399.00, dentro do teto de R$ 3.600. Nenhuma taxa adicional de valor e aplicabilidade definidos foi identificada.",
+      "Descrição permite oito, seis em camas e dois no sofá-cama.",
+      "Estacionamento gratuito compartilhado com duas vagas por casa, declarado.",
+      "Check-in após 14h, checkout antes de 12h, acesso por cofre. Cancelamento gratuito por 24h; parcial antes de 30/01."
+    ],
+    "pendencias": [
+      "Confirmar regras de rodízio e ocupação das áreas comuns.",
+      "Confirmar regras integrais e composição do total na etapa final da reserva; captura não assegura disponibilidade atual."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1399,
+    "por_pessoa_brl": 174.88,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "Itapoá é identificada, mas não há distância, trajeto, bairro ou serviços próximos específicos. A simples presença na cidade litorânea não permite julgar a conveniência real para o grupo.",
+      "pontos_positivos": [
+        "Município litorâneo identificado"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: Itapoá, SC; localização exata após reserva.",
+        "Destaque genérico de praias próximas; nenhum trajeto ou distância documentado."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Seis pessoas dormem em camas de dois quartos e duas no sofá-cama da sala conforme descrição explícita. A solução atende oito, mas impõe privacidade reduzida a dois hóspedes e uso de treliche; ventiladores ajudam, sem climatização refrigerada.",
+      "pontos_positivos": [
+        "Ventiladores de teto nos quartos e sala",
+        "Guarda-roupa no quarto de casal",
+        "Distribuição explicada com clareza"
+      ],
+      "pontos_negativos": [
+        "Duas pessoas precisam dormir na sala",
+        "Treliche concentra três ocupantes e limita independência"
+      ],
+      "evidencias": [
+        "Descrição: seis em camas e dois em sofá-cama; quarto de solteiros com treliche, quarto de casal com cama de casal e solteiro.",
+        "Galeria: treliche, camas, ventilador de teto e sofá na sala."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha tem utensílios e equipamentos suficientes para refeições habituais, embora as bancadas sejam compactas. Dois carros têm vagas previstas, e lavanderia, Wi-Fi e acesso por cofre facilitam a rotina. Um banheiro e a informação contraditória sobre banho quente restringem a avaliação.",
+      "pontos_positivos": [
+        "Cozinha equipada com itens básicos e eletrodomésticos",
+        "Duas vagas internas por casa",
+        "Máquina de lavar, Wi-Fi e self check-in"
+      ],
+      "pontos_negativos": [
+        "Um banheiro para oito",
+        "Bancada de preparo compacta",
+        "Itens básicos não oferecidos"
+      ],
+      "evidencias": [
+        "Descrição: fogão, geladeira, micro-ondas, chaleira, panela de arroz, utensílios, transformador e chuveiro elétrico.",
+        "Comodidades: água quente indisponível, máquina de lavar e Wi-Fi.",
+        "Galeria: cozinha integrada compacta, banheiro com box, acesso de brita."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Piscina de bom apelo visual, iluminação noturna e churrasqueira coberta proporcionam lazer útil. Entretanto, são compartilhadas entre três casas, com eventual rodízio, e câmera externa na churrasqueira. A sala interna compacta e o uso noturno como dormitório diminuem as alternativas exclusivas para oito quando o lazer externo estiver ocupado ou indisponível.",
+      "pontos_positivos": [
+        "Piscina com entorno pavimentado e iluminação",
+        "Churrasqueira coberta",
+        "TV e sala integrada"
+      ],
+      "pontos_negativos": [
+        "Áreas externas de lazer compartilhadas, possível rodízio",
+        "Câmera externa voltada à churrasqueira reduz sensação de privacidade",
+        "Sala compacta perde função social quando usada como dormitório"
+      ],
+      "evidencias": [
+        "Descrição integral: piscina e churrasqueira de uso coletivo entre três casas; rodízio possível; câmera móvel com sensor de presença.",
+        "Galeria: piscina, churrasqueira com bancada, sofá e balcão com duas banquetas."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Revestimentos e móveis visíveis parecem íntegros, banheiro com box e cozinha organizada; piscina aparenta bom estado nas fotos. Não há comentário específico de limpeza, mas as imagens permitem avaliação favorável de conservação aparente, sem garantia de higiene futura.",
+      "pontos_positivos": [
+        "Acabamentos aparentemente íntegros",
+        "Cozinha e banheiro visualmente organizados",
+        "Área de piscina aparentemente conservada"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: pisos claros, armários, banheiro com box de vidro, fachada e piscina iluminada.",
+        "Texto complementar: sem avaliações desta unidade."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A descrição detalha divisão de camas, vagas, uso coletivo, rodízio e câmeras, evitando expectativas erradas. O anfitrião tem histórico favorável em outras acomodações e resposta rápida, mas não há avaliações da unidade e existe informação contraditória sobre água quente.",
+      "pontos_positivos": [
+        "Transparência sobre compartilhamento, camas e câmeras",
+        "Perfil com 14 avaliações de outras acomodações, média 5,0 e resposta de 100%"
+      ],
+      "pontos_negativos": [
+        "Informações de banho quente inconsistentes"
+      ],
+      "evidencias": [
+        "Descrição integral: chuveiro elétrico, detalhamento de uso coletivo e monitoramento.",
+        "Comodidades e texto complementar: água quente indisponível.",
+        "Texto complementar: sem avaliações nesta casa; anfitrião quatro anos, 14 avaliações em outras acomodações."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Piscina",
+      "Churrasqueira",
+      "Sala",
+      "Cozinha",
+      "Quarto de casal",
+      "Quarto de solteiros",
+      "Banheiro",
+      "Acesso externo/estacionamento"
+    ],
+    "observacoes": [
+      "Piscina retangular com pavimento ao redor e iluminação noturna.",
+      "Churrasqueira de alvenaria com bancada em área coberta.",
+      "Cozinha integrada à sala, balcão pequeno, treliche e quarto com camas de casal e solteiro.",
+      "Banheiro compacto com box, casas geminadas junto ao corredor de brita."
+    ],
+    "limitacoes": [
+      "Fotos não demonstram distâncias à praia, ocupação simultânea das áreas comuns ou capacidade de assentos externos.",
+      "Não verificam funcionamento do chuveiro nem conforto dos colchões."
+    ]
+  },
+  "parecer": {
+    "resumo": "Unidade geminada funcional com área de lazer compartilhada e descanso de oito mediante uso da sala.",
+    "experiencia_esperada": "Refeições e descanso básico são viáveis, com lazer externo atraente quando disponível; dividir piscina e churrasqueira e transformar a sala em dormitório reduzem autonomia.",
+    "principais_pontos_positivos": [
+      "Piscina e churrasqueira",
+      "Cozinha detalhadamente equipada",
+      "Duas vagas por casa",
+      "Transparência sobre compartilhamento"
+    ],
+    "principais_pontos_negativos": [
+      "Dois hóspedes no sofá-cama",
+      "Um banheiro",
+      "Lazer compartilhado e monitorado"
+    ],
+    "diferenciais": [
+      "Piscina iluminada e self check-in"
+    ],
+    "divergencias": [
+      "Chuveiro elétrico descrito, mas água quente consta como indisponível."
+    ],
+    "pendencias": [
+      "Confirmar banho quente, itens de cama e banho, distância à praia e regras efetivas de rodízio"
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

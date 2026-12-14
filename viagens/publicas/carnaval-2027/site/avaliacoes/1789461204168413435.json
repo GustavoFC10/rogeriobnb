@@ -1,0 +1,179 @@
+{
+  "airbnb_id": "1789461204168413435",
+  "titulo": "Casa de temporada",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta exibida para oito hóspedes e três noites de 06 a 09/02/2027; total R$ 732 após desconto de R$ 183.",
+      "Cabeçalho informa 10 hóspedes; campo normalizado informa 8, ambos permitem o grupo.",
+      "Garagem gratuita para dois veículos declarada.",
+      "Check-in após 15h; cancelamento gratuito antes de 05/02/2027."
+    ],
+    "pendencias": [
+      "Confirmar checkout, regras integrais e disponibilidade atual.",
+      "Detalhamento das taxas não capturado; não há taxa adicional conhecida.",
+      "Confirmar acesso à praia e adequação geográfica ao roteiro litorâneo."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 732,
+    "por_pessoa_brl": 91.5,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A localização urbana em Joinville e a proximidade declarada de mercados favorecem abastecimento e passeios ocasionais, mas não há acesso à praia documentado nem evidência de deslocamentos convenientes para a rotina costeira. A nota é uma avaliação preliminar da conveniência urbana, não uma estimativa da distância à praia.",
+      "pontos_positivos": [
+        "Mercados próximos declarados",
+        "Possibilidades de passeios na cidade e arredores indicadas no anúncio"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: Joinville, Santa Catarina.",
+        "Descrição: perto de mercados.",
+        "Destaques: trilhas da Mata Atlântica nas proximidades; sem trajetos ou distância até praia."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os três quartos permitem acomodar oito sem utilizar a sala, mas a distribuição concentra pelo menos cinco pessoas no terceiro dormitório se os dois quartos menores forem preenchidos. Beliches e ocupação densa trazem concessões de privacidade; a galeria parcialmente encoberta impede avaliar ventilação e circulação completas.",
+      "pontos_positivos": [
+        "Dez lugares para dormir declarados",
+        "Dormitórios separados"
+      ],
+      "pontos_negativos": [
+        "Concentração de hóspedes em um dormitório",
+        "Beliches predominantes"
+      ],
+      "evidencias": [
+        "Texto complementar: quarto 1 um beliche; quarto 2 uma cama de solteiro; quarto 3 uma cama de solteiro e três beliches.",
+        "Galeria: estruturas de beliches visíveis nas margens do aviso.",
+        "Comodidades: ar-condicionado não incluso."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha anunciada com refrigerador e itens básicos, água quente, Wi-Fi e duas vagas facilita a rotina. O banheiro único para oito é o gargalo principal; a captura encoberta não permite aferir a bancada ou os equipamentos para cozinhar simultaneamente.",
+      "pontos_positivos": [
+        "Duas vagas gratuitas declaradas",
+        "Cozinha e itens básicos de cozinha",
+        "Água quente e Wi-Fi anunciados"
+      ],
+      "pontos_negativos": [
+        "Um banheiro para oito pessoas"
+      ],
+      "evidencias": [
+        "Descrição: garagem para dois veículos e um banheiro grande.",
+        "Comodidades: refrigerador, cozinha, água quente, Wi-Fi; lavadora não inclusa.",
+        "Galeria: trecho de cozinha e acesso de veículos em brita, parcialmente encobertos."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O gramado e jardim oferecem espaço aberto para relaxamento, e a sala com sofá e TV dá alternativa interna. Não é possível aferir se há assentos ou mesa para reunir oito, nem a exclusividade de todas as áreas externas.",
+      "pontos_positivos": [
+        "Gramado e jardim amplos aparentes",
+        "Sala e TV anunciada"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: espaço externo com gramado e jardim.",
+        "Galeria: áreas gramadas ajardinadas, trecho de sala com sofá e painel de TV; aviso cobre grande parte da captura."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Nas partes visíveis, jardim cuidado, pisos aparentemente íntegros e mobiliário simples dão impressão favorável de manutenção. A obstrução da galeria impede avaliar banheiro, cozinha e superfícies de dormir em detalhe.",
+      "pontos_positivos": [
+        "Jardim cuidado nas fotos",
+        "Partes visíveis de pisos e móveis sem danos graves evidentes"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: gramado aparado, canteiros e pisos cerâmicos aparentes.",
+        "Avaliações: nenhuma sobre este imóvel."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O status Superhost e histórico em outras acomodações, somados à resposta rápida e às informações sobre estacionamento e camas, sustentam expectativa favorável. A descrição genérica de todas as camas como beliches diverge da distribuição detalhada; falta confirmar o arranjo e a entrega neste imóvel específico.",
+      "pontos_positivos": [
+        "Superhost, 34 avaliações em outras acomodações com média 5,0",
+        "Resposta anunciada de 100% em até uma hora",
+        "Descrição da garagem e distribuição detalhada"
+      ],
+      "pontos_negativos": [
+        "Descrição genérica das camas diverge da distribuição por quartos"
+      ],
+      "evidencias": [
+        "Texto complementar: novo anúncio, anfitrião Superhost com 34 avaliações de outras acomodações.",
+        "Descrição: todas as camas são beliches; seção Onde você vai dormir: também duas camas de solteiro.",
+        "Galeria: presença de beliches corroborada parcialmente."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Jardim e gramado",
+      "Acesso e garagem",
+      "Sala de estar parcial",
+      "Beliches",
+      "Cozinha parcial",
+      "Corredor coberto"
+    ],
+    "observacoes": [
+      "Gramado e paisagismo ocupam área externa expressiva nas fotos.",
+      "Há dormitórios de perfil coletivo com beliches.",
+      "Trechos de sala e cozinha são visíveis, mas não permitem avaliar capacidade de reunião."
+    ],
+    "limitacoes": [
+      "Dois avisos Tradução ativada encobrem grande parte das imagens; análise visual parcial.",
+      "Banheiro, todos os dormitórios e mesa coletiva não puderam ser examinados adequadamente.",
+      "Não é possível estabelecer quais áreas externas são exclusivas."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa urbana voltada a grupos, com dormitório coletivo e jardim, sem conveniência de praia demonstrada.",
+    "experiencia_esperada": "Pode funcionar para refeições e descanso básico; a rotina de praia depende de esclarecer os deslocamentos. A convivência externa parece promissora, mas a estrutura interna não é plenamente verificável.",
+    "principais_pontos_positivos": [
+      "Jardim",
+      "Duas vagas declaradas",
+      "Camas em quartos",
+      "Histórico do anfitrião em outros imóveis"
+    ],
+    "principais_pontos_negativos": [
+      "Dormitório de ocupação concentrada",
+      "Banheiro único"
+    ],
+    "diferenciais": [
+      "Gramado ajardinado",
+      "Superhost com histórico externo ao imóvel"
+    ],
+    "divergencias": [
+      "Campo normalizado de capacidade 8 versus cabeçalho 10; não altera a possibilidade de oito hóspedes.",
+      "Descrição diz todas as camas de beliche, seção detalhada inclui duas camas de solteiro.",
+      "Sufixo Tradução ativada no título extraído é artefato de interface; título limpo conforme texto complementar."
+    ],
+    "pendencias": [
+      "Confirmar praia acessível e trajeto, arranjo das camas, ventilação, banheiro, mesa coletiva, exclusividade do jardim e checkout.",
+      "Solicitar galeria sem sobreposição."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

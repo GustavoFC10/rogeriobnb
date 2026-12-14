@@ -1,0 +1,178 @@
+{
+  "airbnb_id": "1796783553869080245",
+  "titulo": "Casa na praia de matinhos Caiobá",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta exibida na captura para 8 hóspedes, de 06/02/2027 a 09/02/2027, total de R$ 2970.00 dentro do teto de R$ 3.600.",
+      "Estacionamento gratuito no local anunciado; quantidade de vagas não confirmada.",
+      "Cancelamento gratuito antes de 5 de fevereiro. Se você cancelar antes do check-in em 6 de fevereiro, receberá um reembolso parcial.",
+      "Texto complementar informa 10 hóspedes, campo normalizado 8; ambos permitem o grupo."
+    ],
+    "pendencias": [
+      "Confirmar duas vagas e horários de entrada e saída.",
+      "Regras integrais não capturadas; conferir antes da reserva.",
+      "Detalhamento das taxas não capturado; nenhum adicional obrigatório quantificado foi identificado. Confirmar total final e disponibilidade antes de reservar."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2970,
+    "por_pessoa_brl": 371.25,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Serviços essenciais próximos e praia a aproximadamente vinte minutos de caminhada tornam a rotina viável, mas o trajeto até o mar é perceptível para idas repetidas com itens de praia.",
+      "pontos_positivos": [
+        "Mercados, farmácia e posto de saúde próximos",
+        "Praia alcançável a pé segundo destaque"
+      ],
+      "pontos_negativos": [
+        "Caminhada de cerca de 20 minutos até a Praia Brava"
+      ],
+      "evidencias": [
+        "Descrição: próximo de mercados, posto de saúde e farmácia.",
+        "Destaque: Praia Brava de Caiobá a cerca de 20 minutos a pé.",
+        "Texto complementar: Matinhos, PR."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três quartos favorecem separação, mas só duas camas adultas convencionais estão declaradas. Pelo menos quatro adultos dependem de colchões extras mesmo compartilhando as camas de casal, com provável improvisação no piso; berço e cama infantil não resolvem essa necessidade.",
+      "pontos_positivos": [
+        "Três quartos",
+        "Ar-condicionado anunciado e visível em um dormitório"
+      ],
+      "pontos_negativos": [
+        "Dependência de colchões extras",
+        "Quarto 2 sem cama adulta convencional declarada"
+      ],
+      "evidencias": [
+        "Distribuição: quarto 1 queen e 3 colchões extras, quarto 2 com 3 colchões extras e cama infantil, quarto 3 casal.",
+        "Galeria: dormitórios com camas, quarto infantil e split visível; colchões extras não demonstrados."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três banheiros aliviam o gargalo de uso coletivo e a cozinha com bancada e fogão oferece preparo funcional. Lavadora e Wi-Fi ajudam na rotina, mas a água quente não é oferecida e a garagem para dois não está confirmada.",
+      "pontos_positivos": [
+        "Três banheiros",
+        "Cozinha com bancada e fogão de quatro bocas",
+        "Lavadora e Wi-Fi",
+        "Estacionamento gratuito anunciado"
+      ],
+      "pontos_negativos": [
+        "Água quente listada como indisponível"
+      ],
+      "evidencias": [
+        "Capacidade: 3 banheiros.",
+        "Comodidades: fogão a gás, máquina de lavar, Wi-Fi, estacionamento gratuito; água quente indisponível.",
+        "Galeria: banheiros com box, bancada de cozinha com banquetas, fachada com portão."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Sofá amplo, áreas de estar, balcão e varanda com churrasqueira permitem dividir atividades, mas as mesas pequenas e assentos dispersos não demonstram uma reunião confortável dos oito em um único espaço.",
+      "pontos_positivos": [
+        "Sofá amplo e TV",
+        "Varanda mobiliada e churrasqueira anunciada",
+        "Balcão com banquetas"
+      ],
+      "pontos_negativos": [
+        "Mesas fotografadas de pequena capacidade",
+        "Áreas sociais fragmentadas"
+      ],
+      "evidencias": [
+        "Galeria: sofá grande, mesa redonda pequena, balcão com banquetas, varanda com mesa e cadeiras.",
+        "Destaque: pátio e churrasqueira."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Revestimentos, banheiros e móveis aparecem cuidados e organizados, sem desgaste importante discernível. O aspecto positivo é visual, não comprova higiene na chegada.",
+      "pontos_positivos": [
+        "Banheiros e superfícies aparentemente bem mantidos",
+        "Mobiliário em bom estado aparente"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: boxes envidraçados, pisos, bancadas, sofá e dormitórios sem sinais evidentes de dano.",
+        "Avaliações: anúncio sem comentários."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A galeria corrobora dormitórios, ambientes sociais e banheiros, e a descrição dos colchões torna explícita a acomodação extra. Há pouca informação sobre condições de uso e não há relatos de entrega; a divergência de capacidade parece de normalização e não comprova inconsistência do anfitrião.",
+      "pontos_positivos": [
+        "Distribuição dos colchões explicitada",
+        "Estrutura fotografada compatível com anúncio",
+        "Anfitriã com dois anos na plataforma"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: 10 hóspedes no cabeçalho, 8 na consulta; capacidade normalizada 8.",
+        "Anfitriã: 80% de resposta, poucas horas.",
+        "Anúncio novo sem avaliações."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "fachada",
+      "salas",
+      "cozinha com balcão",
+      "varanda",
+      "dormitórios",
+      "banheiros"
+    ],
+    "observacoes": [
+      "Sofá amplo e acabamentos cuidados nas áreas sociais.",
+      "Quartos com configurações variadas, incluindo dormitório infantil.",
+      "Varanda mobiliada e banheiros com box."
+    ],
+    "limitacoes": [
+      "Imagens repetidas e ausência de tour detalhado dos colchões extras; quantidade de vagas não demonstrada.",
+      "Não é possível confirmar cobertura de climatização nem todos os espaços externos."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa com interiores cuidados e boa quantidade de banheiros, mas descanso dos oito depende de colchões extras.",
+    "experiencia_esperada": "A convivência pode ocorrer entre sala, balcão e varanda; a acomodação exige organizar colchões em quartos e a praia demanda caminhada.",
+    "principais_pontos_positivos": [
+      "Três banheiros",
+      "Três quartos",
+      "Ambientes sociais equipados"
+    ],
+    "principais_pontos_negativos": [
+      "Somente duas camas adultas convencionais",
+      "Água quente não oferecida",
+      "Mesas pequenas"
+    ],
+    "diferenciais": [
+      "Sofá amplo e varanda mobiliada"
+    ],
+    "divergencias": [
+      "Cabeçalho do texto complementar informa 10 hóspedes, campo normalizado 8; ambos permitem oito, provável diferença de extração."
+    ],
+    "pendencias": [
+      "Confirmar dimensão e posicionamento dos colchões, climatização, duas vagas, água quente e horários."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

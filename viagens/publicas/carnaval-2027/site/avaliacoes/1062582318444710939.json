@@ -1,0 +1,179 @@
+{
+  "airbnb_id": "1062582318444710939",
+  "titulo": "Casa em Pontal do Paraná",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Total exibido de R$ 1950.00 para oito hóspedes e três noites (06/02/2027 a 09/02/2027), com botão Reservar habilitado; dentro do teto de R$ 3.600. Nenhuma taxa adicional quantificada na captura.",
+      "Estacionamento gratuito no local para até quatro carros segundo descrição; também há estacionamento gratuito na rua listado.",
+      "Texto complementar anuncia dez hóspedes, enquanto campo normalizado registra oito; ambas as fontes comportam a ocupação prevista.",
+      "Check-in depois das 12h, checkout antes das 12h; cancelamento gratuito antes de 05/02/2027."
+    ],
+    "pendencias": [
+      "Confirmar disponibilidade atual, valor final no checkout e regras integrais; detalhamento de taxas não capturado."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1950,
+    "por_pessoa_brl": 243.75,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "A identificação de Pontal do Paraná indica região litorânea pertinente, mas não informa praia próxima, distância, trajeto nem serviços. Não há base para avaliar a conveniência real do endereço para o grupo.",
+      "pontos_positivos": [],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Título e texto complementar: casa em Pontal do Paraná.",
+        "Localização exata fornecida após a reserva; distância não capturada."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A descrição prevê quatro colchões de casal e três de solteiro, suficientes em capacidade nominal, mas dois quartos e as imagens com colchão avulso indicam uma solução concentrada e provavelmente dependente de improvisações. Ventiladores portáteis são declarados; não há ar-condicionado incluído.",
+      "pontos_positivos": [
+        "Capacidade nominal de colchões suficiente",
+        "Dois quartos separados",
+        "Ventiladores portáteis"
+      ],
+      "pontos_negativos": [
+        "Uso de colchões avulsos e provável montagem de lugares de dormir",
+        "Privacidade limitada pela distribuição em dois quartos"
+      ],
+      "evidencias": [
+        "Descrição: quatro colchões de casal e três de solteiro.",
+        "Galeria: cama em quarto 1 e colchão encostado em quarto 2.",
+        "Comodidades: ventiladores portáteis, ar-condicionado e itens básicos não inclusos."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A cozinha tem fogão, micro-ondas e utensílios anunciados; a foto mostra duas unidades de refrigeração e bancada pequena, suficiente para rotina com alguma organização. O banheiro externo ajuda especialmente após a piscina, e as quatro vagas declaradas resolvem a logística dos carros.",
+      "pontos_positivos": [
+        "Dois banheiros, um externo",
+        "Chuveiro externo e água quente",
+        "Estacionamento gratuito até quatro carros declarado",
+        "Wi-Fi e cozinha equipada"
+      ],
+      "pontos_negativos": [
+        "Superfície de preparo visível relativamente curta para refeições de oito"
+      ],
+      "evidencias": [
+        "Descrição integral: estacionamento para até quatro carros e banheiro externo.",
+        "Galeria: cozinha com fogão, pia e dois refrigeradores aparentes; dois boxes e portão.",
+        "Comodidades: água quente, micro-ondas, pratos e talheres, fogão e estacionamento gratuito."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O destaque é a piscina cercada, associada a área de churrasqueira coberta com bancada, permitindo lazer e permanência ao ar livre com alternativa de abrigo. Sala e jantar oferecem apoio interno, mas o mobiliário mostrado não comprova assentos confortáveis simultâneos para os oito.",
+      "pontos_positivos": [
+        "Piscina com iluminação e cascata declaradas",
+        "Área coberta de churrasqueira com pia/bancada",
+        "Sala e jantar internos",
+        "TV a cabo"
+      ],
+      "pontos_negativos": [
+        "Assentos internos e mesa aparentam capacidade limitada para oito"
+      ],
+      "evidencias": [
+        "Galeria: piscina azul cercada por grades, imagens noturnas com iluminação, churrasqueira embutida e cobertura.",
+        "Descrição integral: piscina com iluminação e cascata; área externa de churrasco.",
+        "Tour: mesa e cadeiras, sofás."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "As áreas externas e a cozinha parecem utilizáveis, com revestimentos e mobiliário de aspecto simples e sinais de uso. Não há evidências inequívocas de problema grave, mas a apresentação pouco detalhada dos dormitórios e banheiros limita avaliação de manutenção e higiene.",
+      "pontos_positivos": [
+        "Piscina visualmente em condição utilizável",
+        "Revestimentos geralmente íntegros nas imagens"
+      ],
+      "pontos_negativos": [
+        "Mobiliário com sinais aparentes de uso"
+      ],
+      "evidencias": [
+        "Galeria: sofá, cadeiras e colchões de aparência usada; piscina e pátio pavimentado.",
+        "Texto complementar: sem avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "As imagens corroboram piscina, churrasqueira e divisão geral anunciada. A principal ressalva concreta é o prazo de resposta de alguns dias ou mais, que reduz previsibilidade para esclarecer condições ou resolver imprevistos. Não há relatos de falhas de entrega.",
+      "pontos_positivos": [
+        "Elementos de lazer descritos aparecem nas imagens",
+        "Descrição explicita colchões e banheiro externo"
+      ],
+      "pontos_negativos": [
+        "Prazo de resposta de alguns dias ou mais"
+      ],
+      "evidencias": [
+        "Descrição e galeria: piscina, área externa de churrasco e quartos.",
+        "Texto complementar: anfitriã hospeda há três anos, responde em alguns dias ou mais; sem avaliações do imóvel."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala",
+      "Cozinha",
+      "Área de jantar",
+      "Quarto 1",
+      "Quarto 2",
+      "Dois banheiros",
+      "Pátio",
+      "Churrasqueira coberta",
+      "Piscina",
+      "Portão"
+    ],
+    "observacoes": [
+      "Piscina cercada com acesso ao pátio e iluminação noturna.",
+      "Churrasqueira junto à bancada em área coberta, útil para permanência externa.",
+      "Cozinha com eletrodomésticos grandes, bancada relativamente compacta.",
+      "Quarto 2 mostra colchão avulso encostado; não é possível verificar montagem de todos os lugares."
+    ],
+    "limitacoes": [
+      "Mosaico estreito e botões Reservar sobre algumas imagens.",
+      "Fotos de banheiros mostram principalmente boxes; distribuição completa de colchões e capacidade dos assentos não verificáveis."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa voltada ao lazer no próprio imóvel, com piscina e churrasqueira funcionais e concessões no descanso.",
+    "experiencia_esperada": "Os oito podem aproveitar piscina e refeições em casa, com boa logística dos carros e apoio de banheiro externo. O descanso em colchões e a localização efetiva são os principais pontos a esclarecer.",
+    "principais_pontos_positivos": [
+      "Piscina e churrasqueira coberta",
+      "Quatro vagas declaradas",
+      "Dois banheiros, um externo"
+    ],
+    "principais_pontos_negativos": [
+      "Acomodação com colchões avulsos",
+      "Resposta em alguns dias ou mais"
+    ],
+    "diferenciais": [
+      "Piscina cercada com iluminação e cascata anunciadas"
+    ],
+    "divergencias": [
+      "Texto complementar anuncia dez hóspedes; campo normalizado indica oito, coincidindo com a ocupação consultada. Ambas as fontes permitem oito; aparente falha de normalização, não evidência contra o anfitrião."
+    ],
+    "pendencias": [
+      "Confirmar endereço e acesso à praia e serviços, disposição dos colchões e roupa de cama/banho, capacidade da mesa e uso exclusivo da piscina."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

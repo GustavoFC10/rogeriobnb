@@ -1,0 +1,193 @@
+{
+  "airbnb_id": "979747415889185148",
+  "titulo": "Chalé Sol da Montanha em Termas",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Total exibido de R$ 1942.00 para 06/02/2027 a 09/02/2027, oito hóspedes, três noites; botão Reservar habilitado na captura.",
+      "Cabeçalho e descrição indicam 13 hóspedes, campo normalizado 8; consulta para oito permitida na captura.",
+      "Total promocional explícito de R$ 1.942 (anterior R$ 2.050), dentro do teto; discriminação de taxas não capturada, sem cobrança adicional identificada.",
+      "Estacionamento gratuito no local e na rua; número de vagas não informado.",
+      "Check-in 09h–23h, checkout antes de 11h; cancelamento gratuito antes de 01/02.",
+      "Localidade divergente entre cabeçalho Joinville e descrição Termas de Gravatal; não há acesso à praia demonstrado."
+    ],
+    "pendencias": [
+      "Confirmar endereço e adequação à região de interesse e à rotina de praia.",
+      "Confirmar duas vagas, regras integrais, configuração de dormitórios, banheiros e condições de uso das áreas compartilhadas."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1942,
+    "por_pessoa_brl": 242.75,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 4,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O imóvel é apresentado como refúgio de montanha, com natureza, trilhas e atividades termais na descrição, e não como hospedagem orientada à praia. Isso sugere concessões para a rotina costeira, mas não há como estimar distâncias ou dependência de carro: o próprio município diverge. A nota é provisória e não pressupõe inexistência de praias acessíveis.",
+      "pontos_positivos": [
+        "Natureza e trilhas anunciadas",
+        "Entorno tranquilo descrito pelo anfitrião"
+      ],
+      "pontos_negativos": [
+        "Perfil de localização apresentado não favorece diretamente a rotina de praia"
+      ],
+      "evidencias": [
+        "Texto complementar: Joinville, Santa Catarina; descrição menciona Termas de Gravatal.",
+        "Destaques: montanha e parque local.",
+        "Descrição do bairro: tranquilidade e vista, sem confirmação independente."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A descrição oferece dois quartos térreos e mezanino para nove, permitindo acomodar oito sem evidência de necessidade de converter a sala. O mezanino coletivo reduz privacidade, e a seção de camas duplicada não permite validar a distribuição. Ar-condicionado, ventiladores e enxoval são anunciados, mas sem cobertura por ambiente.",
+      "pontos_positivos": [
+        "Dois quartos térreos e mezanino declarados",
+        "Ar-condicionado, ventiladores e enxoval anunciados"
+      ],
+      "pontos_negativos": [
+        "Dormitório coletivo no mezanino implica privacidade limitada"
+      ],
+      "evidencias": [
+        "Descrição: dois quartos no térreo e mezanino para nove.",
+        "Texto complementar: 2 quartos, 16 camas; seção de camas repete 3 camas de casal, 5 de solteiro e sofá em cada quarto.",
+        "Galeria parcialmente legível: espaço superior sob telhado inclinado com camas.",
+        "Comodidades: ar-condicionado, ventiladores, roupas de cama."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha é descrita com equipamentos que favorecem refeições variadas e há máquina de lavar e Wi-Fi. A circulação por escadas e a divergência entre 2,5 banheiros anunciados e um banheiro mais lavabo descritos precisam de confirmação para avaliar gargalos. A água quente consta como indisponível e as duas vagas não são verificadas.",
+      "pontos_positivos": [
+        "Cozinha detalhadamente equipada",
+        "Lavanderia, Wi-Fi e enxoval",
+        "Estacionamento gratuito local e na rua"
+      ],
+      "pontos_negativos": [
+        "Escadas para o mezanino",
+        "Água quente não oferecida no anúncio"
+      ],
+      "evidencias": [
+        "Descrição: forno, cafeteiras, fondue, raclette, liquidificador; banheiro térreo e lavabo no mezanino.",
+        "Comodidades: geladeira, micro-ondas, fogão, utensílios, máquina de lavar, água quente indisponível.",
+        "Cabeçalho: 2,5 banheiros.",
+        "Galeria parcialmente visível: escadas, eletrodomésticos e área de cozinha."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O conjunto de varanda privativa com rede e vista, churrasqueira, fogueira, área externa e spa/piscina oferece alternativas reais de lazer e descanso no próprio imóvel. Sala e cozinha integradas e refeições externas favorecem permanência prolongada. Piscina e quintal compartilhados limitam exclusividade; a captura obstruída não permite verificar dimensões, assentos ou abrigo para todos.",
+      "pontos_positivos": [
+        "Varanda privativa com vista e rede",
+        "Piscina/spa, churrasqueira e fogueira anunciados",
+        "Horta e área de jantar externa",
+        "Integração de sala e cozinha declarada"
+      ],
+      "pontos_negativos": [
+        "Piscina e quintal compartilhados"
+      ],
+      "evidencias": [
+        "Descrição: varanda, rede, mesinha, vista e acesso à horta e spa.",
+        "Comodidades: piscina compartilhada, quintal compartilhado não totalmente cercado, fogueira, móveis externos, área de jantar externa.",
+        "Galeria parcialmente visível: varanda de madeira, vegetação, área de jantar e superfície de piscina."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Nas partes visíveis, o chalé apresenta estrutura de madeira, móveis e revestimentos de aparência funcional, sem defeito grave claramente identificável. Os avisos cobrem áreas importantes e não há relato de hóspedes deste imóvel, impedindo aferir higiene e manutenção com segurança.",
+      "pontos_positivos": [
+        "Ambientes parcialmente visíveis aparentemente organizados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: trechos da varanda, sala de jantar, cozinha e dormitórios visíveis entre avisos.",
+        "Texto complementar: sem avaliações deste imóvel."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A descrição é detalhada e identifica o compartilhamento nas comodidades, mas há divergências relevantes sobre município, distribuição de camas e número de banheiros. Não é possível determinar se são problemas de tradução, preenchimento ou extração; a nota expressa a consistência atualmente demonstrável, não um histórico de descumprimento. A anfitriã tem experiência em outros imóveis, mas responde em alguns dias ou mais.",
+      "pontos_positivos": [
+        "Compartilhamento de piscina e quintal explicitado",
+        "Descrição detalhada de equipamentos e espaços",
+        "Histórico de hospedagem da anfitriã em outros imóveis"
+      ],
+      "pontos_negativos": [
+        "Informações centrais de endereço e configuração física inconsistentes na captura",
+        "Prazo de resposta anunciado longo"
+      ],
+      "evidencias": [
+        "Texto complementar: Joinville no cabeçalho e Termas de Gravatal na descrição; dois quartos e 2,5 banheiros versus dois quartos, mezanino, banheiro e lavabo descritos.",
+        "Seção Onde você vai dormir repete a distribuição em ambos os quartos.",
+        "Perfil: 15 anos hospedando, 26 avaliações de outras acomodações; resposta em alguns dias ou mais."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Exterior do chalé",
+      "Área de jantar",
+      "Varanda",
+      "Escadas",
+      "Trechos da cozinha",
+      "Mezanino/dormitório superior",
+      "Trechos de dormitórios e banheiro",
+      "Vegetação e área de piscina parcialmente visíveis"
+    ],
+    "observacoes": [
+      "A captura permite identificar parcialmente ambiente de chalé, varanda de madeira, vegetação e área de refeições.",
+      "O piso superior sob cobertura inclinada aparenta concentrar acomodações em ambiente coletivo.",
+      "Há imagens parciais de área de água e jardim, mas não se confirma exclusividade ou capacidade."
+    ],
+    "limitacoes": [
+      "Avisos repetidos de tradução encobrem porções substanciais de toda a galeria, escurecendo as imagens.",
+      "Não se verificam inventário completo de camas, banheiros, assentos, conservação detalhada, vagas ou instalações de lazer.",
+      "JSON informa zero fotos individualmente extraídas; análise realizada sobre a captura da interface anexada."
+    ]
+  },
+  "parecer": {
+    "resumo": "Chalé com proposta de permanência na natureza e lazer interno/externo, mas adequação à viagem de praia incerta por inconsistência de endereço.",
+    "experiencia_esperada": "As refeições em grupo, varanda e spa podem tornar a própria hospedagem parte central da viagem; a rotina de praia depende de confirmação geográfica, e os espaços compartilhados e dormitórios coletivos exigem alinhamento.",
+    "principais_pontos_positivos": [
+      "Cozinha equipada",
+      "Varanda privativa e lazer ao ar livre",
+      "Acomodação coletiva declarada e enxoval"
+    ],
+    "principais_pontos_negativos": [
+      "Privacidade reduzida no mezanino",
+      "Piscina e quintal compartilhados",
+      "Acesso à praia não demonstrado para proposta de montanha"
+    ],
+    "diferenciais": [
+      "Horta orgânica",
+      "Spa com hidromassagem anunciado",
+      "Rede, vista e equipamentos para refeições variadas"
+    ],
+    "divergencias": [
+      "Cabeçalho e quadro de reserva em Joinville versus descrição de Termas de Gravatal.",
+      "Capacidade estruturada 8 versus cabeçalho/descrição 13.",
+      "Distribuição de camas repetida em dois quartos versus descrição de dois quartos e mezanino; total declarado de 16 camas não esclarece alocação.",
+      "Cabeçalho 2,5 banheiros versus descrição de um banheiro térreo e lavabo no mezanino.",
+      "Título estruturado contém aviso de interface Tradução ativada, removido do título de saída."
+    ],
+    "pendencias": [
+      "Confirmar endereço e acesso à praia, distribuição real das camas, quantidade de banheiros completos, água quente, climatização por ambiente, duas vagas, compartilhamento e horários de lazer, regras integrais e obter galeria desobstruída."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

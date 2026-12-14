@@ -1,0 +1,176 @@
+{
+  "airbnb_id": "1753133638852852944",
+  "titulo": "Casa",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Total exibido de R$ 2400.00 para oito hóspedes, de 06/02 a 09/02/2027, com botão Reservar habilitado na captura; abaixo do teto de R$ 3.600.",
+      "Capacidade pública de dez hóspedes no texto complementar; campo normalizado registra oito. Ambas permitem o grupo, mas a disposição de camas não demonstra oito lugares.",
+      "Estacionamento gratuito no local anunciado; quantidade de vagas desconhecida.",
+      "Cancelamento gratuito antes de 05/02/2027; reembolso parcial se cancelar depois desse limite e antes do check-in, conforme anúncio."
+    ],
+    "pendencias": [
+      "Confirmar acomodações para oito e divisão dos quartos.",
+      "Confirmar duas vagas e horários de entrada/saída.",
+      "Confirmar total final com taxas obrigatórias: a composição e a inclusão de todas as taxas não foram capturadas.",
+      "Reconfirmar disponibilidade e regras integrais antes de reservar."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2400,
+    "por_pessoa_brl": 300,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "A menção genérica à proximidade da praia em São Francisco do Sul não permite julgar a facilidade das idas e voltas nem os serviços. A tranquilidade é alegada, sem confirmação.",
+      "pontos_positivos": [
+        "Proximidade da praia alegada"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral: próximo a praia, lugar tranquilo.",
+        "Texto complementar: São Francisco do Sul, SC; sem endereço ou percurso."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 4,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "As camas documentadas acomodam seis pessoas: duas na cama de casal e quatro nos beliches. As imagens sugerem dois ambientes de dormir, embora o anúncio agrupe tudo em um quarto. Para oito, faltam dois lugares identificados; não é possível pressupor colchões extras. A ausência de ar-condicionado é conhecida, mas o conforto térmico não foi aferido.",
+      "pontos_positivos": [
+        "Camas fixas e espaço de armazenamento visível",
+        "Cortinas e roupas de cama declaradas"
+      ],
+      "pontos_negativos": [
+        "Dois lugares de dormir não demonstrados",
+        "Privacidade e divisão efetiva dos dormitórios indefinidas"
+      ],
+      "evidencias": [
+        "Texto complementar: 10 hóspedes, 1 quarto, 5 camas; distribuição de 1 casal e 2 beliches.",
+        "Galeria Quarto: imagem com dois beliches e outra com cama de casal e armários.",
+        "Comodidades: ar-condicionado indisponível; roupas de cama e cobertores extras."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha integrada com boa bancada e equipamentos variados permite preparar refeições de grupo. Dois banheiros completos com box ajudam a distribuir os banhos. A logística de estacionamento é promissora, mas não há confirmação de duas vagas. A falta de lavadora é contornável em três noites.",
+      "pontos_positivos": [
+        "Cozinha com fogão, forno, utensílios e bancada",
+        "Dois banheiros completos",
+        "Wi-Fi e estacionamento gratuito declarados"
+      ],
+      "pontos_negativos": [
+        "Sem máquina de lavar"
+      ],
+      "evidencias": [
+        "Galeria Cozinha completa: balcão, pia, geladeira e micro-ondas visível.",
+        "Galeria Banheiros 1 e 2: boxes e lavatórios distintos.",
+        "Comodidades: água quente, Wi-Fi, estacionamento gratuito, fogão e forno."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Sala integrada à mesa oferece contato entre quem cozinha e quem descansa, mas sofá e mesa mostrados não acomodam confortavelmente oito de uma vez. A churrasqueira declarada pode ampliar as alternativas, porém seu ambiente não aparece.",
+      "pontos_positivos": [
+        "Integração sala, jantar e cozinha",
+        "TV e churrasqueira declaradas"
+      ],
+      "pontos_negativos": [
+        "Assentos e mesa visivelmente limitados para oito simultaneamente"
+      ],
+      "evidencias": [
+        "Galeria Sala de estar e Área de jantar: sofá, mesa compacta e poucas cadeiras.",
+        "Descrição integral menciona espaço externo; comodidades incluem churrasqueira."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Pisos, armários, paredes e boxes aparentam bom estado e organização. Não há sinais evidentes de manutenção deficiente nas áreas mostradas. A avaliação é de conservação visual, não garantia de higiene na chegada.",
+      "pontos_positivos": [
+        "Revestimentos e instalações aparentemente bem cuidados",
+        "Banheiros organizados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: cozinha, quartos, sala e dois banheiros com superfícies aparentemente íntegras.",
+        "Anúncio sem avaliações de hóspedes."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O anúncio mostra recursos coerentes com a cozinha e os banheiros, e a resposta declarada é rápida. Entretanto, a apresentação de capacidade para dez e apenas seis lugares documentados deixa uma lacuna material de transparência; a divisão do quarto também é ambígua. Não há evidência de falha em estadia realizada.",
+      "pontos_positivos": [
+        "Taxa de resposta de 100% e poucas horas",
+        "Cozinha e banheiros coerentes com imagens"
+      ],
+      "pontos_negativos": [
+        "Distribuição do sono não esclarece a capacidade divulgada"
+      ],
+      "evidencias": [
+        "Texto complementar: 10 hóspedes, um quarto, cinco camas; quadro de camas soma seis lugares.",
+        "Anfitrião: três meses, resposta de 100% em poucas horas.",
+        "Avaliações: nenhuma."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar e jantar",
+      "Cozinha",
+      "Ambiente com dois beliches",
+      "Ambiente com cama de casal",
+      "Dois banheiros"
+    ],
+    "observacoes": [
+      "Bancada integra cozinha e sala; área social compacta.",
+      "Dois boxes e armários de banheiro.",
+      "Cama de casal e beliches aparecem em imagens com configurações distintas, sem planta que confirme separação."
+    ],
+    "limitacoes": [
+      "Exterior, churrasqueira e vagas não mostrados.",
+      "Não se verifica ventilação efetiva nem lugares adicionais de dormir."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa com cozinha bem equipada e dois banheiros, mas com distribuição de descanso incompletamente documentada.",
+    "experiencia_esperada": "Permite refeições e convívio cotidiano em ambiente organizado, com provável necessidade de revezamento de assentos. A logística de praia e o sono dos oito precisam ser esclarecidos.",
+    "principais_pontos_positivos": [
+      "Cozinha funcional",
+      "Dois banheiros",
+      "Aparente boa conservação"
+    ],
+    "principais_pontos_negativos": [
+      "Lugares para dormir insuficientemente demonstrados",
+      "Mesa e sofá limitados"
+    ],
+    "diferenciais": [
+      "Bancada integrada e dois banheiros com box"
+    ],
+    "divergencias": [
+      "Capacidade normalizada de oito versus dez no cabeçalho; ambos acima do mínimo.",
+      "Um quarto anunciado, imagens sugerem dois ambientes; camas somam seis lugares."
+    ],
+    "pendencias": [
+      "Praia e serviços: endereço e acesso.",
+      "Camas extras, separação dos quartos e ventilação.",
+      "Área externa, churrasqueira e duas vagas.",
+      "Horários e regras integrais."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

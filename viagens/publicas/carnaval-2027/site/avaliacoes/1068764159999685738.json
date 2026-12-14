@@ -1,0 +1,201 @@
+{
+  "airbnb_id": "1068764159999685738",
+  "titulo": "Apartamento Terreo de frente para praia",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta para oito hóspedes, 06 a 09/02/2027, total R$ 1.752; cabeçalho permite oito.",
+      "Estacionamento gratuito anunciado, pátio e veículos visíveis.",
+      "Check-in após 14h, checkout antes de 12h; cancelamento gratuito antes de 05/02/2027.",
+      "Problemas históricos de manutenção não comprovam impedimento atual de reserva."
+    ],
+    "pendencias": [
+      "Confirmar duas vagas simultâneas, regras integrais e disponibilidade atual.",
+      "Detalhamento de taxas não capturado; nenhuma adicional conhecida.",
+      "Confirmar estado atual de geladeira, energia, gás, banheiro e janelas."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1752,
+    "por_pessoa_brl": 219,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 9,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Frente ao mar corroborada por fotografias e comentários, com orla e serviços nas proximidades, permite retornar ao apartamento facilmente e reduzir deslocamentos cotidianos. É uma localização especialmente favorável ao cenário de praia e pequenas saídas.",
+      "pontos_positivos": [
+        "Frente ao mar",
+        "Mercados, farmácias e restaurantes próximos confirmados em relato",
+        "Orla para caminhadas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: frente à praia, cinco minutos do centro de Matinhos sem modalidade especificada.",
+        "Galeria: fachada e vias próximas à orla, fotos da praia.",
+        "Comentários avaliação_8 (2025-01) e avaliação_9 (2024-03): localização à beira-mar, centro e serviços próximos; avaliação_1 (2026-02): vista do mar."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A distribuição em dois quartos com três camas de casal e três de solteiro declaradas comporta oito sem usar a sala. A ocupação é concentrada e as fotos mostram camas próximas, mas há evidência de ventilação favorável e relato de estadia confortável.",
+      "pontos_positivos": [
+        "Camas fixas suficientes declaradas",
+        "Ventilação elogiada",
+        "Dormitórios separados da sala"
+      ],
+      "pontos_negativos": [
+        "Dois quartos concentram oito hóspedes; menor privacidade e espaço entre camas"
+      ],
+      "evidencias": [
+        "Descrição: quarto com duas camas de casal; outro com uma de casal e três de solteiro, ventilador.",
+        "Galeria: dormitórios com várias camas, incluindo beliches aparentes.",
+        "Comentários avaliação_9: boa ventilação; avaliação_6: estadia confortável."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 4,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha simples, área de serviço, chuveiro externo e estacionamento permitem a rotina básica, mas há histórico concreto de falha grave da geladeira durante três dias, problemas de energia e gás, utensílios a repor e Wi-Fi oscilante. Um banheiro único agrava o gargalo coletivo; reparos recentes precisam ser confirmados.",
+      "pontos_positivos": [
+        "Fogão e geladeira visíveis",
+        "Área de serviço e chuveiro externo anunciados",
+        "Estacionamento gratuito"
+      ],
+      "pontos_negativos": [
+        "Falha de geladeira com alimentos estragados relatada",
+        "Problemas de energia, gás, utensílios e Wi-Fi relatados",
+        "Banheiro único; água quente não inclusa segundo lista"
+      ],
+      "evidencias": [
+        "Galeria: geladeira, fogão, área externa de estacionamento e banheiro com box.",
+        "Comentários avaliação_4 (2026-01): geladeira não funcionou e alimentos estragaram; avaliação_5 (2025-12): energia, gás e utensílios; avaliação_8 (2025-01): gás, talheres e Wi-Fi oscilante.",
+        "Comodidades: cozinha, Wi-Fi, estacionamento e chuveiro externo; água quente não inclusa."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Sala com sofá e mesa de jantar possibilita convivência simples, mas assentos aparentam insuficientes para oito confortavelmente e TV não é oferecida. Churrasqueira anunciada é um recurso útil, porém a galeria não estabelece sua configuração ou exclusividade; a vista costeira pode favorecer momentos de relaxamento.",
+      "pontos_positivos": [
+        "Sala e mesa de jantar",
+        "Churrasqueira anunciada",
+        "Vista para o mar relatada"
+      ],
+      "pontos_negativos": [
+        "Assentos limitados na sala",
+        "TV não oferecida, reduz alternativas internas de lazer"
+      ],
+      "evidencias": [
+        "Galeria: sofá azul, mesa de jantar e espaços compactos.",
+        "Comodidades: churrasqueira disponível, TV indisponível.",
+        "Comentários avaliação_5 e avaliação_8: falta de TV; avaliação_1: vista do mar da janela."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Móveis e acabamentos simples apresentam desgaste aparente, e um relato de janeiro de 2026 menciona necessidade de reparos, banheiro ruim e janelas inadequadas. Há um possível avanço no banheiro, pois o box visível contrasta com reclamação anterior de falta de box. Não há prova de reforma geral ou de problema de higiene recorrente.",
+      "pontos_positivos": [
+        "Box visível, possível melhoria em relação a relato anterior",
+        "Alguns hóspedes relatam estadias satisfatórias"
+      ],
+      "pontos_negativos": [
+        "Necessidade de reparos e problemas em janelas e banheiro relatados",
+        "Desgaste aparente em mobiliário e acabamentos"
+      ],
+      "evidencias": [
+        "Comentário avaliação_4 (2026-01): casa precisa de reparos, banheiro ruim e janelas sem segurança.",
+        "Comentário avaliação_7 (2025-01): banheiro molhava muito e faltava box.",
+        "Galeria: box de vidro instalado em banheiro fotografado; pisos e móveis simples com desgaste aparente.",
+        "Texto complementar: limpeza 4,0/5, sem conversão direta em nota."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Diversos relatos confirmam a descrição e elogiam a rapidez do anfitrião, inclusive na resolução de problemas de energia e gás. Entretanto, houve imprevisto de check-in e uma falha essencial não resolvida durante toda a estadia, com relato de autonomia limitada do responsável para providenciar reparos. Essa é uma ressalva de execução e resolução, distinta da funcionalidade da geladeira.",
+      "pontos_positivos": [
+        "Anfitrião atencioso e proativo segundo vários hóspedes",
+        "Relato de correspondência com a descrição",
+        "Resolução rápida de alguns incidentes"
+      ],
+      "pontos_negativos": [
+        "Imprevisto de check-in relatado",
+        "Problema essencial sem solução adequada durante três dias, segundo hóspede",
+        "Responsável relatado como intermediário com autonomia limitada para reparos"
+      ],
+      "evidencias": [
+        "Comentários avaliação_1 (2026-02): exatamente como descrita, anfitrião proativo.",
+        "Avaliação_5 (2025-12): imprevisto de check-in e correção rápida de energia e gás.",
+        "Avaliação_4 (2026-01): dois técnicos não resolveram a falha, cooler fornecido e responsável informou não ser dono.",
+        "Anfitrião: taxa de resposta de 86%, poucas horas."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha",
+      "Sala de jantar",
+      "Dois quartos",
+      "Banheiro",
+      "Área externa e pátio de estacionamento",
+      "Fachada",
+      "Orla e praia retratadas"
+    ],
+    "observacoes": [
+      "Dormitórios com várias camas e circulação limitada.",
+      "Cozinha simples e área social com assentos limitados.",
+      "Box de vidro visível, possível melhoria em relação a comentário antigo.",
+      "Fachada e orla reforçam localização costeira."
+    ],
+    "limitacoes": [
+      "Resolução reduzida em algumas fotos; não permite verificar estado de equipamentos ou janelas em detalhe.",
+      "Churrasqueira não identificada claramente; uso exclusivo e duas vagas não confirmados.",
+      "Fotos da praia não são instalações privadas do apartamento."
+    ]
+  },
+  "parecer": {
+    "resumo": "Apartamento de frente para o mar com localização excelente, estrutura básica e histórico concreto de problemas de manutenção e entrega.",
+    "experiencia_esperada": "Favorece praia e serviços sem deslocamentos frequentes, mas uma estadia com preparo de refeições e longa permanência exige confirmar o funcionamento atual das instalações e aceitar espaços sociais simples.",
+    "principais_pontos_positivos": [
+      "Frente à praia e serviços próximos",
+      "Camas fixas suficientes declaradas",
+      "Anfitrião frequentemente elogiado",
+      "Estacionamento anunciado"
+    ],
+    "principais_pontos_negativos": [
+      "Histórico de falhas de geladeira, energia e gás",
+      "Banheiro único",
+      "Convivência interna básica sem TV",
+      "Relato de reparos pendentes"
+    ],
+    "diferenciais": [
+      "Orla em frente",
+      "Cadeiras de praia e guarda-sol declarados",
+      "Checkout antes do meio-dia"
+    ],
+    "divergencias": [
+      "Descrição menciona capacidade de 8 a 9, cabeçalho limita a 8; grupo atende ambos.",
+      "Relato antigo de ausência de box versus box visível na galeria; possível melhoria, sem data confirmada.",
+      "Descrição enumera camas de solteiro; imagens mostram estruturas de beliche, confirmar configuração atual."
+    ],
+    "pendencias": [
+      "Confirmar reparos e funcionamento de geladeira, gás, energia, Wi-Fi, água quente e janelas.",
+      "Confirmar utensílios, duas vagas, churrasqueira e regras de uso."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

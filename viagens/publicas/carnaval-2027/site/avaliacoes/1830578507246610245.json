@@ -1,0 +1,183 @@
+{
+  "airbnb_id": "1830578507246610245",
+  "titulo": "Casa em matinhos a 3 quadras da praia Balneários",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Total de R$ 2.100 explicitamente exibido para oito hóspedes de 06/02 a 09/02/2027, com oferta e botão Reservar habilitado.",
+      "Capacidade de oito declarada; sofá-cama e colchões extras anunciados complementam os cinco lugares nos quartos.",
+      "Estacionamento gratuito anunciado, área frontal coberta e portão visíveis; capacidade para dois veículos não confirmada.",
+      "Check-in após 12h, checkout antes de 12h; self check-in com cofre de chaves. Cancelamento gratuito antes de 07/01/2027 e parcial antes de 30/01. Não há taxa obrigatória adicional identificada."
+    ],
+    "pendencias": [
+      "Confirmar duas vagas simultâneas, regras completas e configuração dos colchões extras.",
+      "Detalhamento das taxas não capturado; validar total na reserva."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2100,
+    "por_pessoa_brl": 262.5,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A praia declarada a três quadras no Balneário Guaciara favorece deslocamentos a pé e retornos à casa durante o dia. A referência é plausível para a rotina, mas as condições do trajeto, comércio e opções de passeio não estão suficientemente documentadas.",
+      "pontos_positivos": [
+        "Praia a três quadras declarada",
+        "Balneário Guaciara identificado"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Título e descrição integral: três quadras da praia no Balneário Guaciara, Matinhos.",
+        "Galeria: captura de mapa ao final, sem leitura segura de escala ou trajeto."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Há cinco lugares convencionais nos dois quartos; três hóspedes precisarão usar sofá-cama e/ou colchões extras na sala. A circulação longitudinal estreita e o uso compartilhado da sala limitam privacidade e exigem arrumação diária. Ventiladores de teto aparecem, mas o conforto térmico efetivo não está demonstrado.",
+      "pontos_positivos": [
+        "Camas convencionais para cinco nos quartos",
+        "Sofá-cama e dois colchões extras explicitados",
+        "Ventilador de teto visível"
+      ],
+      "pontos_negativos": [
+        "Três hóspedes dependem da área social para dormir",
+        "Privacidade reduzida para quem dormir na sala",
+        "Necessidade de reorganização diária"
+      ],
+      "evidencias": [
+        "Distribuição: casal no quarto 1, casal e solteiro no quarto 2; sofá-cama e dois colchões na sala.",
+        "Galeria: sala estreita, quartos mobiliados e ventilador de teto.",
+        "Comodidades: ar-condicionado indisponível."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "As imagens sustentam cozinha efetivamente equipada, com panelas, recipientes, bancada e armários, embora o corredor de trabalho seja estreito para preparo simultâneo. Dois banheiros, máquina de lavar e self check-in são convenientes. A indisponibilidade anunciada de água quente e a incerteza das duas vagas são ressalvas importantes.",
+      "pontos_positivos": [
+        "Cozinha com utensílios e eletrodomésticos visíveis",
+        "Dois banheiros fotografados",
+        "Lavadora, Wi-Fi e self check-in",
+        "Estacionamento gratuito anunciado"
+      ],
+      "pontos_negativos": [
+        "Cozinha estreita para vários cozinheiros",
+        "Água quente indicada como indisponível"
+      ],
+      "evidencias": [
+        "Galeria Cozinha completa: panelas, recipientes, micro-ondas e bancada longitudinal.",
+        "Galeria: dois banheiros distintos e lavadora em área de serviço.",
+        "Texto complementar: água quente indisponível, estacionamento e self check-in."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A área externa coberta e extensa, com churrasqueira e mesa comprida, oferece alternativa concreta à sala estreita para refeições e conversas coletivas, inclusive com chuva. A mesa interna é pequena para oito e, à noite, a sala será ocupada por quem nela dorme, reduzindo a opção de convivência interna independentemente do conforto das camas.",
+      "pontos_positivos": [
+        "Área externa coberta de boa extensão aparente",
+        "Mesa longa e churrasqueira na área externa",
+        "TV e sala adicional para uso diurno"
+      ],
+      "pontos_negativos": [
+        "Sala e mesa interna pequenas para oito",
+        "Uso noturno da sala como dormitório reduz espaço social interno"
+      ],
+      "evidencias": [
+        "Galeria Exterior: espaço coberto amplo, mesa comprida, estrutura de churrasqueira e portão.",
+        "Galeria Sala e Área de jantar: disposição longitudinal e mesa redonda pequena.",
+        "Distribuição declarada: sofá-cama e colchões extras na sala."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Pisos, bancada, banheiros e móveis aparentam estar em condição satisfatória, sem danos graves discerníveis. O padrão simples e a quantidade de objetos de cozinha não significam falta de higiene. A resolução comprimida e a ausência de comentários limitam a avaliação de detalhes.",
+      "pontos_positivos": [
+        "Revestimentos e móveis aparentemente íntegros",
+        "Cozinha e banheiros com organização aparente"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: pisos claros, armários, sanitários e área externa revestida.",
+        "Avaliações: anúncio novo sem comentários."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A descrição explicita os dois quartos e banheiros, a distribuição suplementar da sala e a localização. A galeria sustenta os ambientes principais, inclusive a área de churrasqueira. A resposta rápida e as instruções de self check-in são sinais operacionais positivos, ainda sem histórico de estadias para confirmar a execução.",
+      "pontos_positivos": [
+        "Distribuição de camas informada, incluindo extras",
+        "Fotos corroboram a estrutura central",
+        "Taxa de resposta de 100% em até uma hora",
+        "Self check-in com cofre"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral e distribuição de camas no texto complementar.",
+        "Galeria: cozinha, dois quartos, dois banheiros e área externa.",
+        "Anfitrião: taxa de resposta 100%, até uma hora; avaliações zero."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha",
+      "Área de jantar",
+      "Dois quartos",
+      "Dois banheiros",
+      "Área externa coberta",
+      "Lavanderia",
+      "Portão"
+    ],
+    "observacoes": [
+      "Interior longitudinal com circulação estreita.",
+      "Área coberta externa com mesa comprida e churrasqueira oferece espaço social alternativo.",
+      "Cozinha com utensílios e equipamentos documentados."
+    ],
+    "limitacoes": [
+      "Galeria comprimida, dificultando detalhes de conservação e identificação de assentos.",
+      "Não se comprova acomodação de dois carros nem montagem dos colchões extras.",
+      "Mapa ao final não permite mensurar trajeto com segurança."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa funcional para cozinhar e conviver em área coberta, com concessões relevantes no descanso.",
+    "experiencia_esperada": "A área externa tende a concentrar refeições e conversas; a sala terá uso misto e a divisão noturna exige organização do grupo. A praia próxima favorece a rotina planejada.",
+    "principais_pontos_positivos": [
+      "Área externa coberta com mesa e churrasqueira",
+      "Cozinha equipada e dois banheiros",
+      "Praia a três quadras declaradas"
+    ],
+    "principais_pontos_negativos": [
+      "Três pessoas precisam dormir fora dos quartos",
+      "Água quente indicada como indisponível",
+      "Sala estreita para o grupo"
+    ],
+    "diferenciais": [
+      "Área social coberta extensa que oferece alternativa ao espaço interno"
+    ],
+    "divergencias": [],
+    "pendencias": [
+      "Confirmar camas extras, ventilação e fornecimento de itens básicos",
+      "Confirmar duas vagas e possibilidade de uso simultâneo da área externa e estacionamento",
+      "Confirmar água quente, comércio próximo e regras integrais"
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

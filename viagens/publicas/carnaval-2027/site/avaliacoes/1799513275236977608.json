@@ -1,0 +1,181 @@
+{
+  "airbnb_id": "1799513275236977608",
+  "titulo": "Casa em condomínio fechado Balneário Albatroz",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Texto complementar: oferta de R$ 2750.00 para 8 hóspedes, 06/02/2027 a 09/02/2027, com botão Reservar; total exibido inferior a R$ 3.600.",
+      "Cabeçalho anuncia 10 hóspedes, consulta para oito aceita.",
+      "Estacionamento gratuito no local anunciado, sem número de vagas.",
+      "Cancelamento gratuito antes de 05/02; check-in e checkout não capturados."
+    ],
+    "pendencias": [
+      "Confirmar dois carros, horários e regras do condomínio.",
+      "Confirmar distribuição das seis camas e condições de uso do lazer compartilhado.",
+      "Confirmar composição do total e eventual cobrança obrigatória adicional: detalhamento de taxas não capturado.",
+      "Reconferir disponibilidade e regras integrais antes da reserva."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2750,
+    "por_pessoa_brl": 343.75,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A caminhada de aproximadamente cinco minutos até a praia indicada nos destaques favorece idas e voltas frequentes. O condomínio é descrito como familiar e tranquilo, mas não há informações concretas sobre comércio, trajeto ou ruído efetivo.",
+      "pontos_positivos": [
+        "Praia anunciada a cerca de cinco minutos a pé",
+        "Balneário identificado"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Destaques: Praia de Matinhos a cerca de 5 minutos a pé",
+        "Texto complementar: Matinhos, Paraná",
+        "Descrição: condomínio fechado, ambiente familiar"
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três quartos e seis camas anunciadas, com imagens de cama de casal, colchões e beliches, sugerem arranjo possível sem uso da sala. A distribuição exata não foi detalhada; os dormitórios parecem compactos, com ventilador de parede visível e sem ar-condicionado anunciado.",
+      "pontos_positivos": [
+        "Três quartos",
+        "Camas convencionais e beliche visíveis",
+        "Ventilador de parede em quarto"
+      ],
+      "pontos_negativos": [
+        "Espaço compacto em alguns dormitórios"
+      ],
+      "evidencias": [
+        "Cabeçalho: três quartos e seis camas",
+        "Galeria: cama de casal, beliche e colchões, ventilador e cortinas",
+        "Comodidades: ar-condicionado indisponível"
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha anunciada com refrigerador e utensílios, água quente e Wi-Fi cobre a rotina básica. Um banheiro para oito limita uso simultâneo; a galeria não mostra bem cozinha e sanitário nem confirma vaga para dois carros.",
+      "pontos_positivos": [
+        "Cozinha e itens básicos de preparo",
+        "Água quente e Wi-Fi",
+        "Estacionamento gratuito anunciado"
+      ],
+      "pontos_negativos": [
+        "Um banheiro para oito"
+      ],
+      "evidencias": [
+        "Texto complementar: um banheiro e estacionamento gratuito",
+        "Comodidades: refrigerador, itens básicos de cozinha, água quente e Wi-Fi",
+        "Galeria: cozinha ao fundo da sala, cobertura parcial"
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A sala com sofá e televisão permite convívio interno, enquanto salão de jogos coberto e quadra do condomínio oferecem alternativas úteis para o grupo. O uso é compartilhado, sem horários conhecidos, e não há mesa de refeições para oito claramente demonstrada.",
+      "pontos_positivos": [
+        "Salão de jogos coberto com mesas de jogos",
+        "Quadra esportiva",
+        "Sala com sofá e TV",
+        "Área externa e academia compartilhada"
+      ],
+      "pontos_negativos": [
+        "Privacidade e disponibilidade menores nas áreas comuns do condomínio"
+      ],
+      "evidencias": [
+        "Descrição: salão de jogos, quadra, espaço kids e academia ao ar livre",
+        "Destaques: lazer compartilhado",
+        "Galeria: sala com sofá, salão de jogos e mesas de bilhar, quadra e aparelhos externos"
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A sala e os revestimentos internos parecem conservados e organizados, com dormitórios de acabamento simples e áreas externas de aparência mais utilitária. Não se observam danos graves nas imagens, mas a higiene de entrega não foi corroborada.",
+      "pontos_positivos": [
+        "Sala e superfícies internas aparentemente bem cuidadas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: revestimentos da sala, sofás, quartos e áreas comuns",
+        "Texto complementar: anúncio novo sem avaliações"
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "As fotos corroboram a descrição das áreas de lazer, e o resumo deixa claro que são compartilhadas. Há dados de resposta do anfitrião, mas nenhuma experiência anterior documentada e pouca informação sobre acesso, camas e regras do condomínio. Não há falha de entrega comprovada.",
+      "pontos_positivos": [
+        "Áreas compartilhadas explicitadas",
+        "Fotos coerentes com lazer descrito"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: condomínio e lazer",
+        "Destaques: áreas de lazer compartilhadas",
+        "Galeria: jogos e quadra",
+        "Texto complementar: novo anúncio, resposta de 83% em até uma hora"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Fachada",
+      "Sala de estar e cozinha ao fundo",
+      "Dormitórios",
+      "Área infantil",
+      "Salão de jogos",
+      "Quadra",
+      "Academia ao ar livre"
+    ],
+    "observacoes": [
+      "Sala com sofá e TV, integrada visualmente à cozinha.",
+      "Dormitórios com camas e beliche, algumas imagens repetidas.",
+      "Salão de jogos coberto e quadra pertencem ao conjunto de lazer compartilhado segundo anúncio.",
+      "Área infantil não é diferencial central para oito amigos."
+    ],
+    "limitacoes": [
+      "Banheiro e equipamentos da cozinha pouco visíveis.",
+      "Não se confirma quantidade de vagas ou distribuição completa das camas.",
+      "Não é possível verificar horários e disponibilidade das áreas comuns."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa de condomínio próxima à praia, com alternativas de lazer coletivo interessantes, estrutura interna básica e banheiro único.",
+    "experiencia_esperada": "O grupo pode combinar praia a pé com jogos e quadra; refeições e banho exigem organização, e a utilização dos espaços comuns depende das regras do condomínio.",
+    "principais_pontos_positivos": [
+      "Praia a curta caminhada declarada",
+      "Salão de jogos e quadra",
+      "Três quartos"
+    ],
+    "principais_pontos_negativos": [
+      "Banheiro único",
+      "Lazer compartilhado com disponibilidade não confirmada"
+    ],
+    "diferenciais": [
+      "Salão de jogos coberto e quadra para períodos fora da praia"
+    ],
+    "divergencias": [
+      "Capacidade estruturada 8; cabeçalho informa 10.",
+      "Seis camas anunciadas sem distribuição detalhada."
+    ],
+    "pendencias": [
+      "Confirmar vagas para os dois carros e distribuição das camas.",
+      "Confirmar horários e acesso às áreas comuns, mesa de refeições e regras."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

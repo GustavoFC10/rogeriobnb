@@ -1,0 +1,172 @@
+{
+  "airbnb_id": "1800092990386576462",
+  "titulo": "Casa com piscina pontal do Paraná",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta exibida com botão Reservar para 8 hóspedes, 06/02/2027 a 09/02/2027, total capturado de R$ 2759.00, abaixo de R$ 3.600.",
+      "Texto complementar anuncia 12 hóspedes; campo estruturado registra 8, ambos comportam o grupo.",
+      "Estacionamento gratuito no local; imagens mostram dois carros. Check-in após 09:00, checkout antes de 16:00; cancelamento gratuito antes de 05/02."
+    ],
+    "pendencias": [
+      "Reconferir disponibilidade, total e composição das taxas na reserva; a captura não discrimina taxas.",
+      "Consultar regras integrais, não capturadas.",
+      "Confirmar disponibilidade das duas vagas e distribuição do oitavo lugar de dormir."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2759,
+    "por_pessoa_brl": 344.88,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A praia fica a 1 km segundo a descrição, com caminhada estimada pelo anúncio em 25 minutos. É viável, mas idas repetidas com itens de praia podem favorecer o carro. Comércio e vias não estão detalhados.",
+      "pontos_positivos": [
+        "Praia de Ipanema acessível a pé segundo anúncio"
+      ],
+      "pontos_negativos": [
+        "Caminhada relativamente longa para retornos frequentes"
+      ],
+      "evidencias": [
+        "Descrição: 1 km da praia.",
+        "Destaques: cerca de 25 minutos a pé até Ipanema."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três quartos dão melhor separação das atividades, com três camas de casal e uma de solteiro declaradas. O oitavo pode usar colchão extra, sem necessariamente ocupar a sala. Ar-condicionado indicado em dois quartos na galeria, mas é preciso esclarecer a distribuição efetiva.",
+      "pontos_positivos": [
+        "Três dormitórios",
+        "Climatização declarada e cortinas"
+      ],
+      "pontos_negativos": [
+        "Um lugar depende de colchão extra na configuração declarada"
+      ],
+      "evidencias": [
+        "Texto complementar: três camas de casal, uma de solteiro, colchão extra e dois sofás.",
+        "Galeria: três quartos, camas de casal, cortinas e climatização indicada nos quartos 1 e 2."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Equipamentos e utensílios anunciados permitem cozinhar, e há apoio externo com pia e refrigerador visíveis. O banheiro único é o gargalo central. Quintal mostra dois veículos, favorecendo a logística.",
+      "pontos_positivos": [
+        "Fogão, forno, utensílios e geladeira declarados",
+        "Estacionamento interno com dois carros fotografados",
+        "Wi-Fi"
+      ],
+      "pontos_negativos": [
+        "Um banheiro para oito"
+      ],
+      "evidencias": [
+        "Comodidades: refrigerador, fogão, forno, pratos, talheres e itens básicos.",
+        "Galeria: churrasqueira com bancada e refrigerador, dois carros no gramado.",
+        "Texto complementar: um banheiro."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Piscina privativa, gramado e área coberta de churrasqueira proporcionam alternativas de lazer e convivência mesmo sem sair. Sala tem sofás e mesa; o espaço coberto permite refeições, embora a capacidade simultânea dos assentos não seja plenamente demonstrada.",
+      "pontos_positivos": [
+        "Piscina privativa",
+        "Área de churrasco coberta",
+        "Quintal amplo e sala com assentos"
+      ],
+      "pontos_negativos": [
+        "Piscina de porte aparentemente compacto e mesa externa com capacidade limitada visível"
+      ],
+      "evidencias": [
+        "Descrição: piscina privativa e área externa espaçosa.",
+        "Galeria: piscina elevada, gramado, varanda com mesa e churrasqueira, sofás na sala.",
+        "Comodidades: rede, espreguiçadeira e área de jantar externa."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Quartos e jardim aparentam cuidado, com revestimentos íntegros e área externa organizada. O banheiro tem apresentação simples e a galeria não permite confirmar higiene em detalhe, sem comentários para corroborar.",
+      "pontos_positivos": [
+        "Jardim aparado e piscina visualmente cuidada",
+        "Quartos organizados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: gramado, piscina, quartos e banheiro.",
+        "Avaliações: anúncio novo, sem comentários."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Piscina, quartos e áreas externas correspondem ao anunciado. A resposta em alguns dias ou mais pode dificultar esclarecimentos e a coordenação, sem evidência de descumprimento.",
+      "pontos_positivos": [
+        "Principais atrações do imóvel documentadas visualmente"
+      ],
+      "pontos_negativos": [
+        "Prazo de resposta anunciado lento"
+      ],
+      "evidencias": [
+        "Texto complementar: anfitrião responde em alguns dias ou mais; sem avaliações.",
+        "Galeria e descrição: piscina, churrasqueira e três quartos."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala e jantar",
+      "Três dormitórios",
+      "Banheiro",
+      "Jardim e estacionamento",
+      "Piscina",
+      "Área de churrasqueira"
+    ],
+    "observacoes": [
+      "Área de lazer externa com gramado, piscina elevada e cobertura para refeições.",
+      "Dormitórios com diferentes cortinas e climatização indicada parcialmente.",
+      "Foto de praia é referência externa, não instalação da casa."
+    ],
+    "limitacoes": [
+      "Cozinha interna não demonstrada em detalhe.",
+      "Não se confirmam todos os lugares de dormir nem capacidade exata de assentos."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa de permanência com lazer privativo bem representado e um gargalo de banheiro.",
+    "experiencia_esperada": "O grupo pode alternar praia e piscina, cozinhar e conversar na área coberta; o uso do banheiro exigirá coordenação.",
+    "principais_pontos_positivos": [
+      "Piscina privativa e quintal",
+      "Churrasqueira coberta",
+      "Três quartos"
+    ],
+    "principais_pontos_negativos": [
+      "Um banheiro",
+      "Distância da praia",
+      "Colchão extra para completar a distribuição declarada"
+    ],
+    "diferenciais": [
+      "Área externa versátil para dias de sol"
+    ],
+    "divergencias": [],
+    "pendencias": [
+      "Confirmar colchão extra, climatização e cozinha interna",
+      "Confirmar serviços próximos e caminho até a praia",
+      "Confirmar manutenção e regras da piscina"
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

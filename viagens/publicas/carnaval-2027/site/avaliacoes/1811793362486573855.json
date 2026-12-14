@@ -1,0 +1,168 @@
+{
+  "airbnb_id": "1811793362486573855",
+  "titulo": "Apartamento 5",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta exibida na captura para 8 hóspedes, de 06/02/2027 a 09/02/2027, total de R$ 1540.00 dentro do teto de R$ 3.600.",
+      "Estacionamento gratuito no local anunciado, sem número de vagas.",
+      "Cancelamento gratuito antes de 7 de janeiro. Se você cancelar antes de 30 de janeiro, receberá um reembolso parcial.",
+      "Check-in 14:00–21:00; checkout antes das 11:00."
+    ],
+    "pendencias": [
+      "Confirmar estacionamento para os dois veículos.",
+      "Regras integrais não capturadas; conferir antes da reserva.",
+      "Detalhamento das taxas não capturado; nenhum adicional obrigatório quantificado foi identificado. Confirmar total final e disponibilidade antes de reservar."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1540,
+    "por_pessoa_brl": 192.5,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Há acesso à praia anunciado em São Francisco do Sul, suficiente para indicar vocação litorânea, mas sem distância, rota ou serviços próximos não se demonstra conveniência de idas e voltas frequentes.",
+      "pontos_positivos": [
+        "Acesso à praia anunciado"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição dos destaques e comodidades: acesso à praia.",
+        "Texto complementar: São Francisco do Sul, SC; sem distância ou endereço preciso."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Cada quarto acomoda quatro pessoas em cama de casal e beliche, sem precisar transformar a sala. Ar-condicionado e roupa de cama favorecem o descanso, embora a divisão em apenas dois dormitórios e a circulação justa reduzam privacidade.",
+      "pontos_positivos": [
+        "Oito lugares em camas nos quartos",
+        "Split nos dois quartos anunciado",
+        "Roupas de cama"
+      ],
+      "pontos_negativos": [
+        "Quatro pessoas por quarto",
+        "Espaço livre reduzido ao redor das camas"
+      ],
+      "evidencias": [
+        "Tour: quartos 1 e 2 com cama de casal, beliche, ar-condicionado e roupa de cama.",
+        "Galeria: camas próximas e cortinas escuras nas janelas."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha compacta com fogão, geladeira, micro-ondas e itens básicos atende refeições simples, mas bancada limitada e banheiro único exigem revezamento. Estacionamento gratuito é oferecido sem quantidade de vagas.",
+      "pontos_positivos": [
+        "Cozinha equipada",
+        "Água quente e Wi-Fi",
+        "Estacionamento anunciado"
+      ],
+      "pontos_negativos": [
+        "Um banheiro para oito",
+        "Área de preparo compacta"
+      ],
+      "evidencias": [
+        "Comodidades: fogão, micro-ondas, geladeira, itens básicos de cozinha, água quente, Wi-Fi e estacionamento gratuito.",
+        "Galeria: cozinha compacta integrada à área de jantar e banheiro com box."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A mesa coletiva é o principal ponto de convivência e a integração com cozinha e sala ajuda nas refeições. O único sofá visível não comporta oito, e não há área de lazer adicional demonstrada para permanência longa.",
+      "pontos_positivos": [
+        "Mesa de jantar coletiva",
+        "Sala integrada e TV"
+      ],
+      "pontos_negativos": [
+        "Assentos estofados limitados para oito"
+      ],
+      "evidencias": [
+        "Galeria: mesa comprida com várias cadeiras, sofá e TV de parede, abertura para o exterior.",
+        "Descrição: sala com TV e espaço para refeições."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Os quartos, banheiro e cozinha aparentam conservação satisfatória, com roupas de cama organizadas e superfícies íntegras. A simplicidade do acabamento não é um problema; não há relatos de limpeza para corroborar.",
+      "pontos_positivos": [
+        "Banheiro revestido e box em bom estado aparente",
+        "Camas arrumadas e pisos conservados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: banheiro com bancada de granito e revestimentos, quartos e área social organizados.",
+        "Avaliações: nenhuma."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A distribuição, climatização declarada, banheiro e cozinha são apresentados de modo coerente no tour; o anúncio é específico quanto à capacidade e ao espaço. A inexistência de estadias avaliadas ainda limita a confirmação do atendimento.",
+      "pontos_positivos": [
+        "Tour detalhado e consistente",
+        "Descrição explícita das camas e ambientes",
+        "Resposta anunciada de até uma hora"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral e tour por fotos: dois quartos com cama de casal e beliche, banheiro privativo e cozinha.",
+        "Texto complementar: novo, coanfitrião, resposta 100%."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "quarto 1",
+      "quarto 2",
+      "banheiro",
+      "sala de estar e jantar",
+      "cozinha"
+    ],
+    "observacoes": [
+      "Distribuição simétrica dos quartos permite oito lugares sem sofá-cama.",
+      "Mesa coletiva e cozinha compacta integradas, sofá único.",
+      "Banheiro com box e bancada."
+    ],
+    "limitacoes": [
+      "Não mostra estacionamento, trajeto à praia nem eventual área externa de lazer.",
+      "Não comprova conforto dos colchões ou capacidade exata da mesa."
+    ]
+  },
+  "parecer": {
+    "resumo": "Apartamento funcional para dormir e cozinhar, com climatização nos dormitórios e convivência interna básica.",
+    "experiencia_esperada": "As refeições podem reunir o grupo à mesa; em períodos de permanência longa, o espaço de estar é mais limitado e o banheiro exige revezamento.",
+    "principais_pontos_positivos": [
+      "Oito lugares em camas",
+      "Ar-condicionado nos quartos",
+      "Mesa coletiva"
+    ],
+    "principais_pontos_negativos": [
+      "Um banheiro",
+      "Sala com poucos assentos estofados",
+      "Quartos compartilhados por quatro"
+    ],
+    "diferenciais": [
+      "Climatização nos dois dormitórios"
+    ],
+    "divergencias": [],
+    "pendencias": [
+      "Confirmar duas vagas, distância à praia, serviços próximos e fornecimento de toalhas/itens básicos."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

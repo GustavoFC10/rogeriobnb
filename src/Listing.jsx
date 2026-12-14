@@ -148,6 +148,11 @@ function CriterionDetails({ review, originalReview, scores, onEdit }) {
 function ListingDetail({ listing, from }) {
   const trip = useTrip();
   const { review, failed, retry } = usePropertyReview(listing.evaluation ? trip.reviewUrl(listing.id) : null);
+  return <ListingPresentation listing={listing} from={from} review={review} failed={failed} retry={retry} />;
+}
+
+export function ListingPresentation({ listing, from, review, failed, retry }) {
+  const trip = useTrip();
   const [analysisOpen, setAnalysisOpen] = useState(false);
   const sessionKey = chaveAjustesDaSessao(trip.id, listing.id);
   const [ajustes, setAjustes] = useState(() => lerAjustesDaSessao(sessionKey));

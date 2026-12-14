@@ -1,0 +1,184 @@
+{
+  "airbnb_id": "1323266729821523818",
+  "titulo": "Casa em Itapoá",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Oferta exibida na captura para 8 hóspedes, de 06/02/2027 a 09/02/2027, total de R$ 1547.00 dentro do teto de R$ 3.600.",
+      "Estacionamento gratuito no local; terreno amplo fotografado sugere espaço para dois carros, sem confirmação expressa.",
+      "Cancelamento gratuito antes de 5 de fevereiro. Se você cancelar antes do check-in em 6 de fevereiro, receberá um reembolso parcial.",
+      "Check-in depois das 15:00; checkout antes das 11:00. Regras de despesas para estadias acima de 28 dias não se aplicam às três noites; cláusula de fossa requer esclarecimento de aplicabilidade."
+    ],
+    "pendencias": [
+      "Confirmar duas vagas, capacidade do sofá-cama para dois e eventual aplicação da cláusula de limpeza de fossa.",
+      "Regras integrais não capturadas; conferir antes da reserva.",
+      "Detalhamento das taxas não capturado; nenhum adicional obrigatório quantificado foi identificado. Confirmar total final e disponibilidade antes de reservar."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1547,
+    "por_pessoa_brl": 193.375,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Proximidade declarada das Três Pedras e da avenida comercial, rua asfaltada e relato de entorno calmo favorecem praia e abastecimento. A distância exata não foi informada, impedindo afirmar acesso imediato.",
+      "pontos_positivos": [
+        "Praia e centro comercial próximos segundo descrição",
+        "Rua asfaltada",
+        "Relato de tranquilidade"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: próximo às 3 pedras, centro de Itapema do Norte e avenida principal com lojas e restaurantes; rua asfaltada.",
+        "Comentário de dezembro de 2025: lugar calmo, sem barulho."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Seis pessoas têm lugares em camas nos dois quartos e as outras duas dependeriam do sofá-cama, cuja capacidade precisa ser confirmada. Ventiladores de teto ajudam, mas há relato de quartos claros à noite, limitando descanso.",
+      "pontos_positivos": [
+        "Camas convencionais para seis",
+        "Ventiladores de teto nos quartos"
+      ],
+      "pontos_negativos": [
+        "Sofá-cama necessário para completar oito lugares",
+        "Privacidade reduzida para quem dorme na sala",
+        "Relato de claridade noturna"
+      ],
+      "evidencias": [
+        "Distribuição: quarto 1 casal e duas solteiro, quarto 2 casal, sala sofá-cama.",
+        "Tour: ventilador de teto nos quartos.",
+        "Comentário de janeiro de 2026: quartos muito claros à noite."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha com eletrodomésticos variados, chuveiro externo, varal e terreno amplo facilitam a rotina, mas um banheiro limita o uso simultâneo e há relato de poucas panelas. Não há Wi-Fi; o estacionamento parece comportar dois veículos, embora sem quantidade declarada.",
+      "pontos_positivos": [
+        "Fogão, forno, freezer, micro-ondas e liquidificador",
+        "Chuveiro externo e varal",
+        "Estacionamento no terreno",
+        "Casa térrea"
+      ],
+      "pontos_negativos": [
+        "Banheiro único",
+        "Poucas panelas segundo um relato",
+        "Sem Wi-Fi"
+      ],
+      "evidencias": [
+        "Comodidades: água quente, cozinha, freezer, fogão, forno, micro-ondas, varal e estacionamento gratuito; Wi-Fi indisponível.",
+        "Galeria: terreno amplo de brita e cozinha com bancada.",
+        "Comentários: janeiro de 2026 relata poucas panelas; dezembro de 2025 considera utensílios suficientes."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Quintal amplo e churrasqueira coberta favorecem refeições e permanência fora da sala, com proteção parcial contra chuva. Mesas e sofá fotografados são pequenos para oito; o uso noturno do sofá-cama também ocupa a principal área interna de estar.",
+      "pontos_positivos": [
+        "Quintal amplo",
+        "Churrasqueira coberta e mesa externa",
+        "TV e espaço para relaxar"
+      ],
+      "pontos_negativos": [
+        "Mesas e sofá com capacidade visual limitada",
+        "Uso da sala como dormitório reduz convivência noturna"
+      ],
+      "evidencias": [
+        "Galeria: churrasqueira em área coberta, mesa de madeira pequena, sofá e quintal de brita.",
+        "Distribuição: sofá-cama na sala.",
+        "Comentário de dezembro de 2025: espaço muito bom para família."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Pisos, banheiro, cozinha e mobiliário simples aparecem conservados, e o relato de limpeza é favorável. A amostra pequena e não recente impede afirmar padrão excepcional.",
+      "pontos_positivos": [
+        "Superfícies aparentemente conservadas",
+        "Relato explícito de limpeza"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: banheiro revestido com box, cozinha e quartos organizados.",
+        "Comentário de janeiro de 2025: tudo limpo.",
+        "Texto complementar: avaliações favoráveis de limpeza."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Descrição informa a falta de Wi-Fi e a distribuição de camas, com fotos compatíveis. Três estadias avaliadas e indicadores favoráveis de comunicação e check-in corroboram entrega básica; opiniões distintas sobre utensílios não comprovam propaganda enganosa.",
+      "pontos_positivos": [
+        "Limitações explicitadas",
+        "Histórico favorável de estadias",
+        "Boa avaliação de comunicação e chegada"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: imóvel sem Wi-Fi, condições para estadias longas e distribuição de camas.",
+        "Texto complementar: três avaliações, comunicação e check-in 5/5, exatidão 4,7/5.",
+        "Comentários de janeiro de 2025, dezembro de 2025 e janeiro de 2026."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "sala",
+      "cozinha",
+      "área de jantar externa",
+      "dois quartos",
+      "banheiro",
+      "quintal",
+      "churrasqueira"
+    ],
+    "observacoes": [
+      "Terreno amplo de brita, varanda e churrasqueira coberta favorecem uso externo.",
+      "Cozinha organizada e banheiro com box.",
+      "Sofá e mesas de tamanho modesto para o grupo."
+    ],
+    "limitacoes": [
+      "Mapa da galeria pequeno demais para medir distância.",
+      "Não há demonstração do sofá-cama aberto ou da capacidade das vagas."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa térrea com entorno favorável e área externa útil; acomodação noturna exige concessão na sala.",
+    "experiencia_esperada": "O grupo pode alternar praia, churrasco e refeições em casa, mas terá de organizar o sofá-cama, o banheiro e as panelas para oito.",
+    "principais_pontos_positivos": [
+      "Localização próxima a comércio e praia",
+      "Quintal e churrasqueira",
+      "Cozinha equipada"
+    ],
+    "principais_pontos_negativos": [
+      "Sofá-cama necessário",
+      "Um banheiro",
+      "Sem Wi-Fi",
+      "Relato de quartos claros"
+    ],
+    "diferenciais": [
+      "Terreno amplo e churrasqueira coberta"
+    ],
+    "divergencias": [
+      "Relatos divergentes sobre suficiência de utensílios, sem comprovação de falha recorrente."
+    ],
+    "pendencias": [
+      "Confirmar capacidade do sofá-cama, quantidade de panelas, escurecimento e vagas; verificar fornecimento de itens básicos e aplicação da cláusula de fossa."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

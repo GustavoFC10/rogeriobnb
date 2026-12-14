@@ -1,0 +1,184 @@
+{
+  "airbnb_id": "1603615183643046662",
+  "titulo": "casa a 350 metros da praia",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Total exibido de R$ 2700.00 para 06/02/2027 a 09/02/2027, oito hóspedes, três noites; botão Reservar habilitado na captura.",
+      "Cabeçalho anuncia 10 hóspedes; campo normalizado registra 8. Ambos comportam a consulta.",
+      "Total explícito dentro do teto; discriminação das taxas não capturada, sem cobrança extra identificada.",
+      "Estacionamento gratuito para até três carros declarado.",
+      "Check-in após 14h, checkout antes de 11h; cancelamento gratuito antes de 05/02.",
+      "Forros, travesseiros e toalhas devem ser levados."
+    ],
+    "pendencias": [
+      "Confirmar configuração das vagas e regras integrais; capacidade máxima divergente (8/10), sem impacto na permissão para oito."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2700,
+    "por_pessoa_brl": 337.5,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O título indica 350 m da praia, distância que permitiria idas e voltas frequentes a pé. O destaque indica 20 minutos até Praia do Leste, possivelmente outro acesso ou destino, sem resolução. Há comentário favorável à localização, mas não sobre comércio e vias.",
+      "pontos_positivos": [
+        "Proximidade anunciada da praia",
+        "Localização elogiada"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Título: 350 metros da praia.",
+        "Destaque: cerca de 20 minutos a pé até Praia do Leste.",
+        "Comentário mais recente no texto complementar: casa bem localizada."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "As camas fixas atendem seis pessoas quando utilizadas as duas de casal e duas de solteiro; pelo menos dois dos oito precisam dos colchões extras. A maior parte do grupo ficará concentrada no segundo quarto caso siga a distribuição descrita. Ventiladores de teto visíveis são úteis, mas não garantem conforto térmico.",
+      "pontos_positivos": [
+        "Dois quartos",
+        "Colchões extras confirmados por hóspede",
+        "Ventiladores de teto visíveis"
+      ],
+      "pontos_negativos": [
+        "Dependência de colchões extras para oito",
+        "Concentração dos lugares de dormir no segundo quarto",
+        "Forros e travesseiros não fornecidos"
+      ],
+      "evidencias": [
+        "Descrição e seção Onde você vai dormir: quarto 1 casal; quarto 2 casal, duas camas de solteiro e três colchões extras.",
+        "Galeria: dois ambientes de dormir com ventiladores e colchões.",
+        "Comentário de abril de 2026 confirma colchões sobressalentes."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Dois banheiros e estacionamento para até três carros tornam a logística mais prática. A cozinha integrada foi considerada equipada por hóspede, embora pareça compacta. A baixa vazão do chuveiro interno e a água quente não oferecida limitam a rotina; não há Wi-Fi anunciado.",
+      "pontos_positivos": [
+        "Dois banheiros, um externo segundo hóspede",
+        "Cozinha equipada segundo comentário",
+        "Até três vagas declaradas"
+      ],
+      "pontos_negativos": [
+        "Vazão reduzida no chuveiro interno relatada",
+        "Água quente e Wi-Fi não oferecidos"
+      ],
+      "evidencias": [
+        "Descrição: dois banheiros, espaço para até três carros.",
+        "Comentário de abril de 2026: cozinha equipada, chuveiro interno com pouca vazão, externo melhor.",
+        "Galeria: cozinha ao fundo da sala, portão e cobertura frontal, banheiros.",
+        "Comodidades: água quente e Wi-Fi indisponíveis."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A sala e a cozinha conjugadas facilitam conversar enquanto se cozinha, mas o espaço longitudinal e o sofá único visível limitam o conforto coletivo. A churrasqueira em área coberta é útil, embora o espaço mostrado pareça estreito para oito reunidos. TV é anunciada, sem evidência de lazer adicional relevante.",
+      "pontos_positivos": [
+        "Integração da sala e cozinha",
+        "Churrasqueira coberta",
+        "TV anunciada"
+      ],
+      "pontos_negativos": [
+        "Assentos e circulação interna limitados para oito",
+        "Área junto à churrasqueira aparentemente estreita"
+      ],
+      "evidencias": [
+        "Galeria: sala com sofá, cadeiras e mesas, corredor lateral com churrasqueira.",
+        "Descrição: churrasqueira.",
+        "Comentário de abril de 2026: cozinha conjugada com sala."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Pisos, pintura e instalações visíveis aparentam conservação satisfatória, sem sinal inequívoco de problema grave. O comentário recente descreve casa limpa e organizada, reforçando a impressão visual; não há evidência de padrão excepcional.",
+      "pontos_positivos": [
+        "Limpeza e organização elogiadas",
+        "Revestimentos e pintura aparentemente íntegros"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: pisos cerâmicos, paredes dos dormitórios e banheiros aparentemente conservados.",
+        "Comentário identificado no texto como de duas semanas antes da captura: casa limpa e organizada."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Há evidência concreta de cumprimento do anunciado e recepção atenciosa em mais de um relato. A descrição informa a necessidade de levar enxoval, e as fotos são coerentes com a estrutura básica. A diferença de proximidade entre título e destaque não comprova informação enganosa, nem a divergência de capacidade entre campos demonstra falha do anfitrião.",
+      "pontos_positivos": [
+        "Hóspede confirma comodidades anunciadas",
+        "Recepção e disponibilidade elogiadas",
+        "Comunicação anunciada em até uma hora"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentário de abril de 2026: conta com as comodidades anunciadas.",
+        "Outro comentário de abril: anfitriã atenciosa e disponível.",
+        "Perfil: taxa de resposta 83%, até uma hora."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Fachada e portão",
+      "Área coberta frontal",
+      "Sala integrada à cozinha",
+      "Área de refeições",
+      "Dormitórios",
+      "Banheiros",
+      "Área de churrasqueira"
+    ],
+    "observacoes": [
+      "Ambiente social comprido, com sofá e mesas distribuídas ao longo da circulação.",
+      "Ventiladores de teto e colchões visíveis nos dormitórios.",
+      "Churrasqueira em área lateral coberta e acesso por portão frontal."
+    ],
+    "limitacoes": [
+      "Fotos repetidas da fachada, sala e banheiro; cobertura limitada do segundo quarto e do espaço para os colchões extras.",
+      "Não é possível verificar manobras simultâneas dos três carros ou todos os utensílios."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa funcional para rotina de praia, com estacionamento adequado no anúncio e dois banheiros, mas descanso e convivência coletiva mais básicos.",
+    "experiencia_esperada": "O grupo pode cozinhar e voltar da praia com praticidade, precisando organizar colchões extras e levar o próprio enxoval; a sala e a churrasqueira não oferecem grande folga de espaço.",
+    "principais_pontos_positivos": [
+      "Até três carros",
+      "Dois banheiros",
+      "Recepção bem avaliada"
+    ],
+    "principais_pontos_negativos": [
+      "Colchões extras necessários",
+      "Sala compacta",
+      "Vazão baixa no chuveiro interno"
+    ],
+    "diferenciais": [
+      "Capacidade de estacionamento explicitada",
+      "Colchões sobressalentes confirmados por hóspede"
+    ],
+    "divergencias": [
+      "Título indica 350 m da praia, destaque menciona 20 minutos a pé até Praia do Leste; podem ser praias ou acessos diferentes.",
+      "Campo de capacidade 8 versus cabeçalho 10."
+    ],
+    "pendencias": [
+      "Confirmar praia efetivamente mais próxima, comércio, colocação dos colchões, ventilação, água quente e vazão atual, regras integrais e configuração das vagas."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

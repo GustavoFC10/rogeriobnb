@@ -1,0 +1,181 @@
+{
+  "airbnb_id": "1083266143056211050",
+  "titulo": "Excelente Casa em Condomínio Praia de Ipanema - PR",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Total exibido de R$ 2100.00 para 06/02/2027 a 09/02/2027, oito hóspedes, três noites; botão Reservar habilitado na captura.",
+      "Cabeçalho do texto informa 10 hóspedes, campo normalizado informa 8; ambos permitem oito.",
+      "Estacionamento gratuito no local, quantidade não informada.",
+      "Check-in após 08h, checkout antes de 18h; cancelamento gratuito antes de 05/02.",
+      "Total explícito dentro do teto; composição de taxas não capturada."
+    ],
+    "pendencias": [
+      "Confirmar regras do condomínio e duas vagas.",
+      "Confirmar distribuição de camas para oito e esclarecer capacidade divergente (8/10)."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2100,
+    "por_pessoa_brl": 262.5,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Praia a dez minutos a pé e comércio na avenida permitem resolver boa parte das necessidades sem carros. Os comentários corroboram proximidade de padaria, mercado e praia, além de silêncio no condomínio; não há base para afirmar acesso excepcional ou condições específicas do trajeto.",
+      "pontos_positivos": [
+        "Praia a pé",
+        "Comércio cotidiano próximo",
+        "Entorno residencial com silêncio relatado"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: avenida principal, comércio e restaurantes.",
+        "Destaques: 10 minutos a pé até Praia de Ipanema.",
+        "Comentários de novembro e fevereiro de 2024: comércio próximo, condomínio silencioso."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Três quartos dão margem para distribuir oito pessoas melhor que um único dormitório coletivo. A galeria mostra duas camas de casal e beliche, mas o terceiro quarto não permite contar camas. A casa foi descrita como arejada, embora uma hóspede tenha sentido falta de ar-condicionado em fevereiro.",
+      "pontos_positivos": [
+        "Três quartos",
+        "Camas de casal e beliche visíveis",
+        "Casa arejada segundo relato"
+      ],
+      "pontos_negativos": [
+        "Desconforto térmico relatado em época de verão"
+      ],
+      "evidencias": [
+        "Galeria: quarto 1 com cama de casal e beliche; quarto 2 com cama de casal; quarto 3 mostra porta e móvel.",
+        "Comentário de fevereiro de 2024: bem arejada, mas ar-condicionado fez falta.",
+        "Cabeçalho: 3 quartos; distribuição não detalhada."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Dois banheiros, lavanderia e cozinha favorecem a rotina, mas os chuveiros receberam ressalvas e a água quente não é oferecida segundo a lista. A geladeira apresentou problema pontual já resolvido à época. A galeria não permite verificar o conjunto do preparo de refeições nem o estacionamento.",
+      "pontos_positivos": [
+        "Dois banheiros",
+        "Máquina de lavar, Wi-Fi e chuveiro externo",
+        "Estacionamento gratuito"
+      ],
+      "pontos_negativos": [
+        "Chuveiros criticados por hóspede",
+        "Água quente não oferecida no anúncio"
+      ],
+      "evidencias": [
+        "Comodidades: cozinha, máquina de lavar, Wi-Fi, estacionamento e chuveiro externo; água quente indisponível.",
+        "Galeria: dois banheiros com boxes, bancada e churrasqueira.",
+        "Comentário de fevereiro de 2024: problema de geladeira resolvido imediatamente; chuveiros poderiam ser melhores."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A churrasqueira de alvenaria integrada à bancada, mesa interna e pátio com mesa externa permitem refeições e conversas em mais de um ambiente. Há menção de lazer no condomínio, mas a galeria não comprova assentos confortáveis para todos ou área de estar ampla para chuva.",
+      "pontos_positivos": [
+        "Churrasqueira e bancada integradas",
+        "Mesa de jantar e pátio com guarda-sol",
+        "TV anunciada"
+      ],
+      "pontos_negativos": [
+        "Pátio aparentemente limitado para oito ao mesmo tempo"
+      ],
+      "evidencias": [
+        "Galeria: churrasqueira interna de alvenaria, balcão com bancos, mesa retangular e mesa externa.",
+        "Descrição: área de lazer no condomínio; comentário de novembro de 2024: casa com bastante espaço."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O mobiliário é antigo, mas isso não demonstra má conservação. A limpeza da casa e do condomínio foi explicitamente elogiada em 2024; há ressalva visual localizada de marcas na parede externa, sem diagnóstico de infiltração. O estado atual não é bem corroborado.",
+      "pontos_positivos": [
+        "Limpeza da casa e condomínio elogiada",
+        "Móveis e revestimentos visíveis funcionais"
+      ],
+      "pontos_negativos": [
+        "Marcas na parede externa visíveis, de causa indeterminada"
+      ],
+      "evidencias": [
+        "Galeria: pátio com parede manchada; quartos e banheiros com acabamentos simples.",
+        "Comentário de fevereiro de 2024: casa limpa e condomínio bem cuidado."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os comentários mostram atendimento útil, incluindo solução imediata de um problema de geladeira e portaria atenciosa. A taxa de resposta de 67% merece atenção antes da reserva. As regras condominiais e o inventário de camas ainda precisam ser esclarecidos; a diferença de capacidade estruturada não prova erro da anfitriã.",
+      "pontos_positivos": [
+        "Problema resolvido prontamente",
+        "Portaria atenciosa"
+      ],
+      "pontos_negativos": [
+        "Taxa de resposta anunciada de 67%"
+      ],
+      "evidencias": [
+        "Comentários de fevereiro e novembro de 2024: solução imediata da geladeira e portaria atenciosa.",
+        "Perfil: responde em até um dia, taxa de 67%.",
+        "Texto complementar: 10 hóspedes; campo capacidade: 8."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Cozinha/área de churrasqueira",
+      "Área de jantar",
+      "Três quartos identificados por seções",
+      "Dois banheiros",
+      "Pátio"
+    ],
+    "observacoes": [
+      "Bancada e churrasqueira de alvenaria próximas da área social.",
+      "Mesa interna e mesa externa oferecem alternativas de refeição.",
+      "Dois banheiros com boxes; mobiliário simples e antigo."
+    ],
+    "limitacoes": [
+      "Quarto 3 sem vista das camas; não se verifica distribuição completa.",
+      "A cozinha principal e estacionamento não aparecem de forma suficiente.",
+      "Áreas comuns do condomínio não identificadas."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa em condomínio com localização conveniente e divisão de dormitórios promissora, mas com ressalvas térmicas e de instalações.",
+    "experiencia_esperada": "Praia e compras a pé, churrasco e refeições no imóvel são compatíveis com a rotina; a convivência externa depende do espaço e das regras efetivas.",
+    "principais_pontos_positivos": [
+      "Comércio e praia próximos",
+      "Três quartos e dois banheiros",
+      "Churrasqueira e pátio"
+    ],
+    "principais_pontos_negativos": [
+      "Calor relatado",
+      "Chuveiros criticados",
+      "Assentos coletivos não integralmente verificáveis"
+    ],
+    "diferenciais": [
+      "Portaria e silêncio relatados",
+      "Checkout até 18h anunciado"
+    ],
+    "divergencias": [
+      "Capacidade estruturada 8 versus cabeçalho 10; ambos acomodam a consulta, possível falha de normalização."
+    ],
+    "pendencias": [
+      "Configuração das camas, ventilação, água quente, estado atual da geladeira e chuveiros, regras do condomínio, duas vagas e itens de cama/banho."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

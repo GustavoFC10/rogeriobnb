@@ -1,0 +1,179 @@
+{
+  "airbnb_id": "1765554585198199347",
+  "titulo": "Casa de praia",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Total exibido de R$ 1.382,00 para oito hóspedes, de 06/02/2027 a 09/02/2027, abaixo do teto de R$ 3.600; botão Reservar habilitado na captura.",
+      "Cabeçalho do anúncio permite pelo menos oito hóspedes; acomodação inteira.",
+      "Estacionamento não anunciado nem confirmado pela galeria; consultar solução para dois carros.",
+      "Horários de check-in e checkout não capturados.",
+      "Cancelamento gratuito antes de 05/02/2027; reembolso parcial antes do check-in em 06/02, conforme captura."
+    ],
+    "pendencias": [
+      "Confirmar composição final do total e eventual taxa obrigatória externa: detalhamento e inclusão de taxas não capturados, sem valor adicional conhecido.",
+      "Confirmar disponibilidade atual e regras integrais.",
+      "Confirmar horários e regras, estacionamento e entrega dos oito leitos."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1382,
+    "por_pessoa_brl": 172.75,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A imagem do mar imediatamente além do portão e o destaque de acesso direto sustentam conveniência muito boa para idas e voltas à praia. Há uma praça a cerca de dez minutos a pé segundo o anúncio, mas mercado, serviços e qualidade do acesso não estão documentados.",
+      "pontos_positivos": [
+        "Mar visível junto ao acesso externo",
+        "Praça próxima declarada"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: vista do portão para terreno/via junto à orla, com mar visível.",
+        "Destaques: acesso à praia diretamente da propriedade e Praça Serafim Paese a cerca de dez minutos a pé.",
+        "Texto complementar: Itapoá, SC."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O anúncio permite oito em dois quartos e afirma oito camas, mas a galeria mostra apenas parte da distribuição, com camas de casal e beliche; não é possível identificar todos os leitos. Dois dormitórios concentram o grupo e reduzem opções de privacidade. Não há climatização anunciada nem ventilação suficiente documentada para o verão.",
+      "pontos_positivos": [
+        "Camas convencionais e beliche visíveis",
+        "Cortinas e janelas nos quartos"
+      ],
+      "pontos_negativos": [
+        "Concentração de oito hóspedes em dois dormitórios"
+      ],
+      "evidencias": [
+        "Capacidade: dois quartos e oito camas, sem distribuição.",
+        "Galeria: quarto com beliche e cama, outro com cama de casal.",
+        "Comodidades: ar-condicionado e itens básicos não oferecidos."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha visível possui fogão, geladeira, pia e micro-ondas, mas área de trabalho limitada. Um banheiro para oito e água quente listada como indisponível são concessões relevantes após a praia. Wi-Fi é anunciado; a área junto ao portão não confirma estacionamento autorizado.",
+      "pontos_positivos": [
+        "Equipamentos básicos de cozinha visíveis",
+        "Wi-Fi anunciado",
+        "Banheiro com box"
+      ],
+      "pontos_negativos": [
+        "Um banheiro para oito",
+        "Bancada de preparo limitada",
+        "Água quente não oferecida na listagem"
+      ],
+      "evidencias": [
+        "Galeria: cozinha com fogão, geladeira, pia e micro-ondas; banheiro com box.",
+        "Comodidades: cozinha, Wi-Fi; água quente e máquina de lavar indisponíveis.",
+        "Capacidade: um banheiro."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A área social oferece mesa com várias cadeiras, sofá e poltronas, TV e churrasqueira embutida; o pátio e a varanda ampliam possibilidades de convivência. As fotos não demonstram assentos confortáveis para oito em um único ambiente nem uma área externa equipada para todos, e não esclarecem o compartilhamento.",
+      "pontos_positivos": [
+        "Mesa de refeições, sofá, poltronas e TV",
+        "Churrasqueira embutida",
+        "Varanda e pátio"
+      ],
+      "pontos_negativos": [
+        "Assentos de relaxamento dispersos e aparentemente limitados para reunião simultânea dos oito"
+      ],
+      "evidencias": [
+        "Galeria: mesa de jantar, poltronas diante da TV, outra vista de sala com sofá, churrasqueira revestida e varanda.",
+        "Destaques: pátio externo com churrasqueira."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "As superfícies revestidas e o banheiro parecem utilizáveis, com sinais de uso em móveis e colchão descoberto, sem evidência clara de sujeira grave ou infiltração. A foto isolada da parte traseira da TV não é prova de defeito. Nenhum hóspede corrobora o estado de limpeza.",
+      "pontos_positivos": [
+        "Banheiro e cozinha revestidos",
+        "Estrutura aparentemente funcional"
+      ],
+      "pontos_negativos": [
+        "Aspecto de uso em mobiliário e roupa de cama não demonstrada integralmente"
+      ],
+      "evidencias": [
+        "Galeria: colchão parcialmente descoberto, poltronas e móveis simples, banheiro com box.",
+        "Avaliações: zero comentários."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A comunicação é uma ressalva concreta: taxa de resposta de apenas 27% e prazo de alguns dias ou mais podem dificultar esclarecimentos e solução de imprevistos. A descrição genérica deixa detalhes importantes para confirmar. As imagens são compatíveis com a proximidade do mar e a churrasqueira, sem prova de promessa descumprida.",
+      "pontos_positivos": [
+        "Churrasqueira e proximidade do mar corroboradas visualmente"
+      ],
+      "pontos_negativos": [
+        "Taxa de resposta de 27% e resposta em dias ou mais"
+      ],
+      "evidencias": [
+        "Texto complementar: resposta de 27%, em alguns dias ou mais; anfitriã há três meses.",
+        "Descrição integral: frase genérica de relaxamento.",
+        "Avaliações: nenhum comentário."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Varanda",
+      "Cozinha e jantar",
+      "Quartos",
+      "Banheiro",
+      "Sala de estar",
+      "Churrasqueira",
+      "Pátio e portão"
+    ],
+    "observacoes": [
+      "Mar visível muito próximo ao acesso externo.",
+      "Churrasqueira embutida e áreas sociais com mesa e assentos variados.",
+      "Beliche e camas fotografados, sem cobertura clara dos oito leitos."
+    ],
+    "limitacoes": [
+      "Galeria não separa todos os ambientes por rótulo; não confirma distribuição completa nem áreas privativas.",
+      "Foto traseira da TV não confirma funcionamento."
+    ]
+  },
+  "parecer": {
+    "resumo": "Acomodação simples junto ao mar, com churrasqueira e áreas sociais utilizáveis, mas distribuição de leitos e atendimento exigem atenção.",
+    "experiencia_esperada": "A praia tende a ser facilmente incorporada à rotina. O grupo poderá fazer refeições e churrasco, mas a concentração em dois quartos e a logística de um banheiro limitam o conforto, sobretudo se houver calor.",
+    "principais_pontos_positivos": [
+      "Proximidade imediata aparente da praia",
+      "Churrasqueira",
+      "Mesa e varanda"
+    ],
+    "principais_pontos_negativos": [
+      "Dois quartos para oito",
+      "Banheiro único e água quente não oferecida",
+      "Comunicação do anfitrião pouco responsiva"
+    ],
+    "diferenciais": [
+      "Mar visível junto ao portão"
+    ],
+    "divergencias": [],
+    "pendencias": [
+      "Confirmar oito leitos e distribuição, ventilação, chuveiro quente, roupa de cama e banho, horários, vagas e exclusividade da área externa.",
+      "Confirmar condições de acesso ao mar e serviços próximos."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

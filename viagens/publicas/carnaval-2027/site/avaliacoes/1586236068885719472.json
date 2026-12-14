@@ -1,0 +1,174 @@
+{
+  "airbnb_id": "1586236068885719472",
+  "titulo": "- Apartamento",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta exibida com botão Reservar para 8 hóspedes, 06/02/2027 a 09/02/2027, total capturado de R$ 1703.00, abaixo de R$ 3.600.",
+      "Cabeçalho anuncia 9 hóspedes; oferta para 8. Estacionamento gratuito no local sem quantidade de vagas.",
+      "Cancelamento gratuito antes de 05/02; horários não capturados."
+    ],
+    "pendencias": [
+      "Reconferir disponibilidade, total e composição das taxas na reserva; a captura não discrimina taxas.",
+      "Consultar regras integrais, não capturadas.",
+      "Confirmar duas vagas e horários de entrada e saída."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1703,
+    "por_pessoa_brl": 212.88,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A proximidade imediata à praia é bem sustentada por anúncio, vista do mar e galeria, favorecendo retornos frequentes a pé. Acesso a comércio, condições das vias e outros passeios ainda não são detalhados, limitando a conclusão sobre o entorno completo.",
+      "pontos_positivos": [
+        "Praia a poucos passos",
+        "Acesso à praia anunciado"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Destaques: poucos passos da Praia de Matinhos.",
+        "Galeria: varanda com vista de faixa de areia e mar.",
+        "Comentário de janeiro de 2026: vista para o mar em todas as janelas."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A galeria mostra três dormitórios, com cama de casal e beliche em um, e cama de casal nos outros dois, sugerindo oito lugares fixos. Há ar-condicionado indicado em um quarto e ventilador visível em outro. O detalhamento textual de só duas camas não corresponde à galeria, exigindo confirmação.",
+      "pontos_positivos": [
+        "Três quartos fotografados",
+        "Oito lugares aparentes sem uso da sala",
+        "Climatização e cortinas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: quarto 1 com casal e beliche, quarto 2 com cama queen, quarto 3 com cama de casal.",
+        "Texto complementar: 3 quartos, 2 camas; distribuição detalha somente duas camas.",
+        "Comodidades: ar-condicionado, roupas de cama."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Dois banheiros, cozinha com fogão e refrigerador, lavanderia anunciada e chuveiro externo favorecem a rotina de praia. Bancada compacta e água quente marcada indisponível são limitações; a capacidade de estacionamento e eventuais escadas não estão esclarecidas.",
+      "pontos_positivos": [
+        "Dois banheiros",
+        "Cozinha equipada visualmente",
+        "Wi-Fi, máquina de lavar e chuveiro externo anunciados"
+      ],
+      "pontos_negativos": [
+        "Bancada compacta",
+        "Água quente indicada como indisponível"
+      ],
+      "evidencias": [
+        "Galeria: cozinha com fogão, armários, refrigerador e dois banheiros.",
+        "Comodidades: água quente indisponível; estacionamento gratuito no local, Wi-Fi, máquina de lavar.",
+        "Comentário de 2026: micro-ondas utilizável e faltaram panos de chão."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Sala com dois sofás e varanda com vista para o mar proporcionam descanso e convivência. A churrasqueira anunciada pode ampliar as alternativas, mas não se confirma uso exclusivo nem assentos para refeições dos oito. Varanda parece estreita para reunião coletiva.",
+      "pontos_positivos": [
+        "Vista para o mar",
+        "Sala com dois sofás",
+        "Churrasqueira e TV anunciadas"
+      ],
+      "pontos_negativos": [
+        "Varanda de capacidade aparentemente limitada"
+      ],
+      "evidencias": [
+        "Galeria: dois sofás, varanda com cadeiras plásticas e vista para a praia.",
+        "Comentário de janeiro de 2026: ambiente agradável e visual incrível.",
+        "Comodidades: churrasqueira e TV."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Móveis e revestimentos aparentam conservação satisfatória, ainda que simples. O comentário relata ambiente confortável e falta de panos de chão, sem reclamação explícita de sujeira; não há evidência suficiente de padrão elevado de limpeza.",
+      "pontos_positivos": [
+        "Ambientes aparentemente conservados",
+        "Experiência de hóspede favorável"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: quartos, banheiros e cozinha sem danos graves evidentes.",
+        "Comentário de janeiro de 2026: ambiente agradável; falta de panos de chão."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Relato de estadia confirma vista e recursos úteis, sem falhas de entrega importantes descritas. O cadastro de camas é incompleto ou inconsistente em relação às fotos, mas não se sabe se é falha de extração ou do anúncio; precisa de confirmação, não de penalização automática.",
+      "pontos_positivos": [
+        "Relato efetivo confirma vista e conforto",
+        "Micro-ondas funcionou apesar de estar desligado inicialmente"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentário de janeiro de 2026: tinha o necessário, micro-ondas utilizável e experiência boa.",
+        "Texto complementar: 3 quartos, 2 camas.",
+        "Galeria: três quartos, com beliche e camas adicionais aparentes."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala",
+      "Cozinha",
+      "Três quartos",
+      "Dois banheiros",
+      "Varanda",
+      "Exterior do condomínio e praia"
+    ],
+    "observacoes": [
+      "Quarto 1 mostra cama de casal e beliche; outros dois quartos mostram camas de casal.",
+      "Vista do mar a partir da varanda e assentos internos em dois sofás.",
+      "Imagens adicionais do entorno não comprovam instalações exclusivas."
+    ],
+    "limitacoes": [
+      "Resolução reduzida em fotos adicionais e cobertura limitada da churrasqueira, garagem e circulação do condomínio.",
+      "Não é possível verificar funcionamento de água quente e climatização."
+    ]
+  },
+  "parecer": {
+    "resumo": "Apartamento com acesso muito conveniente à praia e vista marcante, com pendências de configuração e logística.",
+    "experiencia_esperada": "Favorece alternar praia e descanso dentro do imóvel. A sala permite convivência, mas refeições e reuniões dos oito requerem confirmar espaço e uso da churrasqueira.",
+    "principais_pontos_positivos": [
+      "Praia praticamente à porta",
+      "Vista para o mar",
+      "Três quartos fotografados e dois banheiros"
+    ],
+    "principais_pontos_negativos": [
+      "Água quente indicada como indisponível",
+      "Varanda compacta"
+    ],
+    "diferenciais": [
+      "Vista marítima corroborada por hóspede"
+    ],
+    "divergencias": [
+      "Cabeçalho e distribuição informam apenas duas camas; galeria mostra três dormitórios, três camas de casal/queen e beliche aparentes."
+    ],
+    "pendencias": [
+      "Confirmar todas as camas e climatização",
+      "Confirmar água quente, duas vagas, acesso por escada/elevador e regras da churrasqueira",
+      "Confirmar mesa para oito e horários"
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

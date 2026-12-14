@@ -1,0 +1,180 @@
+{
+  "airbnb_id": "1828330730492560518",
+  "titulo": "Casa praia",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Oferta de R$ 2.612 (total após desconto) para 8 hóspedes, 06–09/02/2027, botão habilitado.",
+      "Cabeçalho permite oito, mas há divergência material na distribuição física: quatro quartos no cabeçalho, três na descrição e apenas dois com camas discriminadas.",
+      "Entrada após 16h, saída antes de 11h, cancelamento gratuito antes de 05/02/2027."
+    ],
+    "pendencias": [
+      "Confirmar quartos efetivamente disponíveis e distribuição dos oito.",
+      "Estacionamento não anunciado de forma conclusiva; confirmar duas vagas.",
+      "Confirmar regras integrais e disponibilidade atual."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2612,
+    "por_pessoa_brl": 326.5,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O mar a 1,4 km permite caminhada, mas carregar itens de praia e repetir o trajeto favorece o uso do carro. Mercado e padaria próximos e asfalto na frente sustentam uma rotina de abastecimento relativamente conveniente.",
+      "pontos_positivos": [
+        "Mercado e padaria próximos",
+        "Rua asfaltada segundo descrição do bairro",
+        "Bairro descrito como tranquilo"
+      ],
+      "pontos_negativos": [
+        "Distância de 1,4 km torna idas repetidas menos convenientes"
+      ],
+      "evidencias": [
+        "Texto complementar: Pontal do Paraná, 1,4 km do mar, mercado, panificadora e asfalto na frente."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 4,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Apenas duas camas de casal são discriminadas, com cinco colchões extras distribuídos em dois quartos. Para oito, pelo menos quatro pessoas dependeriam de colchões suplementares na configuração conhecida. A foto de um quarto simples com cama e janela não permite verificar o espaço restante nem solucionar a diferença entre dois, três e quatro dormitórios.",
+      "pontos_positivos": [
+        "Duas camas de casal declaradas",
+        "Colchões adicionais declarados"
+      ],
+      "pontos_negativos": [
+        "Dependência relevante de colchões extras",
+        "Concentração potencial de hóspedes em poucos quartos",
+        "Ar-condicionado indicado como não oferecido, sem comprovação de conforto térmico alternativo"
+      ],
+      "evidencias": [
+        "Cabeçalho: 4 quartos, 2 camas. Descrição: 3 quartos. Distribuição: quarto 1 com cama de casal e 2 extras; quarto 2 com cama de casal e 3 extras.",
+        "Galeria: um quarto com cama de casal, janela e colchão sem roupa de cama; ventilador visto na sala."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Dois banheiros declarados aliviam o uso simultâneo, mas apenas um é mostrado. A área de preparo tem pia e bancada extensa, fogão e geladeira, com armazenamento e utensílios pouco demonstrados. Água quente não é oferecida; estacionamento para os dois carros não está confirmado.",
+      "pontos_positivos": [
+        "Dois banheiros declarados",
+        "Bancada, fogão e geladeira visíveis",
+        "Wi-Fi declarado"
+      ],
+      "pontos_negativos": [
+        "Água quente indicada como não oferecida",
+        "Estrutura de armazenamento pouco desenvolvida na cozinha mostrada"
+      ],
+      "evidencias": [
+        "Galeria: bancada aberta com pia, fogão e geladeira; um banheiro com chuveiro.",
+        "Descrição: dois banheiros.",
+        "Comodidades: cozinha, geladeira, Wi-Fi; água quente indisponível."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O espaço coberto de refeições com mesa e bancos fixos permite conversar e comer em grupo, protegido de chuva. A sala tem poucas poltronas e assentos demonstrados, limitando o conforto de permanência coletiva; a TV aparece na foto, mas consta como não oferecida na lista.",
+      "pontos_positivos": [
+        "Área coberta com mesa e bancos",
+        "Churrasqueira declarada",
+        "Pátio coberto adicional"
+      ],
+      "pontos_negativos": [
+        "Sala com poucos assentos confortáveis visíveis"
+      ],
+      "evidencias": [
+        "Galeria: mesa tipo piquenique sob cobertura, poltronas e TV na parede.",
+        "Descrição: área gourmet com churrasqueira.",
+        "Lista de comodidades: TV indisponível."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Revestimentos e banheiro parecem funcionalmente conservados, mas acabamentos da bancada e áreas cobertas são bastante básicos e há sinais de uso no mobiliário. Não há evidência de deterioração grave ou relato de higiene.",
+      "pontos_positivos": [
+        "Piso e banheiro aparentemente em estado utilizável"
+      ],
+      "pontos_negativos": [
+        "Acabamentos e mobiliário com ressalvas visuais localizadas"
+      ],
+      "evidencias": [
+        "Galeria: piso cerâmico, banheiro revestido, instalações abertas sob pia e colchão exposto.",
+        "Anúncio sem avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Há correspondência geral entre área de refeições, cozinha e descrição, mas a quantidade de quartos anunciada não é coerente entre cabeçalho, descrição e distribuição. A TV visível também não coincide com a lista de recursos. Essas divergências precisam ser esclarecidas; a ausência de avaliações não constitui falha por si só.",
+      "pontos_positivos": [
+        "Estrutura básica da cozinha e área social corroborada visualmente"
+      ],
+      "pontos_negativos": [
+        "Informações contraditórias sobre dormitórios",
+        "Disponibilidade de TV contraditória"
+      ],
+      "evidencias": [
+        "Texto complementar: 4 quartos no cabeçalho, 3 na descrição, distribuição detalhada de 2.",
+        "Galeria: TV montada na parede; comodidades a indicam como indisponível.",
+        "Anfitrião novo, sem avaliações."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Área coberta de cozinha e refeições",
+      "Sala",
+      "Quarto",
+      "Banheiro",
+      "Pátio coberto e portão"
+    ],
+    "observacoes": [
+      "Mesa com bancos fixos permite refeições informais.",
+      "Bancada aberta oferece área de preparo, mas armários e utensílios não estão suficientemente documentados.",
+      "Há área coberta com portão, sem evidência conclusiva de vagas."
+    ],
+    "limitacoes": [
+      "Apenas um quarto e um banheiro claramente demonstrados; não é possível verificar a quantidade total.",
+      "Colchões extras e churrasqueira não identificados com segurança."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa de estrutura simples, com espaço coberto para refeições e dúvidas importantes sobre os dormitórios.",
+    "experiencia_esperada": "A convivência tende a se concentrar na área coberta; o descanso exige colchões adicionais na configuração descrita e a distância do mar pode incentivar deslocamentos de carro.",
+    "principais_pontos_positivos": [
+      "Área coberta para refeições",
+      "Dois banheiros declarados",
+      "Comércio cotidiano próximo"
+    ],
+    "principais_pontos_negativos": [
+      "Muitos colchões extras",
+      "Distância de 1,4 km do mar",
+      "Água quente não oferecida"
+    ],
+    "diferenciais": [
+      "Mesa com bancos em espaço coberto"
+    ],
+    "divergencias": [
+      "Quatro quartos no cabeçalho, três na descrição e dois na distribuição de camas.",
+      "TV fotografada, mas listada como indisponível."
+    ],
+    "pendencias": [
+      "Confirmar quartos, colchões, segundo banheiro, garagem e funcionamento da churrasqueira e TV.",
+      "Confirmar roupa de cama, regras e conforto térmico."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

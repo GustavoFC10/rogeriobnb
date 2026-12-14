@@ -1,6 +1,7 @@
-import { copyFileSync, existsSync, mkdirSync, writeFileSync } from 'node:fs';
+import { copyFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { spawnSync } from 'node:child_process';
+import { parseEnv } from 'node:util';
 import { discoverTrips, validTripId } from './viagens.mjs';
 
 const [action, id, ...args] = process.argv.slice(2);
@@ -49,7 +50,15 @@ if (action === 'nova') {
   };
   if (!Object.hasOwn(actions, action)) throw new Error(`Etapas disponíveis: ${Object.keys(actions).join(', ')}.`);
   const [program, ...parameters] = actions[action];
-  const result = spawnSync(program, [...parameters, ...args], { stdio: 'inherit' });
+  const env = { ...process.env };
+  const openRouterConfig = new URL('../scrapper_inicial/.env.openrouter.local', import.meta.url);
+  if (action === 'avaliar' && existsSync(openRouterConfig)) {
+    const config = parseEnv(readFileSync(openRouterConfig, 'utf8'));
+    for (const key of ['OPENROUTER_API_KEY', 'OPENROUTER_MODEL']) {
+      if (env[key] === undefined && config[key] !== undefined) env[key] = config[key];
+    }
+  }
+  const result = spawnSync(program, [...parameters, ...args], { env, stdio: 'inherit' });
   if (result.error) throw result.error;
   process.exitCode = result.status ?? 1;
 }

@@ -1,0 +1,177 @@
+{
+  "airbnb_id": "1745183471513093438",
+  "titulo": "Casa de praia com piscina",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Total de R$ 2.149 explicitamente exibido para oito hóspedes de 06/02 a 09/02/2027, com oferta e botão Reservar habilitado.",
+      "Capacidade de oito declarada. Estacionamento gratuito anunciado e um carro fotografado; segunda vaga não comprovada.",
+      "Check-in após 14h e checkout antes das 11h. Cancelamento gratuito antes de 05/02/2027, parcial antes do check-in de 06/02. Não há taxa obrigatória adicional identificada."
+    ],
+    "pendencias": [
+      "Confirmar duas vagas simultâneas, arranjo de descanso e regras completas.",
+      "Detalhamento das taxas não capturado; validar total na reserva."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2149,
+    "por_pessoa_brl": 268.63,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Duas praias são citadas a aproximadamente 15 minutos a pé, o que oferece alternativas sem necessidade obrigatória de carro, mas a caminhada torna retornos frequentes menos imediatos. Comércio e condições dos trajetos não foram documentados.",
+      "pontos_positivos": [
+        "Praia do Leme e Praia de Ipanema citadas como próximas",
+        "Possibilidade de deslocamento a pé"
+      ],
+      "pontos_negativos": [
+        "Caminhada declarada de cerca de 15 minutos até as praias citadas"
+      ],
+      "evidencias": [
+        "Texto complementar: Pontal do Paraná, aproximadamente 15 minutos a pé das praias do Leme e de Ipanema."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Três quartos oferecem potencial de separação do grupo e há uma cama de casal e aparelho de ar-condicionado visíveis. As três camas declaradas não têm distribuição detalhada, de modo que não se confirma a acomodação confortável de oito nem a cobertura térmica nos demais dormitórios. A nota reflete apenas a estrutura de descanso parcialmente documentada.",
+      "pontos_positivos": [
+        "Três quartos anunciados",
+        "Cama de casal e aparelho de ar-condicionado visíveis em um quarto"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Capacidade: oito hóspedes, três quartos e três camas; sem distribuição.",
+        "Galeria: quarto com cama de casal, janela e aparelho de ar-condicionado junto ao teto."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha visível tem geladeira, bancada, pia e utensílios, suficientes em princípio para refeições, porém sem comprovação de ampla superfície de trabalho. Dois banheiros são anunciados e um aparece com box. Água quente e Wi-Fi favorecem a rotina. O estacionamento observado divide o pátio com a piscina; dois carros simultâneos não estão demonstrados.",
+      "pontos_positivos": [
+        "Cozinha com bancada, geladeira e utensílios",
+        "Dois banheiros e água quente anunciados",
+        "Wi-Fi e estacionamento gratuito"
+      ],
+      "pontos_negativos": [
+        "Máquina de lavar indisponível",
+        "Área de estacionamento visualmente próxima da piscina, com circulação lateral limitada"
+      ],
+      "evidencias": [
+        "Galeria: cozinha, banheiro com box e carro estacionado ao lado da piscina.",
+        "Comodidades: água quente, itens básicos de cozinha, Wi-Fi, estacionamento; máquina de lavar indisponível."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A piscina fixa de porte aparentemente útil para lazer coletivo e o pátio pavimentado criam um motivo concreto para permanecer na casa. A churrasqueira fotografada e a sala com sofá e TV ampliam as alternativas. Não se observa uma configuração de mesa e assentos para oito nem grande área coberta de permanência; parte do pátio serve à circulação de veículos.",
+      "pontos_positivos": [
+        "Piscina fixa de porte relevante e pátio",
+        "Churrasqueira visível",
+        "Sala com sofá e TV"
+      ],
+      "pontos_negativos": [
+        "Espaço social externo parcialmente compartilhado com circulação de veículos",
+        "Abrigo e assentos coletivos visíveis limitados"
+      ],
+      "evidencias": [
+        "Galeria: piscina com cascata, pátio murado e área de circulação junto ao carro.",
+        "Galeria: churrasqueira de alvenaria e sala com sofá e TV."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Áreas internas mostram pisos e superfícies em condição aparente satisfatória. Os muros externos apresentam manchas e desgaste visível de pintura, uma ressalva de conservação superficial sem demonstração de problema estrutural ou infiltração. A cobertura incompleta dos quartos e a ausência de comentários limitam a avaliação.",
+      "pontos_positivos": [
+        "Pisos internos e bancada aparentam estar em condição utilizável",
+        "Piscina com água visualmente clara na captura"
+      ],
+      "pontos_negativos": [
+        "Manchas e desgaste aparente na pintura do muro externo"
+      ],
+      "evidencias": [
+        "Galeria: muro ao fundo da piscina com manchas e pintura irregular; interiores revestidos.",
+        "Avaliações: zero comentários."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A piscina, a cozinha e a sala são corroboradas pelas fotos, e a resposta anunciada é rápida. Entretanto, a descrição é genérica e não esclarece distribuição das camas, uso da churrasqueira ou detalhes dos ambientes. Não há histórico de estadias nem evidência de falha de entrega.",
+      "pontos_positivos": [
+        "Fotos corroboram piscina e cozinha",
+        "Taxa de resposta de 100% em até uma hora",
+        "Horários de entrada e saída declarados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral genérica; destaques mencionam piscina, ar-condicionado e cozinha.",
+        "Galeria: piscina, quarto, sala, cozinha e churrasqueira.",
+        "Texto complementar: 100% de resposta, até uma hora e nenhuma avaliação."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Piscina e pátio",
+      "Varanda/entrada",
+      "Sala",
+      "Um quarto identificável",
+      "Cozinha",
+      "Banheiro",
+      "Área de churrasqueira",
+      "Estacionamento"
+    ],
+    "observacoes": [
+      "Piscina fixa com cascata e área pavimentada.",
+      "Sala com sofá e TV, cozinha com bancada e churrasqueira de alvenaria.",
+      "Carro estacionado em faixa lateral contígua à piscina."
+    ],
+    "limitacoes": [
+      "Partes da captura não carregaram e há imagens repetidas e botões sobrepostos.",
+      "Não se identificam todos os quartos, camas, segundo banheiro nem mesa coletiva.",
+      "Não se comprova segunda vaga, privacidade de uso ou cobertura completa de climatização."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa com piscina fixa e estrutura de lazer promissora, mas com documentação incompleta dos espaços para oito.",
+    "experiencia_esperada": "O grupo tende a aproveitar piscina e churrasqueira entre idas à praia; a configuração de descanso, refeições coletivas e estacionamento precisa ser esclarecida para uma permanência confortável.",
+    "principais_pontos_positivos": [
+      "Piscina fixa de porte relevante",
+      "Churrasqueira visível",
+      "Dois banheiros e climatização anunciados"
+    ],
+    "principais_pontos_negativos": [
+      "Manchas superficiais no muro externo",
+      "Máquina de lavar indisponível",
+      "Caminhada de cerca de 15 minutos às praias indicadas"
+    ],
+    "diferenciais": [
+      "Piscina com cascata e pátio integrado à casa"
+    ],
+    "divergencias": [
+      "Churrasqueira aparece nas imagens, embora não conste da lista estruturada de comodidades; confirmar disponibilidade."
+    ],
+    "pendencias": [
+      "Confirmar oito lugares para dormir e climatização por quarto",
+      "Confirmar assentos para refeições, abrigo e uso exclusivo da piscina e churrasqueira",
+      "Confirmar dois carros, segundo banheiro, comércio e regras completas"
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

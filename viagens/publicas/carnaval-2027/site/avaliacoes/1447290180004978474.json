@@ -1,0 +1,179 @@
+{
+  "airbnb_id": "1447290180004978474",
+  "titulo": "Praia de leste",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Oferta exibida com botão de reserva para oito hóspedes, de 06/02/2027 a 09/02/2027, por R$ 2121.00, abaixo de R$ 3.600.",
+      "Estacionamento gratuito anunciado; pátio pavimentado visível, sem confirmação de duas vagas.",
+      "Check-in entre 11:00 e 13:00; checkout antes de 11:00.",
+      "Cancelamento gratuito antes de 5 de fevereiro. Se você cancelar antes do check-in em 6 de fevereiro, receberá um reembolso parcial."
+    ],
+    "pendencias": [
+      "Confirmar inclusão de todas as taxas obrigatórias no total: a captura não apresenta composição nem confirma sua inclusão.",
+      "Conferir regras integrais e disponibilidade antes de reservar.",
+      "Confirmar duas vagas e condições de acesso; capacidade exibida de oito e normalizada de dez, ambas comportam o grupo."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2121,
+    "por_pessoa_brl": 265.13,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A caminhada curta até a Praia do Leste e a proximidade declarada de comércio favorecem idas e voltas espontâneas. A rua pavimentada reforça a praticidade, mas o trajeto exato e o movimento local não estão estabelecidos.",
+      "pontos_positivos": [
+        "Praia e serviços próximos segundo anúncio",
+        "Rua pavimentada visível"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: esquina próxima de mercado, farmácia e praia; pé na areia.",
+        "Destaque: curta caminhada da Praia do Leste.",
+        "Galeria exterior: pavimentação em blocos e imagem de acesso costeiro sem distância verificável."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os dois dormitórios acomodam quatro pessoas cada em cama de casal e beliche, preservando a sala. A concentração de pessoas e a circulação entre camas reduzem a privacidade individual; ventiladores e cortinas ajudam, sem comprovação de desempenho térmico.",
+      "pontos_positivos": [
+        "Oito lugares fixos em quartos",
+        "Ventiladores e cortinas visíveis",
+        "Roupas de cama anunciadas"
+      ],
+      "pontos_negativos": [
+        "Quatro pessoas por quarto; uso de beliches"
+      ],
+      "evidencias": [
+        "Distribuição declarada: casal e beliche em cada quarto.",
+        "Galeria quartos 1 e 2: camas, prateleiras abertas, cortinas e ventiladores.",
+        "Comodidades: ar-condicionado indisponível."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha compacta com balcão e refrigerador permite refeições, mas tem área de trabalho limitada para oito. O único banheiro é um gargalo; estacionamento gratuito e Wi-Fi ajudam. O chuveiro visível não resolve a indicação de água quente indisponível.",
+      "pontos_positivos": [
+        "Cozinha integrada com refrigerador",
+        "Banheiro com box",
+        "Wi-Fi e estacionamento gratuito"
+      ],
+      "pontos_negativos": [
+        "Um banheiro para oito",
+        "Bancada compacta",
+        "Água quente listada como indisponível"
+      ],
+      "evidencias": [
+        "Galeria área de jantar: refrigerador, bancada e cozinha compacta.",
+        "Galeria banheiro: box, pia e chuveiro.",
+        "Capacidade: um banheiro; comodidades: água quente indisponível, Wi-Fi e estacionamento gratuito."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O sofá e a pequena área externa oferecem pontos de descanso, mas não se vê mesa nem assentos coletivos suficientes. O pátio tem mesa pequena, rede e guarda-sol, úteis para poucos; a convivência dos oito tende a se dividir, sobretudo na chuva.",
+      "pontos_positivos": [
+        "Churrasqueira anunciada",
+        "Rede e mesa externa",
+        "Sala permanece disponível à noite"
+      ],
+      "pontos_negativos": [
+        "Assentos visíveis insuficientes para oito",
+        "Área interna social compacta"
+      ],
+      "evidencias": [
+        "Galeria área de jantar: sofá e balcão, sem mesa coletiva visível.",
+        "Fotos adicionais: rede, pequena mesa e guarda-sol.",
+        "Destaque: churrasqueira."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Pisos, paredes, banheiro e mobiliário parecem íntegros e organizados, sem sinais evidentes de deterioração importante nas imagens. A simplicidade dos acabamentos não é problema de conservação; a higiene efetiva não foi corroborada por hóspedes.",
+      "pontos_positivos": [
+        "Banheiro e revestimentos de aparência cuidada",
+        "Mobiliário aparentemente íntegro"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: revestimento do banheiro, piso dos quartos e sala em condição visual satisfatória.",
+        "Texto complementar: anúncio sem avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A distribuição de camas e os ambientes principais são coerentes com as fotos; existe transparência razoável sobre a estrutura. Não há histórico de entrega e a descrição da capacidade no texto e no campo normalizado difere, embora ambos permitam oito.",
+      "pontos_positivos": [
+        "Fotos coerentes com a distribuição de camas",
+        "Condições de entrada e saída explicitadas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: oito hóspedes e nenhuma avaliação.",
+        "Capacidade normalizada: máximo dez; distribuição documenta oito lugares.",
+        "Anfitrião: um ano hospedando."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala/cozinha integrada",
+      "Dois quartos",
+      "Banheiro",
+      "Pátio e fachada",
+      "Rua e imagem costeira"
+    ],
+    "observacoes": [
+      "Dois quartos com casal e beliche cada.",
+      "Sala compacta com sofá e balcão; pátio com rede e mesa pequena.",
+      "Banheiro com box e acabamento aparentemente bem conservado."
+    ],
+    "limitacoes": [
+      "Não há imagem que confirme oito assentos, equipamentos completos da cozinha ou duas vagas.",
+      "Imagem costeira não comprova distância nem é área privativa."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa compacta com boa vocação para praia e descanso básico, mas espaço social limitado para oito.",
+    "experiencia_esperada": "Fácil alternância entre praia e casa, com refeições possíveis e descanso em dois dormitórios; reuniões prolongadas podem exigir divisão do grupo.",
+    "principais_pontos_positivos": [
+      "Proximidade declarada de praia e comércio",
+      "Camas fixas para oito",
+      "Banheiro visualmente cuidado"
+    ],
+    "principais_pontos_negativos": [
+      "Um banheiro",
+      "Sala pequena e poucos assentos visíveis",
+      "Quartos compartilhados por quatro"
+    ],
+    "diferenciais": [
+      "Rede e pátio externo",
+      "Acesso declarado próximo à praia"
+    ],
+    "divergencias": [
+      "Capacidade normalizada de dez versus oito no texto complementar; oito são sustentados pela configuração."
+    ],
+    "pendencias": [
+      "Confirmar duas vagas, água quente, utensílios, mesa para oito, ventilação e distância real.",
+      "Sem histórico de estadias neste anúncio."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

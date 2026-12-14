@@ -1,0 +1,188 @@
+{
+  "airbnb_id": "1590878261725961691",
+  "titulo": "Alugo casa na Praia com piscina",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Quadro de reserva capturado para 8 hóspedes, de 06/02/2027 a 09/02/2027, com botão Reservar e total de R$ 2370.00, dentro do teto de R$ 3.600. Nenhuma taxa adicional de valor e aplicabilidade definidos foi identificada.",
+      "Cabeçalho e descrição permitem oito hóspedes.",
+      "Total promocional específico de R$ 2.370 substitui R$ 2.674; preços genéricos de baixa temporada e fim de semana na descrição não foram usados. Acréscimo de R$ 30 por pessoa acima de oito não se aplica ao grupo.",
+      "Estacionamento próprio gratuito em terreno murado, número de vagas não informado.",
+      "Check-in 08h–02h conforme captura, checkout antes de 10h. Cancelamento gratuito antes de 05/02; parcial antes do check-in."
+    ],
+    "pendencias": [
+      "Confirmar dois carros, distribuição de camas e interpretação da janela de entrada.",
+      "Confirmar regras integrais e composição do total na etapa final da reserva; captura não assegura disponibilidade atual."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2370,
+    "por_pessoa_brl": 296.25,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A descrição situa a casa a menos de 60 metros da praia em Caravelas, e hóspede confirma proximidade de praia, mercados, restaurantes e farmácias. Isso favorece idas e voltas a pé e autonomia. O destaque de 15 minutos a pé até a Praia de Matinhos pode referir-se a outro trecho e requer esclarecimento.",
+      "pontos_positivos": [
+        "Praia muito próxima segundo descrição e comentário",
+        "Comércio e serviços próximos corroborados por hóspede"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: menos de 60 metros da praia no Balneário de Caravelas.",
+        "Destaques: cerca de 15 minutos a pé da Praia de Matinhos.",
+        "Comentário de janeiro de 2026: muito perto da praia, supermercados, restaurantes e farmácias por perto."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os dois quartos têm quatro camas declaradas; nas fotos vê-se uma cama de casal e uma aparentemente de solteiro no primeiro, e duas camas de largura não totalmente inequívoca no segundo. Não está demonstrado como os oito dormiriam sem complementos, e a necessidade de levar ventilador, lençóis e possivelmente travesseiros reduz a prontidão para descanso.",
+      "pontos_positivos": [
+        "Quartos distintos com janelas",
+        "Camas convencionais visíveis"
+      ],
+      "pontos_negativos": [
+        "Distribuição para oito não demonstrada nas imagens",
+        "Hóspedes precisam levar roupa de cama e ventilador; comentário recomenda travesseiros"
+      ],
+      "evidencias": [
+        "Cabeçalho: oito hóspedes, dois quartos e quatro camas.",
+        "Galeria: duas camas em cada quarto; colchões simples sem roupa de cama completa.",
+        "Descrição: levar lençóis, toalhas e ventilador.",
+        "Comentário: recomenda travesseiros, roupas de cama e banho."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha tem geladeira, fogão e pia e pode atender refeições habituais, mas área de preparo e armazenamento visíveis são modestos. Um banheiro para oito e água quente não incluída são concessões relevantes. O terreno murado com estacionamento próprio e Wi-Fi ajudam na rotina.",
+      "pontos_positivos": [
+        "Cozinha com fogão e geladeira",
+        "Wi-Fi anunciado",
+        "Estacionamento próprio em terreno murado"
+      ],
+      "pontos_negativos": [
+        "Um banheiro para oito",
+        "Água quente, máquina de lavar e itens básicos não oferecidos",
+        "Área de preparo visível limitada"
+      ],
+      "evidencias": [
+        "Descrição: cozinha, banheiro, terreno amplo com estacionamento próprio.",
+        "Galeria: pia com prateleiras abertas, fogão, geladeira, banheiro com box.",
+        "Comodidades: água quente, máquina de lavar e itens básicos indisponíveis."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A piscina, o quintal e a área coberta com churrasqueira e mesa proporcionam convivência funcional e alternativas para chuva. O espaço de jantar visível parece comportar menos de oito sentados simultaneamente; a área interna é pouco mobiliada e não há TV oferecida, o que limita opções de permanência em dias ruins.",
+      "pontos_positivos": [
+        "Piscina com acesso pelo terreno",
+        "Churrasqueira de alvenaria com bancada e cobertura",
+        "Quintal e mesa externa de concreto"
+      ],
+      "pontos_negativos": [
+        "Mesa coberta e assentos visíveis limitados para oito",
+        "Área interna pouco mobiliada e TV indisponível"
+      ],
+      "evidencias": [
+        "Galeria: varanda amarela com churrasqueira e mesa, quintal com mesa de concreto, piscina.",
+        "Descrição: acesso a piscina, terreno, churrasqueira e área externa.",
+        "Comentário de janeiro de 2026: piscina ótima.",
+        "Comodidades: TV não oferecida."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A casa apresenta acabamentos básicos, colchões de aspecto usado e área externa simples, sem sinais inequívocos de deterioração grave. Um hóspede descreve o imóvel como bem cuidado; outro recomenda levar enxoval, o que é condição de fornecimento, não evidência de sujeira.",
+      "pontos_positivos": [
+        "Relato de casa bem cuidada",
+        "Banheiro e área coberta parecem funcionais e conservados"
+      ],
+      "pontos_negativos": [
+        "Desgaste aparente de colchões e mobiliário, sem evidência de inutilização"
+      ],
+      "evidencias": [
+        "Galeria: colchões expostos, piso cerâmico, banheiro revestido e quintal simples.",
+        "Comentário de janeiro de 2026: casa confortável e bem cuidada."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Dois comentários confirmam boa recepção e um declara correspondência com o anúncio. As limitações de enxoval estão explicitadas. Porém a taxa de resposta de 20% e prazo de alguns dias ou mais são ressalvas concretas para coordenar a entrega, e a capacidade de dormir oito precisa ser esclarecida.",
+      "pontos_positivos": [
+        "Dois relatos favoráveis de atendimento",
+        "Um relato confirma correspondência com anúncio",
+        "Aviso explícito sobre itens a levar"
+      ],
+      "pontos_negativos": [
+        "Taxa de resposta de 20% e resposta em alguns dias ou mais"
+      ],
+      "evidencias": [
+        "Comentários de janeiro de 2026: anfitrião prestativo, flexível e casa condiz com anúncio.",
+        "Perfil: taxa de resposta 20%, alguns dias ou mais.",
+        "Descrição e cabeçalho: capacidade de oito; quatro camas no cabeçalho, sem distribuição detalhada."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Cozinha",
+      "Área de jantar coberta",
+      "Quarto 1",
+      "Quarto 2",
+      "Banheiro",
+      "Quintal",
+      "Piscina",
+      "Churrasqueira"
+    ],
+    "observacoes": [
+      "Cozinha simples com geladeira, fogão e pia; ambiente interno pouco mobiliado.",
+      "Área coberta amarela com churrasqueira e mesa; quintal murado com mesa externa.",
+      "Dois quartos com duas camas visíveis em cada, banheiro compacto e piscina de fibra."
+    ],
+    "limitacoes": [
+      "Não se pode confirmar capacidade exata de cada cama, dimensões da piscina, água quente ou duas vagas efetivas.",
+      "A galeria não comprova o percurso até a praia."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa de praia simples com piscina e área de churrasco, atraente para aproveitar o terreno e a proximidade do mar.",
+    "experiencia_esperada": "A rotina externa tende a ser agradável, com praia acessível e lazer na casa. O descanso exige confirmar lugares para oito e levar itens próprios; o banheiro único e a estrutura interna básica limitam o conforto coletivo.",
+    "principais_pontos_positivos": [
+      "Praia e comércio próximos",
+      "Piscina e churrasqueira coberta",
+      "Quintal murado"
+    ],
+    "principais_pontos_negativos": [
+      "Dormitórios com distribuição incerta para oito",
+      "Enxoval e ventilador por conta dos hóspedes",
+      "Um banheiro e ausência declarada de água quente",
+      "Comunicação prévia potencialmente lenta"
+    ],
+    "diferenciais": [
+      "Piscina elogiada em comentário e proximidade de serviços corroborada"
+    ],
+    "divergencias": [
+      "Menos de 60 metros da praia na descrição versus cerca de 15 minutos até Praia de Matinhos no destaque, possivelmente praias distintas. Piscina e churrasqueira aparecem na descrição e fotos, embora ausentes da lista normalizada de disponíveis."
+    ],
+    "pendencias": [
+      "Confirmar configuração das camas, banho quente, vagas para dois carros, uso exclusivo da piscina e qual acesso à praia corresponde a cada distância"
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

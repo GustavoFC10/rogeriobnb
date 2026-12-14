@@ -1,4 +1,4 @@
-"""Cliente multimodal para o fluxo premium de avaliações."""
+"""Cliente multimodal do OpenRouter para o fluxo premium de avaliações."""
 
 from __future__ import annotations
 
@@ -15,8 +15,8 @@ from urllib.request import Request, urlopen
 from PIL import Image
 
 
-MODELO_GROQ = "qwen/qwen3.8-27b"
-URL_GROQ = "https://api.groq.com/openai/v1/chat/completions"
+MODELO_OPENROUTER = "openai/gpt-4.1-mini"
+URL_OPENROUTER = "https://openrouter.ai/api/v1/chat/completions"
 HTTP_TRANSITORIOS = {408, 429, 500, 502, 503, 504}
 
 
@@ -53,13 +53,14 @@ def partes_da_galeria(galeria: bytes) -> list[dict]:
     return partes
 
 
-class AvaliadorGroq:
-    def __init__(self, chave: str, prompt: str, exemplo: dict, timeout: int) -> None:
+class AvaliadorOpenRouter:
+    def __init__(self, chave: str, prompt: str, exemplo: dict, timeout: int, *, modelo: str = MODELO_OPENROUTER) -> None:
         esquema = esquema_do_exemplo(exemplo)
         for campo in ("schema_version", "metodologia_version"):
             esquema["properties"][campo]["enum"] = [exemplo[campo]]
         self.chave = chave
         self.timeout = timeout
+        self.modelo = modelo
         self.mensagem = {
             "role": "system",
             "content": (
@@ -71,8 +72,8 @@ class AvaliadorGroq:
             ),
         }
         self.opcoes = {
-            "model": MODELO_GROQ,
-            "reasoning_effort": "none",
+            "model": modelo,
+            "provider": {"require_parameters": True},
             "temperature": 0.2,
             "max_completion_tokens": 6144,
             "stream": False,
@@ -96,16 +97,16 @@ class AvaliadorGroq:
         evidencia = [{"type": "text", "text": dados}, *partes_da_galeria(galeria)]
         mensagens = [self.mensagem, {"role": "user", "content": evidencia}]
         corpo = json.dumps({**self.opcoes, "messages": mensagens}, ensure_ascii=False).encode("utf-8")
-        pedido = Request(URL_GROQ, data=corpo, headers={"Content-Type": "application/json"}, method="POST")
+        pedido = Request(URL_OPENROUTER, data=corpo, headers={"Content-Type": "application/json"}, method="POST")
         pedido.add_unredirected_header("Authorization", f"Bearer {self.chave}")
         resposta = self._enviar(pedido)
         try:
             escolha = resposta["choices"][0]
             conteudo = escolha["message"]["content"]
         except (KeyError, IndexError, TypeError) as exc:
-            raise ValueError("A Groq não retornou uma avaliação.") from exc
+            raise ValueError("O OpenRouter não retornou uma avaliação.") from exc
         if escolha.get("finish_reason") != "stop" or not isinstance(conteudo, str) or not conteudo.strip():
-            raise ValueError("A Groq retornou uma avaliação vazia ou interrompida.")
+            raise ValueError("O OpenRouter retornou uma avaliação vazia ou interrompida.")
         return conteudo
 
     def _aguardar_cota(self) -> None:
@@ -134,11 +135,11 @@ class AvaliadorGroq:
             except HTTPError as exc:
                 exc.close()
                 if atraso is None or exc.code not in HTTP_TRANSITORIOS:
-                    raise RuntimeError(f"A Groq retornou HTTP {exc.code}.") from exc
+                    raise RuntimeError(f"O OpenRouter retornou HTTP {exc.code}.") from exc
                 if exc.code == 429:
                     self._adiar_cota(exc.headers.get("Retry-After"), atraso)
                     continue
             except (URLError, TimeoutError, ConnectionError) as exc:
                 if atraso is None:
-                    raise RuntimeError("Falha de conexão com a Groq após as tentativas.") from exc
+                    raise RuntimeError("Falha de conexão com o OpenRouter após as tentativas.") from exc
             time.sleep(atraso)

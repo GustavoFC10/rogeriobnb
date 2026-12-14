@@ -1,0 +1,179 @@
+{
+  "airbnb_id": "1821211210675094788",
+  "titulo": "Casa com quintal grande em São Francisco do Sul",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta exibida na captura para 8 hóspedes, de 06/02/2027 a 09/02/2027, total de R$ 1650.00 dentro do teto de R$ 3.600.",
+      "Estacionamento gratuito; descrição declara uma vaga coberta e espaço para outros dois carros, suficiente para o grupo se confirmado.",
+      "Cancelamento gratuito antes de 23 de janeiro. Se você cancelar antes de 30 de janeiro, receberá um reembolso parcial.",
+      "Check-in depois das 14:00; checkout antes das 14:00."
+    ],
+    "pendencias": [
+      "Confirmar condições de acesso às vagas e funcionamento e potabilidade da água do poço.",
+      "Regras integrais não capturadas; conferir antes da reserva.",
+      "Detalhamento das taxas não capturado; nenhum adicional obrigatório quantificado foi identificado. Confirmar total final e disponibilidade antes de reservar."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1650,
+    "por_pessoa_brl": 206.25,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Acesso a quatro praias é declarado e o mapa da galeria situa o anúncio perto da faixa costeira, mas não permite medir percursos nem avaliar serviços ou facilidade de deslocamento. Há potencial para alternar praias, ainda sem comprovação de acesso conveniente a pé.",
+      "pontos_positivos": [
+        "Acesso a praias anunciado",
+        "Mapa indica contexto costeiro"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: acesso a quatro praias.",
+        "Comodidades: acesso à praia próxima.",
+        "Galeria: mapa com marcador próximo ao litoral, sem escala legível.",
+        "Texto complementar: São Francisco do Sul, SC."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três quartos permitem distribuir os oito entre duas camas de casal, um beliche e um colchão extra de casal, sem ocupar a sala. O colchão extra representa concessão e o conforto térmico não foi demonstrado, apesar dos ventiladores visíveis.",
+      "pontos_positivos": [
+        "Três dormitórios com guarda-roupas declarados",
+        "Seis lugares em camas convencionais e dois em colchão extra",
+        "Sala preservada"
+      ],
+      "pontos_negativos": [
+        "Dependência de colchão extra para dois"
+      ],
+      "evidencias": [
+        "Descrição: dois quartos com cama de casal, terceiro com beliche e colchão de casal extra; guarda-roupas em todos.",
+        "Galeria: duas camas de casal, beliche e ventiladores visíveis.",
+        "Comodidades: ar-condicionado não oferecido."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha doméstica, lavadora, Wi-Fi e terreno para carros ajudam na logística. Um banheiro e a água quente explicitamente indisponível limitam o uso de oito; o poço artesiano exige esclarecer potabilidade e funcionamento, sem presumir problema de abastecimento.",
+      "pontos_positivos": [
+        "Cozinha com refrigerador e utensílios",
+        "Lavadora e Wi-Fi",
+        "Uma vaga coberta e mais duas descobertas declaradas"
+      ],
+      "pontos_negativos": [
+        "Banheiro único",
+        "Água quente não oferecida"
+      ],
+      "evidencias": [
+        "Descrição: cozinha equipada, poço artesiano, garagem coberta para um e espaço para dois veículos adicionais.",
+        "Comodidades: água quente indisponível, lavadora, refrigerador e Wi-Fi.",
+        "Galeria: cozinha doméstica e banheiro com box."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Quintal gramado e arborizado oferece espaço real para passar tempo fora, e a varanda coberta amplia as opções de descanso. Mesa de seis lugares na varanda e sala mobiliada ajudam, mas não há reunião dos oito sentados comprovada em um único ambiente.",
+      "pontos_positivos": [
+        "Quintal gramado com sombra",
+        "Varanda coberta com mesa e cadeiras",
+        "Sala com sofás e TV"
+      ],
+      "pontos_negativos": [
+        "Mesa externa declarada para seis, requer assentos adicionais para oito"
+      ],
+      "evidencias": [
+        "Galeria: gramado amplo, árvores, varanda comprida com móveis, sala com sofás e mesa interna.",
+        "Descrição: varanda com mesa e seis cadeiras."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Ambientes domésticos apresentam pisos e móveis de aspecto funcional, com sinais de uso normal e área externa cuidada. O banheiro é simples e parece utilizável; não se observam problemas graves, mas não há relatos de higiene.",
+      "pontos_positivos": [
+        "Pisos e móveis aparentemente funcionais",
+        "Gramado cuidado nas imagens"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: quartos, sala, cozinha, banheiro e quintal; sem dano grave discernível nas imagens.",
+        "Avaliações: nenhuma."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A descrição detalha quartos, colchão extra, poço e estacionamento, e a galeria corrobora o conjunto principal. O anúncio é novo e não há experiência relatada. A inconsistência do campo de vagas parece de extração, pois o texto distingue vaga coberta e espaço descoberto.",
+      "pontos_positivos": [
+        "Descrição específica de distribuição e estacionamento",
+        "Galeria coerente com casa e quintal",
+        "Resposta anunciada de 100%"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: três quartos, poço, uma vaga coberta e espaço adicional para dois carros.",
+        "Captura: divergência de vagas no campo normalizado, sem valor incompatível identificado.",
+        "Texto complementar: anúncio novo, sem avaliações, resposta em poucas horas."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "quintal gramado",
+      "varanda",
+      "sala",
+      "cozinha e jantar",
+      "três quartos",
+      "banheiro",
+      "área coberta externa"
+    ],
+    "observacoes": [
+      "Gramado extenso com árvores e sombra cria área útil para permanência.",
+      "Varanda coberta e sala com móveis de estilo doméstico.",
+      "Duas camas de casal e beliche visíveis; cozinha com geladeira e armários."
+    ],
+    "limitacoes": [
+      "Colchão extra não demonstrado em uso.",
+      "Mapa sem escala legível; vagas e acesso não são integralmente mostrados.",
+      "Imagens não permitem confirmar potabilidade, climatização de todos os quartos ou estado interno das instalações."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa com três quartos e quintal agradável, com infraestrutura básica e algumas concessões para oito.",
+    "experiencia_esperada": "A varanda e o gramado favorecem descanso e convivência; a rotina depende de revezamento do banheiro e organização do colchão extra.",
+    "principais_pontos_positivos": [
+      "Quintal arborizado",
+      "Três quartos",
+      "Varanda e estacionamento declarado para três"
+    ],
+    "principais_pontos_negativos": [
+      "Um banheiro",
+      "Água quente não oferecida",
+      "Colchão extra necessário"
+    ],
+    "diferenciais": [
+      "Quintal gramado e varanda coberta"
+    ],
+    "divergencias": [
+      "Campo normalizado de vagas apresenta divergência; descrição e destaque especificam uma vaga coberta e duas descobertas, sem contradição textual evidente."
+    ],
+    "pendencias": [
+      "Confirmar potabilidade e uso do poço, disponibilidade de água quente, colchão extra, ventilação, assentos adicionais e acesso às praias."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

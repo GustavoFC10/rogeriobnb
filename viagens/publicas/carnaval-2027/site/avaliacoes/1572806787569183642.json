@@ -1,0 +1,190 @@
+{
+  "airbnb_id": "1572806787569183642",
+  "titulo": "Casa aconchegante com piscina e área de lazer.",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Oferta de R$ 2.770 para oito pessoas nas três noites solicitadas, com botão habilitado.",
+      "Descrição informa taxa de limpeza obrigatória de R$ 250, sem esclarecer se já integra o total exibido. Se cobrada separadamente, o total seria R$ 3.020, ainda dentro do teto. Não somada ao campo principal para evitar duplicidade.",
+      "Capacidade declarada de oito, incluindo colchões extras; duas vagas privativas gratuitas.",
+      "Entrada entre 14h e 19h, saída antes de 11h; cancelamento gratuito antes de 01/02/2027.",
+      "Não fornece roupas de cama, toalhas, guarda-sol ou cadeiras de praia; adicionais para hóspedes excedentes não se aplicam ao grupo de oito."
+    ],
+    "pendencias": [
+      "Confirmar inclusão da taxa de limpeza de R$ 250 e total final, regras integrais e disponibilidade atual."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2770,
+    "por_pessoa_brl": 346.25,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O acesso à praia é apresentado como cerca de vinte minutos a pé; o trecho de quatro minutos à Praia Central não informa o meio de transporte. Isso permite organizar idas à praia, mas com alguma concessão para carregar itens. Mercados, farmácia e pronto-socorro próximos e comentário sobre local calmo sustentam conveniência cotidiana.",
+      "pontos_positivos": [
+        "Comércio e serviços próximos declarados",
+        "Praça próxima segundo destaque",
+        "Tranquilidade mencionada por hóspede"
+      ],
+      "pontos_negativos": [
+        "Caminhada de aproximadamente vinte minutos à praia pode favorecer deslocamento de carro"
+      ],
+      "evidencias": [
+        "Descrição: quatro minutos da Praia Central, próximo a mercados, farmácia e pronto-socorro.",
+        "Destaque: cerca de vinte minutos a pé até a praia; Praça Luiz de Moura próxima.",
+        "Comentário de janeiro de 2026: local calmo."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Dois quartos com camas de casal e estruturas auxiliares permitem distribuir o grupo, mas a descrição prevê três colchões extras para chegar a oito. Isso reduz espaço e privacidade; não está claro se algum colchão será colocado na área social. Ventiladores são declarados e visíveis, e os hóspedes precisam trazer roupa de cama.",
+      "pontos_positivos": [
+        "Dois quartos com portas e camas de casal",
+        "Ventiladores declarados e visíveis",
+        "Armários nos dormitórios"
+      ],
+      "pontos_negativos": [
+        "Dependência de colchões extras",
+        "Menor privacidade para oito em dois quartos",
+        "Roupa de cama não fornecida"
+      ],
+      "evidencias": [
+        "Descrição: dois quartos, oito pessoas incluindo três colchões extras, ventiladores; não fornece roupa de cama.",
+        "Galeria: camas de casal e estruturas auxiliares com colchões estampados; ventilador de teto e portátil."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A cozinha compacta tem bancada, armários e geladeira, mas é declarada basicamente equipada e oferece espaço de preparo limitado para refeições grandes. Um banheiro único restringe o uso simultâneo e água quente não é oferecida. Duas vagas, lavadora, ducha externa e Wi-Fi facilitam a logística de praia.",
+      "pontos_positivos": [
+        "Duas vagas privativas gratuitas",
+        "Lavadora, ducha externa e Wi-Fi",
+        "Cozinha com armários e utensílios declarados"
+      ],
+      "pontos_negativos": [
+        "Banheiro único para oito",
+        "Água quente não oferecida",
+        "Bancada de preparo compacta"
+      ],
+      "evidencias": [
+        "Descrição: duas vagas, cozinha basicamente equipada, utensílios, lavadora e chuveirinho.",
+        "Galeria: cozinha estreita com geladeira e bancada; banheiro com box.",
+        "Texto complementar: água quente indisponível e duas vagas gratuitas."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A piscina privativa com disponibilidade contínua e a churrasqueira coberta são diferenciais concretos para dias de permanência. A piscina parece compacta e inserida em corredor externo, reduzindo espaço de descanso ao redor. A mesa da churrasqueira é para seis, embora cadeiras e banquetas adicionais sejam declaradas; sala e jantar internos são modestos para oito. O conjunto oferece boas alternativas, sem demonstrar conforto coletivo excepcional.",
+      "pontos_positivos": [
+        "Piscina privativa disponível 24 horas",
+        "Churrasqueira coberta e área de refeições",
+        "TV com Netflix e canais ao vivo",
+        "Alternativas internas e externas"
+      ],
+      "pontos_negativos": [
+        "Piscina compacta com circulação lateral estreita",
+        "Mesa da churrasqueira para seis, exigindo assentos adicionais",
+        "Sala interna de dimensões aparentemente modestas"
+      ],
+      "evidencias": [
+        "Descrição: piscina de 1,40 m de profundidade, churrasqueira com mesa para seis, banquetas e cadeiras para todos.",
+        "Comodidades: piscina privativa disponível 24 horas, TV com Roku e Netflix.",
+        "Galeria: piscina entre muros, área coberta com mesa e sala com sofá e mesa de jantar."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Acabamentos, marcenaria e banheiro mostram boa conservação aparente, e a piscina apresenta aspecto cuidado nas imagens. O único comentário confirma limpeza e boa impressão do espaço; embora favorável, é evidência limitada no tempo e não permite afirmar padrão excepcional recorrente.",
+      "pontos_positivos": [
+        "Revestimentos e armários bem conservados visualmente",
+        "Piscina e banheiro aparentemente cuidados",
+        "Relato favorável de limpeza"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: cozinha com armários, banheiro com box e piscina em área revestida.",
+        "Comentário de janeiro de 2026: espaço bom, tudo bem limpinho."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A descrição explicita colchões extras, capacidade, ausência de enxoval, limites e condições de uso. As fotos corroboram piscina e ambientes principais e há uma experiência favorável relatada. O prazo de resposta de alguns dias ou mais é uma ressalva concreta para coordenação da chegada; a amostra de hóspedes não sustenta avaliação de excelência.",
+      "pontos_positivos": [
+        "Limitações de ocupação e enxoval explicitadas",
+        "Piscina e área social corroboradas pelas fotos",
+        "Um relato de estadia favorável"
+      ],
+      "pontos_negativos": [
+        "Prazo de resposta de alguns dias ou mais"
+      ],
+      "evidencias": [
+        "Descrição: ocupação, colchões extras, enxoval não fornecido, condições de reserva.",
+        "Texto complementar: anfitrião há um ano, responde em alguns dias ou mais.",
+        "Comentário de janeiro de 2026: espaço bom, limpo e calmo."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha",
+      "Dois quartos",
+      "Banheiro",
+      "Piscina",
+      "Área coberta de churrasqueira",
+      "Área de jantar",
+      "Circulação externa"
+    ],
+    "observacoes": [
+      "Piscina privativa fotografada de dia e à noite, em espaço longitudinal com pouco entorno livre.",
+      "Área coberta de churrasqueira oferece alternativa à sala.",
+      "Cozinha e dormitórios compactos; colchões auxiliares aparecem junto a camas.",
+      "Banheiro com box e acabamento bem apresentado."
+    ],
+    "limitacoes": [
+      "Não se confirma arranjo completo dos colchões para oito nem dimensões exatas da piscina.",
+      "Garagem não suficientemente mostrada para verificar manobras."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa compacta com piscina privativa e área de churrasqueira, adequada à permanência com concessões no descanso e uso simultâneo.",
+    "experiencia_esperada": "O grupo pode intercalar praia, piscina e refeições no imóvel. A área externa favorece convivência, enquanto os colchões extras, banheiro único e mesas menores exigem organização coletiva.",
+    "principais_pontos_positivos": [
+      "Piscina privativa",
+      "Churrasqueira coberta",
+      "Duas vagas declaradas",
+      "Limpeza corroborada por um comentário"
+    ],
+    "principais_pontos_negativos": [
+      "Colchões extras em dois quartos",
+      "Banheiro único",
+      "Enxoval não fornecido"
+    ],
+    "diferenciais": [
+      "Piscina disponível 24 horas e área de lazer privativa"
+    ],
+    "divergencias": [],
+    "pendencias": [
+      "Confirmar distribuição dos oito lugares de dormir e onde serão montados os colchões extras.",
+      "Confirmar meio de deslocamento relativo aos quatro minutos da Praia Central e regras integrais."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}
