@@ -1,0 +1,175 @@
+{
+  "airbnb_id": "1531479550255015958",
+  "titulo": "Área de festas com piscina. Somente para festas.",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "inelegivel",
+    "motivos": [
+      "O título restringe expressamente o espaço a festas e a descrição estabelece saída até as 20h; não é oferecido como hospedagem convencional para três pernoites.",
+      "Texto complementar anuncia mais de 16 hóspedes, mas na modalidade de espaço de festas; não comprova capacidade de dormir.",
+      "Estacionamento gratuito no local anunciado, sem número de vagas.",
+      "Total exibido de R$ 2.135,00 para 8 hóspedes e três noites. de 06/02 a 09/02/2027. com botão de reserva na captura,"
+    ],
+    "pendencias": [
+      "Horário de saída conflitante: descrição até 20h e quadro de regras antes das 03h. Não há confirmação de pernoite ou da solução de estacionamento para dois carros.",
+      "Confirmar composição do total e eventual existência de taxas obrigatórias adicionais; detalhamento não capturado."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2135,
+    "por_pessoa_brl": 266.88,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "Há evidência favorável de acesso a um parque e tranquilidade da rua, mas não há base mínima para julgar acesso à praia e serviços, essenciais ao cenário. Não se presume distância ou inconveniência apenas pela cidade.",
+      "pontos_positivos": [
+        "Parque a cerca de dez minutos a pé",
+        "Rua calma relatada"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: Joinville e Área de Lazer Guanabara a cerca de dez minutos a pé.",
+        "Comentário 2026-01: rua super calma.",
+        "Não há informação de trajeto à praia ou aos serviços."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 1,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "O anúncio é de área de festas, não de hospedagem para dormir. O cabeçalho descreve estúdio e uma cama, enquanto todas as imagens mostram espaços sociais. Não existe arranjo documentado de descanso para oito. ",
+      "pontos_positivos": [],
+      "pontos_negativos": [
+        "Uso exclusivamente para festas",
+        "Uma cama anunciada, sem distribuição de dormitórios para oito"
+      ],
+      "evidencias": [
+        "Título: Somente para festas.",
+        "Texto complementar: estúdio, 1 cama.",
+        "Galeria: apenas áreas sociais, piscina e jardim."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A bancada longa, a geladeira e a churrasqueira permitem preparar refeições coletivas, mas o único banheiro, a água quente não oferecida e a estrutura voltada a uso diurno restringem a rotina de três noites. Há estacionamento anunciado, sem capacidade definida.",
+      "pontos_positivos": [
+        "Cozinha de apoio ampla",
+        "Chuveiro externo",
+        "Estacionamento gratuito anunciado"
+      ],
+      "pontos_negativos": [
+        "Um banheiro para oito",
+        "Água quente não oferecida",
+        "Wi-Fi não oferecido"
+      ],
+      "evidencias": [
+        "Descrição: cozinha completa, churrasqueira, piscina e banheiro.",
+        "Galeria: bancada extensa com pia, geladeira e churrasqueira.",
+        "Comodidades indisponíveis: água quente e Wi-Fi."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 9,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "O grande salão coberto integra mesa comprida, bancos, cozinha de apoio e área de descanso, com piscina e gramado adjacentes. É excelente para convivência diurna de oito, inclusive sob chuva; a nota não implica autorização de pernoite.",
+      "pontos_positivos": [
+        "Mesa extensa e assentos adicionais",
+        "Varanda coberta e ventilada",
+        "Piscina, rede e gramado",
+        "Comentários corroboram amplitude e uso coletivo"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: mesa de madeira com bancos, mesas plásticas, rede, piscina e salão integrado.",
+        "Comentários 2026-01 e 2025-12: piscina confortável, churrasqueira ampla e espaço agradável."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Pisos, cobertura, área externa e mobiliário parecem bem mantidos. Comentários corroboram organização e limpeza, sem relatos de problemas relevantes. Não há cobertura visual de todos os ambientes de serviço.",
+      "pontos_positivos": [
+        "Boa conservação aparente",
+        "Limpeza e organização relatadas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: pisos, gramado e cobertura em condição aparentemente satisfatória.",
+        "Comentário 2025-12: espaço limpo, organizado e bem equipado.",
+        "Texto complementar: limpeza 4,9/5."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os relatos sustentam entrega e acolhimento para confraternizações, coerentes com o título e a galeria. Entretanto o quadro de reserva para três noites e os horários conflitantes criam ambiguidade material sobre a contratação, sem comprovar promessa descumprida.",
+      "pontos_positivos": [
+        "Uso para festas explicitado",
+        "Sete comentários positivos; atendimento prestativo relatado"
+      ],
+      "pontos_negativos": [
+        "Horários de saída incompatíveis entre fontes"
+      ],
+      "evidencias": [
+        "Título e descrição delimitam uso.",
+        "Texto complementar: checkout antes das 03h; descrição: saída até 20h.",
+        "Comentários 2025-12: explicações antes da reserva, recepção e espaço conforme esperado.",
+        "Anfitriã: 65% de resposta, até um dia."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Salão gourmet coberto",
+      "Churrasqueira e bancada",
+      "Piscina",
+      "Gramado",
+      "Redes e assentos"
+    ],
+    "observacoes": [
+      "Mesa longa de madeira e bancos favorecem reunir os oito sem reorganizar o espaço.",
+      "Cobertura ampla e integração com jardim e piscina permitem alternar descanso e lazer."
+    ],
+    "limitacoes": [
+      "Não mostra dormitórios ou banheiro; não permite avaliar privacidade, vagas nem instalações sanitárias."
+    ]
+  },
+  "parecer": {
+    "resumo": "Espaço de confraternização com excelente área social, mas incompatível com a proposta de hospedagem de três noites.",
+    "experiencia_esperada": "A convivência diurna seria confortável; não há base para esperar descanso noturno ou uso contínuo como casa de praia.",
+    "principais_pontos_positivos": [
+      "Área gourmet ampla",
+      "Piscina e jardim",
+      "Relatos favoráveis de organização e atendimento"
+    ],
+    "principais_pontos_negativos": [
+      "Restrição a festas",
+      "Ausência de arranjo documentado para dormir oito",
+      "Banheiro único e água quente não oferecida"
+    ],
+    "diferenciais": [
+      "Salão coberto com mesa coletiva, piscina e jardim integrados"
+    ],
+    "divergencias": [
+      "Cabeçalho: estúdio e uma cama, contra normalização de três quartos; prevalece o texto explícito, sem presumir dormitórios.",
+      "Saída até 20h na descrição versus 03h nas regras.",
+      "Mais de 16 hóspedes no cabeçalho versus 10 na capacidade normalizada."
+    ],
+    "pendencias": [
+      "Confirmar se há alguma modalidade de hospedagem noturna distinta (não anunciada).",
+      "Acesso à praia e serviços, capacidade de estacionamento e regras integrais."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

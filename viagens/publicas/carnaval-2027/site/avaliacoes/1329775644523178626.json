@@ -1,0 +1,177 @@
+{
+  "airbnb_id": "1329775644523178626",
+  "titulo": "Casa de Praia Enseada SFS",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "inelegivel",
+    "motivos": [
+      "Texto complementar exibe indisponibilidade para 06–09/02/2027 com oito hóspedes. Não há total utilizável.",
+      "Cabeçalho anuncia dez hóspedes, enquanto campo estruturado indica oito; ambos comportam a ocupação requerida.",
+      "Descrição indica estacionamento para quatro carros e a lista confirma estacionamento gratuito. Cancelamento gratuito antes de 07/01/2027 conforme política capturada, sem oferta para as datas."
+    ],
+    "pendencias": [
+      "Preço, horários de entrada e saída, regras integrais e eventual mudança de disponibilidade."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": null,
+    "por_pessoa_brl": null,
+    "origem": "desconhecido",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A distância declarada de 300 m da Enseada facilita retornos para refeições e descanso, e outras praias são apresentadas como alcançáveis a pé. A variedade de passeios costeiros é pertinente ao roteiro; o acesso a mercados e as condições reais do trajeto ainda não são detalhados.",
+      "pontos_positivos": [
+        "Enseada a 300 m declarados.",
+        "Prainha e Praia Grande indicadas a 10 e 15 minutos a pé.",
+        "Diversidade de praias e passeios costeiros citados."
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: 300 m da Enseada e lista de praias próximas.",
+        "Destaques: tempos a pé para Prainha e Praia Grande.",
+        "Galeria: fotos de praias da região, não tratadas como instalações próprias."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Quatro quartos com camas de casal e três aparelhos de ar-condicionado permitem distribuir oito pessoas sem depender da sala, com privacidade superior a dormitórios coletivos. Fotos mostram quartos de aparência simples, alguns com mais de uma cama. Falta confirmar a distribuição das cinco camas e qual quarto não é climatizado.",
+      "pontos_positivos": [
+        "Quatro quartos e camas convencionais.",
+        "Três aparelhos de ar-condicionado declarados.",
+        "Janelas e cortinas visíveis."
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: quatro quartos, camas de casal e três aparelhos de ar-condicionado.",
+        "Cabeçalho: quatro quartos, cinco camas.",
+        "Galeria: quartos com camas de casal e janelas."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Dois banheiros, cozinha com bancada em L e armários, lavanderia e quatro vagas declaradas favorecem a logística. Escadas e corredores estreitos exigem algum cuidado na circulação. A ausência de água quente na lista é ressalva importante para banhos após a praia, ainda não esclarecida.",
+      "pontos_positivos": [
+        "Dois banheiros, cozinha equipada, máquina de lavar e Wi-Fi.",
+        "Estacionamento para quatro carros declarado.",
+        "Bancada de cozinha com espaço de preparo visível."
+      ],
+      "pontos_negativos": [
+        "Água quente indicada como não oferecida.",
+        "Escadas e circulação por corredores estreitos."
+      ],
+      "evidencias": [
+        "Descrição: cozinha equipada, dois banheiros, lavanderia, estacionamento para quatro.",
+        "Galeria: cozinha com fogão e armários, escadas, corredor e área veicular.",
+        "Texto complementar: água quente indisponível."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A área social com bancos fixos e mesa, churrasqueira e acesso ao pátio gramado favorece refeições e encontros; o relato de uso do quintal confirma seu valor. Há campo de futebol declarado, mas a relação entre o gramado amplo mostrado e a área de uso exclusivo não é clara. A acomodação interna dos oito parece mais funcional que sofisticada.",
+      "pontos_positivos": [
+        "Área de convivência coberta com churrasqueira e TV Smart declarada.",
+        "Pátio gramado elogiado por hóspede.",
+        "Bancos fixos e mesa para encontros."
+      ],
+      "pontos_negativos": [
+        "Assentos de alvenaria simples e espaço interno de relaxamento aparentemente limitado."
+      ],
+      "evidencias": [
+        "Descrição: área de festa com TV Smart e campo gramado.",
+        "Galeria: bancos de alvenaria, mesa e gramado.",
+        "Comentário de fevereiro de 2026: prazer em sentar no pátio dos fundos."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A casa aparenta conservação básica satisfatória, com acabamento e móveis simples. O único comentário relata pequenos problemas em dia de chuva após tempestade recente, sem detalhar natureza ou confirmação de reparo. Não há base para concluir infiltração persistente ou higiene inadequada.",
+      "pontos_positivos": [
+        "Imagens não evidenciam deterioração grave.",
+        "Hóspede descreveu problemas como pequenos, nada sério."
+      ],
+      "pontos_negativos": [
+        "Pequenos problemas de manutenção relatados após tempestade, sem resolução documentada."
+      ],
+      "evidencias": [
+        "Galeria: quartos, revestimentos, cozinha e bancos de alvenaria.",
+        "Comentário de fevereiro de 2026: problemas em dia de chuva e sugestões de reparos."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O único comentário descreve anfitriã disponível e experiência geral boa, com descrição do pátio coerente com a proposta da casa. Há evidência favorável de atendimento, mas um único relato limita a avaliação da regularidade de entrega. A diferença de capacidade entre campo normalizado e cabeçalho não comprova omissão.",
+      "pontos_positivos": [
+        "Disponibilidade da anfitriã para atender necessidades.",
+        "Pátio efetivamente utilizado por hóspede."
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentário de fevereiro de 2026: anfitriã disponível para tudo e avaliação geral favorável.",
+        "Texto complementar: dois anos de hospedagem, taxa de resposta de 100%."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Quartos",
+      "Cozinha",
+      "Banheiro",
+      "Área de refeições com bancos",
+      "Corredor e escada",
+      "Varanda",
+      "Pátio e gramado",
+      "Área de estacionamento",
+      "Fotos de praias e atrações"
+    ],
+    "observacoes": [
+      "Quartos separados e camas convencionais favorecem privacidade.",
+      "Cozinha em L com armários e bancada oferece boa área de preparo aparente.",
+      "Bancos de alvenaria e mesa definem a convivência coberta; gramado e acesso ao pátio ampliam opções."
+    ],
+    "limitacoes": [
+      "Mosaico de resolução reduzida, sem confirmação de todos os ambientes e aparelhos de ar-condicionado.",
+      "Fotos de praia, playground e gramado não demonstram por si só propriedade ou uso exclusivo."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa próxima à Enseada com quatro quartos, estrutura doméstica e alternativas de convivência ao ar livre.",
+    "experiencia_esperada": "Permite organizar as idas à praia e refeições com facilidade, com descanso em quartos separados; a condição dos reparos e dos banhos exige atenção.",
+    "principais_pontos_positivos": [
+      "Proximidade declarada de praias.",
+      "Quatro quartos e dois banheiros.",
+      "Estacionamento para quatro carros.",
+      "Pátio gramado e churrasqueira."
+    ],
+    "principais_pontos_negativos": [
+      "Água quente listada como não oferecida.",
+      "Pequenos problemas de manutenção em chuva relatados.",
+      "Circulação com escadas."
+    ],
+    "diferenciais": [
+      "Distribuição em quatro quartos e espaço gramado para lazer."
+    ],
+    "divergencias": [
+      "Cabeçalho informa dez hóspedes; normalização indica oito, sem incompatibilidade com o grupo."
+    ],
+    "pendencias": [
+      "Confirmar reparos, água quente, climatização por quarto, exclusividade do gramado, regras e horários."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

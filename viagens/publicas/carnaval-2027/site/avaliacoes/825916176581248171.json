@@ -1,0 +1,180 @@
+{
+  "airbnb_id": "825916176581248171",
+  "titulo": "Casa na Praia",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta capturada para 8 hóspedes, de 06/02/2027 a 09/02/2027, por R$ 1350.00 no total, dentro do teto de R$ 3.600; botão Reservar habilitado.",
+      "Capacidade anunciada de oito hóspedes em acomodação inteira. Nenhuma regra incompatível com a convivência normal foi identificada.",
+      "Estacionamento gratuito no local; quantidade de vagas não informada.",
+      "Cancelamento gratuito antes de 5 de fevereiro. Se você cancelar antes do check-in em 6 de fevereiro, receberá um reembolso parcial.",
+      "Check-in depois das 15h."
+    ],
+    "pendencias": [
+      "Confirmar disponibilidade e total antes de reservar; a captura mostra o total da estadia, sem detalhamento de taxas ou indicação de cobrança obrigatória adicional.",
+      "Consultar regras integrais, não capturadas.",
+      "Confirmar duas vagas, checkout e configuração de descanso para oito."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1350,
+    "por_pessoa_brl": 168.75,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A distância de 2,4 km torna o carro a solução mais prática para praia com equipamentos, embora o trajeto ilustrado seja curto e haja comércio no mapa. O entorno silencioso é declarado, não corroborado por hóspedes.",
+      "pontos_positivos": [
+        "Trajeto rodoviário curto ilustrado",
+        "Mercados e serviços identificáveis no mapa"
+      ],
+      "pontos_negativos": [
+        "Idas e voltas à praia menos espontâneas, com provável dependência de carro"
+      ],
+      "evidencias": [
+        "Descrição: 2,4 km da praia, vizinhos tranquilos e lugar silencioso.",
+        "Galeria, mapa: percurso de 2,4 km/6 min e alternativa de 3 km/7 min; mercados e padaria assinalados.",
+        "Texto complementar: Itapoá, SC."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 4,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Os dois dormitórios separados e a climatização favorecem o descanso, mas apenas duas camas aparentemente de casal são mostradas e declaradas. Para oito, a acomodação restante não está demonstrada; a provável necessidade de arranjos adicionais compromete a expectativa de conforto, sem presumir camas individuais.",
+      "pontos_positivos": [
+        "Dois dormitórios com portas e cortinas",
+        "Ar-condicionado declarado em todos os ambientes"
+      ],
+      "pontos_negativos": [
+        "Distribuição demonstrada insuficiente para oito sem outros lugares de dormir"
+      ],
+      "evidencias": [
+        "Capacidade: 8 hóspedes, 2 quartos, 2 camas.",
+        "Galeria: uma cama de casal aparente em cada quarto, armários abertos e aparelho de ar-condicionado em um deles.",
+        "Destaques: climatização em todos os ambientes."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha linear dispõe de bancada, fogão e geladeira e tem apoio de área de serviço. O preparo coletivo é possível, mas o espaço de trabalho é limitado e um único banheiro concentra o uso de oito pessoas. Água quente e itens básicos constam como não oferecidos; há estacionamento, sem confirmação de duas vagas.",
+      "pontos_positivos": [
+        "Cozinha funcional com bancada e prateleiras",
+        "Tanque e espaço de serviço",
+        "Estacionamento gratuito anunciado"
+      ],
+      "pontos_negativos": [
+        "Um banheiro para oito",
+        "Wi-Fi e água quente não oferecidos",
+        "Bancada e circulação compactas"
+      ],
+      "evidencias": [
+        "Galeria: fogão, geladeira, pia, bancada, tanque e banheiro com box.",
+        "Comodidades: estacionamento gratuito; Wi-Fi, água quente, máquina de lavar e itens básicos não oferecidos.",
+        "Comentário de fevereiro de 2023: utensílios e equipamentos satisfatórios."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Sala e cozinha integradas permitem conversar enquanto se prepara comida, porém o ambiente comprido tem sofá e poucos bancos, sem configuração confortável para reunir os oito à mesa ou diante da TV. O pátio mostrado funciona sobretudo como área de acesso e não apresenta estrutura de permanência coletiva demonstrada.",
+      "pontos_positivos": [
+        "TV e integração da sala com a cozinha",
+        "Pátio de uso externo"
+      ],
+      "pontos_negativos": [
+        "Assentos e superfície para refeições coletivas limitados",
+        "Poucas alternativas de permanência confortável demonstradas"
+      ],
+      "evidencias": [
+        "Galeria: sofá claro, televisão na parede, bancada com bancos e pátio predominantemente pavimentado.",
+        "Destaques: casa inteira com TV e pátio."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Revestimentos, banheiro e mobiliário apresentam condição visual satisfatória, sem deterioração importante evidente. A área de serviço tem armazenamento aberto e aspecto utilitário; o relato antigo não comprova a higiene atual, mas não há sinal concreto de problema relevante.",
+      "pontos_positivos": [
+        "Pisos e paredes aparentemente íntegros",
+        "Banheiro com revestimentos e box em bom aspecto"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: pisos cerâmicos, bancadas, quartos e banheiro aparentemente bem conservados.",
+        "Único comentário, fevereiro de 2023: casa bem equipada; não traz avaliação específica de limpeza."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O relato de estadia bem-sucedida e atendimento atencioso favorece a expectativa de entrega. A resposta anunciada em alguns dias ou mais pode dificultar tratativas, e a configuração para oito precisa de esclarecimento. Não há falha de entrega documentada.",
+      "pontos_positivos": [
+        "Relato de viagem sem problemas e anfitriã atenciosa",
+        "Distância da praia explicitada e ilustrada"
+      ],
+      "pontos_negativos": [
+        "Tempo de resposta anunciado de alguns dias ou mais"
+      ],
+      "evidencias": [
+        "Comentário de fevereiro de 2023: anfitriã atenciosa e tudo deu certo.",
+        "Texto complementar: quatro anos hospedando, uma avaliação e resposta em alguns dias ou mais.",
+        "Capacidade e galeria: dois quartos e duas camas, sem detalhamento dos demais lugares."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala e cozinha integradas",
+      "Dois dormitórios",
+      "Banheiro",
+      "Área de serviço",
+      "Pátio frontal",
+      "Mapa de acesso"
+    ],
+    "observacoes": [
+      "Cozinha com bancada de refeições estreita e armazenamento aberto.",
+      "Dois quartos separados e climatização visível em um.",
+      "Pátio predominantemente de acesso; mapa indica deslocamento de carro até a praia."
+    ],
+    "limitacoes": [
+      "Não demonstra todos os lugares de dormir, capacidade de garagem, climatização de cada ambiente ou água quente em funcionamento.",
+      "A imagem do mapa não comprova trânsito na data da viagem."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa compacta e aparentemente cuidada, com climatização e acesso rodoviário à praia, mas descanso de oito e convivência coletiva pouco resolvidos nas evidências.",
+    "experiencia_esperada": "Pode servir para refeições simples e deslocamentos de carro, com retorno a um ambiente climatizado. A permanência dos oito juntos e a distribuição noturna exigem esclarecimento e possíveis concessões.",
+    "principais_pontos_positivos": [
+      "Climatização declarada",
+      "Cozinha utilizável",
+      "Estacionamento gratuito"
+    ],
+    "principais_pontos_negativos": [
+      "Poucos lugares de dormir demonstrados",
+      "Área social estreita",
+      "Um banheiro e água quente não oferecida"
+    ],
+    "diferenciais": [
+      "Mapa do percurso de carro",
+      "Climatização anunciada em todos os ambientes"
+    ],
+    "divergencias": [],
+    "pendencias": [
+      "Confirmar todos os lugares de dormir, roupas de cama e climatização.",
+      "Confirmar água quente, duas vagas e checkout."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

@@ -1,0 +1,179 @@
+{
+  "airbnb_id": "790783231313243842",
+  "titulo": "Casa Praia Itapoá",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Texto complementar anuncia capacidade para 10 hóspedes, suficiente para oito.",
+      "Captura de 06/02/2027 a 09/02/2027 para oito hóspedes: oferta com botão Reservar e total de R$ 2.660, dentro do teto de R$ 3.600.",
+      "Estacionamento gratuito no local anunciado; área de acesso visível, duas vagas não confirmadas.",
+      "Check-in 15:00; checkout antes de 11:00.",
+      "Cancelamento gratuito antes de 5 de fevereiro. Se você cancelar antes do check-in em 6 de fevereiro, receberá um reembolso parcial."
+    ],
+    "pendencias": [
+      "Confirmar disponibilidade quando houver intenção de reservar.",
+      "Regras integrais não capturadas.",
+      "Detalhamento das taxas não capturado; o total explícito da oferta é a evidência disponível, sem cobrança adicional identificada.",
+      "Confirmar acomodação simultânea dos dois carros."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2660,
+    "por_pessoa_brl": 332.5,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 7.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Praia alcançável a pé em 10–15 minutos e comércio próximo tornam a rotina conveniente. Relatos de vizinhança tranquila favorecem descanso, embora a caminhada não seja tão imediata para retornos com equipamentos.",
+      "pontos_positivos": [
+        "Praia caminhável",
+        "Mercados, padarias e farmácias próximos",
+        "Vizinhança tranquila relatada"
+      ],
+      "pontos_negativos": [
+        "Caminhada de 10–15 minutos até praia"
+      ],
+      "evidencias": [
+        "Comentário de janeiro de 2025: praia a 10–15 min a pé.",
+        "Comentários de 2026: comércio próximo e bairro tranquilo."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três dormitórios, cinco camas anunciadas e imagens de camas de casal e beliche sugerem capacidade para oito sem usar a sala, mas a distribuição precisa não está capturada. Ar-condicionado e relatos de casa fresca são favoráveis, sem confirmação dos quartos climatizados.",
+      "pontos_positivos": [
+        "Três dormitórios",
+        "Ar-condicionado anunciado",
+        "Casa fresca e arejada segundo hóspedes"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Cabeçalho: três quartos e cinco camas.",
+        "Galeria: dois ambientes com camas largas e terceiro com beliche/cama.",
+        "Comentários: casa fresca e confortável."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha com bancada, fogão e armazenamento visíveis, dois banheiros e máquina de lavar favorecem refeições e rotina de praia. Apesar da marcação de cozinha indisponível, equipamentos e fotos evidenciam espaço de preparo; é necessário confirmar acesso integral e duas vagas.",
+      "pontos_positivos": [
+        "Dois banheiros",
+        "Equipamentos de cozinha e bancada",
+        "Máquina de lavar, chuveiro externo e água quente",
+        "Estacionamento gratuito"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: cozinha com fogão, bancada e armários; dois banheiros.",
+        "Comodidades: fogão, forno, refrigerador, utensílios, água quente; cozinha marcada indisponível.",
+        "Comodidades: estacionamento gratuito no local."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 8,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Quintal cercado e arborizado, varanda com mesa grande e churrasqueira oferecem lazer e refeições em ambiente privativo e parcialmente coberto. A sala parece pouco equipada para oito sentados, mas a área externa tem boa utilidade inclusive em chuva moderada.",
+      "pontos_positivos": [
+        "Quintal privativo arborizado",
+        "Mesa externa grande sob cobertura",
+        "Churrasqueira",
+        "Varanda e TV"
+      ],
+      "pontos_negativos": [
+        "Sala interna com poucos assentos visíveis"
+      ],
+      "evidencias": [
+        "Galeria: mesa de madeira longa com bancos sob varanda, gramado e árvores.",
+        "Comodidades: churrasqueira, área de jantar externa, quintal cercado e privativo.",
+        "Comentários: privacidade e área verde elogiadas, inclusive em dias quentes."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Revestimentos, camas e espaços externos aparentam cuidado, sem deterioração importante visível. Há relato específico de limpeza e cheiro agradável e indicador de limpeza consistente, embora a galeria reduzida limite inspeção fina.",
+      "pontos_positivos": [
+        "Limpeza elogiada explicitamente",
+        "Áreas externas aparentemente cuidadas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: pisos, banheiros e gramado em estado aparente satisfatório.",
+        "Comentário de janeiro de 2026: tudo limpo e cheiroso.",
+        "Texto complementar: limpeza 5/5 em sete avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Hóspedes confirmam repetidamente que a casa corresponde ao anúncio, com resposta rápida e check-in tranquilo. A lista de comodidades conflita com as fotos da cozinha; parece uma inconsistência de cadastro ou extração, não engano comprovado, mas deve ser esclarecida.",
+      "pontos_positivos": [
+        "Correspondência com o anúncio relatada",
+        "Check-in e atendimento elogiados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentários de janeiro e fevereiro de 2026 confirmam exatidão e atendimento.",
+        "Sete avaliações capturadas.",
+        "Galeria e lista de cozinha apresentam inconsistência."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala",
+      "Cozinha",
+      "Jantar",
+      "Três dormitórios",
+      "Dois banheiros",
+      "Varanda",
+      "Quintal",
+      "Acesso de veículos"
+    ],
+    "observacoes": [
+      "Mesa externa longa sob cobertura e vegetação oferecem espaço para convivência.",
+      "Cozinha aparece equipada apesar de indisponibilidade na lista; fotos mostram dois banheiros."
+    ],
+    "limitacoes": [
+      "Baixa resolução e ausência de distribuição textual de camas; não permite confirmar número de vagas ou climatização dos quartos."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa de praia com boa combinação de áreas verdes, varanda e rotina acessível.",
+    "experiencia_esperada": "O grupo pode cozinhar, reunir-se ao ar livre e caminhar até a praia; confirmar acesso à cozinha, camas e estacionamento antes da reserva.",
+    "principais_pontos_positivos": [
+      "Quintal privativo arborizado",
+      "Varanda e churrasqueira",
+      "Dois banheiros",
+      "Comércio próximo"
+    ],
+    "principais_pontos_negativos": [
+      "Sala com assentos limitados",
+      "Praia exige caminhada"
+    ],
+    "diferenciais": [
+      "Sombra natural e privacidade relatada"
+    ],
+    "divergencias": [
+      "Capacidade normalizada de oito versus dez no cabeçalho; ambos permitem oito.",
+      "Cozinha marcada indisponível, mas fotos e equipamentos anunciados mostram espaço de preparo; confirmar acesso."
+    ],
+    "pendencias": [
+      "Confirmar distribuição de camas, quartos climatizados, uso da cozinha e estacionamento para dois carros."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

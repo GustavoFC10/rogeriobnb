@@ -1,0 +1,182 @@
+{
+  "airbnb_id": "1471648163564562094",
+  "titulo": "Sitio Poço Bonito",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Total de R$ 2.425,00 exibido para oito hóspedes e três noites (06 a 09/02/2027), botão Reservar habilitado na captura; abaixo do teto de R$ 3.600.",
+      "O valor é identificado como total do anúncio; não há cobrança obrigatória adicional quantificada na captura. A composição das taxas não foi discriminada.",
+      "Cabeçalho permite dez hóspedes, oferta para oito.",
+      "Estacionamento gratuito no local; número de vagas não informado.",
+      "Check-in após 16h e checkout antes de 18h: entrada mais tardia no primeiro dia e permanência possível até o fim da tarde no último.",
+      "Cancelamento gratuito antes de 05/02; parcial antes do check-in em 06/02."
+    ],
+    "pendencias": [
+      "Confirmar configuração dos leitos e capacidade prática de estacionamento.",
+      "Conferir total e eventuais taxas no fechamento da reserva, disponibilidade atual e regras integrais não capturadas."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2425,
+    "por_pessoa_brl": 303.13,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A localização rural perto de Alexandra, com acesso pela PR-508, permite planejar saídas de carro, mas o trecho com ponte e duas porteiras adiciona etapas ao deslocamento. O acesso à praia consta entre comodidades, sem distância ou percurso definido; abastecimento também não está caracterizado.",
+      "pontos_positivos": [
+        "Via principal e referência de entrada descritas",
+        "Entorno natural para descanso"
+      ],
+      "pontos_negativos": [
+        "Acesso rural com ponte e duas porteiras; provável dependência de carro"
+      ],
+      "evidencias": [
+        "Texto complementar: entrada pela PR-508 junto ao posto Alexandra, após ponte e duas porteiras.",
+        "Comodidades: acesso à praia sem distância.",
+        "Galeria: imagem de rodovia e terreno rural."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 4,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Dois quartos mostram camas de casal e janelas; a configuração documentada atende apenas parte do grupo. Há cortinas blackout e cobertores extras anunciados, mas não ar-condicionado. A lotação de oito requer esclarecimento dos demais leitos e da ventilação, sendo plausíveis concessões relevantes de privacidade ou improvisação.",
+      "pontos_positivos": [
+        "Dois quartos com camas de casal visíveis",
+        "Cortinas blackout e cobertores extras anunciados"
+      ],
+      "pontos_negativos": [
+        "Capacidade de dormir documentada inferior à necessária; possível concentração ou improvisação",
+        "Ar-condicionado não oferecido"
+      ],
+      "evidencias": [
+        "Galeria: quartos 1 e 2 com camas de casal; madeira e janelas.",
+        "Texto complementar: dez hóspedes, dois quartos, uma cama detalhada.",
+        "Comodidades: cobertores extras e blackout, ar-condicionado indisponível."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Dois banheiros completos e lavabo favorecem o uso por oito. O anúncio lista cozinha com fogão, forno, geladeira e freezer, água quente, lavanderia e Wi-Fi. A cozinha não é mostrada de modo suficiente para julgar o preparo coletivo, e a casa elevada pode exigir escadas; o estacionamento é anunciado, sem capacidade indicada.",
+      "pontos_positivos": [
+        "Dois banheiros e lavabo; água quente anunciada",
+        "Cozinha equipada, Wi-Fi, lavadora e estacionamento gratuito"
+      ],
+      "pontos_negativos": [
+        "Acesso à casa elevada pode envolver degraus"
+      ],
+      "evidencias": [
+        "Galeria: dois espaços de banho e lavabo, casa elevada.",
+        "Comodidades: água quente, fogão, forno, freezer, geladeira, máquina de lavar e Wi-Fi.",
+        "Texto complementar: 2,5 banheiros."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O salão rústico coberto com mesa longa e bancos oferece espaço real de reunião para refeições e conversa. A propriedade verde e a varanda ampliam a permanência, com rede, lareira externa e acesso à água anunciados. A ausência de TV não é central nesse cenário, mas o uso exclusivo e seguro das áreas aquáticas e a configuração exata do lazer precisam ser esclarecidos.",
+      "pontos_positivos": [
+        "Salão amplo com mesa longa e bancos",
+        "Varanda e entorno verde; rede e lareira externa anunciadas",
+        "Acesso à água anunciado"
+      ],
+      "pontos_negativos": [
+        "Alternativas de entretenimento interno mais simples, sem TV"
+      ],
+      "evidencias": [
+        "Galeria: salão de madeira com mesa comprida e bancos; varanda, terreno e imagens de água entre pedras.",
+        "Comodidades: rede, lareira externa, área de jantar externa, acesso ao lago; TV indisponível."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O ambiente rústico tem madeira aparente e acabamentos básicos, que por si não indicam má conservação. Os chuveiros e lavabo parecem utilizáveis, embora haja marcas e irregularidades em revestimentos e madeira. Não há comprovação de problemas graves ou de higiene efetiva.",
+      "pontos_positivos": [
+        "Ambientes aparentemente funcionais e cama arrumada"
+      ],
+      "pontos_negativos": [
+        "Desgaste localizado e acabamento irregular visíveis"
+      ],
+      "evidencias": [
+        "Galeria: paredes de madeira, áreas de banho revestidas, lavabo com bancada simples.",
+        "Texto complementar: sem avaliações desta unidade."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "As instruções de chegada e a proposta rural são específicas e compatíveis com as imagens. Contudo, faltam detalhes sobre leitos para a capacidade anunciada e sobre a natureza do acesso à praia e das vistas marítimas listadas. A taxa de resposta de 73% é uma ressalva objetiva de comunicação; não há histórico de entrega desta unidade.",
+      "pontos_positivos": [
+        "Orientações de entrada específicas",
+        "Proposta rural coerente com fotos"
+      ],
+      "pontos_negativos": [
+        "Distribuição de leitos e acesso marítimo pouco esclarecidos",
+        "Taxa de resposta de 73%"
+      ],
+      "evidencias": [
+        "Texto complementar: instruções pela PR-508; dez hóspedes, dois quartos, uma cama.",
+        "Comodidades: vistas de oceano, mar, porto e praia, acesso à praia e lago.",
+        "Perfil: um ano hospedando, 73% de resposta, poucas horas; sem avaliações."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Salão de jantar e estar",
+      "Dois quartos",
+      "Dois banheiros completos",
+      "Lavabo",
+      "Varanda e terreno",
+      "Imagens de água e estrada"
+    ],
+    "observacoes": [
+      "Mesa comprida e bancos em salão coberto com estrutura de madeira aparente.",
+      "Dois quartos fotografados com camas de casal.",
+      "Dois espaços de chuveiro e lavabo; casa elevada em terreno verde."
+    ],
+    "limitacoes": [
+      "Cozinha não aparece claramente.",
+      "As imagens de água não estabelecem se todas as áreas são exclusivas ou dentro do terreno.",
+      "Resolução limita inspeção fina e não comprova os demais leitos."
+    ]
+  },
+  "parecer": {
+    "resumo": "Sítio rústico com bom potencial de convivência e infraestrutura doméstica anunciada, mas acomodação incompletamente documentada.",
+    "experiencia_esperada": "A experiência tende a favorecer refeições coletivas em salão coberto e descanso em meio ao verde. Para conciliar com praia e repouso dos oito, é necessário esclarecer os leitos, deslocamentos e acesso à água.",
+    "principais_pontos_positivos": [
+      "Salão coberto e mesa longa",
+      "Dois banheiros e lavabo",
+      "Recursos de cozinha e lavanderia anunciados"
+    ],
+    "principais_pontos_negativos": [
+      "Acesso rural",
+      "Leitos insuficientemente documentados",
+      "Sem ar-condicionado"
+    ],
+    "diferenciais": [
+      "Ambiente rústico em terreno natural com áreas cobertas"
+    ],
+    "divergencias": [
+      "Cabeçalho detalha uma cama, mas a galeria mostra duas camas de casal; não explica a lotação de dez.",
+      "Vistas e acesso marítimos listados sem confirmação visual ou distância; não é possível determinar se há erro de descrição."
+    ],
+    "pendencias": [
+      "Confirmar distribuição de leitos, ventilação, equipamentos da cozinha, duas vagas, praia marítima e limites de uso das áreas aquáticas."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

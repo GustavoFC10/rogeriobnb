@@ -1,0 +1,182 @@
+{
+  "airbnb_id": "1590828160137869901",
+  "titulo": "Sítio para Temporada",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Total exibido de R$ 2.700,00 para oito hóspedes e três noites (06 a 09/02/2027), abaixo do teto de R$ 3.600; botão Reservar exibido na captura.",
+      "Capacidade anunciada de dez e campo normalizado de oito: ambos permitem oito.",
+      "Estacionamento gratuito e amplo declarado, favorável aos dois carros; número formal de vagas não informado.",
+      "Check-in após 15h; cancelamento gratuito antes de 5/2, com reembolso parcial antes do check-in depois desse prazo.",
+      "Não há valores adicionais obrigatórios identificados na captura; o detalhamento de taxas não foi disponibilizado."
+    ],
+    "pendencias": [
+      "Confirmar configuração do pernoite dos oito, checkout e regras completas."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2700,
+    "por_pessoa_brl": 337.5,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A praia a 20 minutos e o centro histórico a 10 minutos permitem combinar praia e passeio, mas sugerem deslocamentos planejados de carro, menos convenientes para retornos frequentes. Não há informação sobre o percurso, comércio ou distância efetiva.",
+      "pontos_positivos": [
+        "Centro histórico relativamente próximo segundo anúncio",
+        "Praia acessível em deslocamento declarado de 20 minutos"
+      ],
+      "pontos_negativos": [
+        "Provável dependência de carro nas idas à praia"
+      ],
+      "evidencias": [
+        "Descrição integral: 20 minutos da praia e 10 minutos do centro histórico; meio de transporte não explicitado.",
+        "Texto complementar: São Francisco do Sul, SC."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 3.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O sítio tem perfil de salão de eventos com pernoite: um único quarto e três camas para oito implicam concentração de pessoas e provável necessidade de arranjos adicionais. A oferta de barracas não equivale a dormitórios confortáveis; não se conhece o arranjo efetivo nem o conforto térmico, e não há ar-condicionado anunciado.",
+      "pontos_positivos": [
+        "Pernoite previsto na descrição"
+      ],
+      "pontos_negativos": [
+        "Um quarto para oito pessoas",
+        "Provável necessidade de acomodação complementar",
+        "Ar-condicionado não oferecido"
+      ],
+      "evidencias": [
+        "Texto complementar: 10 hóspedes, 1 quarto e 3 camas.",
+        "Descrição: opção de pernoite e espaço para barracas.",
+        "Galeria: salão e áreas sociais, sem imagens claras do dormitório.",
+        "Comodidades indisponíveis: ar-condicionado."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha tem bancadas extensas, duas cubas aparentes e fogão, favorecendo preparo coletivo; três banheiros declarados reduzem filas. Espaço amplo para carros e Wi-Fi ajudam a rotina, mas água quente não é oferecida e faltam detalhes dos banheiros e equipamentos de armazenamento de alimentos.",
+      "pontos_positivos": [
+        "Cozinha espaçosa com boas superfícies",
+        "Três banheiros declarados",
+        "Estacionamento amplo e Wi-Fi"
+      ],
+      "pontos_negativos": [
+        "Água quente e itens básicos listados como não oferecidos"
+      ],
+      "evidencias": [
+        "Galeria: cozinha em L com bancadas, cubas e fogão.",
+        "Texto complementar: três banheiros, estacionamento gratuito, Wi-Fi e água quente indisponível.",
+        "Descrição: amplo espaço para estacionamento."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O salão coberto com mesas e bancos compridos comporta refeições e atividades dos oito, inclusive quando chove; o gramado amplo e a churrasqueira oferecem alternativas ao ambiente interno. A ambientação é mais de espaço de eventos do que de sala de descanso, mas a versatilidade é muito favorável ao grupo.",
+      "pontos_positivos": [
+        "Salão amplo e protegido",
+        "Mesas e bancos coletivos",
+        "Gramado, churrasqueira e acesso ao lago anunciado"
+      ],
+      "pontos_negativos": [
+        "Poucos assentos estofados visíveis para relaxamento prolongado"
+      ],
+      "evidencias": [
+        "Galeria: salão comprido com mesas, bancos, sofá, ventiladores e gramado.",
+        "Descrição e destaques: espaço exclusivo para eventos, churrasqueira e acesso ao lago."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Pisos, mesas e bancadas parecem em condições funcionais, com acabamento rústico sem sinais inequívocos de dano grave nas vistas disponíveis. A falta de imagens de quartos e sanitários impede sustentar uma avaliação mais completa de higiene.",
+      "pontos_positivos": [
+        "Áreas sociais aparentemente organizadas",
+        "Pisos e bancadas visualmente íntegros"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: salão, cozinha e área externa.",
+        "Texto complementar: imóvel sem avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A proposta de sítio para eventos está coerente com o salão e terreno fotografados, mas a descrição de pernoite confortável não é acompanhada de imagens ou distribuição de camas suficiente para esclarecê-lo. O prazo declarado de resposta de vários dias é uma ressalva concreta para resolver dúvidas ou imprevistos.",
+      "pontos_positivos": [
+        "Descrição identifica claramente o perfil do espaço",
+        "Fotos corroboram salão e cozinha"
+      ],
+      "pontos_negativos": [
+        "Resposta em alguns dias ou mais",
+        "Transparência limitada sobre o arranjo de pernoite"
+      ],
+      "evidencias": [
+        "Texto complementar: sem avaliações, anfitriã responde em alguns dias ou mais.",
+        "Descrição: pernoite confortável e espaço para barracas.",
+        "Galeria: foco em áreas sociais, sem cobertura clara de dormitórios."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Salão coberto",
+      "Área de jantar",
+      "Cozinha",
+      "Churrasqueira",
+      "Gramado",
+      "Área infantil"
+    ],
+    "observacoes": [
+      "Mesas e bancos grandes favorecem refeições coletivas.",
+      "Espaço coberto extenso e gramado dão alternativas de permanência.",
+      "Cozinha com bancadas amplas e instalações aparentes sob as pias."
+    ],
+    "limitacoes": [
+      "Dormitório e banheiros não são demonstrados claramente.",
+      "Acesso ao lago não identificável nas fotos.",
+      "A captura de vídeo é estática; não permite inspeção adicional."
+    ]
+  },
+  "parecer": {
+    "resumo": "Sítio com vocação para convivência em grupo e pernoite pouco esclarecido.",
+    "experiencia_esperada": "Refeições coletivas e permanência no salão ou gramado seriam fáceis; praia exige deslocamento e o descanso dos oito depende de esclarecer a configuração noturna.",
+    "principais_pontos_positivos": [
+      "Salão coberto amplo",
+      "Três banheiros declarados",
+      "Espaço externo e cozinha ampla"
+    ],
+    "principais_pontos_negativos": [
+      "Privacidade noturna limitada",
+      "Deslocamento à praia",
+      "Água quente não oferecida"
+    ],
+    "diferenciais": [
+      "Grande salão utilizável em chuva",
+      "Acesso a lago anunciado"
+    ],
+    "divergencias": [
+      "Campo normalizado indica oito hóspedes, enquanto texto da página e destaque indicam dez; ambos permitem oito."
+    ],
+    "pendencias": [
+      "Distribuição real de camas e colchões; condições dos banheiros e água quente",
+      "Confirmar acesso ao lago e uso exclusivo das áreas",
+      "Trajeto à praia, comércio e resposta do anfitrião"
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

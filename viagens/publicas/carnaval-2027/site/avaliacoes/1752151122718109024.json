@@ -1,0 +1,175 @@
+{
+  "airbnb_id": "1752151122718109024",
+  "titulo": "Casa próximo da praia Tradução ativada",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Oferta com botão de reserva exibido na captura para 8 hóspedes, de 06/02/2027 a 09/02/2027 (3 noites), com total anunciado de R$ 2135.00, dentro do teto de R$ 3.600.",
+      "Capacidade anunciada de 8 hóspedes.",
+      "Estacionamento gratuito no local, sem número de vagas.",
+      "Check-in depois das 15:00; checkout não capturado.",
+      "Cancelamento gratuito antes de 07/01/2027; reembolso parcial se cancelado antes de 30/01.",
+      "Área externa compartilhada declarada; sem incompatibilidade comprovada com convivência normal."
+    ],
+    "pendencias": [
+      "Confirmar composição do total e eventual existência de taxas obrigatórias adicionais: o detalhamento não foi capturado e o campo de inclusão de taxas está indefinido.",
+      "Reconfirmar disponibilidade antes de reservar e consultar as regras integrais não capturadas.",
+      "Confirmar duas vagas, checkout e condições de uso da área externa compartilhada."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2135,
+    "por_pessoa_brl": 266.88,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A praia mais próxima é indicada a aproximadamente meia hora a pé, uma concessão significativa para idas e voltas com itens de praia. Os dois carros tornam a rotina viável, mas a distância tende a incentivar deslocamentos motorizados. O anúncio menciona comércio na região sem informar distâncias ou trajetos.",
+      "pontos_positivos": [
+        "Praia Brava de Caiobá identificada como próxima",
+        "Comércio regional mencionado"
+      ],
+      "pontos_negativos": [
+        "Cerca de meia hora de caminhada até a praia segundo destaque; dependência de carro provável para deslocamentos frequentes"
+      ],
+      "evidencias": [
+        "Texto complementar e destaque: Matinhos, meia hora a pé da Praia Brava de Caiobá",
+        "Descrição: região para aproveitar praias e comércio"
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Dois quartos e sete camas anunciadas tornam plausível acomodar oito pessoas, com concentração em poucos dormitórios. A ausência declarada de ar-condicionado não basta para concluir desconforto, pois ventilação e distribuição não podem ser avaliadas nas imagens legíveis. Não se confirma se há necessidade de ocupar a sala para dormir.",
+      "pontos_positivos": [
+        "Sete camas anunciadas",
+        "Dois quartos em casa independente declarada"
+      ],
+      "pontos_negativos": [
+        "Concentração de hóspedes em dois quartos"
+      ],
+      "evidencias": [
+        "Texto complementar: 8 hóspedes, 2 quartos, 7 camas",
+        "Descrição: casas independentes",
+        "Comodidades: ar-condicionado não oferecido",
+        "Galeria: prévias muito degradadas, sem identificação segura da configuração de camas"
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Cozinha, refrigerador, água quente, máquina de lavar e Wi-Fi anunciados compõem uma base funcional. Há um banheiro para oito, com provável fila em horários de retorno da praia. A imagem parcialmente recuperável sugere bancada, mas não permite verificar fogão, utensílios ou superfícies úteis. Estacionamento é anunciado sem capacidade para dois carros.",
+      "pontos_positivos": [
+        "Cozinha e refrigerador anunciados",
+        "Água quente, máquina de lavar e Wi-Fi",
+        "Estacionamento gratuito anunciado"
+      ],
+      "pontos_negativos": [
+        "Um banheiro para oito",
+        "Itens básicos não oferecidos"
+      ],
+      "evidencias": [
+        "Comodidades: cozinha, refrigerador, máquina de lavar, água quente, Wi-Fi, estacionamento; itens básicos indisponíveis",
+        "Capacidade: 1 banheiro",
+        "Galeria: prévia de bancada e pequenos aparelhos sem detalhamento suficiente"
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O espaço externo compartilhado é descrito como lugar para descanso e conversa, uma alternativa útil, mas com menor autonomia de uso que uma área exclusiva. TV e pequenas prévias de sala e mesa dão alguma sustentação à convivência interna. A capacidade de reunir oito, cobertura e conforto da área social não podem ser determinados.",
+      "pontos_positivos": [
+        "Área externa para relaxar declarada",
+        "TV anunciada",
+        "Indícios visuais de área interna de estar e jantar"
+      ],
+      "pontos_negativos": [
+        "Espaço externo compartilhado com outras casas, limitando a autonomia do grupo"
+      ],
+      "evidencias": [
+        "Descrição integral: conjunto de casas independentes com espaço externo compartilhado",
+        "Comodidades: TV",
+        "Galeria: prévias com contraste recuperado de televisão, assento e mesa, insuficientes para avaliar capacidade"
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "Não há relato de limpeza ou manutenção e a captura esmaecida não permite inspecionar superfícies, tecidos, instalações ou sinais de desgaste com segurança. Não há base mínima para uma nota de conservação.",
+      "pontos_positivos": [],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: anúncio sem avaliações",
+        "Galeria: prévias esmaecidas e página majoritariamente em branco, mesmo após ajuste de contraste"
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O anúncio explicita o compartilhamento da área externa, o que é positivo para transparência, e informa resposta em até uma hora com taxa de 100%. Não há histórico de entrega desta casa; existe uma avaliação de outra acomodação do anfitrião, sem conteúdo que permita atribuir falhas a este imóvel. A galeria defeituosa impede corroborar grande parte da descrição, sem constituir evidência de engano.",
+      "pontos_positivos": [
+        "Compartilhamento externo claramente informado",
+        "Taxa de resposta de 100% e prazo de até uma hora"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral: casas independentes, área externa compartilhada",
+        "Texto complementar: 2 anos de hospedagem, taxa de resposta 100%, até 1 hora; uma avaliação de outra acomodação com média 3,0, sem comentário capturado",
+        "Galeria: falha de carregamento"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Prévias de área de estar com TV",
+      "Prévias de mesa e assentos",
+      "Prévia de bancada com pequenos aparelhos"
+    ],
+    "observacoes": [
+      "A captura foi aberta e examinada; ajuste de contraste nas miniaturas superiores revelou apenas indícios de TV, assento, mesa e bancada.",
+      "As prévias não permitem avaliar distribuição, lotação, conservação nem confirmar os dormitórios."
+    ],
+    "limitacoes": [
+      "Grande parte da página está em branco e as miniaturas aparecem sob camada esmaecida; o JSON informa zero fotos capturadas no tour.",
+      "Não há base visual suficiente para avaliar conservação ou verificar banheiro, camas, estacionamento e área externa compartilhada.",
+      "A marca galeria_analisada indica inspeção efetiva da captura parcial, não uma galeria completa."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa independente dentro de um conjunto residencial com área externa compartilhada e recursos domésticos anunciados, mas evidência visual muito limitada.",
+    "experiencia_esperada": "Pode funcionar como base para praia e refeições, com deslocamentos mais longos e convivência externa compartilhada. A distribuição das camas, capacidade dos ambientes e conservação precisam ser verificadas antes de firmar uma expectativa.",
+    "principais_pontos_positivos": [
+      "Cozinha e lavanderia anunciadas",
+      "Estacionamento gratuito anunciado",
+      "Comunicação aparentemente rápida",
+      "Transparência sobre compartilhamento"
+    ],
+    "principais_pontos_negativos": [
+      "Um banheiro para oito",
+      "Praia a cerca de meia hora a pé",
+      "Menor autonomia na área externa compartilhada",
+      "Itens básicos não oferecidos"
+    ],
+    "diferenciais": [
+      "Área externa compartilhada declarada e disponibilidade de apoio doméstico"
+    ],
+    "divergencias": [],
+    "pendencias": [
+      "Obter galeria completa e confirmar conservação",
+      "Verificar camas, cozinha, assentos e condições térmicas",
+      "Confirmar duas vagas, regras do espaço compartilhado e horário de checkout"
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

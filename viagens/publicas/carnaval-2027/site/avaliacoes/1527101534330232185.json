@@ -1,0 +1,186 @@
+{
+  "airbnb_id": "1527101534330232185",
+  "titulo": "Casa para alugar",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Oferta capturada para oito hóspedes, de 06/02/2027 a 09/02/2027, com total exibido de R$ 2.400,00, dentro do teto de R$ 3.600; botão Reservar habilitado na captura.",
+      "Capacidade anunciada de oito hóspedes.",
+      "Estacionamento gratuito no local anunciado, quantidade de vagas não especificada.",
+      "Check-in após 10h e checkout antes de 17h.",
+      "Cancelamento gratuito antes de 05/02; reembolso parcial antes do check-in em 06/02."
+    ],
+    "pendencias": [
+      "Confirmar composição do total e eventual cobrança obrigatória adicional: detalhamento de taxas não capturado.",
+      "Confirmar disponibilidade atual e regras integrais antes de reservar.",
+      "Confirmar capacidade física de descanso de oito hóspedes, apesar da capacidade permitida anunciada.",
+      "Confirmar vagas para os dois carros."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2400,
+    "por_pessoa_brl": 300,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Comentários elogiam repetidamente a localização, e a praça indicada a dez minutos a pé sugere alguma conveniência para passeios. Entretanto, não há distância específica à praia nem comprovação dos serviços úteis para a rotina do grupo.",
+      "pontos_positivos": [
+        "Localização elogiada por diferentes hóspedes.",
+        "Praça São Francisco de Assis indicada a cerca de dez minutos a pé."
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: São Francisco do Sul, SC; destaque de caminhada até a praça.",
+        "Comentários de janeiro de 2026 e dezembro de 2025 elogiam a localização sem detalhar acesso à praia."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 4.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Há relatos favoráveis de conforto e climatização, e dois quartos visíveis. Entretanto, o arranjo explicitamente declarado de duas camas de casal atenderia quatro pessoas, exigindo acomodação suplementar para os demais. A legenda do segundo quarto sugere uma distribuição diferente, ainda não reconciliada. A nota provisória avalia o arranjo declarado, sem presumir inexistência de outros leitos.",
+      "pontos_positivos": [
+        "Dois quartos e ar-condicionado anunciado.",
+        "Relato de janeiro de 2026 elogia o conforto dos cômodos e funcionamento do ar-condicionado."
+      ],
+      "pontos_negativos": [
+        "A distribuição documentada de camas não sustenta oito lugares; provável necessidade de arranjo adicional se a listagem estiver correta."
+      ],
+      "evidencias": [
+        "Capacidade: oito hóspedes, dois quartos e duas camas de casal.",
+        "Galeria: quarto 1 com cama e quarto 2 com legenda de duas camas de casal; não se veem todas simultaneamente.",
+        "Comentário de janeiro de 2026: ar-condicionado funcionando muito bem."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Dois banheiros, cozinha com bancada e lavanderia favorecem a rotina. Entretanto, o relato mais recente informa falha nas duas geladeiras com perda de alimentos, especialmente relevante para oito pessoas que cozinham. Outro relato documenta interrupção de água na cidade, mitigada pela anfitriã. Sem confirmação de correção, há risco prático relevante.",
+      "pontos_positivos": [
+        "Dois banheiros visíveis e água quente anunciada.",
+        "Cozinha com bancada, micro-ondas, máquina de lavar e varal anunciados.",
+        "Estacionamento gratuito no local."
+      ],
+      "pontos_negativos": [
+        "Relato de março de 2026: duas geladeiras sem refrigeração adequada, com alimentos estragados.",
+        "Relato de janeiro de 2026: interrupção de água na cidade durante cinco dias; anfitriã forneceu reserva de água.",
+        "Wi-Fi não oferecido."
+      ],
+      "evidencias": [
+        "Galeria: cozinha, bancada e dois banheiros.",
+        "Comodidades: estacionamento, lavanderia, micro-ondas, água quente; sem Wi-Fi.",
+        "Comentários de março e janeiro de 2026 sobre refrigeração e abastecimento."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A piscina de bom tamanho aparente, churrasqueira com balcão e área coberta com bilhar formam conjunto versátil para passar tempo na casa, inclusive em chuva. O acesso à piscina merece atenção por relato de acidente ao sair dela; assentos para oito e exclusividade não estão confirmados.",
+      "pontos_positivos": [
+        "Piscina ampla aparente, churrasqueira e área de apoio coberta.",
+        "Mesa de bilhar e TV anunciadas; bilhar visível.",
+        "Hóspedes elogiaram o espaço e a piscina."
+      ],
+      "pontos_negativos": [
+        "Relato de março de 2026 descreve acesso ruim à piscina e acidente ao sair dela."
+      ],
+      "evidencias": [
+        "Galeria: piscina ampla, varanda coberta, mesa de bilhar e churrasqueira de alvenaria com balcão.",
+        "Comentários de fevereiro e janeiro de 2026 elogiam piscina e espaço.",
+        "Comentário de março de 2026 relata dificuldade de acesso e acidente."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os revestimentos e móveis visíveis parecem geralmente em condição utilizável, e uma avaliação de janeiro elogia a limpeza. Porém o relato mais recente descreve sujeira significativa na chegada. A experiência de higiene foi inconsistente nas evidências e não há confirmação posterior de resolução.",
+      "pontos_positivos": [
+        "Fotos mostram banheiros revestidos e áreas principais aparentemente organizadas.",
+        "Comentário de janeiro de 2026 descreve casa bem limpa."
+      ],
+      "pontos_negativos": [
+        "Comentário de março de 2026 relata casa muito suja na chegada."
+      ],
+      "evidencias": [
+        "Galeria: cozinha, banheiros, quartos e piscina.",
+        "Comentários de janeiro e março de 2026 apresentam experiências de limpeza opostas."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O atendimento recebe elogios concretos e a anfitriã demonstrou iniciativa diante da falta de água, com entrega de reserva e galões. Há uma experiência recente muito insatisfatória, mas sem evidência distinta de promessa enganosa ou descumprimento deliberado. A descrição é breve e não esclarece a distribuição de camas.",
+      "pontos_positivos": [
+        "Diversos relatos de atendimento atencioso.",
+        "Apoio concreto durante interrupção de água.",
+        "Resposta anunciada em até uma hora."
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentários de dezembro de 2025 e janeiro de 2026 sobre atendimento e ajuda.",
+        "Perfil: taxa de resposta de 90%, um ano de hospedagem.",
+        "Descrição integral genérica; configuração de camas não esclarecida."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Cozinha",
+      "Quarto 1",
+      "Quarto 2",
+      "Banheiro 1",
+      "Banheiro 2",
+      "Varanda coberta",
+      "Área de bilhar",
+      "Piscina",
+      "Churrasqueira"
+    ],
+    "observacoes": [
+      "Cozinha com bancada e área de churrasqueira de alvenaria.",
+      "Dois banheiros visíveis, com revestimento e box.",
+      "Piscina de porte relevante, junto a áreas cobertas.",
+      "Mesa de bilhar sob abrigo; possibilidade de lazer protegido do tempo."
+    ],
+    "limitacoes": [
+      "Não se vê a configuração completa de camas para oito; legenda do quarto 2 não permite confirmar o total de camas.",
+      "Fotos não permitem verificar funcionamento de geladeiras, abastecimento, facilidade de saída da piscina, lotação de assentos ou estacionamento para dois veículos."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa com área de lazer ampla e boa estrutura de convivência, mas com riscos práticos documentados e acomodação de oito não esclarecida.",
+    "experiencia_esperada": "A piscina, o bilhar e a churrasqueira favorecem permanência prolongada. A experiência depende de confirmar refrigeração adequada, acesso seguro à piscina e lugares de dormir suficientes, além de verificar a limpeza na chegada.",
+    "principais_pontos_positivos": [
+      "Piscina, bilhar e churrasqueira",
+      "Dois banheiros",
+      "Atendimento elogiado e apoio diante da falta de água"
+    ],
+    "principais_pontos_negativos": [
+      "Falha de refrigeração relatada",
+      "Relato de sujeira na chegada",
+      "Dificuldade relatada de saída da piscina"
+    ],
+    "diferenciais": [
+      "Área coberta de lazer com bilhar e churrasqueira, complementando piscina"
+    ],
+    "divergencias": [
+      "Capacidade anunciada de oito, mas duas camas de casal no quadro de camas; legenda visual do quarto 2 indica duas camas, além da cama visível no quarto 1. Distribuição total não reconciliada."
+    ],
+    "pendencias": [
+      "Confirmar arranjo real de oito lugares de dormir e climatização dos quartos.",
+      "Confirmar funcionamento atual das geladeiras, reserva de água, manutenção e limpeza e acesso seguro à piscina.",
+      "Confirmar dois carros, distância à praia, enxoval e regras de uso das áreas sociais."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

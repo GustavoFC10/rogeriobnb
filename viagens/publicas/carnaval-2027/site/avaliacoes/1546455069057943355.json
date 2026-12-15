@@ -1,0 +1,178 @@
+{
+  "airbnb_id": "1546455069057943355",
+  "titulo": "Casa",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Texto complementar: oferta para oito hóspedes de 06/02 a 09/02/2027, três noites, total exibido de R$ 1800.00, abaixo de R$ 3.600; botão Reservar habilitado na captura.",
+      "Não há taxa adicional quantificada na captura. O total exibido é específico da consulta, mas sua composição não foi capturada.",
+      "Garagem e estacionamento gratuito anunciados; confirmar espaço efetivo para dois carros.",
+      "Check-in após 15h; checkout não capturado. Mínimo de sete noites indicado exclusivamente para Natal e Ano Novo, não para Carnaval.",
+      "Cancelamento gratuito antes de 05/02; reembolso parcial se cancelado antes do check-in em 06/02."
+    ],
+    "pendencias": [
+      "Confirmar inclusão de todas as taxas obrigatórias no total exibido; detalhamento e inclusão não capturados.",
+      "Confirmar regras integrais e disponibilidade no momento da reserva.",
+      "Garagem e estacionamento gratuito anunciados; confirmar espaço efetivo para dois carros."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1800,
+    "por_pessoa_brl": 225,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "O texto identifica São Francisco do Sul e anuncia acesso à praia, mas não indica praia específica, percurso, distância ou serviços próximos. Não há base para julgar a conveniência real das idas e voltas.",
+      "pontos_positivos": [
+        "Acesso à praia anunciado"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: São Francisco do Sul, SC; localização exata após reserva.",
+        "Comodidades: acesso à praia."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 4.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A oferta de oito hóspedes contrasta com apenas duas camas declaradas e uma galeria que inclui cama de casal, outros leitos simples e sofá mostrado como quarto 2. Há provável dependência de leitos auxiliares ou sala; a distribuição integral e a adequação do leito infantil não estão claras.",
+      "pontos_positivos": [
+        "Ar-condicionado anunciado",
+        "Leitos de casal e auxiliares visíveis"
+      ],
+      "pontos_negativos": [
+        "Possível transformação da sala em dormitório",
+        "Necessidade de arranjo auxiliar para o grupo"
+      ],
+      "evidencias": [
+        "Texto complementar: dois quartos, duas camas, oito hóspedes.",
+        "Galeria: quarto 1 com camas e banco/leito estreito, quarto 2 mostra sofá da sala; foto adicional de cama infantil.",
+        "Descrição: trazer travesseiros e objetos pessoais."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha planejada com fogão, refrigerador e bancadas, a lavanderia e a garagem favorecem a rotina. Um único banheiro cria fila para oito, especialmente após praia, e água quente não é oferecida segundo a captura.",
+      "pontos_positivos": [
+        "Cozinha organizada e equipada",
+        "Máquina de lavar e tanque",
+        "Garagem e Wi-Fi anunciados"
+      ],
+      "pontos_negativos": [
+        "Um banheiro",
+        "Água quente indicada como indisponível"
+      ],
+      "evidencias": [
+        "Galeria: cozinha com armários e eletrodomésticos, banheiro com box, lavanderia, pátio coberto.",
+        "Comodidades: fogão a gás, geladeira, estacionamento gratuito e máquina de lavar."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A área externa parcialmente coberta e churrasqueira ampliam a permanência além da sala estreita com TV. A casa anuncia refeições externas, mas não mostra mesa e assentos suficientes para oito; o sofá possivelmente usado como leito restringe o convívio noturno.",
+      "pontos_positivos": [
+        "Área externa coberta",
+        "Churrasqueira e área de jantar externa anunciadas",
+        "Sala com TV"
+      ],
+      "pontos_negativos": [
+        "Sala estreita e assentos coletivos limitados nas fotos",
+        "Possível uso da sala para dormir"
+      ],
+      "evidencias": [
+        "Galeria: sofá, painel de TV, área externa pavimentada e churrasqueira de alvenaria.",
+        "Comodidades: área de jantar externa, churrasqueira."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Cozinha, sala, pisos e banheiro parecem cuidados e organizados. O mobiliário simples e colchões expostos não comprovam má conservação; o único comentário é favorável de forma genérica, não confirma limpeza específica.",
+      "pontos_positivos": [
+        "Ambientes internos aparentemente organizados",
+        "Revestimentos e instalações com aparência satisfatória"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: cozinha planejada, banheiro com box, área externa pavimentada.",
+        "Comentário de dezembro de 2025: Muito bom, recomendo."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O anúncio explicita estrutura, exigência de itens pessoais e regra de Natal/Ano Novo, e o anfitrião apresenta resposta rápida. O único relato recomenda a estadia, mas não detalha entrega; é preciso esclarecer o arranjo dos oito, pouco transparente nas imagens e na contagem de camas.",
+      "pontos_positivos": [
+        "Condições de itens pessoais explicitadas",
+        "Resposta de 100% em até uma hora",
+        "Relato favorável"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral: dois quartos, garagem, mínimo de sete noites apenas Natal e Ano Novo; trazer toalhas e travesseiros.",
+        "Texto complementar: uma avaliação positiva; resposta em até uma hora."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala",
+      "Cozinha",
+      "Quartos/leitos",
+      "Banheiro",
+      "Lavanderia",
+      "Pátio coberto",
+      "Churrasqueira"
+    ],
+    "observacoes": [
+      "Sala estreita com sofá e TV integrada à cozinha.",
+      "Cozinha planejada e lavanderia separada.",
+      "A seção quarto 2 mostra a sala; há cama infantil em foto adicional.",
+      "Pátio coberto tem circulação livre."
+    ],
+    "limitacoes": [
+      "Não permite distinguir todos os leitos e sua distribuição por quarto.",
+      "Área de refeições externa e vagas não plenamente demonstradas."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa com estrutura doméstica útil, churrasqueira e garagem, mas distribuição de descanso pouco esclarecida.",
+    "experiencia_esperada": "Cozinhar e lidar com roupas de praia tende a ser simples; a convivência pode se estender ao pátio, com gargalo de banheiro e possíveis improvisos para dormir.",
+    "principais_pontos_positivos": [
+      "Cozinha e lavanderia",
+      "Churrasqueira",
+      "Garagem declarada"
+    ],
+    "principais_pontos_negativos": [
+      "Um banheiro",
+      "Água quente não oferecida",
+      "Distribuição de leitos potencialmente improvisada"
+    ],
+    "diferenciais": [
+      "Área externa coberta e lavanderia"
+    ],
+    "divergencias": [
+      "Galeria intitulada quarto 2 mostra a sala; duas camas declaradas não esclarecem os oito lugares."
+    ],
+    "pendencias": [
+      "Confirmar percurso à praia e comércio.",
+      "Confirmar arranjo dos oito, localização do ar-condicionado, duas vagas e condições de banho.",
+      "Trazer itens pessoais conforme descrição."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

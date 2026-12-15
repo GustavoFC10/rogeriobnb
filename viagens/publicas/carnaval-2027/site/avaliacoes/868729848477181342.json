@@ -1,0 +1,191 @@
+{
+  "airbnb_id": "868729848477181342",
+  "titulo": "Casa confortável com piscina",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Oferta capturada para 8 hóspedes. 06/02/2027 a 09/02/2027. com botão Reservar e total de R$ 1.130,00,",
+      "Total exibido dentro do teto de R$ 3.600; não foram identificados valores obrigatórios adicionais na captura.",
+      "Cabeçalho da captura indica oito hóspedes e a capacidade estruturada indica dez; não há evidência de capacidade permitida inferior a oito.",
+      "Check-in após 14h e checkout antes das 12h. Cancelamento gratuito antes de 05/02/2027.",
+      "Estacionamento gratuito no local e na rua declarado, com garagem coberta visível."
+    ],
+    "pendencias": [
+      "Revalidar disponibilidade e total no fechamento; composição das taxas não detalhada.",
+      "Consultar regras integrais da casa, não capturadas.",
+      "Confirmar limite oficial de ocupação, distribuição de camas, duas vagas e se o endereço atende à região de interesse."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1130,
+    "por_pessoa_brl": 141.25,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 3.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O endereço divulgado é Joinville, sem praia específica ou trajeto costeiro informado. Para uma viagem centrada em praia, há uma concessão importante: não existe evidência de acesso costeiro imediato e é razoável prever deslocamentos de carro. Não se pode estimar distância ou duração.",
+      "pontos_positivos": [
+        "Cidade com possibilidades de passeios mencionadas no destaque"
+      ],
+      "pontos_negativos": [
+        "Provável dependência de carro para praia, inferência pela localização declarada"
+      ],
+      "evidencias": [
+        "Texto complementar: casa em Joinville, Santa Catarina",
+        "Destaque: festivais de herança alemã e trilhas da Mata Atlântica; sem praia identificada"
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três quartos favorecem a separação do grupo, mas apenas duas camas de casal são declaradas; o terceiro dormitório possui colchões extras e a sala um sofá. Para oito, é provável depender de acomodação improvisada e possivelmente da sala, conforme o tamanho dos colchões. Cortinas blackout e ventiladores ajudam, sem comprovação do conforto térmico.",
+      "pontos_positivos": [
+        "Três dormitórios",
+        "Cortinas blackout, roupas de cama e ventiladores portáteis declarados"
+      ],
+      "pontos_negativos": [
+        "Dois colchões extras e sofá integram distribuição anunciada",
+        "Hóspede considerou boas as acomodações para poucas pessoas"
+      ],
+      "evidencias": [
+        "Distribuição: duas camas de casal, dois colchões extras e sofá",
+        "Galeria: camas de casal e quartos mobiliados",
+        "Comentário de julho de 2023: boas acomodações para poucas pessoas"
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha e a lavanderia são bem equipadas no anúncio, com recursos para cozinhar refeições variadas. O banheiro único permanece gargalo comprovado por hóspede; o chuveiro externo ajuda nos retornos da piscina ou praia, mas não substitui um banheiro. A garagem ampla visível favorece os dois veículos, sem número formal de vagas.",
+      "pontos_positivos": [
+        "Cozinha equipada com forno, micro-ondas, utensílios e geladeira",
+        "Lavadora, água quente, chuveiro externo e Wi-Fi",
+        "Casa de um piso; estacionamento gratuito e área coberta visível"
+      ],
+      "pontos_negativos": [
+        "Um banheiro para oito, dificuldade confirmada em comentário"
+      ],
+      "evidencias": [
+        "Comodidades: cozinha, lavanderia, chuveiro externo e estacionamento",
+        "Galeria: cozinha com armários e garagem ampla",
+        "Comentário de julho de 2023: dificuldade de existir só um banheiro"
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Piscina, churrasqueira, espaço externo mobiliado, área coberta e hidromassagem criam opções relevantes de permanência. Há sala com sofás e mesa de jantar, mas a mesa interna é descrita para seis; os oito podem precisar distribuir assentos entre ambientes. Se o sofá for necessário para dormir, a sala fica menos disponível à noite, uma consequência distinta do conforto do leito.",
+      "pontos_positivos": [
+        "Piscina e quintal privativos declarados",
+        "Área coberta com churrasqueira e assentos",
+        "Hidromassagem, sala com sofás e TV",
+        "Refeições externas e alternativas abrigadas"
+      ],
+      "pontos_negativos": [
+        "Mesa interna para seis segundo destaque",
+        "Piscina visivelmente descoberta, ao contrário da classificação de piscina interna",
+        "Possível ocupação da sala como dormitório"
+      ],
+      "evidencias": [
+        "Galeria: piscina ao ar livre, mesas plásticas, área coberta, banheira de hidro e sofás",
+        "Descrição: acesso à casa toda, piscina externa e churrasqueira",
+        "Comodidades: piscina privativa classificada como interna, disponível 24h",
+        "Distribuição: sofá na sala"
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Ambientes mobiliados e piscina aparentemente utilizável indicam manutenção básica, com desgaste visível em superfícies externas e acabamentos. Não há relato específico de sujeira ou falha de manutenção; a antiguidade dos comentários e a resolução impedem avaliar a condição atual da piscina em detalhe.",
+      "pontos_positivos": [
+        "Ambientes mobiliados e piscina com água visualmente clara"
+      ],
+      "pontos_negativos": [
+        "Desgaste aparente em muros e revestimentos externos"
+      ],
+      "evidencias": [
+        "Galeria: muros junto à piscina, áreas cobertas, cozinha e banheiro",
+        "Comentários de julho de 2023 sem relato específico de higiene"
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A maior parte da estrutura anunciada aparece na galeria e um hóspede relata que a casa atendeu ao propósito. Há ressalvas concretas: resposta em alguns dias ou mais e classificação da piscina como interna, embora descrição e fotos mostrem exterior. Um comentário de três estrelas não explica o motivo, portanto não comprova falha específica.",
+      "pontos_positivos": [
+        "Galeria corrobora piscina, cozinha e espaços sociais",
+        "Relato de expectativas atendidas para uso como base"
+      ],
+      "pontos_negativos": [
+        "Tempo de resposta de dias ou mais",
+        "Classificação contraditória da piscina"
+      ],
+      "evidencias": [
+        "Texto complementar: responde em alguns dias ou mais; 2 avaliações",
+        "Comentário de julho de 2023: atendeu às expectativas como base; outro diz apenas “Prefiro não fazer”",
+        "Comodidades: piscina interna privativa; descrição e galeria: piscina externa"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Piscina externa",
+      "Área de refeições externa",
+      "Área coberta e churrasqueira",
+      "Hidromassagem",
+      "Cozinha e jantar",
+      "Sala",
+      "Dormitórios",
+      "Banheiro",
+      "Garagem coberta"
+    ],
+    "observacoes": [
+      "Piscina externa com mesas e cadeiras, integrada a área coberta.",
+      "Cozinha com armários e mesa; sala com mais de um sofá.",
+      "Dois dormitórios com camas de casal identificáveis; demais lugares de dormir não demonstrados.",
+      "Garagem coberta visualmente ampla."
+    ],
+    "limitacoes": [
+      "Mosaico sem legendas de ambientes e sem indexação de fotos no JSON; análise efetuada na imagem anexada.",
+      "Não é possível confirmar dimensões dos colchões extras, funcionamento da hidro e piscina, ou número de vagas."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa com recursos de lazer relevantes e áreas abrigadas para permanência, mas localização em Joinville e distribuição de camas exigem esclarecimento.",
+    "experiencia_esperada": "O grupo teria alternativas para passar parte considerável do dia no imóvel, inclusive piscina e churrasco, mas o roteiro de praia depende de deslocamentos ainda não caracterizados e o descanso coletivo pode exigir improvisação.",
+    "principais_pontos_positivos": [
+      "Piscina privativa declarada",
+      "Churrasqueira e área coberta",
+      "Cozinha equipada e lavanderia",
+      "Três quartos"
+    ],
+    "principais_pontos_negativos": [
+      "Acesso à praia não demonstrado",
+      "Apenas duas camas de casal declaradas, mais colchões e sofá",
+      "Um banheiro",
+      "Resposta lenta do anfitrião"
+    ],
+    "diferenciais": [
+      "Piscina, hidromassagem e ambientes externos de convivência"
+    ],
+    "divergencias": [
+      "Piscina denominada interna na lista, mas externa na descrição e imagens.",
+      "Capacidade estruturada de dez hóspedes versus cabeçalho de oito na captura; ambos comportam a consulta, mas confirmar limite oficial."
+    ],
+    "pendencias": [
+      "Confirmar localização e acesso efetivo à praia, adequação à região desejada, camas para oito, funcionamento e condições de uso da piscina e hidro, duas vagas."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

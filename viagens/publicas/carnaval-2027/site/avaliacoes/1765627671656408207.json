@@ -1,0 +1,181 @@
+{
+  "airbnb_id": "1765627671656408207",
+  "titulo": "Casa Jardim - Espaço para grupos",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Texto complementar anuncia capacidade de 15; consulta para oito hóspedes de 06 a 09/02/2027, oferta de R$ 1.341 e botão Reservar.",
+      "Cancelamento gratuito antes de 05/02 e parcial antes do check-in."
+    ],
+    "pendencias": [
+      "Estacionamento dos dois carros não informado. Confirmar horários, regras integrais e detalhamento de taxas; nenhum adicional obrigatório quantificado.",
+      "Confirmar se a localização urbana em Joinville atende ao roteiro de praia pretendido; sem incompatibilidade de reserva comprovada."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1341,
+    "por_pessoa_brl": 167.625,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 3.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Localização urbana em Joinville, com parque e atrações próximas, favorece atividades na cidade. Não há acesso à praia próximo documentado; para uma viagem prioritariamente de praia, a necessidade provável de deslocamentos adicionais é uma concessão relevante, sem estimar distâncias.",
+      "pontos_positivos": [
+        "Parque e pontos de interesse urbanos próximos declarados",
+        "Descrição indica acesso conveniente a serviços"
+      ],
+      "pontos_negativos": [
+        "Base urbana sem acesso imediato à praia demonstrado"
+      ],
+      "evidencias": [
+        "Texto complementar: Joinville, SC",
+        "Destaque: América, cerca de cinco minutos a pé do Parque das Águas, Galeria 33 nas proximidades"
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 3.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Há quatro quartos, mas apenas uma cama de solteiro e uma de casal declaradas; pelo menos cinco pessoas dependerão dos colchões extras se usadas as camas em sua capacidade convencional. Fotos mostram colchões no chão e um ambiente com fechamento por cortinas, comprometendo conforto e privacidade, ainda que sem exigir dormir na sala.",
+      "pontos_positivos": [
+        "Quatro ambientes declarados para dormir",
+        "Ventiladores portáteis anunciados"
+      ],
+      "pontos_negativos": [
+        "Maioria depende de colchões extras",
+        "Colchões no piso visíveis",
+        "Privacidade reduzida em ambiente com cortinas"
+      ],
+      "evidencias": [
+        "Distribuição declarada: 1 cama solteiro, 1 casal e 8 colchões extras em dois quartos",
+        "Galeria: quarto 3 com cortinas e leito; quarto 4 com colchões no piso",
+        "Comodidades: ventiladores portáteis"
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha com bancada em L, armários, fogão e conjunto de utensílios documentado permite preparar refeições do grupo; dois banheiros e água quente melhoram a rotina. Ausência de Wi-Fi é uma concessão, e vagas não foram documentadas.",
+      "pontos_positivos": [
+        "Cozinha bem equipada com superfícies de preparo",
+        "Dois banheiros e água quente",
+        "Varal para roupas de praia"
+      ],
+      "pontos_negativos": [
+        "Wi-Fi indisponível"
+      ],
+      "evidencias": [
+        "Galeria cozinha: armários, bancada em L, refrigerador e fogão",
+        "Comodidades: forno, micro-ondas, utensílios, água quente, varal; Wi-Fi indisponível",
+        "Capacidade: dois banheiros"
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Sala com vários sofás, mesa comprida integrada e varanda com rede oferecem alternativas funcionais para oito, inclusive sob chuva. Quintal privativo cercado amplia a permanência; não há TV, mas a distribuição favorece a conversa e refeições em grupo.",
+      "pontos_positivos": [
+        "Mesa para dez declarada e vários assentos visíveis",
+        "Sala com múltiplos sofás",
+        "Varanda coberta, rede e quintal privativo"
+      ],
+      "pontos_negativos": [
+        "TV indisponível"
+      ],
+      "evidencias": [
+        "Galeria sala e jantar: sofás e mesa comprida com várias cadeiras",
+        "Galeria exterior: varanda com rede e jardim",
+        "Comodidades: quintal privado cercado, rede; TV indisponível"
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Ambientes amplos com revestimentos simples e banheiros aparentemente funcionais. Alguns móveis estofados e acabamentos têm aparência de uso; há telhado exposto em parte dos ambientes, sem evidência suficiente de infiltração ou problema de higiene.",
+      "pontos_positivos": [
+        "Pisos revestidos e banheiros com box",
+        "Áreas comuns organizadas"
+      ],
+      "pontos_negativos": [
+        "Desgaste visual moderado em estofados e acabamentos"
+      ],
+      "evidencias": [
+        "Galeria sala: sofás de aspecto usado e cobertura aparente",
+        "Galeria banheiros: revestimentos e box",
+        "Texto complementar: sem avaliações do imóvel"
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O anúncio explicita colchões extras e as imagens corroboram a estrutura coletiva e cozinha. O anfitrião possui histórico favorável em outras acomodações, mas a taxa de resposta de 65% é uma ressalva concreta; não há comentários sobre esta casa.",
+      "pontos_positivos": [
+        "Distribuição de camas explicitada",
+        "42 avaliações em outras acomodações, média 4,81"
+      ],
+      "pontos_negativos": [
+        "Taxa de resposta de 65%"
+      ],
+      "evidencias": [
+        "Texto complementar: 42 avaliações de outras acomodações, média 4,81, três anos hospedando, taxa de resposta 65%",
+        "Distribuição de camas e galeria de dormitórios"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha",
+      "Jantar",
+      "Quatro quartos declarados",
+      "Dois banheiros",
+      "Varanda e jardim",
+      "Corredores"
+    ],
+    "observacoes": [
+      "Mesa longa e vários sofás favorecem uso coletivo.",
+      "Cozinha em L equipada.",
+      "Colchões diretamente no piso e ambiente com cortinas.",
+      "Varanda coberta com rede e jardim visível."
+    ],
+    "limitacoes": [
+      "Galeria não confirma vagas para carros, quantidade exata de colchões visíveis nem condições térmicas."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa coletiva urbana com boa área social e cozinha, mas descanso bastante improvisado para oito.",
+    "experiencia_esperada": "Funciona para cozinhar, conversar e relaxar no quintal, porém a proposta de praia exige logística adicional e parte expressiva do grupo dormirá em colchões extras.",
+    "principais_pontos_positivos": [
+      "Mesa coletiva",
+      "Varanda e quintal privativo",
+      "Cozinha equipada e dois banheiros"
+    ],
+    "principais_pontos_negativos": [
+      "Dependência majoritária de colchões extras",
+      "Privacidade reduzida em um ambiente",
+      "Localização urbana sem praia próxima demonstrada"
+    ],
+    "diferenciais": [
+      "Convivência ampla e jantar coletivo"
+    ],
+    "divergencias": [
+      "Cabeçalho anuncia 15 hóspedes; campo normalizado registra 8, correspondente à consulta."
+    ],
+    "pendencias": [
+      "Trajeto até praias desejadas",
+      "Estacionamento para dois carros",
+      "Horários e regras"
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

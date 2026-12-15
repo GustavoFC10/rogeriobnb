@@ -1,0 +1,173 @@
+{
+  "airbnb_id": "1830650432006951660",
+  "titulo": "Apartamento com vista para o mar",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Texto complementar: oferta para oito hóspedes de 06/02 a 09/02/2027, três noites, total exibido de R$ 1965.00, abaixo de R$ 3.600; botão Reservar habilitado na captura.",
+      "Não há taxa adicional quantificada na captura. O total exibido é específico da consulta, mas sua composição não foi capturada.",
+      "Estacionamento gratuito no local anunciado; confirmar número de vagas para dois carros.",
+      "Horários de entrada e saída não capturados.",
+      "Cancelamento gratuito antes de 05/02; reembolso parcial se cancelado antes do check-in em 06/02."
+    ],
+    "pendencias": [
+      "Confirmar inclusão de todas as taxas obrigatórias no total exibido; detalhamento e inclusão não capturados.",
+      "Confirmar regras integrais e disponibilidade no momento da reserva.",
+      "Estacionamento gratuito no local anunciado; confirmar número de vagas para dois carros."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1965,
+    "por_pessoa_brl": 245.63,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O anúncio indica orla e acesso à praia, e a vista pela varanda mostra mar ao fundo entre telhados, sustentando proximidade costeira. Isso favorece idas frequentes à praia, mas não há trajeto ou distância efetiva nem comércio próximo documentados.",
+      "pontos_positivos": [
+        "Acesso à praia e localização à beira da água anunciados",
+        "Vista costeira observável"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comodidades: na beira da água e acesso à praia.",
+        "Texto complementar: Pontal do Paraná, PR.",
+        "Galeria: vista da varanda com mar ao fundo."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Há dois quartos e quatro camas declaradas; fotos mostram camas de casal, leito tipo divã e colchões avulsos encostados à parede. A configuração pode acomodar o grupo, mas não confirma oito lugares confortáveis nem se todos permanecem nos quartos. Ventiladores visíveis oferecem algum apoio térmico.",
+      "pontos_positivos": [
+        "Camas de casal e leito auxiliar visíveis",
+        "Janelas, cortinas e ventiladores"
+      ],
+      "pontos_negativos": [
+        "Possível dependência de colchões avulsos",
+        "Privacidade limitada a dois quartos"
+      ],
+      "evidencias": [
+        "Texto complementar: oito hóspedes, dois quartos e quatro camas.",
+        "Galeria: camas de casal, divã e colchões verticais; ventiladores de mesa.",
+        "Comodidades: ar-condicionado não oferecido."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha anunciada tem geladeira, utensílios básicos e cafeteira, mas a galeria não permite verificar área de preparo ou fogão. Um banheiro é gargalo para oito, embora água quente e itens básicos estejam anunciados. Estacionamento gratuito e secadora ajudam, com número de vagas desconhecido.",
+      "pontos_positivos": [
+        "Água quente e itens básicos anunciados",
+        "Estacionamento gratuito, Wi-Fi e secadora",
+        "Cozinha com itens básicos declarados"
+      ],
+      "pontos_negativos": [
+        "Um único banheiro"
+      ],
+      "evidencias": [
+        "Comodidades: água quente, geladeira, itens básicos de cozinha, estacionamento gratuito e secadora.",
+        "Texto complementar: um banheiro.",
+        "Galeria: somente visão parcial da cozinha pela abertura."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A sala iluminada reúne sofá grande, poltrona, TV e mesa com cerca de seis cadeiras. O ambiente integrado e a abertura para varanda com vista do mar tornam a permanência agradável, apesar de não confirmar assentos simultâneos para oito à mesa ou estrutura de lazer externa.",
+      "pontos_positivos": [
+        "Sala de estar e jantar integrada e luminosa",
+        "Sofás e poltrona",
+        "Varanda com vista costeira"
+      ],
+      "pontos_negativos": [
+        "Mesa visível com aproximadamente seis cadeiras, podendo exigir adaptação para oito"
+      ],
+      "evidencias": [
+        "Galeria: sala com sofá grande, poltrona, TV, mesa de jantar e porta para varanda com vista."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A sala e os quartos parecem limpos e organizados, com pisos, paredes e roupas de cama em estado satisfatório. Há mobiliário mais antigo, sem defeito funcional evidente. A ausência de imagens do banheiro e cozinha limita a verificação de áreas críticas de higiene.",
+      "pontos_positivos": [
+        "Quartos e sala aparentemente cuidados",
+        "Roupas de cama visualmente organizadas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: ambientes limpos e organizados.",
+        "Galeria: camas arrumadas, paredes e pisos sem problemas claros; cozinha e banheiro não documentados integralmente."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A vista anunciada é sustentada pelas imagens, mas a comunicação apresenta ressalva concreta: taxa de resposta de 29% e demora de alguns dias ou mais. Isso pode dificultar esclarecimentos e coordenação, especialmente com detalhes de camas e acesso ainda pouco descritos. Não há evidência de reserva descumprida.",
+      "pontos_positivos": [
+        "Vista coerente com o anúncio",
+        "Comodidades básicas especificadas"
+      ],
+      "pontos_negativos": [
+        "Baixa taxa de resposta e prazo lento anunciado"
+      ],
+      "evidencias": [
+        "Texto complementar: taxa de resposta 29%, responde em alguns dias ou mais; anúncio novo sem avaliações.",
+        "Galeria: varanda com vista costeira."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar e jantar",
+      "Varanda",
+      "Dormitórios",
+      "Cozinha parcialmente visível"
+    ],
+    "observacoes": [
+      "Sala integrada com mesa, sofá e poltrona, iluminada por porta de vidro.",
+      "Vista de telhados e mar ao fundo.",
+      "Quartos com camas, divã, colchões avulsos e ventiladores."
+    ],
+    "limitacoes": [
+      "Galeria não apresenta banheiro, cozinha completa, estacionamento ou acesso ao apartamento.",
+      "Não é possível confirmar distribuição exata dos quatro leitos."
+    ]
+  },
+  "parecer": {
+    "resumo": "Apartamento costeiro agradável para permanência em sala, mas com logística de descanso e comunicação a esclarecer.",
+    "experiencia_esperada": "A vista e a área social integrada favorecem descanso e refeições; um banheiro e distribuição de leitos ainda incerta exigem planejamento.",
+    "principais_pontos_positivos": [
+      "Vista costeira e acesso à praia anunciado",
+      "Sala social agradável",
+      "Água quente e itens básicos anunciados"
+    ],
+    "principais_pontos_negativos": [
+      "Um banheiro",
+      "Resposta pouco frequente e lenta",
+      "Possível necessidade de colchões avulsos"
+    ],
+    "diferenciais": [
+      "Varanda com vista do mar"
+    ],
+    "divergencias": [],
+    "pendencias": [
+      "Confirmar percurso à praia, comércio, leitos e duas vagas.",
+      "Confirmar fogão, bancada e banheiro; horários de entrada e saída não capturados.",
+      "Sem avaliações de hóspedes."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

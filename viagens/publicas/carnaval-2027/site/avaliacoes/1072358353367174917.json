@@ -1,0 +1,169 @@
+{
+  "airbnb_id": "1072358353367174917",
+  "titulo": "Espaço com piscina para eventos",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "inelegivel",
+    "motivos": [
+      "A descrição informa expressamente que a oferta é apenas para eventos diurnos, das 10h às 22h, sem acomodação.",
+      "A hospedagem é uma opção separada a negociar; não integra a oferta capturada.",
+      "O quadro de reserva apresenta R$ 2.275 para as datas e oito pessoas, mas esse valor não é utilizável como total de hospedagem porque a descrição exclui acomodação."
+    ],
+    "pendencias": [
+      "Consultar proposta distinta com pernoite para oito, se houver interesse; preço, disponibilidade, configuração e vagas para dois carros nessa proposta não estão confirmados."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": null,
+    "por_pessoa_brl": null,
+    "origem": "desconhecido",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 4.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O espaço está em bairro residencial de Joinville, perto de uma praça. Não há indicação de praia próxima ou de acesso pedonal a ela; para a rotina de litoral, a localização urbana sugere deslocamentos específicos de carro, sem distância comprovada.",
+      "pontos_positivos": [
+        "Praça próxima em bairro residencial"
+      ],
+      "pontos_negativos": [
+        "Provável dependência de deslocamento para aproveitar praias, sem trajeto documentado"
+      ],
+      "evidencias": [
+        "Destaques: Costa e Silva, Joinville, cinco minutos a pé da Pracinha do Willy Schossland.",
+        "Texto complementar: Joinville, SC."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 0,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "A oferta efetivamente anunciada não inclui pernoite nem acomodação, portanto não permite que os oito durmam no imóvel. A opção separada não pode ser avaliada como parte deste anúncio.",
+      "pontos_positivos": [],
+      "pontos_negativos": [
+        "Ausência de acomodação na modalidade ofertada"
+      ],
+      "evidencias": [
+        "Descrição: valor para uma diária sem acomodação, das 10h às 22h; acomodação à parte.",
+        "Galeria: ambientes de eventos, sem dormitórios apresentados."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha visível oferece geladeira, fogão, pia e bancada, com boa integração e circulação para refeições. O único banheiro declarado seria um gargalo para oito em uso prolongado, e não há água quente nem Wi-Fi oferecidos. Estacionamento gratuito é anunciado e o pátio parece permitir manobras, sem contagem de vagas.",
+      "pontos_positivos": [
+        "Cozinha equipada com recursos visíveis",
+        "Pátio de acesso e estacionamento gratuito declarado"
+      ],
+      "pontos_negativos": [
+        "Um banheiro",
+        "Água quente e Wi-Fi não oferecidos"
+      ],
+      "evidencias": [
+        "Galeria: cozinha com geladeira, fogão e bancada, pátio de brita.",
+        "Comodidades: estacionamento gratuito; água quente e Wi-Fi indisponíveis.",
+        "Descrição: cozinha e banheiro."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "O salão integrado, a mesa ampla, a churrasqueira abrigada e a piscina formam um ambiente atraente para convivência normal dos oito durante o dia, inclusive com alternativa coberta. A piscina parece estreita e o uso termina às 22h, limitando a convivência noturna; avalia-se apenas a estrutura efetivamente oferecida.",
+      "pontos_positivos": [
+        "Salão integrado com mesa e sofás",
+        "Piscina e churrasqueira coberta",
+        "Boa alternativa coberta para chuva"
+      ],
+      "pontos_negativos": [
+        "Horário de uso diurno até 22h",
+        "Piscina compacta em relação ao grupo"
+      ],
+      "evidencias": [
+        "Galeria: sala envidraçada, mesa com várias cadeiras, piscina estreita e churrasqueira sob cobertura.",
+        "Descrição: espaço para eventos, uso das 10h às 22h."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "As áreas mostradas têm revestimentos, mobiliário e piscina aparentemente bem cuidados, com organização visual satisfatória. Não há comentários deste espaço nem imagens suficientes do banheiro para sustentar avaliação da higiene de todo o conjunto.",
+      "pontos_positivos": [
+        "Sala, cozinha e área de piscina visualmente organizadas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: pisos claros, sofás, armários, piscina e área externa ajardinada.",
+        "Avaliações: nenhum comentário do anúncio."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A descrição explica claramente a modalidade diurna e a opção de hospedagem à parte, mas a apresentação como casa com quarto e cama e a interface de três noites geram uma divergência material de expectativa. Há histórico do anfitrião em outros anúncios, sem evidência de falha efetiva ou de cumprimento neste espaço.",
+      "pontos_positivos": [
+        "Descrição explícita quanto ao horário e à exclusão de acomodação",
+        "Anfitriã com experiência em outras acomodações"
+      ],
+      "pontos_negativos": [
+        "Quadro de reserva de três noites e cabeçalho residencial não correspondem claramente à oferta diurna"
+      ],
+      "evidencias": [
+        "Texto complementar: casa inteira, um quarto, uma cama, três noites e botão Reservar.",
+        "Descrição: apenas eventos, sem acomodação.",
+        "Texto complementar: 29 avaliações de outras acomodações, cinco anos hospedando."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Salão social",
+      "Cozinha",
+      "Piscina",
+      "Churrasqueira coberta",
+      "Pátio de brita",
+      "Área ajardinada"
+    ],
+    "observacoes": [
+      "Salão envidraçado permite integração visual com piscina e circulação.",
+      "Mesa grande e sofás favorecem convivência.",
+      "Piscina de formato estreito e churrasqueira em corredor coberto."
+    ],
+    "limitacoes": [
+      "Dormitórios e banheiro não demonstrados na galeria; não se avalia a opção de hospedagem separada.",
+      "Não é possível confirmar número de vagas ou exclusividade das áreas."
+    ]
+  },
+  "parecer": {
+    "resumo": "Espaço de lazer diurno com estrutura social agradável, mas sem hospedagem noturna na modalidade anunciada.",
+    "experiencia_esperada": "Serviria para refeições e convivência durante o dia, não para dormir e estabelecer uma base residencial de três noites. A modalidade de acomodação separada não foi documentada.",
+    "principais_pontos_positivos": [
+      "Salão integrado",
+      "Piscina",
+      "Churrasqueira coberta"
+    ],
+    "principais_pontos_negativos": [
+      "Oferta sem pernoite",
+      "Horário de uso limitado",
+      "Um banheiro declarado"
+    ],
+    "diferenciais": [
+      "Área social voltada a reuniões com piscina visível a partir do salão"
+    ],
+    "divergencias": [
+      "A interface de reserva de três noites e o cabeçalho com quarto e cama conflitam com a descrição de uso diurno sem acomodação."
+    ],
+    "pendencias": [
+      "Detalhes da modalidade separada de hospedagem",
+      "Vagas para dois carros e condições de uso das áreas."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

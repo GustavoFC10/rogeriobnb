@@ -1,0 +1,198 @@
+{
+  "airbnb_id": "1323763929111483272",
+  "titulo": "casa na praia",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "Oferta capturada para 8 hóspedes, de 06/02/2027 a 09/02/2027, por R$ 2250.00 no total, dentro do teto de R$ 3.600; botão Reservar habilitado.",
+      "Capacidade anunciada de oito hóspedes em acomodação inteira. Nenhuma regra incompatível com a convivência normal foi identificada.",
+      "Estacionamento gratuito no local; número de vagas não confirmado.",
+      "Cancelamento gratuito antes de 5 de fevereiro. Se você cancelar antes do check-in em 6 de fevereiro, receberá um reembolso parcial.",
+      "Check-in entre 13h e 15h; checkout antes das 10h."
+    ],
+    "pendencias": [
+      "Confirmar disponibilidade e total antes de reservar; a captura mostra o total da estadia, sem detalhamento de taxas ou indicação de cobrança obrigatória adicional.",
+      "Consultar regras integrais, não capturadas.",
+      "Confirmar duas vagas e condições atuais da piscina e acomodação."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2250,
+    "por_pessoa_brl": 281.25,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Há acesso a pé à praia e comércio útil corroborados pelo comentário mais recente. Entretanto, três hóspedes relatam discrepância entre a localização exibida e a real, tornando menos previsíveis as idas e voltas; um relato pontual sobre a esquina não permite generalizar a segurança do entorno.",
+      "pontos_positivos": [
+        "Praia acessível a pé segundo hóspede",
+        "Mercado, padaria e farmácia próximos segundo relato"
+      ],
+      "pontos_negativos": [
+        "Distância efetiva relatada como superior à sugerida pelo mapa",
+        "Relato pontual desfavorável sobre o entorno"
+      ],
+      "evidencias": [
+        "Comentário de outubro de 2026: praia a pé e comércio próximo.",
+        "Comentários de fevereiro de 2026, março e janeiro de 2025: localização mais distante ou diferente do mapa.",
+        "Comentário de janeiro de 2026: avaliação desfavorável do entorno.",
+        "Texto complementar: Matinhos; destaque cita Praia do Leste."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 3.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A capacidade declarada concentra oito pessoas em um quarto e quatro camas, embora as fotos aparentem mostrar mais de um ambiente de dormir, sem permitir fechar a distribuição. Relatos de colchões ruins, calor, pouca privacidade e ventilador com defeito são diretamente relevantes para o descanso de três noites.",
+      "pontos_positivos": [
+        "Camas de casal e ventiladores de teto visíveis",
+        "Relato de descanso satisfatório em fevereiro de 2025"
+      ],
+      "pontos_negativos": [
+        "Distribuição para oito pouco clara e privacidade limitada segundo relato",
+        "Relatos de calor, colchões ruins e ventilação insuficiente"
+      ],
+      "evidencias": [
+        "Capacidade: 8 hóspedes, 1 quarto e 4 camas.",
+        "Galeria: camas em enquadramentos distintos, ventiladores de teto.",
+        "Comentários de janeiro e fevereiro de 2026: colchões ruins, calor e pouca privacidade; janeiro de 2025: um de dois ventiladores funcionava."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha tem utensílios suficientes segundo vários hóspedes e a área de serviço cotidiana parece básica. A única instalação sanitária declarada é um gargalo para oito, e água quente, Wi-Fi e itens básicos não são oferecidos. O estacionamento é gratuito, mas a ocupação simultânea por dois veículos precisa ser confirmada.",
+      "pontos_positivos": [
+        "Utensílios elogiados em vários relatos",
+        "Estacionamento gratuito",
+        "Cozinha com geladeira visível"
+      ],
+      "pontos_negativos": [
+        "Um banheiro para oito",
+        "Água quente, Wi-Fi e itens básicos não oferecidos"
+      ],
+      "evidencias": [
+        "Comentários de outubro de 2026, março e janeiro de 2025: utensílios suficientes.",
+        "Galeria: cozinha integrada ao ambiente comprido, geladeira, banheiro com box.",
+        "Comodidades: cozinha e estacionamento gratuito; água quente e Wi-Fi indisponíveis."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O pátio pavimentado e parcialmente coberto, a piscina e a churrasqueira criam uma área de permanência mais versátil, inclusive para refeições e períodos fora da praia. Internamente a sala comprida e os assentos são modestos para oito. A utilidade da piscina depende de estar efetivamente disponível, o que falhou em uma estadia documentada.",
+      "pontos_positivos": [
+        "Piscina e área externa parcialmente coberta",
+        "Churrasqueira e mesas externas",
+        "Sofás e mesa no ambiente interno"
+      ],
+      "pontos_negativos": [
+        "Sala interna estreita para os oito",
+        "Piscina pequena e assentos externos dispersos"
+      ],
+      "evidencias": [
+        "Galeria: piscina elevada, pátio, cobertura, churrasqueira, cadeiras, sofás e mesa interna.",
+        "Comentário de dezembro de 2025: piscina excelente; fevereiro de 2026: piscina inutilizável durante a estadia."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O estado visual é simples, com revestimentos aparentemente utilizáveis. A limpeza tem histórico irregular: houve sujeira importante na casa e piscina em fevereiro de 2026, reconhecida pelo anfitrião, e relato razoável em janeiro. A avaliação mais recente, de outubro, descreve limpeza muito boa, sinal favorável que não basta para confirmar estabilidade do padrão.",
+      "pontos_positivos": [
+        "Relato recente de casa muito limpa, sem cheiro de fechada",
+        "Revestimentos e instalações aparentemente funcionais"
+      ],
+      "pontos_negativos": [
+        "Episódio documentado de poeira, utensílios e ventiladores sujos e piscina imprópria",
+        "Utensílios desgastados segundo relato"
+      ],
+      "evidencias": [
+        "Comentário de fevereiro de 2026 e resposta de março: limpeza inadequada na troca de hóspedes.",
+        "Comentário de janeiro de 2026: limpeza razoável e utensílios bem usados.",
+        "Comentário de outubro de 2026: limpeza muito boa.",
+        "Galeria: banheiro e áreas internas revestidos, pátio com piscina."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Há relatos de resposta rápida e estadias bem-sucedidas, mas também divergência de localização em três comentários e falha de entrega da piscina que motivou solicitação de reembolso. O anfitrião reconheceu o problema de preparação e explicou a dificuldade logística; prometeu atenção aos intervalos, sem confirmação de resolução permanente. A experiência positiva mais recente é um contrapeso concreto.",
+      "pontos_positivos": [
+        "Atendimento rápido e atencioso em relatos anteriores",
+        "Anfitrião reconheceu falha de preparação",
+        "Relato positivo mais recente"
+      ],
+      "pontos_negativos": [
+        "Divergências recorrentes entre mapa e localização percebida",
+        "Falha de entrega de piscina anunciada, com pedido de reembolso",
+        "Taxa de resposta de 70% e logística de atendimento à distância relatada pelo anfitrião"
+      ],
+      "evidencias": [
+        "Comentários de janeiro e março de 2025 e fevereiro de 2026: localização divergente.",
+        "Comentário de fevereiro de 2026 e resposta de março: piscina não preparada; anfitrião relata morar a 100 km e ter recorrido a vizinho.",
+        "Comentários de fevereiro de 2025 e outubro de 2026: estadias favoráveis.",
+        "Texto complementar: 8 avaliações e resposta em até uma hora, taxa de 70%."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Dormitórios fotografados",
+      "Banheiro",
+      "Sala e cozinha integradas",
+      "Área de jantar",
+      "Piscina",
+      "Churrasqueira coberta",
+      "Pátio e portão"
+    ],
+    "observacoes": [
+      "Piscina pequena elevada em pátio revestido, parcialmente protegido por cobertura.",
+      "Churrasqueira e assentos externos oferecem alternativa ao ambiente interno estreito.",
+      "Camas e ventiladores em diferentes enquadramentos; não se confirma quantidade de quartos independentes.",
+      "Banheiro fotografado com box; acesso frontal com portão."
+    ],
+    "limitacoes": [
+      "Fotos da piscina não demonstram sua disponibilidade em uma estadia futura.",
+      "Não permitem verificar arranjo de quatro camas, funcionamento de ventiladores, duas vagas ou condição atual de higiene."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa com lazer externo útil e comércio acessível, mas descanso de oito pouco confortável nas evidências e histórico de entrega e limpeza irregular.",
+    "experiencia_esperada": "O grupo pode alternar praia, churrasqueira e piscina, com espaço externo parcialmente coberto. Para três noites, as limitações de sono, a única instalação sanitária e a necessidade de assegurar a preparação da piscina são relevantes.",
+    "principais_pontos_positivos": [
+      "Piscina e churrasqueira em área coberta",
+      "Cozinha com utensílios elogiados",
+      "Comércio próximo segundo hóspede"
+    ],
+    "principais_pontos_negativos": [
+      "Relatos de calor, colchões ruins e pouca privacidade",
+      "Histórico de falha na preparação de piscina e divergência de localização",
+      "Um banheiro, sem Wi-Fi ou água quente anunciados"
+    ],
+    "diferenciais": [
+      "Pátio de lazer com piscina e churrasqueira"
+    ],
+    "divergencias": [
+      "Localização do mapa contestada em três comentários.",
+      "Um quarto declarado; fotos têm enquadramentos de camas que não permitem confirmar a configuração.",
+      "Piscina anunciada, mas entregue imprópria para uso em uma estadia anterior; relatos favoráveis em outras."
+    ],
+    "pendencias": [
+      "Confirmar localização real e caminho à praia.",
+      "Confirmar quartos, camas, ventiladores e itens de cama.",
+      "Confirmar preparação de piscina, limpeza, água quente e duas vagas."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

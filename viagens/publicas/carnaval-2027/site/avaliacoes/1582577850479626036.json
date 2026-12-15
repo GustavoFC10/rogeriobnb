@@ -1,0 +1,184 @@
+{
+  "airbnb_id": "1582577850479626036",
+  "titulo": "Casa de Praia para Aluguel de Temporada.",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Total exibido de R$ 2650.00 para oito hóspedes e três noites (06–09/02/2027), abaixo de R$ 3.600; botão Reservar habilitado na captura. Nenhuma taxa obrigatória adicional identificada; detalhamento não capturado.",
+      "Capacidade anunciada comporta oito hóspedes.",
+      "Estacionamento gratuito para até três carros declarado na descrição, suficiente em princípio para os dois carros.",
+      "Check-in flexível e checkout antes de 18h; combinar chegada com anfitrião.",
+      "Cancelamento gratuito antes de 5 de fevereiro. Se você cancelar antes do check-in em 6 de fevereiro, receberá um reembolso parcial."
+    ],
+    "pendencias": [
+      "Reconfirmar oferta e total antes de reservar; detalhamento de taxas não capturado.",
+      "Consultar regras integrais não capturadas.",
+      "Confirmar capacidade efetiva de acomodação dos oito diante da divergência entre duas camas e três camas mais sofá-cama."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2650,
+    "por_pessoa_brl": 331.25,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A distância declarada de 500 m até o mar e o destaque de acesso a pé à Praia Grande e Prainha permitem alternar praias sem necessariamente usar os carros. As fotos aéreas ajudam a contextualizar o entorno residencial, mas não comprovam o percurso nem proximidade de mercados e outros serviços.",
+      "pontos_positivos": [
+        "Praia Grande a distância caminhável declarada",
+        "Prainha acessível a pé segundo destaque"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: Praia Grande, São Francisco do Sul, 500 m do mar.",
+        "Destaques: cerca de cinco minutos a pé da Praia Grande, Prainha acessível a pé.",
+        "Galeria: imagens aéreas da vizinhança e via aparentemente não pavimentada junto à casa."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Dois quartos são anunciados, mas o cabeçalho informa duas camas enquanto a descrição fala em três camas e sofá-cama. A galeria mostra camas de casal sem esclarecer todos os lugares. Se o sofá-cama for necessário, parte do grupo dormirá na sala e terá menor privacidade; não é possível confirmar oito lugares adequados. Ar-condicionado anunciado sem localização.",
+      "pontos_positivos": [
+        "Dois quartos anunciados",
+        "Ar-condicionado anunciado"
+      ],
+      "pontos_negativos": [
+        "Possível necessidade de transformar a sala em dormitório",
+        "Distribuição de camas contraditória"
+      ],
+      "evidencias": [
+        "Descrição: dois quartos, três camas mais sofá-cama.",
+        "Texto complementar: dois quartos, duas camas.",
+        "Galeria: camas, armários e sofás na sala; distribuição completa não visível."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Dois banheiros anunciados reduzem filas, e a cozinha fotografada tem fogão, bancada e eletrodomésticos. Lavadora e três vagas anunciadas ajudam na logística. Água quente aparece como não inclusa; banheiros não estão suficientemente fotografados para avaliar seu funcionamento.",
+      "pontos_positivos": [
+        "Dois banheiros, um social e uma suíte",
+        "Cozinha equipada visualmente",
+        "Lavadora, Wi-Fi e três vagas gratuitas"
+      ],
+      "pontos_negativos": [
+        "Água quente listada como não inclusa"
+      ],
+      "evidencias": [
+        "Descrição: suíte, banheiro social, cozinha completa, vaga para até três carros.",
+        "Galeria: fogão, pia, armários e micro-ondas; área externa junto à casa.",
+        "Comodidades: lavadora, estacionamento gratuito, Wi-Fi; água quente não inclusa."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Sala de estar mobiliada, jantar separado e varanda frontal permitem alternar atividades, mas os sofás e mesa parecem insuficientes para oito confortavelmente ao mesmo tempo. O jardim e pátio murado acrescentam espaço externo. Se o sofá-cama anunciado precisar ser usado à noite, a sala perderá parte da disponibilidade coletiva, efeito distinto do descanso individual.",
+      "pontos_positivos": [
+        "Sala com TV e sofás",
+        "Jantar separado",
+        "Varanda e pátio murado"
+      ],
+      "pontos_negativos": [
+        "Assentos internos aparentemente limitados para oito",
+        "Possível indisponibilidade da sala à noite pelo sofá-cama"
+      ],
+      "evidencias": [
+        "Galeria: sala de TV, sofás, mesa de jantar com cadeiras, varanda e jardim.",
+        "Descrição: sala de estar, sala de jantar, imóvel murado e sofá-cama."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A galeria mostra interiores mobiliados e organizados, revestimentos e fachada aparentemente bem cuidados. Não se identificam problemas graves, mas não há comentários e os banheiros não são visíveis com clareza, de modo que higiene e manutenção real não podem ser corroboradas.",
+      "pontos_positivos": [
+        "Interiores organizados",
+        "Mobiliário e fachada aparentemente conservados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: sala, cozinha, quartos e fachada azul com jardim.",
+        "Texto complementar: ainda sem avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A quantidade de camas no cabeçalho diverge da descrição de três camas e sofá-cama, questão relevante para a transparência com oito hóspedes. As fotos corroboram parte dos ambientes e o recebimento pelo anfitrião é anunciado, mas não há relatos de entrega. A ressalva deriva da inconsistência concreta, não da ausência de avaliações.",
+      "pontos_positivos": [
+        "Fotos coerentes com sala, jantar e cozinha",
+        "Recepção pelo anfitrião anunciada"
+      ],
+      "pontos_negativos": [
+        "Divergência material na quantidade de camas"
+      ],
+      "evidencias": [
+        "Texto complementar: duas camas; descrição integral: três camas mais sofá-cama.",
+        "Comodidades: anfitrião recebe você.",
+        "Texto complementar: sem avaliações, começou a hospedar em 2024."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Sala de jantar",
+      "Cozinha",
+      "Dormitórios",
+      "Varanda",
+      "Jardim e pátio",
+      "Fachada e entorno"
+    ],
+    "observacoes": [
+      "Sala e jantar parecem separados e mobiliados.",
+      "Cozinha com fogão, bancada, armários e micro-ondas.",
+      "Fotos aéreas mostram implantação e entorno; não comprovam caminho à praia."
+    ],
+    "limitacoes": [
+      "Banheiros e conjunto completo de camas não demonstrados.",
+      "Não se comprova climatização dos dormitórios, uso de sofá-cama ou número de assentos extras."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa com estrutura cotidiana promissora e boa proximidade anunciada da praia, mas configuração de sono incerta.",
+    "experiencia_esperada": "Dois banheiros, cozinha e salas separadas favorecem a rotina; é essencial esclarecer como os oito dormirão e se a sala ficará livre para convivência noturna.",
+    "principais_pontos_positivos": [
+      "Dois banheiros",
+      "Cozinha e lavanderia",
+      "Três vagas declaradas",
+      "Praia próxima"
+    ],
+    "principais_pontos_negativos": [
+      "Distribuição das camas contraditória",
+      "Assentos coletivos aparentemente limitados",
+      "Água quente não oferecida"
+    ],
+    "diferenciais": [
+      "Checkout anunciado até 18h e check-in flexível",
+      "Sala de jantar separada"
+    ],
+    "divergencias": [
+      "Cabeçalho indica duas camas, descrição anuncia três camas mais sofá-cama."
+    ],
+    "pendencias": [
+      "Confirmar tipos e distribuição de todas as camas e capacidade efetiva do sofá-cama.",
+      "Confirmar quais ambientes têm ar-condicionado, funcionamento dos banheiros e água quente.",
+      "Confirmar roupa de cama/banho (itens básicos não inclusos), regras integrais e detectores não informados.",
+      "Verificar trajeto à praia e comércio próximo."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

@@ -1,0 +1,191 @@
+{
+  "airbnb_id": "1832758071965512427",
+  "titulo": "Apartamento a 900m da praia",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Oferta para oito hóspedes de 06 a 09/02/2027, total R$ 1.350 e botão Reservar habilitado.",
+      "Estacionamento gratuito anunciado; check-in 15h–22h, checkout antes das 11h.",
+      "Cancelamento gratuito antes de 07/01, parcial antes de 30/01."
+    ],
+    "pendencias": [
+      "Confirmar dois lugares adicionais para dormir, pois as três camas de casal acomodam convencionalmente seis.",
+      "Confirmar dois banheiros utilizáveis e número de vagas, regras integrais e detalhamento de taxas; nenhum adicional obrigatório identificado."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1350,
+    "por_pessoa_brl": 168.75,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os 900 metros anunciados e o mapa ilustrativo da galeria indicam possibilidade de acesso a pé à praia, com caminhada que pode ser menos conveniente levando objetos. Não há confirmação de serviços próximos nem do silêncio anunciado.",
+      "pontos_positivos": [
+        "Praia a 900 m segundo descrição",
+        "Mapa ilustrativo de percurso até a costa"
+      ],
+      "pontos_negativos": [
+        "Caminhada de ida e volta com itens de praia pode ser menos conveniente"
+      ],
+      "evidencias": [
+        "Descrição e título: 900 m da praia",
+        "Texto complementar: Itapoá, SC",
+        "Galeria fotos adicionais: mapa com itinerário até região costeira"
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três quartos independentes com camas de casal e cortinas blackout permitem boa separação para seis pessoas, mas não há indicação de onde dormiriam os outros dois. Ventiladores visíveis ajudam, sem comprovar conforto térmico para fevereiro.",
+      "pontos_positivos": [
+        "Três quartos com camas de casal",
+        "Cortinas blackout e roupas de cama anunciadas",
+        "Ventiladores visíveis"
+      ],
+      "pontos_negativos": [
+        "Dois lugares adicionais não documentados",
+        "Ar-condicionado indisponível"
+      ],
+      "evidencias": [
+        "Distribuição declarada: três camas de casal",
+        "Galeria quartos 1–3: camas, cortinas e ventiladores",
+        "Comodidades: blackout, roupas de cama; ar-condicionado indisponível"
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha clara com armários, bancada e utensílios documentados favorece preparo coletivo. Lavanderia, internet e água quente auxiliam a rotina. A descrição e as fotos sugerem dois banheiros, mas o cabeçalho registra um; segundo andar exige esclarecer acesso e vagas.",
+      "pontos_positivos": [
+        "Cozinha bem equipada e armazenamento",
+        "Máquina de lavar, Wi-Fi e água quente",
+        "Estacionamento gratuito"
+      ],
+      "pontos_negativos": [
+        "Segundo andar, com logística de bagagens dependente do acesso"
+      ],
+      "evidencias": [
+        "Galeria cozinha: refrigerador, fogão aparente, armários e utensílios; lavanderia na varanda",
+        "Descrição: 2 banheiros, suíte e segundo andar",
+        "Cabeçalho: 1 banheiro; galeria: banheiro principal e outro junto ao quarto 1 aparentes",
+        "Comodidades: água quente, máquina de lavar, Wi-Fi, estacionamento"
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Sala integrada à cozinha e mesa de jantar oferecem área comum funcional, mas sofás e cadeiras visíveis não comprovam assentos confortáveis para oito. Varandas e churrasqueira anunciada ampliam alternativas de permanência; as varandas parecem estreitas para reunião de todo o grupo.",
+      "pontos_positivos": [
+        "Sala integrada e TV",
+        "Duas varandas anunciadas",
+        "Churrasqueira a carvão anunciada"
+      ],
+      "pontos_negativos": [
+        "Assentos coletivos aparentemente limitados",
+        "Varandas alongadas, com largura aparente modesta"
+      ],
+      "evidencias": [
+        "Galeria sala e cozinha: TV, assentos e mesa",
+        "Galeria exterior: varandas com guarda-corpo",
+        "Descrição: churrasqueira a carvão e duas varandas"
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Pisos, paredes, armários e banheiros aparentam bom estado e organização. As imagens não revelam desgaste importante, embora não comprovem higiene na próxima estadia nem haja relatos de hóspedes.",
+      "pontos_positivos": [
+        "Revestimentos e armários aparentemente íntegros",
+        "Ambientes fotografados organizados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria cozinha: armários e utensílios organizados",
+        "Galeria quartos, sala e banheiro: superfícies aparentemente conservadas",
+        "Texto complementar: anúncio novo sem avaliações"
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha, os três quartos e varandas são coerentes com a descrição. Contudo, há discrepância explícita na quantidade de banheiros e falta indicação de dois lugares para dormir apesar da capacidade anunciada. Não se presume má-fé, e a entrega não está corroborada por hóspedes.",
+      "pontos_positivos": [
+        "Vários elementos descritos corroborados nas fotos",
+        "Horários de entrada e saída explícitos"
+      ],
+      "pontos_negativos": [
+        "Inconsistência entre um e dois banheiros",
+        "Capacidade de oito sem detalhamento de dois lugares de dormir"
+      ],
+      "evidencias": [
+        "Descrição: 2 banheiros e 8 hóspedes",
+        "Texto complementar: cabeçalho 1 banheiro e três camas",
+        "Distribuição declarada: três camas de casal",
+        "Texto complementar: anúncio novo sem avaliações"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha e jantar",
+      "Três quartos",
+      "Banheiro principal",
+      "Possível banheiro de suíte",
+      "Varandas",
+      "Mapa ilustrativo"
+    ],
+    "observacoes": [
+      "Cozinha com armários, utensílios e mesa integrada à sala.",
+      "Três camas de casal visíveis.",
+      "Imagem junto ao quarto 1 sugere banheiro adicional ao principal.",
+      "Varandas estreitas e compridas, uma com instalações de serviço."
+    ],
+    "limitacoes": [
+      "Não se confirmam dois lugares extras para dormir, número de vagas ou meio de acesso ao segundo andar.",
+      "Churrasqueira e quantidade de banheiros independentes utilizáveis não confirmadas integralmente.",
+      "Mapa ilustrativo não comprova condições do percurso."
+    ]
+  },
+  "parecer": {
+    "resumo": "Apartamento próximo ao mar com cozinha funcional e boa conservação aparente, mas configuração de descanso incompleta para oito.",
+    "experiencia_esperada": "Pode oferecer rotina agradável de praia e refeições em casa, desde que se esclareçam os dois lugares adicionais e a estrutura de banheiros.",
+    "principais_pontos_positivos": [
+      "Três quartos",
+      "Cozinha equipada",
+      "Varandas e churrasqueira anunciada",
+      "Conservação aparente favorável"
+    ],
+    "principais_pontos_negativos": [
+      "Apenas seis lugares convencionais documentados",
+      "Área social com assentos limitados"
+    ],
+    "diferenciais": [
+      "Integração entre cozinha e sala e duas varandas"
+    ],
+    "divergencias": [
+      "Descrição anuncia dois banheiros, cabeçalho um; imagens sugerem banheiro adicional.",
+      "Capacidade anunciada de oito versus três camas de casal (seis lugares convencionais).",
+      "Destaque menciona lava-louças, mas não consta na lista de comodidades; não contabilizada."
+    ],
+    "pendencias": [
+      "Dois lugares adicionais para dormir",
+      "Número de banheiros e vagas",
+      "Acesso ao segundo andar",
+      "Confirmação de churrasqueira, percurso e serviços"
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

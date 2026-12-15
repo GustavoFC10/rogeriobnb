@@ -1,0 +1,172 @@
+{
+  "airbnb_id": "1834325011695795086",
+  "titulo": "Apartamento 8",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Oferta exibida para oito hóspedes, 06/02/2027 a 09/02/2027, três noites; total de R$ 1500.00 dentro do teto de R$ 3.600.",
+      "Capacidade para oito sustentada pelo anúncio; nenhuma incompatibilidade de regras com convivência normal comprovada.",
+      "Estacionamento não anunciado; pátio pavimentado visível não comprova permissão de estacionar.",
+      "Cancelamento gratuito antes de 7 de janeiro. Se você cancelar antes de 30 de janeiro, receberá um reembolso parcial."
+    ],
+    "pendencias": [
+      "Confirmar disponibilidade atual, regras integrais e eventuais cobranças obrigatórias não discriminadas na captura.",
+      "Confirmar acomodação efetiva e estacionamento dos dois carros conforme pendências do parecer.",
+      "Embora a capacidade permitida seja oito, a distribuição efetiva de lugares para dormir não está suficientemente demonstrada."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1500,
+    "por_pessoa_brl": 187.5,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Acesso a praia próxima é anunciado em Pontal do Paraná, mas sem distância ou trajeto. Isso favorece a rotina em princípio, sem demonstrar que se possa dispensar os carros.",
+      "pontos_positivos": [
+        "Acesso à praia declarado"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Texto complementar: Pontal do Paraná",
+        "Comodidades: acesso a praia próxima"
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Dois quartos e quatro camas são anunciados, porém só duas camas de casal são visíveis. Os quartos parecem básicos e têm cortinas, mas a distribuição para oito e ventilação alternativa precisam ser esclarecidas.",
+      "pontos_positivos": [
+        "Dois quartos com camas e janelas"
+      ],
+      "pontos_negativos": [
+        "Ar-condicionado não incluído"
+      ],
+      "evidencias": [
+        "Galeria: duas camas de casal em quartos distintos, cortinas",
+        "Capacidade: 8 hóspedes, 2 quartos, 4 camas",
+        "Comodidades: ar-condicionado indisponível"
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A cozinha anunciada inclui refrigerador e itens básicos, mas não foi fotografada, impedindo avaliar preparo coletivo. Um banheiro representa gargalo para oito. A entrada tem pátio pavimentado amplo, sem confirmação de que seja estacionamento autorizado.",
+      "pontos_positivos": [
+        "Cozinha, geladeira, água quente e Wi-Fi anunciados"
+      ],
+      "pontos_negativos": [
+        "Um banheiro para oito",
+        "Máquina de lavar não incluída"
+      ],
+      "evidencias": [
+        "Comodidades: cozinha, geladeira, itens básicos de cozinha, água quente e Wi-Fi",
+        "Galeria: banheiro e corredor externo pavimentado",
+        "Capacidade: 1 banheiro"
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A piscina pequena oferece lazer, mas o entorno imediato é estreito e a área pavimentada não tem mobiliário social visível. Não se conhece sala, mesa para oito nem exclusividade da piscina; a capacidade de permanência prolongada ainda não é demonstrada.",
+      "pontos_positivos": [
+        "Piscina fotografada"
+      ],
+      "pontos_negativos": [
+        "Área junto à piscina aparentemente estreita",
+        "TV não incluída"
+      ],
+      "evidencias": [
+        "Galeria: piscina de fibra em faixa estreita junto ao muro; pátio pavimentado",
+        "Comodidades: piscina; TV indisponível"
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "As superfícies e louças sanitárias fotografadas aparentam conservação satisfatória, com quartos básicos e sinais localizados de uso. A cobertura reduzida e ausência de relatos impedem confirmar o estado dos demais ambientes e higiene.",
+      "pontos_positivos": [
+        "Banheiro e revestimentos aparentemente íntegros"
+      ],
+      "pontos_negativos": [
+        "Marcas localizadas na parede sob janela e no pátio"
+      ],
+      "evidencias": [
+        "Galeria: banheiro, duas camas, parede junto à janela e pátio",
+        "Texto complementar: anúncio novo sem avaliações"
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A piscina e quartos são coerentes com o anúncio, e há sinal favorável de comunicação da anfitriã em outras acomodações. A descrição e galeria são insuficientes para confirmar distribuição das quatro camas, estacionamento e condições de uso da piscina. Não se identifica descumprimento.",
+      "pontos_positivos": [
+        "Taxa de resposta de 89% e resposta em até uma hora",
+        "Histórico favorável em outras acomodações"
+      ],
+      "pontos_negativos": [
+        "Descrição pouco detalhada sobre configuração da unidade"
+      ],
+      "evidencias": [
+        "Texto complementar: seis avaliações de outras acomodações e média da anfitriã 5/5",
+        "Galeria: cinco imagens, sem cozinha ou sala",
+        "Descrição integral genérica"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Pátio pavimentado",
+      "Piscina",
+      "Dois quartos",
+      "Banheiro"
+    ],
+    "observacoes": [
+      "Edificação com várias portas e corredor pavimentado comum na aparência; não prova compartilhamento.",
+      "Piscina estreita junto ao muro.",
+      "Dois quartos com camas de casal e cortinas.",
+      "Banheiro com lavatório e vaso visíveis."
+    ],
+    "limitacoes": [
+      "Galeria de cinco imagens sem cozinha, sala ou mesa de refeições.",
+      "Não confirma quatro camas, vagas autorizadas ou exclusividade de piscina.",
+      "Não mostra integralmente o banheiro."
+    ]
+  },
+  "parecer": {
+    "resumo": "Apartamento de configuração básica, com piscina e acesso à praia anunciados, mas pouca evidência de adequação à permanência dos oito.",
+    "experiencia_esperada": "Pode servir como base de praia e descanso se a distribuição de camas e cozinha se confirmar. A experiência coletiva depende de áreas sociais não fotografadas e das condições de uso da piscina.",
+    "principais_pontos_positivos": [
+      "Piscina",
+      "Cozinha e acesso à praia declarados",
+      "Comunicação da anfitriã favorável em outras unidades"
+    ],
+    "principais_pontos_negativos": [
+      "Um banheiro",
+      "Piscina de espaço limitado ao redor",
+      "Ausência de TV"
+    ],
+    "diferenciais": [
+      "Piscina de fibra"
+    ],
+    "divergencias": [],
+    "pendencias": [
+      "Confirmar quatro camas, distribuição para oito e ventilação",
+      "Confirmar cozinha equipada, mesa e assentos para oito",
+      "Confirmar estacionamento de dois carros e exclusividade ou compartilhamento da piscina",
+      "Confirmar trajeto até praia e serviços, horários e regras."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

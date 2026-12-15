@@ -1,0 +1,187 @@
+{
+  "airbnb_id": "1388325030972524230",
+  "titulo": "Casa na praia de Ubatuba",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Total de R$ 1154.00 exibido para 8 hóspedes, de 06/02/2027 a 09/02/2027, com botão Reservar habilitado na captura; abaixo de R$ 3.600. Nenhuma taxa adicional quantificada para somar.",
+      "Capacidade de 8 hóspedes no cabeçalho e no campo estruturado.",
+      "Estacionamento gratuito declarado; quantidade de vagas não indicada.",
+      "Cancelamento gratuito antes de 05/02/2027, parcial antes do check-in conforme anúncio."
+    ],
+    "pendencias": [
+      "Detalhamento e inclusão das taxas obrigatórias não capturados; confirmar total final, regras integrais e disponibilidade antes da reserva.",
+      "Confirmar arranjo dos oito lugares de dormir e duas vagas.",
+      "Horários de check-in e checkout não informados."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1154,
+    "por_pessoa_brl": 144.25,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "O título situa a casa na praia de Ubatuba, em São Francisco do Sul, mas não informa acesso efetivo à areia nem serviços próximos. O relato de tranquilidade é favorável, porém insuficiente para avaliar a logística de praia e abastecimento.",
+      "pontos_positivos": [
+        "Relato de ambiente tranquilo"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Título e texto complementar: São Francisco do Sul, SC, praia de Ubatuba.",
+        "Comentário de Roseli (jan/2026): ambiente tranquilo.",
+        "Endereço exato não fornecido e distância da praia não capturada."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Dois quartos compactos, um com beliche e cama aparentemente de casal e outro com cama aparentemente de casal, acomodam parte substancial do grupo, mas os oito lugares não ficam demonstrados. Há relato favorável às camas; a disposição visual sugere compartilhamento intenso e possível necessidade de colchões adicionais.",
+      "pontos_positivos": [
+        "Camas elogiadas por hóspede",
+        "Quartos separados e ventilador de parede visível em um deles"
+      ],
+      "pontos_negativos": [
+        "Espaço de circulação limitado no quarto com beliche",
+        "Compartilhamento concentrado em dois dormitórios"
+      ],
+      "evidencias": [
+        "Capacidade: 8 hóspedes, 2 quartos e 4 camas.",
+        "Galeria, Quarto 1: beliche, cama larga, cortina e ventilador; Quarto 2: cama larga, cortina e guarda-roupa.",
+        "Comentário de Roseli: camas confortáveis.",
+        "Comodidades: ar-condicionado não oferecido."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha tem elementos básicos para cozinhar, mas bancada e armazenamento aparentam modestos para refeições frequentes de oito pessoas. Um banheiro com box concentra o uso; a listagem exclui água quente e máquina de lavar. A entrada permite estacionar, sem comprovação de duas vagas.",
+      "pontos_positivos": [
+        "Cozinha com geladeira e micro-ondas visíveis",
+        "Wi-Fi e estacionamento gratuito declarados",
+        "Banheiro com box"
+      ],
+      "pontos_negativos": [
+        "Um banheiro para oito",
+        "Água quente e máquina de lavar listadas como não oferecidas",
+        "Área de preparo aparentemente limitada"
+      ],
+      "evidencias": [
+        "Galeria, Área de jantar: cozinha com pia, armários, geladeira, micro-ondas e bancada curta.",
+        "Galeria, Banheiro completo: box de vidro, vaso e lavatório.",
+        "Galeria, Exterior: acesso pavimentado e trecho coberto.",
+        "Comodidades: cozinha, Wi-Fi e estacionamento gratuito; itens básicos e água quente indisponíveis."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A sala permite assistir à televisão e há mesa interna com cadeiras, inclusive extras empilhadas. O espaço social parece suficiente para reuniões simples, mas não demonstra assentos confortáveis para oito nem área externa de lazer plenamente equipada.",
+      "pontos_positivos": [
+        "Sala com sofás e TV",
+        "Mesa de jantar e cadeiras extras",
+        "Trecho externo coberto"
+      ],
+      "pontos_negativos": [
+        "Mesa e sala parecem pouco folgadas para reunir oito simultaneamente"
+      ],
+      "evidencias": [
+        "Galeria, Sala de estar: sofás voltados para TV.",
+        "Galeria, Área de jantar: mesa compacta e cadeiras plásticas empilhadas.",
+        "Galeria, Fotos adicionais: cobertura com estrutura semelhante a chaminé, sem visão integral da área.",
+        "Comentário de Michel: espaço agradável."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Banheiro e pisos aparentam utilizáveis e organizados. Há fiação exposta à vista na sala e marcas na parede da área coberta, sem evidência de dano funcional ou infiltração. O relato de organização sustenta conservação satisfatória, sem comprovar higiene em detalhe.",
+      "pontos_positivos": [
+        "Pisos e banheiro visualmente organizados",
+        "Relato favorável de organização"
+      ],
+      "pontos_negativos": [
+        "Fiação aparente e marcas localizadas nas paredes"
+      ],
+      "evidencias": [
+        "Galeria, Sala de estar e Fotos adicionais: cabos aparentes e marcas na parede.",
+        "Galeria, Banheiro completo: revestimentos e louças aparentemente íntegros.",
+        "Comentário de Roseli: casa organizada e conforme fotos."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os dois relatos descrevem uma experiência favorável e comunicação rápida; um confirma expressamente correspondência com as fotografias. A descrição muito breve deixa detalhes importantes de ocupação e uso sem esclarecimento, mas não há evidência de entrega enganosa.",
+      "pontos_positivos": [
+        "Dois relatos convergentes sobre atendimento",
+        "Correspondência com fotos confirmada por hóspede",
+        "Taxa de resposta declarada de 100%"
+      ],
+      "pontos_negativos": [
+        "Descrição pouco informativa sobre a acomodação dos oito"
+      ],
+      "evidencias": [
+        "Comentários de Michel e Roseli (jan/2026).",
+        "Anfitrião: 2 anos de hospedagem, resposta em até 1 hora.",
+        "Descrição integral: apenas uma frase genérica."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha e área de jantar",
+      "Dois quartos",
+      "Banheiro",
+      "Entrada e garagem aparente",
+      "Área coberta adicional"
+    ],
+    "observacoes": [
+      "Cômodos simples e compactos, com mesa separada da sala.",
+      "Beliche e camas largas ocupam boa parte dos quartos.",
+      "Banheiro com box e área externa parcialmente pavimentada.",
+      "Possível estrutura de churrasqueira na última imagem, sem confirmação suficiente de equipamento funcional."
+    ],
+    "limitacoes": [
+      "Exterior repetido em duas imagens.",
+      "Não há visão completa da área coberta adicional, dos colchões extras ou dos utensílios.",
+      "A galeria não permite comprovar o número de vagas, a temperatura interna nem a distância à praia."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa simples, com estrutura essencial e relatos favoráveis de conforto e atendimento; a logística de praia e a distribuição de oito hóspedes exigem confirmação.",
+    "experiencia_esperada": "Adequada para refeições simples, televisão e descanso com compartilhamento dos quartos. A permanência coletiva prolongada pode exigir reorganização dos assentos.",
+    "principais_pontos_positivos": [
+      "Camas elogiadas",
+      "Casa inteira",
+      "Atendimento rápido corroborado"
+    ],
+    "principais_pontos_negativos": [
+      "Um banheiro",
+      "Água quente não oferecida",
+      "Espaço social e cozinha modestos"
+    ],
+    "diferenciais": [
+      "Relato explícito de correspondência entre casa e fotografias"
+    ],
+    "divergencias": [],
+    "pendencias": [
+      "Confirmar oito lugares de dormir, roupa de cama e banho, ventilação e eventual ducha quente.",
+      "Confirmar trajeto à praia, mercados, duas vagas e horários de entrada e saída.",
+      "Verificar se a estrutura externa é churrasqueira utilizável."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

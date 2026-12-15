@@ -1,0 +1,174 @@
+{
+  "airbnb_id": "1414094301213488831",
+  "titulo": "Morada do Sossego - Casa em Frente ao Rio Tagaçaba",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Total de R$ 1.289,00 exibido para oito hóspedes e três noites (06 a 09/02/2027), botão Reservar habilitado na captura; abaixo do teto de R$ 3.600.",
+      "O valor é identificado como total do anúncio; não há cobrança obrigatória adicional quantificada na captura. A composição das taxas não foi discriminada.",
+      "Cabeçalho anuncia dez hóspedes; a oferta aceita consulta de oito.",
+      "Estacionamento gratuito no terreno, sem quantidade de vagas explicitada.",
+      "Check-in após 14h, checkout antes de 13h; cofre de chaves.",
+      "Cancelamento gratuito antes de 07/01; parcial antes de 30/01."
+    ],
+    "pendencias": [
+      "Confirmar distribuição de leitos suficiente e vagas para dois carros.",
+      "Conferir total e eventuais taxas no fechamento da reserva, disponibilidade atual e regras integrais não capturadas."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1289,
+    "por_pessoa_brl": 161.13,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 4.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O entorno fluvial e as trilhas anunciadas são interessantes para passeios e descanso, mas o acesso a praias marítimas e ao comércio não está caracterizado. O cenário rural sugere dependência de carro para abastecimento e saídas, sem permitir estimar tempos.",
+      "pontos_positivos": [
+        "Trilhas e Salto Morato nas proximidades segundo descrição",
+        "Entorno natural com tranquilidade declarada"
+      ],
+      "pontos_negativos": [
+        "Provável dependência de carro para serviços e praia marítima"
+      ],
+      "evidencias": [
+        "Descrição: Rio Tagaçaba e cachoeira do Salto Morato a poucos minutos.",
+        "Galeria: estrada de terra e vegetação abundante; texto complementar: Guaraqueçaba."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Dois quartos separados, um com cama de casal e outro com beliche visível, oferecem alguma privacidade. A distribuição para oito não está demonstrada; o ar-condicionado e ventiladores anunciados ajudam, mas sua localização não está clara.",
+      "pontos_positivos": [
+        "Dois dormitórios identificáveis",
+        "Ar-condicionado e ventiladores anunciados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: cama de casal e beliche, com outra superfície de dormir parcialmente visível.",
+        "Texto complementar: dois quartos, uma cama no cabeçalho e dez hóspedes permitidos."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha é simples, mas tem fogão, geladeira, bancada e utensílios anunciados, viabilizando refeições. Um único banheiro para oito cria fila após atividades aquáticas, e água quente, Wi-Fi e lavanderia não são oferecidos. Estacionamento no terreno e ducha externa ajudam na rotina.",
+      "pontos_positivos": [
+        "Cozinha equipada com itens essenciais, fogão e freezer anunciados",
+        "Estacionamento gratuito e ducha externa"
+      ],
+      "pontos_negativos": [
+        "Um banheiro social",
+        "Água quente, Wi-Fi e máquina de lavar não oferecidos"
+      ],
+      "evidencias": [
+        "Descrição: cozinha equipada, banheiro social e estacionamento.",
+        "Comodidades: refrigerador, fogão a gás, micro-ondas, freezer e utensílios; indisponibilidade de água quente, Wi-Fi e máquina de lavar.",
+        "Galeria: bancada de cozinha, fogão e banheiro compacto."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A varanda coberta com mesa longa, churrasqueira, rede e vista do rio é especialmente adequada a oito amigos, oferecendo um ponto de encontro mesmo sob chuva moderada. O quintal privativo amplia o lazer e a margem do rio permite atividades anunciadas; a sala interna é mais modesta e equipamentos náuticos devem ser providenciados pelo grupo.",
+      "pontos_positivos": [
+        "Varanda coberta com mesa anunciada para 15 pessoas e churrasqueira",
+        "Quintal privativo, rede, rampa e vista para o rio",
+        "Possibilidade de pesca e lazer junto à água"
+      ],
+      "pontos_negativos": [
+        "Sala interna com assentos mais limitados",
+        "Equipamento próprio necessário para caiaque ou pesca"
+      ],
+      "evidencias": [
+        "Galeria: varanda ampla, mesa comprida, redes, churrasqueira e áreas verdes à margem do rio.",
+        "Descrição e destaques: propriedade privativa, rampa de barcos e atividades fluviais; levar equipamento."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "O interior tem aparência simples e funcional, com revestimentos, móveis básicos e áreas de circulação desobstruídas. Há acabamento modesto e marcas de uso em algumas superfícies, sem evidências suficientes de um problema grave de manutenção ou higiene.",
+      "pontos_positivos": [
+        "Ambientes desobstruídos e revestimentos aparentemente funcionais"
+      ],
+      "pontos_negativos": [
+        "Acabamentos e superfícies com desgaste aparente localizado"
+      ],
+      "evidencias": [
+        "Galeria: banheiro revestido com cortina, cozinha e varanda simples; exteriores vegetados.",
+        "Texto complementar: ainda sem avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A descrição detalha a natureza da estadia, a privacidade, o acesso e a necessidade de levar equipamentos para determinadas atividades; as imagens são coerentes com essa proposta. O anfitrião informa resposta em até um dia e taxa de 100%. A distribuição efetiva de leitos permanece mal documentada, e não há relatos de entrega.",
+      "pontos_positivos": [
+        "Descrição específica das atividades e do espaço",
+        "Self check-in com cofre e taxa de resposta anunciada de 100%"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: casa inteira, dois quartos, varanda, rio e recomendações de equipamento.",
+        "Texto complementar: dez hóspedes, uma cama no cabeçalho, sem avaliações; resposta em até um dia.",
+        "Galeria: dois quartos e varanda com churrasqueira compatíveis com descrição."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala",
+      "Cozinha",
+      "Dois quartos",
+      "Banheiro",
+      "Varanda com churrasqueira",
+      "Quintal e margem do rio"
+    ],
+    "observacoes": [
+      "A varanda longa e coberta funciona como núcleo coletivo.",
+      "A cozinha tem bancada junto à janela e fogão.",
+      "A casa é elevada, com escadas visíveis; há vegetação e acesso fluvial."
+    ],
+    "limitacoes": [
+      "Resolução reduzida impede verificar detalhes de colchões e revestimentos.",
+      "Capacidade de todos os leitos e condições de banho no rio não verificáveis pelas fotos."
+    ]
+  },
+  "parecer": {
+    "resumo": "Refúgio fluvial com excelente vocação para permanência coletiva e infraestrutura doméstica básica.",
+    "experiencia_esperada": "O grupo pode aproveitar refeições na varanda e atividades na natureza, com concessões no banho e necessidade de esclarecer os leitos e a logística para praias marítimas.",
+    "principais_pontos_positivos": [
+      "Varanda ampla e coberta",
+      "Quintal privativo e rio",
+      "Cozinha com itens essenciais"
+    ],
+    "principais_pontos_negativos": [
+      "Um banheiro",
+      "Sem Wi-Fi e água quente na lista",
+      "Acesso a praias marítimas não caracterizado"
+    ],
+    "diferenciais": [
+      "Mesa longa, churrasqueira e paisagem fluvial"
+    ],
+    "divergencias": [
+      "Cabeçalho registra uma cama, enquanto as imagens mostram mais de uma estrutura de dormir; quantidade total não esclarecida."
+    ],
+    "pendencias": [
+      "Confirmar camas para oito, climatização dos quartos, duas vagas, condições de acesso e banho, trajeto ao mar e comércio."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

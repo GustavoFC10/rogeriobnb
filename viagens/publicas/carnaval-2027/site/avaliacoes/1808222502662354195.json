@@ -1,0 +1,177 @@
+{
+  "airbnb_id": "1808222502662354195",
+  "titulo": "Casa 2 andar na Praia- leia descrição",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Total exibido de R$ 1.010,00 para 8 hóspedes, de 06/02 a 09/02/2027, com botão Reservar e parâmetros confirmados; dentro do teto de R$ 3.600.",
+      "Capacidade publicada de oito hóspedes.",
+      "Check-in após 15h; checkout não capturado.",
+      "Cancelamento gratuito antes de 07/01, parcial antes de 30/01."
+    ],
+    "pendencias": [
+      "Detalhamento das taxas não capturado; não há cobrança adicional obrigatória identificada. Confirmar total no fechamento e disponibilidade atual.",
+      "Regras integrais não capturadas.",
+      "Estacionamento gratuito anunciado, capacidade para dois carros não informada.",
+      "Confirmar possibilidade de acomodar oito na distribuição publicada e condições de acesso."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1010,
+    "por_pessoa_brl": 126.25,
+    "origem": "anuncio_capturado",
+    "provisorio": false
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A descrição cita várias praias de São Francisco do Sul e o centro histórico como opção de passeio, o que indica alternativas de roteiro. Não informa distância, percurso ou comércio imediato; com dois carros a base parece utilizável, mas não é possível confirmar a conveniência das idas diárias à praia.",
+      "pontos_positivos": [
+        "Várias praias e centro histórico citados como opções de passeio"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral: proximidade declarada das praias Forte, Capri, Itaguaçu e Enseada; centro histórico.",
+        "Texto complementar: São Francisco do Sul, SC; sem distância quantificada."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Há três camas de casal e uma de viúva em dois quartos, sem necessidade declarada de transformar a sala em dormitório. Para oito, a cama de viúva precisaria ser compartilhada, com provável concessão de conforto. Os quartos têm cortinas e ventiladores declarados; a unidade de ar visível não é oferecida como comodidade.",
+      "pontos_positivos": [
+        "Quatro camas fixas em dois quartos",
+        "Cortinas e ventiladores",
+        "Sala não declarada como dormitório"
+      ],
+      "pontos_negativos": [
+        "Quatro pessoas em cada quarto se a cama de viúva for compartilhada",
+        "Compartilhamento de cama de viúva pode restringir conforto"
+      ],
+      "evidencias": [
+        "Distribuição: quarto 1 duas camas de casal; quarto 2 casal e viúva.",
+        "Galeria: quartos com cortinas, ventilador visível no quarto 2 e aparelho de ar no quarto 1.",
+        "Comodidades: ar-condicionado não oferecido."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha declarada, refrigerador e lavadora ajudam na rotina; as fotos mostram a cozinha junto à sala, sem detalhar preparo para oito. Um único banheiro com água quente cria gargalo para os banhos. O acesso é ao segundo andar, e estacionamento gratuito existe, mas não há confirmação de duas vagas.",
+      "pontos_positivos": [
+        "Cozinha, refrigerador, lavadora e Wi-Fi anunciados",
+        "Água quente",
+        "Estacionamento gratuito"
+      ],
+      "pontos_negativos": [
+        "Um banheiro para oito",
+        "Acesso ao segundo pavimento"
+      ],
+      "evidencias": [
+        "Descrição: segundo andar, cozinha completa, banheiro com água quente.",
+        "Galeria: geladeira e móveis de cozinha junto à sala; banheiro com box; veículo atrás do portão.",
+        "Comodidades: lavadora e estacionamento gratuito no local."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A sala integrada e bem iluminada tem sofás e TV, favorecendo conversas e descanso coletivo. A galeria não demonstra mesa de refeições para oito nem espaço externo acessível à unidade superior, limitando a certeza sobre refeições coletivas e alternativas de lazer prolongado.",
+      "pontos_positivos": [
+        "Sala iluminada com sofás e TV",
+        "Ambiente integrado com janelas amplas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: sala com sofá em L/conjunto de sofás, TV e janelas; fachada de dois pavimentos.",
+        "Descrição: aluguel do segundo andar; nenhuma área externa de lazer especificada."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Piso, paredes e banheiro parecem em estado satisfatório, sem sinais evidentes de danos importantes nas fotos. Camas e móveis são simples e mostram uso, sem comprovação de problema de higiene. Não há avaliações para corroborar limpeza.",
+      "pontos_positivos": [
+        "Piso e revestimentos aparentemente bem mantidos",
+        "Banheiro com box e mobiliário íntegro"
+      ],
+      "pontos_negativos": [
+        "Algum desgaste aparente nas camas e acabamentos"
+      ],
+      "evidencias": [
+        "Galeria: piso brilhante, paredes claras, banheiro revestido e camas usadas.",
+        "Texto complementar: anúncio novo sem avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O título e a descrição esclarecem que somente o segundo andar está incluído, e as imagens confirmam a estrutura de quartos e banheiro. A taxa de resposta de 96% em até uma hora é favorável. A ausência de histórico e a indefinição de acessos/estacionamento impedem segurança maior, sem evidência de descumprimento.",
+      "pontos_positivos": [
+        "Escopo de aluguel do segundo andar explícito",
+        "Descrição visualmente coerente em aspectos centrais",
+        "Indicadores de comunicação favoráveis"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral: segundo andar da casa.",
+        "Galeria: fachada de dois pavimentos, dois quartos e um banheiro.",
+        "Texto complementar: anfitrião há um mês, 96% de resposta em até uma hora, sem avaliações."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala integrada à cozinha",
+      "Quarto 1",
+      "Quarto 2",
+      "Banheiro",
+      "Corredor",
+      "Fachada e pátio de estacionamento"
+    ],
+    "observacoes": [
+      "Sala tem grande área envidraçada e sofás; cozinha parcialmente visível.",
+      "Quartos possuem camas fixas, mas a cama de viúva tem largura inferior à de casal.",
+      "Um veículo é visível atrás do portão; não comprova disponibilidade de duas vagas."
+    ],
+    "limitacoes": [
+      "Equipamentos e bancada da cozinha não detalhados.",
+      "Acesso ao segundo andar e eventuais áreas compartilhadas não mostrados.",
+      "Aparelho de ar visível não confirma disponibilização, pois a comodidade está listada como não oferecida.",
+      "Não se identifica mesa de jantar coletiva nem área externa de uso da unidade."
+    ]
+  },
+  "parecer": {
+    "resumo": "Unidade superior simples, com sala agradável e quatro camas fixas, mas estrutura coletiva limitada pelo único banheiro e pela distribuição de dormir.",
+    "experiencia_esperada": "Pode funcionar como base para passeios e praia, com refeições e descanso na sala; é preciso confirmar acesso, distância real da praia e conforto para oito.",
+    "principais_pontos_positivos": [
+      "Sala clara com sofás",
+      "Cozinha e lavadora anunciadas",
+      "Camas fixas em quartos"
+    ],
+    "principais_pontos_negativos": [
+      "Um banheiro para oito",
+      "Cama de viúva teria de ser compartilhada para atingir oito lugares",
+      "Deslocamentos à praia não quantificados"
+    ],
+    "diferenciais": [
+      "Sala ampla e iluminada no segundo andar"
+    ],
+    "divergencias": [
+      "Aparelho de ar visível no quarto, mas ar-condicionado consta como não oferecido; não foi considerado disponível."
+    ],
+    "pendencias": [
+      "Confirmar distância a pé e de carro até praia e mercados, capacidade da cama de viúva, utensílios e assentos, duas vagas, acesso independente e áreas compartilhadas."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

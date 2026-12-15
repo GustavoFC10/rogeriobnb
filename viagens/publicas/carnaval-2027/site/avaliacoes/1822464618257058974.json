@@ -1,0 +1,175 @@
+{
+  "airbnb_id": "1822464618257058974",
+  "titulo": "Casa rústica e aconchegante, ambiente familiar.",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Capacidade normalizada de oito e cabeçalho de nove; ambos permitem oito. Descrição informa duas camas de casal, uma de solteiro e dois colchões de casal adicionais.",
+      "Descrição declara uma vaga coberta e espaço para três carros adicionais, compatível com dois veículos; campo normalizado de vagas apresenta divergência de extração.",
+      "Check-in depois das 10h e checkout antes das 10h.",
+      "Total exibido de R$ 1.500,00 para 8 hóspedes e três noites. de 06/02 a 09/02/2027. com botão de reserva na captura,"
+    ],
+    "pendencias": [
+      "Confirmar limite exato de hóspedes, quantidade de vagas utilizáveis diante da divergência registrada e regras integrais.",
+      "Confirmar composição do total e eventual existência de taxas obrigatórias adicionais; detalhamento não capturado."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1500,
+    "por_pessoa_brl": 187.5,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A descrição situa praia, restaurantes e lanchonetes a cinco minutos, favorecendo a rotina e passeios curtos. Não especifica se o tempo é a pé ou de carro, nem detalha trajeto e mercados; a conveniência deve ser confirmada.",
+      "pontos_positivos": [
+        "Praia e alimentação próximas segundo anfitriã",
+        "São Francisco do Sul identificado"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral: cinco minutos da praia, restaurantes e lanchonetes.",
+        "Texto complementar: São Francisco do Sul, Santa Catarina."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Três quartos permitem distribuir melhor o grupo. Duas camas de casal e uma de solteiro oferecem cinco lugares fixos e dois colchões de casal complementam a capacidade. A necessidade de montar colchões e a circulação aparentemente reduzida em alguns quartos limitam o conforto.",
+      "pontos_positivos": [
+        "Três dormitórios separados",
+        "Colchões de casal adicionais declarados"
+      ],
+      "pontos_negativos": [
+        "Três ou mais hóspedes dependerão de colchões adicionais",
+        "Espaço aparente limitado para abrir os colchões"
+      ],
+      "evidencias": [
+        "Descrição: duas camas de casal, uma de solteiro e dois colchões de casal.",
+        "Tour: quartos 1, 2 e 3; escada para parte dos dormitórios.",
+        "Ar-condicionado não incluso; ventilação térmica não detalhada."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha em L, com bancada, armários e geladeira, somada aos utensílios e ao fogão a lenha declarado, favorece o preparo de refeições. Lavadora, secadora e estacionamento amplo anunciado facilitam a rotina. O banheiro único para oito e a escada interna são concessões.",
+      "pontos_positivos": [
+        "Bancadas e armazenamento de cozinha",
+        "Lavanderia, água quente e itens básicos anunciados",
+        "Uma vaga coberta e três adicionais descritas"
+      ],
+      "pontos_negativos": [
+        "Um banheiro",
+        "Escada interna para parte dos ambientes"
+      ],
+      "evidencias": [
+        "Galeria: cozinha em L com geladeira e bancada, lavanderia, escada e banheiro.",
+        "Descrição: garagem coberta para um e espaço para três carros.",
+        "Comodidades: água quente, máquina de lavar, secadora, Wi-Fi e itens de cozinha."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A área externa com jardim, churrasqueira, fogão a lenha e mesa grande com bancos e cadeiras é um espaço promissor para reunir oito. O jardim oferece alternativas de relaxamento e a sala serve de apoio em tempo ruim; a configuração exata da área de refeições coberta não está nítida.",
+      "pontos_positivos": [
+        "Jardim amplo e ambientado",
+        "Mesa coletiva, churrasqueira e fogão a lenha declarados",
+        "Sala com sofás e TV"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: área externa ampla com churrasqueira, fogão a lenha, mesa grande, dois bancos e três cadeiras.",
+        "Galeria: jardim, varanda e sala com estofados."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O estilo rústico não indica por si só má conservação. As imagens sugerem móveis e revestimentos de uso doméstico, jardim cuidado e acabamentos com sinais de idade, mas a resolução reduzida impede verificar detalhes de manutenção e higiene.",
+      "pontos_positivos": [
+        "Jardim aparentemente cuidado",
+        "Ambientes mobiliados e organizados de forma funcional"
+      ],
+      "pontos_negativos": [
+        "Sinais aparentes de uso em alguns acabamentos, sem gravidade verificável"
+      ],
+      "evidencias": [
+        "Galeria: jardim, móveis de madeira e banheiro; mosaico estreito e de baixa resolução.",
+        "Sem avaliações de hóspedes."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A descrição é relativamente específica sobre camas, estacionamento e área de convivência, e a galeria corrobora os principais ambientes. A comunicação anunciada é favorável. Não há histórico de entrega e a divergência de vagas registrada na extração requer conferência, sem comprovar informação enganosa.",
+      "pontos_positivos": [
+        "Descrição detalhada das condições de uso",
+        "100% de resposta, até uma hora"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição e texto complementar: uma vaga coberta e três adicionais, colchões extras e área externa.",
+        "Captura: divergência no campo de vagas de estacionamento, sem valores conflitantes identificados.",
+        "Anúncio novo, sem avaliações."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala",
+      "Cozinha em L",
+      "Três quartos",
+      "Banheiro",
+      "Lavanderia",
+      "Escada",
+      "Varanda e jardim"
+    ],
+    "observacoes": [
+      "Cozinha com bancadas em L e armários aparenta boa organização para preparo de refeições.",
+      "Jardim e varanda favorecem permanência no imóvel; sala com sofás oferece alternativa interna.",
+      "Escada e dormitórios de tamanhos aparentemente distintos influenciam distribuição e circulação."
+    ],
+    "limitacoes": [
+      "Mosaico muito estreito (301 px), com detalhes de conservação e mobiliário difíceis de distinguir.",
+      "Não é possível confirmar visualmente a montagem dos colchões extras, capacidade da mesa externa ou todas as vagas."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa rústica com jardim e área externa de convivência bem descrita, com três quartos e infraestrutura doméstica útil ao grupo.",
+    "experiencia_esperada": "Boa perspectiva para alternar praia, refeições coletivas e descanso no jardim, com concessões no uso do banheiro e nos lugares de dormir adicionais.",
+    "principais_pontos_positivos": [
+      "Jardim e área externa coletiva",
+      "Cozinha e lavanderia",
+      "Estacionamento amplo declarado"
+    ],
+    "principais_pontos_negativos": [
+      "Banheiro único",
+      "Dependência de colchões adicionais"
+    ],
+    "diferenciais": [
+      "Churrasqueira, fogão a lenha e mesa coletiva no ambiente externo"
+    ],
+    "divergencias": [
+      "Capacidade normalizada oito versus nove no cabeçalho.",
+      "Campo normalizado de vagas indefinido/divergente, enquanto descrição declara quatro lugares no total."
+    ],
+    "pendencias": [
+      "Confirmar trajeto e modalidade dos cinco minutos à praia, espaço para colchões, ventilação dos quartos, proteção contra chuva na área coletiva e vagas.",
+      "Confirmar regras integrais e condições de higiene/manutenção não discerníveis na galeria."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

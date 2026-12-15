@@ -1,0 +1,190 @@
+{
+  "airbnb_id": "1042098722224569236",
+  "titulo": "Aconchegante, próxima mercados/farmácia/lanchonete",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Oferta com botão de reserva exibido na captura para 8 hóspedes, de 06/02/2027 a 09/02/2027 (3 noites), com total anunciado de R$ 2315.00, dentro do teto de R$ 3.600.",
+      "Capacidade anunciada de 10 hóspedes.",
+      "Estacionamento gratuito no local, sem indicação de duas vagas.",
+      "Check-in depois das 14:00 e checkout antes das 11:00.",
+      "Cancelamento gratuito antes de 07/01/2027 e reembolso parcial se cancelado antes de 30/01."
+    ],
+    "pendencias": [
+      "Confirmar composição do total e eventual existência de taxas obrigatórias adicionais: o detalhamento não foi capturado e o campo de inclusão de taxas está indefinido.",
+      "Reconfirmar disponibilidade antes de reservar e consultar as regras integrais não capturadas.",
+      "Confirmar duas vagas, arranjo de camas e regras de uso.",
+      "Esclarecer divergência de bairro registrada pela captura."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2315,
+    "por_pessoa_brl": 289.38,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A caminhada declarada de cerca de 15 minutos até a Praia de Ipanema é administrável, embora idas repetidas com bagagem de praia possam ser menos práticas. O acesso à avenida com mercados, farmácias e alimentação favorece a autonomia cotidiana. Um hóspede corrobora a tranquilidade da vizinhança, mas a divergência de bairro indicada na extração exige confirmação.",
+      "pontos_positivos": [
+        "Praia acessível a pé segundo anúncio",
+        "Comércio variado nas proximidades",
+        "Relato favorável sobre vizinhança"
+      ],
+      "pontos_negativos": [
+        "Caminhada de aproximadamente 15 minutos para chegar à praia, com alguma concessão logística"
+      ],
+      "evidencias": [
+        "Descrição integral: balneário de Ipanema e proximidade da avenida comercial",
+        "Destaques: 15 minutos a pé da Praia de Ipanema",
+        "Comentário de janeiro de 2024: vizinhança tranquila e praias excelentes",
+        "Captura: divergência no campo bairro_balneario, sem valores explicitados"
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Dois quartos com camas de casal e beliche visível dão uma base para o descanso, mas as fotos não demonstram oito lugares adequados sem recorrer a outros arranjos. A sala tem sofá que aparenta ser conversível, sem confirmação de uso para dormir. A ventilação por ventiladores visíveis ajuda, mas a lotação dos dormitórios implica concessões de privacidade e espaço.",
+      "pontos_positivos": [
+        "Dois dormitórios com portas",
+        "Camas de casal e beliche visíveis",
+        "Ventiladores e cortinas"
+      ],
+      "pontos_negativos": [
+        "Concentração de oito pessoas em dois quartos ou necessidade de arranjo adicional",
+        "Pouca circulação aparente no quarto com beliche"
+      ],
+      "evidencias": [
+        "Capacidade: 2 quartos e 5 camas",
+        "Galeria: camas de casal, beliche, ventiladores, sofá de sala",
+        "Comodidades: ar-condicionado indisponível",
+        "Comentário: boa acomodação, sem detalhe do sono"
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha com fogão, refrigerador e bancada permite preparar refeições, embora a superfície de trabalho seja reduzida para o grupo. Um único banheiro e a indicação expressa de água quente indisponível são limitações importantes para banhos após a praia. Internet e estacionamento ajudam; será necessário levar itens básicos.",
+      "pontos_positivos": [
+        "Cozinha com utensílios declarados e equipamentos visíveis",
+        "Wi-Fi",
+        "Estacionamento gratuito"
+      ],
+      "pontos_negativos": [
+        "Um banheiro para oito e água quente não oferecida",
+        "Bancada pequena",
+        "Itens básicos não oferecidos"
+      ],
+      "evidencias": [
+        "Descrição: cozinha com utensílios",
+        "Galeria: pia, refrigerador, fogão e banheiro com cortina de chuveiro",
+        "Comodidades e texto complementar: água quente e itens básicos indisponíveis, Wi-Fi e estacionamento gratuitos"
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A área coberta com churrasqueira nos fundos é útil para conversar e preparar refeições ao ar livre, inclusive com algum abrigo. O interior tem uma sala compacta com sofá e TV e mesa de jantar de poucos assentos visíveis, limitando reuniões confortáveis de oito. A área externa compensa em parte, mas seu mobiliário para todo o grupo não está demonstrado.",
+      "pontos_positivos": [
+        "Churrasqueira em área coberta",
+        "TV e área para refeições",
+        "Possibilidade de alternar interior e espaço externo"
+      ],
+      "pontos_negativos": [
+        "Sala e mesa aparentemente pequenas para reunir oito confortavelmente"
+      ],
+      "evidencias": [
+        "Descrição integral: ampla área coberta nos fundos com churrasqueira",
+        "Galeria: sala com sofá, TV, mesa com bancos e área externa coberta com churrasqueira"
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A casa apresenta instalações simples e aparência geral utilizável, com pisos e paredes razoavelmente íntegros. Há mobiliário e acabamentos de uso cotidiano, sem evidência visual clara de degradação grave. O único comentário não especifica higiene, portanto a nota descreve principalmente o estado aparente, não uma garantia de limpeza.",
+      "pontos_positivos": [
+        "Ambientes aparentemente organizados",
+        "Piso e superfícies em condição visual funcional"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: sala, quartos, cozinha e banheiro simples com cortina",
+        "Comentário de janeiro de 2024: boa acomodação, sem menção específica de limpeza"
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O anúncio descreve uma casa simples, dois quartos, cozinha e área coberta, em linha com a galeria; o comentário disponível relata boa acomodação e entorno favorável. Não há divergência de entrega documentada. A evidência de uma única estadia antiga é limitada e o alerta de normalização do bairro precisa ser esclarecido, sem ser tomado como falha comprovada do anfitrião.",
+      "pontos_positivos": [
+        "Descrição simples e coerente com ambientes visíveis",
+        "Um relato de estadia favorável",
+        "Horários explícitos"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral e galeria: cozinha, quartos e churrasqueira coberta",
+        "Comentário de janeiro de 2024: boa acomodação, vizinhança tranquila e praias excelentes",
+        "Texto complementar: 3 anos hospedando, uma avaliação",
+        "Captura: divergência de bairro sem valores"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha",
+      "Área de jantar",
+      "Dois quartos",
+      "Banheiro",
+      "Área coberta com churrasqueira"
+    ],
+    "observacoes": [
+      "Sala estreita com sofá e TV; mesa com bancos em ambiente integrado à cozinha.",
+      "Um quarto tem cama de casal e prateleiras abertas; outro mostra cama de casal e beliche, com pouco espaço de circulação.",
+      "Banheiro simples com cortina de chuveiro.",
+      "A área dos fundos tem cobertura e churrasqueira, mas poucos assentos podem ser confirmados."
+    ],
+    "limitacoes": [
+      "Uma imagem adicional está em branco; estacionamento não aparece claramente.",
+      "Não é possível confirmar o total de lugares de dormir, funcionamento de equipamentos ou capacidade da mesa externa."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa simples perto de comércio, com churrasqueira coberta e estrutura interna compacta.",
+    "experiencia_esperada": "Pode servir como base para praia e refeições caseiras, com convivência concentrada na área coberta. O grupo deve planejar banhos, itens básicos e a organização dos lugares para dormir.",
+    "principais_pontos_positivos": [
+      "Comércio próximo e praia acessível a pé",
+      "Churrasqueira coberta",
+      "Relato favorável de acomodação e vizinhança"
+    ],
+    "principais_pontos_negativos": [
+      "Água quente não oferecida e apenas um banheiro",
+      "Quartos e sala compactos",
+      "Itens básicos não oferecidos"
+    ],
+    "diferenciais": [
+      "Área coberta nos fundos para churrasco e permanência"
+    ],
+    "divergencias": [
+      "Captura informa divergência de bairro sem valores, apesar de descrição e destaque apontarem Ipanema; não há base para atribuir erro ao anfitrião."
+    ],
+    "pendencias": [
+      "Confirmar endereço e trajeto",
+      "Distribuição das cinco camas para oito adultos",
+      "Duas vagas",
+      "Condições efetivas do banho e itens de cama/banho"
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

@@ -1,0 +1,178 @@
+{
+  "airbnb_id": "1482648040659000812",
+  "titulo": "Apartamento aconchegante",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "inelegivel",
+    "motivos": [
+      "Captura exibe datas indisponíveis para oito hóspedes em 06–09/02/2027; não há total utilizável.",
+      "Cabeçalho do texto complementar anuncia oito hóspedes em dois quartos; campo normalizado indica dez hóspedes em três quartos. Ambos permitem oito, mas a distribuição precisa ser esclarecida.",
+      "Estacionamento gratuito anunciado, sem quantidade de vagas; check-in após 15h, self check-in com cofre. Envio de cópia dos documentos de todos os hóspedes exigido. Cancelamento gratuito antes de 05/02/2027 segundo política capturada."
+    ],
+    "pendencias": [
+      "Preço, eventual disponibilidade, checkout, regras integrais, quantidade de vagas e configuração dos quartos."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": null,
+    "por_pessoa_brl": null,
+    "origem": "desconhecido",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 4,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O apartamento está em Joinville, próximo a uma praça, e um hóspede elogia a localização de forma genérica. Para o roteiro centrado em praia, não há evidências de acesso costeiro conveniente; a localização urbana sugere necessidade de deslocamento de carro, sem distância comprovada.",
+      "pontos_positivos": [
+        "Praça Antônio Barbi indicada a cerca de dez minutos a pé.",
+        "Relato genérico favorável de localização."
+      ],
+      "pontos_negativos": [
+        "Provável dependência de carro para aproveitar a praia, dado o contexto urbano."
+      ],
+      "evidencias": [
+        "Texto complementar: apartamento em Joinville e destaque de proximidade à praça.",
+        "Comentário de outubro de 2025: ótima localização."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A galeria apresenta dois quartos, com camas de casal e de solteiro aparentes, sem evidência clara de oito lugares fixos. O cabeçalho confirma dois quartos e quatro camas, contrariando os três quartos normalizados. O ar-condicionado anunciado e relatos de conforto favorecem o descanso, mas não é possível assegurar a distribuição para oito ou ausência de improvisos.",
+      "pontos_positivos": [
+        "Quartos com camas convencionais, cortinas e janela visível.",
+        "Ar-condicionado anunciado e relato de estadia confortável."
+      ],
+      "pontos_negativos": [
+        "Concentração provável de oito pessoas em dois quartos, com possível necessidade de lugares adicionais não identificados."
+      ],
+      "evidencias": [
+        "Galeria: quarto 1 com cama de casal e outra superfície de dormir aparente; quarto 2 com cama de casal e solteiro aparentes.",
+        "Cabeçalho: oito hóspedes, dois quartos, quatro camas.",
+        "Campo capacidade: três quartos, quatro camas.",
+        "Comentário de janeiro de 2026: estadia confortável."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha com bancada, armários, geladeira e fogão aparenta boa funcionalidade, reforçada por comentários sobre equipamentos. Um único banheiro concentra uso de oito pessoas, e água quente aparece como indisponível. A quantidade de vagas e a logística de acesso ao apartamento não estão comprovadas.",
+      "pontos_positivos": [
+        "Cozinha equipada e bancada funcional.",
+        "Máquina de lavar, Wi-Fi, estacionamento gratuito.",
+        "Self check-in."
+      ],
+      "pontos_negativos": [
+        "Um banheiro para oito.",
+        "Água quente listada como não oferecida."
+      ],
+      "evidencias": [
+        "Galeria: cozinha com bancadas e banheiro com box.",
+        "Comodidades: cozinha e itens básicos de cozinha, máquina de lavar e estacionamento.",
+        "Texto complementar: água quente indisponível.",
+        "Comentário de janeiro de 2026: super bem equipado."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Sala de estar e área de jantar são organizadas e permitem convivência interna, com TV e mesa de tamanho moderado. Pelas fotos, o sofá e os assentos não parecem acomodar todos confortavelmente ao mesmo tempo; não há evidência de área externa de lazer utilizável pelo grupo.",
+      "pontos_positivos": [
+        "Sala com TV e área de jantar definida.",
+        "Espaços internos protegidos de chuva."
+      ],
+      "pontos_negativos": [
+        "Capacidade aparente de assentos limitada para oito.",
+        "Área social essencialmente interna nas imagens."
+      ],
+      "evidencias": [
+        "Galeria: sofá, painel de TV, mesa retangular com cadeiras e fachada do edifício.",
+        "Comodidades: TV."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O acabamento e mobiliário aparentam bom estado, e hóspedes anteriores elogiaram limpeza. O comentário mais recente, de julho de 2026, relata utensílios mal lavados e enxoval aparentemente não higienizado, ressalva concreta que impede considerar a higiene consistentemente boa. Não há evidência de repetição ou reparação dessa falha.",
+      "pontos_positivos": [
+        "Revestimentos e mobiliário aparentemente conservados.",
+        "Comentários anteriores de limpeza e organização."
+      ],
+      "pontos_negativos": [
+        "Relato recente de utensílios mal lavados e dúvida sobre higiene de lençóis e edredom."
+      ],
+      "evidencias": [
+        "Galeria: cozinha, quartos, banheiro e sala sem deterioração grave evidente.",
+        "Comentário de julho de 2026 sobre higiene.",
+        "Comentários de janeiro de 2026 e setembro de 2025 elogiam limpeza."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Relatos de expectativas atendidas, anfitriã acessível e contratempos superados dão base favorável para entrega e atendimento. O histórico do imóvel e o self check-in ajudam; a divergência de quartos parece associada à extração e precisa ser esclarecida, não caracteriza engano comprovado.",
+      "pontos_positivos": [
+        "Anfitriã acessível e relatos de estadia conforme expectativas.",
+        "Superhost, quatro anos de hospedagem e instrução de self check-in."
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentários de janeiro de 2026 e setembro de 2025: expectativas atendidas e anfitriã acessível.",
+        "Texto complementar: nove avaliações e comunicação/check-in bem avaliados.",
+        "Descrição: exige documentos de todos."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha",
+      "Área de jantar",
+      "Dois quartos fotografados",
+      "Banheiro",
+      "Fachada do edifício"
+    ],
+    "observacoes": [
+      "Cozinha com armários e bancada alongada.",
+      "Área social interna com sofá e mesa de jantar, sem assentos claramente suficientes para oito.",
+      "Banheiro com box e bancada; dois quartos mostrados."
+    ],
+    "limitacoes": [
+      "Galeria não comprova terceiro quarto, capacidade de oito em camas, quantidade de vagas nem pavimento.",
+      "Não é possível avaliar higiene do enxoval ou dos utensílios pelas fotos."
+    ]
+  },
+  "parecer": {
+    "resumo": "Apartamento urbano funcional para uma estadia interna, mas com limitações de espaço coletivo e acesso à praia não demonstrado.",
+    "experiencia_esperada": "Pode oferecer descanso e refeições em ambiente organizado, porém a distribuição dos oito e o uso do único banheiro exigem planejamento.",
+    "principais_pontos_positivos": [
+      "Cozinha bem equipada.",
+      "Anfitriã com histórico favorável de atendimento.",
+      "Sala e área de jantar separadas funcionalmente."
+    ],
+    "principais_pontos_negativos": [
+      "Um banheiro para oito.",
+      "Relato recente de falhas de higiene.",
+      "Poucos assentos sociais aparentes.",
+      "Trajeto à praia não documentado."
+    ],
+    "diferenciais": [
+      "Self check-in e equipamentos domésticos elogiados."
+    ],
+    "divergencias": [
+      "Cabeçalho: oito hóspedes e dois quartos; normalização: dez hóspedes e três quartos. Galeria mostra dois quartos."
+    ],
+    "pendencias": [
+      "Confirmar camas, quartos, água quente, quantidade de vagas, checkout, higiene e regras integrais."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

@@ -1,0 +1,177 @@
+{
+  "airbnb_id": "1754972096023004865",
+  "titulo": "Casa na praia",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Total de R$ 1730.00 exibido para 8 hóspedes, de 06/02/2027 a 09/02/2027, com botão Reservar habilitado na captura; abaixo de R$ 3.600. Nenhuma taxa adicional quantificada para somar.",
+      "Cabeçalho: 10 hóspedes; campo estruturado: 8; consulta para oito aceita na captura.",
+      "Estacionamento gratuito no local, sem quantidade de vagas indicada.",
+      "Cancelamento gratuito antes de 05/02/2027."
+    ],
+    "pendencias": [
+      "Detalhamento e inclusão das taxas obrigatórias não capturados; confirmar total final, regras integrais e disponibilidade antes da reserva.",
+      "Confirmar duas vagas, arranjo dos lugares de dormir e horários de entrada/saída."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1730,
+    "por_pessoa_brl": 216.25,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "A praia a 900 metros declarados e a presença de mercado e panificadora tornam a rotina de praia e abastecimento viável sem depender sempre dos carros. A caminhada é perceptível com itens de praia, mas não se conhece dificuldade especial do trajeto.",
+      "pontos_positivos": [
+        "Praia a 900 m declarados",
+        "Mercado e panificadora próximos",
+        "Praça próxima indicada"
+      ],
+      "pontos_negativos": [
+        "Caminhada de 900 m pode ser inconveniente com volume de itens de praia"
+      ],
+      "evidencias": [
+        "Descrição integral: praia de Guaratuba a 900 metros, mercado e panificadora próximos.",
+        "Destaques: praça Londrina a cerca de 5 minutos e praia a cerca de 10 minutos a pé."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 4.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Dois quartos e dez camas anunciadas podem comportar o grupo, porém a galeria não mostra dormitórios e evidencia colchões guardados junto à sala. Isso sugere possível arranjo flexível ou improvisado, não uma confirmação de que todos dormirão em camas fixas ou na sala.",
+      "pontos_positivos": [
+        "Dois quartos e dez camas declaradas"
+      ],
+      "pontos_negativos": [
+        "Concentração em dois dormitórios",
+        "Colchões armazenados na área social sugerem possível necessidade de montagem"
+      ],
+      "evidencias": [
+        "Texto complementar: 10 hóspedes, 2 quartos e 10 camas; campo estruturado: 8 hóspedes.",
+        "Galeria, Sala de estar: colchões encostados/empilhados.",
+        "Comodidades: ar-condicionado não oferecido; ventilador de parede aparece na área social, não nos quartos."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Há bancada com pequenos eletrodomésticos e pia, além de lavanderia, chuveiro externo e estacionamento declarados. Um único banheiro e água quente listada como indisponível reduzem a praticidade; a galeria não demonstra fogão, geladeira ou espaço integral de preparo.",
+      "pontos_positivos": [
+        "Cozinha declarada, bancada e pequenos eletrodomésticos visíveis",
+        "Máquina de lavar, chuveiro externo e Wi-Fi anunciados",
+        "Estacionamento gratuito declarado"
+      ],
+      "pontos_negativos": [
+        "Um banheiro para oito",
+        "Água quente listada como não oferecida"
+      ],
+      "evidencias": [
+        "Galeria, Cozinha completa: bancada, pia parcial, chaleira, aparelho semelhante a air fryer e panelas elétricas.",
+        "Comodidades: lavanderia, chuveiro externo, estacionamento, Wi-Fi; água quente não inclusa.",
+        "Capacidade: 1 banheiro."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A sala de jantar alongada, mesa de madeira com várias cadeiras, rede e ventilador favorecem permanência e refeições em grupo. A sala de TV é mais compacta e a cobertura visual não comprova área externa utilizável, nem assentos confortáveis para todos. Se os colchões forem usados na sala, a convivência noturna poderá perder espaço, efeito ainda não confirmado.",
+      "pontos_positivos": [
+        "Mesa de jantar com várias cadeiras",
+        "Rede e circulação interna relativamente livre",
+        "TV e ventilador na área social"
+      ],
+      "pontos_negativos": [
+        "Assentos estofados visíveis limitados"
+      ],
+      "evidencias": [
+        "Galeria, Área de jantar: mesa comprida, cadeiras, rede e ventilador.",
+        "Galeria, Sala de estar: sofá, poltrona e TV, colchões guardados.",
+        "Não há foto de área de lazer externa."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Piso, paredes, bancada e móveis sociais aparentam conservação adequada, sem sinais evidentes de dano importante nas imagens disponíveis. A falta de fotografias dos quartos e do banheiro impede estender a conclusão de cuidado ao imóvel inteiro.",
+      "pontos_positivos": [
+        "Revestimentos e bancada aparentam íntegros",
+        "Áreas sociais visualmente organizadas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: piso amadeirado, paredes claras, mesa e bancada sem deterioração evidente.",
+        "Anúncio sem avaliações; dormitórios e banheiro não fotografados."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true,
+      "justificativa": "As fotos corroboram a existência de áreas sociais e de parte da cozinha, mas não permitem verificar os quartos, os dez lugares anunciados ou a maior parte das instalações. A descrição é breve e não há relato de entrega; não existe base suficiente para julgar confiabilidade, nem evidência de descumprimento.",
+      "pontos_positivos": [
+        "Taxa de resposta declarada de 91%",
+        "Cozinha e área de jantar parcialmente corroboradas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral breve.",
+        "Galeria com seis imagens sem quartos e banheiro.",
+        "Texto complementar: ainda não tem avaliações; anfitrião responde em poucas horas."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Área de jantar",
+      "Cozinha parcialmente visível",
+      "Área interna com rede"
+    ],
+    "observacoes": [
+      "Mesa de madeira, rede e corredor social oferecem opções de descanso informal.",
+      "Colchões guardados junto à sala indicam necessidade de esclarecer a montagem de dormitórios.",
+      "Bancada com pequenos equipamentos e piso em bom estado aparente."
+    ],
+    "limitacoes": [
+      "Não mostra dormitórios, banheiro, garagem ou exterior.",
+      "Cozinha fotografada apenas parcialmente, sem confirmação visual de equipamentos principais.",
+      "Elementos da interface encobrem partes da imagem."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa em localização declarada conveniente para a rotina de praia, com área interna de convivência promissora, mas documentação física bastante parcial.",
+    "experiencia_esperada": "Permite alternar praia e refeições no imóvel. A qualidade do descanso dos oito e a rotina de preparo dependem de esclarecer quartos, colchões e cozinha completa.",
+    "principais_pontos_positivos": [
+      "Praia e serviços próximos declarados",
+      "Mesa coletiva e rede",
+      "Lavanderia e estacionamento anunciados"
+    ],
+    "principais_pontos_negativos": [
+      "Um banheiro",
+      "Possível necessidade de montar camas",
+      "Água quente listada como não oferecida"
+    ],
+    "diferenciais": [
+      "Rede na área social interna e mesa ampla"
+    ],
+    "divergencias": [
+      "Cabeçalho informa 10 hóspedes e campo estruturado 8; ambos admitem oito."
+    ],
+    "pendencias": [
+      "Confirmar disposição dos dez lugares anunciados e quais são fixos.",
+      "Solicitar imagens de quartos, banheiro, cozinha integral e estacionamento.",
+      "Confirmar água quente, ventilação dos dormitórios, roupa de cama e duas vagas."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

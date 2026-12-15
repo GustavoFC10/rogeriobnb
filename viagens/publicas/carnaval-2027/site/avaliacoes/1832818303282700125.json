@@ -1,0 +1,186 @@
+{
+  "airbnb_id": "1832818303282700125",
+  "titulo": "Ninho do Pia",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Oferta capturada para oito hóspedes, de 06/02/2027 a 09/02/2027, com total exibido de R$ 1.861,00, dentro do teto de R$ 3.600; botão Reservar habilitado na captura.",
+      "Capacidade anunciada de oito hóspedes.",
+      "Acesso exclusivamente marítimo, sem estacionamento junto ao imóvel; solução para os dois carros no continente não documentada.",
+      "Travessia de ida e volta não inclusa na hospedagem, valor desconhecido; é transporte necessário e separado do total de hospedagem, não somado sem valor e aplicabilidade conhecidos.",
+      "Check-in após 08h; horário de checkout não consta nesta captura.",
+      "Cancelamento gratuito antes de 05/02; reembolso parcial antes do check-in em 06/02."
+    ],
+    "pendencias": [
+      "Confirmar composição do total e eventual cobrança obrigatória adicional: detalhamento de taxas não capturado.",
+      "Confirmar disponibilidade atual e regras integrais antes de reservar.",
+      "Confirmar estacionamento no continente e travessia para oito pessoas com bagagens, horários e valores.",
+      "Confirmar identidade e condições de reserva: Galeria anexada é byte a byte idêntica à do anúncio 1832735271847253887; mesmo título, anfitrião, descrição substancial e capacidade. Pode ser o mesmo imóvel anunciado duas vezes; identidade física e disponibilidade independente precisam ser confirmadas.",
+      "Confirmar checkout."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1861,
+    "por_pessoa_brl": 232.63,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O mar a cerca de 50 m e restaurantes próximos facilitam a rotina local, mas o acesso exclusivamente marítimo limita deslocamentos espontâneos ao continente e exige organizar abastecimento e travessias. A proximidade da água não comprova condições de banho.",
+      "pontos_positivos": [
+        "Mar a cerca de 50 m, segundo anfitrião.",
+        "Restaurantes e lanchonetes próximos; trilhas e natureza declaradas."
+      ],
+      "pontos_negativos": [
+        "Acesso exclusivamente por embarcação, sem possibilidade de usar os carros até a casa.",
+        "Travessia declarada de 10 a 30 minutos, dependente de embarcação."
+      ],
+      "evidencias": [
+        "Descrição integral: comunidade de Piaçaguera na baía de Paranaguá, a 50 m do mar, restaurantes próximos e acesso marítimo exclusivo.",
+        "Texto complementar: Paranaguá, PR."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A distribuição declarada de quatro pessoas por quarto permite acomodar os oito em camas fixas sem transformar a cozinha em dormitório. Os quartos aparentam simples e compactos, com janelas, mas a ventilação efetiva e o conforto térmico precisam ser confirmados.",
+      "pontos_positivos": [
+        "Cama queen e três beliches, conforme distribuição anunciada.",
+        "Dois dormitórios, com janelas visíveis.",
+        "Itens básicos de cama anunciados."
+      ],
+      "pontos_negativos": [
+        "Quatro hóspedes por quarto, com privacidade limitada e predominância de beliches."
+      ],
+      "evidencias": [
+        "Capacidade: quarto 1 com queen e beliche; quarto 2 com dois beliches.",
+        "Galeria: um quarto com cama de casal e beliche; outro com dois beliches aparentes.",
+        "Comodidades: itens básicos incluídos, ar-condicionado não oferecido."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha compacta com geladeira, fogão e utensílios visíveis atende preparos simples, com área de bancada modesta. Um banheiro para oito concentra o uso. A logística de chegada exige descarregar pertences e resolver estacionamento no continente.",
+      "pontos_positivos": [
+        "Cozinha com fogão, geladeira e utensílios aparentes.",
+        "Wi-Fi e água quente anunciados."
+      ],
+      "pontos_negativos": [
+        "Um banheiro para oito hóspedes.",
+        "Carros não podem chegar ao imóvel; exige transferência de bagagens."
+      ],
+      "evidencias": [
+        "Galeria: cozinha integrada com geladeira, fogão, pia e estante de utensílios.",
+        "Capacidade: um banheiro; comodidades: água quente e Wi-Fi, sem máquina de lavar.",
+        "Descrição: acesso só por barco; estacionamento continental não documentado."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O gramado, a varanda coberta, a cadeira suspensa e a área de convívio externa tornam agradável ficar na casa quando o tempo permite. A mesa interna com banco em L parece limitada para oito simultaneamente; a varanda oferece abrigo, mas a capacidade de assentos não está demonstrada.",
+      "pontos_positivos": [
+        "Varanda comprida coberta, gramado e cadeira suspensa.",
+        "Mesa interna com banco em L e espaço externo para conversar.",
+        "Imagem noturna mostra uso do quintal com fogueira."
+      ],
+      "pontos_negativos": [
+        "Assentos internos aparentemente insuficientes para reunir os oito confortavelmente.",
+        "Não oferece TV; alternativas internas para chuva prolongada são modestas."
+      ],
+      "evidencias": [
+        "Galeria: exterior gramado, varanda com móveis, cadeira suspensa, mesa interna e cena noturna com fogueira.",
+        "Comodidades: móveis externos e ausência de TV."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A construção rústica de madeira parece organizada e razoavelmente conservada, com pisos e móveis utilizáveis. A simplicidade não indica defeito. Sem fotografia do banheiro ou avaliações, a condição sanitária completa permanece incerta.",
+      "pontos_positivos": [
+        "Ambientes fotografados aparentam organizados.",
+        "Varanda e pisos sem danos graves visíveis."
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: madeira externa, cozinha, camas e varanda; sem sinais inequívocos de avarias graves nas áreas mostradas.",
+        "Anúncio novo, sem avaliações."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O anúncio explica claramente acesso, opções de embarcação, tempo de travessia e exclusão do transporte da diária. As imagens corroboram a configuração básica. Não há histórico de estadias, e a identidade do anúncio requer confirmação devido à duplicidade exata da galeria.",
+      "pontos_positivos": [
+        "Descrição detalhada das condições de acesso e oferta de indicação de embarcação.",
+        "Distribuição de dormitórios compatível com a galeria."
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral: acesso marítimo, travessia e custos separados.",
+        "Texto complementar: anfitrião Luiz, começou em 2026, sem avaliações.",
+        "Galeria anexada é byte a byte idêntica à do anúncio 1832735271847253887; mesmo título, anfitrião, descrição substancial e capacidade. Pode ser o mesmo imóvel anunciado duas vezes; identidade física e disponibilidade independente precisam ser confirmadas."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Fachada de madeira",
+      "Gramado e quintal",
+      "Varanda coberta",
+      "Cozinha e jantar integrados",
+      "Dois dormitórios"
+    ],
+    "observacoes": [
+      "Casa de madeira com área verde e varanda coberta extensa.",
+      "Cozinha compacta com geladeira, fogão, estante e mesa com banco em L.",
+      "Dormitórios mostram beliches, cama de casal e janelas.",
+      "Cena noturna mostra fogueira no quintal, sem comprovar autorização irrestrita de uso."
+    ],
+    "limitacoes": [
+      "Banheiro não mostrado.",
+      "Não se confirmam capacidade total de assentos, privacidade externa, ventilação efetiva ou condições da praia.",
+      "Galeria anexada é byte a byte idêntica à do anúncio 1832735271847253887; mesmo título, anfitrião, descrição substancial e capacidade. Pode ser o mesmo imóvel anunciado duas vezes; identidade física e disponibilidade independente precisam ser confirmadas."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa rústica próxima ao mar, com ambiente natural e convivência principalmente externa; a logística depende de barco.",
+    "experiencia_esperada": "Pode proporcionar estadia descontraída e concentrada na ilha, com refeições simples e descanso em dois quartos. Para oito pessoas, o banheiro único e a necessidade de transportar compras e bagagens por embarcação são concessões importantes.",
+    "principais_pontos_positivos": [
+      "Mar próximo segundo anúncio",
+      "Varanda e gramado",
+      "Camas fixas para oito",
+      "Wi-Fi anunciado"
+    ],
+    "principais_pontos_negativos": [
+      "Acesso somente marítimo",
+      "Um banheiro",
+      "Convivência interna compacta"
+    ],
+    "diferenciais": [
+      "Experiência insular e quintal com varanda coberta"
+    ],
+    "divergencias": [
+      "Galeria anexada é byte a byte idêntica à do anúncio 1832735271847253887; mesmo título, anfitrião, descrição substancial e capacidade. Pode ser o mesmo imóvel anunciado duas vezes; identidade física e disponibilidade independente precisam ser confirmadas."
+    ],
+    "pendencias": [
+      "Confirmar identidade física e possibilidade de reserva independente deste anúncio.",
+      "Confirmar estacionamento dos dois carros no continente, embarcação para oito com bagagens, horários e abastecimento local.",
+      "Confirmar condições de banho no mar, banheiro, ventilação e regras de uso do quintal.",
+      "Confirmar horário de checkout."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

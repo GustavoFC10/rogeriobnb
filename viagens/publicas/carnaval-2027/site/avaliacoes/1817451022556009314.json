@@ -1,0 +1,193 @@
+{
+  "airbnb_id": "1817451022556009314",
+  "titulo": "Perfeito para Família",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Oferta com botão de reserva exibido na captura para 8 hóspedes, de 06/02/2027 a 09/02/2027 (3 noites), com total anunciado de R$ 2081.00, dentro do teto de R$ 3.600.",
+      "Capacidade anunciada de 8 hóspedes.",
+      "Estacionamento não confirmado no anúncio; pátio fotografado não comprova vagas.",
+      "Check-in depois das 14:00 e checkout antes das 12:00.",
+      "Cancelamento gratuito antes de 05/02/2027, reembolso parcial se cancelado antes do check-in."
+    ],
+    "pendencias": [
+      "Confirmar composição do total e eventual existência de taxas obrigatórias adicionais: o detalhamento não foi capturado e o campo de inclusão de taxas está indefinido.",
+      "Reconfirmar disponibilidade antes de reservar e consultar as regras integrais não capturadas.",
+      "Confirmar possibilidade de estacionar os dois carros e uso das áreas externas fotografadas."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2081,
+    "por_pessoa_brl": 260.13,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "O anúncio declara 900 m do mar e aproximadamente dez minutos a pé da Praia de Ipanema, permitindo idas à praia sem dependência obrigatória dos carros. Mercado e comércio próximos ajudam na rotina de refeições. O trajeto e as distâncias até os serviços não foram verificados.",
+      "pontos_positivos": [
+        "Praia a distância caminhável declarada",
+        "Mercado e comércio próximos segundo descrição"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral: 900m do mar, mercado, comércio e igreja próximos",
+        "Destaque: Praia de Ipanema a cerca de 10 minutos a pé",
+        "Texto complementar: Pontal do Paraná"
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A galeria mostra um dormitório com duas estruturas de beliche e outro com cama de casal, sugerindo uma distribuição concentrada, coerente com a oferta de seis camas, mas sem confirmação de todos os lugares para oito. Ventiladores de teto e de pedestal ajudam, porém não demonstram conforto térmico pleno para a lotação em fevereiro.",
+      "pontos_positivos": [
+        "Dois dormitórios separados",
+        "Beliches e cama de casal visíveis",
+        "Ventiladores visíveis"
+      ],
+      "pontos_negativos": [
+        "Concentração de hóspedes em poucos quartos",
+        "Espaço de circulação aparentemente limitado junto às camas no quarto com beliches"
+      ],
+      "evidencias": [
+        "Capacidade e texto complementar: 2 quartos, 6 camas",
+        "Galeria: quarto com beliches, quarto com cama de casal, ventiladores de teto e pedestal",
+        "Comodidades: ar-condicionado não oferecido"
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A cozinha fotografada tem geladeira, bancada, armários e micro-ondas; a área coberta também parece oferecer apoio ao preparo. Dois banheiros favorecem a distribuição do grupo, porém o anúncio indica ausência de água quente, Wi-Fi e máquina de lavar. Há áreas de passagem e pátio, mas não confirmação de estacionamento utilizável.",
+      "pontos_positivos": [
+        "Dois banheiros anunciados",
+        "Cozinha com refrigeração e superfícies de trabalho visíveis",
+        "Área externa de apoio à rotina"
+      ],
+      "pontos_negativos": [
+        "Água quente e Wi-Fi não oferecidos",
+        "Máquina de lavar não oferecida"
+      ],
+      "evidencias": [
+        "Capacidade: 2 banheiros",
+        "Galeria: cozinha, geladeira, micro-ondas, banheiros e apoio externo",
+        "Comodidades e texto complementar: água quente, Wi-Fi e máquina de lavar indisponíveis"
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A piscina, varanda com redes, área coberta comprida com sofá e mesa e churrasqueira fotografada criam alternativas variadas para permanecer na casa e conversar mesmo sem ir à praia. O conjunto externo é particularmente útil para o cenário de oito amigos. A área descoberta e a cobertura oferecem usos complementares; exclusividade, assentos disponíveis e acesso efetivo à piscina precisam ser confirmados.",
+      "pontos_positivos": [
+        "Piscina fotografada",
+        "Varandas cobertas e redes",
+        "Área de churrasqueira com mesa e sofá",
+        "Alternativas internas e externas"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: piscina elevada, varandas, redes, sofá, mesa e churrasqueira de alvenaria",
+        "Descrição integral: casa para relaxar",
+        "Comodidades: TV não oferecida, apesar de tela visível na galeria; não foi considerada recurso disponível"
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Os ambientes aparentam estar em uso cotidiano, com revestimentos, móveis e instalações funcionais nas imagens. Há objetos e roupas armazenados no dormitório e mobiliário externo de aparência usada, mas isso não demonstra sujeira ou má manutenção. Não há evidência visual clara de problemas graves nem avaliações de higiene.",
+      "pontos_positivos": [
+        "Piscina com água aparentemente clara",
+        "Banheiros e cozinha visualmente funcionais"
+      ],
+      "pontos_negativos": [
+        "Organização visual menos uniforme, com objetos pessoais aparentes em um quarto"
+      ],
+      "evidencias": [
+        "Galeria: dormitório com roupas e pertences, sofás, cozinha, piscina e banheiros",
+        "Texto complementar: anúncio novo sem avaliações"
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A descrição é muito genérica e não esclarece estruturas relevantes vistas nas fotos, especialmente piscina, churrasqueira e telas de televisão; a TV consta como não oferecida. Isso deixa o uso efetivo de parte importante da experiência pouco transparente, sem comprovar promessa descumprida. O prazo de resposta de alguns dias ou mais dificulta resolver dúvidas.",
+      "pontos_positivos": [
+        "Distância ao mar e horários declarados",
+        "Número de dormitórios e banheiros compatível em linhas gerais com fotos"
+      ],
+      "pontos_negativos": [
+        "Prazo de resposta longo",
+        "Disponibilidade efetiva de recursos fotografados pouco esclarecida"
+      ],
+      "evidencias": [
+        "Descrição integral: breve, 900 m do mar e comércio próximo",
+        "Galeria: piscina, churrasqueira e TV",
+        "Comodidades: TV indisponível; piscina e churrasqueira não listadas entre as disponíveis",
+        "Texto complementar: anfitrião novo, responde em alguns dias ou mais"
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Piscina",
+      "Pátio",
+      "Varandas cobertas",
+      "Sala de estar",
+      "Cozinha",
+      "Quartos",
+      "Banheiros",
+      "Área de churrasqueira"
+    ],
+    "observacoes": [
+      "Piscina elevada com cascata e área externa ampla aparente.",
+      "Varanda frontal com rede e área coberta lateral com sofá, mesa e churrasqueira; usos complementares ao interior.",
+      "Quarto com dois beliches e outro com cama de casal, ventiladores visíveis.",
+      "Cozinha com geladeira, bancada, armários e micro-ondas; há apoio externo.",
+      "Fotos mostram tela de TV embora o anúncio a indique como não oferecida."
+    ],
+    "limitacoes": [
+      "Não se confirma exclusividade, funcionamento ou disponibilidade da piscina e churrasqueira.",
+      "Não é possível identificar duas vagas, distribuição completa das camas ou todos os assentos.",
+      "Algumas imagens repetem o mesmo ambiente; não devem ser interpretadas como espaços distintos."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa de estrutura doméstica simples com áreas de lazer externas visualmente relevantes e praia declarada a distância caminhável.",
+    "experiencia_esperada": "A permanência no imóvel pode ser agradável graças às varandas e piscina, condicionada à confirmação de uso. O grupo terá concessões no descanso concentrado e nos recursos básicos, sobretudo banho sem água quente anunciada e falta de internet.",
+    "principais_pontos_positivos": [
+      "Piscina e área coberta fotografadas",
+      "Churrasqueira e redes visíveis",
+      "Dois banheiros",
+      "Praia e comércio próximos declarados"
+    ],
+    "principais_pontos_negativos": [
+      "Água quente e Wi-Fi não oferecidos",
+      "Dois quartos para oito",
+      "Comunicação potencialmente demorada"
+    ],
+    "diferenciais": [
+      "Conjunto de piscina, varandas e área de churrasqueira com abrigo"
+    ],
+    "divergencias": [
+      "TV aparece em fotos, mas está explicitamente indisponível no anúncio.",
+      "Piscina e churrasqueira visíveis não são confirmadas na lista de comodidades; não se presume uso garantido."
+    ],
+    "pendencias": [
+      "Confirmar uso e exclusividade da piscina e churrasqueira",
+      "Confirmar duas vagas",
+      "Distribuição completa das camas",
+      "Condições dos banhos e regras integrais"
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

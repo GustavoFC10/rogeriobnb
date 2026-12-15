@@ -1,0 +1,169 @@
+{
+  "airbnb_id": "1835840393544532944",
+  "titulo": "Casa em Matinhos.",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "inelegivel",
+    "motivos": [
+      "O texto complementar mostra explicitamente estadia mínima de cinco dias para a consulta de 06/02 a 09/02/2027, incompatível com três noites.",
+      "O cabeçalho permite oito hóspedes, mas a descrição oferece apenas sete lugares identificáveis.",
+      "Não há preço utilizável; check-in após 15h, checkout não informado."
+    ],
+    "pendencias": [
+      "Confirmar se existe exceção à estadia mínima, quantidade real de leitos, existência e número de banheiros, estacionamento dos dois carros e total para o período."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": null,
+    "por_pessoa_brl": null,
+    "origem": "desconhecido",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A localização declarada a 300 metros da praia e em área central permite, em princípio, idas e voltas a pé com facilidade. A conveniência de serviços é plausível pela centralidade, mas não há comércios específicos nem trajeto documentado.",
+      "pontos_positivos": [
+        "Praia a 300 metros segundo descrição",
+        "Localização central declarada"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral: casa a 300 metros da praia, super central.",
+        "Texto complementar: Matinhos, Paraná."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 3.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Uma cama de casal, três de solteiro e dois colchões avulsos somam sete lugares usuais para oito hóspedes; mesmo para sete há improvisação com colchões. A descrição menciona dois quartos, mas o cabeçalho indica estúdio. Sem imagens dos dormitórios, não se confirma distribuição, ventilação ou privacidade.",
+      "pontos_positivos": [
+        "Camas fixas e colchões extras declarados"
+      ],
+      "pontos_negativos": [
+        "Sete lugares identificáveis para oito",
+        "Dois colchões avulsos",
+        "Ar-condicionado não oferecido"
+      ],
+      "evidencias": [
+        "Descrição: dois quartos, uma cama de casal, três de solteiro e dois colchões avulsos.",
+        "Texto complementar: estúdio e três camas.",
+        "Comodidades: ar-condicionado indisponível."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 4,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "Cozinha e refrigerador são declarados, porém a imagem rotulada como cozinha não mostra os equipamentos. O cabeçalho informa zero banheiros, uma limitação potencialmente grave, mas não se pode concluir pela inexistência física sem confirmação. Água quente e Wi-Fi constam como não oferecidos. A avaliação é provisória, pois o funcionamento cotidiano depende desses esclarecimentos.",
+      "pontos_positivos": [
+        "Cozinha e refrigerador declarados",
+        "Acesso térreo aparente"
+      ],
+      "pontos_negativos": [
+        "Água quente e Wi-Fi não oferecidos",
+        "Cabeçalho informa zero banheiros, situação não esclarecida"
+      ],
+      "evidencias": [
+        "Texto complementar: estúdio, três camas e zero banheiros.",
+        "Comodidades: cozinha e refrigerador; água quente e Wi-Fi indisponíveis.",
+        "Galeria: foto parcial de teto, janela e porta da cozinha."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "O gramado e a varanda coberta com rede oferecem locais simples para relaxar e conviver. A foto noturna mostra área externa com mobiliário, mas não comprova lugares confortáveis para os oito nem uma mesa coletiva adequada. A TV ajuda em momentos de chuva, embora a sala não seja mostrada integralmente.",
+      "pontos_positivos": [
+        "Gramado e varanda coberta com rede",
+        "TV declarada"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: quintal gramado, varanda com rede, área iluminada à noite e TV de parede.",
+        "Comodidades: TV."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A fachada de madeira, a varanda e o gramado aparentam conservação básica satisfatória, sem dano importante demonstrado. A cobertura fotográfica interna é muito restrita e não há relatos de limpeza; não se pode estender essa observação aos quartos e banheiros.",
+      "pontos_positivos": [
+        "Exterior e piso da varanda aparentemente mantidos"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Galeria: fachada de madeira, gramado e piso cerâmico.",
+        "Avaliações: anúncio novo, sem comentários."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A descrição de dois quartos e quatro camas fixas mais colchões contrasta com o cabeçalho de estúdio e três camas. O número de banheiros e a capacidade real também carecem de esclarecimento. Essas inconsistências estão no texto da página e não apenas nos campos normalizados, mas não provam falha de entrega; o anúncio é novo.",
+      "pontos_positivos": [
+        "Descrição informa os colchões adicionais",
+        "Estadia mínima aparece explicitamente na interface"
+      ],
+      "pontos_negativos": [
+        "Divergências materiais na apresentação da acomodação e capacidade"
+      ],
+      "evidencias": [
+        "Descrição: dois quartos, uma cama de casal, três de solteiro e dois colchões.",
+        "Texto complementar: oito hóspedes, estúdio, três camas, zero banheiros, anúncio novo.",
+        "Anfitrião: resposta em até uma hora."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Fachada de madeira",
+      "Quintal gramado",
+      "Varanda coberta",
+      "Rede",
+      "Trecho de cozinha",
+      "TV"
+    ],
+    "observacoes": [
+      "Galeria de apenas cinco fotos, com forte concentração no exterior.",
+      "Área coberta oferece algum abrigo para o grupo.",
+      "A imagem classificada como cozinha não evidencia equipamentos de preparo."
+    ],
+    "limitacoes": [
+      "Nenhuma fotografia útil dos quartos ou banheiros.",
+      "Não é possível dimensionar mesa, assentos, garagem ou cozinha completa."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa simples com localização declarada favorável e área externa utilizável, mas com importantes dúvidas sobre acomodação e instalações.",
+    "experiencia_esperada": "A praia poderia ser aproveitada a pé; a permanência no imóvel dependeria de resolver os lugares de dormir, o banheiro e a estrutura de preparo de refeições.",
+    "principais_pontos_positivos": [
+      "Praia a 300 metros declarados",
+      "Gramado e varanda com rede"
+    ],
+    "principais_pontos_negativos": [
+      "Apenas sete lugares de dormir identificáveis",
+      "Banheiros não esclarecidos",
+      "Estrutura interna pouco demonstrada"
+    ],
+    "diferenciais": [
+      "Localização central declarada combinada com quintal gramado"
+    ],
+    "divergencias": [
+      "Descrição de dois quartos versus cabeçalho de estúdio; quatro camas fixas versus três; oito hóspedes anunciados versus sete lugares descritos; zero banheiros no cabeçalho sem confirmação visual."
+    ],
+    "pendencias": [
+      "Banheiros, disposição de quartos e oitavo lugar de dormir",
+      "Cozinha, assentos e estacionamento",
+      "Regras e condições de reserva."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

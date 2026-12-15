@@ -1,0 +1,181 @@
+{
+  "airbnb_id": "1209515169652753242",
+  "titulo": "Casa espaçosa em Guaratuba",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "Oferta capturada para 8 hóspedes, 06–09/02/2027, três noites, total de R$ 1500.00 abaixo do teto de R$ 3.600; botão de reserva habilitado.",
+      "Texto complementar anuncia 9 hóspedes; oferta para oito aceita.",
+      "Descrição informa garagem coberta gratuita para três carros, suficiente para dois se confirmada.",
+      "Check-in depois das 12h; cancelamento gratuito antes de 05/02."
+    ],
+    "pendencias": [
+      "Confirmar composição final do total e eventuais taxas obrigatórias, pois o detalhamento não foi capturado.",
+      "Consultar regras integrais não capturadas.",
+      "Confirmar a configuração e os ambientes de uso exclusivo do pavimento inferior, dois banheiros e oito lugares para dormir.",
+      "Confirmar horário de checkout, funcionamento de água quente e disponibilidade das vagas."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1500,
+    "por_pessoa_brl": 187.5,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Os 2,8 km declarados até a praia tornam o carro útil nas idas e voltas com itens de praia. O bairro Piçarras tem proximidade declarada de complexo esportivo e praça; há relatos favoráveis de localização, mas não se conhece o acesso a mercados nem o modo de transporte dos 10–15 minutos relatados.",
+      "pontos_positivos": [
+        "Bairro com praça e complexo esportivo mencionados",
+        "Relatos favoráveis sobre localização"
+      ],
+      "pontos_negativos": [
+        "Praia a 2,8 km, menos prática para retornos frequentes a pé"
+      ],
+      "evidencias": [
+        "Descrição: cerca de 2,8 km da praia.",
+        "Texto complementar: bairro Piçarras, próximo ao complexo esportivo, Praça do Pescador a cerca de 10 minutos a pé.",
+        "Comentário de janeiro de 2025: 10 a 15 minutos da praia, modo não indicado."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true,
+      "justificativa": "A descrição informa três quartos, e as fotos mostram pelo menos dois ambientes com camas, mas o cabeçalho declara estúdio e uma cama. Isso impede concluir como os oito dormirão. A presença de ventiladores portáteis é útil, sem comprovar distribuição ou conforto térmico em todos os quartos. A nota representa uma acomodação residencial com distribuição ainda indeterminada.",
+      "pontos_positivos": [
+        "Três quartos descritos; camas em mais de um ambiente fotografado",
+        "Ventiladores portáteis anunciados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição integral: três quartos.",
+        "Texto complementar: 9 hóspedes, estúdio, uma cama.",
+        "Galeria: cama com colcha branca em um quarto e cama com colcha rosa em outro.",
+        "Comodidades: ventiladores portáteis; ar-condicionado indisponível."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A descrição indica dois banheiros e três vagas cobertas, além de duas caixas de água; a cozinha fotografada tem bancada e espaço de preparo. Lavanderia, chuveiro externo e Wi-Fi ajudam após a praia. Entretanto, o cabeçalho diz zero banheiros, embora um seja visível, e a água quente está marcada como indisponível. A nota considera estrutura funcional documentada, sujeita à confirmação do segundo banheiro.",
+      "pontos_positivos": [
+        "Cozinha com fogão e micro-ondas anunciados",
+        "Três vagas cobertas declaradas, gratuitas",
+        "Máquina de lavar, varal, chuveiro externo e Wi-Fi",
+        "Duas caixas de água declaradas"
+      ],
+      "pontos_negativos": [
+        "Água quente e itens básicos listados como indisponíveis"
+      ],
+      "evidencias": [
+        "Descrição: dois banheiros, garagem coberta para três carros, duas caixas de água.",
+        "Galeria: banheiro com vaso e área de banho, cozinha com bancada, área de acesso de veículo.",
+        "Texto complementar: 0 banheiros no cabeçalho; comodidades incluem estacionamento gratuito."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Cozinha integrada a mesa de jantar, sala de TV e espaços sociais descritos favorecem refeições e convívio. Há churrasqueira e área de jantar externa anunciadas, além de varanda fotografada. A locação do pavimento inferior com acesso privativo é favorável, mas a galeria mistura áreas e não identifica quais pertencem exclusivamente à unidade; os assentos para oito não são demonstrados.",
+      "pontos_positivos": [
+        "Dois espaços sociais declarados, sala com TV e churrasqueira anunciada",
+        "Área de jantar interna e externa",
+        "Entrada social privativa declarada"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Descrição: locação da parte de baixo com entrada social privativa e dois espaços sociais.",
+        "Galeria: cozinha com mesa, sala de TV, varanda e área externa; escada entre pisos.",
+        "Comodidades: churrasqueira e área de jantar externa."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Os espaços aparentam uso residencial conservado e há vários relatos explícitos de limpeza e organização. A área externa tem acabamento simples e marcas de uso, sem demonstração de falha grave. As avaliações de limpeza sustentam um padrão favorável, embora não assegurem o estado futuro.",
+      "pontos_positivos": [
+        "Relatos repetidos de limpeza e organização",
+        "Ambientes internos revestidos e aparentemente cuidados"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentários de janeiro de 2025, dezembro de 2025 e janeiro de 2026: limpeza e organização.",
+        "Galeria: quartos, banheiro e cozinha com pisos revestidos e mobiliário doméstico.",
+        "Texto complementar: limpeza 5,0/5."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "Há histórico favorável de recepção, atendimento e resolução imediata de imprevisto, inclusive relato de correspondência às fotos. Contudo, o cabeçalho do anúncio contradiz a descrição sobre quartos e banheiros, e a galeria não delimita claramente o pavimento locado. O anfitrião exibido é Rodrigo, enquanto comentários mencionam Osmar, sem comprovação de problema por essa diferença. É necessário confirmar a configuração atual.",
+      "pontos_positivos": [
+        "Relatos de atendimento, resolução de problema e correspondência às fotos"
+      ],
+      "pontos_negativos": [
+        "Contradição material no cabeçalho e descrição; resposta anunciada em alguns dias ou mais"
+      ],
+      "evidencias": [
+        "Comentário de janeiro de 2026: imprevisto resolvido e espaço como nas fotos.",
+        "Texto complementar: Rodrigo como anfitrião; comentários citam Osmar; três anos de hospedagem.",
+        "Cabeçalho: estúdio, uma cama e zero banheiros; descrição: três quartos e dois banheiros."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Fachada de dois pavimentos",
+      "Área de estacionamento",
+      "Cozinha e jantar",
+      "Sala de TV",
+      "Dormitórios",
+      "Banheiro",
+      "Escada",
+      "Varanda"
+    ],
+    "observacoes": [
+      "Mesa e cozinha integradas favorecem refeições; sala separada amplia alternativas.",
+      "Fachada e escada mostram dois pavimentos, mas fotos não identificam inequivocamente o piso de cada cômodo.",
+      "Há banheiro e mais de um dormitório visíveis, contrariando a leitura literal do cabeçalho."
+    ],
+    "limitacoes": [
+      "Não há confirmação visual de três quartos, dois banheiros e três vagas cobertas.",
+      "A varanda fotografada pode estar no pavimento superior; exclusividade não verificada."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa residencial em Guaratuba com recursos práticos e histórico positivo, mas inconsistência relevante de configuração.",
+    "experiencia_esperada": "Deslocamentos de carro à praia, refeições e convívio no imóvel, condicionados à confirmação de quais ambientes integram a locação inferior.",
+    "principais_pontos_positivos": [
+      "Garagem coberta para três veículos declarada",
+      "Cozinha, churrasqueira e recursos de lavanderia",
+      "Relatos de limpeza e atendimento"
+    ],
+    "principais_pontos_negativos": [
+      "Praia a 2,8 km",
+      "Distribuição de camas e banheiros contraditória",
+      "Água quente listada como indisponível"
+    ],
+    "diferenciais": [
+      "Reserva de água em duas caixas declaradas e estacionamento coberto amplo"
+    ],
+    "divergencias": [
+      "Cabeçalho de estúdio, uma cama e zero banheiros versus descrição de três quartos e dois banheiros.",
+      "Anfitrião exibido como Rodrigo; hóspedes citam Osmar, sem confirmação de mudança ou função.",
+      "Galeria mostra escada e varanda, mas a locação é descrita como somente pavimento inferior."
+    ],
+    "pendencias": [
+      "Confirmar camas, dois banheiros, áreas sociais exclusivas, água quente, checkout e três vagas."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}
