@@ -3,7 +3,7 @@ import { MapPin, Wallet } from 'lucide-react';
 import { Link } from 'react-router';
 import ChartScopeFilters, { useChartScope } from './ChartScopeFilters';
 import { searchMunicipalities, unknownCity, unknownCityLabel } from './data/analise';
-import { absoluteScoreOf, brl, classificationOf, number, tierOf } from './data/catalogo';
+import { absoluteScoreOf, brl, classificationOf, costBenefitOf, number, tierOf } from './data/catalogo';
 import { RANKS } from './data/classificacao.mjs';
 import { useTrip } from './data/viagens';
 
@@ -49,7 +49,7 @@ export function BudgetChart({ items }) {
   const within = known.filter((item) => item.price <= budget).length;
   const groups = [
     { label: 'Dentro do orçamento', count: within, tone: 'within' },
-    { label: 'Acima do orçamento', count: known.length - within, tone: 'above' },
+    { label: 'Inelegíveis acima do teto', count: known.length - within, tone: 'above' },
     { label: 'Sem preço registrado', count: items.length - known.length, tone: 'unknown' },
   ];
   return <section className="surface chart-panel" aria-labelledby="budget-chart-title">
@@ -71,9 +71,8 @@ export function BudgetChart({ items }) {
   </section>;
 }
 
-export function RankChart({ initialCity }) {
-  const { listings } = useTrip();
-  const { items, scope, setScope, lotIds } = useChartScope(listings, initialCity);
+export function RankChart({ initialCity, listings }) {
+  const { items, scope, setScope } = useChartScope(listings, initialCity);
   const counts = new Map(RANKS.map((rank) => [rank, 0]));
   let classified = 0;
   let provisional = 0;
@@ -89,7 +88,7 @@ export function RankChart({ initialCity }) {
       <h3 id="rank-chart-title">Distribuição por faixa</h3>
       <p role="status">{number(classified)} com faixa · {number(items.length - classified)} sem classificação</p>
     </div></div>
-    <ChartScopeFilters scope={scope} onChange={setScope} lotIds={lotIds} />
+    <ChartScopeFilters scope={scope} onChange={setScope} />
     <ul className="tier-bars" role="list">
       {RANKS.map((rank) => {
         const count = counts.get(rank);
@@ -124,13 +123,13 @@ export function CoverageChart({ items, evaluated, scored, hasClassification }) {
   </section>;
 }
 
-export function PriceScoreChart({ initialCity }) {
-  const { path, metadata, listings } = useTrip();
+export function PriceScoreChart({ initialCity, listings }) {
+  const { path, metadata, coverUrl } = useTrip();
   const [selected, setSelected] = useState(null);
   const budget = metadata.teto_total_brl;
   const plottable = useMemo(() => listings.filter((listing) =>
-    Number.isFinite(listing.price) && Number.isFinite(absoluteScoreOf(listing))), [listings]);
-  const { items, scope, setScope, lotIds } = useChartScope(plottable, initialCity);
+    Number.isFinite(listing.price) && Number.isFinite(costBenefitOf(listing)) && Number.isFinite(absoluteScoreOf(listing))), [listings]);
+  const { items, scope, setScope } = useChartScope(plottable, initialCity);
   const points = useMemo(() => items.map((listing) => ({
     listing, quality: absoluteScoreOf(listing), tier: tierOf(listing),
   })), [items]);
@@ -144,7 +143,7 @@ export function PriceScoreChart({ initialCity }) {
       <h3 id="price-quality-title">Preço e Qualidade</h3>
       <p role="status">{number(points.length)} {points.length === 1 ? 'imóvel' : 'imóveis'} com preço da busca e nota de Qualidade.</p>
     </div></div>
-    <ChartScopeFilters scope={scope} lotIds={lotIds} onChange={(next) => { setScope(next); setSelected(null); }} />
+    <ChartScopeFilters scope={scope} onChange={(next) => { setScope(next); setSelected(null); }} />
     {points.length === 0 ? <p className="muted">Nenhum imóvel com os dois dados neste recorte.</p> : <>
       <div className="scatter-wrap">
         <div className="scatter-y" aria-hidden="true">{[10, 8, 6, 4, 2, 0].map((value) => <span key={value}>{value}</span>)}</div>
@@ -154,9 +153,20 @@ export function PriceScoreChart({ initialCity }) {
           {points.map(({ listing, quality, tier }) => {
             const detail = `${listing.title}, ${brl(listing.price)}, qualidade ${number(quality)} de 10, ${tierLabel(tier)}`;
             return <Link key={listing.id} className={`scatter-point tier-${tier}`} to={path(`/imoveis/${listing.id}`)}
-              title={detail} aria-label={detail} onMouseEnter={() => setSelected(listing.id)} onFocus={() => setSelected(listing.id)}
+              aria-label={detail} onMouseLeave={() => setSelected(null)} onMouseEnter={() => setSelected(listing.id)} onFocus={() => setSelected(listing.id)}
               onBlur={() => setSelected(null)} style={{ left: `${percent(listing.price, maxPrice)}%`, bottom: `${quality * 10}%` }} />;
           })}
+          {active && <div className="scatter-preview" aria-hidden="true" style={{
+            [active.listing.price <= maxPrice / 2 ? 'left' : 'right']:
+              'calc(' + percent(Math.min(active.listing.price, maxPrice - active.listing.price), maxPrice) + '% + 12px)',
+            top: (100 - active.quality * 10) + '%',
+            transform: 'translateY(-' + (100 - active.quality * 10) + '%)',
+          }}>
+            {active.listing.hasPhoto && <img key={active.listing.id} src={coverUrl(active.listing)} alt=""
+              onError={event => { event.currentTarget.hidden = true; }} />}
+            <strong>{active.listing.title}</strong>
+            <span>{brl(active.listing.price)} · {number(active.quality)}/10</span>
+          </div>}
         </div>
         <div className="scatter-x" aria-hidden="true">{[0, .5, 1].map((value) => <span key={value}>{brl(value * maxPrice)}</span>)}</div>
       </div>
@@ -165,7 +175,7 @@ export function PriceScoreChart({ initialCity }) {
           <li key={tier} className={`tier-chart-label tier-${tier}`}><i aria-hidden="true" />{tierLabel(tier)}</li>)}
       </ul>
       <p className="scatter-caption">{active ? `${active.listing.title} · ${brl(active.listing.price)} · ${number(active.quality)}/10 · ${tierLabel(active.tier)}`
-        : budget > 0 ? `A linha tracejada marca o teto de ${brl(budget)}. Cada ponto abre um imóvel.` : 'Cada ponto abre o imóvel correspondente.'}</p>
+        : budget > 0 ? `A linha tracejada marca o teto de ${brl(budget)}. Passe o mouse para ver a foto ou clique para abrir o imóvel.` : 'Cada ponto abre o imóvel correspondente.'}</p>
     </>}
   </section>;
 }

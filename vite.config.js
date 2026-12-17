@@ -28,6 +28,8 @@ export default defineConfig(({ mode }) => {
     });
   }
   return {
+    // As capturas em viagens/ também contêm HTML, mas só index.html inicia a aplicação.
+    optimizeDeps: { entries: ['index.html'] },
     plugins: [react(), {
       name: 'arquivos-das-viagens',
       configureServer: mount,

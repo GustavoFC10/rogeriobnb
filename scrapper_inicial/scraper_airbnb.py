@@ -93,7 +93,8 @@ def argumentos() -> argparse.Namespace:
         type=str,
         help="Processa somente o anúncio com este ID.",
     )
-    parser.add_argument("--sem-galeria", action="store_true", help="Refaz só capturas existentes sem galeria validada.")
+    parser.add_argument("--pendentes", action="store_true", help="Captura anúncios ainda sem captura.json.")
+    parser.add_argument("--sem-galeria", action="store_true", help="Refaz capturas sem galeria validada. Com --pendentes, processa os novos primeiro.")
     parser.add_argument("--listar", action="store_true", help="Lista os anúncios selecionados sem abrir o navegador.")
     parser.add_argument("--debug-galeria", action="store_true", help="Grava diagnóstico e screenshots das tentativas de abrir o tour.")
     parser.add_argument("--so-descricao", action="store_true", help="Coleta somente a descrição do anúncio.")
@@ -116,8 +117,8 @@ def argumentos() -> argparse.Namespace:
     if not 1 <= args.limite_avaliacoes <= 25:
         parser.error("--limite-avaliacoes precisa estar entre 1 e 25.")
     args.extras = tuple(tipo for tipo in ARQUIVOS_EXTRAS if getattr(args, f"so_{tipo}"))
-    if args.extras and (args.sem_galeria or args.debug_galeria):
-        parser.error("As opções de conteúdo extra são independentes da coleta de galeria.")
+    if args.extras and (args.pendentes or args.sem_galeria or args.debug_galeria):
+        parser.error("As opções de conteúdo extra são independentes da retomada e da coleta de galeria.")
     return args
 
 
@@ -863,13 +864,21 @@ def main() -> None:
         if args.inicio < 1:
             raise ValueError("--inicio precisa ser 1 ou maior.")
         anuncios = anuncios[args.inicio - 1 :]
-    if args.sem_galeria:
+    primeira_revisao = None
+    if args.pendentes or args.sem_galeria:
         pendentes = []
+        revisoes = []
         for indice, anuncio in enumerate(anuncios, start=indice_inicial):
             pasta = pasta_saida / obter_id(anuncio, indice)
-            if (pasta / "captura.json").is_file() and not tem_galeria_validada(pasta):
-                pendentes.append({**anuncio, "airbnb_id": pasta.name})
-        anuncios = pendentes
+            if not (pasta / "captura.json").is_file():
+                if args.pendentes:
+                    pendentes.append({**anuncio, "airbnb_id": pasta.name})
+            elif args.sem_galeria and not tem_galeria_validada(pasta):
+                revisoes.append({**anuncio, "airbnb_id": pasta.name})
+        anuncios = pendentes + revisoes
+        if revisoes:
+            primeira_revisao = len(pendentes) + 1
+        print(f"Antes do limite: {len(pendentes)} novos e {len(revisoes)} revisões de galeria.")
         indice_inicial = 1
         total_anuncios = len(anuncios)
     if args.limite > 0:
@@ -885,7 +894,7 @@ def main() -> None:
     pasta_saida.mkdir(parents=True, exist_ok=True)
     tipos_extras = args.extras
     somente_extras = bool(tipos_extras)
-    capturar = capturar_so_extras if somente_extras else recapturar_galeria if args.sem_galeria else capturar_anuncio
+    captura_padrao = capturar_so_extras if somente_extras else capturar_anuncio
     sessao_debug = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S%fZ")
 
     resultados: list[dict[str, Any]] = []
@@ -893,6 +902,8 @@ def main() -> None:
         browser = playwright.chromium.launch(headless=True)
         try:
             for indice, anuncio in enumerate(anuncios, start=indice_inicial):
+                revisar = primeira_revisao is not None and indice >= primeira_revisao
+                capturar = recapturar_galeria if revisar else captura_padrao
                 debug = {}
                 if args.debug_galeria:
                     debug["pasta_debug"] = pasta_saida / "debug-galeria" / obter_id(anuncio, indice) / sessao_debug
@@ -928,6 +939,8 @@ def main() -> None:
     nome_manifesto = "manifesto.json"
     if somente_extras:
         nome_manifesto = f"manifesto-{'-'.join(tipos_extras)}.json"
+    elif args.pendentes:
+        nome_manifesto = "manifesto-pendentes.json"
     elif args.sem_galeria:
         nome_manifesto = "manifesto-recaptura.json"
     caminho_manifesto = pasta_saida / nome_manifesto

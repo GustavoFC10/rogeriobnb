@@ -1,5 +1,6 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, renameSync, unlinkSync, writeFileSync } from 'node:fs';
 import { spawnSync } from 'node:child_process';
+import { orderAnalysis } from './ordem-individual.mjs';
 import { fileURLToPath } from 'node:url';
 import { classificarImovel, extrasParaClassificacao, parametrosClassificacao } from '../src/data/classificacao.mjs';
 import { amenityLabels } from '../src/data/amenities.mjs';
@@ -187,7 +188,8 @@ const { properties, count, detailed } = refreshProperties(source.imoveis, packag
 if (hasLinks) writeJson(sourceFile, source);
 
 const output = new URL('catalogo.json', site);
-const previousListings = existsSync(output) ? readJson(output).listings : [];
+const previousCatalog = existsSync(output) ? readJson(output) : null;
+const previousListings = previousCatalog?.listings ?? [];
 const previousById = new Map(previousListings.map((listing) => [listing.id, listing]));
 const reviews = new Map();
 const { hospedes } = source.metadados;
@@ -248,11 +250,16 @@ const listings = source.imoveis.map((record) => {
   };
 });
 
+const metadata = { ...source.metadados };
+if (tripId === 'carnaval-2027') {
+  if (packages.size) Object.assign(metadata, orderAnalysis(selected.folder, listings, metadata));
+  else metadata.individualOrder = previousCatalog?.metadata.individualOrder;
+}
 mkdirSync(reviewOutput, { recursive: true });
 for (const [id, review] of reviews) writeJson(new URL(`${id}.json`, reviewOutput), trip.metodologia ? { ...review, metodologia_version: trip.metodologia } : review);
 for (const file of readdirSync(reviewOutput)) {
   if (/^\d+\.json$/.test(file) && !reviews.has(file.slice(0, -5))) unlinkSync(new URL(file, reviewOutput));
 }
-writeJson(output, { metadata: source.metadados, listings });
+writeJson(output, { metadata, listings });
 console.log(`${trip.nome}: ${listings.length} imóveis e ${reviews.size} avaliações em ${fileURLToPath(output)}.`);
 console.log(`Banco compartilhado: ${count} imóveis, ${detailed} com dados estruturados.`);

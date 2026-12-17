@@ -1,22 +1,25 @@
-import { BookOpen, ChartNoAxesColumn, ClipboardCheck, House, Wallet } from 'lucide-react';
-import { Link, useSearchParams } from 'react-router';
+import { ChartNoAxesColumn, ClipboardCheck, House, Wallet } from 'lucide-react';
+import { useSearchParams } from 'react-router';
 import { BudgetChart, CityChart, CoverageChart, PriceScoreChart, RankChart } from './charts';
 import { PageTitle, SectionTitle, Stat } from './components';
 import { unknownCity, unknownCityLabel } from './data/analise';
 import { brl, costBenefitOf, number, quantile } from './data/catalogo';
+import { analysisStatus } from './data/ordenador.mjs';
 import { useTrip } from './data/viagens';
 
 export default function Analysis() {
-  const { id, path, cities, listings, hasClassification } = useTrip();
+  const { id, cities, listings, hasClassification, metadata } = useTrip();
   const [params, setParams] = useSearchParams();
   const hasUnknownCity = listings.some((listing) => !listing.city);
   const requestedCity = params.get('cidade');
   const city = cities.includes(requestedCity) || (requestedCity === unknownCity && hasUnknownCity) ? requestedCity : '';
   const items = city ? listings.filter((listing) => city === unknownCity ? !listing.city : listing.city === city) : listings;
   const evaluated = items.filter(({ evaluation }) => evaluation).length;
-  const prices = items.map(({ price }) => price);
+  const comparable = listings.filter(item => analysisStatus(item, metadata) !== 'inelegivel');
+  const included = items.filter(item => analysisStatus(item, metadata) !== 'inelegivel');
+  const prices = included.map(({ price }) => price);
   const medianPrice = quantile(prices, 0.5);
-  const scored = hasClassification ? items.map(costBenefitOf).filter(Number.isFinite) : [];
+  const scored = hasClassification ? included.map(costBenefitOf).filter(Number.isFinite) : [];
   const medianScore = quantile(scored, 0.5);
   const coverage = items.length ? Math.round(evaluated / items.length * 100) : 0;
   const location = city === unknownCity ? unknownCityLabel : city;
@@ -31,9 +34,6 @@ export default function Analysis() {
             {hasUnknownCity && <option value={unknownCity}>{unknownCityLabel}</option>}
           </select>
         </label>}
-        <Link className="button button-outline" to={{ pathname: path('/dados/metodologia'), search: params.toString() }}>
-          <BookOpen size={16} aria-hidden="true" /> Escopo e metodologia
-        </Link>
       </div>
     </PageTitle>
 
@@ -50,12 +50,12 @@ export default function Analysis() {
       </div>
 
       <section className="page-section">
-        <SectionTitle title="Panorama da pesquisa" />
+        <SectionTitle title="Panorama da pesquisa" description={`As medianas, faixas e comparações excluem ${number(items.length - included.length)} inelegíveis${metadata.teto_total_brl > 0 ? ', incluindo preços acima de ' + brl(metadata.teto_total_brl) : ''}. Orçamento e cobertura mostram o total pesquisado.`} />
         <div className="chart-grid analysis-charts">
           <CityChart city={city} />
           <div className="analysis-chart-stack">
             <BudgetChart items={items} />
-            {hasClassification && <RankChart key={`${id}:${city}`} initialCity={city} />}
+            {hasClassification && <RankChart listings={comparable} key={`${id}:${city}`} initialCity={city} />}
             <CoverageChart items={items} evaluated={evaluated} scored={scored.length} hasClassification={hasClassification} />
           </div>
         </div>
@@ -63,7 +63,7 @@ export default function Analysis() {
 
       {hasClassification && <section className="page-section">
         <SectionTitle title="Comparação dos imóveis" />
-        <PriceScoreChart key={`${id}:${city}`} initialCity={city} />
+        <PriceScoreChart listings={comparable} key={`${id}:${city}`} initialCity={city} />
       </section>}
     </> : <div className="surface empty-state">
       <SectionTitle title="Ainda não há imóveis nesta viagem" description="Os gráficos serão exibidos após a importação do catálogo." />

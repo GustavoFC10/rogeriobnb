@@ -1,27 +1,19 @@
 import { useId, useMemo, useRef, useState } from 'react';
-import { ChevronDown, Layers, MapPin, Search, X } from 'lucide-react';
+import { ChevronDown, MapPin, Search, X } from 'lucide-react';
 import { unknownCity, unknownCityLabel } from './data/analise';
 import { number } from './data/catalogo';
 import { useTrip } from './data/viagens';
 
-const unknownLot = 'sem-lote';
 const normalize = (text) => text.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLocaleLowerCase('pt-BR');
 
 export function useChartScope(listings, initialCity) {
-  const [scope, setScope] = useState({ cities: initialCity ? [initialCity] : [], lots: [] });
-  const { cities, lots } = scope;
-  const items = useMemo(() => {
-    const selectedCities = new Set(cities);
-    const selectedLots = new Set(lots);
-    return listings.filter((listing) =>
-      (!selectedCities.size || selectedCities.has(listing.city || unknownCity)) &&
-      (!selectedLots.size || selectedLots.has(listing.lot || unknownLot)));
-  }, [listings, cities, lots]);
-  const lotIds = useMemo(() => new Set(listings.map((listing) => listing.lot || unknownLot)), [listings]);
-  return { items, scope, setScope, lotIds };
+  const [scope, setScope] = useState(initialCity ? [initialCity] : []);
+  const items = useMemo(() => scope.length
+    ? listings.filter(item => scope.includes(item.city || unknownCity)) : listings, [listings, scope]);
+  return { items, scope, setScope };
 }
 
-function MultiSelectDialog({ label, allLabel, icon: Icon, options, value, onApply }) {
+export function MultiSelectDialog({ label, allLabel, icon: Icon, options, value, onApply }) {
   const id = useId();
   const dialog = useRef(null);
   const list = useRef(null);
@@ -99,25 +91,14 @@ function MultiSelectDialog({ label, allLabel, icon: Icon, options, value, onAppl
   </>;
 }
 
-export default function ChartScopeFilters({ scope, onChange, lotIds }) {
+export default function ChartScopeFilters({ scope, onChange }) {
   const { listings, cities } = useTrip();
   const cityOptions = useMemo(() => {
     const options = cities.map((city) => ({ id: city, label: city }));
     if (listings.some((listing) => !listing.city)) options.push({ id: unknownCity, label: unknownCityLabel });
     return options;
   }, [cities, listings]);
-  const lotOptions = useMemo(() => {
-    const options = [...lotIds].filter((lot) => lot !== unknownLot)
-      .sort((a, b) => a.localeCompare(b, 'pt-BR', { numeric: true }))
-      .map((lot) => ({ id: lot, label: `Lote ${lot.slice('lote_'.length)}` }));
-    if (lotIds.has(unknownLot)) options.push({ id: unknownLot, label: 'Sem lote identificado' });
-    return options;
-  }, [lotIds]);
-
   return <div className="chart-filters">
-    <MultiSelectDialog label="Cidades" allLabel="Todas as cidades" icon={MapPin} options={cityOptions} value={scope.cities}
-      onApply={(cities) => onChange({ ...scope, cities })} />
-    <MultiSelectDialog label="Lotes" allLabel="Todos os lotes" icon={Layers} options={lotOptions} value={scope.lots}
-      onApply={(lots) => onChange({ ...scope, lots })} />
+    <MultiSelectDialog label="Cidades" allLabel="Todas as cidades" icon={MapPin} options={cityOptions} value={scope} onApply={onChange} />
   </div>;
 }

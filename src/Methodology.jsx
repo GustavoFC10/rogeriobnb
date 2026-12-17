@@ -1,4 +1,4 @@
-import { ArrowLeft, ExternalLink } from 'lucide-react';
+import { ExternalLink } from 'lucide-react';
 import { Link, useLocation } from 'react-router';
 import { PageTitle, SectionTitle } from './components';
 import { searchMunicipalities } from './data/analise';
@@ -22,7 +22,8 @@ const stages = [
     result: 'Pacotes no mesmo formato, prontos para comparação e envio.',
   },
   {
-    title: 'Priorização e montagem da fila',
+    title: 'Ordenador e montagem da fila',
+    order: true,
     description: 'O ordenador combina sinais disponíveis, como capacidade, comodidades, histórico e preço, para avaliar primeiro os candidatos mais promissores. Restrições observadas influenciam a ordem. A fila agrupa imóveis em lotes, pode reorganizar os pendentes e preserva a associação com os pareceres já produzidos.',
     result: 'Fila de trabalho para controlar ordem, tamanho dos lotes e retomada.',
   },
@@ -33,6 +34,7 @@ const stages = [
   },
   {
     title: 'Atualização e publicação',
+    update: true,
     description: 'Combina os anúncios, os dados extraídos e os pareceres validados. Nas viagens com classificação, calcula Qualidade, Nota Final e faixa com as regras configuradas. Atualiza o catálogo, as capas, as galerias, as capturas e os dados de análise à medida que novas evidências ficam disponíveis.',
     result: 'Catálogo da viagem consultável, com estágios de pesquisa e avaliação visíveis.',
   },
@@ -42,6 +44,8 @@ export default function Methodology() {
   const trip = useTrip();
   const { search } = useLocation();
   const { metadata, listings } = trip;
+  const hasOrder = trip.id === 'carnaval-2027' && metadata.individualOrder?.length > 0;
+  const orderLink = { pathname: trip.path('/metodologia/ordenador'), search };
   const searches = metadata.buscas ?? [];
   const consulted = searchMunicipalities(searches);
   const capture = [trip.byId.get(trip.heroListingId), ...listings].find((listing) => listing?.hasScreenshot);
@@ -53,11 +57,10 @@ export default function Methodology() {
   ].filter(([, value]) => value);
 
   return <div className="method-page">
-    <Link className="text-link method-back" to={{ pathname: trip.path('/dados'), search }}>
-      <ArrowLeft size={17} aria-hidden="true" /> Voltar à análise de dados
-    </Link>
     <PageTitle title="Escopo e metodologia"
-      description="Como o Rogério BNB transforma resultados de busca em avaliações comparáveis para uma viagem." />
+      description="Como o Rogério BNB transforma resultados de busca em avaliações comparáveis para uma viagem.">
+      {hasOrder && <Link className="button button-primary" to={orderLink}>Análise do ordenador v0.1</Link>}
+    </PageTitle>
     <nav className="method-index" aria-label="Nesta página">
       <a href="#escopo-da-pesquisa">Escopo e insumos</a>
       <a href="#etapas-da-pesquisa">Etapas da pesquisa</a>
@@ -84,8 +87,11 @@ export default function Methodology() {
       <SectionTitle title="Etapas da pesquisa" />
       <div className="method-flow">
         <ol className="method-steps">
-          {stages.map(({ title, description, result }) => <li key={title} className="surface">
-            <h3>{title}</h3><p>{description}</p><p className="method-result"><strong>Entrega</strong> {result}</p>
+          {stages.map(({ title, description, result, order, update }) => <li key={title} className="surface">
+            <h3>{title}</h3><p>{description}</p>
+            {update && hasOrder && <p>O comando <code>atualizar</code> também reconstrói a fila individual e refaz as simulações com os pacotes e pareceres disponíveis. Os lotes enviados são preservados.</p>}
+            {order && hasOrder && <Link className="text-link" to={orderLink}>Abrir análise do ordenador v0.1 →</Link>}
+            <p className="method-result"><strong>Entrega</strong> {result}</p>
           </li>)}
         </ol>
         <aside className="surface method-panel method-evidence" aria-labelledby="method-evidence-title">
@@ -117,7 +123,7 @@ export default function Methodology() {
         <li><strong>Cidades.</strong> A contagem usa o município declarado no anúncio ou presente no registro de origem. Cidades consultadas podem aparecer com zero imóveis identificados. O total sem município inclui os anúncios cuja localização ainda não chegou ao catálogo.</li>
         <li><strong>Orçamento.</strong> Os valores são do recorte pesquisado e podem ter sido registrados em momentos diferentes. A faixa de orçamento usa o preço disponível para a estadia.</li>
         <li><strong>Cobertura.</strong> Captura publicada, parecer e Nota Final são indicadores do catálogo. Todos usam a mesma base de imóveis, e a comparação mostra em quais etapas ainda faltam dados.</li>
-        <li><strong>Notas e faixas.</strong> A fila prioriza candidatos promissores. Enquanto a avaliação está em andamento, a distribuição descreve a parcela processada. As barras usam o total de imóveis classificados como base. O gráfico de preço e Qualidade inclui os imóveis com ambos os valores.</li>
+        <li><strong>Notas e faixas.</strong> A fila prioriza candidatos promissores. Enquanto a avaliação está em andamento, a distribuição descreve a parcela processada. As barras usam o total de imóveis classificados como base. As comparações excluem inelegíveis e valores acima do teto, inclusive provisórios. O gráfico de preço e Qualidade exige também Nota Final.</li>
       </ul>
       {(metadata.cobertura || metadata.disponibilidade || metadata.precos) &&
         <p className="method-note">{[metadata.cobertura, metadata.disponibilidade, metadata.precos].filter(Boolean).join(' ')}</p>}

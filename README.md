@@ -87,7 +87,14 @@ npm run viagem -- avaliar aniversario-mateus --lote lote_01
 npm run viagem -- atualizar aniversario-mateus
 ```
 
-`capturar` sem `--limite` processa a coleta toda. Use `capturar <viagem> --sem-galeria` para repetir só as capturas cuja galeria ainda não foi validada. Acrescente `--listar` para conferir a seleção. `planejar` lista a fila local. `avaliar` usa o ChatGPT por padrão. Use `ROGERIO_PYTHON` se precisar apontar para outro executável Python.
+`capturar` sem filtros processa a coleta toda. Para retomar, use `--pendentes` para buscar os imóveis sem `captura.json`, inclusive lacunas no meio da fila. Combine com `--sem-galeria` para revisar depois os imóveis que já estavam sem galeria validada no início da execução. Usado sozinho, `--sem-galeria` faz apenas a revisão. O limite vale para a fila combinada. Acrescente `--listar` para conferir a seleção sem abrir o navegador.
+
+```powershell
+npm run viagem -- capturar carnaval-2027 --pendentes
+npm run viagem -- capturar carnaval-2027 --pendentes --sem-galeria
+```
+
+`planejar` lista a fila local. `avaliar` usa o ChatGPT por padrão. Use `ROGERIO_PYTHON` se precisar apontar para outro executável Python.
 
 Depois do parser, a triagem provisória usa os dados de `dados.json` para dar prioridade a imóveis com estrutura para o grupo, bom histórico e itens básicos. Disponibilidade, preço confirmado, capacidade e ausência explícita de cozinha ajudam a adiar casos com impedimentos. A triagem define a ordem de envio para avaliação. O catálogo recebe a classificação a partir dos pareceres.
 
@@ -135,6 +142,10 @@ npm run viagem -- capturar aniversario-mateus --so-descricao --so-avaliacoes --s
 Troque `--limite 1` por `--airbnb-id <id>` para escolher um imóvel. Use `--limite-avaliacoes <n>` para ajustar a amostra por anúncio, entre 1 e 25.
 
 `atualizar` importa os pareceres e completa o índice de galerias a partir das capturas locais. As galerias já registradas são preservadas. No Windows, o comando também gera as capas e imagens das capturas novas ou alteradas antes de montar o catálogo, usando PowerShell. A primeira atualização funciona antes da coleta. Use `npm run viagem -- fotos <viagem>` para refazer as capas e imagens manualmente.
+
+Para o Carnaval 2027, `npm run viagem -- atualizar carnaval-2027` também reconstrói a fila individual v0.1 e atualiza as simulações no catálogo. O Python usado na importação precisa do NumPy (`python -m pip install numpy`). Para atualizar somente essa análise com os pareceres publicados, rode `node scripts/ordem-individual.mjs`. Os dois comandos usam as mesmas funções e preservam os lotes enviados.
+
+A fila considera os pacotes prontos e desempata por ID. Os testes de retirada de componentes comparam somente imóveis com parecer. O acerto da Nota Final exclui inelegíveis, preços acima do teto e notas ausentes. O teste de contraste usa as notas brutas de infraestrutura em lotes originais completos. As sementes são fixas para permitir a reprodução dos resultados.
 
 ### Fluxo premium com OpenRouter
 
