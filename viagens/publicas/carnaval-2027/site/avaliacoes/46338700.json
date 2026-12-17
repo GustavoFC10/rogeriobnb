@@ -1,0 +1,188 @@
+{
+  "airbnb_id": "46338700",
+  "titulo": "Casa Cora (Barra Velha - SC)",
+  "casos_especiais": [],
+  "elegibilidade": {
+    "status": "inelegivel",
+    "motivos": [
+      "Descrição integral impõe mínimo de 5 noites no Carnaval e consulta de valores, incompatível com as três noites planejadas; não há exceção expressa.",
+      "Apesar disso, a interface exibe oferta de R$ 1.225 para 8 hóspedes, 06/02 a 09/02/2027; não comprova que a condição especial esteja dispensada.",
+      "Reserva depende de confirmação do anfitrião em 24 horas.",
+      "Capacidade textual de 9 hóspedes permite 8; estacionamento gratuito no local e na rua, número de vagas internas desconhecido.",
+      "Check-in depois das 12h, checkout até 17h."
+    ],
+    "pendencias": [
+      "Obter confirmação explícita de eventual exceção ao mínimo de cinco noites e valor específico de Carnaval; sem exceção, a hospedagem permanece inelegível.",
+      "Confirmar duas vagas internas e detalhamento de taxas."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1225,
+    "por_pessoa_brl": 153.13,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "nota": 5.5,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "A casa oferece entorno tranquilo e caminhadas junto à lagoa, mas a praia central exige deslocamento de carro na rotina, conforme relato. Os dois veículos viabilizam esse acesso sem eliminar a inconveniência de retornos frequentes.",
+      "pontos_positivos": [
+        "Entorno tranquilo corroborado",
+        "Proximidade declarada da lagoa e Ponte Pênsil"
+      ],
+      "pontos_negativos": [
+        "Dependência de carro para praia",
+        "Praia não fica próxima a pé segundo hóspede"
+      ],
+      "evidencias": [
+        "Descrição: 7 min da praia Central, perto da lagoa.",
+        "Texto complementar: bairro com pontos de reserva florestal, próximo da Ponte Pênsil.",
+        "Comentário 10: distante da praia, tranquilo ir de carro."
+      ]
+    },
+    "acomodacao_descanso": {
+      "nota": 7,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Três dormitórios com uma cama de casal e uma de solteiro em cada permitem acomodar oito sem improvisar espaços sociais. Os quartos parecem compactos, mas há ventiladores, blackout e relatos favoráveis de colchão e conforto térmico.",
+      "pontos_positivos": [
+        "Camas fixas para o grupo",
+        "Ventiladores em todos os quartos",
+        "Colchão confortável segundo hóspede"
+      ],
+      "pontos_negativos": [
+        "Quartos compactos e compartilhados"
+      ],
+      "evidencias": [
+        "Distribuição: 3 quartos, casal + solteiro por quarto.",
+        "Galeria: estruturas de cama em madeira em quartos compactos.",
+        "Comentário 7: colchão extremamente confortável; comentário 4: ventiladores confortáveis."
+      ]
+    },
+    "infraestrutura_praticidade": {
+      "nota": 6,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Cozinha funcional, geladeira e utensílios permitem refeições caseiras; freezer, máquina de lavar e ducha externa apoiam a rotina. Um banheiro completo e um lavabo significam um único chuveiro interno, um gargalo para oito após a praia.",
+      "pontos_positivos": [
+        "Cozinha equipada",
+        "Lavanderia e chuveiro externo",
+        "Estacionamento gratuito e casa térrea"
+      ],
+      "pontos_negativos": [
+        "Apenas um banheiro completo para oito",
+        "Cozinha compacta"
+      ],
+      "evidencias": [
+        "Galeria: cozinha com geladeira, fogão e bancada; banheiro completo e lavabo.",
+        "Comodidades: freezer, fogão, micro-ondas, lavadora, estacionamento local e rua.",
+        "Resumo: 1,5 banheiros."
+      ]
+    },
+    "convivencia_lazer": {
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false,
+      "justificativa": "Sala com sofá e TV e espaço externo privativo de churrasqueira com mesa criam opções para permanecer juntos. O quintal de brita e os ambientes internos compactos reduzem a versatilidade e não demonstram assentos confortáveis para todos simultaneamente.",
+      "pontos_positivos": [
+        "Área coberta com churrasqueira e mesa",
+        "Quintal privativo",
+        "Sala com TV e ventilador"
+      ],
+      "pontos_negativos": [
+        "Sala e área de estar compactas",
+        "Assentos coletivos visíveis limitados"
+      ],
+      "evidencias": [
+        "Galeria: sofá vermelho, mesa pequena interna, churrasqueira e mesa comprida coberta; pátio de brita.",
+        "Comodidades: varanda privativa e área de jantar externa."
+      ]
+    },
+    "conservacao_limpeza": {
+      "nota": 8,
+      "confianca": "alto",
+      "provisorio": false,
+      "justificativa": "Há reiteradas descrições de limpeza, organização e móveis em bom estado, condizentes com o aspecto simples e cuidado da galeria. Sem indicação de manutenção deficiente relevante.",
+      "pontos_positivos": [
+        "Limpeza reiteradamente elogiada",
+        "Móveis e ambientes com conservação adequada"
+      ],
+      "pontos_negativos": [],
+      "evidencias": [
+        "Comentários 2, 4, 5 e 7: limpeza e organização, casa impecável.",
+        "Galeria: pisos, louças, quartos e áreas externas em condição aparentemente cuidada."
+      ]
+    },
+    "confiabilidade_hospedagem": {
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true,
+      "justificativa": "A entrega e o atendimento têm bom histórico, inclusive flexibilidade em imprevisto, mas uma divergência material entre mínimo de noites descrito e oferta de três noites permanece. A reserva sujeita a confirmação torna necessária a validação da condição anunciada, sem concluir que houve descumprimento efetivo.",
+      "pontos_positivos": [
+        "Correspondência com descrição relatada",
+        "Anfitriãs acolhedoras e solícitas",
+        "Flexibilidade em situação concreta"
+      ],
+      "pontos_negativos": [
+        "Condição de mínimo de noites não coincide com oferta exibida",
+        "Relato isolado de contratempo na devolução da chave"
+      ],
+      "evidencias": [
+        "Comentários 3, 7 e 8: assistência, empatia e entrega conforme descrito.",
+        "Comentário 9: contratempo na entrega da chave.",
+        "Descrição: mínimo de cinco noites no Carnaval; texto complementar: oferta de três noites, pedir para reservar."
+      ]
+    }
+  },
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Cozinha",
+      "Três quartos",
+      "Banheiro completo",
+      "Lavabo",
+      "Quintal",
+      "Pátio",
+      "Área coberta com churrasqueira",
+      "Entrada e estacionamento"
+    ],
+    "observacoes": [
+      "Quartos com camas e circulação aparentemente estreita.",
+      "Cozinha compacta, com refrigerador e fogão visíveis.",
+      "Pátio de brita e espaço coberto com churrasqueira de alvenaria e mesa complementam a sala.",
+      "Imagens mostram casa térrea com portão e área frontal."
+    ],
+    "limitacoes": [
+      "Galeria estreita, algumas fotos são de praias e passeios externos e não compõem o imóvel; não permite medir vagas ou auditar equipamentos."
+    ]
+  },
+  "parecer": {
+    "resumo": "Casa simples bem cuidada, com três dormitórios e churrasqueira coberta, em entorno tranquilo com deslocamentos à praia de carro.",
+    "experiencia_esperada": "O grupo dispõe de camas fixas e espaço de churrasco para conviver; o chuveiro interno único demanda organização. A condição explícita de estadia mínima impede contar com a reserva de três noites sem exceção documentada.",
+    "principais_pontos_positivos": [
+      "Camas fixas para oito",
+      "Churrasqueira e quintal privativos",
+      "Limpeza e hospitalidade corroboradas"
+    ],
+    "principais_pontos_negativos": [
+      "Dependência de carro para praia",
+      "Um chuveiro interno",
+      "Áreas sociais internas compactas"
+    ],
+    "diferenciais": [
+      "Proximidade da lagoa",
+      "Área de refeições coberta junto à churrasqueira"
+    ],
+    "divergencias": [
+      "Oferta da interface de três noites contrasta com regra de mínimo de cinco no Carnaval.",
+      "Campo normalizado de oito versus nove na apresentação textual; ambos comportam o grupo."
+    ],
+    "pendencias": [
+      "Confirmar eventual exceção à estadia mínima, número de vagas e itens básicos de banho."
+    ]
+  },
+  "metodologia_version": "carnaval-2027-1.0.0"
+}
