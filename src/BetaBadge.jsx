@@ -1,6 +1,6 @@
 import { useEffect, useId, useRef, useState } from 'react';
 
-import { absoluteScoreOf, brlExact, isEconomical, isLuxury, number, qualityTierOf } from './data/catalogo';
+import { brlExact, isEconomical, number, qualityTierOf } from './data/catalogo';
 
 export default function BetaBadge() {
   return <Badge label="BETA"><strong>Nota provisória.</strong> O Luna avaliou este imóvel em um fluxo alternativo, menos rigoroso que o das avaliações definitivas.</Badge>;
@@ -10,9 +10,6 @@ export function PriceBadge({ listing }) {
   const tier = qualityTierOf(listing);
   const reference = listing.badgeLimits?.reference;
   return <>
-    {isLuxury(listing) && <Badge label="LUXO" tier={tier}>
-      Qualidade de {number(absoluteScoreOf(listing))}/10, com corte em {number(listing.badgeLimits.luxury)}. Tem piscina e ar-condicionado. As notas de infraestrutura, convivência, acomodação e conservação são de pelo menos 8, com uma ou mais de 9 ou acima.
-    </Badge>}
     {isEconomical(listing) && <Badge label="ECONOMICO" tier={tier}>
       O grupo economiza {brlExact(reference - listing.price)} ({number(100 * (1 - listing.price / reference))}%) em relação ao valor de referência de {brlExact(reference)} para a estadia.
     </Badge>}

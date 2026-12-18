@@ -19,7 +19,7 @@ function uniqueLabels(listings, key) {
 }
 
 export function makeTrip(id, definition, { metadata, listings }, isPrivate = false) {
-  const badgeLimits = tripBadgeLimits(listings, definition.parametrosClassificacao);
+  const badgeLimits = tripBadgeLimits(definition.parametrosClassificacao);
   listings = listings.map(item => ({ ...item, badgeLimits }));
   const path = (section = '/') => section === '/' ? `/viagens/${id}` : `/viagens/${id}${section}`;
   const assetPath = (section, listingId, extension) => isPrivate
