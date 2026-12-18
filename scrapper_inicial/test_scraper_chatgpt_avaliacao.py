@@ -7,7 +7,74 @@ from types import SimpleNamespace
 from unittest.mock import patch
 
 from rpa_base.cache import marcar_como_processado, salvar_checkpoint
-from scraper_chatgpt_avaliacao import PAUSA_ENTRE_CICLOS, bloquear_execucao, executar_freestyle, reservar_lote
+from scraper_chatgpt_avaliacao import (
+    PAUSA_ENTRE_CICLOS,
+    bloquear_execucao,
+    executar_freestyle,
+    preparar_dados_temporarios_api,
+    reservar_lote,
+)
+
+
+class PreparacaoTemporariaApiTest(unittest.TestCase):
+    def test_preserva_relatos_regras_e_preco_ao_limpar_avisos_mistos_e_rodape(self):
+        relato = "O detector de fumaça apitou e faltou água."
+        dados = {
+            "avaliacoes": [{"texto": relato}],
+            "comodidades": {
+                "disponiveis": [{"nome": "Câmeras de segurança na parte externa da propriedade"}],
+                "destaques_normalizados": {"cameras_externas": True, "agua_quente": False},
+            },
+            "texto_complementar": (
+                "Mostrar mais\nTotal: R$ 2.613\nReservar\nVocê ainda não será cobrado\n"
+                "Não há alarme de fumaça, deve subir escadas, câmeras de segurança na parte externa da propriedade\n"
+                "Detector de monóxido de carbono não é necessário\n"
+                f"{relato}\nAirbnb\nBrasil\nExplore outras opções em Santos e nos arredores\nGramado"
+            ),
+        }
+        preparado = preparar_dados_temporarios_api(dados)
+        self.assertEqual(preparado["avaliacoes"], dados["avaliacoes"])
+        self.assertEqual(preparado["comodidades"]["disponiveis"], [])
+        self.assertEqual(preparado["comodidades"]["destaques_normalizados"], {"agua_quente": False})
+        self.assertEqual(preparado["texto_complementar"], f"Total: R$ 2.613\nReservar\ndeve subir escadas\n{relato}")
+
+    def test_remove_dados_de_detectores_apenas_da_copia_enviada_a_api(self):
+        dados = {
+            "airbnb_id": "101",
+            "comodidades": {
+                "disponiveis": [
+                    {"nome": "Detector de fumaça", "categoria": "Segurança"},
+                    {"nome": "Wi-Fi", "categoria": "Conectividade"},
+                ],
+                "indisponiveis": [
+                    {"nome": "Detector de monóxido de carbono", "categoria": "Segurança"},
+                ],
+                "destaques_normalizados": {
+                    "alarme": True,
+                    "detector_fumaca": False,
+                    "detector_monoxido_carbono": None,
+                },
+            },
+            "texto_complementar": (
+                "Wi-Fi disponível\n"
+                "Indisponível: Detector de fumaça\n"
+                "Detector de monóxido de carbono não informado\n"
+                "Piscina disponível"
+            ),
+        }
+
+        preparado = preparar_dados_temporarios_api(dados)
+        serializado = json.dumps(preparado, ensure_ascii=False)
+
+        self.assertEqual(preparado["airbnb_id"], "101")
+        self.assertEqual(preparado["comodidades"]["disponiveis"], [
+            {"nome": "Wi-Fi", "categoria": "Conectividade"},
+        ])
+        self.assertEqual(preparado["comodidades"]["indisponiveis"], [])
+        self.assertEqual(preparado["comodidades"]["destaques_normalizados"], {"alarme": True})
+        self.assertEqual(preparado["texto_complementar"], "Wi-Fi disponível\nPiscina disponível")
+        self.assertNotRegex(serializado, r"detector|fumaça|monóxido")
+        self.assertIn("detector_fumaca", dados["comodidades"]["destaques_normalizados"])
 
 
 class CheckpointTest(unittest.TestCase):

@@ -147,18 +147,82 @@ Para o Carnaval 2027, `npm run viagem -- atualizar carnaval-2027` também recons
 
 A fila considera os pacotes prontos e desempata por ID. Os testes de retirada de componentes comparam somente imóveis com parecer. O acerto da Nota Final exclui inelegíveis, preços acima do teto e notas ausentes. O teste de contraste usa as notas brutas de infraestrutura em lotes originais completos. As sementes são fixas para permitir a reprodução dos resultados.
 
-### Fluxo premium com OpenRouter
+### Fluxos de avaliação pelo OpenRouter
 
-Copie `scrapper_inicial/.env.example` para `scrapper_inicial/.env.openrouter.local` e cole sua chave após `OPENROUTER_API_KEY=`. O arquivo local é ignorado pelo Git. `OPENROUTER_MODEL` é opcional e usa `openai/gpt-4.1-mini` por padrão. Se escolher outro modelo, use um que aceite imagens e saída estruturada em JSON. [Chaves do OpenRouter](https://openrouter.ai/settings/keys) · [Modelo padrão](https://openrouter.ai/openai/gpt-4.1-mini)
+Copie `scrapper_inicial/.env.example` para `scrapper_inicial/.env.openrouter.local` e preencha `OPENROUTER_API_KEY` com sua [chave do OpenRouter](https://openrouter.ai/settings/keys). O fluxo seleciona o modelo. A antiga variável global `OPENROUTER_MODEL` é ignorada para impedir que uma configuração antiga envie o premium ao Luna.
 
-Use `--fluxo premium` para uma execução ou defina `"fluxoAvaliacao": "premium"` no `viagem.json` para tornar esse fluxo o padrão da viagem. `openrouter` também é aceito como alias de `premium`.
+| Fluxo | Modelo | Destino normal |
+|---|---|---|
+| `provisorio` | `openai/gpt-6-luna` | `avaliacoes/provisorias/` |
+| `premium` ou `openrouter` | `openai/gpt-6.1-terra` | `avaliacoes/` |
 
-`planejar` é uma prévia local e dispensa a chave. `avaliar` envia o JSON do imóvel e até três imagens da galeria por chamada e consome créditos da conta. O avaliador faz até quatro chamadas simultâneas e guarda os pareceres validados para retomar a execução. Use uma rodada própria para comparar um lote. As avaliações da rodada ficam em `avaliacoes/rodadas/piloto-openrouter/`.
+Use `--fluxo` para escolher uma execução ou `fluxoAvaliacao` no `viagem.json` para definir o padrão. Sem configuração, o padrão continua manual. Os dois fluxos de API usam `prompt-avaliacao-api.md` quando disponível e recorrem a `prompt-avaliacao.md` nas demais viagens. O Carnaval 2027 usa a V4. O pós-parser limpa avisos de detectores e câmeras, textos de interface e sugestões de destinos apenas na cópia enviada.
+
+A prévia local não consome créditos. Os comandos abaixo mostram como avaliar um lote pelo Luna, importar a prévia e substituí-la pelo Terra.
 
 ```powershell
-npm run viagem -- planejar carnaval-2027 --fluxo premium --rodada piloto-openrouter --lote lote_01
-npm run viagem -- avaliar carnaval-2027 --fluxo premium --rodada piloto-openrouter --lote lote_01
+npm.cmd run viagem -- planejar carnaval-2027 --fluxo provisorio --limite-lotes 1
+npm.cmd run viagem -- avaliar carnaval-2027 --fluxo provisorio --limite-lotes 1
+npm.cmd run viagem -- atualizar carnaval-2027
+npm.cmd run viagem -- avaliar carnaval-2027 --fluxo premium --limite-lotes 1
+npm.cmd run viagem -- atualizar carnaval-2027
 ```
+
+O provisório pula pareceres definitivos já disponíveis. Cada pasta tem seu próprio checkpoint e cache. Ao atualizar, um parecer definitivo, inclusive manual, tem prioridade sobre o provisório do mesmo imóvel. O site identifica as avaliações do Luna com a etiqueta **BETA** até a importação do parecer definitivo. Passe o mouse, use o teclado ou toque na etiqueta para ler a explicação. Selecionar `--rodada nome` isola o teste em `rodadas/nome` dentro da pasta do fluxo e o exclui da importação. Repetir uma execução interrompida reutiliza as respostas válidas.
+
+### Galerias dos fluxos de API
+
+Os fluxos premium e provisório e o comando `repetir-premium` usam `galeriaPremium` do `viagem.json`. Carnaval 2027 usa `separadas`. Viagens sem essa configuração usam `captura`. A opção `--galeria` substitui a preferência para uma execução. Escolha uma rodada nova ao trocar o formato.
+
+| Opção | Imagens enviadas na mesma chamada |
+|---|---|
+| `--galeria captura` | Até três trechos da captura de tela do tour |
+| `--galeria separadas` | Uma imagem por foto mantida |
+| `--galeria mosaico` | Grades de até 1360 × 1360 pixels, em ordem de leitura |
+
+Os dois formatos de fotos individuais usam Pillow, NumPy e OpenCV (`python -m pip install Pillow numpy opencv-python`). O índice `site/galerias.json` é gerado por `preparar` ou `fotos-individuais`. As fotos são baixadas do CDN do Airbnb e guardadas em `pacotes/.fotos-premium/`. O filtro compara enquadramentos com pequenos deslocamentos e mudanças de escala, e preserva ambientes numerados distintos. Cada foto mantém as proporções, com até 448 pixels no lado maior. As legendas acompanham a ordem dos anexos. A captura e o JSON originais permanecem intactos.
+
+Para comparar os três formatos sem chamar o modelo, execute
+
+```powershell
+npm.cmd run viagem -- medir-galerias carnaval-2027 --airbnb-id 1384268513891924710 --airbnb-id 758287420390571761
+```
+
+Acrescente `--medir-api` para medir tokens e custo no OpenRouter. O teste envia apenas imagens e uma instrução curta idêntica em até três chamadas pagas por imóvel ao Luna. Não produz notas nem envia o JSON do anúncio. Há reuso por conteúdo para medições concluídas. O consumo varia com o número de fotos e o formato. Uma galeria longa pode sair mais cara mesmo depois da filtragem.
+
+Em `avaliacoes/testes-galeria/<id>/`, veja os mosaicos e `local.json` ou `medicao.json`. Cada descarte registra o número da foto descartada, o da mantida e a similaridade. O arquivo da medição paga inclui descrições e o uso retornado pela API. Os tokens de entrada incluem a instrução comum.
+
+### Repetir uma amostra premium
+
+O comando usa os IDs na ordem do manifesto original, o modelo da rodada de referência, os pacotes atuais e o prompt de API da viagem. A base precisa ter um manifesto completo e um resultado por ID em `.openrouter`. Nenhum ranking é recalculado e a rodada original permanece intacta.
+
+Para conferir a seleção localmente, execute
+
+```powershell
+npm.cmd run viagem -- repetir-premium carnaval-2027 --base luna-final-top100 --rodada luna-top100-v2
+```
+
+Para enviar os textos e galerias ao OpenRouter e consumir créditos, execute
+
+```powershell
+npm.cmd run viagem -- repetir-premium carnaval-2027 --base luna-final-top100 --rodada luna-top100-v2 --executar
+```
+
+Repita o mesmo comando após uma interrupção. Os resultados válidos são reaproveitados. Se o prompt, as entradas ou o modelo mudarem, escolha outro nome de rodada. Uma rodada concluída apenas regenera a comparação.
+
+Em `avaliacoes/rodadas/luna-top100-v2/`, consulte `manifesto.json` para custos informados e progresso, `avaliacao_amostra.json` para os pareceres, `comparacao.json` para médias pareadas e `comparacao.csv` para variações e pontos negativos por imóvel e critério. As variações são calculadas pela nota nova menos a anterior. Notas ausentes ficam fora das médias pareadas. Importe `airbnb_id` como texto para preservar todos os dígitos na planilha.
+
+### Avaliar os demais imóveis da primeira publicação
+
+`--restantes` usa os imóveis publicados em `site/avaliacoes`, retira os IDs de uma rodada concluída e compara os resultados com as notas publicadas de cada imóvel. O modelo, o prompt salvo e o formato de galeria vêm da rodada indicada em `--base`. O pós-parser é o do código local. Os resultados ficam na pasta da nova rodada, sem atualizar o site.
+
+Para o Carnaval 2027, o corte inclusivo em `--ate-lote 305` usa a numeração de `pacotes/fila-avaliacao.json`. A publicação de 15/12 tinha 753 imóveis, dos quais 100 já passaram pela V4. O corte deixa de fora os 40 imóveis dos lotes 306 a 313 acrescentados em 17/12. A identificação é por lote, pois os pareceres publicados não registram o modelo.
+
+```powershell
+npm.cmd run viagem -- repetir-premium carnaval-2027 --base luna-top100-v4 --rodada luna-restante-v4 --restantes --ate-lote 305
+```
+
+Acrescente `--executar` para iniciar as chamadas pagas dos 653 restantes. Repita o comando completo para retomar resultados interrompidos. Se uma galeria falhar, a execução continua com os demais imóveis e indica as pendências ao final. Omitir `--ate-lote` inclui todos os publicados fora da base. Use uma pasta de rodada diferente ao alterar a seleção.
 
 ## Site e Vercel
 

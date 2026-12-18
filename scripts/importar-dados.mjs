@@ -106,24 +106,32 @@ function readReviews(lots) {
   const directory = pathToFileURL(`${join(selected.folder, 'avaliacoes')}/`);
   const results = new Map();
   const unreadable = [];
-  if (existsSync(directory)) {
-    for (const file of readdirSync(directory).sort()) {
+  function loadBatches(folder, provisional) {
+    if (!existsSync(folder)) return;
+    for (const file of readdirSync(folder).sort()) {
       const lot = /^avaliacao_(lote_\d+)(?:_\d+)?\.json$/.exec(file)?.[1];
-      if (!lot) continue;
+      const singleId = provisional && /^avaliacao_avulsa_(\d+)\.json$/.exec(file)?.[1];
+      if (!lot && !singleId) continue;
       try {
-        const batch = readJson(new URL(file, directory));
+        const batch = readJson(new URL(file, folder));
         if (trip.metodologia && batch.metodologia_version !== trip.metodologia) continue;
+        if (singleId && (batch.avaliacoes.length !== 1 || batch.avaliacoes[0].airbnb_id !== singleId)) {
+          throw new Error(`Avaliação avulsa divergente em ${file}.`);
+        }
         for (const review of batch.avaliacoes) {
-          results.set(review.airbnb_id, review);
-          lots.set(review.airbnb_id, lot);
+          const id = review.airbnb_id;
+          if (provisional && results.has(id) && results.get(id).fluxo_avaliacao !== 'provisorio') continue;
+          results.set(id, provisional ? { ...review, fluxo_avaliacao: 'provisorio' } : review);
+          if (lot) lots.set(id, lot);
         }
       } catch (error) {
         if (!['EACCES', 'EPERM'].includes(error.code)) throw error;
-        unreadable.push(file);
+        unreadable.push(provisional ? 'provisorias/' + file : file);
       }
     }
   }
 
+  loadBatches(directory, false);
   // Os lotes locais ficam fora do Git. O catálogo publicado também serve para reconstruir o índice.
   if (unreadable.length && !existsSync(reviewOutput)) throw new Error(`Sem acesso aos lotes: ${unreadable.join(', ')}.`);
   const files = existsSync(reviewOutput) ? readdirSync(reviewOutput) : [];
@@ -137,6 +145,7 @@ function readReviews(lots) {
     results.set(id, review);
     retained++;
   }
+  loadBatches(new URL('provisorias/', directory), true);
   if (unreadable.length) console.warn(`Sem acesso a ${unreadable.length} lotes de ${trip.nome}. ${retained} pareceres foram preservados. Lotes: ${unreadable.join(', ')}.`);
   return results;
 }
@@ -239,6 +248,7 @@ const listings = source.imoveis.map((record) => {
     specialCases: specialCasesOf(review),
     collectedAt: record.coletado_em ?? null,
     evaluation: review ? {
+      ...(review.fluxo_avaliacao === 'provisorio' ? { provisional: true } : {}),
       eligibility: review.elegibilidade?.status ?? null,
       summary: review.parecer?.resumo ?? null,
       scores: Object.fromEntries(Object.entries(review.criterios ?? {})

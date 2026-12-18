@@ -1,0 +1,180 @@
+{
+  "airbnb_id": "1582209449217755497",
+  "titulo": "Apartamento para temporada",
+  "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala integrada à área de jantar",
+      "Dois dormitórios com camas de casal visíveis",
+      "Cozinha",
+      "Terraço/área de jantar externa",
+      "Banheiro"
+    ],
+    "observacoes": [
+      "A sala e a área de jantar aparecem integradas, com sofá, televisão e mesa interna; o ambiente parece permitir convivência, embora a quantidade total de assentos não esteja clara.",
+      "O terraço é aberto e amplo nas imagens, com mesa e cadeiras; oferece uma alternativa agradável para refeições e permanência ao ar livre, sem cobertura visível.",
+      "As fotos mostram dois dormitórios com camas de casal. A cozinha tem geladeira e bancada em disposição estreita; o conjunto parece utilizável para preparar refeições.",
+      "O banheiro fotografado tem box fechado e revestimentos cerâmicos; não se observam danos evidentes nas imagens."
+    ],
+    "limitacoes": [
+      "A galeria contém oito imagens, mas não mostra todos os ângulos nem permite confirmar o número total de assentos, os utensílios e equipamentos completos da cozinha ou a configuração integral dos dormitórios.",
+      "As imagens mostram apenas um banheiro e não permitem verificar o estado de limpeza na data da hospedagem.",
+      "Não aparecem os colchões extras citados na descrição nem uma terceira área de dormir, o que limita a verificação visual da acomodação anunciada para oito."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [
+        "Descrição integral: apartamento na segunda quadra da Praia Central.",
+        "Destaque do anúncio: Praia Central a cerca de cinco minutos a pé e parque do bairro a curta caminhada.",
+        "Imagem da rua: via urbana com edifícios e veículos estacionados; não permite determinar trânsito ou ruído dentro do imóvel."
+      ],
+      "pontos_positivos": [
+        "Proximidade declarada da Praia Central favorece idas e voltas a pé durante o dia.",
+        "Há referência a um parque a curta caminhada."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A localização declarada é conveniente para a rotina de praia e reduz a necessidade de usar os carros para esse deslocamento. O anúncio não detalha distâncias a mercados ou outros serviços, nem há endereço preciso para avaliar o restante do entorno; não há base para inferir problemas de trânsito ou ruído a partir da imagem da rua.",
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Descrição integral: três quartos, incluindo uma suíte, duas camas de casal e colchões extras; capacidade anunciada para oito hóspedes.",
+        "Texto complementar e campos estruturados do anúncio: dois quartos e duas camas, divergindo da descrição integral quanto ao número de quartos.",
+        "Imagens da galeria: duas camas de casal em dormitórios separados; colchões extras não são mostrados.",
+        "Comodidades do anúncio: ar-condicionado; não há informação sobre quais ambientes são climatizados."
+      ],
+      "pontos_positivos": [
+        "As duas camas de casal visíveis e os colchões extras declarados permitem acomodar oito sem depender, segundo a descrição, de transformar a sala em dormitório.",
+        "A descrição menciona uma suíte, oferecendo alguma separação entre dormitórios e áreas sociais."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A acomodação anunciada comporta oito e descreve camas de casal mais colchões extras, mas a distribuição efetiva dos colchões e a divergência entre dois e três quartos não ficam resolvidas pelas imagens. Não é possível confirmar a configuração completa nem a cobertura do ar-condicionado; essas lacunas afetam a segurança da avaliação, sem demonstrar por si só desconforto ou prejuízo ao sono.",
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Campos estruturados: cozinha, dois banheiros, Wi-Fi, ar-condicionado e estacionamento gratuito no local.",
+        "Imagens da galeria: geladeira e bancada de cozinha em corredor estreito; o restante dos equipamentos e utensílios não é mostrado de forma completa.",
+        "Comodidades marcadas como não inclusas no anúncio: água quente.",
+        "Descrição integral: uma vaga de garagem rotativa.",
+        "Imagem da cozinha e texto do anúncio não esclarecem fogão, utensílios ou capacidade de armazenamento além da geladeira visível."
+      ],
+      "pontos_positivos": [
+        "Dois banheiros oferecem apoio à rotina de higiene de oito pessoas.",
+        "A cozinha dispõe de geladeira e bancada visíveis, e o anúncio declara cozinha para preparo de refeições.",
+        "Há Wi-Fi anunciado e uma vaga gratuita no local."
+      ],
+      "pontos_negativos": [
+        "A única vaga declarada é rotativa; ela não acomoda simultaneamente os dois carros do grupo, e não há informação sobre uma alternativa para o segundo veículo.",
+        "O anúncio não inclui água quente, condição que pode reduzir o conforto dos banhos, embora tenha importância moderada no verão."
+      ],
+      "justificativa": "A cozinha parece funcional para preparo cotidiano, embora a imagem mostre uma bancada estreita e não permita avaliar o conjunto de utensílios. Dois banheiros ajudam a distribuir os banhos. A vaga rotativa resolve o estacionamento de apenas um dos dois carros, sem alternativa documentada para o outro; a indicação de ausência de água quente é uma ressalva concreta, mas não torna a rotina inviável.",
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Imagens da galeria: sala integrada à área de jantar, com sofá, televisão e mesa interna; quantidade total de assentos não confirmada.",
+        "Destaque do anúncio e imagens: área de jantar externa no terraço, com mesa e cadeiras visíveis.",
+        "Imagem do terraço: área aberta, sem cobertura visível.",
+        "Comodidades anunciadas: TV e Wi-Fi; não há piscina ou churrasqueira listadas entre os destaques fornecidos."
+      ],
+      "pontos_positivos": [
+        "A integração entre sala e jantar facilita a conversa entre quem descansa e quem está à mesa.",
+        "O terraço aberto acrescenta um espaço externo para refeições e momentos de convivência."
+      ],
+      "pontos_negativos": [
+        "A área externa não mostra cobertura e as imagens não confirmam assentos suficientes para que os oito permaneçam reunidos confortavelmente em todos os espaços."
+      ],
+      "justificativa": "A sala integrada e o terraço oferecem alternativas para a convivência, com a área externa como diferencial visível para refeições e permanência ao ar livre. A sala parece mais compacta e as fotos não esclarecem a capacidade total de assentos; além disso, a área externa não aparenta ter abrigo para chuva. O conjunto permite convivência, mas não demonstra espaços versáteis ou confortáveis para oito em qualquer condição.",
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Imagens da galeria: pisos e revestimentos cerâmicos, móveis aparentes e banheiro sem danos evidentes nas áreas fotografadas.",
+        "Não há comentários de hóspedes nem histórico de avaliações; o anúncio informa que ainda não tem avaliações."
+      ],
+      "pontos_positivos": [
+        "As áreas fotografadas aparentam conservação funcional, sem sinais visíveis de dano relevante ou manutenção claramente inadequada."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "As imagens mostram um apartamento simples, com revestimentos e mobiliário usados, mas sem deterioração relevante visível. A galeria não comprova a limpeza da próxima estadia e não há relatos de hóspedes; a nota se apoia na conservação aparente, não em confirmação de higiene por avaliações.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "O anúncio oferece o apartamento inteiro para até oito hóspedes e informa disponibilidade para as datas consultadas; a reserva depende de confirmação do anfitrião em até 24 horas.",
+        "Descrição integral informa três quartos; texto complementar e campos estruturados informam dois quartos, uma divergência ainda não esclarecida.",
+        "O anúncio informa que ainda não tem avaliações.",
+        "Texto complementar: anfitrião hospeda desde 2024, taxa de resposta de 82% e resposta em poucas horas."
+      ],
+      "pontos_positivos": [
+        "A descrição informa capacidade para oito e apresenta características centrais do imóvel, incluindo a vaga rotativa e a proximidade da praia.",
+        "O anúncio informa prazo de resposta do anfitrião e apresenta política de cancelamento."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "Não há avaliações ou relatos que permitam corroborar a entrega, mas a falta de histórico, isoladamente, não demonstra falha. O anfitrião informa taxa de resposta de 82% e respostas em poucas horas. A divergência entre dois e três quartos é material para a expectativa de acomodação e permanece sem solução; por isso, a transparência sobre a configuração completa ainda não pode ser considerada plenamente confirmada.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true
+    }
+  },
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "O anúncio exibe oferta para 06/02/2027 a 09/02/2027, para oito hóspedes, com total de R$ 2.100; o valor exibido está abaixo do teto de R$ 3.600.",
+      "A capacidade anunciada é de oito hóspedes. A reserva requer confirmação do anfitrião em até 24 horas.",
+      "A descrição declara uma vaga rotativa para estacionamento; não há confirmação de vaga para o segundo carro."
+    ],
+    "pendencias": [
+      "Confirmar se o total de R$ 2.100 inclui todas as taxas obrigatórias, pois a captura não detalha a composição nem confirma a inclusão de taxas e impostos.",
+      "Confirmar a configuração dos dormitórios: a descrição integral informa três quartos, enquanto o texto e os campos estruturados indicam dois.",
+      "Confirmar como acomodar o segundo carro, já que o anúncio declara apenas uma vaga rotativa."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2100,
+    "por_pessoa_brl": 262.5,
+    "origem": "texto_complementar",
+    "provisorio": true
+  },
+  "parecer": {
+    "resumo": "Apartamento anunciado para oito pessoas, com acesso a pé à Praia Central e área externa de convivência. A acomodação tem uma divergência não resolvida sobre o número de quartos, e o estacionamento informado atende apenas um carro.",
+    "experiencia_esperada": "A proximidade declarada da praia favorece uma rotina com deslocamentos a pé. No imóvel, sala integrada e terraço oferecem opções para conviver e fazer refeições; cozinha e dois banheiros apoiam a permanência do grupo, embora a configuração completa dos dormitórios e dos equipamentos de cozinha não esteja confirmada. Para dois carros, apenas uma vaga rotativa está anunciada.",
+    "principais_pontos_positivos": [
+      "Praia Central declarada a cerca de cinco minutos a pé.",
+      "Sala integrada e terraço aberto para convivência e refeições.",
+      "Dois banheiros, cozinha e Wi-Fi anunciados."
+    ],
+    "principais_pontos_negativos": [
+      "A divergência entre dois e três quartos deixa incerta a distribuição dos oito hóspedes.",
+      "A vaga rotativa informada é apenas uma, insuficiente para estacionar simultaneamente os dois carros no imóvel.",
+      "O anúncio indica ausência de água quente e não esclarece a composição das taxas do total exibido."
+    ],
+    "diferenciais": [
+      "Terraço aberto com mesa e cadeiras, oferecendo espaço externo distinto da sala.",
+      "Proximidade declarada da Praia Central para idas e voltas a pé."
+    ],
+    "divergencias": [
+      "A descrição integral informa três quartos, enquanto o texto complementar e os campos estruturados informam dois; as imagens mostram dois dormitórios, sem esclarecer a divergência."
+    ],
+    "pendencias": [
+      "Confirmar a configuração dos dormitórios e onde ficam os colchões extras mencionados.",
+      "Confirmar se o total inclui todas as taxas obrigatórias.",
+      "Verificar uma solução de estacionamento para o segundo carro."
+    ]
+  },
+  "fluxo_avaliacao": "provisorio",
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

@@ -2,186 +2,177 @@
   "airbnb_id": "574031433007166833",
   "titulo": "Casa de praia, com ótimo ambiente familiar",
   "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Quintal e pátio externo",
+      "Área coberta com assentos e mesas",
+      "Sala de estar",
+      "Quatro quartos",
+      "Cozinha com espaço de refeições",
+      "Banheiros",
+      "Garagem e área de acesso"
+    ],
+    "observacoes": [
+      "As imagens mostram uma casa simples, com quartos separados, camas e cortinas; em um quarto há colchões adicionais empilhados, compatíveis com a distribuição anunciada.",
+      "A sala tem sofá amplo e cadeiras, e se conecta visualmente à área coberta externa, que oferece assentos e mesas. O quintal cercado e o quiosque com mesa ampliam as opções de permanência ao ar livre.",
+      "A cozinha apresenta fogão, pia, armários, micro-ondas e mesa de refeições. Os ambientes parecem organizados e sem danos evidentes nas imagens.",
+      "A área de acesso é ampla, com pátio de brita e trecho coberto; visualmente parece comportar os dois carros, embora não haja demarcação de vagas."
+    ],
+    "limitacoes": [
+      "As fotos têm qualidade e iluminação variáveis, e alguns enquadramentos não mostram os ambientes por inteiro.",
+      "Não é possível confirmar pelas imagens a quantidade total de assentos para oito pessoas, a disposição final dos colchões extras, a cobertura do ar-condicionado nem a capacidade operacional exata do estacionamento.",
+      "A galeria mostra apenas parte dos banheiros e não permite verificar todos os detalhes de instalações e manutenção."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [
+        "Descrição do anúncio: casa no centro de Penha, perto de mercados e farmácias, a 500 m da praia.",
+        "Texto complementar: Praia da Saudade indicada a cerca de 10 minutos a pé; parque local a cerca de 5 minutos a pé.",
+        "Comentário de hóspede: mercado atravessando a rua e entorno descrito como tranquilo."
+      ],
+      "pontos_positivos": [
+        "Proximidade declarada de praia, mercado e farmácias favorece os deslocamentos cotidianos sem depender dos carros para toda necessidade.",
+        "O uso dos dois carros pode ficar principalmente para passeios esporádicos, em linha com a rotina prevista."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A distância declarada de 500 m da praia e a referência de cerca de 10 minutos a pé até a Praia da Saudade tornam plausível ir e voltar da praia durante o dia. A localização central, com mercado e farmácias próximos, também atende bem à rotina do grupo. As informações não detalham trajetos ou condições das vias, mas não há limitação concreta documentada que comprometa o roteiro.",
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Texto complementar: capacidade anunciada para oito hóspedes em quatro quartos; distribuição inclui uma cama de solteiro, duas camas de casal, uma cama queen e três colchões extras.",
+        "Imagens da galeria: quartos separados, com camas, cortinas e mobiliário; colchões extras aparecem empilhados em um dos ambientes.",
+        "Descrição de comodidades: ar-condicionado, ventilador de teto e ventiladores portáteis, sem informar em quais ambientes estão disponíveis.",
+        "Comentários de hóspedes: relatos de casa confortável, sem avaliação específica dos colchões ou da qualidade do sono."
+      ],
+      "pontos_positivos": [
+        "Quatro quartos oferecem separação entre os espaços de dormir e as áreas sociais.",
+        "Há camas convencionais para parte do grupo e ventilação/climatização anunciada."
+      ],
+      "pontos_negativos": [
+        "A acomodação dos oito depende de colchões extras, cuja distribuição e conforto não são esclarecidos; as imagens mostram colchões empilhados, não todos preparados para uso."
+      ],
+      "justificativa": "A existência de quatro quartos permite organizar o descanso com separação razoável, e as imagens mostram camas convencionais em ambientes distintos. Porém, para chegar à capacidade de oito, a descrição inclui três colchões extras; isso representa uma concessão concreta em relação a todos dormirem em camas convencionais. Há climatização anunciada, mas não se informa sua cobertura, e não há relatos específicos sobre o conforto dos colchões. O conjunto parece funcional, com essa ressalva material.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Dados estruturados e texto complementar: três banheiros, cozinha, refrigerador, freezer, fogão a gás, forno, micro-ondas, cafeteira, liquidificador e utensílios de cozinha.",
+        "Imagens da galeria: cozinha com pia, armários, fogão e mesa; banheiros com vaso e box/chuveiro.",
+        "Comodidades anunciadas: Wi-Fi, máquina de lavar e estacionamento gratuito no local.",
+        "Anúncio: água quente consta como não oferecida.",
+        "Imagens da galeria: pátio amplo de brita e área coberta de acesso, sem vagas demarcadas."
+      ],
+      "pontos_positivos": [
+        "Três banheiros oferecem boa capacidade para a rotina de oito pessoas.",
+        "A cozinha reúne equipamentos e utensílios variados para preparar refeições para o grupo.",
+        "A área externa de acesso parece ampla o suficiente para estacionar os dois carros, por inferência visual."
+      ],
+      "pontos_negativos": [
+        "O anúncio informa que não há água quente, uma limitação concreta para o banho, embora de importância moderada no verão."
+      ],
+      "justificativa": "A cozinha está equipada para preparo de refeições e os três banheiros devem permitir uma rotina de higiene prática para oito hóspedes. Wi-Fi e máquina de lavar complementam a estadia. O anúncio declara que não há água quente, o que reduz o conforto potencial do banho, sem impedir o uso normal no verão. O pátio parece ter espaço para os dois carros, mas essa capacidade é uma inferência das imagens, não uma informação expressa.",
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Destaques do anúncio: quintal cercado, churrasqueira, pátio e área de jantar externa.",
+        "Imagens da galeria: sala com sofá e cadeiras; área externa coberta com assentos e mesas; quintal com gramado e quiosque com mesa.",
+        "Imagem da cozinha: mesa redonda de refeições; a quantidade total de lugares não pode ser confirmada.",
+        "Comentário de hóspede: casa descrita como espaçosa."
+      ],
+      "pontos_positivos": [
+        "A combinação de sala, área coberta e quintal oferece alternativas para conversar e descansar dentro e fora de casa.",
+        "Churrasqueira e espaços externos favorecem refeições e convivência ao ar livre."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A casa oferece mais de um ambiente de permanência: sala com sofá e cadeiras, área externa coberta e quintal cercado com quiosque. A churrasqueira e as mesas apoiam momentos de refeição e convivência, enquanto a área coberta fornece alternativa ao quintal aberto. As imagens não permitem confirmar oito lugares à mesa ou a quantidade total de assentos, mas as várias áreas sociais oferecem opções sem evidência de que o grupo precise se limitar a um único espaço.",
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Imagens da galeria: pisos, paredes, móveis, cozinha e áreas externas sem danos evidentes; os ambientes aparentam estar organizados.",
+        "Comentários de hóspedes: relatos repetidos de casa limpa, impecável, organizada e bem cuidada.",
+        "Texto complementar: avaliação de limpeza exibida como 4,9 de 5."
+      ],
+      "pontos_positivos": [
+        "Relatos de limpeza e organização são recorrentes e coerentes com a aparência observada nas imagens.",
+        "Não há sinais visuais evidentes de dano ou falta de manutenção nos ambientes mostrados."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "As imagens mostram uma casa de acabamento simples, mas organizada e sem problemas visíveis de conservação. Os comentários disponíveis repetem elogios à limpeza e à organização, e a avaliação de limpeza informada é alta. As fotografias não garantem as condições da próxima estadia, mas o conjunto de evidências sustenta uma impressão favorável de cuidado.",
+      "nota": 8.5,
+      "confianca": "alto",
+      "provisorio": false
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "Texto complementar: 19 avaliações, nota geral 4,95 de 5 e nota de exatidão do anúncio 5,0 de 5.",
+        "Comentários capturados: dez avaliações recentes, todas com nota 5, várias citando organização, correspondência às expectativas e cordialidade dos anfitriões.",
+        "Dados do anfitrião: quatro anos hospedando, taxa de resposta de 100% e resposta em até uma hora.",
+        "Oferta exibida para as datas e oito hóspedes, com botão de reserva habilitado na captura."
+      ],
+      "pontos_positivos": [
+        "Comentários e indicadores de exatidão são favoráveis e coerentes com a descrição e as imagens.",
+        "Há evidência de comunicação rápida e avaliações positivas sobre a hospitalidade."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A consistência entre descrição, imagens e comentários, somada às 19 avaliações, à nota alta de exatidão e aos relatos positivos sobre os anfitriões, sustenta uma expectativa forte de entrega conforme anunciado. A taxa de resposta e o tempo informado também são favoráveis. A amostra de comentários capturada é parcial, mas não há divergências materiais ou falhas de entrega relatadas.",
+      "nota": 9,
+      "confianca": "alto",
+      "provisorio": false
+    }
+  },
   "elegibilidade": {
-    "status": "elegivel_na_captura",
+    "status": "potencialmente_elegivel",
     "motivos": [
-      "Total de R$ 1.370 para 8 pessoas e 3 noites em 06–09/02/2027, após desconto exibido de R$ 135 sobre R$ 1.505; botão de reserva disponível. Nenhuma taxa adicional obrigatória identificada.",
-      "Capacidade explícita de 8 hóspedes; colchões extras declarados.",
-      "Estacionamento gratuito no imóvel; fotos mostram pátio de brita e espaço coberto, mas número de vagas não especificado.",
-      "Reserva instantânea; cancelamento gratuito antes de 05/02/2027."
+      "A captura apresenta oferta para 06/02/2027 a 09/02/2027 para oito hóspedes, capacidade anunciada de oito pessoas e total exibido de R$ 1.370, abaixo do teto de R$ 3.600.",
+      "O total exibido corresponde a R$ 171,25 por pessoa para as três noites."
     ],
     "pendencias": [
-      "Confirmar estacionamento simultâneo de dois carros e horários de entrada e saída não capturados.",
-      "Detalhamento das taxas não capturado; conferir composição final."
+      "A captura não esclarece se todas as taxas obrigatórias estão incluídas no total; confirmar o valor final antes da reserva.",
+      "A disponibilidade exibida na captura não garante disponibilidade futura."
     ]
   },
   "preco_considerado": {
     "total_brl": 1370,
     "por_pessoa_brl": 171.25,
-    "origem": "anuncio_capturado",
-    "provisorio": false
-  },
-  "criterios": {
-    "localizacao_entorno": {
-      "nota": 8,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "A localização central em Penha combina acesso a pé à praia com compras e serviços próximos, facilitando a autonomia do grupo e passeios curtos. A praia não está imediatamente junto à casa, mas o percurso informado é administrável.",
-      "pontos_positivos": [
-        "Praia a 500 m declarados",
-        "Mercado do outro lado da rua segundo hóspede",
-        "Farmácias próximas e parque local a pé"
-      ],
-      "pontos_negativos": [
-        "Caminhada de alguns minutos para chegar à praia"
-      ],
-      "evidencias": [
-        "Descrição: centro de Penha, mercados, farmácias e praia a 500 m.",
-        "Destaques: Praia da Saudade a cerca de 10 minutos a pé.",
-        "Comentário 2025-08 relata mercado atravessando a rua e entorno tranquilo."
-      ]
-    },
-    "acomodacao_descanso": {
-      "nota": 6.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Quatro dormitórios proporcionam boa separação e evitam transformar a sala em dormitório. As quatro camas fixas acomodam sete pessoas pela distribuição declarada, de modo que ao menos um dos oito dependerá de colchão extra. A climatização existe no anúncio, mas sua cobertura não está clara.",
-      "pontos_positivos": [
-        "Quatro quartos separados",
-        "Três colchões extras declarados",
-        "Ar-condicionado e ventiladores anunciados"
-      ],
-      "pontos_negativos": [
-        "Ao menos uma pessoa depende de colchão extra",
-        "Conforto e montagem dos colchões extras não demonstrados"
-      ],
-      "evidencias": [
-        "Distribuição: quarto com solteiro, dois com casal e um com queen, mais colchões extras em dois quartos.",
-        "Galeria: camas, cortinas, armários e colchões empilhados.",
-        "Comodidades: ar-condicionado e ventiladores, sem identificação de todos os cômodos."
-      ]
-    },
-    "infraestrutura_praticidade": {
-      "nota": 7,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "A cozinha aparenta boa área de bancada para preparo e há recursos úteis de lavanderia e alimentação. Três banheiros declarados favorecem o grupo, embora apenas dois estejam identificados no tour; a indisponibilidade anunciada de água quente e a capacidade de estacionamento requerem esclarecimento.",
-      "pontos_positivos": [
-        "Cozinha com fogão, forno, geladeira e freezer",
-        "Três banheiros anunciados",
-        "Máquina de lavar e chuveiro externo",
-        "Estacionamento gratuito no local"
-      ],
-      "pontos_negativos": [
-        "Água quente listada como indisponível, sem esclarecimento sobre chuveiros",
-        "Itens básicos indisponíveis no anúncio"
-      ],
-      "evidencias": [
-        "Galeria: cozinha com bancada e armários, dois banheiros identificados, pátio de brita e espaço coberto.",
-        "Comodidades: lavadora, geladeira, freezer, fogão, utensílios, estacionamento; água quente indisponível.",
-        "Comentário 2025-02 descreve casa organizada e completa."
-      ]
-    },
-    "convivencia_lazer": {
-      "nota": 7,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "O quintal cercado e o abrigo externo permitem estender a convivência além da sala; sofás no espaço coberto dão alternativa de permanência. As fotos não demonstram uma mesa para oito nem assentos internos generosos, e a estrutura de churrasqueira precisa ser melhor caracterizada.",
-      "pontos_positivos": [
-        "Quintal de bom porte aparente",
-        "Gazebo e área coberta com sofás",
-        "Churrasqueira, pátio e refeições externas anunciados"
-      ],
-      "pontos_negativos": [
-        "Assentos da sala aparentemente limitados para oito",
-        "Mesa coletiva e estrutura de churrasco pouco documentadas"
-      ],
-      "evidencias": [
-        "Galeria: gramado cercado, gazebo, espaço coberto com sofás e sala com sofá.",
-        "Destaques e comodidades: churrasqueira, mobiliário externo, área de jantar externa.",
-        "Comentário 2025-07 elogia ambiente amplo e terreno grande."
-      ]
-    },
-    "conservacao_limpeza": {
-      "nota": 8.5,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "A casa tem acabamento e móveis simples, mas aparenta cuidado, e os comentários repetem elogios específicos à limpeza, organização e capricho. A presença de colchões extras empilhados não indica por si só má conservação.",
-      "pontos_positivos": [
-        "Limpeza e organização fortemente corroboradas",
-        "Pisos e paredes aparentemente conservados"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Galeria: pisos, paredes, cozinha, quintal e banheiros com aspecto funcional.",
-        "Comentários 2024-02, 2025-08 e 2026-01 enfatizam limpeza e organização."
-      ]
-    },
-    "confiabilidade_hospedagem": {
-      "nota": 8.5,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "O anúncio é breve quanto a detalhes da estrutura, mas a configuração básica e a experiência relatada são coerentes. Hóspedes confirmam boas expectativas e destacam ajuda da anfitriã e de familiares próximos, sem relatos de falhas de entrega.",
-      "pontos_positivos": [
-        "Atendimento familiar prestativo",
-        "Histórico de 19 avaliações com relatos consistentes",
-        "Capacidade e colchões extras descritos"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Comentários 2025-01 e 2025-02 relatam correspondência às expectativas e disponibilidade dos anfitriões.",
-        "Comentário 2024-02 menciona auxílio de Daiana e do tio vizinho.",
-        "Texto complementar: 4 anos de hospedagem, 100% de resposta."
-      ]
-    }
-  },
-  "analise_visual": {
-    "galeria_analisada": true,
-    "ambientes_identificados": [
-      "Sala de estar",
-      "Cozinha",
-      "Quatro dormitórios",
-      "Dois banheiros identificados",
-      "Quintal",
-      "Gazebo",
-      "Garagem/área coberta",
-      "Fachada"
-    ],
-    "observacoes": [
-      "Quartos separados com camas e colchões extras permitem concentrar o descanso fora da sala.",
-      "Quintal cercado com gramado e pátio de brita; espaço coberto mobiliado pode servir à convivência.",
-      "Cozinha aparenta bancada e armazenamento razoáveis."
-    ],
-    "limitacoes": [
-      "Mosaico reduzido não permite inspecionar acabamento ou colchões de perto.",
-      "Dois banheiros identificados visualmente, três declarados; não se confirma o terceiro pela imagem.",
-      "Churrasqueira, quantidade de vagas e assentos coletivos não são claramente verificáveis."
-    ]
+    "origem": "texto_complementar",
+    "provisorio": true
   },
   "parecer": {
-    "resumo": "Casa simples e espaçosa em localização central, com quintal e boa estrutura familiar, mas com algumas concessões para o descanso e a rotina dos oito.",
-    "experiencia_esperada": "Tende a permitir caminhadas para compras e praia, preparo de refeições e uso do quintal; um ou mais hóspedes utilizarão colchão extra e a configuração das áreas de convívio deve ser esclarecida.",
+    "resumo": "Casa inteira em Penha, com quatro quartos, três banheiros, cozinha equipada e áreas externas de convivência. A localização e os relatos de limpeza e atendimento são favoráveis. Para acomodar oito, a distribuição anunciada recorre a colchões extras; também não há água quente.",
+    "experiencia_esperada": "A experiência tende a combinar idas a pé à praia e aos serviços próximos com períodos de convivência na sala, na área coberta e no quintal. A cozinha permite preparar refeições, e os três banheiros ajudam na rotina. O descanso parece viável em quatro quartos, embora alguns hóspedes dependam de colchões extras. O total exibido para o período é R$ 1.370, sujeito à confirmação de taxas obrigatórias.",
     "principais_pontos_positivos": [
-      "Localização conveniente",
-      "Quatro dormitórios e quintal cercado",
-      "Cozinha e lavanderia",
-      "Boa reputação de limpeza"
+      "Praia, mercado e farmácias declarados como próximos.",
+      "Quatro quartos e três banheiros para o grupo.",
+      "Cozinha equipada, churrasqueira, quintal cercado e área externa coberta.",
+      "Relatos consistentes de limpeza, organização e cordialidade dos anfitriões."
     ],
     "principais_pontos_negativos": [
-      "Colchão extra necessário para acomodar oito",
-      "Água quente não anunciada",
-      "Assentos coletivos pouco documentados"
+      "A capacidade para oito depende de colchões extras.",
+      "O anúncio informa que não há água quente."
     ],
     "diferenciais": [
-      "Mercado atravessando a rua segundo hóspede",
-      "Áreas externas amplas e cobertas"
+      "A combinação de quintal cercado, quiosque, churrasqueira e área coberta cria alternativas de convivência ao ar livre."
     ],
-    "divergencias": [
-      "São anunciados três banheiros; o mosaico identifica dois, sem demonstrar ausência do terceiro."
-    ],
+    "divergencias": [],
     "pendencias": [
-      "Confirmar terceiro banheiro, chuveiros aquecidos, localização do ar-condicionado, colchões extras, disposição da churrasqueira, horários e duas vagas."
+      "Confirmar se o total de R$ 1.370 inclui todas as taxas obrigatórias.",
+      "A quantidade total de assentos para oito e a cobertura do ar-condicionado não são esclarecidas.",
+      "A capacidade exata do estacionamento não é informada, embora as imagens sugiram espaço para os dois carros."
     ]
   },
+  "fluxo_avaliacao": "provisorio",
   "metodologia_version": "carnaval-2027-1.0.0"
 }

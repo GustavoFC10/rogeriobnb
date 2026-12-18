@@ -1,14 +1,13 @@
 import { useEffect, useRef, useState } from 'react';
 import { ArrowDown, ArrowDownWideNarrow, ArrowUp, ChevronLeft, ChevronRight, Search, X } from 'lucide-react';
 import { useLocation, useSearchParams } from 'react-router';
-import AmenityFilters, { amenitiesFromParams, matchingFilters } from './AmenityFilters';
+import AmenityFilters, { amenitiesFromParams, filterKeys, matchingFilters } from './AmenityFilters';
 import { ListingCard, PageTitle } from './components';
-import { amenityLabels } from './data/amenities.mjs';
 import { costBenefitOf, sortByClassification, sortByCostBenefit } from './data/catalogo';
 import { useTrip } from './data/viagens';
 
 const PAGE_SIZE = 12;
-const catalogKeys = ['ordem', 'direcao', 'pagina', 'busca', 'cidade', 'caso-especial', ...Object.keys(amenityLabels)];
+const catalogKeys = ['ordem', 'direcao', 'pagina', 'busca', 'cidade', 'caso-especial', ...filterKeys];
 const normalize = (text) => text.toLocaleLowerCase('pt-BR').normalize('NFD').replace(/\p{Diacritic}/gu, '');
 
 const overallOrder = { id: 'nota-geral', label: 'Nota Final', value: costBenefitOf };
@@ -147,7 +146,7 @@ export default function Catalog() {
   }
 
   function applyFilters(selection, caseId, selectedCity) {
-    const amenities = Object.fromEntries(Object.keys(amenityLabels).map((id) => [id, selection[id]]));
+    const amenities = Object.fromEntries(filterKeys.map((id) => [id, selection[id]]));
     update({ ...amenities, 'caso-especial': caseId, cidade: selectedCity || null });
     returnToCatalogTop();
   }

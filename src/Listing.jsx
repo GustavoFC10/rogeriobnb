@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { ArrowLeft, Bath, BedDouble, CalendarDays, ChevronDown, ExternalLink, House, MapPin, Star, Users } from 'lucide-react';
 import { Link, useLocation, useParams } from 'react-router';
 import { EmptyPage, PageTitle, Price, SectionTitle, SpecialCaseBadge, TextList } from './components';
+import BetaBadge, { PriceBadge } from './BetaBadge';
 import { absoluteScoreOf, airbnbLink, brlExact, classificationOf, confidenceLabels, costBenefitOf, eligibilityLabels, number, readableClassificationReason, scoreTier, tierOf } from './data/catalogo';
 import { useTrip } from './data/viagens';
 import { avaliacaoDaSessao, chaveAjustesDaSessao, lerAjustesDaSessao, precisaRevisao } from './data/ajustes-avaliacao.mjs';
@@ -49,7 +50,13 @@ function Classification({ listing, review }) {
   const eligibility = review.elegibilidade;
   const status = eligibilityLabels[eligibility?.status] ?? eligibility?.status;
   return <section className={`surface detail-panel classification-panel tier-${tierOf(listing)}`}>
-    <SectionTitle title="Avaliação geral">{classification?.provisorio && <span className="classification-provisional">Provisória</span>}</SectionTitle>
+    <SectionTitle title="Avaliação geral">
+      <div className="evaluation-badges">
+        {listing.evaluation?.provisional ? <BetaBadge /> : classification?.provisorio &&
+          <span className="classification-provisional">Provisória</span>}
+        <PriceBadge listing={listing} />
+      </div>
+    </SectionTitle>
     <div className="classification-facts" aria-live="polite">
       <div><span>Nota Final</span><strong>{Number.isFinite(costBenefit) ? `${number(costBenefit)}/10` : '—'}</strong></div>
       <div><span>Qualidade</span><strong>{Number.isFinite(absolute) ? `${number(absolute)}/10` : '—'}</strong></div>
@@ -106,14 +113,14 @@ function CriterionEdit({ entry, original, onSave, onReset }) {
   </form>;
 }
 
-function CriterionDetails({ review, originalReview, scores, onEdit }) {
+function CriterionDetails({ review, originalReview, scores, provisional, onEdit }) {
   const { hasClassification, criteria } = useTrip();
   const [selected, setSelected] = useState(null);
   const criterion = criteria.find(({ id }) => id === selected);
   const entry = review?.criterios?.[selected];
   const original = originalReview?.criterios?.[selected];
   return <section className="surface detail-panel criterion-panel">
-    <SectionTitle title="Notas por critério" />
+    <SectionTitle title="Notas por critério">{provisional && <BetaBadge />}</SectionTitle>
     <div className="criterion-list">{criteria.map(({ id, label }) => {
       const item = review?.criterios?.[id];
       const note = item ? item.nota : scores?.[id];
@@ -186,7 +193,7 @@ export function ListingPresentation({ listing, from, review, failed, retry }) {
     <div className="detail-grid">
       <PropertyPhotos listing={listing} className="detail-photo" priority expandable />
       {listing.evaluation && <CriterionDetails review={session.review} originalReview={review}
-        scores={listing.evaluation.scores} onEdit={editCriterion} />}
+        scores={listing.evaluation.scores} provisional={listing.evaluation.provisional} onEdit={editCriterion} />}
       <BookingSummary listing={listing} summary={opinion?.resumo ?? listing.evaluation?.summary} />
     </div>
     {listing.specialCases?.length > 0 && <section className="surface detail-panel page-section special-case-panel">

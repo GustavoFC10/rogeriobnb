@@ -2,6 +2,7 @@ import { useLayoutEffect, useRef } from 'react';
 import { ChevronDown, ChevronLeft, ChevronRight, Sparkles, X } from 'lucide-react';
 import { Link } from 'react-router';
 import { TextList } from './components';
+import { EvaluationBadges } from './BetaBadge';
 import { absoluteScoreOf, classificationOf, confidenceLabels, costBenefitOf, finalScoreTierOf, number, qualityScoreTierOf, readableClassificationReason, scoreTier } from './data/catalogo';
 import { calcularQualidade } from './data/classificacao.mjs';
 import { useTrip } from './data/viagens';
@@ -167,7 +168,10 @@ export default function ExploreEvaluation({ listing, review, failed, retry, sele
     onClick={(event) => { if (event.target === event.currentTarget) onClose(); }}>
     <header className="evaluation-header">
       <div>
-        <h2 id="explore-evaluation-title" ref={title} tabIndex={-1}>{heading}</h2>
+        <div className="evaluation-heading">
+          <h2 id="explore-evaluation-title" ref={title} tabIndex={-1}>{heading}</h2>
+          <EvaluationBadges listing={listing} />
+        </div>
         <p>{listing.title}</p>
       </div>
       <button className="explore-close" type="button" aria-label="Fechar avaliação" onClick={onClose}><X size={22} aria-hidden="true" /></button>

@@ -1,0 +1,185 @@
+{
+  "airbnb_id": "1760346002068829322",
+  "titulo": "Apartamento Térreo Próximo a Praia, Itajuba",
+  "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala com sofá e TV, integrada à área de jantar",
+      "Cozinha com refrigerador, micro-ondas, fogão e bancada",
+      "Dois quartos com camas de casal",
+      "Área externa lateral com lavanderia e churrasqueira",
+      "Dois banheiros",
+      "Acesso e área de estacionamento"
+    ],
+    "observacoes": [
+      "As imagens mostram ambientes de aparência organizada, com acabamentos e mobiliário em bom estado aparente.",
+      "A cozinha tem bancada e armários, além de refrigerador, micro-ondas e fogão visíveis, oferecendo recursos úteis para preparar refeições.",
+      "A sala aparenta ser compacta e tem sofá; as imagens não demonstram assentos suficientes para os oito ao mesmo tempo. A área de jantar e a externa também parecem limitadas para refeições coletivas grandes.",
+      "Os dois quartos mostram camas de casal e cortinas. O sofá-cama informado na descrição não é identificável com segurança nas imagens.",
+      "A área externa reúne churrasqueira, tanque e máquina de lavar, mas é estreita e predominantemente funcional.",
+      "Na foto do acesso/estacionamento aparecem dois carros, mas a descrição informa apenas uma vaga; a imagem não permite confirmar que ambos possam estacionar ali regularmente."
+    ],
+    "limitacoes": [
+      "A galeria contém imagens estáticas, sem medidas ou vistas completas de todos os ambientes; não permite confirmar a capacidade total de assentos nem a circulação simultânea de oito pessoas.",
+      "Não é possível identificar visualmente o sofá-cama nem confirmar quantas pessoas ele acomoda.",
+      "As imagens não permitem determinar quais ambientes são atendidos pelo ar-condicionado.",
+      "A foto com dois veículos não esclarece a capacidade oficial ou as condições de manobra; a descrição especifica uma vaga."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [
+        "Texto do anúncio: cerca de 10 minutos a pé até a Praia de Itajubá.",
+        "Texto do anúncio: imóvel em Barra Velha, em Itajubá; não há detalhes de mercados, restaurantes ou serviços próximos."
+      ],
+      "pontos_positivos": [
+        "Praia acessível a pé em tempo declarado de aproximadamente 10 minutos, conveniente para idas e voltas durante o dia."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A proximidade declarada da Praia de Itajubá favorece a rotina de praia sem depender de carro para esse deslocamento. Não há evidências suficientes sobre serviços próximos ou sobre condições do trajeto, então a avaliação se limita à conveniência documentada para a praia.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Texto do anúncio e distribuição de camas: dois quartos, cada um com uma cama de casal.",
+        "Descrição integral: há também um sofá-cama na sala; sua capacidade não é informada.",
+        "Imagens da galeria: ambos os quartos mostram camas de casal, cortinas e ambientes organizados; a sala mostra um sofá, sem identificação visual segura de que seja sofá-cama.",
+        "Texto do anúncio: capacidade máxima de oito hóspedes e ar-condicionado incluído, sem especificar os ambientes climatizados."
+      ],
+      "pontos_positivos": [
+        "Dois quartos separados oferecem dormitórios próprios, com camas de casal e cortinas.",
+        "O anúncio declara sofá-cama como alternativa de dormir e ar-condicionado como comodidade."
+      ],
+      "pontos_negativos": [
+        "A disposição explicitada identifica quatro lugares em camas de casal; o anúncio não esclarece a capacidade do sofá-cama nem onde dormiriam os demais hóspedes até completar oito."
+      ],
+      "justificativa": "Os dois quartos oferecem uma base funcional para descanso, mas a acomodação anunciada para oito depende de esclarecer o sofá-cama e os lugares de dormir adicionais: a descrição não detalha sua capacidade e as imagens não permitem confirmá-lo. O ar-condicionado é anunciado, porém não há informação sobre sua cobertura. Essas lacunas impedem concluir que o descanso dos oito esteja bem resolvido; a nota reflete a incerteza material, não uma afirmação de que a capacidade anunciada seja impossível.",
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Descrição integral: cozinha ampla e equipada, dois banheiros, lavanderia, máquina de lavar, churrasqueira e uma vaga de estacionamento.",
+        "Imagens da galeria: cozinha com refrigerador, micro-ondas, fogão, armários e bancada; dois banheiros; máquina de lavar na área externa.",
+        "Comodidades anunciadas: Wi-Fi, água quente, refrigerador e itens básicos de cozinha.",
+        "Descrição integral: uma vaga de estacionamento; o grupo viajará em dois carros."
+      ],
+      "pontos_positivos": [
+        "Dois banheiros facilitam a organização dos banhos para oito pessoas.",
+        "A cozinha apresenta bancada, armários e equipamentos visíveis úteis para preparar refeições; máquina de lavar e Wi-Fi também apoiam a rotina."
+      ],
+      "pontos_negativos": [
+        "O anúncio informa uma vaga, enquanto o grupo terá dois carros; não está esclarecido onde ficará o segundo veículo."
+      ],
+      "justificativa": "A cozinha parece funcional para o preparo de refeições e dois banheiros ajudam a distribuir a rotina do grupo. A lavanderia acrescenta praticidade. A limitação concreta é haver apenas uma vaga declarada para dois carros; não há informação sobre uma alternativa de estacionamento para o outro veículo. Não há detalhes suficientes para avaliar o abastecimento de água ou a disponibilidade de utensílios além dos itens anunciados.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Descrição integral: sala com TV, churrasqueira e área externa.",
+        "Imagens da galeria: sala com sofá e TV; área de jantar com mesa e algumas cadeiras visíveis; área externa estreita com churrasqueira e mobiliário limitado.",
+        "Texto do anúncio: imóvel simples e tranquilo, voltado a descanso."
+      ],
+      "pontos_positivos": [
+        "Sala e área externa oferecem alternativas para conversar e descansar, e a churrasqueira pode complementar momentos de convivência.",
+        "A TV proporciona uma opção de lazer dentro do imóvel."
+      ],
+      "pontos_negativos": [
+        "Os espaços sociais parecem compactos nas imagens, sem capacidade de assentos para os oito confirmada.",
+        "A área externa é estreita e a galeria não demonstra um espaço amplo e abrigado para reunir o grupo em caso de chuva."
+      ],
+      "justificativa": "Há sala, área de jantar e churrasqueira, o que permite variar os momentos de convivência. Ainda assim, as imagens sugerem espaços reduzidos, e não permitem confirmar assentos ou lugares para refeição coletiva para oito. A churrasqueira está em uma área externa estreita, limitando o potencial de permanência prolongada em grupo. A nota considera essa capacidade social aparentemente básica, sem presumir que alguém necessariamente ficará sem lugar.",
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Imagens da galeria: quartos, cozinha, banheiros e sala mostram superfícies, móveis e instalações em condição visualmente organizada e sem sinais evidentes de dano relevante.",
+        "Texto do anúncio: descreve o espaço como simples e confortável; não há comentários de hóspedes disponíveis."
+      ],
+      "pontos_positivos": [
+        "Os ambientes fotografados aparentam estar organizados e bem conservados, com acabamentos e instalações sem desgaste grave visível."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "As imagens sustentam uma impressão favorável de conservação aparente, sem sinais visíveis de infiltração, dano importante ou desordem. Como o anúncio ainda não tem avaliações, não há relatos de hóspedes que corroborem a limpeza entre estadias; isso limita a confirmação, mas não constitui evidência de problema.",
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "Texto do anúncio: oferece o espaço inteiro para até oito hóspedes e declara dois quartos, duas camas de casal e um sofá-cama.",
+        "Texto do anúncio: informa uma vaga, churrasqueira, cozinha e ar-condicionado; as imagens mostram os principais ambientes e recursos correspondentes.",
+        "Texto complementar: anúncio sem avaliações; anfitriã hospeda há três meses, tem taxa de resposta de 100% e responde em até uma hora.",
+        "Texto complementar: a reserva depende de confirmação do anfitrião em até 24 horas."
+      ],
+      "pontos_positivos": [
+        "As fotos são coerentes com vários itens declarados, como cozinha, quartos, banheiros, churrasqueira e área de lavanderia.",
+        "A taxa de resposta informada é de 100%, com resposta em até uma hora."
+      ],
+      "pontos_negativos": [
+        "A capacidade anunciada para oito não vem acompanhada de detalhamento suficiente dos lugares de dormir: a descrição informa duas camas de casal e um sofá-cama, mas não sua capacidade."
+      ],
+      "justificativa": "A representação visual é coerente com boa parte das características anunciadas, e a resposta rápida informada é favorável. A correspondência entre a capacidade máxima de oito e a configuração de camas permanece pouco clara, questão que deve ser confirmada para evitar divergência de expectativa. O anúncio ainda não tem avaliações e o histórico da anfitriã é curto; isso limita a corroboração, mas não demonstra falha de entrega.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true
+    }
+  },
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "A oferta capturada corresponde às datas de 06/02/2027 a 09/02/2027, para oito hóspedes, e mostra total de R$ 2.830, abaixo do teto de R$ 3.600.",
+      "O anúncio permite até oito hóspedes. A descrição da configuração de dormir, porém, não esclarece a capacidade do sofá-cama nem os lugares adicionais necessários para acomodar oito.",
+      "O anúncio informa uma vaga, enquanto o grupo utilizará dois carros; isso não impede automaticamente a hospedagem, mas a solução para o segundo veículo não está confirmada.",
+      "A reserva exige confirmação do anfitrião em até 24 horas; a oferta estava exibida e o botão de reserva habilitado na captura.",
+      "O total exibido foi registrado sem detalhamento de taxas ou confirmação explícita de sua composição."
+    ],
+    "pendencias": [
+      "Confirmar a capacidade do sofá-cama e a configuração completa dos lugares de dormir para oito hóspedes.",
+      "Confirmar onde poderá estacionar o segundo carro.",
+      "Confirmar se o total exibido de R$ 2.830 inclui todas as taxas obrigatórias aplicáveis."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2830,
+    "por_pessoa_brl": 353.75,
+    "origem": "texto_complementar",
+    "provisorio": true
+  },
+  "parecer": {
+    "resumo": "Apartamento inteiro anunciado para oito hóspedes, com dois quartos, dois banheiros, cozinha equipada e acesso à praia a cerca de dez minutos a pé. Os espaços parecem simples e funcionais, mas a capacidade de dormir oito e a vaga para o segundo carro precisam de esclarecimento.",
+    "experiencia_esperada": "A rotina pode combinar praia a pé, preparo de refeições em uma cozinha bem equipada e descanso em ambientes de aparência organizada. A sala e a área externa parecem compactas para longos períodos de convivência dos oito; a configuração de dormir para todo o grupo e o estacionamento do segundo carro são os principais pontos a confirmar.",
+    "principais_pontos_positivos": [
+      "Praia de Itajubá a cerca de dez minutos a pé, conforme o anúncio.",
+      "Dois banheiros e cozinha com equipamentos úteis para a rotina do grupo.",
+      "Máquina de lavar, Wi-Fi, sala com TV e churrasqueira anunciados.",
+      "Conservação aparente favorável nas imagens."
+    ],
+    "principais_pontos_negativos": [
+      "Não está detalhada a capacidade do sofá-cama nem a configuração dos lugares de dormir para oito.",
+      "Há uma vaga anunciada para um grupo que usará dois carros.",
+      "Os espaços de convivência aparentam ser compactos, sem capacidade para oito assentos confirmada."
+    ],
+    "diferenciais": [
+      "A proximidade declarada da praia permite deslocamentos a pé, enquanto cozinha, lavanderia e churrasqueira dão suporte a uma estadia com bastante permanência no imóvel."
+    ],
+    "divergencias": [
+      "A capacidade anunciada de oito hóspedes não é acompanhada por uma distribuição explícita de lugares de dormir para oito; são informadas duas camas de casal e um sofá-cama, sem capacidade especificada."
+    ],
+    "pendencias": [
+      "Confirmar a configuração de dormir para oito hóspedes.",
+      "Confirmar a solução de estacionamento para o segundo carro.",
+      "Confirmar a inclusão das taxas obrigatórias no total exibido."
+    ]
+  },
+  "fluxo_avaliacao": "provisorio",
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

@@ -2,6 +2,7 @@ import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { ArrowDown, ArrowUp, ExternalLink, Heart, House, MapPin, Sparkles, Star, X } from 'lucide-react';
 import { Link } from 'react-router';
 import { Price } from './components';
+import { EvaluationBadges } from './BetaBadge';
 import { absoluteScoreOf, airbnbLink, brlExact, costBenefitOf, finalScoreTierOf, number, qualityScoreTierOf, scoreTier } from './data/catalogo';
 import { avaliacaoDaSessao, chaveAjustesDaSessao, lerAjustesDaSessao } from './data/ajustes-avaliacao.mjs';
 import { useTrip } from './data/viagens';
@@ -101,7 +102,9 @@ export default function PropertyViewer({ listings, initialIndex, previewPath, on
           listing.beds != null && `${listing.beds} ${listing.beds === 1 ? 'cama' : 'camas'}`, listing.bathrooms].filter(Boolean);
         return <article className="explore-page" key={listing.id} data-index={index} aria-label={listing.title}>
           <div className="explore-property" inert={index !== active}>
-            <PropertyPhotos listing={listing} className="explore-photo" priority={index === active} eager={Math.abs(index - active) < 2} />
+            <PropertyPhotos listing={listing} className="explore-photo" priority={index === active} eager={Math.abs(index - active) < 2}>
+              <span className="photo-badges"><EvaluationBadges listing={listing} /></span>
+            </PropertyPhotos>
             <div className="explore-info">
               <div className="explore-main-info">
                 {facts.length > 0 && <p className="explore-facts"><MapPin size={14} aria-hidden="true" /><span>{facts.join(' · ')}</span></p>}

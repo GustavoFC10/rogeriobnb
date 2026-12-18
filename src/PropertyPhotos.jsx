@@ -43,7 +43,7 @@ function PhotoDialog({ photo, title, position, count, onMove, onClose, onError }
   </dialog>;
 }
 
-export default function PropertyPhotos({ listing, className, priority = false, eager = false, expandable = false }) {
+export default function PropertyPhotos({ listing, className, priority = false, eager = false, expandable = false, children }) {
   const { coverUrl, galleriesUrl } = useTrip();
   const [galleries, setGalleries] = useState(null);
   const [failed, setFailed] = useState(() => new Set());
@@ -74,6 +74,7 @@ export default function PropertyPhotos({ listing, className, priority = false, e
   }
 
   return <><div className={`${className} property-photos`} data-expandable={expandable} onKeyDown={keyboard}>
+    {position === 0 && children}
     <div className="property-photo-track" ref={track} data-multiple={frames.length > 1}
       role="group" aria-label="Fotos do imóvel" tabIndex={frames.length > 1 ? 0 : undefined} {...dragHandlers}>
       {frames.map((photo, index) => <div className="property-photo-frame" key={photo?.url ?? 'missing'} aria-hidden={index !== position}>

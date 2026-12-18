@@ -2,178 +2,175 @@
   "airbnb_id": "1344985201410945556",
   "titulo": "Casa de Praia Ervino a 600 Mt do Mar",
   "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Exterior, quintal cercado e acesso para veículos",
+      "Sala de estar integrada à área de jantar",
+      "Cozinha",
+      "Quatro quartos",
+      "Dois banheiros"
+    ],
+    "observacoes": [
+      "As fotos mostram uma casa térrea com espaços internos integrados, mesa de jantar comprida e sala com sofá e televisão; isso favorece a convivência em ambiente interno.",
+      "A cozinha apresenta bancada, fogão, forno, micro-ondas e refrigerador visíveis, compondo uma área funcional para preparar refeições.",
+      "Os quartos fotografados têm camas, cortinas e ventiladores de teto; há aparelho de ar-condicionado visível em um dos quartos.",
+      "O quintal é cercado e tem área de piso de brita. A entrada parece ampla, mas as imagens não confirmam quantas vagas comporta com segurança."
+    ],
+    "limitacoes": [
+      "As imagens não permitem confirmar o número total de assentos utilizáveis à mesa nem a cobertura de ar-condicionado nos quatro quartos.",
+      "Não é possível confirmar a capacidade de estacionamento para os dois carros apenas pelas fotos.",
+      "A aparência visual não confirma a disponibilidade de roupa de cama, toalhas ou travesseiros, que é contraditória entre a descrição e as comodidades listadas."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [
+        "Anúncio: Praia Ervino declarada a 600 metros.",
+        "Comentários capturados: hóspedes descrevem a localização como boa e a rua como tranquila; um comentário menciona proximidade de serviços, sem detalhá-los."
+      ],
+      "pontos_positivos": [
+        "A distância declarada da praia é compatível com acesso relativamente próximo para idas e voltas durante o dia."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A proximidade declarada de 600 metros favorece a rotina de praia. Comentários também são favoráveis quanto à localização e tranquilidade. Não há informação suficiente sobre trajeto, serviços próximos ou condições de vias para sustentar uma avaliação mais alta do conjunto.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Anúncio e texto complementar: quatro quartos, cada um com cama de casal; um dos quartos também lista um colchão extra.",
+        "Fotos da galeria: quartos separados, camas de casal, cortinas e ventiladores de teto; um quarto fotografado também mostra ar-condicionado.",
+        "Descrição integral: o anúncio informa que não disponibiliza roupa de cama, toalhas ou travesseiros."
+      ],
+      "pontos_positivos": [
+        "Quatro quartos separados e quatro camas de casal oferecem acomodação para oito sem depender de transformar a sala em dormitório.",
+        "Ventiladores visíveis e ar-condicionado em um quarto oferecem recursos de climatização."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A distribuição declarada acomoda oito pessoas nas quatro camas de casal, com quartos separados e sem improvisação necessária para essa ocupação. Ventiladores aparecem nos quartos fotografados e há ar-condicionado visível em um deles, mas não se confirma a cobertura nos demais. A falta declarada de roupa de cama, toalhas e travesseiros exige organização prévia, sem evidência de que as camas em si prejudiquem o descanso.",
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Anúncio: cozinha, refrigerador, freezer, micro-ondas, fogão a gás, forno, pratos e talheres.",
+        "Fotos da galeria: bancada de cozinha, fogão, forno, micro-ondas e refrigerador visíveis.",
+        "Anúncio: dois banheiros e estacionamento gratuito no local; comodidade de água quente aparece como indisponível.",
+        "Fotos da galeria: dois banheiros completos, com chuveiros.",
+        "Fotos da galeria: área de acesso e quintal de brita parecem amplos; anúncio não informa número de vagas."
+      ],
+      "pontos_positivos": [
+        "A cozinha reúne os equipamentos principais para preparar refeições para o grupo.",
+        "Dois banheiros completos permitem dividir o uso cotidiano entre os hóspedes.",
+        "Há estacionamento gratuito no local."
+      ],
+      "pontos_negativos": [
+        "O anúncio lista água quente como indisponível, uma limitação para os banhos, embora de importância moderada no verão."
+      ],
+      "justificativa": "A cozinha aparenta ser bem equipada para a rotina de refeições, e dois banheiros oferecem uma divisão funcional para oito pessoas. A indicação de que não há água quente é uma limitação concreta, ainda que menos relevante no verão. O estacionamento gratuito está anunciado, mas não há confirmação de que comporte os dois carros; as imagens mostram área ampla, sem permitir concluir a capacidade.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Fotos da galeria: sala e área de jantar integradas, com sofá, televisão e mesa comprida com bancos e cadeiras.",
+        "Anúncio: pátio e quintal privativos cercados, área de jantar externa e churrasqueira.",
+        "Fotos da galeria: quintal cercado e área externa de brita; a configuração dos assentos externos não fica plenamente clara."
+      ],
+      "pontos_positivos": [
+        "A integração entre sala e jantar oferece um espaço interno comum para conversar e permanecer juntos, inclusive em caso de chuva.",
+        "A mesa comprida permite refeições coletivas, e o quintal privativo e a churrasqueira ampliam as opções de convivência."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A área social integrada, com sala, televisão e mesa de jantar comprida, oferece alternativas funcionais para o grupo passar tempo junto dentro da casa. O pátio e o quintal privativos acrescentam espaço ao ar livre, e a churrasqueira é anunciada. As imagens não permitem confirmar a quantidade exata de assentos, mas não mostram uma limitação concreta que justifique presumir divisão do grupo.",
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Fotos da galeria: pisos, revestimentos, cozinha, banheiros e móveis aparentam estar em bom estado, sem sinais evidentes de dano ou umidade.",
+        "Comentários capturados: hóspedes elogiam repetidamente a limpeza e organização da casa.",
+        "Descrição integral: a casa é apresentada como recém-reformada."
+      ],
+      "pontos_positivos": [
+        "As imagens mostram ambientes organizados e acabamentos aparentemente conservados.",
+        "Há relatos reiterados de limpeza e organização por hóspedes."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A conservação aparente é satisfatória nas imagens, sem problemas visíveis relevantes. Os comentários capturados corroboram limpeza e organização em estadias anteriores; isso sustenta uma avaliação favorável, embora não garanta as condições da próxima hospedagem.",
+      "nota": 8.5,
+      "confianca": "alto",
+      "provisorio": false
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "Texto complementar: seis avaliações capturadas, todas com cinco estrelas; hóspedes mencionam correspondência com as fotos, limpeza, recepção e atenção da anfitriã.",
+        "Texto complementar: anfitriã Superhost, cinco anos hospedando, taxa de resposta de 100% e resposta em até uma hora; o perfil informa 526 avaliações.",
+        "Anúncio: descrição integral diz que não são fornecidos roupa de cama, toalhas ou travesseiros.",
+        "Lista de comodidades e texto complementar: indicam roupas de cama e itens básicos, incluindo toalhas, em conflito com a descrição integral."
+      ],
+      "pontos_positivos": [
+        "Os relatos capturados são favoráveis à correspondência do espaço com o anúncio e ao atendimento.",
+        "O histórico da anfitriã, a condição de Superhost e a taxa de resposta informada reforçam a expectativa de comunicação responsiva."
+      ],
+      "pontos_negativos": [
+        "Há informação contraditória sobre o fornecimento de roupa de cama e toalhas, relevante para a preparação da estadia."
+      ],
+      "justificativa": "As avaliações capturadas e as informações sobre a anfitriã sustentam uma expectativa favorável de atendimento e entrega. Contudo, a descrição integral declara que roupa de cama, toalhas e travesseiros não são fornecidos, enquanto as comodidades e o texto complementar indicam roupas de cama e itens básicos com toalhas. Essa divergência concreta impede tratar os itens como confirmados e reduz a confiança na consistência do anúncio.",
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true
+    }
+  },
   "elegibilidade": {
-    "status": "elegivel_na_captura",
+    "status": "potencialmente_elegivel",
     "motivos": [
-      "Oferta exibida na captura: 8 hóspedes, 06/02 a 09/02/2027, total de R$ 2650.00; dentro do teto de R$ 3.600. Sem acréscimo obrigatório de valor conhecido.",
-      "Casa inteira, cabeçalho anuncia nove hóspedes.",
-      "Estacionamento gratuito no local; pátio visível.",
-      "Reserva instantânea. Check-in após 15h, checkout até 12h. Cancelamento gratuito antes de 07/01."
+      "A captura mostra oferta para 06/02/2027 a 09/02/2027, para oito hóspedes, com total anunciado de R$ 2.650, abaixo do teto de R$ 3.600.",
+      "A capacidade anunciada inclui quatro quartos com camas de casal, suficiente para acomodar oito hóspedes.",
+      "O anúncio indica estacionamento gratuito no local, mas não informa a capacidade para os dois carros."
     ],
     "pendencias": [
-      "Confirmar duas vagas simultâneas."
+      "Confirmar se o total exibido contempla todas as taxas obrigatórias, pois a captura não detalha a composição nem confirma explicitamente a inclusão de taxas.",
+      "Confirmar a capacidade de estacionamento para os dois carros.",
+      "Esclarecer a divergência entre a descrição, que exclui roupa de cama, toalhas e travesseiros, e a lista de comodidades, que indica alguns desses itens."
     ]
   },
   "preco_considerado": {
     "total_brl": 2650,
     "por_pessoa_brl": 331.25,
-    "origem": "anuncio_capturado",
-    "provisorio": false
-  },
-  "criterios": {
-    "localizacao_entorno": {
-      "nota": 7.5,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "A distância declarada de 600 m da praia é compatível com idas a pé, e hóspedes descrevem localização conveniente e rua tranquila. A oferta específica de estabelecimentos não está detalhada, mas há relatos de proximidade geral.",
-      "pontos_positivos": [
-        "Praia Ervino a 600 m",
-        "Rua tranquila e localização elogiada"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Título: Praia Ervino a 600 m.",
-        "Comentários de março e fevereiro de 2026: perto de tudo e rua tranquila.",
-        "Comentário de dezembro de 2025: entorno tranquilo."
-      ]
-    },
-    "acomodacao_descanso": {
-      "nota": 7.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Quatro quartos com camas de casal comportam oito sem utilizar a área social; há colchão extra se necessário. Fotos indicam quartos modestos com cortinas, ar-condicionado de janela em alguns e ventilador/climatização em outros. O enxoval é expressamente excluído na descrição, apesar de constar na lista de comodidades.",
-      "pontos_positivos": [
-        "Quatro dormitórios e quatro camas de casal",
-        "Colchão extra declarado",
-        "Climatização e cortinas blackout listadas"
-      ],
-      "pontos_negativos": [
-        "Necessidade de levar roupa de cama e travesseiros segundo descrição"
-      ],
-      "evidencias": [
-        "Capacidade: quatro camas de casal e colchão extra.",
-        "Galeria: quartos com portas, cortinas e aparelhos de ar-condicionado visíveis em parte deles.",
-        "Descrição: não disponibiliza roupa de cama, toalhas ou travesseiros; lista indica roupas de cama."
-      ]
-    },
-    "infraestrutura_praticidade": {
-      "nota": 7.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "A cozinha tem bancada funcional, fogão, micro-ondas e recursos de armazenamento, com dois banheiros e máquina de lavar para apoiar a rotina. Há outro espaço de bancada visível e pátio para veículos. Dois banheiros são utilizáveis, mas menos folgados nos retornos simultâneos da praia; água quente consta como não oferecida.",
-      "pontos_positivos": [
-        "Cozinha equipada, bancada e recursos de refrigeração",
-        "Máquina de lavar e chuveiro externo",
-        "Estacionamento gratuito com pátio privativo"
-      ],
-      "pontos_negativos": [
-        "Dois banheiros exigem organização em horários de pico",
-        "Água quente listada como não oferecida"
-      ],
-      "evidencias": [
-        "Galeria: cozinha com bancada, fogão, micro-ondas; dois banheiros, um com lavadora; pátio e veículo.",
-        "Comodidades: freezer, forno, pratos e talheres, água quente não inclusa.",
-        "Comentário de fevereiro de 2026: casa completa."
-      ]
-    },
-    "convivencia_lazer": {
-      "nota": 7,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A casa tem sala com TV, mesa interna e área de churrasqueira/bancada adicional, além de pátio privativo cercado. A diversidade de ambientes favorece refeições e descanso, embora a sala com sofá e a mesa visível não mostrem assentos suficientes para oito sem distribuição entre espaços.",
-      "pontos_positivos": [
-        "Pátio e varanda privativos",
-        "Churrasqueira e área de jantar externa declaradas",
-        "Sala de TV e bancada adicional"
-      ],
-      "pontos_negativos": [
-        "Assentos internos visíveis limitados para reunião simultânea dos oito"
-      ],
-      "evidencias": [
-        "Galeria: sala de TV com sofá, mesa de jantar e área adicional de bancada com mesa comprida e cadeiras.",
-        "Comodidades: churrasqueira, área de jantar externa, pátio e quintal privativo.",
-        "Comentário de dezembro de 2025: casa espaçosa e aconchegante."
-      ]
-    },
-    "conservacao_limpeza": {
-      "nota": 8.5,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "A reforma declarada encontra respaldo em revestimentos e bancadas aparentemente conservados. Múltiplos hóspedes elogiam explicitamente limpeza e organização, inclusive em estadias recentes; não identifico sinais visuais materiais de deterioração.",
-      "pontos_positivos": [
-        "Limpeza e organização corroboradas por vários hóspedes",
-        "Revestimentos e instalações aparentam bom estado"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Descrição: casa recém reformada.",
-        "Galeria: bancada de pedra, paredes de tijolo aparente, pisos e banheiros organizados.",
-        "Comentários de março e agosto de 2026: casa limpa e organizada."
-      ]
-    },
-    "confiabilidade_hospedagem": {
-      "nota": 8,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "O histórico de relatos de correspondência às fotos e ao anúncio, somado à recepção e comunicação elogiadas, sustenta expectativa bastante favorável. A divergência sobre enxoval é material para a preparação do grupo e deve ser resolvida, sem presumir má-fé.",
-      "pontos_positivos": [
-        "Vários relatos de exatidão e atendimento atencioso",
-        "Anfitriã experiente com boa comunicação registrada"
-      ],
-      "pontos_negativos": [
-        "Descrição exclui enxoval que a lista declara fornecer"
-      ],
-      "evidencias": [
-        "Comentários de fevereiro, março e agosto de 2026: correspondência ao anúncio/fotos, boa recepção.",
-        "Descrição e comodidades: informações conflitantes sobre roupa de cama e itens básicos.",
-        "Texto complementar: reserva instantânea, anfitriã Superhost."
-      ]
-    }
-  },
-  "analise_visual": {
-    "galeria_analisada": true,
-    "ambientes_identificados": [
-      "Sala de estar",
-      "Cozinha",
-      "Área de jantar",
-      "Quatro quartos",
-      "Dois banheiros",
-      "Pátio e varanda",
-      "Área de bancada e mesa adicional"
-    ],
-    "observacoes": [
-      "Camas permanentes em quartos separados, cortinas e climatização visível em parte deles.",
-      "Bancadas e armários aparentam bem organizados; segunda área de refeições amplia opções.",
-      "Área externa britada e cercada, com veículo visível."
-    ],
-    "limitacoes": [
-      "Fotos não comprovam capacidade exata das mesas, número de vagas ou alcance de climatização.",
-      "Não permitem confirmar água quente ou fornecimento de enxoval."
-    ]
+    "origem": "texto_complementar",
+    "provisorio": true
   },
   "parecer": {
-    "resumo": "Casa reformada e bem cuidada, com boa estrutura para dormir e cozinhar e entorno favorável.",
-    "experiencia_esperada": "O grupo pode permanecer confortavelmente em quatro quartos, cozinhar e dividir momentos entre sala e pátio; é necessário organizar banhos e assentos para refeições coletivas.",
+    "resumo": "Casa com quatro quartos e áreas comuns integradas, adequada para acomodar oito hóspedes e permanecer no imóvel. A captura indica proximidade da praia, cozinha equipada e comentários favoráveis sobre limpeza e atendimento.",
+    "experiencia_esperada": "O grupo tende a ter quartos separados e espaço interno comum para refeições e convivência, além de quintal cercado e churrasqueira anunciados. A rotina de cozinha parece prática; a ausência anunciada de água quente e a incerteza sobre os itens de cama e banho exigem atenção antes da estadia.",
     "principais_pontos_positivos": [
-      "Limpeza bem corroborada",
-      "Quatro quartos sem necessidade de usar sala para dormir",
-      "Pátio privativo e cozinha funcional"
+      "Quatro quartos com camas de casal para acomodar os oito sem usar a sala como dormitório.",
+      "Cozinha com equipamentos principais e dois banheiros.",
+      "Sala e jantar integradas, quintal privativo e churrasqueira anunciada.",
+      "Relatos consistentes de limpeza, organização e atendimento acolhedor."
     ],
     "principais_pontos_negativos": [
-      "Divergência sobre enxoval",
-      "Água quente não oferecida na lista",
-      "Assentos coletivos internos pouco claros"
+      "O anúncio indica indisponibilidade de água quente.",
+      "A capacidade do estacionamento para dois carros não está confirmada."
     ],
     "diferenciais": [
-      "Reforma e manutenção corroboradas por relatos de limpeza e correspondência ao anúncio"
+      "A combinação de quatro quartos separados com área social interna integrada oferece opções distintas de descanso e convivência.",
+      "Quintal cercado e pátio privativos ampliam o uso do imóvel ao ar livre."
     ],
     "divergencias": [
-      "Descrição exclui lençóis, toalhas e travesseiros; lista de comodidades inclui roupas de cama e itens básicos.",
-      "Cabeçalho informa nove hóspedes, enquanto campo normalizado registra oito; ambos permitem o grupo."
+      "A descrição integral informa que não são fornecidos roupa de cama, toalhas ou travesseiros, enquanto a lista de comodidades e o texto complementar indicam roupas de cama e itens básicos com toalhas."
     ],
     "pendencias": [
-      "Confirmar enxoval, água quente, climatização de todos os quartos e estacionamento para dois carros."
+      "Confirmar itens de cama e banho, capacidade para os dois carros e se o total exibido inclui todas as taxas obrigatórias.",
+      "A captura do cabeçalho também indica nove hóspedes, enquanto o campo estruturado de capacidade informa oito; a ocupação solicitada de oito está dentro de ambas as indicações."
     ]
   },
+  "fluxo_avaliacao": "provisorio",
   "metodologia_version": "carnaval-2027-1.0.0"
 }

@@ -44,6 +44,8 @@ if (action === 'nova') {
     organizar: [python, 'scrapper_inicial/organizar_lotes.py', '--pacotes', file('pacotes'), '--avaliacoes', file('avaliacoes'), '--publicados', file('site/avaliacoes'), '--viagem', file('viagem.json')],
     'fotos-individuais': [python, ...prepare, '--somente-fotos'],
     avaliar: [python, ...evaluate, '--executar'],
+    'repetir-premium': [python, 'scrapper_inicial/repetir_premium.py', trip.folder],
+    'medir-galerias': [python, 'scrapper_inicial/medir_galerias.py', trip.folder],
     planejar: [python, ...evaluate],
     fotos: ['powershell.exe', '-NoProfile', '-ExecutionPolicy', 'Bypass', '-File', 'scripts/preparar-fotos.ps1', '-Viagem', id],
     atualizar: [process.execPath, 'scripts/importar-dados.mjs', id],
@@ -52,11 +54,9 @@ if (action === 'nova') {
   const [program, ...parameters] = actions[action];
   const env = { ...process.env };
   const openRouterConfig = new URL('../scrapper_inicial/.env.openrouter.local', import.meta.url);
-  if (action === 'avaliar' && existsSync(openRouterConfig)) {
+  if ((['avaliar', 'repetir-premium'].includes(action) || (action === 'medir-galerias' && args.includes('--medir-api'))) && existsSync(openRouterConfig)) {
     const config = parseEnv(readFileSync(openRouterConfig, 'utf8'));
-    for (const key of ['OPENROUTER_API_KEY', 'OPENROUTER_MODEL']) {
-      if (env[key] === undefined && config[key] !== undefined) env[key] = config[key];
-    }
+    if (config.OPENROUTER_API_KEY !== undefined) env.OPENROUTER_API_KEY ??= config.OPENROUTER_API_KEY;
   }
   const result = spawnSync(program, [...parameters, ...args], { env, stdio: 'inherit' });
   if (result.error) throw result.error;

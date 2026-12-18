@@ -2,18 +2,153 @@
   "airbnb_id": "1287135752335269166",
   "titulo": "Casa praia do Ervino -SC. Praia selo bandeira azul",
   "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar integrada à área de jantar",
+      "Cozinha com bancada, armários, fogão e churrasqueira",
+      "Três quartos com camas e armários",
+      "Dois banheiros",
+      "Varanda coberta com mesa, bancos e cadeiras",
+      "Quintal gramado e área de estacionamento"
+    ],
+    "observacoes": [
+      "A sala reúne sofá e mesa de jantar; a varanda coberta amplia as opções de convivência, com mesa e bancos, cadeiras e rede.",
+      "A cozinha tem bancada de trabalho, armários, fogão e churrasqueira; a disposição permite preparar comida perto da varanda e das áreas sociais.",
+      "Os quartos mostram camas, janelas e mobiliário de apoio; as fotos não permitem determinar com segurança a distribuição exata dos seis leitos entre os ambientes.",
+      "O quintal gramado e a área frontal comportam espaço de circulação e estacionamento; a descrição declara vagas para até cinco carros.",
+      "Os ambientes fotografados parecem organizados e sem sinais evidentes de desgaste importante."
+    ],
+    "limitacoes": [
+      "As fotos não permitem confirmar a capacidade total de assentos à mesa nem a distribuição exata dos leitos.",
+      "A cobertura de ar-condicionado em todos os quartos é declarada no anúncio, mas não é possível verificar os aparelhos nas imagens.",
+      "As imagens não permitem avaliar o funcionamento do abastecimento de água nem a disponibilidade de água quente."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [
+        "Descrição integral do anúncio: casa a cerca de 600 m da praia; destaques indicam distância a pé.",
+        "Texto complementar identifica a hospedagem em São Francisco do Sul, SC, mas não informa serviços próximos nem condições do trajeto."
+      ],
+      "pontos_positivos": [
+        "Praia a distância declarada de 600 m, permitindo considerar deslocamentos a pé."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A proximidade declarada da praia favorece idas e voltas durante o dia sem depender necessariamente dos dois carros. Não há evidências suficientes sobre mercados, restaurantes, serviços ou o percurso específico; por isso, a conveniência do entorno além da praia permanece parcialmente conhecida.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Anúncio e texto complementar informam três quartos, seis camas e capacidade máxima de oito hóspedes.",
+        "Descrição integral declara ar-condicionado em todos os quartos; a comodidade de ar-condicionado split também consta da ficha.",
+        "Imagens da galeria mostram quartos separados, com camas, janelas e mobiliário de apoio.",
+        "Comentário de hóspede relata que oito pessoas foram acomodadas com bastante conforto; outros comentários descrevem a casa como confortável."
+      ],
+      "pontos_positivos": [
+        "Três quartos separados e camas em mais de um ambiente oferecem distribuição mais funcional do que concentrar hóspedes na sala.",
+        "O anúncio declara climatização em todos os quartos, vantagem pertinente às noites de verão.",
+        "Há relatos favoráveis de conforto e acomodação de oito pessoas."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A capacidade anunciada, os três quartos e as seis camas, junto aos relatos de conforto para oito hóspedes, sustentam uma acomodação funcional sem indicação de uso de sofá-cama. As fotos mostram quartos mobiliados e separados. Como os tipos de cama e a distribuição exata não estão informados, não é possível detalhar como os oito se acomodam; isso limita a precisão, sem evidência concreta de prejuízo ao descanso.",
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Ficha de comodidades informa cozinha, micro-ondas, forno, fogão, liquidificador, utensílios, pratos e talheres; as imagens mostram bancada, armários e fogão.",
+        "Anúncio informa dois banheiros; as imagens mostram instalações sanitárias e chuveiro. A ficha indica que água quente não está incluída.",
+        "A descrição declara estacionamento para até cinco carros; a imagem externa mostra área frontal ampla e acesso para veículos.",
+        "Ficha e descrição informam máquina de lavar, Wi-Fi e itens de praia.",
+        "Comentário de hóspede relata falta de abastecimento de água por três dias em uma estadia; a resposta do anfitrião atribui o episódio a problema regional e a uma válvula de descarga, e menciona duas caixas d’água."
+      ],
+      "pontos_positivos": [
+        "Cozinha equipada e com bancada, adequada ao preparo de refeições para o grupo em atividades sucessivas.",
+        "Dois banheiros e chuveiro externo apoiam a rotina de oito pessoas.",
+        "Estacionamento declarado para até cinco carros, e o espaço fotografado parece compatível com os dois veículos do grupo.",
+        "Máquina de lavar e itens de praia são recursos úteis para uma estadia junto ao litoral."
+      ],
+      "pontos_negativos": [
+        "A ficha informa que água quente não está incluída.",
+        "Há relato de interrupção prolongada do abastecimento em uma estadia anterior, embora as causas e responsabilidades sejam divergentes nos relatos."
+      ],
+      "justificativa": "A cozinha aparenta ter bancada e equipamentos suficientes para preparar refeições em etapas, e os dois banheiros permitem organizar os usos sucessivos do grupo. O anúncio declara estacionamento amplo, corroborado visualmente por uma área frontal espaçosa. A ausência declarada de água quente é uma concessão de conforto, especialmente menor no verão; o episódio de falta de água merece atenção, mas não demonstra que o problema persista. A descrição e a ficha também divergem na identificação do tipo de fogão, sem evidência de impacto funcional nas imagens.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Imagens da galeria mostram sala de estar com sofá, mesa de jantar e televisão.",
+        "Imagens mostram varanda ampla e coberta, com mesa e bancos, duas cadeiras e acesso próximo à cozinha e churrasqueira.",
+        "A ficha de comodidades informa pátio ou varanda privativa, rede, churrasqueira e TV com Chromecast.",
+        "Descrição declara quintal; imagem externa mostra gramado e área cercada.",
+        "Comentário de hóspede elogia o espaço para relaxar e aproveitar; outro descreve amplo espaço frontal gramado."
+      ],
+      "pontos_positivos": [
+        "Varanda coberta com churrasqueira, mesa e bancos cria um espaço protegido para refeições e convivência ao ar livre.",
+        "Sala e varanda oferecem alternativas para o grupo permanecer junto, inclusive quando o tempo não favorece o quintal.",
+        "Quintal gramado e rede acrescentam opções de descanso ao ar livre."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A combinação de sala, varanda coberta e quintal permite alternar entre descanso interno e convivência ao ar livre. A varanda é o diferencial visual: integra a churrasqueira, a mesa com bancos e assentos de descanso em um espaço protegido e próximo à cozinha. As fotos não comprovam oito lugares simultâneos à mesa, mas há mais de uma área social utilizável, sem evidência de que a convivência do grupo fique comprometida.",
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Imagens da galeria mostram pisos, paredes, mobiliário, cozinha, banheiros e área externa sem sinais evidentes de dano ou deterioração importante.",
+        "Comentários recentes incluem relatos de casa muito limpa, limpa e organizada, e completa.",
+        "Um comentário relata falha no bebedouro e congelamento na parte inferior da geladeira, que voltou a funcionar após descongelamento."
+      ],
+      "pontos_positivos": [
+        "Vários relatos de hóspedes descrevem limpeza e organização favoráveis.",
+        "As imagens mostram ambientes aparentemente cuidados, sem sinais visuais claros de infiltração ou desgaste relevante."
+      ],
+      "pontos_negativos": [
+        "Há relato pontual de problemas com o bebedouro e a geladeira durante uma estadia; não há evidência de recorrência."
+      ],
+      "justificativa": "A aparência geral é de imóvel organizado e bem conservado, e os relatos de limpeza são favoráveis, inclusive em estadias recentes. A ocorrência pontual envolvendo bebedouro e geladeira indica uma ressalva de manutenção, mas não sustenta concluir que seja um problema recorrente ou que a casa esteja mal cuidada.",
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "Texto complementar informa 14 avaliações e nota média 4,79; foram recebidos dez comentários, descritos como amostra dos mais recentes.",
+        "Diversos comentários elogiam a recepção, a comunicação rápida e a correspondência entre casa e anúncio.",
+        "Anúncio declara Wi-Fi e TV com Chromecast; dois comentários relatam internet fraca ou indisponível e dificuldade de uso da TV.",
+        "Comentário relata falha de abastecimento por três dias; a resposta do anfitrião apresenta uma explicação e descreve providências, mas diverge sobre a causa.",
+        "Texto complementar informa taxa de resposta de 100% e resposta em até uma hora."
+      ],
+      "pontos_positivos": [
+        "Relatos repetidos de anfitriãs prestativas, boa recepção e comunicação ágil.",
+        "Um hóspede descreve a casa como fiel ao anúncio; outros destacam limpeza e completude."
+      ],
+      "pontos_negativos": [
+        "Há relatos de Wi-Fi insuficiente para usar a TV, apesar de ambos constarem como comodidades anunciadas.",
+        "O episódio de falta de água teve explicações divergentes entre hóspede e anfitrião, sem resolução independente disponível na captura."
+      ],
+      "justificativa": "O conjunto de avaliações e os relatos de acolhimento, comunicação e fidelidade ao anúncio sustentam uma expectativa favorável de entrega. A confiança é moderada, não máxima, porque há relatos concretos de Wi-Fi e TV com funcionamento insatisfatório e um episódio significativo de falta de água cuja causa permanece contestada. A amostra recebida cobre dez dos 14 comentários anunciados.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true
+    }
+  },
   "elegibilidade": {
     "status": "elegivel_na_captura",
     "motivos": [
-      "Oferta exibida para 8 hóspedes, 06/02 a 09/02/2027, 3 noites, total de R$ 2,050.00 (dentro do teto). Botão de reserva habilitado na captura.",
-      "Cabeçalho permite 10 hóspedes; campo normalizado registra 8, sem impedimento.",
-      "Estacionamento gratuito declarado para até cinco carros.",
-      "Pedido de reserva sujeito à confirmação do anfitrião em até 24h. Entrada após 15h e saída antes de 12h. Cancelamento gratuito antes de 07/01, parcial antes de 30/01.",
-      "Total exibido sem discriminação de taxas; nenhuma taxa adicional quantificada."
+      "A página apresenta oferta para 06/02/2027 a 09/02/2027, para oito hóspedes, com total de R$ 2.050; o anúncio informa capacidade para até oito hóspedes.",
+      "O total exibido está abaixo do teto de R$ 3.600. A captura não detalha separadamente taxas obrigatórias; o valor é tratado como total exibido para a consulta.",
+      "A hospedagem declara estacionamento para até cinco carros, e a área fotografada parece suficiente para os dois carros do grupo.",
+      "Check-in depois das 15:00 e checkout antes das 12:00 são compatíveis com o roteiro informado; a página indica solicitação de reserva sujeita à confirmação do anfitrião em até 24 horas."
     ],
-    "pendencias": [
-      "Reconfirmar aceite do anfitrião, oferta e regras integrais."
-    ]
+    "pendencias": []
   },
   "preco_considerado": {
     "total_brl": 2050,
@@ -21,162 +156,33 @@
     "origem": "anuncio_capturado",
     "provisorio": false
   },
-  "criterios": {
-    "localizacao_entorno": {
-      "nota": 6.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "A praia a 600 m declarados torna deslocamentos a pé plausíveis, com entorno tranquilo segundo um hóspede. Entretanto, não há evidência suficiente de acesso a mercados e serviços ou condições do trajeto para afirmar alta conveniência da rotina completa.",
-      "pontos_positivos": [
-        "Praia a 600 m declarados",
-        "Tranquilidade relatada"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Descrição: 600 m da praia.",
-        "Comentário abril/2025: localização super tranquila.",
-        "Texto complementar: São Francisco do Sul, Ervino."
-      ]
-    },
-    "acomodacao_descanso": {
-      "nota": 7.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Três dormitórios com seis camas e climatização em todos os quartos oferecem boa base para oito. Nas fotos aparecem camas de casal e individuais em quartos separados, com janelas e cortinas ou venezianas; parte do grupo divide o quarto, mas não há evidência de necessidade de dormir na sala.",
-      "pontos_positivos": [
-        "Três quartos climatizados",
-        "Seis camas em dormitórios",
-        "Roupas de cama anunciadas e conforto corroborado"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Descrição: ar-condicionado em todos os quartos.",
-        "Galeria: três quartos com camas, janelas, armários; fotos não esclarecem completamente tipos e tamanhos.",
-        "Comentários fevereiro/2026 e abril/2025 elogiam conforto, este último de oito hóspedes."
-      ]
-    },
-    "infraestrutura_praticidade": {
-      "nota": 5.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Cozinha com utensílios, dois banheiros e amplo estacionamento oferecem boa estrutura de base, mas houve uma interrupção prolongada de água e problemas de geladeira e bebedouro, além de internet ruim em mais de um relato. A água quente consta como não oferecida; sem confirmação de correções, há risco material para três noites.",
-      "pontos_positivos": [
-        "Cozinha equipada confirmada por hóspedes",
-        "Dois banheiros, lavanderia e chuveiro externo",
-        "Estacionamento para cinco carros"
-      ],
-      "pontos_negativos": [
-        "Falta de água por três dias em uma estadia",
-        "Relatos de falhas em geladeira e bebedouro e Wi-Fi deficiente",
-        "Água quente listada como indisponível"
-      ],
-      "evidencias": [
-        "Comentário janeiro/2026: três dias sem água, uso de baldes; resposta atribui parte à rede externa e válvula travada, informa duas caixas e auxílio.",
-        "Fevereiro/2026: geladeira precisou descongelar, bebedouro não funcionava, internet ruim.",
-        "Janeiro/2026: Wi-Fi insuficiente.",
-        "Galeria: cozinha com armários, banheiros e terreno frontal."
-      ]
-    },
-    "convivencia_lazer": {
-      "nota": 8,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "A varanda coberta com mesa, bancos, espreguiçadeiras e rede complementa a sala de jantar e o gramado amplo. É uma configuração versátil para descanso e refeições em grupo. A TV via internet mostrou-se pouco confiável em relatos, uma limitação específica para lazer interno.",
-      "pontos_positivos": [
-        "Varanda coberta ampla com mesa e rede",
-        "Gramado privativo e churrasqueira",
-        "Sala de jantar e estar"
-      ],
-      "pontos_negativos": [
-        "TV/streaming não funcionou adequadamente em relatos"
-      ],
-      "evidencias": [
-        "Galeria: varanda com mesa de madeira, espreguiçadeiras e rede; gramado amplo, sala com sofá, jantar e churrasqueira de tijolos.",
-        "Comentário março/2025: área ampla e gramado.",
-        "Janeiro e fevereiro/2026: Wi-Fi impediu uso da TV."
-      ]
-    },
-    "conservacao_limpeza": {
-      "nota": 8,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "Móveis e acabamentos de aparência cuidada, sem sinais graves perceptíveis. A limpeza é altamente corroborada em comentários recentes; falhas operacionais de equipamentos já consideradas na infraestrutura não comprovam deterioração visual generalizada.",
-      "pontos_positivos": [
-        "Limpeza repetidamente elogiada",
-        "Ambientes organizados e conservados"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Galeria: pisos, móveis de madeira, banheiro revestido e gramado em aspecto cuidado.",
-        "Comentários novembro/2026, fevereiro/2026 e dezembro/2025 elogiam limpeza."
-      ]
-    },
-    "confiabilidade_hospedagem": {
-      "nota": 7,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Há vários relatos de atendimento cordial, respostas rápidas, flexibilidade e correspondência às fotos. A falta de água foi atendida com auxílio, porém durou dias e as versões sobre a causa divergem. A disponibilidade anunciada de Wi-Fi e TV não se concretizou em dois relatos, afetando a expectativa de entrega desses recursos.",
-      "pontos_positivos": [
-        "Atendimento local por coanfitriã",
-        "Respostas rápidas e check-in flexível relatados",
-        "Fidelidade às imagens corroborada"
-      ],
-      "pontos_negativos": [
-        "Resolução incompleta da falta de água na estadia relatada",
-        "Wi-Fi e TV anunciados, mas indisponíveis na prática em relatos"
-      ],
-      "evidencias": [
-        "Janeiro/2026: relato e resposta da anfitriã sobre falta de água, auxílio e causas diferentes.",
-        "Janeiro e fevereiro/2026: TV e Wi-Fi não funcionaram adequadamente.",
-        "Dezembro/2025 e janeiro/2026: fidelidade e bom atendimento.",
-        "100% de resposta, até uma hora."
-      ]
-    }
-  },
-  "analise_visual": {
-    "galeria_analisada": true,
-    "ambientes_identificados": [
-      "Sala de estar",
-      "Sala de jantar",
-      "Cozinha com churrasqueira",
-      "Três quartos",
-      "Dois banheiros",
-      "Varanda",
-      "Gramado e entrada"
-    ],
-    "observacoes": [
-      "Varanda extensa com abrigo e múltiplos apoios para descanso; terreno frontal amplo.",
-      "Camas em quartos separados e mobiliário de madeira; banheiros com revestimentos e louças visíveis."
-    ],
-    "limitacoes": [
-      "Fotos não comprovam funcionamento de água, geladeira, TV, Wi-Fi ou ar-condicionado.",
-      "Não esclarecem todos os tipos de cama ou lotação exata das mesas."
-    ]
-  },
   "parecer": {
-    "resumo": "Casa com boas áreas de permanência, quartos climatizados e amplo terreno, mas com ressalvas operacionais relevantes.",
-    "experiencia_esperada": "Convivência confortável no gramado e varanda, com praia acessível em princípio; funcionalidade depende de verificar os problemas relatados.",
+    "resumo": "Casa inteira com três quartos, áreas sociais internas e externas bem aproveitáveis e acesso à praia declarado a 600 m. A experiência parece adequada para oito amigos que pretendem cozinhar e passar tempo no imóvel, com ressalvas sobre água quente e a confiabilidade relatada de Wi-Fi e abastecimento em uma estadia anterior.",
+    "experiencia_esperada": "O grupo pode alternar entre a sala e a varanda coberta, usando a churrasqueira e o quintal para refeições e descanso. A cozinha parece equipada para o preparo cotidiano, e os quartos separados favorecem uma distribuição funcional. A praia está a distância caminhável declarada, embora não haja informação sobre serviços próximos. O relato anterior de falta de água recomenda atenção à confirmação das condições de abastecimento.",
     "principais_pontos_positivos": [
-      "Varanda, churrasqueira e gramado",
-      "Climatização dos três quartos",
-      "Estacionamento amplo",
-      "Limpeza elogiada"
+      "Varanda coberta com churrasqueira, mesa e bancos, próxima à cozinha.",
+      "Três quartos, capacidade declarada para oito e climatização anunciada em todos os dormitórios.",
+      "Cozinha equipada, dois banheiros e estacionamento declarado para até cinco carros.",
+      "Comentários favoráveis sobre limpeza, acolhimento e conforto para grupos."
     ],
     "principais_pontos_negativos": [
-      "Histórico de interrupção de água",
-      "Problemas de internet, TV e refrigeração relatados",
-      "Água quente marcada como não oferecida"
+      "Água quente não consta entre as comodidades disponíveis.",
+      "Relatos de Wi-Fi insuficiente e de um episódio de interrupção do abastecimento de água.",
+      "Não há informação sobre mercados, restaurantes ou serviços próximos."
     ],
     "diferenciais": [
-      "Grande varanda coberta com rede e espreguiçadeiras"
+      "A varanda coberta combina churrasqueira, mesa com bancos e assentos de descanso, oferecendo um espaço protegido para convivência próximo à cozinha.",
+      "Quintal gramado, rede e estacionamento amplo complementam as áreas de permanência no imóvel."
     ],
     "divergencias": [
-      "Cabeçalho 10 hóspedes, campo normalizado 8.",
-      "Causas da falta de água após retorno do abastecimento não esclarecidas entre relato e resposta."
+      "A causa da interrupção de água relatada por um hóspede é contestada na resposta do anfitrião e não pode ser esclarecida pela captura.",
+      "A ficha identifica um fogão elétrico, enquanto as imagens parecem mostrar queimadores de fogão a gás; a função de cozinhar está documentada, mas o tipo exato não é consistente."
     ],
     "pendencias": [
-      "Confirmar abastecimento e reservatórios, funcionamento de geladeira, bebedouro, Wi-Fi e TV, existência de banho quente e distribuição das camas."
+      "Confirmar as condições atuais de abastecimento de água e o funcionamento do Wi-Fi para a estadia.",
+      "A distribuição exata das seis camas entre os quartos e a quantidade de lugares à mesa não estão confirmadas."
     ]
   },
+  "fluxo_avaliacao": "provisorio",
   "metodologia_version": "carnaval-2027-1.0.0"
 }

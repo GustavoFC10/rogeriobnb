@@ -1,0 +1,181 @@
+{
+  "airbnb_id": "1551367639168405094",
+  "titulo": "casa do Mauri Itapoá",
+  "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Fachada e pátio frontal",
+      "Quarto com cama e beliche",
+      "Quarto com cama",
+      "Cozinha integrada à área de refeições",
+      "Banheiro",
+      "Varanda coberta com churrasqueira e mesa"
+    ],
+    "observacoes": [
+      "As fotos mostram uma casa térrea simples, com piso revestido e ambientes aparentemente funcionais.",
+      "Um dos quartos mostra uma cama e um beliche; outro mostra uma cama. A galeria não esclarece toda a distribuição dos quatro leitos anunciados.",
+      "A cozinha tem geladeira, pia, armários e área de refeições com mesa e cadeiras; o espaço de bancada visível parece compacto.",
+      "A varanda coberta reúne churrasqueira e mesa com bancos, oferecendo um espaço externo protegido para refeições e convivência.",
+      "O banheiro fotografado tem chuveiro, vaso e pia; a frente da casa mostra pátio pavimentado e portão."
+    ],
+    "limitacoes": [
+      "A galeria não mostra todos os ângulos nem a planta completa da casa; não é possível confirmar a capacidade de assentos para oito na mesa ou a configuração de todos os leitos.",
+      "Não há imagem de sala de estar, de estacionamento ocupado por veículos ou de equipamentos completos da cozinha.",
+      "As fotos permitem avaliar apenas a conservação aparente; não comprovam a limpeza na data da estadia."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [
+        "Texto complementar: a hospedagem fica em Itapoá, SC, e a Praia da Barra do Saí-Mirim é descrita como a uma longa caminhada.",
+        "Não foram fornecidos endereço preciso, distâncias a serviços ou condições detalhadas dos trajetos."
+      ],
+      "pontos_positivos": [
+        "A localização em Itapoá mantém praias da região ao alcance para passeios."
+      ],
+      "pontos_negativos": [
+        "A descrição caracteriza a caminhada até a praia indicada como longa, o que reduz a conveniência de idas e voltas a pé ao longo do dia."
+      ],
+      "justificativa": "A região costeira favorece passeios de praia, mas a caminhada longa até a praia citada torna provável que os dois carros sejam úteis para idas frequentes. Sem endereço preciso ou informação sobre serviços próximos, a conveniência da rotina não pode ser estabelecida além disso.",
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Anúncio/texto complementar: capacidade anunciada de até 10 hóspedes; o campo estruturado indica 8 hóspedes, 2 quartos e 4 camas.",
+        "Imagens dos quartos: um mostra cama e beliche; outro mostra uma cama. A configuração completa dos quatro leitos não fica clara.",
+        "Comodidades anunciadas: ar-condicionado não incluído; não há informação sobre ventiladores ou relatos de conforto térmico."
+      ],
+      "pontos_positivos": [
+        "Há dois quartos e camas em ambientes separados, sem indicação de que a sala precise ser convertida em dormitório."
+      ],
+      "pontos_negativos": [
+        "Acomodar oito pessoas em dois quartos implica compartilhamento mais concentrado dos espaços de dormir; a configuração dos quatro leitos e sua capacidade efetiva não está esclarecida."
+      ],
+      "justificativa": "A capacidade anunciada contempla o grupo, e as imagens mostram camas e um beliche, mas dois quartos para oito significam uma distribuição concentrada. Como não há detalhamento da configuração completa dos leitos nem relatos de uso, não é possível afirmar que a capacidade anunciada corresponda a descanso confortável para todos. A ausência de ar-condicionado listado, sem evidência de calor ou ventilação inadequada, não é tratada como prejuízo comprovado.",
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Anúncio: cozinha disponível e descrita como completa; as imagens mostram geladeira, pia, armários e área de preparo compacta.",
+        "Anúncio: 1 banheiro; a lista também inclui chuveiro externo.",
+        "Comodidades: água quente não está incluída, segundo a lista capturada.",
+        "Imagem da cozinha: bancada visível limitada e mesa de refeições próxima.",
+        "Não há informação sobre vagas ou capacidade de estacionamento."
+      ],
+      "pontos_positivos": [
+        "A cozinha tem os equipamentos básicos visíveis para armazenamento e preparo, além de chuveiro externo que pode ser útil após a praia.",
+        "Wi-Fi está anunciado."
+      ],
+      "pontos_negativos": [
+        "Um banheiro para oito concentra a rotina de higiene em um único ambiente interno.",
+        "Água quente não está incluída na lista de comodidades.",
+        "A área de bancada visível é compacta para o preparo de refeições para o grupo."
+      ],
+      "justificativa": "A cozinha parece utilizável para refeições caseiras, embora a bancada mostrada seja modesta. O principal gargalo prático é um único banheiro para oito, mesmo considerando o chuveiro externo, que não substitui as demais funções do banheiro. A falta de água quente é uma limitação declarada, embora o impacto tenda a ser menor no verão. A capacidade para os dois carros não pode ser confirmada pelas imagens; essa dúvida fica como pendência, sem presumir impedimento.",
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Destaques do anúncio: pátio externo com churrasqueira, Wi-Fi e TV na área interna.",
+        "Imagem da varanda: espaço coberto com churrasqueira e mesa com bancos.",
+        "Imagem da cozinha: mesa interna com cadeiras; a foto mostra quatro cadeiras.",
+        "Não há imagem de sala de estar nem confirmação textual do número total de assentos."
+      ],
+      "pontos_positivos": [
+        "A varanda coberta com churrasqueira e mesa oferece um espaço dedicado para refeições e convivência, com abrigo superior.",
+        "Há uma área interna de refeições e TV anunciada."
+      ],
+      "pontos_negativos": [
+        "A galeria não demonstra uma sala de estar ou alternativas internas amplas para reunir os oito em caso de chuva com vento ou quando não se quiser usar a varanda.",
+        "A imagem da mesa interna mostra quatro cadeiras; não há confirmação de lugares para oito em uma única mesa."
+      ],
+      "justificativa": "A varanda coberta e a churrasqueira são o principal diferencial de convivência e permitem cozinhar e permanecer juntos ao ar livre. A mesa externa com bancos parece complementar a área, mas a capacidade total de assentos não é confirmada. As imagens não mostram uma sala de estar, então a alternativa interna para permanência prolongada parece mais limitada, sem que seja possível concluir que inexista outro espaço.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Imagens dos quartos, cozinha, banheiro, fachada e varanda: superfícies revestidas, mobiliário simples e sem sinais evidentes de dano ou desordem relevante.",
+        "O anúncio ainda não tem avaliações de hóspedes; não há relatos de limpeza ou manutenção."
+      ],
+      "pontos_positivos": [
+        "Nas imagens, os ambientes parecem organizados e sem sinais evidentes de deterioração importante."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A conservação aparente é satisfatória: os revestimentos e móveis mostrados parecem funcionais, sem sinais visíveis de problemas graves. As fotografias não permitem confirmar a limpeza efetiva da próxima estadia, e não há relatos de hóspedes que corroborem esse aspecto.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "Página capturada: oferta exibida para 06/02/2027 a 09/02/2027, oito hóspedes, com botão de reserva habilitado.",
+        "Texto complementar: o anúncio ainda não tem avaliações; anfitrião começou a hospedar em 2025, taxa de resposta de 67% e resposta em poucas horas.",
+        "Descrição anuncia acomodação tranquila e informa que comporta até dez pessoas; a capacidade estruturada registra oito.",
+        "Política exibida: cancelamento gratuito antes de 05/02/2027; cancelamentos posteriores antes do check-in têm reembolso parcial."
+      ],
+      "pontos_positivos": [
+        "As informações visíveis sobre acomodação inteira, período e capacidade comportam o grupo de oito; não há divergência material de capacidade para esta viagem.",
+        "O anúncio informa condições de cancelamento e tempo de resposta do anfitrião."
+      ],
+      "pontos_negativos": [
+        "A taxa de resposta informada é de 67%, embora o tempo indicado para respostas seja de poucas horas."
+      ],
+      "justificativa": "As informações capturadas são, em geral, coerentes para o grupo e não há relatos de falha de entrega ou promessa contrariada. A taxa de resposta de 67% é uma ressalva concreta sobre a comunicação, enquanto a indicação de resposta em poucas horas é favorável. Como o anúncio não tem avaliações, há pouca corroboração da execução; isso limita a confiança, mas não demonstra falha por si só.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false
+    }
+  },
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "A página capturada exibe oferta para as datas e ocupação consultadas, com capacidade suficiente para oito hóspedes.",
+      "O total exibido para três noites é R$ 1.830, abaixo do teto de R$ 3.600; não há detalhamento que confirme expressamente a composição de taxas obrigatórias."
+    ],
+    "pendencias": [
+      "Confirmar, antes da reserva, se o total de R$ 1.830 inclui todas as taxas obrigatórias aplicáveis.",
+      "Confirmar a capacidade de estacionamento para os dois carros, pois o anúncio e as imagens não informam claramente as vagas."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1830,
+    "por_pessoa_brl": 228.75,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "parecer": {
+    "resumo": "Casa inteira em Itapoá, com dois quartos, cozinha e varanda coberta com churrasqueira. A estrutura atende ao grupo em termos básicos, mas há concessões na distribuição dos dormitórios e na rotina de banheiro.",
+    "experiencia_esperada": "A estadia tende a ser mais agradável nas refeições e nos momentos de convivência na varanda coberta. A caminhada longa até a praia indicada pode tornar os carros importantes para os deslocamentos de praia. Para oito pessoas, a distribuição em dois quartos e o único banheiro exigem organização; a configuração completa das camas e a capacidade para os dois carros precisam ser confirmadas.",
+    "principais_pontos_positivos": [
+      "Varanda coberta com churrasqueira e mesa, oferecendo espaço externo útil para refeições e convivência.",
+      "Cozinha equipada com itens básicos visíveis e Wi-Fi anunciado.",
+      "A capacidade informada contempla oito hóspedes."
+    ],
+    "principais_pontos_negativos": [
+      "Apenas um banheiro interno para oito pessoas e água quente não incluída na lista de comodidades.",
+      "Dois quartos para o grupo e configuração completa dos quatro leitos não esclarecida.",
+      "A praia citada é descrita como a uma longa caminhada."
+    ],
+    "diferenciais": [
+      "A varanda coberta reúne churrasqueira e mesa com bancos, dando ao grupo um espaço protegido para cozinhar e permanecer junto."
+    ],
+    "divergencias": [
+      "O texto complementar anuncia capacidade de até dez pessoas, enquanto o campo estruturado registra oito; ambas as informações atendem à ocupação pretendida de oito hóspedes."
+    ],
+    "pendencias": [
+      "Confirmar composição dos leitos e capacidade de estacionamento para dois carros.",
+      "Confirmar se o total exibido inclui todas as taxas obrigatórias."
+    ]
+  },
+  "fluxo_avaliacao": "provisorio",
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

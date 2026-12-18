@@ -1,0 +1,169 @@
+{
+  "airbnb_id": "1555784138636961459",
+  "titulo": "Casa de férias",
+  "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Área coberta de refeições e churrasqueira",
+      "Três dormitórios",
+      "Banheiro"
+    ],
+    "observacoes": [
+      "A sala de estar tem sofás e TV, em ambiente separado da ampla área coberta de refeições e churrasqueira.",
+      "A área coberta reúne mesa, assentos adicionais e churrasqueira; oferece espaço protegido para refeições e convivência, embora não seja possível confirmar assentos para os oito à mesa.",
+      "As fotos mostram três dormitórios com camas e ventiladores visíveis em alguns quartos; não permitem confirmar a distribuição completa de hóspedes nem o conforto térmico de todos.",
+      "Pisos e revestimentos parecem íntegros nas imagens; há desgaste aparente em um dos sofás."
+    ],
+    "limitacoes": [
+      "A cozinha não aparece de forma identificável nas imagens, então equipamentos, bancada e utensílios não puderam ser avaliados visualmente.",
+      "As imagens não permitem confirmar a capacidade do estacionamento, a quantidade total de assentos ou a configuração de camas nos três quartos.",
+      "As fotos mostram apenas parte das instalações e não comprovam a limpeza ou o estado que serão encontrados na estadia."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [
+        "Texto complementar: o imóvel fica em Camboriú, Santa Catarina, e a descrição diz que praias e atrações ficam a curta distância de carro.",
+        "Não há distância declarada até uma praia específica, serviços próximos ou endereço mais preciso."
+      ],
+      "pontos_positivos": [
+        "A localização declarada permite considerar passeios de carro às praias e atrações da região."
+      ],
+      "pontos_negativos": [
+        "A descrição aponta deslocamento de carro para praias e atrações, sem indicar acesso a pé ou distâncias específicas."
+      ],
+      "justificativa": "Camboriú e a referência a praias a curta distância de carro tornam a localização utilizável para o roteiro, sobretudo com dois carros e passeios esporádicos. Como o grupo pretende ir à praia e voltar ao imóvel ao longo do dia, a falta de distância e acesso específicos impede considerar comprovada uma localização especialmente conveniente; o deslocamento diário de carro é uma concessão plausível, não há evidência para avaliar trânsito ou condições das vias.",
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Texto complementar e dados estruturados: capacidade máxima declarada de 8 hóspedes, 3 quartos e 3 camas.",
+        "Imagens: três dormitórios com camas; ventiladores aparecem em alguns quartos.",
+        "Comodidades do anúncio: ar-condicionado não incluído."
+      ],
+      "pontos_positivos": [
+        "Há três dormitórios, evitando que a acomodação anunciada dependa exclusivamente de transformar a sala em dormitório."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A capacidade anunciada comporta o grupo e as imagens confirmam três quartos com camas. Porém, não há descrição da distribuição dos lugares para dormir nem informação sobre o tamanho das camas; também não é possível confirmar ventilação em todos os quartos. A ausência anunciada de ar-condicionado, sem relato de calor ou evidência de ventilação inadequada, não demonstra por si só prejuízo ao sono. A nota reflete uma acomodação aparentemente funcional, mas pouco detalhada quanto ao conforto de oito pessoas.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Texto complementar e comodidades: cozinha, 2 banheiros, Wi-Fi, máquina de lavar e estacionamento gratuito no local.",
+        "Imagens: banheiro com vaso, pia e box; a cozinha não é mostrada de forma identificável.",
+        "Comodidades do anúncio: água quente não incluída; não há detalhamento dos equipamentos e utensílios da cozinha.",
+        "O número de vagas de estacionamento não foi informado."
+      ],
+      "pontos_positivos": [
+        "Dois banheiros dão suporte à rotina de higiene de oito hóspedes.",
+        "Cozinha declarada, Wi-Fi e máquina de lavar atendem necessidades práticas durante a estadia.",
+        "Estacionamento gratuito no local é útil para o grupo que viaja em dois carros."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A cozinha é declarada e dois banheiros oferecem uma base funcional para a rotina do grupo; a máquina de lavar e o Wi-Fi também são apoios úteis. Não há evidência suficiente para julgar a bancada, os equipamentos ou os utensílios de preparo. O estacionamento gratuito é favorável, mas a quantidade de vagas não foi informada e as imagens não permitem concluir se acomodará os dois carros. Essas lacunas limitam a confiança, sem comprovar um gargalo.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Descrição do anúncio: área de jantar externa e churrasqueira ao ar livre.",
+        "Imagens: área coberta ampla, com mesa de refeições, assentos adicionais e churrasqueira; sala separada com sofás e TV.",
+        "Não há informação sobre capacidade total de assentos à mesa."
+      ],
+      "pontos_positivos": [
+        "A área coberta com churrasqueira e mesa oferece um espaço protegido para refeições e convivência.",
+        "A sala com sofás e TV funciona como alternativa de descanso separada da área de refeições."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A combinação de sala com sofás e de uma área coberta ampla com churrasqueira cria alternativas para conversar, descansar e preparar refeições ao ar livre sem depender de um único ambiente. A cobertura ajuda a manter o uso da área em diferentes condições de tempo. As imagens não confirmam oito lugares à mesa, mas mostram assentos adicionais e não sustentam a conclusão de que a convivência ficaria comprometida.",
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Imagens: pisos e revestimentos parecem íntegros; banheiro e dormitórios não mostram danos evidentes.",
+        "Imagem da sala: um sofá apresenta desgaste aparente no revestimento.",
+        "O anúncio ainda não tem avaliações de hóspedes."
+      ],
+      "pontos_positivos": [
+        "As superfícies visíveis parecem em estado geral funcional, sem sinais evidentes de danos importantes."
+      ],
+      "pontos_negativos": [
+        "Um dos sofás apresenta desgaste visível."
+      ],
+      "justificativa": "As imagens sugerem conservação visualmente aceitável nos ambientes mostrados, sem sinais claros de danos relevantes. Há desgaste aparente em um sofá, uma ressalva localizada que não demonstra falha de uso ou problemas de higiene. Como não há avaliações de hóspedes, a limpeza da próxima estadia não pode ser corroborada por relatos.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "Texto complementar: o anúncio deste imóvel ainda não tem avaliações.",
+        "Texto complementar: a anfitriã tem 1 avaliação sobre outra acomodação, com média exibida de 5,0.",
+        "Texto complementar: anfitriã com 1 ano de hospedagem, taxa de resposta de 90% e resposta em até um dia.",
+        "Descrição, comodidades e imagens apresentam uma casa inteira com 3 quartos, capacidade declarada para 8 hóspedes e área de churrasqueira."
+      ],
+      "pontos_positivos": [
+        "O anúncio identifica a acomodação como espaço inteiro e informa capacidade, quartos e comodidades principais.",
+        "Há informação de taxa e prazo de resposta da anfitriã."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "Não se identificam contradições relevantes entre a descrição e as imagens dos espaços sociais e dormitórios. A anfitriã informa taxa de resposta de 90% e prazo de até um dia, mas o imóvel não tem histórico próprio de avaliações; a única avaliação citada é de outra acomodação e oferece corroboração limitada. Essa amostra curta reduz a confiança, sem constituir evidência de falha de entrega.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false
+    }
+  },
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "A capacidade declarada é de até 8 hóspedes e a oferta capturada mostra as datas de 06/02/2027 a 09/02/2027.",
+      "O total exibido para as datas e 8 hóspedes é R$ 1.962, abaixo do teto de R$ 3.600, antes de confirmar se todas as taxas obrigatórias estão incluídas."
+    ],
+    "pendencias": [
+      "Confirmar o valor final com taxas obrigatórias e se elas estão incluídas no total exibido.",
+      "Confirmar disponibilidade e preço final no momento da reserva.",
+      "Confirmar se o estacionamento gratuito comporta os dois carros."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1962,
+    "por_pessoa_brl": 245.25,
+    "origem": "texto_complementar",
+    "provisorio": true
+  },
+  "parecer": {
+    "resumo": "Casa inteira anunciada para oito pessoas, com três quartos, dois banheiros e espaços sociais distintos. A galeria sugere uma boa estrutura para permanecer e conviver, mas faltam detalhes sobre a cozinha, a distribuição das camas e algumas condições práticas.",
+    "experiencia_esperada": "O grupo deve encontrar uma sala para descansar e uma área coberta com churrasqueira e mesa, favorecendo refeições e convivência no imóvel. A rotina de praia tende a envolver deslocamentos de carro, conforme a descrição. A configuração exata dos lugares para dormir e a capacidade da cozinha e do estacionamento permanecem por confirmar.",
+    "principais_pontos_positivos": [
+      "Área coberta com churrasqueira, mesa e assentos adicionais.",
+      "Sala separada com sofás e TV.",
+      "Três quartos e dois banheiros declarados para a capacidade de oito hóspedes.",
+      "Wi-Fi, máquina de lavar e estacionamento gratuito anunciados."
+    ],
+    "principais_pontos_negativos": [
+      "Praias e atrações são descritas como acessíveis de carro, sem distância específica.",
+      "Um sofá apresenta desgaste aparente nas imagens."
+    ],
+    "diferenciais": [
+      "A combinação de uma área coberta de refeições com churrasqueira e uma sala separada cria espaços distintos para convivência e descanso."
+    ],
+    "divergencias": [],
+    "pendencias": [
+      "Detalhar a distribuição e o tamanho das camas para oito hóspedes.",
+      "Confirmar equipamentos e utensílios da cozinha.",
+      "Confirmar a quantidade de vagas e a inclusão de taxas obrigatórias no preço exibido."
+    ]
+  },
+  "fluxo_avaliacao": "provisorio",
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

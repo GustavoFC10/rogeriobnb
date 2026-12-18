@@ -1,0 +1,189 @@
+{
+  "airbnb_id": "1303080296846697556",
+  "titulo": "Casa de praia - Centro de Navegantes",
+  "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar integrada à área de jantar",
+      "Cozinha",
+      "Dois ambientes identificados como quartos",
+      "Banheiro",
+      "Garagem e área externa"
+    ],
+    "observacoes": [
+      "As fotos da sala mostram um espaço comprido e estreito, com dois sofás e uma poltrona, conectado à área de jantar.",
+      "A mesa oval aparece com seis cadeiras; as imagens não permitem confirmar oito lugares à mesa.",
+      "A cozinha tem fogão, micro-ondas/forno e armários, mas a bancada e a área de circulação aparentam ser modestas.",
+      "Um dos quartos fotografados tem cama de casal, sofás e ar-condicionado split; o outro mostra cama de casal e ventilador portátil. Os ambientes aparentam ser simples e compactos.",
+      "O banheiro aparenta ter os equipamentos básicos de uso, sem sinais visuais evidentes de avaria importante.",
+      "A garagem é mostrada com um carro e uma área parcialmente coberta; a descrição anuncia três vagas."
+    ],
+    "limitacoes": [
+      "As fotos mostram dois ambientes identificados como quartos, enquanto a descrição integral menciona três quartos; não é possível resolver a divergência visualmente.",
+      "As imagens não esclarecem quais dos sofás ou colchões são destinados a dormir nem a distribuição completa dos oito hóspedes.",
+      "A capacidade total da mesa, a configuração exata das vagas e a condição de limpeza na data da estadia não podem ser confirmadas apenas pelas fotos."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [
+        "Descrição integral: a casa fica a 1 km da praia e permite ir a pé.",
+        "Destaques do anúncio: Praça Francisco Capella a cerca de cinco minutos a pé, com farmácias e mercados próximos.",
+        "Comentários capturados relatam ida a pé à praia e proximidade de praia, farmácia e mercado."
+      ],
+      "pontos_positivos": [
+        "Praia e serviços cotidianos são descritos como acessíveis a pé, reduzindo a necessidade de usar os dois carros para saídas de rotina.",
+        "A localização central e a proximidade de mercados e farmácias favorecem compras e passeios curtos."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "O percurso declarado de 1 km até a praia é compatível com a possibilidade de caminhar, corroborada por comentários de hóspedes. A proximidade informada de mercados, farmácias e praça também atende bem à rotina; não há evidência suficiente para avaliar trânsito ou ruído no entorno.",
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Descrição integral: informa três quartos, uma cama por quarto e dois colchões de solteiro; um quarto teria ar-condicionado.",
+        "Texto do anúncio e dados estruturados: indicam dois quartos, cada um com cama de casal, e capacidade de até oito hóspedes.",
+        "Imagens da galeria: mostram dois ambientes identificados como quartos; em um há cama de casal, sofás e split, e no outro uma cama de casal e ventilador portátil.",
+        "Comodidades anunciadas: ar-condicionado split e ventiladores portáteis."
+      ],
+      "pontos_positivos": [
+        "As duas camas de casal e os dois colchões de solteiro declarados oferecem lugares de dormir para parte do grupo sem depender exclusivamente de improvisações.",
+        "Há climatização anunciada e visível em um dos quartos, além de ventilador portátil."
+      ],
+      "pontos_negativos": [
+        "A quantidade de quartos diverge entre a descrição integral e o cabeçalho do anúncio, e a acomodação de todos os oito não está claramente discriminada: as camas e colchões descritos correspondem a seis lugares, sem confirmação de outros lugares para dormir."
+      ],
+      "justificativa": "A capacidade anunciada é de oito, mas a configuração descrita com clareza cobre duas camas de casal e dois colchões individuais. Sofás aparecem nas fotos, porém não são identificados como lugares de dormir; além disso, há divergência entre dois e três quartos. Isso impede confirmar uma distribuição confortável e privada para o grupo, embora existam alternativas visíveis que podem compor a acomodação.",
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Descrição integral: cozinha com fogão a gás, gás, panelas, pratos, copos, talheres e uma geladeira simples.",
+        "Destaques do anúncio: cozinha com fogão a gás, forno e micro-ondas.",
+        "Imagens da galeria: mostram fogão, micro-ondas/forno e armários, com bancada de trabalho aparentemente modesta.",
+        "Descrição integral e dados estruturados: indicam um banheiro com chuveiro a gás e água quente.",
+        "Anúncio: declara garagem com três vagas; a galeria mostra área de estacionamento com um carro."
+      ],
+      "pontos_positivos": [
+        "A cozinha reúne os equipamentos e utensílios básicos para preparar refeições, incluindo fogão, forno, micro-ondas e geladeira.",
+        "O anúncio declara três vagas e estacionamento gratuito na propriedade, solução compatível com os dois carros do grupo.",
+        "O banheiro tem chuveiro a gás e água quente anunciada."
+      ],
+      "pontos_negativos": [
+        "Há apenas um banheiro para oito hóspedes, o que concentra os banhos e a higiene em um único ambiente.",
+        "A bancada da cozinha aparenta ser limitada, embora a rotina de preparo não exija que os oito cozinhem simultaneamente."
+      ],
+      "justificativa": "A cozinha parece utilizável para refeições do grupo, com equipamentos e utensílios declarados, ainda que com espaço de bancada modesto. Um único banheiro exige organização de horários para oito, mas não há evidência de falha no abastecimento ou no chuveiro. As três vagas são declaradas pelo anúncio, e a imagem não mostra impedimento claro para os carros.",
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Descrição integral: menciona sala ampla para descanso e acesso total à casa, que é única no terreno.",
+        "Imagens da galeria: mostram sala com dois sofás e uma poltrona, integrada à área de jantar.",
+        "Imagem da área de jantar: mesa com seis cadeiras visíveis.",
+        "Comodidades anunciadas: Wi-Fi; TV indicada como não oferecida."
+      ],
+      "pontos_positivos": [
+        "A sala oferece mais de um sofá e uma poltrona, permitindo reunir parte substancial do grupo para conversar e descansar.",
+        "A sala e a área de jantar são conectadas, favorecendo a convivência durante as refeições e momentos em grupo."
+      ],
+      "pontos_negativos": [
+        "A mesa aparece com seis cadeiras, sem confirmação de lugares para os oito em uma refeição conjunta.",
+        "O anúncio indica que não há TV e não documenta outras opções de lazer dentro do imóvel."
+      ],
+      "justificativa": "A sala tem assentos variados e conexão com a área de jantar, oferecendo uma base simples para a convivência durante a permanência no imóvel. Contudo, o espaço é estreito, a mesa mostra seis cadeiras e não há TV nem lazer adicional documentado. Não é possível confirmar que todos terão assento à mesa ou nos sofás ao mesmo tempo.",
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Imagens da galeria: revestimentos de madeira e mobiliário simples, com desgaste aparente compatível com uso, sem sinal visual evidente de avaria grave.",
+        "Imagem do banheiro: mostra louças e revestimentos aparentemente íntegros.",
+        "Texto complementar: informa nota de 4,5/5 para limpeza.",
+        "Comentário capturado: um hóspede relata que estava tudo certo e de acordo com as fotos."
+      ],
+      "pontos_positivos": [
+        "Não há sinais visuais evidentes de dano importante ou falta de manutenção nos ambientes fotografados.",
+        "A avaliação de limpeza capturada é favorável, e um comentário relata correspondência entre o imóvel e as fotos."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A casa é simples e mostra materiais e mobiliário usados, mas as imagens não sustentam um problema relevante de conservação. A nota de limpeza informada e o comentário favorável reforçam uma expectativa satisfatória, embora a amostra de comentários seja pequena e não garanta as condições na futura estadia.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "Texto complementar: anúncio com nota 4,75/5 e quatro avaliações capturadas; comentários têm notas de quatro e cinco estrelas.",
+        "Comentários capturados: relatam chegada e saída corretas, atenção do anfitrião, correspondência do imóvel com as fotos e recomendação.",
+        "Texto do anúncio: informa capacidade de até oito no campo estruturado, enquanto a descrição integral menciona até dez e três quartos; o cabeçalho informa dois quartos.",
+        "Texto do anfitrião: indica resposta em alguns dias ou mais; um comentário relata resposta rápida quando solicitado.",
+        "Reserva: oferta exibida para as datas, com pedido de reserva sujeito à confirmação do anfitrião em até 24 horas."
+      ],
+      "pontos_positivos": [
+        "Os quatro comentários disponíveis são favoráveis e incluem relatos de chegada/saída corretas e de anúncio conforme as fotos.",
+        "Não há relato capturado de falha de entrega ou divergência comprovada entre o imóvel e o anunciado."
+      ],
+      "pontos_negativos": [
+        "A descrição menciona três quartos e capacidade até dez, enquanto o cabeçalho indica dois quartos e a ficha estruturada limita a capacidade a oito; a configuração dos dormitórios não fica transparente."
+      ],
+      "justificativa": "O histórico disponível é positivo quanto à entrega, ao atendimento e à correspondência com as fotos, mas ainda é curto. A divergência sobre o número de quartos é material para a expectativa de acomodação e reduz a transparência da descrição; não há evidência para concluir que tenha ocorrido uma falha efetiva. A confirmação da reserva ainda depende do anfitrião.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true
+    }
+  },
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "A captura mostra oferta para 06/02/2027 a 09/02/2027 para oito hóspedes e total de R$ 2.554, abaixo do teto de R$ 3.600.",
+      "A capacidade estruturada é de oito hóspedes. O anúncio informa três vagas de estacionamento, e não há regra capturada incompatível com o uso normal previsto.",
+      "O pedido de reserva está sujeito à confirmação do anfitrião em até 24 horas; a disponibilidade exibida não confirma a reserva."
+    ],
+    "pendencias": [
+      "Confirmar a configuração de dormitórios e lugares de dormir para oito pessoas, pois a descrição menciona três quartos enquanto o cabeçalho indica dois.",
+      "A captura não esclarece se o total exibido inclui todas as taxas obrigatórias aplicáveis; o preço permanece provisório até confirmação da composição."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2554,
+    "por_pessoa_brl": 319.25,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "parecer": {
+    "resumo": "Casa simples em localização prática, com acesso a pé à praia e a serviços próximos. A estrutura social e de cozinha é funcional, mas a configuração de dormitórios para oito pessoas e a quantidade de lugares para refeições não ficam totalmente esclarecidas.",
+    "experiencia_esperada": "O grupo tende a conseguir resolver compras e idas à praia sem depender diariamente dos carros. No imóvel, há cozinha equipada para refeições e uma sala com assentos para convivência, mas a rotina de oito pessoas exigirá organização para o único banheiro. É importante esclarecer previamente onde dormirão os oito, pois a descrição de quartos diverge do cabeçalho e não discrimina todos os lugares.",
+    "principais_pontos_positivos": [
+      "Praia, mercados e farmácias descritos como acessíveis a pé.",
+      "Cozinha com fogão, forno, micro-ondas, utensílios e geladeira.",
+      "Comentários favoráveis sobre localização, chegada e correspondência com as fotos.",
+      "Garagem anunciada com três vagas."
+    ],
+    "principais_pontos_negativos": [
+      "Um único banheiro para oito hóspedes.",
+      "Distribuição de dormitórios e lugares de dormir para oito não está claramente explicada.",
+      "A mesa aparece com seis cadeiras e não há TV anunciada."
+    ],
+    "diferenciais": [
+      "A combinação de praia e serviços próximos a pé pode simplificar a rotina e reduzir deslocamentos de carro."
+    ],
+    "divergencias": [
+      "A descrição integral informa três quartos e capacidade para até dez pessoas; o cabeçalho e os dados estruturados indicam dois quartos e capacidade para oito."
+    ],
+    "pendencias": [
+      "Confirmar a distribuição dos oito hóspedes entre camas, colchões e demais lugares de dormir.",
+      "Confirmar o total final com taxas obrigatórias e a confirmação da reserva pelo anfitrião."
+    ]
+  },
+  "fluxo_avaliacao": "provisorio",
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

@@ -1,6 +1,7 @@
 import { ArrowLeft, ArrowRight, BedDouble, BookOpen, CalendarDays, ChartNoAxesColumn, ChevronRight, House, ImageOff, List, MapPin, Star, Tag, Users, Waves } from 'lucide-react';
 import { Link, NavLink, Navigate, Outlet, useLocation, useNavigate, useNavigationType, useParams } from 'react-router';
 import { useEffect, useRef } from 'react';
+import BetaBadge, { PriceBadge } from './BetaBadge';
 import { brl, brlExact, classificationOf, number, readableCriterionNames, scoreTier, tierOf } from './data/catalogo';
 import { useTrip } from './data/viagens';
 import { useTripAccess } from './TripAccess';
@@ -144,20 +145,25 @@ export function ListingCard({ listing, rating, from, mobileOnly, priority = fals
   const perfectCriterion = rating?.isCriterion && scoreTier(score) === 'estrelado';
   const location = [listing.city, listing.type].filter(Boolean).join(' · ');
   return (
-    <Link id={from ? `imovel-${listing.id}` : undefined} className={`listing-card tier-${tier}${mobileOnly ? ' listing-mobile-only' : ''}`} to={trip.path(`/imoveis/${listing.id}`)} state={from ? { from } : undefined}>
+    <article id={from ? `imovel-${listing.id}` : undefined} className={`listing-card tier-${tier}${mobileOnly ? ' listing-mobile-only' : ''}`}>
       <div className="listing-image">
+        <span className="photo-badges"><PriceBadge listing={listing} /></span>
         {listing.hasPhoto ? <img src={trip.coverUrl(listing)} alt="" width="556" height="530" loading={priority ? 'eager' : 'lazy'} fetchPriority={priority ? 'high' : undefined} /> : <div className="missing-photo"><ImageOff size={25} aria-hidden="true" /> Foto indisponível</div>}
       </div>
       <div className="listing-body">
         {location && <div className="listing-location"><MapPin size={14} aria-hidden="true" />{location}</div>}
-        <h3>{listing.title}</h3>
+        <h3><Link className="card-link" to={trip.path(`/imoveis/${listing.id}`)} state={from ? { from } : undefined}>{listing.title}</Link></h3>
+        {!rating && listing.evaluation?.provisional && <BetaBadge />}
         {listing.specialCases?.length > 0 && <div className="listing-special-cases">
           {listing.specialCases.map(({ id }) => <SpecialCaseBadge key={id} label={trip.specialCaseLabels[id]} />)}
         </div>}
         {classification?.provisorio && <span className="visually-hidden">Classificação provisória</span>}
         {rating && <p className="listing-criterion">
           <span>{rating.label}</span>
-          <strong className={perfectCriterion ? 'nota-estrelada tier-estrelado' : undefined}>{Number.isFinite(score) ? `${number(score)}/10` : 'Sem nota'}</strong>
+          <span className="listing-score">
+            {listing.evaluation?.provisional && <BetaBadge />}
+            <strong className={perfectCriterion ? 'nota-estrelada tier-estrelado' : undefined}>{Number.isFinite(score) ? `${number(score)}/10` : 'Sem nota'}</strong>
+          </span>
         </p>}
         {listing.evaluation?.summary && <p className="listing-summary">{listing.evaluation.summary}</p>}
         <div className="listing-features">
@@ -171,7 +177,7 @@ export function ListingCard({ listing, rating, from, mobileOnly, priority = fals
           <div className="card-arrow"><ArrowRight size={17} aria-hidden="true" /></div>
         </div>
       </div>
-    </Link>
+    </article>
   );
 }
 

@@ -9,6 +9,7 @@ Modo alternativo: use --playwright para iniciar um navegador com perfil separado
 from __future__ import annotations
 
 import argparse
+import copy
 import json
 import math
 import os
@@ -32,7 +33,8 @@ from prioridade_imoveis import Prioridade, calcular_prioridade
 
 if TYPE_CHECKING:
     from playwright.sync_api import Locator, Page
-    from avaliacao_api import AvaliadorOpenRouter
+    from avaliacao_api import AvaliadorOpenRouter, Galeria
+    from galeria_premium import Galerias
     from rpa_base.edge_gui import Controle, EdgeAberto
 
 
@@ -41,7 +43,35 @@ NAVEGADOR_PADRAO = "msedge" if os.name == "nt" else "chromium"
 URL_CHATGPT = "https://chatgpt.com/"
 LOTES_POR_CICLO = 8
 PAUSA_ENTRE_CICLOS = 3 * 3600 + 15 * 60
-FLUXOS = ("padrao", "freestyle", "premium", "openrouter")
+FLUXOS_API = ("premium", "provisorio")
+FLUXOS = ("padrao", "freestyle", *FLUXOS_API, "openrouter")
+CHAVES_IGNORADAS_API = {"detector_fumaca", "detector_monoxido_carbono", "cameras_externas"}
+AVISO_IGNORADO_API = re.compile(
+    r"(?:indisponível:\s*|não (?:há|tem) )?"
+    r"\b(?:"
+    r"(?:detectors?|alarms?|alarmes?)\s+(?:de\s+)?"
+    r"(?:fuma[cç]a|fumo|smoke|mon[oó]xido(?:\s+de)?\s+carbono|carbon\s+monoxide|co)"
+    r"|(?:smoke|carbon\s+monoxide)\s+(?:detectors?|alarms?)"
+    r"|c[âa]meras? de seguran[çc]a(?: na (?:parte|área) externa(?: da propriedade)?)?"
+    r"|(?:exterior |outdoor )?security cameras?(?: on property)?"
+    r")(?: não (?:informado|é necessário))?\.?",
+    re.IGNORECASE,
+)
+INTERFACE_AIRBNB = re.compile(
+    r"Mostrar mais|Ver mais|Mostrar todas as \d+ comodidades|Mostrando \d+ de \d+ itens|"
+    r"Limpar datas|Você ainda não será cobrado|Denunciar este anúncio|Saiba mais sobre os resumos|"
+    r"Como funcionam as avaliações|Enviar mensagem ao anfitrião|"
+    r"Superhosts são anfitriões experientes, com ótimas avaliações e que se empenham em oferecer estadias incríveis para os hóspedes\.|"
+    r"Achado! Este espaço costuma estar sempre reservado|"
+    r"A localização exata será fornecida após a confirmação da reserva\.|"
+    r"Para ajudar a se proteger, sempre use o Airbnb para fazer pagamentos e se comunicar com os anfitriões\.|"
+    r"Confira essas informações para ter uma estadia tranquila\.|"
+    r"Consulte a política completa deste anfitrião para saber mais\.",
+    re.IGNORECASE,
+)
+RODAPE_AIRBNB = re.compile(
+    r"(?m)^Airbnb\n(?:[^\n]+\n){0,5}(?:Explore outras opções em [^\n]+ e nos arredores|Descubra outras opções)\n"
+)
 
 SELETOR_COMPOSITOR = '#prompt-textarea[contenteditable="true"], textarea#prompt-textarea'
 SELETOR_TURNO_USUARIO = '[data-message-author-role="user"]'
@@ -68,8 +98,46 @@ class ParAvaliacao:
     airbnb_id: str
     lote: str
     dados_json: Path
-    imagem_galeria: Path
+    imagem_galeria: Path | None
     prioridade: Prioridade
+
+
+def limpar_texto_airbnb(texto: str) -> str:
+    texto = texto.replace("\r\n", "\n")
+    rodape = RODAPE_AIRBNB.search(texto)
+    if rodape:
+        texto = texto[:rodape.start()]
+    texto = re.sub(r"(?m)^(?:[DSTQ]\n){7,}(?=Limpar datas$)", "", texto)
+    linhas = []
+    for linha in texto.splitlines():
+        if INTERFACE_AIRBNB.fullmatch(linha.strip()):
+            continue
+        # Um aviso de segurança pode também listar escadas ou outros riscos.
+        partes = linha.split(", ")
+        restantes = [p for p in partes if not AVISO_IGNORADO_API.fullmatch(p.strip())]
+        if restantes:
+            linhas.append(", ".join(restantes))
+    return "\n".join(linhas).strip()
+
+
+def preparar_dados_temporarios_api(dados: dict) -> dict:
+    """Limpa a cópia premium sem editar descrições, relatos nem o pacote original."""
+    preparado = copy.deepcopy(dados)
+    comodidades = preparado.get("comodidades") or {}
+    destaques = comodidades.get("destaques_normalizados") or {}
+    for chave in CHAVES_IGNORADAS_API:
+        destaques.pop(chave, None)
+    for campo in ("disponiveis", "indisponiveis"):
+        itens = comodidades.get(campo)
+        if isinstance(itens, list):
+            comodidades[campo] = []
+            for item in itens:
+                nome = (item.get("nome") or item.get("label")) if isinstance(item, dict) else item
+                if not AVISO_IGNORADO_API.fullmatch(str(nome).strip()):
+                    comodidades[campo].append(item)
+    if isinstance(preparado.get("texto_complementar"), str):
+        preparado["texto_complementar"] = limpar_texto_airbnb(preparado["texto_complementar"])
+    return preparado
 
 
 def argumentos() -> argparse.Namespace:
@@ -80,6 +148,8 @@ def argumentos() -> argparse.Namespace:
     parser.add_argument("--viagem", type=Path, help="Configuração da viagem para priorizar a fila.")
     parser.add_argument("--fluxo", choices=FLUXOS,
                         help="Sobrescreve fluxoAvaliacao da viagem nesta execução.")
+    parser.add_argument("--galeria", choices=("captura", "mosaico", "separadas"),
+                        help="Formato das imagens no premium. Mosaico e separadas usam o índice de fotos da viagem.")
     parser.add_argument("--ordem-lotes", action="store_true", help="Segue a ordem numérica dos lotes preparados.")
     parser.add_argument("--checkpoint", type=Path, help="Padrão: checkpoint.json na pasta de saída.")
     parser.add_argument("--navegador", choices=("msedge", "chrome", "chromium"), default=NAVEGADOR_PADRAO,
@@ -196,6 +266,30 @@ def descobrir_pares(pasta_lotes: Path, lotes: dict[str, dict[str, str]], lote: s
             raise FileNotFoundError(f"Galeria indicada no JSON ausente: {imagem}")
         pares.append(ParAvaliacao(pasta.name, nome_lote, caminho_dados, imagem, calcular_prioridade(dados, viagem)))
     return pares
+
+
+def avulsos_com_fotos(pacotes: Path, viagem: dict, na_fila: set[str], filtro: str | None):
+    """O Luna usa fotos individuais mesmo quando falhou a captura de tela do tour."""
+    manifesto = pacotes / "manifesto.json"
+    indice = pacotes.parent / "site" / "galerias.json"
+    if not manifesto.is_file() or not indice.is_file():
+        return []
+    fotos = json.loads(indice.read_text(encoding="utf-8-sig"))
+    pares = []
+    for item in json.loads(manifesto.read_text(encoding="utf-8-sig"))["pendentes"]:
+        ident = item["airbnb_id"]
+        if not re.fullmatch(r"\d+", ident) or ident in na_fila or filtro not in (None, ident) or not fotos.get(ident):
+            continue
+        captura = pacotes.parent / "capturas" / ident / "captura.json"
+        if json.loads(captura.read_text(encoding="utf-8-sig")).get("status_captura") != "acesso_completo":
+            continue
+        arquivo = pacotes / "pendentes_sem_galeria" / ident / "dados.json"
+        dados = json.loads(arquivo.read_text(encoding="utf-8-sig"))
+        if str(dados["airbnb_id"]) != ident:
+            raise ValueError(f"ID divergente em {arquivo}.")
+        pares.append(ParAvaliacao(ident, "avulsa", arquivo, None, calcular_prioridade(dados, viagem)))
+        na_fila.add(ident)
+    return sorted(pares, key=lambda par: -par.prioridade.imovel)
 
 
 def carregar_prompt(caminho: Path) -> tuple[str, dict]:
@@ -393,10 +487,15 @@ class SaidaIndisponivel(PermissionError):
     """O arquivo de saída não pôde ser lido ou publicado nesta execução."""
 
 
-def validar_saida(saida: Path, modelo: dict, ids: set[str]) -> None:
+def validar_saida(saida: Path, modelo: dict, ids: set[str], substituidos=None) -> None:
     for tentativa in range(3):
         try:
-            validar_avaliacao(saida, modelo, ids)
+            texto = saida.read_text(encoding="utf-8-sig")
+            if substituidos:
+                # O lote BETA pode incluir imóveis que depois receberam parecer definitivo.
+                lote = json.loads(texto)
+                ids = ids | substituidos.intersection(a["airbnb_id"] for a in lote["avaliacoes"])
+            ler_avaliacao(texto, modelo, ids)
             return
         except PermissionError as exc:
             if tentativa == 2:
@@ -854,7 +953,8 @@ def executar_freestyle(args, pendentes, checkpoint: Path, ritmo: Path, prompt: s
         print(f"Salvo e validado: {saida}", flush=True)
 
 
-def selecionar_pendentes(grupos, pasta_resultados: Path, checkpoint: Path, modelo: dict, args, fluxo: str):
+def selecionar_pendentes(grupos, pasta_resultados: Path, checkpoint: Path, modelo: dict, args, fluxo: str,
+                         substituidos=None):
     envios = carregar_checkpoint(str(checkpoint)).get("freestyle_envios", {}) if fluxo == "freestyle" and args.executar else {}
     if envios:
         grupos = dict(sorted(grupos.items(), key=lambda grupo: grupo[0] not in envios))
@@ -863,7 +963,8 @@ def selecionar_pendentes(grupos, pasta_resultados: Path, checkpoint: Path, model
         saida = pasta_resultados / f"avaliacao_{chave}.json"
         if saida.is_file():
             try:
-                validar_saida(saida, modelo, {item.airbnb_id for item in itens})
+                ids = {item.airbnb_id for item in itens}
+                validar_saida(saida, modelo, ids, (substituidos or {}).get(chave))
             except SaidaIndisponivel as exc:
                 registrar_saida_indisponivel(chave, saida, checkpoint, exc, executar=args.executar)
                 continue
@@ -878,7 +979,7 @@ def selecionar_pendentes(grupos, pasta_resultados: Path, checkpoint: Path, model
                         salvar_checkpoint(str(checkpoint), estado)
                     marcar_como_processado(str(checkpoint), chave)
                 continue
-        envio = f"{len(itens)} chamadas via OpenRouter" if fluxo == "premium" else f"{2 * len(itens)} anexos"
+        envio = f"{len(itens)} chamadas via OpenRouter" if fluxo in FLUXOS_API else f"{2 * len(itens)} anexos"
         print(f"{saida.name}: {len(itens)} imóveis e {envio}.")
         if not args.executar and not args.ordem_lotes:
             for item in itens:
@@ -907,6 +1008,12 @@ def executar_fila(args, ritmo: Path) -> None:
         raise ValueError(f"Use {', '.join(FLUXOS)} em fluxoAvaliacao no viagem.json.")
     if fluxo == "openrouter":
         fluxo = "premium"
+    if args.galeria is None:
+        args.galeria = viagem.get("galeriaPremium", "captura") if fluxo in FLUXOS_API else "captura"
+    if args.galeria not in ("captura", "mosaico", "separadas"):
+        raise ValueError("galeriaPremium inválida no viagem.json.")
+    if fluxo not in FLUXOS_API and args.galeria != "captura":
+        raise ValueError("--galeria mosaico ou separadas exige o fluxo premium ou provisorio.")
     if args.reenviar_pendente and (fluxo != "freestyle" or not args.executar):
         raise ValueError("--reenviar-pendente exige uma execução com --fluxo freestyle.")
     if fluxo == "freestyle" and args.executar and (os.name != "nt" or args.playwright or args.navegador != "msedge"):
@@ -921,26 +1028,63 @@ def executar_fila(args, ritmo: Path) -> None:
     if args.ordem_lotes:
         lotes = dict(sorted(lotes.items(), key=lambda grupo: int(grupo[0].split("_")[1])))
     pares = descobrir_pares(args.lotes, lotes, args.lote, args.airbnb_id, viagem)
+    if fluxo == "provisorio" and args.galeria == "separadas" and not args.lote and not args.rodada:
+        pares.extend(avulsos_com_fotos(args.lotes, viagem, {p.airbnb_id for p in pares}, args.airbnb_id))
     if not pares:
         raise ValueError(f"Nenhum par de dados e galeria corresponde à seleção em {args.lotes}.")
-    prompt, modelo = carregar_prompt(args.prompt)
-    pasta_resultados = args.saida / "rodadas" / args.rodada if args.rodada else args.saida
+    caminho_prompt = args.prompt
+    if fluxo in FLUXOS_API and caminho_prompt.name == "prompt-avaliacao.md":
+        alternativa = caminho_prompt.with_name("prompt-avaliacao-api.md")
+        if alternativa.is_file():
+            caminho_prompt = alternativa
+    prompt, modelo = carregar_prompt(caminho_prompt)
+    print(f"Prompt de avaliação: {caminho_prompt.name}")
+    provisorio = fluxo == "provisorio"
+    if fluxo in FLUXOS_API:
+        from avaliacao_api import MODELO_OPENROUTER, MODELO_PREMIUM
+        args.fluxo = fluxo
+        args.modelo_api = MODELO_OPENROUTER if provisorio else MODELO_PREMIUM
+        print(f"Fluxo {fluxo}: {args.modelo_api} via OpenRouter. Galeria: {args.galeria}.")
+    pasta_resultados = args.saida / "provisorias" if provisorio else args.saida
+    if args.rodada:
+        pasta_resultados = pasta_resultados / "rodadas" / args.rodada
     checkpoint = args.checkpoint or pasta_resultados / "checkpoint.json"
     grupos: dict[str, list[ParAvaliacao]] = {}
+    definitivos = {}
+    substituidos = {}
     for par in pares:
-        chave = f"{par.lote}_{par.airbnb_id}" if args.airbnb_id else par.lote
+        if provisorio and not args.rodada:
+            publicado = args.saida.parent / "site" / "avaliacoes" / f"{par.airbnb_id}.json"
+            if publicado.is_file():
+                item = json.loads(acessar_anexo(publicado.read_text, encoding="utf-8-sig"))
+                if (item.get("metodologia_version") == modelo.get("metodologia_version")
+                        and item.get("fluxo_avaliacao") != "provisorio"):
+                    substituidos.setdefault(par.lote, set()).add(par.airbnb_id)
+                    continue
+            if par.lote not in definitivos:
+                definitivos[par.lote] = set()
+                for arq in args.saida.glob(f"avaliacao_{par.lote}*.json"):
+                    if not re.fullmatch(rf"avaliacao_{re.escape(par.lote)}(?:_\d+)?\.json", arq.name):
+                        continue
+                    lote = json.loads(acessar_anexo(arq.read_text, encoding="utf-8-sig"))
+                    if lote.get("metodologia_version") == modelo.get("metodologia_version"):
+                        definitivos[par.lote].update(h["airbnb_id"] for h in lote["avaliacoes"])
+            if par.airbnb_id in definitivos[par.lote]:
+                substituidos.setdefault(par.lote, set()).add(par.airbnb_id)
+                continue
+        chave = f"{par.lote}_{par.airbnb_id}" if args.airbnb_id or par.lote == "avulsa" else par.lote
         grupos.setdefault(chave, []).append(par)
     if fila is None and not args.ordem_lotes:
         grupos = dict(sorted(grupos.items(), key=lambda grupo: -mean(par.prioridade.lote for par in grupo[1])))
         for itens in grupos.values():
             itens.sort(key=lambda par: (-par.prioridade.imovel, par.airbnb_id))
 
-    pendentes = selecionar_pendentes(grupos, pasta_resultados, checkpoint, modelo, args, fluxo)
+    pendentes = selecionar_pendentes(grupos, pasta_resultados, checkpoint, modelo, args, fluxo, substituidos)
     if not args.executar:
         print(f"{len(pendentes)} lotes pendentes. Saída em {pasta_resultados}.")
         print("Prévia concluída. Use --executar para iniciar as avaliações.")
     elif pendentes:
-        if fluxo == "premium":
+        if fluxo in FLUXOS_API:
             executar_premium(args, pendentes, checkpoint, prompt, modelo)
         elif fluxo == "freestyle":
             try:
@@ -951,11 +1095,25 @@ def executar_fila(args, ritmo: Path) -> None:
             executar_com_navegador(args, pendentes, checkpoint, ritmo, prompt, modelo)
 
 
-def avaliar_par_api(par: ParAvaliacao, pasta: Path, cliente: AvaliadorOpenRouter, modelo: dict) -> dict:
+def entrada_par_api(par: ParAvaliacao, galerias: Galerias | None = None) -> tuple[str, Galeria]:
     dados = json.loads(acessar_anexo(par.dados_json.read_text, encoding="utf-8-sig"))
-    dados = json.dumps(dados, ensure_ascii=False, separators=(",", ":"))
-    galeria = acessar_anexo(par.imagem_galeria.read_bytes)
+    dados = preparar_dados_temporarios_api(dados)
+    if galerias is None:
+        if par.imagem_galeria is None:
+            raise ValueError(f"Captura de galeria ausente para {par.airbnb_id}.")
+        galeria = acessar_anexo(par.imagem_galeria.read_bytes)
+    else:
+        dados["galeria"], galeria = galerias.preparar(par.airbnb_id)
+    return json.dumps(dados, ensure_ascii=False, separators=(",", ":")), galeria
+
+
+def avaliar_par_api(par: ParAvaliacao, pasta: Path, cliente: AvaliadorOpenRouter, modelo: dict,
+                    assinatura_esperada: str | None = None, galerias: Galerias | None = None,
+                    *, entrada: tuple[str, Galeria] | None = None) -> dict:
+    dados, galeria = entrada if entrada is not None else entrada_par_api(par, galerias)
     assinatura = cliente.identificar_entrada(dados, galeria)
+    if assinatura_esperada is not None and assinatura != assinatura_esperada:
+        raise ValueError(f"Os dados ou a galeria de {par.airbnb_id} mudaram durante a rodada.")
     cache = pasta / f"{par.airbnb_id}-{assinatura}.json"
     ids = {par.airbnb_id}
     try:
@@ -974,18 +1132,22 @@ def avaliar_par_api(par: ParAvaliacao, pasta: Path, cliente: AvaliadorOpenRouter
 def executar_premium(args, pendentes, checkpoint: Path, prompt: str, modelo: dict) -> None:
     from concurrent.futures import ThreadPoolExecutor
 
-    from avaliacao_api import MODELO_OPENROUTER, AvaliadorOpenRouter
+    from avaliacao_api import AvaliadorOpenRouter
 
     chave = os.environ.get("OPENROUTER_API_KEY", "").strip()
     if not chave:
         raise RuntimeError("Preencha OPENROUTER_API_KEY em scrapper_inicial/.env.openrouter.local.")
-    modelo_router = os.environ.get("OPENROUTER_MODEL", "").strip() or MODELO_OPENROUTER
+    modelo_router = args.modelo_api
     cliente = AvaliadorOpenRouter(chave, prompt, modelo_de_avaliacao(modelo), args.timeout_resposta, modelo=modelo_router)
-    print(f"Fluxo premium com {cliente.modelo} via OpenRouter.", flush=True)
+    galerias = None
+    if args.galeria != "captura":
+        from galeria_premium import Galerias
+        galerias = Galerias(args.lotes.parent, args.galeria)
+    cliente.total_avaliacoes = sum(len(itens) for _, itens, _ in pendentes)
 
     def processar(itens, saida: Path, _registrar_envio) -> bool:
         pasta = saida.parent / ".openrouter"
-        resultados = executor.map(lambda item: avaliar_par_api(item, pasta, cliente, modelo), itens)
+        resultados = executor.map(lambda item: avaliar_par_api(item, pasta, cliente, modelo, galerias=galerias), itens)
         lote = {**modelo, "avaliacoes": [resultado["avaliacoes"][0] for resultado in resultados]}
         ids = {item.airbnb_id for item in itens}
         with TemporaryDirectory(dir=saida.parent) as temporaria:
@@ -996,6 +1158,12 @@ def executar_premium(args, pendentes, checkpoint: Path, prompt: str, modelo: dic
 
     with ThreadPoolExecutor(max_workers=4) as executor:
         executar_pendentes(pendentes, checkpoint, None, modelo, processar, None, False)
+    print(
+        f"Resumo OpenRouter: {cliente.chamadas_concluidas} chamadas, "
+        f"{cliente.tokens_entrada} tokens de entrada, {cliente.tokens_saida} de saída, "
+        f"custo informado US$ {cliente.custo_usd:.6f}.",
+        flush=True,
+    )
 
 
 def executar_com_navegador(args, pendentes, checkpoint: Path, ritmo: Path, prompt: str, modelo: dict) -> None:

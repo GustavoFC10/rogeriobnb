@@ -2,17 +2,151 @@
   "airbnb_id": "657001827022430909",
   "titulo": "Apto ao lado do mar 3",
   "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sacada privativa com vista para o mar",
+      "Cozinha",
+      "Sala integrada à sala de jantar",
+      "Três quartos",
+      "Dois banheiros",
+      "Lavanderia",
+      "Área de churrasqueira compartilhada",
+      "Exterior do prédio e praia"
+    ],
+    "observacoes": [
+      "As imagens mostram acesso à praia junto ao prédio e vista para o mar da sacada e da sala, favorecendo idas espontâneas à praia e momentos de permanência no apartamento.",
+      "A sala reúne sofá, televisão e mesa de jantar; nas fotos, a mesa aparece com cerca de seis cadeiras. A varanda tem mesa menor e cadeiras.",
+      "Os quartos exibem camas de casal e de solteiro, armários e cortinas; os ambientes parecem simples, organizados e sem danos evidentes nas imagens.",
+      "A cozinha tem refrigerador, fogão e bancada de trabalho, com espaço de preparação visualmente modesto. A área de churrasqueira é coberta, com mesas e bancos, e compartilhada pelos apartamentos do prédio.",
+      "Os dois banheiros e a lavanderia aparecem equipados e sem sinais visíveis de avarias relevantes."
+    ],
+    "limitacoes": [
+      "As imagens não confirmam se a mesa de jantar comporta oito pessoas simultaneamente; há alternativas de assentos na sala e na área compartilhada, mas sua disponibilidade no momento de uso não é garantida.",
+      "As fotos não permitem avaliar conforto dos colchões, funcionamento efetivo dos equipamentos nem condições de limpeza na data da estadia."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [
+        "Texto do anúncio: apartamento à beira-mar, com acesso à praia e vista para o mar da sacada.",
+        "Imagens da sacada e do exterior mostram a faixa de praia imediatamente diante do prédio.",
+        "Texto complementar identifica São Francisco do Sul, SC; não informa distâncias a mercados, restaurantes ou outros serviços."
+      ],
+      "pontos_positivos": [
+        "A proximidade imediata da praia facilita retornos ao apartamento ao longo do dia.",
+        "A vista para o mar da sacada e da sala acrescenta qualidade aos períodos de permanência no imóvel."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A localização é especialmente conveniente para a prioridade de aproveitar a praia: as imagens e o anúncio mostram a orla junto ao prédio. Não há evidências suficientes sobre serviços próximos; como o grupo terá dois carros e prevê passeios esporádicos, essa lacuna não sustenta uma ressalva concreta sobre a rotina principal.",
+      "nota": 9,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Texto do anúncio: três quartos, cinco camas, com cama de casal e de solteiro em dois quartos e cama de casal no terceiro.",
+        "Imagens dos três quartos mostram camas convencionais, cortinas e espaço de circulação; não são observáveis problemas evidentes de conservação.",
+        "Descrição do anúncio: ar-condicionado nos três quartos e ventilador de teto na sala; a cobertura dos aparelhos nos ambientes está especificada.",
+        "Comodidades anunciadas: cortinas blackout.",
+        "Descrição do anúncio informa que não são fornecidas roupas de cama nem toalhas de banho."
+      ],
+      "pontos_positivos": [
+        "Os lugares de dormir são distribuídos nos três quartos, sem depender de sofá ou de conversão diária da sala.",
+        "O anúncio declara ar-condicionado nos três quartos, recurso pertinente às noites de verão, e há cortinas blackout anunciadas."
+      ],
+      "pontos_negativos": [
+        "O anúncio informa que não fornece roupas de cama nem toalhas; o grupo deverá providenciá-las."
+      ],
+      "justificativa": "A distribuição declarada oferece cinco camas em três quartos e acomoda oito sem improvisar dormitórios em áreas sociais. As imagens mostram camas convencionais e quartos separados; a climatização declarada em todos os quartos é uma vantagem para o descanso. O conforto efetivo dos colchões não pode ser aferido visualmente, e será necessário levar ou providenciar roupa de cama e banho.",
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Comodidades anunciadas: cozinha, refrigerador, fogão a gás, forno, micro-ondas, utensílios, pratos e talheres; as imagens mostram cozinha equipada com bancada, pia, fogão e refrigerador.",
+        "Anúncio informa dois banheiros; as imagens mostram dois ambientes com chuveiro, vaso sanitário e pia.",
+        "Comodidades anunciadas indicam que água quente não é oferecida.",
+        "Anúncio informa máquina de lavar na unidade e lavanderia visível nas imagens.",
+        "Estacionamento anunciado: uma vaga gratuita em garagem na propriedade e estacionamento gratuito na rua.",
+        "Check-in anunciado depois das 14h e checkout antes das 11h, com self check-in."
+      ],
+      "pontos_positivos": [
+        "A cozinha dispõe de equipamentos e utensílios para preparar refeições, e a lavanderia com máquina de lavar é útil em uma estadia de praia.",
+        "Dois banheiros permitem organizar o uso sucessivo do grupo sem depender de um único ambiente."
+      ],
+      "pontos_negativos": [
+        "O anúncio lista água quente como não oferecida, o que limita o conforto dos banhos, embora a viagem seja no verão."
+      ],
+      "justificativa": "A cozinha é funcional para preparar refeições para o grupo e a máquina de lavar apoia a rotina de praia. Dois banheiros oferecem uma base razoável para oito pessoas, embora o anúncio indique ausência de água quente. Há uma vaga em garagem e estacionamento gratuito na rua, mas não se confirma se a segunda vaga na rua estará disponível; isso fica como pendência, sem presumir dificuldade de estacionamento.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Imagens mostram sala com sofá, televisão, mesa de jantar e vista para o mar; a sala se conecta visualmente à sacada.",
+        "A sacada privativa tem vista para o mar e mesa com cadeiras nas imagens.",
+        "Descrição do anúncio informa duas churrasqueiras de uso comum entre os cinco apartamentos do prédio; as imagens mostram área coberta com mesas, bancos e churrasqueira.",
+        "Nas fotos, a mesa de jantar aparece com cerca de seis cadeiras; a capacidade total de assentos não é confirmada."
+      ],
+      "pontos_positivos": [
+        "Sala, sacada e vista para o mar oferecem espaços distintos para conversar, descansar e aproveitar o imóvel.",
+        "A área coberta compartilhada com churrasqueiras e mesas amplia as opções de convivência e refeições."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "O apartamento tem uma sala integrada que reúne sofá, televisão e mesa, além de uma sacada com vista para o mar; a área coberta de churrasqueiras oferece uma alternativa para refeições e convivência. A mesa aparece com cerca de seis cadeiras nas imagens, sem confirmação de oito lugares simultâneos. A área de churrasqueira é compartilhada pelos cinco apartamentos, condição declarada no anúncio.",
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Imagens mostram pisos, paredes, móveis, cozinha e banheiros sem danos ou sinais evidentes de infiltração; o padrão visual é simples e funcional.",
+        "Comentários capturados relatam repetidamente apartamento limpo, organizado e conforme as fotos e a descrição.",
+        "Texto complementar informa nota 5,0 para limpeza, com 65 avaliações no anúncio."
+      ],
+      "pontos_positivos": [
+        "As imagens mostram ambientes organizados e sem problemas relevantes de conservação aparente.",
+        "Os relatos disponíveis são consistentes ao elogiar limpeza e organização."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "O apartamento tem acabamento e mobiliário simples, sem sinais visuais relevantes de deterioração nas imagens. Os comentários capturados corroboram limpeza e organização, e a avaliação de limpeza anunciada é 5,0. A captura de comentários é parcial, mas converge com as demais evidências favoráveis.",
+      "nota": 9,
+      "confianca": "alto",
+      "provisorio": false
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "Texto complementar informa avaliação 4,98/5 em 65 avaliações e anfitriã Superhost há cinco anos.",
+        "Anúncio informa taxa de resposta de 100% e resposta em até uma hora; o perfil da anfitriã tem 351 avaliações e média 4,99/5.",
+        "Comentários capturados elogiam atenção e rapidez da anfitriã e relatam que o imóvel correspondeu ao anúncio.",
+        "A descrição informa explicitamente que roupas de cama e toalhas não são fornecidas, que a churrasqueira é compartilhada e que janelas e sacada não têm tela de proteção."
+      ],
+      "pontos_positivos": [
+        "Há histórico amplo e favorável de avaliações, com relatos de correspondência entre anúncio e hospedagem.",
+        "A anfitriã apresenta taxa de resposta declarada de 100%, resposta em até uma hora e avaliações favoráveis de comunicação."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "O anúncio é transparente sobre condições relevantes, inclusive ausência de roupas de cama e toalhas, churrasqueira compartilhada e falta de telas. O histórico de avaliações do imóvel e da anfitriã, junto aos comentários que mencionam correspondência com a descrição e atendimento rápido, sustenta uma expectativa de entrega confiável. A disponibilidade e o preço para as datas, porém, não foram confirmados na captura e são tratados na elegibilidade, não como falha de confiabilidade.",
+      "nota": 9,
+      "confianca": "alto",
+      "provisorio": false
+    }
+  },
   "elegibilidade": {
-    "status": "inelegivel",
+    "status": "potencialmente_elegivel",
     "motivos": [
-      "Texto complementar confirma datas de 06 a 09/02/2027 e 8 hóspedes, mas exibe “Estadia mínima é de 4 dias” e opção de alterar datas, impedindo a reserva solicitada de três noites.",
-      "Não há total utilizável exibido nem preço original.",
-      "Acomoda 8 hóspedes; garagem gratuita de uma vaga, com estacionamento gratuito na rua para o segundo carro.",
-      "Check-in após 14h e checkout antes das 11h, self check-in com cofre."
+      "A capacidade anunciada é de oito hóspedes, compatível com o grupo.",
+      "O preço total e a disponibilidade para 06/02/2027 a 09/02/2027 não foram capturados, portanto não é possível confirmar o teto de R$ 3.600 nem a oferta para as datas.",
+      "O texto do anúncio informa estadia mínima de quatro dias, enquanto a viagem solicitada é de três noites; é necessário confirmar se a duração mínima permite esse período.",
+      "Há uma vaga gratuita na garagem e estacionamento gratuito na rua, mas não se confirma a disponibilidade de vaga para o segundo carro."
     ],
     "pendencias": [
-      "Somente eventual alteração da condição mínima permitiria reavaliar a elegibilidade; confirmar valor total caso a oferta passe a aceitar três noites.",
-      "Disponibilidade de vaga na rua para o segundo veículo não garantida."
+      "Confirmar disponibilidade e preço total, incluindo taxas obrigatórias, para oito hóspedes e três noites.",
+      "Confirmar como a estadia mínima de quatro dias se aplica às datas solicitadas.",
+      "Confirmar a solução de estacionamento para o segundo carro, considerando a vaga de garagem anunciada e o estacionamento gratuito na rua."
     ]
   },
   "preco_considerado": {
@@ -21,163 +155,32 @@
     "origem": "desconhecido",
     "provisorio": true
   },
-  "criterios": {
-    "localizacao_entorno": {
-      "nota": 8.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "O acesso praticamente direto à orla facilita retornos frequentes ao apartamento, com localização tranquila relatada. A conveniência da praia é excelente, mas não há informação específica sobre a proximidade de mercados e serviços essenciais.",
-      "pontos_positivos": [
-        "Beira-mar e acesso à praia",
-        "Entorno tranquilo segundo hóspedes"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Descrição e destaques: prédio junto à praia.",
-        "Galeria: vista da varanda para faixa de areia e orla.",
-        "Comentários recentes descrevem acesso quase pé na areia e tranquilidade."
-      ]
-    },
-    "acomodacao_descanso": {
-      "nota": 8,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "A distribuição de três quartos com camas fixas permite acomodar oito sem desmobilizar a sala. Ar-condicionado em todos os quartos e blackout favorecem descanso; dois quartos precisam abrigar três pessoas se utilizadas todas as camas.",
-      "pontos_positivos": [
-        "Três dormitórios climatizados",
-        "Três camas de casal e duas de solteiro",
-        "Cortinas blackout declaradas"
-      ],
-      "pontos_negativos": [
-        "Privacidade moderada nos dois dormitórios triplos",
-        "Necessário levar roupas de cama"
-      ],
-      "evidencias": [
-        "Descrição: ar-condicionado nos três quartos e ausência de enxoval.",
-        "Distribuição declarada: dois quartos com casal e solteiro, um com casal.",
-        "Galeria: camas, armários, cortinas e janelas nos dormitórios; relato de conforto em 2026-04."
-      ]
-    },
-    "infraestrutura_praticidade": {
-      "nota": 6.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "A cozinha e a lavanderia são bem equipadas para três dias, com dois banheiros completos. Em contrapartida, só existe uma vaga interna para dois carros, o apartamento fica no segundo piso e a água quente é listada como indisponível; isso merece confirmação antes de planejar os banhos.",
-      "pontos_positivos": [
-        "Cozinha com fogão, forno, geladeira e utensílios",
-        "Dois banheiros e máquina de lavar",
-        "Wi-Fi e acesso autônomo"
-      ],
-      "pontos_negativos": [
-        "Uma única vaga de garagem, segundo veículo na rua",
-        "Ausência de água quente anunciada; confirmar condições dos chuveiros",
-        "Necessidade de levar toalhas e itens básicos"
-      ],
-      "evidencias": [
-        "Comodidades: uma vaga gratuita, estacionamento na rua, lavadora e água quente indisponível.",
-        "Descrição: apartamento no segundo piso, sem roupa de cama ou banho.",
-        "Galeria: cozinha compacta, dois banheiros com box e lavanderia com lavadora.",
-        "Comentário sem data relata utensílios úteis e garagem espaçosa."
-      ]
-    },
-    "convivencia_lazer": {
-      "nota": 7,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "Sala e refeições compartilham um ambiente que se abre para varanda com vista marítima, favorecendo conversas e descanso. A área de churrasco coberta é útil, mas dividida com os outros quatro apartamentos, e varanda e sofás têm capacidade limitada para oito juntos.",
-      "pontos_positivos": [
-        "Vista para o mar na varanda privativa",
-        "Sala integrada à mesa e TV",
-        "Duas churrasqueiras cobertas disponíveis no prédio"
-      ],
-      "pontos_negativos": [
-        "Churrasqueiras compartilhadas com cinco unidades",
-        "Assentos de sala e varanda aparentemente insuficientes para oito simultaneamente"
-      ],
-      "evidencias": [
-        "Descrição especifica duas churrasqueiras de uso comum e ventilador de teto na sala.",
-        "Galeria: sala com sofá, mesa e cadeiras coloridas, varanda estreita e área comum coberta.",
-        "Comentário 2026-07 elogia vista e tranquilidade dos vizinhos."
-      ]
-    },
-    "conservacao_limpeza": {
-      "nota": 9,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "As imagens mostram instalação organizada e mobiliário de aspecto bem cuidado. A limpeza é corroborada de forma recorrente e específica por hóspedes recentes, incluindo menções a todos os cômodos e ao odor agradável.",
-      "pontos_positivos": [
-        "Relatos muito consistentes de limpeza e organização",
-        "Banheiros e áreas internas aparentemente bem conservados"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Galeria: revestimentos, camas, sala e cozinha com aspecto limpo e íntegro.",
-        "Comentários 2026-09, 2026-10 e 2026-11 destacam limpeza e organização; um relato menciona todos os cômodos."
-      ]
-    },
-    "confiabilidade_hospedagem": {
-      "nota": 9,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "A anfitriã apresenta histórico extenso com relatos reiterados de correspondência ao anúncio, respostas rápidas e flexibilidade. Compartilhamento, falta de enxoval e ausência de telas são informados explicitamente; a condição mínima de reserva aparece na captura.",
-      "pontos_positivos": [
-        "65 avaliações no anúncio",
-        "Transparência sobre espaços comuns e limites de uso",
-        "Comunicação e entrega reiteradamente elogiadas"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Descrição ressalva ausência de enxoval e telas, e uso coletivo das churrasqueiras.",
-        "Comentários 2026-11 e 2026-09 confirmam correspondência à descrição/fotos; relatam rapidez e flexibilidade no atendimento.",
-        "Texto complementar: Superhost, cinco anos de hospedagem e taxa de resposta 100%."
-      ]
-    }
-  },
-  "analise_visual": {
-    "galeria_analisada": true,
-    "ambientes_identificados": [
-      "Sala e jantar integrados",
-      "Cozinha",
-      "Três dormitórios",
-      "Dois banheiros",
-      "Varanda",
-      "Área de churrasco comum",
-      "Lavanderia",
-      "Vistas da orla"
-    ],
-    "observacoes": [
-      "Ambientes internos organizados, mesa junto à sala e varanda com vista marítima.",
-      "Dormitórios com camas fixas e armazenamento; banheiros com box.",
-      "Cozinha compacta com eletrodomésticos e lavanderia separada.",
-      "As fotos panorâmicas da praia contextualizam o entorno, não são área exclusiva."
-    ],
-    "limitacoes": [
-      "Mosaico estreito, com detalhes pequenos e algumas sobreposições da interface.",
-      "Não permite confirmar presença de elevador, funcionamento dos chuveiros ou condições de estacionamento na rua."
-    ]
-  },
   "parecer": {
-    "resumo": "Apartamento à beira-mar, confortável para dormir e com boa integração das áreas sociais, porém sujeito à condição de estadia mínima incompatível com o roteiro.",
-    "experiencia_esperada": "A experiência física seria de acesso fácil à praia, refeições no apartamento, vista do mar e churrasqueira coletiva, com convivência interna razoável e algumas concessões logísticas.",
+    "resumo": "Apartamento à beira-mar com três quartos, climatização declarada em todos eles, cozinha equipada e áreas de convivência com vista para o oceano. A experiência parece especialmente adequada a um grupo que prioriza praia e permanência no imóvel, com ressalvas operacionais a confirmar.",
+    "experiencia_esperada": "O grupo poderá alternar entre praia, sala e sacada com vista para o mar, além de usar a área coberta de churrasqueira compartilhada. Os quartos acomodam os oito em camas distribuídas por três ambientes. Para cozinhar, há equipamentos e utensílios anunciados; a falta de água quente e a necessidade de levar roupa de cama e banho devem ser consideradas. Não há confirmação de preço, disponibilidade nem de que a duração mínima aceite as três noites.",
     "principais_pontos_positivos": [
-      "Acesso imediato à praia",
-      "Três quartos climatizados e camas fixas",
-      "Vista da varanda",
-      "Limpeza e atendimento muito bem corroborados"
+      "Praia imediatamente junto ao prédio e vista para o mar da sacada e da sala.",
+      "Três quartos e cinco camas, com ar-condicionado anunciado em todos os quartos.",
+      "Cozinha equipada, lavanderia com máquina de lavar e dois banheiros.",
+      "Histórico de avaliações e relatos favoráveis sobre limpeza, comunicação e correspondência com o anúncio."
     ],
     "principais_pontos_negativos": [
-      "Apenas uma vaga de garagem",
-      "Área de churrasqueira compartilhada",
-      "Enxoval não fornecido e água quente listada como indisponível"
+      "O anúncio informa que não oferece roupa de cama nem toalhas de banho.",
+      "Água quente consta como não oferecida.",
+      "A churrasqueira é compartilhada entre cinco apartamentos; as fotos não confirmam oito lugares à mesa no apartamento."
     ],
     "diferenciais": [
-      "Vista marítima e praticidade nas idas à praia"
+      "A combinação de acesso imediato à praia, vista para o mar na área social e sacada privativa torna o próprio apartamento um lugar agradável para permanecer entre os passeios."
     ],
-    "divergencias": [],
+    "divergencias": [
+      "A captura informa estadia mínima de quatro dias, mas o período solicitado corresponde a três noites; a aplicabilidade precisa ser confirmada."
+    ],
     "pendencias": [
-      "Confirmar água quente dos chuveiros, acesso ao segundo piso, comércio próximo e possibilidade de segundo carro na rua.",
-      "Verificar eventual mudança do mínimo de quatro dias antes de tentar reservar."
+      "Confirmar disponibilidade, preço total com taxas e aceitação do período de três noites.",
+      "Confirmar estacionamento para o segundo carro.",
+      "Providenciar roupa de cama e toalhas de banho."
     ]
   },
+  "fluxo_avaliacao": "provisorio",
   "metodologia_version": "carnaval-2027-1.0.0"
 }

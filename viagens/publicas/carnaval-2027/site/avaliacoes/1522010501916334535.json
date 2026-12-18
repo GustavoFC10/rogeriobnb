@@ -2,178 +2,186 @@
   "airbnb_id": "1522010501916334535",
   "titulo": "Praia do Ervino SFS",
   "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Fachada e pátio externo",
+      "Quiosque coberto com churrasqueira",
+      "Cozinha e sala conjugadas",
+      "Quartos",
+      "Banheiros"
+    ],
+    "observacoes": [
+      "As imagens mostram um quiosque amplo e coberto, com churrasqueira de alvenaria, mesa e bancos, oferecendo um espaço coletivo separado da sala.",
+      "A cozinha integrada à sala exibe bancada, fogão, micro-ondas, geladeiras e mesa de refeições; há sofá, embora a capacidade total de assentos para oito não fique clara.",
+      "Os quartos fotografados têm camas convencionais, cortinas e aparência organizada; aparelhos de ar-condicionado são visíveis em alguns deles.",
+      "Os banheiros fotografados têm box, vaso e lavatório. O pátio de brita aparenta ser amplo, com espaço visualmente suficiente para os dois carros."
+    ],
+    "limitacoes": [
+      "As imagens não permitem avaliar conforto dos colchões, cobertura da climatização em todos os quartos nem a quantidade total de assentos à mesa.",
+      "O pátio parece amplo, mas as fotos não confirmam o número de vagas formalmente disponível.",
+      "As fotos não verificam a distância exata a mercados e serviços, nem as condições do trajeto completo até a praia."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [
+        "Descrição do anúncio: casa a 600 metros da praia.",
+        "Descrição do anúncio: supermercados, farmácias, pizzarias, sorveterias e lanchonetes nas proximidades.",
+        "Imagem da rua identifica a direção da praia e mostra trecho de via pavimentada com blocos.",
+        "Comentário de hóspede descreve o bairro como tranquilo."
+      ],
+      "pontos_positivos": [
+        "Praia a distância declarada de 600 metros, compatível com deslocamento a pé.",
+        "O anúncio indica serviços úteis nas proximidades, favorecendo a rotina sem depender sempre dos carros."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A distância anunciada favorece idas e voltas à praia, atividade central do grupo, e a descrição aponta comércio e serviços próximos. Os dois carros devem ser úteis sobretudo para passeios esporádicos; não há dados suficientes para afirmar conveniência de cada serviço ou condições de trânsito. O conjunto é bom, embora sem evidência de acesso excepcional.",
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Descrição do anúncio: quatro quartos, sendo uma suíte, e camas distribuídas entre eles; capacidade declarada de até 12 hóspedes.",
+        "Descrição do anúncio: todos os quartos têm ar-condicionado e há ventilador.",
+        "Imagens da galeria mostram camas convencionais em quartos separados, cortinas e ar-condicionado visível em alguns ambientes.",
+        "Descrição do anúncio informa que não são fornecidos travesseiros, roupas de cama, cobertores ou toalhas."
+      ],
+      "pontos_positivos": [
+        "Quatro quartos permitem distribuir os oito hóspedes sem transformar a sala em dormitório.",
+        "A climatização é declarada para todos os quartos, vantagem pertinente às noites de verão.",
+        "As camas fotografadas são convencionais, sem dependência anunciada de sofá-cama."
+      ],
+      "pontos_negativos": [
+        "O grupo precisa levar ou providenciar travesseiros, roupas de cama e cobertores, pois esses itens não são fornecidos."
+      ],
+      "justificativa": "A quantidade de quartos e a distribuição de camas anunciada são adequadas para oito pessoas, e a climatização declarada favorece o descanso. A falta de roupa de cama, travesseiros e cobertores exige planejamento e transporte desses itens, mas não torna a acomodação inadequada. O conforto dos colchões não pode ser inferido pelas fotos.",
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Descrição do anúncio: três banheiros completos.",
+        "Descrição do anúncio lista fogão, forno, geladeira com freezer, freezer adicional, chaleira elétrica, air fryer, liquidificador, louças e panelas.",
+        "Imagens da cozinha mostram bancada de trabalho, fogão, micro-ondas, geladeiras e mesa junto à sala.",
+        "Comentário de hóspede relata falta de alguns utensílios, como talheres, facas de churrasco e espetos, e informa que o freezer vertical não funcionou durante a estadia.",
+        "Descrição e imagens mostram pátio externo amplo; o anúncio declara estacionamento dentro do pátio."
+      ],
+      "pontos_positivos": [
+        "Três banheiros oferecem boa capacidade para organizar os banhos de oito pessoas.",
+        "A cozinha aparenta ter bancada e equipamentos suficientes para preparar refeições para o grupo.",
+        "O pátio amplo aparenta permitir acomodar os dois carros, embora o número de vagas não esteja especificado."
+      ],
+      "pontos_negativos": [
+        "Relato de hóspede aponta falta de alguns utensílios de cozinha e falha no freezer vertical, limitando parte do apoio anunciado."
+      ],
+      "justificativa": "A cozinha tem estrutura ampla e equipamentos variados, e três banheiros tornam a rotina de higiene mais prática para oito pessoas. Há, contudo, um relato concreto de utensílios insuficientes e de freezer que não funcionou, relevante para quem pretende cozinhar e armazenar alimentos. O pátio parece suficiente para os dois carros, mas essa capacidade não é formalmente confirmada.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Imagens da galeria mostram quiosque coberto, aberto para o pátio, com churrasqueira de alvenaria, mesa e bancos.",
+        "Descrição do anúncio lista churrasqueira, grelha, espetos e tábua de carne; também menciona mesa plástica com cadeiras.",
+        "Imagens mostram sala e cozinha conjugadas, com sofá e mesa de refeições.",
+        "Comentário de hóspede relata que o quiosque foi essencial para a estadia e que pode molhar um pouco em dias de chuva com vento."
+      ],
+      "pontos_positivos": [
+        "Quiosque coberto e separado da sala cria um espaço amplo para refeições, conversa e churrasqueira.",
+        "A sala integrada à cozinha oferece uma alternativa interna de convivência.",
+        "O uso exclusivo da casa e de suas dependências é declarado no anúncio."
+      ],
+      "pontos_negativos": [
+        "O quiosque pode receber chuva com vento, segundo relato de hóspede, reduzindo parcialmente o conforto externo nessas condições."
+      ],
+      "justificativa": "O quiosque é o diferencial visual mais relevante: a cobertura, os bancos e a churrasqueira permitem que o grupo cozinhe e permaneça junto em uma área externa protegida, enquanto a sala integrada oferece alternativa em caso de chuva. O relato indica que vento forte pode levar água para dentro, mas não elimina a utilidade do espaço. O total de lugares à mesa não está confirmado.",
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Imagens da galeria mostram pisos, paredes, revestimentos e louças aparentando estar em bom estado, sem sinais evidentes de dano ou sujeira.",
+        "O anúncio descreve a casa como nova.",
+        "Os três comentários capturados têm nota máxima; não relatam problemas de limpeza ou conservação."
+      ],
+      "pontos_positivos": [
+        "Conservação aparente satisfatória nos quartos, cozinha, banheiros e quiosque.",
+        "Comentários capturados são favoráveis e não apontam problemas de limpeza."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "As imagens mostram ambientes organizados e acabamentos sem sinais evidentes de desgaste relevante, e os comentários disponíveis não relatam falhas de limpeza. As fotos não garantem as condições da próxima estadia, mas, em conjunto com os relatos, sustentam uma avaliação favorável de conservação e higiene.",
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "Descrição e imagens são coerentes quanto aos quartos, cozinha, pátio e quiosque; a capacidade de até 12 hóspedes é declarada no anúncio.",
+        "Três comentários capturados são positivos; um hóspede de grupo de 11 pessoas relata que a casa atendeu bem ao grupo.",
+        "Comentário de hóspede elogia a anfitriã por responder rapidamente e ajudar diante de imprevistos.",
+        "O mesmo comentário relata que o freezer vertical não funcionou; também descreve falta de água e energia durante período de alta demanda na cidade.",
+        "O anúncio informa check-in após as 13h e checkout antes das 14h."
+      ],
+      "pontos_positivos": [
+        "Relatos favoráveis sobre a estadia e sobre a comunicação da anfitriã.",
+        "A experiência relatada por um grupo de 11 hóspedes dá evidência de que a casa foi utilizável para grupos maiores."
+      ],
+      "pontos_negativos": [
+        "Um hóspede relata falha do freezer vertical, equipamento anunciado como disponível."
+      ],
+      "justificativa": "O anúncio corresponde, em linhas gerais, aos ambientes mostrados e há relatos favoráveis de atendimento e adequação para grupo numeroso. A falha relatada no freezer é uma divergência concreta de entrega, embora pontual; já as interrupções de água e energia foram atribuídas pelo hóspede à alta demanda na cidade, e não a uma falha específica do anfitrião. O histórico disponível é curto, mas não é usado por si só como evidência negativa.",
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false
+    }
+  },
   "elegibilidade": {
-    "status": "elegivel_na_captura",
+    "status": "potencialmente_elegivel",
     "motivos": [
-      "Oferta exibida na captura: 8 hóspedes, 06/02 a 09/02/2027, total de R$ 2550.00; dentro do teto de R$ 3.600. Sem acréscimo obrigatório de valor conhecido.",
-      "Casa inteira, capacidade anunciada 12.",
-      "Estacionamento interno gratuito em pátio britado amplo; dois carros parecem viáveis.",
-      "Check-in após 13h, checkout até 14h. Cancelamento gratuito antes de 05/02."
+      "A oferta capturada é para 06/02/2027 a 09/02/2027, oito hóspedes e três noites, com total anunciado de R$ 2.550, inferior ao teto de R$ 3.600.",
+      "O anúncio declara capacidade de até 12 hóspedes e estacionamento dentro do pátio; a casa é anunciada como de uso exclusivo.",
+      "Check-in após as 13h e checkout antes das 14h são compatíveis com as datas indicadas."
     ],
     "pendencias": [
-      "Confirmar duas vagas simultâneas."
+      "A captura não esclarece se o total de R$ 2.550 inclui todas as taxas obrigatórias; confirmar o valor final antes da reserva.",
+      "O número de vagas não é informado, embora o pátio pareça amplo nas imagens."
     ]
   },
   "preco_considerado": {
     "total_brl": 2550,
     "por_pessoa_brl": 318.75,
-    "origem": "anuncio_capturado",
-    "provisorio": false
-  },
-  "criterios": {
-    "localizacao_entorno": {
-      "nota": 7.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A praia a cerca de 600 m é acessível a pé em princípio, e o anúncio aponta comércio e alimentação nas proximidades. Hóspedes corroboram a tranquilidade do bairro; não há descrição detalhada da rota ou distância aos serviços.",
-      "pontos_positivos": [
-        "Praia a 600 m declarados",
-        "Supermercados, farmácias e alimentação próximos segundo anúncio",
-        "Bairro tranquilo segundo hóspedes"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Descrição: 600 metros da praia e serviços próximos.",
-        "Comentários de janeiro e fevereiro de 2026: tranquilidade do entorno.",
-        "Galeria: foto da via com indicação de 600 m até a praia."
-      ]
-    },
-    "acomodacao_descanso": {
-      "nota": 8.5,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "Quatro quartos com sete camas declaradas, climatização em todos os dormitórios e alternativas de distribuição acomodam oito sem improvisos relevantes. As fotos mostram quartos relativamente simples, com camas permanentes e janelas. Há necessidade explícita de levar enxoval.",
-      "pontos_positivos": [
-        "Quatro quartos com ar-condicionado, uma suíte",
-        "Cinco camas de casal e duas de solteiro declaradas",
-        "Colchões extras disponíveis como opção"
-      ],
-      "pontos_negativos": [
-        "Não fornece travesseiros, roupa de cama ou cobertores"
-      ],
-      "evidencias": [
-        "Descrição detalhada: suíte e quarto 3 com casal e solteiro, quarto 2 com casal, quarto 4 com dois casais.",
-        "Galeria: quatro dormitórios com camas permanentes e janelas.",
-        "Comentário de janeiro de 2026: grupo de 11 bem atendido."
-      ]
-    },
-    "infraestrutura_praticidade": {
-      "nota": 6.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Três banheiros, cozinha equipada, pátio amplo e espaço de serviço formam boa base. Contudo, um grupo de 11 relatou utensílios insuficientes, freezer inoperante e interrupções de água e energia atribuídas à alta demanda local. A estrutura continua funcional, mas esses pontos são importantes para oito pessoas que cozinham.",
-      "pontos_positivos": [
-        "Três banheiros completos",
-        "Geladeiras e freezer declarados, fogão e forno",
-        "Pátio britado amplo para estacionamento, tanque e varal"
-      ],
-      "pontos_negativos": [
-        "Freezer vertical não funcionou durante estadia relatada",
-        "Escassez relatada de talheres, facas e espetos",
-        "Interrupções de água e energia em uma estadia de alta temporada; água quente listada como não oferecida",
-        "Não há máquina de lavar"
-      ],
-      "evidencias": [
-        "Descrição: cozinha equipada e estacionamento interno sem máquina de lavar.",
-        "Galeria: cozinha integrada, banheiros e pátio amplo.",
-        "Comentário de janeiro de 2026 de grupo de 11: falta de água e energia, freezer e utensílios."
-      ]
-    },
-    "convivencia_lazer": {
-      "nota": 8.5,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "O quiosque amplo, coberto e privativo, com mesa comprida, bancos e churrasqueira de alvenaria, é uma estrutura efetivamente útil para reunir oito. A sala conjugada complementa a permanência, embora a principal vantagem externa sofra com chuva acompanhada de vento.",
-      "pontos_positivos": [
-        "Quiosque espaçoso com churrasqueira e bancos coletivos",
-        "Casa e dependências exclusivas",
-        "Área interna integrada com TV"
-      ],
-      "pontos_negativos": [
-        "Chuva com vento molha parte do quiosque, conforme relato"
-      ],
-      "evidencias": [
-        "Galeria: grande quiosque aberto lateralmente, churrasqueira, mesa longa e bancos.",
-        "Descrição: mesa e bancos, mesas e cadeiras adicionais.",
-        "Comentário de janeiro de 2026: quiosque essencial à estadia e entrada de chuva com vento."
-      ]
-    },
-    "conservacao_limpeza": {
-      "nota": 7.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Quartos, banheiros e quiosque parecem bem conservados, com acabamentos simples e superfícies organizadas. A avaliação de limpeza na plataforma é favorável, mas os comentários pouco descrevem higiene em detalhes. O problema do freezer foi considerado pela sua consequência operacional.",
-      "pontos_positivos": [
-        "Aspecto cuidado dos ambientes e revestimentos",
-        "Avaliações favoráveis de limpeza"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Galeria: roupa de cama arrumada nas fotos, banheiros revestidos e quiosque aparentemente íntegro.",
-        "Texto complementar: três avaliações e avaliação favorável de limpeza."
-      ]
-    },
-    "confiabilidade_hospedagem": {
-      "nota": 7.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A descrição é detalhada sobre distribuição, exclusividade e itens não fornecidos. Os relatos corroboram o uso por grupo maior e destacam atendimento rápido diante de imprevistos; o relato de freezer inoperante e utensílios insuficientes limita a segurança de entrega integral dos equipamentos, sem indicar recorrência.",
-      "pontos_positivos": [
-        "Transparência sobre enxoval e lavanderia",
-        "Atendimento prestativo relatado",
-        "Uso por 11 hóspedes corroborado"
-      ],
-      "pontos_negativos": [
-        "Equipamento anunciado indisponível em uma estadia; não há confirmação de reparo"
-      ],
-      "evidencias": [
-        "Descrição: lista de equipamentos, roupas de cama não fornecidas, uso exclusivo.",
-        "Comentário de janeiro de 2026: anfitriã rápida e atenciosa, freezer anunciado não funcionou."
-      ]
-    }
-  },
-  "analise_visual": {
-    "galeria_analisada": true,
-    "ambientes_identificados": [
-      "Sala e cozinha conjugadas",
-      "Quatro quartos",
-      "Três banheiros",
-      "Quiosque com churrasqueira",
-      "Pátio britado e estacionamento",
-      "Área externa"
-    ],
-    "observacoes": [
-      "O quiosque tem mesa comprida e bancos com espaço de circulação, permitindo reunião coletiva.",
-      "O pátio cercado e britado ocupa área substancial.",
-      "Quartos simples com camas permanentes; banheiros com áreas de banho revestidas."
-    ],
-    "limitacoes": [
-      "Captura não permite verificar todos os utensílios, estado funcional dos aparelhos ou lotação exata das vagas.",
-      "Foto de acesso à praia não é instalação interna."
-    ]
+    "origem": "texto_complementar",
+    "provisorio": true
   },
   "parecer": {
-    "resumo": "Casa adequada à permanência coletiva, com destaque para o quiosque e a disponibilidade de dormitórios.",
-    "experiencia_esperada": "Oito pessoas podem aproveitar o ambiente externo para refeições e conversas, com boa divisão dos quartos; a rotina de cozinha exige confirmar equipamentos e condições de abastecimento.",
+    "resumo": "Casa inteira com quatro quartos, três banheiros e um quiosque coberto que favorece a convivência do grupo. A estrutura parece adequada para combinar praia, descanso e permanência no imóvel.",
+    "experiencia_esperada": "Os oito hóspedes devem conseguir distribuir-se pelos quartos e usar a cozinha e os três banheiros com boa praticidade. O quiosque tende a ser o principal ponto de encontro para refeições e conversa; a proximidade anunciada da praia favorece idas a pé. Será necessário levar roupa de cama, travesseiros e cobertores, e convém confirmar a situação dos utensílios e do freezer.",
     "principais_pontos_positivos": [
-      "Quiosque amplo de uso exclusivo",
-      "Quatro quartos climatizados e três banheiros",
-      "Praia e serviços nas proximidades"
+      "Quatro quartos e climatização declarada em todos eles.",
+      "Três banheiros completos.",
+      "Quiosque coberto com churrasqueira e espaço para convivência.",
+      "Praia anunciada a 600 metros e serviços descritos como próximos."
     ],
     "principais_pontos_negativos": [
-      "Levar enxoval completo",
-      "Histórico pontual de falta de água/energia e freezer inoperante",
-      "Chuva lateral no quiosque"
+      "Não são fornecidos travesseiros, roupas de cama, cobertores ou toalhas.",
+      "Há relato de utensílios insuficientes e de freezer vertical que não funcionou.",
+      "O quiosque pode molhar com chuva acompanhada de vento."
     ],
     "diferenciais": [
-      "Área de churrasco coberta comprovadamente utilizada por grupo de 11"
+      "Quiosque coberto, amplo e separado da sala, oferecendo um espaço coletivo funcional para refeições e lazer."
     ],
     "divergencias": [
-      "Cabeçalho e descrição informam 12 hóspedes; campo normalizado registra oito consultados, sem impedimento para o grupo."
+      "Um comentário relata falha do freezer vertical, embora o equipamento esteja anunciado como disponível."
     ],
     "pendencias": [
-      "Confirmar freezer, utensílios para oito, água quente, fornecimento de água/energia e vagas para dois carros."
+      "Confirmar se o total anunciado inclui todas as taxas obrigatórias.",
+      "Confirmar a quantidade de vagas para os dois carros e as condições atuais do freezer."
     ]
   },
+  "fluxo_avaliacao": "provisorio",
   "metodologia_version": "carnaval-2027-1.0.0"
 }

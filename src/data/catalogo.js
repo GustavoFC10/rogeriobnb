@@ -95,6 +95,40 @@ export function quantile(values, percentile) {
   return ordered[lower] + (ordered[Math.ceil(index)] - ordered[lower]) * (index - lower);
 }
 
+export const savingsThreshold = 0.25;
+
+// Uma única referência para toda a viagem, independente dos filtros e da paginação.
+export function tripBadgeLimits(listings, settings) {
+  const reference = settings?.tetoTotal * settings?.ajustePreco?.r0;
+  const scores = listings.filter(hasQualityScore).map(absoluteScoreOf);
+  const p95 = quantile(scores, 0.95);
+  return {
+    // As notas do catálogo têm duas casas. Mostre o primeiro centésimo que atende ao corte.
+    luxury: p95 == null ? null : Math.ceil(p95 * 100 - 1e-8) / 100,
+    reference: Number.isFinite(reference) && reference > 0 ? Math.round(reference * 100) / 100 : null,
+  };
+}
+
+function hasQualityScore(listing) {
+  return listing.evaluation?.classification?.qualidade_classificavel !== false && Number.isFinite(absoluteScoreOf(listing));
+}
+
+export function isLuxury(listing) {
+  const limit = listing.badgeLimits?.luxury;
+  if (!Number.isFinite(limit) || !hasQualityScore(listing) || absoluteScoreOf(listing) < limit) return false;
+  if (listing.amenities?.piscina !== true || listing.amenities?.ar_condicionado !== true) return false;
+  const scores = listing.evaluation.scores ?? {};
+  const physical = [scores.infraestrutura_praticidade, scores.convivencia_lazer,
+    scores.acomodacao_descanso, scores.conservacao_limpeza];
+  return physical.every(score => Number.isFinite(score) && score >= 8) && physical.some(score => score >= 9);
+}
+
+export function isEconomical({ price, badgeLimits }) {
+  const reference = badgeLimits?.reference;
+  return Number.isFinite(reference) && Number.isFinite(price) && price > 0
+    && Math.round(price * 100) <= Math.round(reference * 100) * (1 - savingsThreshold);
+}
+
 export function sortByCostBenefit(left, right) {
   return (costBenefitOf(right) ?? -1) - (costBenefitOf(left) ?? -1)
     || (absoluteScoreOf(right) ?? -1) - (absoluteScoreOf(left) ?? -1)

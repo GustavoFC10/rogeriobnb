@@ -2,171 +2,188 @@
   "airbnb_id": "1370277024893536645",
   "titulo": "Casa entre a Lagoa e o Mar",
   "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Exterior e acesso da casa",
+      "Sala de estar",
+      "Cozinha e área interna de refeições",
+      "Área coberta de jantar e convivência",
+      "Quartos",
+      "Três banheiros",
+      "Área de serviço",
+      "Entorno e praia"
+    ],
+    "observacoes": [
+      "As fotos mostram casa térrea com varanda coberta ampla; mesa e cadeiras externas, além de redes, oferecem opções de convivência protegidas do sol.",
+      "A sala interna tem televisão e sofá, mas aparenta oferecer menos assentos de descanso do que a área externa.",
+      "A cozinha tem bancada, armários, fogão e geladeira visíveis; a mesa interna também oferece espaço para refeições.",
+      "Os quartos exibem camas convencionais e portas, com cortinas nas janelas; há aparelho de ar-condicionado visível em quarto.",
+      "Os banheiros parecem funcionais, com box, vaso e lavatório. A área de serviço abriga máquina de lavar.",
+      "O terreno de acesso é de brita e as imagens mostram veículos estacionados no local; não indicam formalmente a quantidade de vagas."
+    ],
+    "limitacoes": [
+      "As fotografias permitem avaliar apenas a conservação aparente, não a limpeza na data da estadia nem áreas não retratadas.",
+      "Não é possível confirmar pelas imagens a capacidade oficial de estacionamento ou o número total de assentos disponíveis."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [
+        "Descrição do anúncio: casa na Boca da Barra, a 50 metros do rio, com mar e praia nas proximidades.",
+        "Destaques do anúncio: Praia Barra do Sul descrita como bem ao lado; rio e mar próximos.",
+        "Comentários capturados: hóspedes relatam proximidade da praia e de lojas e sorveterias.",
+        "Imagem do entorno: mostra ocupação junto à faixa costeira e proximidade de água; não permite medir percursos exatos."
+      ],
+      "pontos_positivos": [
+        "Praia, rio e mar próximos favorecem idas e voltas ao imóvel durante o dia.",
+        "Relatos de lojas e sorveterias nas proximidades sugerem acesso a conveniências sem depender sempre dos carros."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A localização descrita e corroborada pelos comentários é particularmente conveniente para a rotina de praia e para passeios ligados ao rio e ao mar. Há também relato de comércio próximo. Sem endereço preciso ou distâncias verificadas para serviços mais amplos, a avaliação se limita a essas evidências favoráveis.",
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Texto do anúncio: imóvel inteiro com quatro quartos; distribuição declarada de camas inclui camas de casal e uma cama de solteiro.",
+        "Texto complementar: anúncio apresenta capacidade de 14 hóspedes; a busca consultada foi para oito.",
+        "Imagens da galeria: quartos com camas convencionais, portas e cortinas; há aparelho de ar-condicionado visível em um quarto.",
+        "Comentário de hóspede: relata que o ar-condicionado gela bem."
+      ],
+      "pontos_positivos": [
+        "Quatro quartos e várias camas permitem distribuir os oito hóspedes sem transformar a sala em dormitório.",
+        "As imagens mostram quartos separados por portas, favorecendo privacidade.",
+        "Há relato favorável sobre o funcionamento do ar-condicionado."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A configuração anunciada oferece ampla disponibilidade de camas em quatro quartos, e as fotos mostram dormitórios separados com camas convencionais. O ar-condicionado é mencionado no anúncio e um hóspede afirma que gela bem, embora não se especifique sua cobertura pela casa. Não há relato de desconforto térmico ou de sono. As evidências sustentam acomodação funcional, sem comprovar conforto excepcional dos colchões.",
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Descrição do anúncio: cozinha com utensílios e máquina de lavar disponíveis.",
+        "Imagens da galeria: mostram fogão, geladeira, armários, bancada e máquina de lavar.",
+        "Texto do anúncio: três banheiros; comentário de hóspede relata que a quantidade facilitou os banhos.",
+        "Comodidades anunciadas: Wi-Fi e estacionamento gratuito no local.",
+        "Texto complementar e comodidades: água quente consta como indisponível.",
+        "Imagens do exterior: mostram área de brita com veículos estacionados, sem indicação da capacidade oficial."
+      ],
+      "pontos_positivos": [
+        "Cozinha equipada conforme o anúncio e com os principais equipamentos visíveis para preparar refeições.",
+        "Três banheiros favorecem a organização dos banhos de oito pessoas.",
+        "Máquina de lavar, Wi-Fi e estacionamento gratuito apoiam a rotina."
+      ],
+      "pontos_negativos": [
+        "O anúncio informa que não há água quente, uma limitação concreta no uso dos chuveiros, embora de impacto moderado no verão."
+      ],
+      "justificativa": "A cozinha parece utilizável para preparo de refeições e o anúncio declara utensílios; três banheiros também são uma vantagem logística para o grupo, corroborada por comentário. Máquina de lavar, Wi-Fi e estacionamento gratuito completam a estrutura. A ausência declarada de água quente reduz o conforto dos banhos, mas não compromete a funcionalidade geral. A quantidade oficial de vagas não está especificada.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Destaques e descrição do anúncio: área de jantar ao ar livre e churrasqueira.",
+        "Imagens da galeria: varanda coberta ampla com mesa e cadeiras; redes aparecem na área externa.",
+        "Imagens da galeria: sala interna com sofá e televisão; cozinha e área interna de refeições conectadas.",
+        "Comentário de hóspede descreve a casa como aconchegante e com espaço ótimo."
+      ],
+      "pontos_positivos": [
+        "A varanda coberta, com mesa e churrasqueira, oferece um espaço coletivo protegido para refeições e convivência.",
+        "As redes e a proximidade da praia ampliam as opções de descanso e lazer.",
+        "Sala com televisão oferece alternativa interna para momentos de descanso."
+      ],
+      "pontos_negativos": [
+        "A sala interna aparenta ter menos assentos de descanso do que o necessário para reunir confortavelmente os oito ao mesmo tempo; a área externa funciona como alternativa quando o tempo permite."
+      ],
+      "justificativa": "A varanda coberta é o principal diferencial para permanecer no imóvel: reúne mesa, cadeiras e churrasqueira em um espaço protegido, com redes para descanso. A sala com televisão oferece alternativa interna, mas as imagens mostram assentos mais limitados para oito pessoas relaxarem juntas. A combinação de áreas externas e internas permite boa convivência, sem evidência de lazer extraordinário.",
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Imagens da galeria: revestimentos, paredes, banheiros e mobiliário parecem funcionais, sem sinais evidentes de dano grave.",
+        "Imagens da galeria: há itens sobre bancadas e alguns móveis e acabamentos de aspecto simples.",
+        "Texto complementar: nota capturada de 5,0 para limpeza; três avaliações totais, todas com cinco estrelas.",
+        "Comentários capturados: avaliações positivas descrevem a casa como boa e aconchegante, sem relatos de sujeira ou manutenção."
+      ],
+      "pontos_positivos": [
+        "As fotos não mostram problemas evidentes de conservação que comprometam o uso.",
+        "A avaliação de limpeza capturada é máxima e não há reclamações de higiene nos comentários disponíveis."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A aparência é simples, mas os ambientes e instalações retratados parecem utilizáveis e sem sinais claros de dano ou deterioração importante. A nota de limpeza capturada e os comentários disponíveis são favoráveis. A amostra é pequena e as imagens não comprovam as condições de higiene da próxima estadia, portanto a conclusão é positiva, mas não excepcional.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "Texto complementar: três avaliações, todas com cinco estrelas; avaliações capturadas elogiam a casa e sua correspondência com o anúncio.",
+        "Texto complementar: notas capturadas de cinco para limpeza, exatidão, check-in, comunicação e localização.",
+        "Informações do anfitrião: dois anos hospedando, taxa de resposta de 100% e resposta em poucas horas.",
+        "Regras e reserva: check-in flexível; reserva sujeita à confirmação do anfitrião em até 24 horas."
+      ],
+      "pontos_positivos": [
+        "Comentários disponíveis são favoráveis e incluem relato de que a casa corresponde ao anúncio.",
+        "O anfitrião informa taxa de resposta de 100% e resposta em poucas horas."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "As informações do anúncio são coerentes com os ambientes mostrados, e os comentários disponíveis relatam experiências favoráveis, inclusive quanto à correspondência entre casa e anúncio. O anfitrião declara resposta rápida. O histórico capturado é curto, o que limita a força da conclusão, sem constituir evidência de falha de entrega. A reserva depende de confirmação do anfitrião.",
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true
+    }
+  },
   "elegibilidade": {
-    "status": "elegivel_na_captura",
+    "status": "potencialmente_elegivel",
     "motivos": [
-      "Oferta exibida na captura: 8 hóspedes, 06/02 a 09/02/2027, total de R$ 2333.00; dentro do teto de R$ 3.600. Sem acréscimo obrigatório de valor conhecido.",
-      "Cabeçalho: 14 hóspedes; casa inteira.",
-      "Estacionamento gratuito no local; pátio visível.",
-      "Check-in flexível, checkout até 10h; pedido de reserva sujeito a confirmação do anfitrião em 24h. Cancelamento gratuito antes de 05/02."
+      "A captura mostra oferta para 06/02/2027 a 09/02/2027, para oito hóspedes, com total anunciado de R$ 2.333, abaixo do teto de R$ 3.600.",
+      "O texto complementar anuncia capacidade de 14 hóspedes, suficiente para o grupo.",
+      "O anúncio informa que a reserva depende de confirmação do anfitrião em até 24 horas.",
+      "A captura não esclarece se todas as taxas obrigatórias estão incluídas no total."
     ],
     "pendencias": [
-      "Confirmar duas vagas simultâneas e aprovação do pedido de reserva."
+      "Confirmar a aceitação da reserva para as datas, pois o anúncio exige confirmação do anfitrião.",
+      "Confirmar se o total de R$ 2.333 inclui todas as taxas obrigatórias.",
+      "Confirmar a disponibilidade de estacionamento para os dois carros; o anúncio informa estacionamento gratuito, mas não especifica o número de vagas."
     ]
   },
   "preco_considerado": {
     "total_brl": 2333,
     "por_pessoa_brl": 291.63,
     "origem": "anuncio_capturado",
-    "provisorio": false
-  },
-  "criterios": {
-    "localizacao_entorno": {
-      "nota": 8.5,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "A proximidade descrita de rio e mar, com serviços próximos confirmados por hóspedes, torna natural alternar praia, descanso e pequenas compras sem depender sempre dos carros. A distância de 50 m é explicitamente do rio; a do mar não está quantificada.",
-      "pontos_positivos": [
-        "Praia, rio e comércio próximos",
-        "Possibilidade de pesca e esportes na região"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Descrição: Boca da Barra, 50 m do rio e proximidade do mar.",
-        "Comentários de setembro e janeiro de 2026: praia muito próxima, lojas e sorveterias por perto."
-      ]
-    },
-    "acomodacao_descanso": {
-      "nota": 8,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Quatro dormitórios e oito camas permitem distribuir os oito com folga de lugares, sem transformar a sala em dormitório. As fotos revelam quartos simples, alguns com duas camas e circulação reduzida; há relato favorável sobre climatização, embora sua cobertura exata não esteja informada.",
-      "pontos_positivos": [
-        "Sete camas de casal e uma de solteiro em quatro quartos",
-        "Ar-condicionado elogiado por hóspede"
-      ],
-      "pontos_negativos": [
-        "Alguns dormitórios ficam bastante preenchidos pelas camas"
-      ],
-      "evidencias": [
-        "Capacidade: distribuição detalhada por quatro quartos.",
-        "Galeria: camas com roupa visível, janelas e cortinas em diferentes quartos.",
-        "Comentário de janeiro de 2026: ar-condicionado gela bem."
-      ]
-    },
-    "infraestrutura_praticidade": {
-      "nota": 7.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Três banheiros e cozinha independente, com boa oferta de refrigeração visível e utensílios confirmados, favorecem a rotina. A área de serviço e estacionamento ajudam a logística, mas a disponibilidade de água quente é explicitamente não oferecida na lista e precisa ser esclarecida.",
-      "pontos_positivos": [
-        "Três banheiros completos",
-        "Cozinha com bancada e eletrodomésticos; máquina de lavar",
-        "Estacionamento gratuito no local, pátio visível"
-      ],
-      "pontos_negativos": [
-        "Água quente consta como não oferecida; eventual banho frio reduz praticidade"
-      ],
-      "evidencias": [
-        "Galeria: cozinha com geladeiras, três banheiros e área de serviço.",
-        "Descrição: utensílios de cozinha e máquina de lavar.",
-        "Comentário de janeiro de 2026: utensílios suficientes e banheiros facilitaram os banhos.",
-        "Comodidades: água quente e itens básicos não oferecidos."
-      ]
-    },
-    "convivencia_lazer": {
-      "nota": 6.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A casa permite refeições e lazer em ambientes separados, com sala, TV e área externa coberta. A mobília da sala e as mesas de jantar não mostram lugares confortáveis simultâneos para oito, embora a variedade de ambientes permita organizar o grupo.",
-      "pontos_positivos": [
-        "Sala independente com TV",
-        "Área de jantar interna, varanda e churrasqueira declarada",
-        "Equipamentos de praia relatados"
-      ],
-      "pontos_negativos": [
-        "Assentos coletivos internos aparentemente limitados para oito"
-      ],
-      "evidencias": [
-        "Galeria: sofá, TV, mesas com cadeiras, varanda frontal e área adicional coberta.",
-        "Comodidades: churrasqueira e área de jantar externa.",
-        "Comentário de janeiro de 2026: guarda-sol, cadeiras, carrinho de praia e TV a cabo."
-      ]
-    },
-    "conservacao_limpeza": {
-      "nota": 7,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Revestimentos, banheiros e mobiliário simples parecem funcionais e cuidados, sem sinais evidentes de problemas graves na resolução disponível. O histórico é favorável à experiência, mas pouco específico quanto à limpeza.",
-      "pontos_positivos": [
-        "Conservação aparente satisfatória",
-        "Ambientes fotografados organizados"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Galeria: pisos e paredes aparentemente íntegros, banheiros revestidos e camas arrumadas.",
-        "Três relatos positivos sem queixas de conservação."
-      ]
-    },
-    "confiabilidade_hospedagem": {
-      "nota": 7.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "O anúncio é coerente com a estrutura fotografada e os relatos confirmam a entrega, o equipamento e a recepção. O histórico específico ainda é curto, mas não há sinal concreto de descumprimento.",
-      "pontos_positivos": [
-        "Relatos de correspondência ao anúncio e boa recepção",
-        "Taxa de resposta informada de 100%"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Comentário de setembro de 2026: casa como no anúncio.",
-        "Comentário de janeiro de 2026: ótima recepção e equipamentos disponíveis.",
-        "Texto complementar: três avaliações, pedido de reserva em até 24 h."
-      ]
-    }
-  },
-  "analise_visual": {
-    "galeria_analisada": true,
-    "ambientes_identificados": [
-      "Sala de estar",
-      "Cozinha",
-      "Área de jantar",
-      "Quatro quartos",
-      "Três banheiros",
-      "Varanda e pátio",
-      "Área de serviço"
-    ],
-    "observacoes": [
-      "Quartos bastante ocupados pelas camas, mas todos os lugares de dormir estão nos dormitórios declarados.",
-      "Cozinha separada, sala e mesas independentes; varanda frontal e espaço de estacionamento em brita.",
-      "Fotos de praia e vistas gerais são externas à hospedagem."
-    ],
-    "limitacoes": [
-      "Captura vertical de resolução limitada; cobertura do ar-condicionado e capacidade exata das mesas não verificáveis.",
-      "Número de vagas e detalhes da churrasqueira não são inequívocos nas fotos."
-    ]
+    "provisorio": true
   },
   "parecer": {
-    "resumo": "Casa ampla e funcional, especialmente conveniente para alternar praia e descanso.",
-    "experiencia_esperada": "Oito amigos podem distribuir-se pelos quartos sem improvisar dormitórios, cozinhar e aproveitar a varanda; a reunião interna dos oito pode exigir rearranjo dos assentos.",
+    "resumo": "Casa inteira com quatro quartos, três banheiros e áreas externas cobertas, em localização favorável para aproveitar praia, rio e mar. A estrutura atende bem a uma estadia de oito pessoas, com ressalvas quanto à ausência de água quente e à confirmação da reserva.",
+    "experiencia_esperada": "O grupo tende a ter acesso conveniente à praia e a espaços práticos para cozinhar, fazer refeições ao ar livre e descansar. Os quatro quartos evitam improvisar dormitórios na sala; a varanda coberta deve concentrar boa parte da convivência. A sala interna parece oferecer menos assentos para oito, e a ausência declarada de água quente reduz o conforto dos banhos.",
     "principais_pontos_positivos": [
-      "Quatro quartos e três banheiros",
-      "Acesso conveniente a praia, rio e serviços",
-      "Cozinha corroborada por hóspedes"
+      "Praia, rio e mar próximos, com relatos de comércio nas proximidades.",
+      "Quatro quartos, diversas camas e três banheiros.",
+      "Cozinha equipada, máquina de lavar e Wi-Fi anunciados.",
+      "Varanda coberta com mesa, churrasqueira e redes."
     ],
     "principais_pontos_negativos": [
-      "Sala e mesas com capacidade coletiva pouco clara",
-      "Água quente não oferecida na lista"
+      "Água quente consta como indisponível.",
+      "A sala interna aparenta ter assentos limitados para reunir os oito confortavelmente."
     ],
     "diferenciais": [
-      "Flexibilidade de distribuição das camas; possibilidade de aproveitar rio e mar na mesma estadia"
+      "Varanda coberta que combina área de refeições, churrasqueira e redes para convivência e descanso.",
+      "Proximidade declarada de rio e mar, ampliando as opções de praia e atividades ao ar livre."
     ],
-    "divergencias": [
-      "Capacidade normalizada de oito corresponde à consulta; cabeçalho do anúncio informa 14 hóspedes, ambos comportam o grupo."
-    ],
+    "divergencias": [],
     "pendencias": [
-      "Confirmar água quente, itens básicos/roupa de cama, climatização por quarto, vagas para dois carros e assentos da área externa."
+      "A reserva precisa ser confirmada pelo anfitrião.",
+      "Não está esclarecido se o total capturado inclui todas as taxas obrigatórias.",
+      "O anúncio não especifica a quantidade de vagas para os dois carros."
     ]
   },
+  "fluxo_avaliacao": "provisorio",
   "metodologia_version": "carnaval-2027-1.0.0"
 }

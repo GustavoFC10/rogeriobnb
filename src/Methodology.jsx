@@ -113,6 +113,8 @@ export default function Methodology() {
         <div><dt>Prioridade</dt><dd>Indica a ordem da fila antes da avaliação. Usa os sinais que a extração já conseguiu confirmar ou levantar.</dd></div>
         <div><dt>Qualidade</dt><dd>É a média ponderada das notas de critérios disponíveis. Um critério sem nota fica fora da média e reduz a cobertura ponderada. A confiança descreve quanto da nota se apoia na evidência disponível.</dd></div>
         <div><dt>Nota Final</dt><dd>Combina a Qualidade com a contribuição do preço. A configuração da viagem determina o preço de referência em relação ao teto e a sensibilidade da nota. O resultado fica na escala de 0 a 10 e depende de um preço utilizável.</dd></div>
+        <div><dt>LUXO</dt><dd>A Qualidade deve atingir o percentil 95 da viagem, incluindo empates. O imóvel precisa ter piscina e ar-condicionado. Infraestrutura, convivência, acomodação e conservação devem ter nota 8 ou maior, com pelo menos uma delas a partir de 9.</dd></div>
+        <div><dt>ECONOMICO</dt><dd>Identifica estadias pelo menos 25% abaixo do preço de referência do grupo, inclusive antes da avaliação. Um imóvel pode receber as duas etiquetas. Os filtros mantêm os mesmos limites e as etiquetas não alteram a Nota Final.</dd></div>
         <div><dt>Faixa</dt><dd>Resume o resultado para comparação visual. Sua atribuição considera a pontuação, a cobertura e os requisitos da viagem. Evidência insuficiente em um critério essencial pode limitar a faixa ou deixar o imóvel sem classificação.</dd></div>
       </dl>
     </section>

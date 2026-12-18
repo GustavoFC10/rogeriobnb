@@ -1,0 +1,153 @@
+{
+  "airbnb_id": "728402056738010948",
+  "titulo": "Stay tuned",
+  "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Quartos",
+      "Cozinha",
+      "Sala de jantar",
+      "Área externa com churrasqueira e mesa",
+      "Banheiro"
+    ],
+    "observacoes": [
+      "As fotos mostram quartos mobiliados com camas, armários e janelas; há aparelhos de ar-condicionado visíveis em dois ambientes de dormir.",
+      "A sala tem sofá, poltronas e mesa de centro, oferecendo um espaço comum para conversar e descansar.",
+      "A cozinha mostra pia, fogão, geladeira, micro-ondas e armários. A sala de jantar tem mesa com quatro cadeiras visíveis.",
+      "Uma imagem mostra área externa coberta com churrasqueira e mesa de piquenique, oferecendo uma alternativa de convivência.",
+      "O banheiro fotografado tem box, vaso e lavatório; os revestimentos e móveis parecem utilizáveis e sem danos evidentes."
+    ],
+    "limitacoes": [
+      "Não há descrição integral do anúncio, localização, capacidade declarada, distribuição confirmada das camas, número de banheiros, regras, avaliações ou preço.",
+      "A quantidade total de quartos e camas e a cobertura da climatização não podem ser confirmadas com segurança pelas imagens.",
+      "Uma imagem da área externa é uma captura de tela com elementos da interface; a identificação textual de garagem não permite avaliar vagas ou manobra dos dois carros.",
+      "As fotos não permitem confirmar a quantidade total de assentos nem a capacidade da mesa para refeições de oito pessoas."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [],
+      "pontos_positivos": [],
+      "pontos_negativos": [],
+      "justificativa": "A captura não fornece cidade, bairro, praia próxima, distâncias ou serviços do entorno. Não há base para avaliar a conveniência dos deslocamentos do grupo.",
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Imagens da galeria mostram vários ambientes de dormir com camas e janelas.",
+        "Aparelhos de ar-condicionado são visíveis em dois quartos; a cobertura dos demais ambientes não está confirmada.",
+        "As fotos mostram cortinas em alguns quartos, sem permitir avaliar o escurecimento efetivo."
+      ],
+      "pontos_positivos": [
+        "Há camas em quartos separados, sem evidência de que a sala precise ser convertida em dormitório."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "As imagens indicam uma acomodação com quartos mobiliados e camas, além de climatização visível em dois ambientes. Isso é favorável ao descanso, mas não é possível confirmar quantos hóspedes podem dormir confortavelmente, a distribuição completa das camas ou a climatização de todos os quartos. A nota é provisória diante dessas lacunas.",
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Imagem da cozinha mostra fogão, geladeira, micro-ondas, cafeteira, pia e armários.",
+        "Imagem da sala de jantar mostra uma mesa com quatro cadeiras.",
+        "Imagens mostram um banheiro com box, vaso sanitário e lavatório; o número total de banheiros não está informado.",
+        "Há uma imagem identificada na captura como garagem, mas o conteúdo visível é uma captura de tela da área externa e não permite avaliar vagas."
+      ],
+      "pontos_positivos": [
+        "A cozinha aparenta reunir equipamentos básicos para preparar refeições."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "Os equipamentos visíveis sugerem uma cozinha funcional para a rotina de preparo de refeições. Há registro visual de um banheiro, mas não se conhece a quantidade total nem as condições de água quente. Também não é possível avaliar a capacidade de estacionamento para os dois carros. As lacunas impedem uma conclusão firme sobre a logística para oito pessoas, sem demonstrarem por si só um gargalo.",
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Imagens da sala mostram sofá, poltronas e mesa de centro em um ambiente comum.",
+        "A sala de jantar aparece com mesa e quatro cadeiras visíveis.",
+        "Imagem da área externa mostra espaço coberto com churrasqueira e mesa de piquenique."
+      ],
+      "pontos_positivos": [
+        "A sala oferece assentos e espaço para conversas em grupo.",
+        "A área coberta com churrasqueira e mesa amplia as opções de permanência e convivência."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A combinação de sala mobiliada e área externa coberta com churrasqueira cria alternativas para descansar e se reunir, o que favorece uma estadia com bastante tempo no imóvel. A mesa interna aparece com quatro cadeiras, mas a área externa oferece outra opção; não há informação suficiente para confirmar lugares para refeições simultâneas dos oito. A nota reconhece os espaços visíveis sem presumir a capacidade total.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Nas imagens, pisos, paredes, móveis e instalações parecem em condição de uso, sem danos ou sinais evidentes de infiltração.",
+        "Os ambientes fotografados aparentam estar organizados; as imagens não comprovam a limpeza na data da hospedagem."
+      ],
+      "pontos_positivos": [
+        "Não há sinais visuais claros de deterioração importante nos ambientes mostrados."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A conservação aparente é satisfatória: os ambientes estão organizados e não se veem danos evidentes nas superfícies ou instalações fotografadas. O acabamento é simples, mas isso não indica problema de manutenção. Sem relatos de hóspedes ou inspeção da limpeza efetiva, a conclusão se limita ao estado visual.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "A captura do anúncio está parcial, com erro HTTP 429, e o texto complementar apresenta mensagem de indisponibilidade do Airbnb.",
+        "Não foram capturados descrição integral, regras, avaliações, informações do anfitrião ou condições de reserva."
+      ],
+      "pontos_positivos": [],
+      "pontos_negativos": [],
+      "justificativa": "A indisponibilidade e a falha de captura são limitações técnicas, não evidências de falha do anfitrião ou de divergência na entrega. Como não há informações suficientes sobre transparência, atendimento ou histórico, não é possível atribuir uma nota fundamentada.",
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true
+    }
+  },
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "A capacidade para oito hóspedes, a disponibilidade para 06/02/2027 a 09/02/2027 e o cumprimento das condições de uso não foram confirmados.",
+      "Não há preço total utilizável para o período; portanto, não é possível verificar o teto de R$ 3.600."
+    ],
+    "pendencias": [
+      "Confirmar capacidade e distribuição dos lugares para dormir.",
+      "Confirmar disponibilidade para as datas e preço total com taxas obrigatórias.",
+      "Confirmar localização e condições de estacionamento para os dois carros.",
+      "Confirmar número de banheiros e regras relevantes da hospedagem."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": null,
+    "por_pessoa_brl": null,
+    "origem": "desconhecido",
+    "provisorio": true
+  },
+  "parecer": {
+    "resumo": "A galeria sugere uma casa com quartos mobiliados, cozinha equipada com itens básicos, sala de estar e área externa coberta com churrasqueira. A captura não permite confirmar localização, capacidade, preço ou condições da reserva.",
+    "experiencia_esperada": "Se a configuração e a capacidade forem compatíveis com oito pessoas, os espaços mostrados oferecem alternativas para descansar e conviver no imóvel. A cozinha parece utilizável para refeições, mas permanecem por confirmar a distribuição completa das camas, a capacidade da mesa, a quantidade de banheiros e o estacionamento.",
+    "principais_pontos_positivos": [
+      "Sala mobiliada para descanso e conversas.",
+      "Cozinha com equipamentos básicos visíveis.",
+      "Área externa coberta com churrasqueira e mesa."
+    ],
+    "principais_pontos_negativos": [],
+    "diferenciais": [
+      "A área externa coberta com churrasqueira complementa a sala como opção de convivência."
+    ],
+    "divergencias": [
+      "A captura menciona uma imagem de garagem, mas a imagem visível é uma captura de tela da área externa e não permite verificar vagas."
+    ],
+    "pendencias": [
+      "Localização, capacidade, disponibilidade, preço, regras, distribuição de camas, número de banheiros e estacionamento não foram confirmados."
+    ]
+  },
+  "fluxo_avaliacao": "provisorio",
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

@@ -1,0 +1,182 @@
+{
+  "airbnb_id": "1740115030743242728",
+  "titulo": "Casa para locação. diaria ou para eventos.",
+  "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Dormitório amplo tipo sótão, com várias camas no mesmo ambiente",
+      "Salão coberto com mesas, cadeiras e um pequeno espaço de estar",
+      "Cozinha com bancada, pia, micro-ondas e forno",
+      "Piscina externa com deck e espreguiçadeiras"
+    ],
+    "observacoes": [
+      "As imagens mostram um dormitório aberto e compartilhado, com camas dispostas no mesmo ambiente; há um aparelho de ar-condicionado visível.",
+      "O salão coberto oferece espaço para refeições e convivência, com alternativas abrigadas para permanecer no imóvel.",
+      "A cozinha aparenta ter bancada de trabalho e alguns equipamentos de preparo; a descrição também a classifica como equipada.",
+      "A área da piscina tem deck e espreguiçadeiras, compondo uma opção de lazer ao ar livre.",
+      "Os ambientes mostrados aparentam estar em condição geral satisfatória, sem sinais evidentes de dano importante."
+    ],
+    "limitacoes": [
+      "Não há imagens identificáveis dos banheiros, e as fotos não permitem confirmar limpeza, funcionamento ou estado de todas as instalações.",
+      "A galeria não permite determinar a configuração exata das quatro camas, a cobertura efetiva do ar-condicionado nem a capacidade do estacionamento para dois carros.",
+      "A imagem final é uma montagem de fotos já vistas e não acrescenta detalhes claros sobre os ambientes."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [
+        "Texto complementar: imóvel localizado em Araquari, Santa Catarina; praias descritas como acessíveis de carro.",
+        "Texto complementar: destaque do anúncio caracteriza a região como base mais tranquila, perto da costa, sem informar praia específica ou tempo de trajeto.",
+        "Dados do anúncio: não há distância declarada até a praia nem informações específicas sobre mercados e serviços próximos."
+      ],
+      "pontos_positivos": [
+        "A descrição aponta acesso de carro às praias, compatível com o uso dos dois carros em passeios."
+      ],
+      "pontos_negativos": [
+        "A praia e os serviços cotidianos não têm proximidade ou tempo de acesso informados; a descrição indica deslocamento de carro para chegar às praias."
+      ],
+      "justificativa": "Araquari é apresentada como uma base com praias acessíveis de carro, o que permite passeios, mas não sustenta conveniência para idas frequentes à praia sem deslocamento. Sem distâncias, trajetos ou informações de serviços próximos, a localização parece utilizável, com dependência de carro para a rotina de praia; não há base para concluir sobre trânsito, segurança ou ruído.",
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Dados do anúncio: capacidade informada de 8 hóspedes, 1 quarto e 4 camas.",
+        "Descrição integral: o quarto acolhe até 10 pessoas; para mais hóspedes, seria necessário levar colchões ou barracas.",
+        "Imagem da galeria: camas aparecem reunidas em um único espaço amplo tipo sótão, sem separação visível entre áreas de dormir.",
+        "Comodidades do anúncio e imagem da galeria: ar-condicionado anunciado e aparelho visível no dormitório."
+      ],
+      "pontos_positivos": [
+        "A capacidade descrita e as quatro camas indicadas permitem acomodar oito sem depender, segundo o anúncio, de colchões ou barracas extras.",
+        "Há ar-condicionado anunciado e um aparelho visível no dormitório."
+      ],
+      "pontos_negativos": [
+        "As camas estão no mesmo ambiente aberto, limitando a privacidade entre os hóspedes durante o descanso."
+      ],
+      "justificativa": "A capacidade anunciada e as quatro camas são compatíveis com o grupo sem improvisação obrigatória, e o dormitório amplo dispõe de ar-condicionado. A principal concessão é a concentração de todos os lugares de dormir em um único espaço, sem privacidade entre áreas de descanso. A disposição exata das camas e a abrangência da climatização não estão confirmadas, então a qualidade do descanso não pode ser avaliada com maior precisão.",
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Dados do anúncio: 3 banheiros, cozinha, máquina de lavar, Wi-Fi e estacionamento gratuito no local.",
+        "Imagem da galeria: cozinha com bancada, pia, micro-ondas e forno; há espaço de bancada para preparo.",
+        "Texto complementar: a cozinha é anunciada como completa e equipada.",
+        "Dados de comodidades: água quente e itens básicos constam como não incluídos.",
+        "Texto complementar e dados do anúncio: estacionamento gratuito, sem quantidade de vagas informada.",
+        "Imagens da galeria: não mostram claramente a capacidade ou a organização do estacionamento para dois carros."
+      ],
+      "pontos_positivos": [
+        "Três banheiros favorecem o uso sucessivo por oito pessoas e reduzem a possibilidade de espera relevante.",
+        "A cozinha tem bancada e equipamentos visíveis, com área de trabalho útil para preparar refeições.",
+        "Wi-Fi e máquina de lavar apoiam a estadia."
+      ],
+      "pontos_negativos": [
+        "Água quente e itens básicos constam como não incluídos, uma concessão prática para banho e preparo da estadia."
+      ],
+      "justificativa": "A combinação de três banheiros e uma cozinha anunciada como equipada, com bancada e equipamentos visíveis, atende bem à rotina de refeições e higiene de oito pessoas. A ausência declarada de água quente reduz o conforto do banho, embora tenha importância moderada no período de verão; a falta de itens básicos exige que o grupo confira o que deverá levar. O estacionamento é anunciado como gratuito, mas não há informação suficiente para confirmar duas vagas.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Descrição integral: ambiente amplo, piscina e salão com mesas; churrasqueira anunciada.",
+        "Imagens da galeria: salão coberto amplo com mesas e cadeiras, além de uma pequena área com assentos.",
+        "Imagem da galeria: piscina externa com deck e espreguiçadeiras.",
+        "Texto complementar: piscina e área de churrasco são apresentadas como recursos do imóvel."
+      ],
+      "pontos_positivos": [
+        "O salão coberto permite reunir o grupo e oferece alternativa abrigada para refeições e convivência.",
+        "A piscina e o deck acrescentam lazer no próprio imóvel, complementando o uso do salão.",
+        "As mesas, cadeiras e a área de estar visível oferecem diferentes formas de permanecer juntos."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "O salão coberto é um diferencial para uma estadia em que o grupo pretende passar bastante tempo no imóvel: permite convívio e refeições mesmo sem depender da área externa. A piscina com deck acrescenta uma atividade de lazer e espaço para relaxar. As imagens não permitem confirmar o número total de assentos ou se todos se acomodam simultaneamente à mesa, mas mostram um salão amplo com mesas e cadeiras; não há evidência de limitação concreta que justifique um ponto negativo.",
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Imagens da galeria: salão, cozinha, dormitório e área da piscina aparentam estar em condição geral satisfatória, sem dano importante evidente.",
+        "Dados de avaliações: o anúncio ainda não tem avaliações nem comentários de hóspedes.",
+        "Limitação da galeria: não há imagens identificáveis dos banheiros."
+      ],
+      "pontos_positivos": [
+        "Os ambientes fotografados aparentam conservação satisfatória e não mostram sinais evidentes de deterioração importante."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "As fotos disponíveis mostram ambientes aparentemente utilizáveis e sem problemas visíveis relevantes de conservação. Como não há avaliações de hóspedes e os banheiros não aparecem de forma identificável, a limpeza e a manutenção de áreas não fotografadas não podem ser corroboradas; isso limita a confiança, mas não constitui evidência de falha.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "Texto complementar: anúncio descreve locação por diária e informa R$ 100 por pessoa por diária, além de apresentar os recursos do imóvel.",
+        "Texto complementar: para 8 hóspedes por 3 noites, o total exibido é R$ 2.400, coerente com o valor por pessoa anunciado.",
+        "Texto complementar: o anúncio ainda não tem avaliações.",
+        "Texto complementar: anfitrião hospeda há 9 meses, tem taxa de resposta de 25% e responde em alguns dias ou mais.",
+        "Texto complementar: a reserva requer solicitação; o anfitrião tem 24 horas para confirmar."
+      ],
+      "pontos_positivos": [
+        "A descrição menciona tanto diárias quanto locação para eventos, e o valor por pessoa informado é coerente com o total exibido para a consulta."
+      ],
+      "pontos_negativos": [
+        "A taxa de resposta informada é de 25%, com prazo de resposta de alguns dias ou mais, o que pode dificultar a confirmação de detalhes antes da estadia."
+      ],
+      "justificativa": "A oferta para diárias e os recursos descritos são coerentes com as imagens e com o total exibido para oito pessoas e três noites. Não há avaliações para corroborar a entrega, mas a falta de histórico, isoladamente, não demonstra falha. A taxa de resposta baixa e o prazo indicado são uma ressalva concreta de comunicação e a reserva ainda depende de confirmação do anfitrião; por isso, a expectativa de condução é apenas básica.",
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true
+    }
+  },
+  "elegibilidade": {
+    "status": "elegivel_na_captura",
+    "motivos": [
+      "A oferta aparece para 06/02/2027 a 09/02/2027, para 8 hóspedes, com total exibido de R$ 2.400, abaixo do teto de R$ 3.600.",
+      "O texto complementar informa capacidade de 14 hóspedes no cabeçalho e diz que o quarto acolhe 10; o campo estruturado registra máximo de 8. As informações disponíveis sustentam acomodação para o grupo de oito.",
+      "A reserva exige solicitação e confirmação do anfitrião em até 24 horas; a oferta estava exibida na captura."
+    ],
+    "pendencias": [
+      "Confirmar com o anfitrião a configuração das camas, a disponibilidade de água quente e se o estacionamento comporta os dois carros."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2400,
+    "por_pessoa_brl": 300,
+    "origem": "texto_complementar",
+    "provisorio": false
+  },
+  "parecer": {
+    "resumo": "Espaço amplo com salão coberto, piscina e cozinha, adequado para o grupo permanecer junto; o dormitório compartilhado reduz a privacidade, e a comunicação do anfitrião é uma ressalva.",
+    "experiencia_esperada": "A estadia tende a se concentrar no salão e na piscina, com espaço para refeições e convivência dentro do imóvel. O descanso ocorre em um único dormitório aberto, com quatro camas anunciadas e ar-condicionado, sem separação entre áreas de dormir. A praia exige deslocamento de carro segundo a descrição.",
+    "principais_pontos_positivos": [
+      "Salão coberto amplo para convivência e refeições.",
+      "Piscina com deck e espreguiçadeiras.",
+      "Três banheiros e cozinha com bancada e equipamentos visíveis.",
+      "Capacidade descrita compatível com oito hóspedes sem necessidade indicada de colchões extras."
+    ],
+    "principais_pontos_negativos": [
+      "Todos os lugares de dormir ficam em um único ambiente aberto, com privacidade limitada.",
+      "Água quente e itens básicos constam como não incluídos.",
+      "Taxa de resposta do anfitrião informada como 25%, com respostas em alguns dias ou mais."
+    ],
+    "diferenciais": [
+      "A combinação de salão coberto amplo e piscina oferece opções de convivência tanto em área abrigada quanto ao ar livre."
+    ],
+    "divergencias": [],
+    "pendencias": [
+      "Confirmar configuração das camas e cobertura do ar-condicionado no dormitório.",
+      "Confirmar se há água quente disponível, apesar de constar como não incluída nas comodidades.",
+      "Confirmar capacidade do estacionamento para os dois carros.",
+      "A localização não informa distância ou tempo de trajeto até praias e serviços."
+    ]
+  },
+  "fluxo_avaliacao": "provisorio",
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

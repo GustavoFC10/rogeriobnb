@@ -2,6 +2,7 @@ import { useMemo } from 'react';
 import { ArrowRight, CalendarDays, ChevronRight, ImageOff, MapPin, Users } from 'lucide-react';
 import { Link, useLocation, useNavigate, useSearchParams } from 'react-router';
 import { PageTitle, Price, SectionTitle } from './components';
+import { EvaluationBadges } from './BetaBadge';
 import { costBenefitOf, number, sortByClassification, tierOf } from './data/catalogo';
 import { useTrip } from './data/viagens';
 import PropertyViewer from './PropertyViewer';
@@ -55,21 +56,22 @@ export default function Dashboard() {
         {listings.map((listing, index) => {
           const score = costBenefitOf(listing);
           return <li key={listing.id}>
-            <Link id={`imovel-${listing.id}`} className={`home-listing tier-${tierOf(listing)}`} to={previewPath(listing.id)} state={{ exploreFromHome: true }}>
+            <div id={`imovel-${listing.id}`} className={`home-listing tier-${tierOf(listing)}`}>
               <span className="home-listing-photo">
                 {listing.hasPhoto ? <img src={trip.coverUrl(listing)} alt="" loading={index < 3 ? 'eager' : 'lazy'} />
                   : <ImageOff size={21} aria-label="Foto indisponível" />}
               </span>
               <span className="home-listing-body">
                 {listing.city && <span className="home-listing-city">{listing.city}</span>}
-                <strong>{listing.title}</strong>
+                <strong><Link className="card-link" to={previewPath(listing.id)} state={{ exploreFromHome: true }}>{listing.title}</Link></strong>
                 <span className="home-listing-meta">
                   <span>{listing.price == null ? 'Preço a confirmar' : <Price value={listing.price} />}</span>
                   {Number.isFinite(score) && <span className="home-listing-score" aria-label={`Nota Final ${number(score)} de 10`}>{number(score)}/10</span>}
+                  <EvaluationBadges listing={listing} />
                 </span>
               </span>
               <ChevronRight className="home-listing-arrow" size={16} aria-hidden="true" />
-            </Link>
+            </div>
           </li>;
         })}
       </ul> : <div className="surface empty-state"><SectionTitle title="Ainda não há imóveis nesta viagem" /></div>}

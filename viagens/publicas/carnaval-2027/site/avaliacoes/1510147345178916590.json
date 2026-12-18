@@ -1,0 +1,184 @@
+{
+  "airbnb_id": "1510147345178916590",
+  "titulo": "Casa a 200 metros da praia.",
+  "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Exterior da casa e varanda coberta",
+      "Três dormitórios",
+      "Mezanino com colchão",
+      "Dois banheiros",
+      "Área externa com churrasqueira e mesa",
+      "Praia e entorno"
+    ],
+    "observacoes": [
+      "A casa aparenta ter varanda coberta junto à fachada e área de estacionamento em piso de brita.",
+      "As fotos dos dormitórios mostram camas de casal e camas de solteiro; outra imagem mostra colchão no mezanino, cuja cobertura inclinada reduz a altura livre em parte do espaço.",
+      "Os banheiros têm revestimentos aparentes em bom estado; um deles aparece junto à área externa da churrasqueira.",
+      "A churrasqueira e uma mesa na área externa oferecem uma alternativa de uso coletivo ao interior, embora as imagens não permitam confirmar lugares para os oito.",
+      "As imagens da praia mostram o entorno, não uma vista da casa."
+    ],
+    "limitacoes": [
+      "Não há imagens identificáveis da cozinha nem da sala, limitando a avaliação dos equipamentos de preparo e dos espaços internos de convivência.",
+      "As fotos não confirmam a distribuição de todos os oito hóspedes entre as camas, nem a capacidade da mesa ou do estacionamento para os dois carros.",
+      "A galeria não permite confirmar a cobertura do ar-condicionado em todos os dormitórios."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [
+        "Descrição do anúncio: casa a 200 metros da praia e com comércios próximos.",
+        "Texto complementar: Praia Barra do Sul a cerca de 5 minutos a pé.",
+        "Descrição do anúncio: rua tranquila e bem localizada.",
+        "Imagens da galeria mostram a praia e o ambiente costeiro."
+      ],
+      "pontos_positivos": [
+        "Praia indicada a curta caminhada, favorecendo idas e voltas durante o dia.",
+        "Comércios próximos são declarados no anúncio."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A distância declarada de 200 metros e a estimativa de cinco minutos a pé tornam o acesso à praia conveniente para a rotina prevista. A informação de comércios próximos ajuda, embora não haja detalhes sobre quais serviços ou seus trajetos. Não há evidência suficiente para avaliar trânsito ou condições viárias.",
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Descrição do anúncio: três quartos, mezanino com cama de casal, possibilidade de colchões adicionais e sofá-cama na sala.",
+        "Texto complementar e dados estruturados: capacidade indicada de 8 hóspedes e 6 camas; outro trecho do anúncio menciona capacidade de 10 hóspedes.",
+        "Descrição do anúncio: dois quartos têm ar-condicionado e o mezanino é parcialmente aberto e arejado.",
+        "Imagens da galeria mostram camas de casal e de solteiro nos dormitórios e um colchão no mezanino."
+      ],
+      "pontos_positivos": [
+        "Há camas em dormitórios distintos e alternativas declaradas no mezanino e na sala, sem depender apenas de colchões improvisados."
+      ],
+      "pontos_negativos": [
+        "A configuração exata das seis camas e a distribuição dos oito hóspedes não estão detalhadas; parte da capacidade pode depender do mezanino ou do sofá-cama.",
+        "A climatização é declarada em apenas dois quartos; a cobertura dos demais espaços não está confirmada."
+      ],
+      "justificativa": "A casa oferece três dormitórios e alternativas adicionais, mas as fontes não esclarecem como os seis lugares de cama se distribuem nem quais acomodações completam a capacidade para oito. As imagens mostram camas simples e um colchão no mezanino, cujo teto inclinado limita parte do espaço. Os dois quartos com ar-condicionado e o mezanino descrito como arejado são aspectos favoráveis, mas não resolvem a incerteza sobre os demais ambientes.",
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Descrição do anúncio: cozinha completa com utensílios básicos, micro-ondas, forno elétrico e air fryer.",
+        "Comodidades anunciadas: cozinha, fogão a gás, forno, micro-ondas e itens básicos de cozinha.",
+        "Dados estruturados e imagens da galeria: dois banheiros; as imagens mostram os ambientes revestidos.",
+        "Comodidades anunciadas: água quente indisponível e estacionamento gratuito no local.",
+        "Imagem do exterior mostra área de brita junto à casa, com um carro parcialmente visível."
+      ],
+      "pontos_positivos": [
+        "Os equipamentos de cozinha descritos dão suporte a preparar refeições para o grupo.",
+        "Dois banheiros oferecem possibilidade de uso em paralelo.",
+        "Estacionamento gratuito no local e máquina de lavar são recursos práticos para a estadia."
+      ],
+      "pontos_negativos": [
+        "O anúncio informa que não há água quente, uma concessão concreta no conforto dos banhos.",
+        "A capacidade do estacionamento para os dois carros não pode ser confirmada pelas imagens."
+      ],
+      "justificativa": "A cozinha é descrita com equipamentos úteis para refeições do grupo e dois banheiros permitem organizar os banhos com mais flexibilidade. A ausência declarada de água quente é uma limitação, embora tenha importância moderada no verão. O estacionamento é anunciado como gratuito, mas não há número de vagas e a foto não permite concluir se acomodará os dois carros. A cozinha não aparece na galeria, então sua configuração e espaço de bancada permanecem sem confirmação visual.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Descrição do anúncio e comodidades: churrasqueira ao ar livre.",
+        "Imagem da galeria mostra churrasqueira em área externa coberta parcialmente e mesa próxima.",
+        "Imagem do exterior mostra varanda coberta junto à casa.",
+        "Descrição do anúncio menciona sofá-cama na sala e TV entre as comodidades."
+      ],
+      "pontos_positivos": [
+        "A churrasqueira e a área externa oferecem um espaço adicional para cozinhar e permanecer juntos.",
+        "A varanda coberta pode oferecer abrigo para momentos de descanso."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A área externa com churrasqueira e mesa, somada à varanda coberta, cria opções de convivência além da sala. Contudo, as imagens não mostram a sala nem confirmam assentos ou lugares à mesa suficientes para oito; por isso, não é possível sustentar uma avaliação mais alta para uma hospedagem em que o grupo pretende permanecer bastante tempo. Não há evidência de que esses espaços sejam inadequados, apenas cobertura visual limitada.",
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Imagens da galeria mostram a fachada de madeira, dormitórios, banheiros e área externa.",
+        "Nos banheiros fotografados, os revestimentos e instalações aparentam estar íntegros.",
+        "As camas e colchões têm aparência simples; as imagens não permitem verificar higiene ou conforto de uso.",
+        "O anúncio ainda não tem avaliações de hóspedes."
+      ],
+      "pontos_positivos": [
+        "Os ambientes fotografados não mostram sinais evidentes de danos importantes ou manutenção claramente inadequada."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A conservação aparente é satisfatória: os revestimentos dos banheiros e as instalações visíveis parecem íntegros, e não há sinais claros de problemas graves nas áreas fotografadas. A aparência simples dos móveis não é, por si, defeito. Como não há avaliações deste anúncio e as fotos não comprovam limpeza na estadia, a conclusão se limita ao estado visual.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "O anúncio declara a distância da praia, os quartos com ar-condicionado e a ausência de fornecimento de roupa de cama, toalhas e travesseiros.",
+        "O anúncio informa que não há água quente; essa condição também aparece nas comodidades estruturadas.",
+        "Texto complementar: anfitrião com 2 anos de hospedagem, taxa de resposta de 100% e resposta em até 1 hora.",
+        "Texto complementar: este anúncio ainda não tem avaliações; o anfitrião tem uma avaliação de 5,0 em outra acomodação.",
+        "Há divergência entre capacidade de 8 hóspedes nos dados estruturados e capacidade de 10 em trechos do anúncio.",
+        "A reserva aparece com botão habilitado e requer confirmação do anfitrião em até 24 horas."
+      ],
+      "pontos_positivos": [
+        "Limitações relevantes, como ausência de enxoval e de água quente, são declaradas.",
+        "A taxa de resposta e o prazo informado sugerem comunicação ágil."
+      ],
+      "pontos_negativos": [
+        "A capacidade anunciada diverge entre 8 e 10 hóspedes, embora ambas as informações indiquem acomodação para o grupo de oito."
+      ],
+      "justificativa": "A descrição é relativamente explícita sobre condições práticas relevantes, e a informação de praia é coerente com a galeria do entorno. A comunicação do anfitrião é favorável segundo os dados capturados, mas o anúncio ainda não tem histórico próprio de avaliações; a única avaliação citada é de outra acomodação. A diferença de capacidade entre fontes merece esclarecimento, sem indicar por si só impedimento para oito hóspedes.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true
+    }
+  },
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "A oferta capturada é para 06/02/2027 a 09/02/2027, três noites e oito hóspedes; o total exibido é R$ 2.431, abaixo do teto de R$ 3.600.",
+      "O anúncio indica capacidade de 8 hóspedes em dados estruturados e de 10 em outros trechos; ambas as capacidades declaradas incluem o grupo de oito.",
+      "A reserva requer confirmação do anfitrião em até 24 horas."
+    ],
+    "pendencias": [
+      "Confirmar que o total exibido inclui todas as taxas obrigatórias aplicáveis; não há detalhamento das taxas na captura.",
+      "Confirmar a configuração de camas para oito hóspedes e a disponibilidade de estacionamento para os dois carros."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2431,
+    "por_pessoa_brl": 303.88,
+    "origem": "texto_complementar",
+    "provisorio": true
+  },
+  "parecer": {
+    "resumo": "Casa de praia com acesso a pé ao mar, cozinha equipada conforme a descrição e área externa com churrasqueira. A experiência parece funcional para o grupo, mas a distribuição exata dos lugares de dormir e a cobertura do estacionamento para dois carros precisam de confirmação.",
+    "experiencia_esperada": "A curta caminhada até a praia favorece aproveitar o litoral ao longo do dia. No imóvel, a churrasqueira, a varanda e a cozinha descrita oferecem recursos para cozinhar e conviver, embora as imagens não permitam avaliar bem os espaços sociais internos. A ausência de água quente e de roupas de cama, toalhas e travesseiros exige planejamento.",
+    "principais_pontos_positivos": [
+      "Praia indicada a cerca de cinco minutos a pé.",
+      "Cozinha descrita com utensílios básicos, micro-ondas, forno elétrico e air fryer.",
+      "Dois banheiros, churrasqueira, varanda coberta e estacionamento gratuito anunciado."
+    ],
+    "principais_pontos_negativos": [
+      "O anúncio informa que não há água quente nem fornecimento de roupas de cama, toalhas e travesseiros.",
+      "A distribuição das camas para oito hóspedes e a climatização dos ambientes não estão totalmente esclarecidas."
+    ],
+    "diferenciais": [
+      "A combinação de proximidade declarada da praia com churrasqueira e espaço externo dá alternativas para alternar entre passeio e permanência na casa."
+    ],
+    "divergencias": [
+      "A capacidade aparece como 8 hóspedes nos dados estruturados e como 10 hóspedes em trechos do anúncio."
+    ],
+    "pendencias": [
+      "Confirmar a configuração de dormir para oito, as taxas obrigatórias incluídas no total e se o estacionamento comporta os dois carros."
+    ]
+  },
+  "fluxo_avaliacao": "provisorio",
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

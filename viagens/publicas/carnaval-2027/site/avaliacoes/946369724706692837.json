@@ -2,180 +2,186 @@
   "airbnb_id": "946369724706692837",
   "titulo": "Casa salmão!",
   "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Fachada e acesso por área ampla de piso de brita",
+      "Pátio coberto com mesa e bancos",
+      "Área de churrasqueira com pia",
+      "Cozinha com mesa de refeições, cadeiras, bancada e refrigeradores",
+      "Dois dormitórios, um deles com beliche e cama de casal visíveis",
+      "Dois banheiros"
+    ],
+    "observacoes": [
+      "A área coberta reúne mesa comprida com bancos e fica junto à churrasqueira, oferecendo um espaço protegido para refeições e conversa em grupo.",
+      "A cozinha tem bancada de trabalho, mesa com cadeiras e dois refrigeradores visíveis, recursos úteis para organizar refeições de oito pessoas.",
+      "Os dormitórios parecem simples e funcionais; as imagens mostram cama de casal e beliche em um quarto e cama de casal em outro. Há ar-condicionado visível em um dos quartos.",
+      "Os acabamentos mostrados — pisos revestidos, paredes e mobiliário — aparentam estar em bom estado e organizados.",
+      "A área de acesso em brita é ampla na imagem; um carro aparece sob a cobertura, mas a quantidade de vagas não é informada."
+    ],
+    "limitacoes": [
+      "As imagens não mostram claramente todos os ângulos dos dormitórios nem permitem confirmar a distribuição completa das camas anunciadas em cada quarto.",
+      "Não é possível confirmar pelas fotos a capacidade total de assentos na mesa interna e na área coberta, nem o número de vagas para os dois carros.",
+      "A galeria não esclarece quais ambientes são climatizados; o aparelho de ar-condicionado é visível em apenas um dormitório.",
+      "A sala de estar não aparece de forma identificável, embora a descrição mencione colchões extras para uso no chão da sala."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [
+        "Texto do anúncio: cerca de 10 minutos a pé até a Praia Barra do Sul.",
+        "Texto complementar: localização em Balneário Barra do Sul, Santa Catarina; avaliação de localização 4,8/5.",
+        "Comentários de hóspedes: relatos positivos de proximidade da praia e da lagoa.",
+        "Não há informação específica sobre mercados, restaurantes ou serviços próximos."
+      ],
+      "pontos_positivos": [
+        "Praia acessível a pé em tempo declarado de aproximadamente 10 minutos.",
+        "Relatos de hóspedes corroboram a conveniência para praia e lagoa."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A caminhada declarada até a Praia Barra do Sul favorece idas e voltas durante o dia sem depender dos carros. Os comentários também apontam proximidade da praia e da lagoa. Como não há dados sobre serviços cotidianos próximos, a conveniência além do acesso à praia fica parcialmente caracterizada; não há evidência de que os passeios ocasionais exijam uso frequente dos dois carros.",
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Descrição do anúncio: dois quartos, ambientes climatizados, duas camas de casal e dois beliches; colchões extras de casal e de solteiro podem ser colocados no chão da sala.",
+        "Distribuição estruturada: cada quarto é anunciado com uma cama de casal e um beliche, acomodando oito pessoas nos quartos sem depender dos colchões extras.",
+        "Imagens da galeria: camas e beliche em dormitórios separados; aparelho de ar-condicionado visível em um dos quartos.",
+        "Comentários de hóspedes: relatos favoráveis sobre espaço e acomodação de grupos, incluindo comentário de que a casa acomodou 12 pessoas."
+      ],
+      "pontos_positivos": [
+        "A distribuição anunciada permite acomodar oito pessoas nas camas dos dois quartos, sem transformar a sala em dormitório.",
+        "Há dois ambientes de dormir separados e ar-condicionado visível em um dos quartos; o anúncio também declara ambientes climatizados."
+      ],
+      "pontos_negativos": [
+        "A capacidade para oito concentra quatro pessoas em cada um dos dois quartos, com menor separação individual do que uma distribuição por mais dormitórios."
+      ],
+      "justificativa": "A combinação anunciada de cama de casal e beliche em cada quarto acomoda o grupo sem exigir colchões no chão ou uso da sala para dormir. As fotos mostram dormitórios simples e com espaço de circulação aparente, mas a concentração de quatro pessoas por quarto limita a privacidade individual. O anúncio declara ambientes climatizados e há aparelho visível em um quarto; a cobertura exata da climatização não está clara, sem evidência de desconforto térmico durante o sono.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Descrição do anúncio: cozinha completa, dois banheiros e churrasqueira.",
+        "Comodidades anunciadas: cozinha, máquina de lavar, estacionamento gratuito no local e Wi-Fi de 101 Mbps; água quente e itens básicos aparecem como não oferecidos.",
+        "Imagens da galeria: cozinha com bancada, mesa e dois refrigeradores; dois banheiros com chuveiro; área de churrasqueira com pia.",
+        "Imagens da galeria: área de acesso em brita e veículo sob cobertura; a capacidade de vagas não está declarada.",
+        "Texto do anúncio: checkout antes das 14h e check-in flexível."
+      ],
+      "pontos_positivos": [
+        "A cozinha aparenta ter bancada e armazenamento funcional, além de dois refrigeradores visíveis, favorecendo o preparo e a organização de refeições para oito.",
+        "Dois banheiros permitem dividir a rotina de higiene, e há máquina de lavar e Wi-Fi rápido anunciados.",
+        "Há churrasqueira com pia e estacionamento gratuito no local."
+      ],
+      "pontos_negativos": [
+        "O anúncio informa que água quente não é oferecida, limitando o conforto térmico dos banhos, embora a viagem seja no verão.",
+        "A quantidade de vagas não está especificada; as imagens mostram um carro sob cobertura e área de acesso ampla, mas não confirmam a acomodação de dois carros."
+      ],
+      "justificativa": "A cozinha parece bem equipada para a rotina descrita: a bancada oferece área de preparo, dois refrigeradores visíveis ajudam no armazenamento e a churrasqueira com pia amplia as opções. Dois banheiros são uma base funcional para oito pessoas com horários organizados. A ausência declarada de água quente é uma limitação concreta do banho, sem que isso implique indisponibilidade de chuveiros. O acesso parece amplo, mas a capacidade para estacionar os dois carros permanece por confirmar.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Imagens da galeria: área coberta com mesa comprida e bancos, adjacente à churrasqueira e à cozinha.",
+        "Imagens da galeria: cozinha com mesa de refeições e cadeiras; a quantidade total de lugares não é confirmável pelas fotos.",
+        "Comodidades do anúncio: churrasqueira e TV de 32 polegadas.",
+        "Descrição do anúncio: colchões extras podem ser colocados no chão da sala, sem imagem identificável da sala de estar."
+      ],
+      "pontos_positivos": [
+        "A área coberta junto à churrasqueira oferece abrigo e espaço para refeições e conversa em grupo.",
+        "A cozinha e o espaço coberto formam áreas complementares para preparar comida e permanecer reunidos.",
+        "A churrasqueira e a TV oferecem opções de lazer no imóvel."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A combinação de mesa comprida com bancos sob cobertura, churrasqueira próxima e cozinha com área de refeições parece funcional para passar parte do dia reunido, inclusive com proteção contra sol ou chuva. A galeria não permite confirmar se os assentos internos ou externos acomodam confortavelmente todos os oito ao mesmo tempo, e a sala não é mostrada; por isso, há menos evidência de alternativas de descanso em dias de chuva ou de um espaço de estar distinto da área de refeições. Ainda assim, os espaços mostrados sustentam convivência cotidiana adequada.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Imagens da galeria: pisos revestidos, paredes, cozinha, banheiros, mobiliário e área coberta sem sinais evidentes de dano ou desgaste relevante.",
+        "Comentários de hóspedes: diversos relatos descrevem a casa como limpa, organizada e bem equipada; um comentário recente relata que tudo estava limpo e organizado.",
+        "Texto complementar: nota de limpeza 5,0/5 e 11 avaliações no anúncio."
+      ],
+      "pontos_positivos": [
+        "As áreas mostradas aparentam estar limpas, organizadas e em condição de uso.",
+        "Há relatos recorrentes de hóspedes sobre limpeza e organização, além de avaliação de limpeza 5,0/5."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "As fotografias mostram conservação aparente satisfatória, sem sinais evidentes de infiltração, mofo ou dano relevante nas áreas apresentadas. Essa impressão é reforçada por vários comentários que destacam limpeza e organização e pela avaliação de limpeza 5,0/5. As evidências sustentam um padrão favorável, embora não garantam a condição na data futura da estadia.",
+      "nota": 8.5,
+      "confianca": "alto",
+      "provisorio": false
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "Texto complementar: anúncio com nota geral 5,0/5 em 11 avaliações; avaliações capturadas são positivas e incluem comentários sobre limpeza, organização, espaço e equipamentos.",
+        "Texto complementar: notas de 5,0/5 para exatidão do anúncio e check-in, 4,9/5 para comunicação e 4,8/5 para localização.",
+        "Dados do anfitrião: três anos de hospedagem, taxa de resposta de 100% e resposta em até uma hora.",
+        "Descrição e galeria apresentam características compatíveis, incluindo cozinha, churrasqueira, quartos, camas e banheiros.",
+        "Captura da reserva: oferta exibida para as datas e oito hóspedes, com botão de reserva habilitado."
+      ],
+      "pontos_positivos": [
+        "Comentários e avaliações capturados são consistentemente favoráveis e não apontam divergências de entrega.",
+        "O anfitrião informa taxa de resposta de 100% e tempo de resposta de até uma hora.",
+        "A descrição e as imagens são compatíveis nos principais ambientes e recursos apresentados."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "O conjunto disponível é coerente: as fotos correspondem aos principais espaços descritos, as avaliações capturadas são favoráveis e as notas de exatidão, check-in e comunicação são altas. O histórico ainda é relativamente curto, mas isso limita a robustez da previsão sem constituir evidência de falha. A disponibilidade exibida na captura é apenas um registro daquele momento, não uma garantia de disponibilidade futura.",
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": false
+    }
+  },
   "elegibilidade": {
-    "status": "elegivel_na_captura",
+    "status": "potencialmente_elegivel",
     "motivos": [
-      "Total anunciado R$ 1.590 para oito hóspedes, 06–09/02/2027, dentro do teto, oferta exibida e botão habilitado; nenhuma taxa obrigatória adicional identificada.",
-      "Cabeçalho permite 12, consulta para oito.",
-      "Estacionamento gratuito no local, pátio de brita e abrigo de carro visíveis.",
-      "Check-in flexível e saída antes das 14h; cancelamento gratuito antes de 05/02."
+      "A captura apresenta oferta para 06/02/2027 a 09/02/2027, para oito hóspedes, com capacidade anunciada de até 12 pessoas.",
+      "O total exibido para as datas e ocupação é R$ 1.590, abaixo do teto de R$ 3.600; o anúncio informa cancelamento gratuito até 05/02/2027.",
+      "O check-in é descrito como flexível e o checkout deve ocorrer antes das 14h."
     ],
     "pendencias": [
-      "Confirmar uso por dois carros e condições do check-in flexível.",
-      "Conferir detalhamento de taxas na finalização."
+      "Confirmar o total final, inclusive a inclusão de todas as taxas obrigatórias, pois a captura não detalha a composição nem esclarece a inclusão de taxas.",
+      "Confirmar disponibilidade no momento da reserva; a oferta exibida e o botão habilitado refletem apenas a captura.",
+      "Confirmar se o estacionamento comporta os dois carros, já que o número de vagas não está informado."
     ]
   },
   "preco_considerado": {
     "total_brl": 1590,
     "por_pessoa_brl": 198.75,
-    "origem": "anuncio_capturado",
-    "provisorio": false
-  },
-  "criterios": {
-    "localizacao_entorno": {
-      "nota": 7,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A caminhada anunciada de dez minutos até a praia permite deslocamentos sem carro na maior parte do tempo; um hóspede também menciona proximidade da lagoa. Não há informação concreta sobre serviços e vias para ampliar a nota.",
-      "pontos_positivos": [
-        "Praia alcançável a pé",
-        "Lagoa próxima segundo comentário"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Destaque do anúncio: cerca de 10 minutos a pé até Praia Barra do Sul.",
-        "Comentário de novembro de 2025 cita boa localização perto de praia e lagoa."
-      ]
-    },
-    "acomodacao_descanso": {
-      "nota": 6.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Dois quartos com cama de casal e beliche em cada permitem acomodar os oito em camas fixas se compartilharem quatro por quarto. A climatização ajuda, mas a concentração de pessoas limita privacidade; a galeria também mostra beliche na sala, cuja posição deve ser esclarecida.",
-      "pontos_positivos": [
-        "Duas camas de casal e dois beliches declarados",
-        "Ambientes climatizados anunciados",
-        "Cortinas e janelas visíveis"
-      ],
-      "pontos_negativos": [
-        "Quatro pessoas por quarto conforme distribuição anunciada, com privacidade limitada"
-      ],
-      "evidencias": [
-        "Descrição e distribuição: dois quartos, duas camas de casal e dois beliches; colchões no chão para excedentes.",
-        "Galeria: camas de casal nos quartos, beliche visível na sala e ar em quarto e sala.",
-        "Comentário de novembro de 2025 menciona acomodação satisfatória de 12 pessoas."
-      ]
-    },
-    "infraestrutura_praticidade": {
-      "nota": 6.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "A cozinha aparenta comportar preparo cotidiano, com geladeira e superfície de trabalho, e dois banheiros ajudam a evitar filas. Pátio e máquina de lavar facilitam o retorno da praia. Contudo a lista informa água quente e itens básicos indisponíveis, relevante para o conforto da rotina.",
-      "pontos_positivos": [
-        "Cozinha funcional com mesa e armazenamento",
-        "Dois banheiros",
-        "Máquina de lavar, chuveiro externo e Wi-Fi",
-        "Pátio para estacionamento"
-      ],
-      "pontos_negativos": [
-        "Água quente e itens básicos indicados como não oferecidos"
-      ],
-      "evidencias": [
-        "Galeria: cozinha com refrigerador e bancada, dois banheiros simples, pátio largo e área coberta para carro.",
-        "Comodidades: máquina, Wi-Fi 101 Mbps, estacionamento gratuito, ausência de água quente e itens básicos.",
-        "Comentários de março de 2025 e dezembro de 2023 elogiam equipamento."
-      ]
-    },
-    "convivencia_lazer": {
-      "nota": 5.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A casa tem espaço livre e mesa de cozinha para parte do grupo, além de churrasqueira e pequeno deck protegido. A sala parece orientada a dormir e circular, com beliche e poucos assentos sociais demonstrados; a permanência dos oito em conjunto tende a ser básica, especialmente sob chuva.",
-      "pontos_positivos": [
-        "Churrasqueira",
-        "Área aberta e pequena área coberta",
-        "TV anunciada"
-      ],
-      "pontos_negativos": [
-        "Sala com mobiliário de dormir e poucos assentos sociais visíveis",
-        "Mesa e deck sem capacidade comprovada para oito confortavelmente"
-      ],
-      "evidencias": [
-        "Galeria: sala azul comprida com beliche, colchão/cama e bancos pequenos; mesa de cozinha com cadeiras; churrasqueira e deck coberto.",
-        "Comodidades: televisão 32 polegadas e churrasqueira."
-      ]
-    },
-    "conservacao_limpeza": {
-      "nota": 8.5,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "Acabamentos simples não indicam má conservação. As fotos mostram pisos e revestimentos aparentemente íntegros, e os comentários repetem elogios explícitos à limpeza e organização em diferentes estadias.",
-      "pontos_positivos": [
-        "Relatos reiterados de limpeza",
-        "Ambientes simples e aparentemente cuidados"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Galeria: pisos claros, paredes, cozinha e banheiros sem dano importante aparente.",
-        "Comentários de dezembro e novembro de 2025, março de 2025 e maio de 2024 destacam limpeza."
-      ]
-    },
-    "confiabilidade_hospedagem": {
-      "nota": 8,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Histórico favorável de entrega, equipamento e atendimento; nenhum comentário capturado aponta quebra de promessa. A posição dos beliches na galeria não coincide integralmente com a distribuição declarada e merece confirmação antes de planejar a privacidade.",
-      "pontos_positivos": [
-        "11 avaliações anunciadas e dez comentários capturados",
-        "Anfitrião descrito como solícito e rápido",
-        "Relatos de grupos satisfeitos"
-      ],
-      "pontos_negativos": [
-        "Distribuição dos beliches entre quartos e sala pouco clara"
-      ],
-      "evidencias": [
-        "Descrição explicita colchões extras no chão; distribuição lista beliches nos dois quartos.",
-        "Galeria: beliche visível na sala.",
-        "Comentário de dezembro de 2023 elogia atendimento; novembro de 2025 relata grupo de 12 satisfeito."
-      ]
-    }
-  },
-  "analise_visual": {
-    "galeria_analisada": true,
-    "ambientes_identificados": [
-      "Sala de estar",
-      "Cozinha",
-      "Dois quartos",
-      "Dois banheiros",
-      "Pátio",
-      "Deck coberto",
-      "Churrasqueira",
-      "Abrigo de carro"
-    ],
-    "observacoes": [
-      "Sala comprida e livre, mas mobiliário de dormir ocupa parte do ambiente.",
-      "Cozinha com mesa de madeira, refrigerador e bancada.",
-      "Quartos simples com camas; sala e quarto mostram aparelhos de ar.",
-      "Pátio de brita com passagem para abrigo; deck de madeira protegido."
-    ],
-    "limitacoes": [
-      "Fotos dos quartos não mostram integralmente todos os beliches; não confirmam arranjo atual, capacidade das vagas, funcionamento da água quente ou qualidade dos colchões."
-    ]
+    "origem": "texto_complementar",
+    "provisorio": true
   },
   "parecer": {
-    "resumo": "Casa básica, espaçosa em circulação e com boa limpeza documentada; menos estruturada para reunir oito confortavelmente.",
-    "experiencia_esperada": "Boa base de praia com refeições caseiras e churrasco simples; os quartos compartilhados e o mobiliário social limitado exigem organização do grupo.",
+    "resumo": "Casa inteira próxima da Praia Barra do Sul, com dois quartos, dois banheiros, cozinha equipada e áreas cobertas úteis para refeições e convivência. As avaliações capturadas apontam boa limpeza e entrega consistente.",
+    "experiencia_esperada": "O grupo pode caminhar até a praia e voltar ao imóvel para cozinhar e permanecer reunido na cozinha e na área coberta junto à churrasqueira. As camas anunciadas acomodam oito nos dois quartos, embora com quatro pessoas por quarto. A ausência declarada de água quente é a limitação mais concreta da rotina; os assentos para oito e a cobertura de climatização não são totalmente confirmáveis.",
     "principais_pontos_positivos": [
-      "Praia acessível a pé",
-      "Dois banheiros e climatização",
-      "Limpeza bem corroborada",
-      "Pátio e churrasqueira"
+      "Praia a aproximadamente 10 minutos a pé, conforme o anúncio.",
+      "Cozinha com bancada e dois refrigeradores visíveis, dois banheiros e churrasqueira com pia.",
+      "Área coberta com mesa e bancos, útil para refeições e convivência.",
+      "Relatos recorrentes de limpeza e organização, com avaliações favoráveis sobre exatidão e check-in."
     ],
     "principais_pontos_negativos": [
-      "Privacidade limitada em dois quartos",
-      "Sala pouco equipada para convivência",
-      "Água quente e itens básicos não oferecidos"
+      "O anúncio informa que água quente não é oferecida.",
+      "Os oito lugares de dormir ficam distribuídos em apenas dois quartos, com quatro pessoas em cada um."
     ],
     "diferenciais": [
-      "Possibilidade declarada de oito em camas fixas, sem colchões extras, se a distribuição for confirmada"
+      "Área coberta junto à churrasqueira, com mesa comprida e bancos, integra refeições e convivência ao ar livre protegido.",
+      "Os dois refrigeradores visíveis apoiam a organização de alimentos e bebidas para um grupo de oito."
     ],
-    "divergencias": [
-      "Cabeçalho permite 12, campo normalizado oito; ambos permitem oito.",
-      "Beliche visível na sala, embora a distribuição anuncie um em cada quarto."
-    ],
+    "divergencias": [],
     "pendencias": [
-      "Confirmar posição dos beliches, vagas para dois veículos, água quente e itens básicos."
+      "Confirmar inclusão de taxas obrigatórias no total exibido.",
+      "Confirmar disponibilidade atual para as datas e ocupação solicitadas.",
+      "Esclarecer número de vagas para os dois carros e a distribuição completa da climatização."
     ]
   },
+  "fluxo_avaliacao": "provisorio",
   "metodologia_version": "carnaval-2027-1.0.0"
 }

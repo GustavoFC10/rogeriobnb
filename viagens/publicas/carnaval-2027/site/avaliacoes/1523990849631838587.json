@@ -2,171 +2,186 @@
   "airbnb_id": "1523990849631838587",
   "titulo": "Casa em balneário barra do sul",
   "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Fachada e acesso da casa",
+      "Quintal e estacionamento em área de brita",
+      "Pátio externo amplo e coberto, com sofás, cadeiras e rede",
+      "Cozinha externa com churrasqueira, bancada e mesa de refeições",
+      "Sala de estar interna",
+      "Três quartos",
+      "Dois banheiros",
+      "Trechos da rua e área à beira da lagoa"
+    ],
+    "observacoes": [
+      "O pátio coberto combina cozinha, área de refeições e assentos de descanso; a cobertura permite usar boa parte desse espaço mesmo com sol forte ou chuva.",
+      "A sala interna oferece uma alternativa de convivência em dias de chuva, além do espaço externo.",
+      "As imagens mostram dormitórios mobiliados com camas convencionais e ventiladores, e banheiros com chuveiro e box.",
+      "O quintal de brita parece amplo e a entrada é aberta, sugerindo espaço para estacionar os dois carros, embora a capacidade não esteja declarada.",
+      "As fotos da lagoa mostram um espaço público à beira d'água; não representam uma instalação de lazer dentro da propriedade."
+    ],
+    "limitacoes": [
+      "As imagens não permitem confirmar a quantidade total de lugares à mesa para oito pessoas.",
+      "O número de vagas não é informado; a aparência do pátio sugere espaço, mas não confirma dimensões ou manobra simultânea dos dois carros.",
+      "As fotos não permitem avaliar conforto dos colchões, ruído nos quartos nem o desempenho dos ventiladores em noites muito quentes."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [
+        "Descrição do anúncio: lagoa a 700 m e praia a 4 km.",
+        "Descrição do anúncio afirma proximidade de serviços e comércio; não especifica quais nem distâncias.",
+        "Texto complementar identifica o imóvel em Balneário Barra do Sul, Santa Catarina.",
+        "Fotos da galeria mostram rua pavimentada e uma área pública junto à lagoa, sem comprovar trajeto ou distância exata."
+      ],
+      "pontos_positivos": [
+        "Lagoa próxima para passeio ou lazer fora de casa.",
+        "A localização declarada próxima de serviços pode facilitar compras e necessidades cotidianas."
+      ],
+      "pontos_negativos": [
+        "A praia fica a 4 km segundo o anúncio, tornando provável o uso dos carros para idas e voltas frequentes à praia."
+      ],
+      "justificativa": "A lagoa próxima e a alegada proximidade de serviços favorecem passeios e tarefas, mas a praia principal está a 4 km, distância pouco prática para várias idas diárias a pé com o grupo. A dependência de carro para a rotina de praia é uma concessão administrável, sem evidência de problemas nas vias.",
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Anúncio e texto complementar: capacidade para oito hóspedes, três quartos e seis camas.",
+        "Descrição informa que dois quartos são internos e o terceiro é externo, com banheiro completo externo.",
+        "Descrição informa ventilador em todos os quartos; o anúncio não oferece ar-condicionado.",
+        "Fotos da galeria mostram camas convencionais nos quartos e ventiladores em dormitórios."
+      ],
+      "pontos_positivos": [
+        "Três quartos e camas convencionais distribuem o grupo sem depender de colchões na varanda ou de transformar a sala em dormitório.",
+        "Ventiladores são declarados em todos os quartos."
+      ],
+      "pontos_negativos": [
+        "Um dos quartos fica separado da parte interna da casa, exigindo acesso pelo exterior para circular entre esse dormitório e os demais ambientes."
+      ],
+      "justificativa": "A configuração anunciada para oito pessoas, com três quartos e seis camas, parece funcional e as imagens mostram camas convencionais. O ventilador em cada quarto atende à ventilação básica, sem evidência de desconforto térmico. O quarto externo oferece separação, mas também exige deslocamento ao ar livre para acessar a casa; colchões na varanda são expressamente proibidos e não parecem necessários pela configuração anunciada.",
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Descrição: cozinha externa com fogão de mesa, duas pias, churrasqueira, fogão a lenha e duas geladeiras externas.",
+        "Comodidades anunciadas incluem utensílios, pratos e talheres, freezer, fogão, forno e água quente.",
+        "Anúncio informa dois banheiros completos: um interno para os dois quartos internos e outro externo para o quarto externo.",
+        "Estacionamento gratuito no local é anunciado; as fotos mostram uma área de brita ampla, mas o número de vagas não é declarado.",
+        "Wi-Fi é listado como comodidade."
+      ],
+      "pontos_positivos": [
+        "Cozinha bem equipada, com duas pias e duas geladeiras, facilita preparar e armazenar refeições para oito pessoas.",
+        "Dois banheiros completos permitem dividir o uso conforme a localização dos quartos.",
+        "A área de estacionamento parece comportar os dois carros, embora isso seja uma inferência visual."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A cozinha externa tem estrutura especialmente prática para refeições em grupo: duas pias, equipamentos variados e duas geladeiras, com relatos de hóspedes que a consideram bem equipada para cozinhar. Os dois banheiros atendem às necessidades básicas do grupo, embora um fique junto ao quarto externo. O estacionamento gratuito no local e o pátio visualmente amplo parecem adequados aos dois carros, sem confirmação explícita do número de vagas.",
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Fotos da galeria mostram pátio amplo e coberto com sofás, cadeiras, rede e área de refeições.",
+        "Descrição anuncia cozinha externa, churrasqueira, fogão a lenha, área de jantar externa e sofás internos e externos.",
+        "Fotos mostram sala interna com sofá e televisão, oferecendo alternativa coberta.",
+        "Texto complementar descreve quintal privativo e rede de descanso.",
+        "A capacidade exata de assentos para refeição simultânea de oito pessoas não está informada."
+      ],
+      "pontos_positivos": [
+        "Pátio coberto reúne preparo de comida, refeições e descanso, favorecendo a convivência durante boa parte do dia.",
+        "Sala interna oferece espaço alternativo para conversar e descansar em caso de chuva.",
+        "Rede, sofás e cadeiras oferecem diferentes opções de relaxamento."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "O pátio coberto é o principal diferencial para a rotina do grupo: a cozinha e a churrasqueira ficam junto aos assentos e à área de refeições, permitindo cozinhar e conversar no mesmo espaço. A sala interna complementa a convivência em dias de chuva. As imagens mostram vários assentos, mas não permitem confirmar se a mesa acomoda os oito simultaneamente; isso limita a certeza sobre refeições coletivas, sem evidência de que o restante da convivência fique comprometido.",
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Fotos da galeria mostram pisos, paredes, móveis e instalações aparentemente íntegros e organizados.",
+        "Texto complementar informa avaliação de limpeza 4,9/5.",
+        "Nove comentários capturados são majoritariamente favoráveis; hóspedes descrevem a casa como aconchegante e bem equipada, sem relatar problemas de higiene ou manutenção."
+      ],
+      "pontos_positivos": [
+        "A conservação aparente é satisfatória, sem sinais visíveis de danos relevantes.",
+        "A avaliação de limpeza informada é alta e não há reclamações de higiene na amostra de comentários."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "As imagens mostram ambientes organizados e acabamentos aparentemente íntegros, sem sinais evidentes de infiltração, mofo ou danos importantes. A avaliação de limpeza de 4,9/5 reforça a impressão favorável. As fotos não garantem as condições da próxima estadia, mas não há ressalvas concretas que justifiquem reduzir a nota.",
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "Texto complementar informa nota geral 4,89/5 em nove avaliações e exatidão do anúncio 5,0/5.",
+        "Comentários capturados descrevem a anfitriã como atenciosa e responsiva; um hóspede relata que já se hospedou duas vezes.",
+        "Dados do anúncio: taxa de resposta de 100% e resposta em até uma hora.",
+        "A captura indica oferta para as datas, mas informa que o anfitrião tem até 24 horas para confirmar o pedido de reserva."
+      ],
+      "pontos_positivos": [
+        "Avaliações favoráveis e nota máxima de exatidão sustentam consistência entre anúncio e experiência relatada.",
+        "Há relatos positivos sobre atendimento e resposta rápida, coerentes com a taxa de resposta declarada."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "O histórico disponível é consistentemente favorável, incluindo avaliação alta de exatidão, comentários sobre atendimento atencioso e uma hóspede que retornou. A anfitriã declara resposta em até uma hora. A reserva ainda depende de confirmação do anfitrião, conforme o fluxo informado; isso é uma condição do processo, não evidência de falha de entrega.",
+      "nota": 8.5,
+      "confianca": "alto",
+      "provisorio": false
+    }
+  },
   "elegibilidade": {
-    "status": "elegivel_na_captura",
+    "status": "potencialmente_elegivel",
     "motivos": [
-      "Total anunciado de R$ 1800.00 para 8 hóspedes de 06/02/2027 a 09/02/2027, com oferta exibida e botão Reservar. Capacidade permitida de pelo menos 8 pessoas.",
-      "Não foram identificadas taxas obrigatórias adicionais com valor ou aplicabilidade comprovados. Total exibido utilizado sem estimativas.",
-      "Estacionamento gratuito no local e na rua anunciado; pátio britado visível, número de vagas internas não especificado.",
-      "Pedido de reserva sujeito à confirmação em 24 horas; check-in 10h–12h (janela estreita), checkout até 16h; cancelamento gratuito antes de 05/02. Regra de não colocar colchões na varanda não é incompatível com o uso previsto."
+      "A captura mostra oferta para 06/02/2027 a 09/02/2027 para oito hóspedes e informa capacidade máxima de oito.",
+      "O total exibido para as datas é R$ 1.800, abaixo do teto de R$ 3.600; o valor por pessoa é R$ 225.",
+      "A reserva exige confirmação do anfitrião, que tem até 24 horas para responder.",
+      "O anúncio informa check-in das 10:00 às 12:00 e checkout antes das 16:00."
     ],
     "pendencias": [
-      "Confirmar espaço interno para os dois carros.",
-      "Confirmar janela de chegada e aceite da reserva; detalhamento das taxas não foi capturado."
+      "A captura não esclarece se todas as taxas obrigatórias estão incluídas nos R$ 1.800.",
+      "Confirmar a reserva com o anfitrião e verificar a viabilidade do horário de check-in para o grupo.",
+      "O número de vagas não é declarado; a área parece ampla nas fotos, mas a acomodação simultânea dos dois carros não está confirmada."
     ]
   },
   "preco_considerado": {
     "total_brl": 1800,
     "por_pessoa_brl": 225,
-    "origem": "anuncio_capturado",
-    "provisorio": false
-  },
-  "criterios": {
-    "localizacao_entorno": {
-      "nota": 5.5,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "A lagoa e o centro favorecem saídas curtas, mas os 4 km declarados até a praia tornam o carro uma concessão importante para as idas e voltas frequentes. O relato de tranquilidade ajuda, sem assegurar as condições no Carnaval.",
-      "pontos_positivos": [
-        "Lagoa a 700 m; comércio e centro referidos",
-        "Entorno tranquilo em relato"
-      ],
-      "pontos_negativos": [
-        "Dependência provável de carro para a praia"
-      ],
-      "evidencias": [
-        "Descrição: lagoa 700 m e praia 4 km.",
-        "Avaliações 3 e 8: tranquilidade, centro e lagoa próximos."
-      ]
-    },
-    "acomodacao_descanso": {
-      "nota": 6.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Três quartos, um externo, oferecem separação útil; as fotos mostram camas convencionais, mas o compartilhamento dos dois quartos com mais camas restringe a privacidade. Ventiladores em todos ajudam, sem comprovação de conforto térmico no verão.",
-      "pontos_positivos": [
-        "Três dormitórios e seis camas anunciadas",
-        "Quarto externo permite separar parte do grupo"
-      ],
-      "pontos_negativos": [
-        "Maior concentração de hóspedes em alguns quartos",
-        "Não há ar-condicionado anunciado"
-      ],
-      "evidencias": [
-        "Descrição: todos os quartos com ventilador, um externo; não colocar colchões na varanda.",
-        "Galeria Quarto 1: duas camas; Quarto 2: três lugares aparentes, incluindo cama maior; Quarto 3: cama de casal.",
-        "Texto complementar: 8 hóspedes, 6 camas."
-      ]
-    },
-    "infraestrutura_praticidade": {
-      "nota": 8,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "A cozinha coberta e externa tem estrutura expressiva para cozinhar em grupo: duas pias, refrigeração e opções de cocção permitem dividir tarefas. Dois banheiros separados entre casa e dependência externa são úteis, com a concessão de deslocamento; pátio e casa térrea favorecem a logística.",
-      "pontos_positivos": [
-        "Duas geladeiras, duas pias, fogões e utensílios",
-        "Dois banheiros completos, ducha externa",
-        "Estacionamento gratuito, Wi-Fi, acesso térreo"
-      ],
-      "pontos_negativos": [
-        "Banheiro externo requer sair da parte interna",
-        "Não oferece máquina de lavar"
-      ],
-      "evidencias": [
-        "Descrição: duas geladeiras, fogão de mesa e a lenha; banheiro interno e externo.",
-        "Galeria Cozinha completa e pátio: bancada comprida, pia e refrigerador; banheiros com boxes.",
-        "Avaliações 3, 4 e 6 elogiam equipamentos/utensílios."
-      ]
-    },
-    "convivencia_lazer": {
-      "nota": 8.5,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "A varanda coberta comprida concentra mesa, preparo de churrasco, sofás e rede, com espaço para a reunião sem depender de um único cômodo. A sala interna dá alternativa ao tempo ruim; o quintal e a cobertura tornam a permanência especialmente versátil.",
-      "pontos_positivos": [
-        "Varanda coberta com mesa grande e assentos",
-        "Rede, sofás internos/externos, quintal privativo anunciado",
-        "Churrasqueira integrada à área social"
-      ],
-      "pontos_negativos": [
-        "Espaço aberto da varanda exposto lateralmente ao tempo"
-      ],
-      "evidencias": [
-        "Galeria Pátio e Cozinha completa: mesa comprida, assentos, rede e circulação coberta; Sala de estar com sofás.",
-        "Descrição: todos os cômodos disponíveis e sofás internos/externos.",
-        "Avaliação 7: acomodou a família em reunião."
-      ]
-    },
-    "conservacao_limpeza": {
-      "nota": 7.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A casa apresenta acabamentos simples, pisos e áreas de convivência aparentemente cuidados, sem sinal evidente de dano grave nas imagens. Avaliações gerais são favoráveis e a categoria limpeza é bem avaliada, embora os textos não aprofundem a inspeção de higiene.",
-      "pontos_positivos": [
-        "Ambientes organizados e revestimentos aparentemente íntegros",
-        "Histórico favorável de limpeza na plataforma"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Galeria: pisos, sofás, bancadas e banheiros sem avaria grave evidente.",
-        "Texto complementar: limpeza 4,9/5; sem queixa específica de higiene nos comentários capturados."
-      ]
-    },
-    "confiabilidade_hospedagem": {
-      "nota": 8.5,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "O uso dos espaços e a estrutura são descritos com detalhes compatíveis com as fotos. Relatos de retorno, correspondência ao anúncio e assistência responsiva, inclusive em cancelamento excepcional, sustentam entrega muito consistente.",
-      "pontos_positivos": [
-        "Anúncio detalha quarto/banheiro externos e regra da varanda",
-        "Hóspedes recorrentes, atendimento rápido e relato de reembolso voluntário"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Avaliações 2, 3, 8 e 9: retorno, resposta rápida, descrição fiel e reembolso fora do prazo.",
-        "Galeria confirma configuração de cozinha externa e áreas sociais."
-      ]
-    }
-  },
-  "analise_visual": {
-    "galeria_analisada": true,
-    "ambientes_identificados": [
-      "Sala",
-      "Cozinha externa coberta",
-      "Três quartos",
-      "Dois banheiros",
-      "Pátio e quintal",
-      "Exterior"
-    ],
-    "observacoes": [
-      "Mesa comprida e bancada sob telhado; varanda com rede e sofás permite distribuir atividades.",
-      "Quartos têm arranjos diferentes, com várias camas nos dois primeiros.",
-      "Área britada aberta junto à construção e portão."
-    ],
-    "limitacoes": [
-      "Mosaico WebP reduzido; não permite verificar colchões, climatização efetiva ou dimensões de vagas.",
-      "Imagens de orla/lago ilustram arredores, não lazer privativo."
-    ]
+    "origem": "texto_complementar",
+    "provisorio": true
   },
   "parecer": {
-    "resumo": "Casa térrea voltada a encontros, com excelente área coberta e cozinha coletiva, porém afastada da praia.",
-    "experiencia_esperada": "Boa para passar tardes no imóvel, preparar refeições longas e relaxar; deslocamento motorizado é provável para os dias de praia.",
+    "resumo": "Casa com estrutura voltada à convivência e ao preparo de refeições, especialmente no pátio coberto, com três quartos e dois banheiros. A praia fica a 4 km segundo o anúncio, enquanto a lagoa é declarada a 700 m.",
+    "experiencia_esperada": "O grupo tende a passar bastante tempo no pátio coberto, onde cozinha, churrasqueira, mesa e assentos ficam próximos, com a sala interna como alternativa em dias de chuva. A praia provavelmente exigirá deslocamento de carro; o quarto externo e o banheiro associado a ele criam uma separação funcional dos dois quartos internos.",
     "principais_pontos_positivos": [
-      "Área de convivência coberta e espaçosa",
-      "Cozinha adequada para refeições coletivas",
-      "Boa comunicação relatada"
+      "Cozinha externa bem equipada para refeições de grupo.",
+      "Pátio coberto com churrasqueira, rede e vários assentos.",
+      "Três quartos, dois banheiros e ventiladores declarados em todos os dormitórios.",
+      "Histórico de avaliações favoráveis sobre limpeza, exatidão e atendimento."
     ],
     "principais_pontos_negativos": [
-      "Praia a 4 km",
-      "Distribuição compartilhada dos quartos e climatização por ventiladores"
+      "Praia declarada a 4 km, o que favorece o uso de carro nas idas diárias.",
+      "Um quarto fica separado da parte interna da casa."
     ],
     "diferenciais": [
-      "Varanda com cozinha dupla, churrasqueira, rede e assentos"
+      "Pátio coberto integra cozinha, churrasqueira, refeições e descanso, favorecendo a permanência do grupo no imóvel."
     ],
     "divergencias": [],
     "pendencias": [
-      "Confirmar distribuição exata das seis camas, conforto térmico e vagas internas."
+      "Não está confirmado se o total inclui todas as taxas obrigatórias.",
+      "A mesa não tem capacidade declarada para oito pessoas.",
+      "A quantidade de vagas para os dois carros não está informada.",
+      "A reserva depende de confirmação do anfitrião."
     ]
   },
+  "fluxo_avaliacao": "provisorio",
   "metodologia_version": "carnaval-2027-1.0.0"
 }

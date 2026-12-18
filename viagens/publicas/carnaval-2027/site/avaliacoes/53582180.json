@@ -2,15 +2,153 @@
   "airbnb_id": "53582180",
   "titulo": "Casa espaçosa a 300 metros da praia da Enseada",
   "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Cozinha integrada à sala de estar e à área de refeições",
+      "Três dormitórios",
+      "Banheiros",
+      "Área externa coberta com churrasqueira",
+      "Pátio e acesso de estacionamento"
+    ],
+    "observacoes": [
+      "A cozinha mostra bancada, fogão, micro-ondas e forno; a integração com a sala facilita a convivência enquanto se prepara comida.",
+      "A área interna de refeições parece ter mesa com quatro cadeiras; a sala adjacente oferece assento adicional, mas as imagens não permitem confirmar lugares confortáveis para os oito à mesa.",
+      "Os dormitórios mostram camas convencionais, incluindo um beliche em um deles, e aparelhos de ar-condicionado; não é necessário transformar a sala em dormitório.",
+      "A área externa tem churrasqueira sob cobertura e pátio amplo, oferecendo um espaço protegido para permanecer e conversar.",
+      "Os ambientes e acabamentos aparecem organizados e bem conservados nas fotografias."
+    ],
+    "limitacoes": [
+      "As imagens não permitem confirmar a capacidade total de assentos na sala ou no pátio, nem a disposição exata das camas para todos os hóspedes.",
+      "Não é possível avaliar pelas fotos o conforto dos colchões, a potência dos aparelhos de ar-condicionado ou o funcionamento dos chuveiros.",
+      "O pátio parece comportar mais de um carro, mas a quantidade exata de vagas não é indicada; um comentário de hóspede menciona estacionamento para até três carros."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [
+        "Título e descrição do anúncio declaram distância de 300 metros da Praia da Enseada.",
+        "Imagem do mapa da galeria indica trajeto a pé de aproximadamente seis minutos até a praia.",
+        "Texto complementar informa cerca de 15 minutos a pé até a Prainha.",
+        "Hóspedes mencionam proximidade da praia e localização fácil."
+      ],
+      "pontos_positivos": [
+        "Proximidade declarada e trajeto curto a pé até a Praia da Enseada, conveniente para idas e voltas ao longo do dia.",
+        "A Prainha aparece como alternativa alcançável a pé."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A distância anunciada e o mapa com percurso de cerca de seis minutos sustentam uma localização bastante conveniente para a rotina de praia, sem depender dos carros para esse deslocamento. Há uma alternativa de passeio a pé, mas as fontes não detalham a proximidade de mercados e outros serviços; isso não impede uma avaliação positiva do acesso principal do grupo.",
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Anúncio informa capacidade para oito hóspedes, três quartos e quatro camas.",
+        "Descrição anuncia ar-condicionado em todos os quartos.",
+        "Fotos mostram três dormitórios, camas convencionais e um beliche em um dos quartos.",
+        "Comentários descrevem a casa como confortável; um hóspede a descreveu como arejada."
+      ],
+      "pontos_positivos": [
+        "Três dormitórios e quatro camas, com camas convencionais visíveis e beliche, permitem acomodar o grupo sem usar a sala para dormir.",
+        "Ar-condicionado declarado em todos os quartos é uma vantagem concreta para o descanso no verão."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A distribuição visível indica acomodação funcional para oito, sem improvisação diária de áreas sociais, e a climatização declarada em todos os quartos favorece as noites quentes. Os comentários de conforto são favoráveis, embora não avaliem colchões individualmente. A configuração exata das quatro camas e sua capacidade por quarto não está descrita em detalhe, por isso a nota é boa, mas não de excelência corroborada.",
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Anúncio declara cozinha equipada com utensílios e mostra fogão, micro-ondas, forno e bancadas nas fotos.",
+        "Anúncio informa dois banheiros e a comodidade de chuveiro externo.",
+        "A lista de comodidades informa que água quente não é oferecida.",
+        "Um hóspede relatou que os chuveiros poderiam ter duchas mais potentes e que não havia toalhas; informou que a anfitriã avisou previamente sobre a falta de toalhas.",
+        "Anúncio declara estacionamento gratuito no local; foto mostra pátio de acesso e comentário de hóspede menciona espaço para até três carros.",
+        "Máquina de lavar e Wi-Fi aparecem como comodidades anunciadas."
+      ],
+      "pontos_positivos": [
+        "A cozinha tem equipamentos visíveis e utensílios declarados, adequados para preparar refeições para o grupo.",
+        "Dois banheiros e chuveiro externo oferecem apoio à rotina após a praia.",
+        "Há estacionamento gratuito no local, e relato de hóspede menciona espaço para três carros.",
+        "Máquina de lavar e Wi-Fi apoiam a estadia de três noites."
+      ],
+      "pontos_negativos": [
+        "A ausência de água quente é declarada no anúncio, e um hóspede também observou que as duchas poderiam ser mais potentes.",
+        "Itens básicos e toalhas não são oferecidos; um comentário registra que a falta de toalhas foi comunicada previamente."
+      ],
+      "justificativa": "A cozinha parece suficientemente equipada para refeições em grupo, e dois banheiros são uma base funcional para oito pessoas com uso sucessivo. Em contrapartida, a água quente indisponível e o relato sobre baixa potência das duchas reduzem o conforto prático do banho, ainda que o período seja de verão. A falta anunciada de itens básicos e toalhas exige que o grupo leve esses materiais. O estacionamento parece adequado para os dois carros, com apoio de relato de hóspede.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Fotos mostram sala integrada à cozinha e área de refeições, com mesa aparentemente para quatro pessoas e sofá na sala.",
+        "Fotos mostram pátio externo com área coberta e churrasqueira.",
+        "Descrição anuncia churrasqueira e TV.",
+        "Hóspedes descrevem a casa como espaçosa e confortável."
+      ],
+      "pontos_positivos": [
+        "Sala integrada à cozinha favorece a conversa entre quem prepara a refeição e quem está na área social.",
+        "A churrasqueira sob cobertura e o pátio ampliam as opções de permanência ao ar livre.",
+        "A TV oferece uma alternativa de lazer dentro da casa."
+      ],
+      "pontos_negativos": [
+        "A mesa de refeições visível parece ter quatro cadeiras, limitando a refeição coletiva sentada naquele espaço; as imagens não permitem confirmar outros assentos disponíveis."
+      ],
+      "justificativa": "A integração da sala com a cozinha e a área externa coberta com churrasqueira oferecem espaços úteis para o grupo passar tempo no imóvel, inclusive em momentos de preparo de comida. A mesa fotografada parece pequena para uma refeição dos oito reunidos, embora a sala e o pátio ofereçam alternativas de convivência. Como a quantidade total de assentos não pode ser confirmada, a limitação é restrita à mesa visível e não se presume que alguém ficará sem lugar em outros momentos.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Fotos mostram pisos, paredes, cozinha, banheiros e móveis com aparência organizada e sem sinais evidentes de dano relevante.",
+        "Comentários descrevem a casa como organizada, bem equipada e confortável.",
+        "O texto complementar apresenta nota de limpeza de 5,0 em 5,0."
+      ],
+      "pontos_positivos": [
+        "A conservação aparente é boa, com ambientes organizados e acabamentos sem problemas relevantes visíveis.",
+        "A nota de limpeza informada e os comentários sobre organização reforçam uma expectativa favorável de cuidado."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "As imagens mostram ambientes visualmente organizados e sem sinais claros de desgaste importante, e as avaliações disponíveis são favoráveis quanto à limpeza e organização. Fotografias não garantem as condições da próxima estadia, mas, em conjunto com os relatos, sustentam uma avaliação acima do básico.",
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "O anúncio apresenta oito avaliações e nota geral de 4,88; o texto complementar informa avaliações máximas em limpeza, exatidão, check-in, comunicação e localização.",
+        "Comentários afirmam que a estadia correspondeu à descrição e elogiam a atenção e rapidez da anfitriã.",
+        "O anúncio informa taxa de resposta de 100% e resposta em até uma hora.",
+        "Um hóspede relatou que a anfitriã avisou previamente sobre a ausência de toalhas.",
+        "Um comentário aponta chuveiros que poderiam ser mais potentes, sem relatar divergência entre o anunciado e o entregue."
+      ],
+      "pontos_positivos": [
+        "Relatos convergentes de correspondência com a descrição, atendimento atencioso e resposta rápida.",
+        "Histórico de avaliações muito favorável, incluindo nota máxima de exatidão informada no anúncio.",
+        "A falta de toalhas foi comunicada previamente, segundo relato de hóspede."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "O histórico disponível sustenta uma expectativa forte de entrega coerente e atendimento responsivo: os comentários elogiam a correspondência com o anúncio e a anfitriã, e a taxa de resposta declarada é alta. A observação sobre a potência dos chuveiros informa a infraestrutura, mas não demonstra falha de entrega ou descrição enganosa. A amostra é de oito avaliações, suficiente para uma leitura favorável, sem justificar uma conclusão excepcional.",
+      "nota": 8.5,
+      "confianca": "alto",
+      "provisorio": false
+    }
+  },
   "elegibilidade": {
-    "status": "potencialmente_elegivel",
+    "status": "elegivel_na_captura",
     "motivos": [
-      "Total de R$ 3100.00 exibido na oferta de 06/02/2027 a 09/02/2027 para 8 hóspedes; botão Reservar habilitado. Não há taxa obrigatória adicional de valor identificado na captura.",
-      "Capacidade anunciada de oito; estacionamento gratuito, até três carros segundo comentário de março/2025. Check-in após 10h; checkout até 12h.",
-      "Pedido de reserva depende de aprovação em até 24h; cancelamento gratuito antes de 07/01 e parcial antes de 30/01."
+      "A captura mostra oferta para 06/02/2027 a 09/02/2027 para oito hóspedes, capacidade anunciada de oito e botão de reserva habilitado.",
+      "O total exibido para as datas e ocupação é R$ 3.100, abaixo do teto de R$ 3.600; corresponde a R$ 387,50 por pessoa para o período.",
+      "O anúncio declara estacionamento gratuito no local; um comentário menciona espaço para até três carros, suficiente para os dois veículos previstos.",
+      "Check-in indicado depois das 10:00 e checkout antes das 12:00, horários compatíveis com o roteiro informado."
     ],
     "pendencias": [
-      "Confirmação de aprovação pelo anfitrião e detalhamento de taxas no fechamento."
+      "A quantidade de vagas não aparece especificada no anúncio; a capacidade para dois carros é apoiada pela aparência do pátio e por relato de hóspede."
     ]
   },
   "preco_considerado": {
@@ -19,160 +157,27 @@
     "origem": "anuncio_capturado",
     "provisorio": false
   },
-  "criterios": {
-    "localizacao_entorno": {
-      "nota": 8.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Os 300 m anunciados até a Enseada e os relatos de proximidade e fácil localização sustentam idas frequentes a pé. A Prainha e a praça são alternativas de passeio próximas segundo os destaques. Serviços comerciais não estão detalhados, mas a rotina de praia é muito bem atendida.",
-      "pontos_positivos": [
-        "Praia a cerca de 300 m declarados",
-        "Praça e Prainha acessíveis a pé segundo destaque",
-        "Local tranquilo em relatos"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Descrição: 300 m da Praia da Enseada.",
-        "Destaques: praça a cerca de 5 min a pé e Prainha a cerca de 15 min.",
-        "Comentário dezembro/2025: fácil localização e próxima da praia.",
-        "Galeria: mapa ilustrativo de trajeto de seis minutos a pé."
-      ]
-    },
-    "acomodacao_descanso": {
-      "nota": 8,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "A galeria mostra três camas de casal e um beliche, oferecendo oito lugares convencionais em três quartos sem ocupar a sala. Há ar-condicionado em todos os dormitórios, corroborado por hóspede, e cortinas. A separação do piso superior em relação à sala favorece o repouso.",
-      "pontos_positivos": [
-        "Oito lugares em camas fixas observadas",
-        "Três quartos com ar-condicionado",
-        "Cortinas e ambientes separados"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Galeria: quarto com cama casal e beliche, dois outros com cama casal; escada interna e portas.",
-        "Descrição: ar-condicionado em todos os quartos.",
-        "Comentário março/2025 confirma climatização de todos os quartos; janeiro/2025 relata casa arejada e confortável."
-      ]
-    },
-    "infraestrutura_praticidade": {
-      "nota": 7.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "A cozinha integrada conta com bancada de apoio ampla, cooktop, refrigerador e equipamentos embutidos. Dois banheiros, área de serviço e estacionamento relatado para até três carros reduzem gargalos. A ducha fraca foi relatada e a lista exclui água quente, que precisa ser esclarecida pois há chuveiros documentados; a ausência de toalhas foi informada previamente.",
-      "pontos_positivos": [
-        "Bancada ampla e cozinha equipada",
-        "Dois banheiros e máquina de lavar anunciada",
-        "Estacionamento para até três carros segundo hóspede"
-      ],
-      "pontos_negativos": [
-        "Relato de chuveiros pouco potentes",
-        "Toalhas não disponibilizadas segundo relato e aviso prévio",
-        "Escada interna para acessar dormitórios"
-      ],
-      "evidencias": [
-        "Galeria: bancada tipo ilha, geladeira, cooktop, forno e micro-ondas aparentes; área de serviço e banheiros com box.",
-        "Comentário março/2025: estacionamento até três carros e ducha poderia ser mais potente; ausência de toalhas informada.",
-        "Comodidades: água quente indisponível, lavadora disponível."
-      ]
-    },
-    "convivencia_lazer": {
-      "nota": 7,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Área integrada viabiliza refeições em conjunto, e a churrasqueira coberta amplia a permanência mesmo com chuva. O espaço interno tem sofá e mesa, mas não apresenta oito assentos confortáveis simultâneos; a área externa é funcional e ampla em circulação, embora parte sirva ao estacionamento.",
-      "pontos_positivos": [
-        "Churrasqueira coberta e área aberta",
-        "Sala integrada à cozinha e mesa de refeições",
-        "TV inteligente relatada e varanda"
-      ],
-      "pontos_negativos": [
-        "Assentos internos e mesa aparentemente limitados para oito juntos",
-        "Pátio parcialmente destinado aos veículos"
-      ],
-      "evidencias": [
-        "Galeria: mesa com cadeiras, sofá, TV, área coberta com churrasqueira e bancada, pátio frontal.",
-        "Comentário março/2025: smart TV e churrasqueira."
-      ]
-    },
-    "conservacao_limpeza": {
-      "nota": 7.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Os revestimentos e superfícies visíveis aparecem bem mantidos e arrumados, sem dano relevante identificado. Relatos de casa organizada e bem equipada reforçam o cuidado, mas não há documentação detalhada sobre higiene ou manutenção excepcional.",
-      "pontos_positivos": [
-        "Aparência organizada e conservação satisfatória",
-        "Relatos favoráveis de organização"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Galeria: pisos revestidos, banheiros com vidro e móveis sem dano relevante visível.",
-        "Comentário fevereiro/2025: equipada, organizada e muito espaçosa."
-      ]
-    },
-    "confiabilidade_hospedagem": {
-      "nota": 8,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Os relatos reiteram correspondência com descrição, comunicação rápida e apoio durante a estadia. A anfitriã avisou previamente sobre toalhas, demonstrando transparência sobre a limitação. O histórico de oito avaliações é favorável, embora modesto.",
-      "pontos_positivos": [
-        "Relatos concretos de exatidão e assistência",
-        "Aviso prévio sobre ausência de toalhas",
-        "Resposta anunciada em até uma hora"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Comentários fevereiro e dezembro/2025: conforme descrição e respostas rápidas.",
-        "Comentário março/2025: anfitriã avisou sobre toalhas e ajudou de prontidão.",
-        "Texto complementar: 5 anos hospedando e 100% de resposta."
-      ]
-    }
-  },
-  "analise_visual": {
-    "galeria_analisada": true,
-    "ambientes_identificados": [
-      "Fachada e garagem",
-      "Varanda e churrasqueira coberta",
-      "Cozinha e jantar integrados",
-      "Sala",
-      "Área de serviço",
-      "Escada",
-      "Três quartos",
-      "Dois banheiros",
-      "Mapa de acesso"
-    ],
-    "observacoes": [
-      "Cozinha com bancada ampla de apoio e área social linear.",
-      "Três quartos mostram camas fixas; um inclui beliche.",
-      "Área externa coberta de churrasqueira, pátio murado e acesso por portão."
-    ],
-    "limitacoes": [
-      "Não comprova potência ou temperatura das duchas, dimensões exatas da garagem, alcance do Wi-Fi ou capacidade total dos assentos.",
-      "Mapa é material do anúncio, sem validação independente do trajeto."
-    ]
-  },
   "parecer": {
-    "resumo": "Casa funcional para oito pessoas, com descanso bem estruturado e acesso conveniente à praia.",
-    "experiencia_esperada": "Viabiliza idas a pé à praia e churrasco em casa, com quarto e climatização para todos e logística favorável aos carros.",
+    "resumo": "Casa inteira perto da Praia da Enseada, com três dormitórios, ar-condicionado anunciado em todos os quartos e área externa coberta com churrasqueira. A experiência é especialmente favorável para alternar praia e permanência na casa, com ressalvas práticas sobre os banhos e a configuração dos lugares para refeições.",
+    "experiencia_esperada": "O grupo pode ir à praia a pé e retornar ao imóvel ao longo do dia. A cozinha integrada favorece a convivência durante o preparo das refeições, enquanto o pátio coberto e a churrasqueira oferecem uma opção ao ar livre. Os dormitórios parecem acomodar os oito sem converter a sala em quarto; a falta de água quente e a mesa aparentemente pequena são concessões a considerar na rotina.",
     "principais_pontos_positivos": [
-      "Climatização nos três quartos",
-      "Oito lugares em camas fixas",
-      "Praia próxima e garagem ampla segundo relato"
+      "Praia da Enseada a cerca de 300 metros, com trajeto a pé de aproximadamente seis minutos indicado na galeria.",
+      "Três dormitórios, quatro camas e ar-condicionado anunciado em todos os quartos.",
+      "Cozinha com equipamentos visíveis, área externa coberta com churrasqueira e estacionamento gratuito.",
+      "Histórico de avaliações favorável quanto à limpeza, correspondência com o anúncio e atendimento."
     ],
     "principais_pontos_negativos": [
-      "Chuveiros com potência criticada",
-      "Assentos internos limitados para reunir os oito"
+      "Anúncio informa que não há água quente; hóspede também relatou duchas que poderiam ser mais potentes.",
+      "A mesa de refeições visível aparenta ter quatro cadeiras, e não foi possível confirmar a capacidade total de assentos para oito."
     ],
     "diferenciais": [
-      "Check-in bastante cedo e churrasqueira coberta"
+      "A combinação de proximidade da praia com uma área externa coberta e churrasqueira favorece alternar passeios curtos e convivência no próprio imóvel."
     ],
-    "divergencias": [
-      "Água quente listada como indisponível; relato refere-se a chuveiros pouco potentes, sem comprovar fornecimento de água aquecida."
-    ],
+    "divergencias": [],
     "pendencias": [
-      "Confirmar água quente, potência dos chuveiros e quais itens de banho levar.",
-      "Confirmar aprovação da reserva, regras integrais e manutenção da capacidade da garagem."
+      "Confirmar com o anfitrião a quantidade de vagas disponível para os dois carros e os assentos para refeições em grupo."
     ]
   },
+  "fluxo_avaliacao": "provisorio",
   "metodologia_version": "carnaval-2027-1.0.0"
 }

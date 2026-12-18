@@ -2,16 +2,143 @@
   "airbnb_id": "847708830219338805",
   "titulo": "Apartamento econômico com ar a 50m da Prainha!",
   "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Dois dormitórios com camas de casal e beliches",
+      "Cozinha e área de jantar",
+      "Banheiro",
+      "Fachada do edifício e área de estacionamento",
+      "Prainha e outras imagens de praias da região"
+    ],
+    "observacoes": [
+      "Os interiores têm acabamento simples, com pisos e paredes revestidos; as imagens mostram camas de casal e beliches nos dormitórios.",
+      "A cozinha apresenta fogão, geladeira, pia e mesa de jantar em um ambiente aparentemente compacto. Em algumas vistas, uma cama aparece próxima à área de jantar, sem que seja possível definir com segurança a separação entre os ambientes.",
+      "O banheiro fotografado tem box, vaso e lavatório. A fachada mostra uma área de estacionamento parcialmente coberta, mas não permite confirmar visualmente a capacidade para dois carros.",
+      "As fotos da praia reforçam o atrativo do entorno, mas não são áreas de lazer do imóvel."
+    ],
+    "limitacoes": [
+      "A área comum do condomínio com churrasqueira e mesa ampla não aparece nas imagens, portanto sua configuração e capacidade não puderam ser verificadas visualmente.",
+      "Não há vistas suficientes para confirmar a distribuição completa dos ambientes, a quantidade total de assentos ou quais cômodos recebem climatização.",
+      "A fotografia do estacionamento não permite aferir a disposição das duas vagas declaradas."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [
+        "Descrição do anúncio: Prainha a cerca de 50 m; Praia Grande a aproximadamente 10 minutos a pé, conforme texto complementar.",
+        "Texto complementar: endereço indicado na Enseada, próximo ao calçadão da Prainha, bares e restaurantes.",
+        "Comentários de hóspedes mencionam proximidade de praia, mercado, padaria, farmácia e restaurantes.",
+        "Imagens da galeria mostram a Prainha e a rua do edifício."
+      ],
+      "pontos_positivos": [
+        "A proximidade declarada da Prainha permite ir e voltar a pé com facilidade durante o dia.",
+        "Relatos corroboram acesso próximo a serviços e a outras praias; os dois carros podem ser mais úteis para passeios esporádicos do que para a rotina imediata."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A proximidade da Prainha é um diferencial concreto para uma rotina centrada na praia, e relatos confirmam serviços úteis nas redondezas e outras praias acessíveis a pé. A localização favorece bem o roteiro sem depender dos carros para cada saída cotidiana.",
+      "nota": 9,
+      "confianca": "alto",
+      "provisorio": false
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Descrição e distribuição de camas do anúncio: dois quartos, cada um com uma cama de casal e um beliche; a capacidade anunciada é de oito hóspedes.",
+        "Comodidades do anúncio incluem cortinas blackout, ar-condicionado split e ventiladores portáteis; não há informação sobre quais quartos são climatizados.",
+        "As imagens mostram camas de casal e beliches em dormitórios simples.",
+        "Um comentário de hóspede relata colchões muito desconfortáveis e ruído do ar-condicionado e de máquina de lavar de outro apartamento durante a noite; outros comentários são favoráveis, sem relatar esse problema."
+      ],
+      "pontos_positivos": [
+        "As camas declaradas nos dois quartos acomodam oito pessoas sem depender do sofá-cama indicado separadamente na distribuição capturada.",
+        "Blackout, ar-condicionado split e ventiladores são recursos anunciados para o descanso."
+      ],
+      "pontos_negativos": [
+        "Um hóspede relatou colchões muito desconfortáveis e ruídos noturnos que dificultaram dormir; é um relato específico, mas diretamente relevante ao descanso."
+      ],
+      "justificativa": "A distribuição de camas nos dois quartos atende numericamente ao grupo sem improvisar dormitórios na sala, e há recursos de climatização e blackout anunciados. A avaliação isolada sobre colchões e ruído é uma ressalva concreta para o sono, embora não apareça como padrão nos demais comentários. A cobertura do ar-condicionado entre os ambientes não está especificada.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Descrição do anúncio anuncia cozinha, dois banheiros e duas vagas de estacionamento.",
+        "Comodidades capturadas incluem geladeira, fogão a gás, forno, utensílios básicos, pratos, talheres e mesa de jantar.",
+        "A galeria mostra fogão, geladeira, pia e mesa; há também uma imagem de banheiro.",
+        "A lista de comodidades capturada indica água quente como não incluída.",
+        "Wi-Fi e estacionamento gratuito no local são anunciados; check-in depois das 14h e checkout antes das 12h."
+      ],
+      "pontos_positivos": [
+        "Dois banheiros para oito pessoas permitem dividir os usos sucessivos da rotina.",
+        "A cozinha tem os equipamentos básicos anunciados para preparar refeições, e o anúncio declara duas vagas gratuitas."
+      ],
+      "pontos_negativos": [
+        "A captura lista água quente como não incluída, uma limitação prática para os banhos, ainda que a estadia seja no verão."
+      ],
+      "justificativa": "A cozinha está equipada com os recursos básicos para refeições do grupo, e dois banheiros e duas vagas declaradas ajudam a organizar a rotina. As imagens sugerem uma cozinha simples e compacta, sem demonstrar impedimento ao preparo normal das refeições. A informação de que água quente não está incluída é uma limitação relevante; a disposição exata das vagas e a capacidade da mesa não puderam ser confirmadas visualmente.",
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Descrição do anúncio informa área comum do condomínio com mesa ampla e churrasqueira disponível aos hóspedes.",
+        "Comodidades incluem TV e mesa de jantar.",
+        "A galeria mostra uma mesa na área de cozinha/jantar, mas não apresenta uma vista completa da sala nem da churrasqueira comum.",
+        "A distribuição capturada também menciona sofá-cama na sala de estar."
+      ],
+      "pontos_positivos": [
+        "A churrasqueira e a mesa ampla da área comum oferecem uma alternativa para refeições e encontros do grupo.",
+        "A proximidade da praia amplia as opções de lazer sem deslocamentos de carro."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "O apartamento oferece cozinha e área de jantar, e a churrasqueira compartilhada do condomínio pode complementar a convivência de oito pessoas. A galeria não permite avaliar o conforto da sala, a quantidade de assentos ou a configuração do espaço comum; por isso, a nota reconhece as opções declaradas, sem presumir que a área seja exclusiva ou que todos os lugares estejam confirmados.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "As imagens mostram interiores simples, com revestimentos e mobiliário sem sinais evidentes de dano importante nas áreas fotografadas.",
+        "O anúncio apresenta nota de limpeza 4,8/5 e avaliação geral 4,81/5, com 36 avaliações.",
+        "Um comentário de hóspede descreve o ambiente como impecável; os demais comentários capturados não apontam problemas recorrentes de limpeza ou manutenção."
+      ],
+      "pontos_positivos": [
+        "As avaliações e o comentário sobre o ambiente impecável apoiam uma expectativa favorável de limpeza.",
+        "Nas imagens disponíveis, não aparecem sinais claros de infiltração, mofo ou deterioração relevante."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "Embora o acabamento e o mobiliário sejam simples, as imagens não mostram problemas evidentes de conservação, e a nota de limpeza e os relatos disponíveis sustentam uma condição geralmente bem cuidada. As fotografias não garantem o estado na próxima estadia, mas não há evidência que justifique apontar defeito concreto.",
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "O anúncio informa 36 avaliações e nota geral 4,81/5; a amostra capturada contém dez comentários, majoritariamente positivos.",
+        "A nota de exatidão do anúncio é 4,9/5, e as notas de check-in e comunicação são 5,0/5.",
+        "Vários comentários descrevem o anfitrião como atencioso, ágil e prestativo; o anúncio informa taxa de resposta de 100% e resposta em até uma hora.",
+        "Um comentário relata que o apartamento correspondeu às fotos; outro relata colchões desconfortáveis, sem afirmar divergência entre anúncio e entrega."
+      ],
+      "pontos_positivos": [
+        "As avaliações disponíveis apoiam consistência do anúncio e boa comunicação do anfitrião.",
+        "Há relatos de recepção positiva e de correspondência entre o imóvel e as fotos."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A quantidade de avaliações, a nota alta de exatidão e os relatos sobre comunicação e recepção sustentam uma expectativa favorável de entrega. O relato negativo sobre colchões informa o critério de descanso, mas não demonstra promessa descumprida. Não há divergência material comprovada entre as fotos e a descrição.",
+      "nota": 8.5,
+      "confianca": "alto",
+      "provisorio": false
+    }
+  },
   "elegibilidade": {
     "status": "inelegivel",
     "motivos": [
-      "Texto complementar: nas datas e ocupação solicitadas, a página exige estadia mínima de 5 dias e oferece alteração das datas; três noites são incompatíveis com a condição capturada.",
-      "Não há total utilizável para 8 hóspedes e 3 noites.",
-      "Duas vagas gratuitas declaradas; verificar alocação e se são cobertas.",
-      "Check-in após 14h, checkout até 12h, equipe do edifício para entrada; cancelamento gratuito antes de 07/01 quando aplicável."
+      "O texto da captura informa estadia mínima de 5 dias, incompatível com o período solicitado de 3 noites.",
+      "O preço total para as datas e oito hóspedes não foi capturado, portanto também não há confirmação de que o total esteja dentro do teto de R$ 3.600."
     ],
     "pendencias": [
-      "A estadia mínima de cinco dias impede a reserva nas condições capturadas; só reavaliar elegibilidade se essa exigência mudar."
+      "A captura também exibe as datas de 6 a 9 de fevereiro de 2027, mas não confirma disponibilidade; a indicação de estadia mínima de 5 dias precisa ser esclarecida para esse período."
     ]
   },
   "preco_considerado": {
@@ -20,153 +147,32 @@
     "origem": "desconhecido",
     "provisorio": true
   },
-  "criterios": {
-    "localizacao_entorno": {
-      "nota": 9,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "A Prainha a 50 m, outra praia acessível a pé e diversos serviços de rotina citados por hóspedes permitem aproveitar o litoral com baixa dependência do carro. A variedade de praias e trilhas anunciadas favorece passeios ocasionais.",
-      "pontos_positivos": [
-        "Prainha a 50 m e Praia Grande a cerca de 10 minutos a pé no destaque",
-        "Mercado, padaria, farmácia e restaurantes citados",
-        "Outras praias e trilhas nas proximidades anunciadas"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Descrição e texto complementar: rua Rio de Janeiro, Enseada, 50 m da Prainha.",
-        "Avaliações 2, 3, 4, 8 e 9: praia e serviços muito próximos."
-      ]
-    },
-    "acomodacao_descanso": {
-      "nota": 4.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Dois dormitórios alojam quatro pessoas cada em cama de casal e beliche, sem obrigar a ocupar a sala, porém com pouca privacidade. Um relato concreto de colchões muito desconfortáveis, ruído do ar e barulho noturno de apartamentos superiores aponta risco relevante ao descanso; não há base para afirmar recorrência.",
-      "pontos_positivos": [
-        "Camas suficientes em dormitórios",
-        "Ar-condicionado split, ventiladores e blackout anunciados"
-      ],
-      "pontos_negativos": [
-        "Quatro hóspedes por quarto",
-        "Relato de colchões desconfortáveis e ruído que dificultou dormir"
-      ],
-      "evidencias": [
-        "Descrição e distribuição: duas camas de casal e dois beliches.",
-        "Galeria: dormitório com beliche, cama maior e circulação restrita entre camas.",
-        "Avaliação 7 (julho de 2026): ruído do ar e de máquina de lavar acima, colchões desconfortáveis."
-      ]
-    },
-    "infraestrutura_praticidade": {
-      "nota": 6.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Fogão, geladeira e pia visíveis formam cozinha básica, com superfície de preparo relativamente curta. Dois banheiros e duas vagas ajudam a rotina, mas a estrutura de armazenamento e preparo não parece particularmente dimensionada para refeições complexas de oito. Água quente consta como não inclusa; confirmar se os chuveiros possuem aquecimento, pois isso pode alterar a funcionalidade dos banheiros.",
-      "pontos_positivos": [
-        "Dois banheiros e duas vagas anunciados",
-        "Fogão e geladeira, utensílios básicos, Wi-Fi e ducha externa"
-      ],
-      "pontos_negativos": [
-        "Bancada de preparo aparentemente curta",
-        "Máquina de lavar não inclusa"
-      ],
-      "evidencias": [
-        "Galeria: cozinha linear com fogão, pia e geladeira; banheiro revestido; área de estacionamento.",
-        "Comodidades: forno, fogão a gás, utensílios, varal; descrição confirma duas vagas e banheiros.",
-        "Lista de comodidades não inclusas: água quente."
-      ]
-    },
-    "convivencia_lazer": {
-      "nota": 5.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Mesa de jantar e sofá num único ambiente integrado permitem convivência básica, mas os assentos de relaxamento parecem escassos para oito. A área comum com mesa ampla e churrasqueira complementa, porém é compartilhada e não garante uso exclusivo.",
-      "pontos_positivos": [
-        "Mesa interna com várias cadeiras",
-        "Churrasqueira e mesa comunitárias",
-        "TV e sala integrada"
-      ],
-      "pontos_negativos": [
-        "Poucos assentos de relaxamento na sala",
-        "Área externa de lazer compartilhada"
-      ],
-      "evidencias": [
-        "Galeria: mesa escura, sofá e cozinha no mesmo cômodo; imagens de praia são externas à hospedagem.",
-        "Descrição: área comum do condomínio com mesa ampla e churrasqueira."
-      ]
-    },
-    "conservacao_limpeza": {
-      "nota": 7,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "O imóvel simples parece funcional e cuidado, com revestimentos básicos e organização satisfatória. Um relato aponta ambiente impecável; não se identificam problemas graves de higiene na amostra, embora ela não cubra todo o histórico.",
-      "pontos_positivos": [
-        "Ambientes aparentemente limpos e organizados",
-        "Relato direto de ambiente impecável"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Galeria: banheiro, cozinha e camas arrumados, acabamento simples.",
-        "Avaliação 6: ambiente impecável; texto complementar: limpeza 4,8/5."
-      ]
-    },
-    "confiabilidade_hospedagem": {
-      "nota": 8.5,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "O anúncio explicita simplicidade, camas e condição compartilhada da churrasqueira. Diversos hóspedes confirmam correspondência às fotos e suporte ágil. A crítica ao descanso é pertinente ao conforto, sem indicar engano; a estadia mínima aparece de forma explícita na página.",
-      "pontos_positivos": [
-        "Atendimento reiteradamente elogiado",
-        "Correspondência ao anúncio corroborada",
-        "Área comum e estadia mínima transparentes"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Avaliações 1, 3, 7, 8 e 10: suporte, simplicidade conforme fotos e correspondência às promessas.",
-        "Texto complementar: exatidão 4,9/5, check-in e comunicação 5/5; estadia mínima de 5 dias."
-      ]
-    }
-  },
-  "analise_visual": {
-    "galeria_analisada": true,
-    "ambientes_identificados": [
-      "Exterior do prédio",
-      "Sala e cozinha integradas",
-      "Dois dormitórios",
-      "Banheiro",
-      "Estacionamento",
-      "Imagens da região"
-    ],
-    "observacoes": [
-      "Camas de casal/beliches ocupam parte importante dos quartos.",
-      "Mesa de jantar e sofá próximos à bancada de cozinha, com circulação integrada.",
-      "Fotografias de praias e paisagem não constituem lazer próprio do condomínio."
-    ],
-    "limitacoes": [
-      "Segundo banheiro e churrasqueira comunitária não são demonstrados inequivocamente na galeria.",
-      "Não é possível avaliar ruído ou qualidade dos colchões nas fotos; há relato específico."
-    ]
-  },
   "parecer": {
-    "resumo": "Apartamento simples muito conveniente para praia e serviços, com limitações de descanso e convivência privada.",
-    "experiencia_esperada": "Favorece passeios a pé e refeições básicas; para permanecer longos períodos no imóvel, a concentração dos dormitórios e a área social compacta são concessões.",
+    "resumo": "Apartamento simples e bem localizado, com acomodação anunciada para oito pessoas, dois banheiros e recursos básicos para cozinhar. A estadia de três noites, porém, conflita com a estadia mínima de cinco dias indicada na captura.",
+    "experiencia_esperada": "Se a restrição de duração puder ser resolvida, o grupo terá acesso muito prático à Prainha e a serviços próximos, com cozinha e churrasqueira compartilhada como opções para permanecer no local. O descanso é menos certo devido a um relato específico de colchões desconfortáveis e ruído noturno.",
     "principais_pontos_positivos": [
-      "Localização excepcionalmente prática",
-      "Duas vagas e dois banheiros",
-      "Atendimento corroborado"
+      "Prainha a cerca de 50 m e serviços próximos relatados por hóspedes.",
+      "Dois quartos com camas de casal e beliches, além de dois banheiros.",
+      "Anfitrião bem avaliado por comunicação e atendimento."
     ],
     "principais_pontos_negativos": [
-      "Relato de ruído e colchões desconfortáveis",
-      "Convivência privativa limitada e churrasqueira compartilhada"
+      "A estadia mínima de cinco dias indicada na captura não corresponde às três noites pretendidas.",
+      "Um comentário relata colchões desconfortáveis e ruído noturno.",
+      "A captura lista água quente como não incluída."
     ],
     "diferenciais": [
-      "Prainha e serviços acessíveis a pé"
+      "Proximidade excepcional da Prainha, com outras praias e serviços acessíveis a pé.",
+      "Área comum anunciada com mesa ampla e churrasqueira."
     ],
-    "divergencias": [],
+    "divergencias": [
+      "A captura mostra as datas solicitadas e três noites, mas também informa estadia mínima de cinco dias."
+    ],
     "pendencias": [
-      "Verificar se colchões e fontes de ruído foram tratados.",
-      "Confirmar segundo banheiro, água quente e condições de uso da área comum.",
-      "Confirmar horário e regras de utilização da churrasqueira compartilhada."
+      "Confirmar se o imóvel aceita a reserva de 6 a 9 de fevereiro de 2027 apesar da estadia mínima indicada.",
+      "Obter o preço total com taxas obrigatórias e confirmar disponibilidade para oito hóspedes.",
+      "Confirmar a configuração da área comum e a capacidade das vagas de estacionamento."
     ]
   },
+  "fluxo_avaliacao": "provisorio",
   "metodologia_version": "carnaval-2027-1.0.0"
 }

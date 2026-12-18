@@ -1,0 +1,189 @@
+{
+  "airbnb_id": "1301469175353268224",
+  "titulo": "Ambiente confortável e tranquilo",
+  "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar",
+      "Três dormitórios",
+      "Cozinha e área de jantar",
+      "Dois banheiros",
+      "Área externa coberta",
+      "Lavanderia"
+    ],
+    "observacoes": [
+      "A sala tem sofá para poucos ocupantes e circulação estreita; a TV aparece em aparelho antigo.",
+      "Os dormitórios mostram camas convencionais e mobiliário simples. Em um deles há cama de casal e cama de solteiro, e um ventilador é visível; as imagens não permitem confirmar a distribuição completa dos cinco lugares de dormir.",
+      "A cozinha tem armários, geladeira e mesa com algumas cadeiras, integrada visualmente à área de jantar; a mesa aparenta ser compacta para oito.",
+      "Os dois banheiros mostram chuveiro, vaso e pia. A área de lavanderia contém máquina de lavar.",
+      "Há uma área externa coberta e pavimentada que pode oferecer espaço adicional, mas as imagens não esclarecem sua capacidade, privacidade ou condições de uso."
+    ],
+    "limitacoes": [
+      "As fotos não mostram claramente a capacidade do estacionamento nem permitem confirmar se há duas vagas para os carros do grupo.",
+      "A distribuição exata das cinco camas, o número total de assentos e a cobertura de ventilação nos dormitórios não podem ser confirmados pelas imagens.",
+      "A área externa aparece parcialmente e não há confirmação de que seja exclusiva ou de livre uso pelos hóspedes."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [
+        "Texto complementar do anúncio: a Praça Prefeito Ewaldo Schaefer fica a cerca de 10 minutos a pé, com acesso à praia a partir do prédio.",
+        "Descrição do anúncio: imóvel próximo à praia de Balneário Camboriú.",
+        "Dados estruturados indicam o bairro/localidade como Camboriú, enquanto o texto complementar e a localização apresentada no anúncio dizem Balneário Camboriú."
+      ],
+      "pontos_positivos": [
+        "O acesso à praia é anunciado a curta caminhada, favorecendo idas e voltas sem depender dos carros.",
+        "A localização declarada está dentro da região de interesse da viagem."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A caminhada de cerca de 10 minutos até a praça com acesso à praia favorece a rotina de praia, e os dois carros podem ficar mais voltados aos passeios esporádicos. Não há evidência concreta sobre mercados, serviços ou condições do trajeto. A diferença entre Camboriú e Balneário Camboriú nos dados capturados deixa a localização exata por confirmar, embora as fontes textuais do anúncio apontem Balneário Camboriú.",
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Dados do anúncio no texto complementar: capacidade para 8 hóspedes, 3 quartos e 5 camas.",
+        "Imagens da galeria: dormitórios com camas convencionais; em um quarto aparecem uma cama de casal e uma de solteiro, e outro mostra uma cama de casal.",
+        "Comodidades estruturadas: ar-condicionado não incluído. Uma imagem mostra ventilador em um dormitório, sem confirmação de cobertura nos demais.",
+        "Comentários capturados: hóspedes descrevem o ambiente como tranquilo e acolhedor, sem relatos específicos sobre colchões ou qualidade do sono."
+      ],
+      "pontos_positivos": [
+        "Três dormitórios e cinco camas permitem acomodar o grupo sem indicação de uso obrigatório da sala como dormitório.",
+        "As camas observadas são convencionais, e os comentários disponíveis descrevem estadias tranquilas."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A capacidade anunciada atende aos oito e a galeria mostra camas convencionais em quartos separados. Não há informações suficientes para reconstruir a distribuição completa dos cinco lugares, nem relatos sobre colchões ou sono. O anúncio não inclui ar-condicionado e só é possível confirmar visualmente um ventilador; isso torna incerta a cobertura térmica dos quartos no verão, sem evidência de desconforto efetivo. A acomodação parece funcional, mas não há base para considerá-la especialmente confortável para todos.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Descrição integral do anúncio: cozinha completa com o básico do dia a dia.",
+        "Texto complementar: cozinha e lavanderia na unidade, com máquina de lavar.",
+        "Imagens da galeria: cozinha com armários, geladeira e mesa de jantar; são visíveis poucos lugares à mesa.",
+        "Dados do anúncio: dois banheiros e estacionamento gratuito no local.",
+        "Comodidades estruturadas indicam água quente como não incluída; não há confirmação visual ou textual de alternativa.",
+        "Não há informação sobre a quantidade de vagas de estacionamento."
+      ],
+      "pontos_positivos": [
+        "Dois banheiros oferecem mais flexibilidade para a higiene do grupo do que uma única instalação.",
+        "Cozinha e máquina de lavar na unidade apoiam a permanência por três noites e a preparação de refeições.",
+        "O estacionamento no local é anunciado como gratuito."
+      ],
+      "pontos_negativos": [
+        "O anúncio não inclui água quente, o que limita o conforto dos banhos, embora o período seja no verão.",
+        "A capacidade de estacionamento para os dois carros não está informada."
+      ],
+      "justificativa": "A cozinha é anunciada como completa para o básico e a imagem confirma uma estrutura utilizável, além de lavanderia. Dois banheiros favorecem a rotina de oito pessoas, embora o anúncio não inclua água quente. O estacionamento gratuito é uma vantagem, mas não há confirmação de duas vagas; essa incerteza não permite concluir que os carros não caberão. O conjunto atende ao cotidiano com algumas limitações práticas.",
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Imagens da galeria: sala estreita com sofá e TV; a área de estar visível oferece poucos assentos juntos.",
+        "Imagem da cozinha e jantar: mesa compacta com algumas cadeiras.",
+        "Imagem da área externa: corredor ou espaço pavimentado coberto, com parte de uma área de convivência ao fundo.",
+        "Texto complementar: apartamento descrito como amplo e arejado; não há comodidades de lazer específicas anunciadas além de TV e Wi-Fi."
+      ],
+      "pontos_positivos": [
+        "A área externa coberta pode complementar os espaços internos para pausas e permanência, conforme as condições de uso.",
+        "A cozinha e a área de jantar ficam próximas, facilitando a interação durante o preparo das refeições."
+      ],
+      "pontos_negativos": [
+        "A sala visível e a mesa de jantar parecem oferecer espaço e assentos limitados para reunir simultaneamente os oito hóspedes."
+      ],
+      "justificativa": "A proximidade entre cozinha e jantar favorece conversas enquanto se prepara comida, e a área externa coberta pode funcionar como alternativa à sala. Ainda assim, as imagens mostram uma sala estreita, sofá de capacidade visualmente limitada e mesa compacta, sem comprovação de lugares para os oito em conjunto. Não há outras opções de lazer anunciadas para compensar essa limitação durante períodos prolongados no imóvel.",
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Imagens da galeria: pisos, paredes, armários e instalações aparentam estar conservados e sem sinais evidentes de infiltração ou dano relevante.",
+        "Texto complementar: a nota capturada para limpeza é 5,0; o anúncio registra três avaliações.",
+        "Comentários capturados: avaliações de cinco estrelas descrevem o apartamento como acolhedor e a estadia como tranquila, sem apontar problemas de higiene."
+      ],
+      "pontos_positivos": [
+        "As imagens mostram ambientes simples, mas com aparência geral organizada e instalações aparentemente funcionais.",
+        "A nota de limpeza capturada é máxima e os comentários disponíveis não relatam problemas de higiene."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A galeria sugere conservação satisfatória, sem sinais visíveis de deterioração importante. A avaliação de limpeza 5,0 e os comentários positivos reforçam essa impressão, embora o histórico seja curto e não garanta as condições da próxima estadia. Não há evidência sustentada de problema de manutenção ou higiene.",
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "Texto complementar: anúncio descreve três quartos, cinco camas, dois banheiros e capacidade para oito hóspedes, compatível com a consulta.",
+        "Texto complementar: três avaliações, todas com cinco estrelas; os comentários mencionam estadias tranquilas e acolhimento da anfitriã.",
+        "Texto complementar: anfitriã tem dois anos de hospedagem, taxa de resposta de 33% e responde em alguns dias ou mais.",
+        "Condições de reserva: o anúncio informa que a anfitriã tem até 24 horas para confirmar o pedido.",
+        "Texto complementar: a oferta aparece para as datas e o total exibido é R$ 2.050, mas o detalhamento de taxas não foi capturado."
+      ],
+      "pontos_positivos": [
+        "As avaliações disponíveis são favoráveis e não relatam divergências entre anúncio e estadia.",
+        "A capacidade e a configuração geral anunciadas são consistentes com a hospedagem consultada."
+      ],
+      "pontos_negativos": [
+        "A taxa de resposta informada é de 33%, e o anúncio diz que a anfitriã pode levar alguns dias ou mais para responder; a reserva depende de confirmação."
+      ],
+      "justificativa": "Os comentários disponíveis são unânimes em cinco estrelas e descrevem acolhimento e estadias tranquilas, sem divergências de entrega relatadas. Porém, a taxa de resposta de 33% e a confirmação pendente do pedido tornam a condução da reserva menos previsível. A amostra é pequena, sem constituir por si só evidência de falha; a nota reflete os sinais favoráveis junto à ressalva concreta de comunicação.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true
+    }
+  },
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "O anúncio permite até oito hóspedes e apresenta oferta para 06/02/2027 a 09/02/2027, com total exibido de R$ 2.050, abaixo do teto de R$ 3.600.",
+      "O imóvel anuncia estacionamento gratuito no local, mas não informa a capacidade para os dois carros.",
+      "A reserva depende de confirmação da anfitriã, conforme as condições exibidas."
+    ],
+    "pendencias": [
+      "Confirmar a aceitação da reserva para as datas e oito hóspedes.",
+      "Confirmar se o total de R$ 2.050 inclui todas as taxas obrigatórias aplicáveis.",
+      "Confirmar se o estacionamento comporta os dois carros.",
+      "Esclarecer a localização exata: os dados estruturados indicam Camboriú, enquanto o texto do anúncio indica Balneário Camboriú."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2050,
+    "por_pessoa_brl": 256.25,
+    "origem": "texto_complementar",
+    "provisorio": true
+  },
+  "parecer": {
+    "resumo": "Apartamento anunciado para oito hóspedes, com três quartos, cozinha e lavanderia, em localização descrita como próxima à praia. A configuração parece funcional, mas as áreas de estar e jantar aparentam ser compactas para o grupo.",
+    "experiencia_esperada": "A rotina pode combinar caminhadas até a praia, refeições preparadas na unidade e descanso em quartos separados. A sala e a mesa parecem menos adequadas para reunir os oito simultaneamente, e a cobertura de ventilação dos dormitórios e a capacidade do estacionamento permanecem incertas.",
+    "principais_pontos_positivos": [
+      "Praia anunciada a cerca de 10 minutos a pé, com acesso a partir do prédio.",
+      "Três quartos, cinco camas e dois banheiros para a capacidade anunciada de oito pessoas.",
+      "Cozinha e lavanderia na unidade; comentários disponíveis são positivos."
+    ],
+    "principais_pontos_negativos": [
+      "Sala e mesa de jantar aparentam ter capacidade limitada para a convivência simultânea dos oito.",
+      "Água quente e ar-condicionado não aparecem como comodidades incluídas; há apenas um ventilador visível.",
+      "Não está confirmada a capacidade do estacionamento para os dois carros, nem a cobertura térmica dos dormitórios."
+    ],
+    "diferenciais": [
+      "Área externa coberta visível pode acrescentar uma alternativa de permanência, embora o acesso e a privacidade não estejam esclarecidos.",
+      "Máquina de lavar na unidade e proximidade anunciada da praia apoiam a rotina de estadia."
+    ],
+    "divergencias": [
+      "O campo estruturado de localidade indica Camboriú, enquanto o texto do anúncio identifica Balneário Camboriú."
+    ],
+    "pendencias": [
+      "Confirmação da reserva e das taxas obrigatórias incluídas no total.",
+      "Capacidade para estacionar os dois carros e condições de uso da área externa.",
+      "Distribuição completa das camas e ventilação disponível nos três dormitórios."
+    ]
+  },
+  "fluxo_avaliacao": "provisorio",
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

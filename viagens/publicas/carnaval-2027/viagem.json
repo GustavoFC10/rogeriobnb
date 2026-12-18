@@ -4,6 +4,7 @@
   "checkin": "2027-02-06",
   "checkout": "2027-02-09",
   "hospedes": 8,
+  "galeriaPremium": "separadas",
   "teto_total_brl": 3600,
   "imovelDeCapa": "1833720877221401295",
   "tituloDestaque": "Seu Carnaval no litoral.",
@@ -13,8 +14,8 @@
   "metodologia": "carnaval-2027-1.0.0",
   "considerarRiscos": false,
   "ajustePreco": {
-    "r0": 0.60,
-    "k": 2.5
+    "r0": 0.67,
+    "k": 2
   },
   "requisitosPorFaixa": {
     "prata": [

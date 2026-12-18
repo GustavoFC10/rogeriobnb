@@ -1,6 +1,10 @@
 import { useRef, useState } from 'react';
 import { AirVent, Check, CircleHelp, CookingPot, Fan, Flame, Microwave, Minus, Refrigerator, ShieldAlert, SlidersHorizontal, SquareParking, Tag, Tv, Warehouse, WashingMachine, Waves, Wifi, Wind, X } from 'lucide-react';
 import { amenityLabels } from './data/amenities.mjs';
+import { isEconomical, isLuxury, savingsThreshold } from './data/catalogo';
+
+const badges = { beta: 'BETA', luxo: 'LUXO', economico: 'ECONOMICO' };
+export const filterKeys = [...Object.keys(amenityLabels), ...Object.keys(badges)];
 
 const icons = {
   ar_condicionado: AirVent, wifi: Wifi, piscina: Waves, churrasqueira: Flame, cozinha: CookingPot,
@@ -16,6 +20,9 @@ const states = {
 };
 
 function statusOf(listing, id) {
+  if (id === 'beta') return listing.evaluation?.provisional ? 'sim' : 'nao';
+  if (id === 'luxo') return isLuxury(listing) ? 'sim' : 'nao';
+  if (id === 'economico') return isEconomical(listing) ? 'sim' : 'nao';
   const value = listing.amenities?.[id];
   return value === true ? 'sim' : value === false ? 'nao' : 'sem-dados';
 }
@@ -27,8 +34,9 @@ export function matchingFilters(listings, filters, caseId) {
 }
 
 export function amenitiesFromParams(params) {
-  return Object.fromEntries(Object.keys(amenityLabels).flatMap((id) => {
+  return Object.fromEntries(filterKeys.flatMap((id) => {
     const value = params.get(id);
+    if (Object.hasOwn(badges, id) && value === 'sem-dados') return [];
     return Object.hasOwn(states, value) ? [[id, value]] : [];
   }));
 }
@@ -88,6 +96,25 @@ export default function AmenityFilters({ listings, cities, city, filters, caseOp
               </button>)}
             </div>
           </section>}
+          <h3 className="amenities-heading">Etiquetas</h3>
+          <p className="amenities-help">LUXO exige qualidade a partir do percentil 95, piscina, ar-condicionado e notas de pelo menos 8 em infraestrutura, convivência, acomodação e conservação, com ao menos uma nota 9 ou superior. ECONOMICO indica economia de pelo menos {savingsThreshold * 100}% sobre a referência da viagem, mesmo sem avaliação.</p>
+          <div className="badge-filters">
+            {Object.entries(badges).map(([id, label]) => {
+              const others = { ...draft };
+              delete others[id];
+              const pool = matchingFilters(listingsInCase, others);
+              const count = pool.filter(item => statusOf(item, id) === 'sim').length;
+              return <div className="badge-filter" key={id} role="group" aria-label={label}>
+                <span className="filter-tag" data-tag={id}>{label}</span>
+                <div className="amenity-states">
+                  {['sim', 'nao'].map(state => <button type="button" key={state} data-status={state}
+                    aria-pressed={draft[id] === state} onClick={() => toggle(id, state)}>
+                    {state === 'sim' ? 'Com' : 'Sem'} <strong>{state === 'sim' ? count : pool.length - count}</strong>
+                  </button>)}
+                </div>
+              </div>;
+            })}
+          </div>
           <h3 className="amenities-heading">Comodidades</h3>
           <p className="amenities-help">“Incerto” indica que o anúncio capturado não confirma a comodidade.</p>
           <div className="amenities-grid">

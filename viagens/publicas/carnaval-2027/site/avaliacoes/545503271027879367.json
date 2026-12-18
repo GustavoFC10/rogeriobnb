@@ -2,190 +2,187 @@
   "airbnb_id": "545503271027879367",
   "titulo": "Casa toda climatizada com piscina perto de tudo!",
   "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Piscina e pátio externo cercado",
+      "Área coberta com churrasqueira, mesa e redes",
+      "Sala de estar e jantar",
+      "Cozinha",
+      "Três quartos",
+      "Dois banheiros"
+    ],
+    "observacoes": [
+      "As fotos mostram piscina privativa cercada e pátio pavimentado, além de área coberta com churrasqueira e redes, oferecendo alternativas ao uso da sala.",
+      "Sala e jantar aparecem integrados; há sofá e mesa de refeições, mas as imagens não permitem confirmar assentos suficientes à mesa para oito.",
+      "A cozinha tem geladeira, fogão, pia e bancada; o conjunto parece funcional, embora nem todos os utensílios sejam visíveis.",
+      "Os quartos fotografados mostram camas de casal, cortinas e aparelhos de ar-condicionado; os ambientes aparentam organização e bom estado.",
+      "Os dois banheiros fotografados têm box, vaso e pia; não há sinal visual evidente de dano ou falta de conservação."
+    ],
+    "limitacoes": [
+      "Algumas imagens são gráficos promocionais de Wi-Fi, YouTube e canais, não registros de ambientes da casa.",
+      "As fotos não permitem confirmar a capacidade da mesa de jantar, o conforto do colchão extra ou todos os utensílios e equipamentos da cozinha."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [
+        "Descrição e texto complementar informam mercearia a 200 m e lanchonete a 300 m.",
+        "Texto complementar declara Praia de Itajubá a 1,7 km, Praia do Grant a 4,7 km e acesso de carro a praias da região.",
+        "Texto complementar descreve a casa em rua sem saída calma, próxima ao acesso a praias pela BR-101.",
+        "Texto complementar cita Balneário Piçarras a 8 km, Penha a 11 km e Balneário Camboriú a 38 km.",
+        "Imagens da galeria mostram a fachada e o entorno imediato, sem fornecer distância adicional até a praia."
+      ],
+      "pontos_positivos": [
+        "Mercado e lanchonete próximos facilitam compras e refeições pontuais.",
+        "Há opções de praia e passeios na região, com dois carros disponíveis para deslocamentos."
+      ],
+      "pontos_negativos": [
+        "A Praia de Itajubá fica a 1,7 km segundo o anúncio, de modo que a ida à praia não é apresentada como uma caminhada curta e a rotina de praia tende a depender de carro."
+      ],
+      "justificativa": "A proximidade de serviços cotidianos e a rua descrita como calma são convenientes, e as praias e atrações regionais são acessíveis para passeios. Para idas repetidas à praia, porém, a distância declarada de 1,7 km torna provável o uso dos carros; a localização é boa, mas não excepcionalmente próxima ao mar.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Descrição e texto complementar declaram três quartos climatizados, cada um com cama de casal; a distribuição capturada especifica uma cama de casal e duas queen.",
+        "A distribuição de camas do anúncio inclui ainda um colchão extra na sala para grupos de oito.",
+        "Imagens da galeria mostram os quartos com camas, cortinas e aparelhos de ar-condicionado.",
+        "A lista de comodidades declara cortinas blackout e ventiladores portáteis.",
+        "Comentário de hóspede relata que a casa acomoda bem os hóspedes; outro elogia a tranquilidade para descansar."
+      ],
+      "pontos_positivos": [
+        "Os três quartos têm camas de casal e climatização declarada, com alternativas de ventilação e cortinas.",
+        "A distribuição permite acomodar seis pessoas nos quartos, sem depender de camas improvisadas para a maioria do grupo."
+      ],
+      "pontos_negativos": [
+        "Para chegar a oito hóspedes, o anúncio prevê um colchão extra na sala, que não é um dormitório e reduz a privacidade de quem o utilizar."
+      ],
+      "justificativa": "Os quartos fotografados e a climatização declarada sustentam boas condições para descanso de seis pessoas. Para o grupo completo, duas pessoas ficam dependentes de colchão extra na sala, uma concessão concreta de privacidade e de separação entre descanso e área social. As evidências não informam dimensões ou conforto desse colchão.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Descrição e comodidades declaram cozinha, geladeira, fogão, forno, micro-ondas, itens básicos, pratos e talheres; a foto mostra geladeira, fogão, pia e bancada.",
+        "A lista de comodidades declara dois banheiros, água quente e chuveiro externo; as imagens mostram dois banheiros com box.",
+        "Anúncio declara estacionamento gratuito na propriedade com cinco vagas.",
+        "Comodidades e texto complementar declaram Wi-Fi e máquina de lavar.",
+        "Descrição informa que não são fornecidas toalhas de rosto e de banho."
+      ],
+      "pontos_positivos": [
+        "Equipamentos e utensílios declarados dão suporte a preparar refeições para o grupo.",
+        "Dois banheiros, água quente e chuveiro externo favorecem a rotina de higiene de oito hóspedes.",
+        "Cinco vagas anunciadas excedem a necessidade dos dois carros do grupo.",
+        "Wi-Fi e máquina de lavar apoiam a permanência por três noites."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A cozinha é descrita como completa e a imagem confirma uma disposição prática com bancada, pia e fogão; o anúncio lista os equipamentos básicos para cozinhar. Dois banheiros para oito exigem organização normal dos horários, mas não indicam por si só espera relevante. As cinco vagas declaradas atendem com folga aos dois carros. Será necessário levar toalhas de rosto e banho, conforme a descrição.",
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Descrição declara sala ampla climatizada, quintal cercado, piscina privativa, área de churrasqueira e redes.",
+        "Imagens mostram piscina privativa, área coberta com churrasqueira, redes e mesa externa.",
+        "Fotos da sala mostram sofá e mesa de jantar no mesmo espaço.",
+        "Comentário de hóspede elogia a piscina e o espaço da área de churrasqueira.",
+        "O anúncio informa que a acomodação inteira estará disponível aos hóspedes."
+      ],
+      "pontos_positivos": [
+        "Piscina privativa e quintal cercado oferecem lazer no próprio imóvel.",
+        "A área coberta com churrasqueira e redes permite conversar e permanecer ao ar livre, inclusive com alternativa de abrigo.",
+        "Sala climatizada e espaço externo oferecem ambientes distintos para convivência e descanso."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A combinação de piscina privativa, área coberta com churrasqueira e redes é um diferencial concreto para passar tempo juntos sem depender de passeios. A sala climatizada acrescenta uma opção interna, embora o colchão extra para dois hóspedes também ocupe a sala à noite. A mesa de jantar está visível, mas sua capacidade para oito não pode ser confirmada pelas imagens; isso não elimina as alternativas de convivência no espaço externo.",
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Imagens da galeria mostram quartos, banheiros, cozinha, sala e área externa com aparência organizada e sem sinais evidentes de dano ou sujeira.",
+        "Comentários de hóspedes relatam repetidamente casa limpa e organizada.",
+        "Um comentário relata piscina limpa e limpeza durante a estadia de aproximadamente uma semana.",
+        "Outro comentário descreve a casa como bem equipada, limpa e conforme a descrição."
+      ],
+      "pontos_positivos": [
+        "Relatos de limpeza e organização são consistentes entre diferentes hóspedes.",
+        "As imagens mostram acabamentos e instalações em bom estado aparente."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "As fotografias sustentam uma impressão de conservação satisfatória, e os relatos disponíveis reforçam limpeza e organização, inclusive da piscina. Não há evidência de problemas recorrentes de manutenção ou higiene; a nota não depende de luxo, mas da consistência entre aparência e comentários.",
+      "nota": 8.5,
+      "confianca": "alto",
+      "provisorio": false
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "Texto complementar informa 12 avaliações, nota geral 5,0 e avaliações 5,0 para limpeza, exatidão, check-in e comunicação.",
+        "Os dez comentários capturados são favoráveis e incluem relatos de casa conforme a descrição, anfitrião prestativo e respostas rápidas.",
+        "Anúncio informa taxa de resposta de 100% e resposta em até uma hora.",
+        "Anfitrião é descrito como hospedando há três anos.",
+        "Há divergência entre a lista estruturada de itens básicos, que menciona toalhas, e a descrição explícita, que informa que não são fornecidas toalhas de rosto e de banho."
+      ],
+      "pontos_positivos": [
+        "Comentários disponíveis corroboram a correspondência entre anúncio e estadia, limpeza e atendimento.",
+        "A taxa de resposta e o prazo de até uma hora são favoráveis à comunicação."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "O conjunto de avaliações e comentários é fortemente favorável à entrega e ao atendimento. A informação explícita da descrição de que não há toalhas de rosto e banho é clara, apesar de a lista estruturada de itens básicos mencionar toalhas; convém seguir a descrição e levá-las. Essa inconsistência não demonstra falha de entrega, mas reduz a clareza desse item específico.",
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": true
+    }
+  },
   "elegibilidade": {
-    "status": "elegivel_na_captura",
+    "status": "potencialmente_elegivel",
     "motivos": [
-      "Total exibido de R$ 2750.00 para oito hóspedes de 06 a 09/02/2027, três noites, com botão Reservar; dentro do teto de R$ 3.600. Não há cobrança obrigatória adicional identificada.",
-      "Oito hóspedes permitidos; colchão extra explicitamente previsto.",
-      "Cinco vagas gratuitas na propriedade.",
-      "Pedido sujeito à aprovação do anfitrião em 24 horas; entrada 11h–20h, saída até 14h, self check-in.",
-      "Cancelamento gratuito antes de 23/01; reembolso parcial antes de 30/01."
+      "A capacidade anunciada é de oito hóspedes e a oferta capturada corresponde a 06/02/2027 a 09/02/2027.",
+      "O total exibido para as datas e oito hóspedes é R$ 2.750, abaixo do teto de R$ 3.600; o valor por pessoa é R$ 343,75.",
+      "O anúncio declara cinco vagas gratuitas na propriedade, suficientes para os dois carros.",
+      "Check-in informado entre 11:00 e 20:00 e checkout antes das 14:00; há self check-in com cofre de chaves."
     ],
     "pendencias": [
-      "Confirmar aprovação do pedido e disponibilidade atual.",
-      "Conferir total final e regras integrais antes de reservar."
+      "Confirmar no fechamento da reserva se o total de R$ 2.750 inclui todas as taxas obrigatórias, pois a captura não detalha a composição nem confirma a inclusão de taxas.",
+      "A captura mostra oferta e botão de reserva, mas informa que o anfitrião tem até 24 horas para confirmar; disponibilidade e reserva não estão confirmadas."
     ]
   },
   "preco_considerado": {
     "total_brl": 2750,
     "por_pessoa_brl": 343.75,
-    "origem": "anuncio_capturado",
-    "provisorio": false
-  },
-  "criterios": {
-    "localizacao_entorno": {
-      "nota": 6.5,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "Praia de Itajubá a 1,7 km favorece deslocamentos curtos de carro, mas não idas e voltas imediatas a pé. Mini mercado e lanchonete a 200–300 m tornam a rotina mais prática, e há acesso declarado a outras praias pela BR-101. Rua sem saída descrita como calma, corroborada por hóspedes.",
-      "pontos_positivos": [
-        "Comércio a distância caminhável",
-        "Opções de praias e passeios por carro",
-        "Relatos de tranquilidade"
-      ],
-      "pontos_negativos": [
-        "Praia a 1,7 km, provável uso de carro com bagagens de praia"
-      ],
-      "evidencias": [
-        "Descrição: mercearia 200 m, lanchonete 300 m, Itajubá 1,7 km, Grant 4,7 km",
-        "Texto complementar: rua sem saída e acesso à BR-101",
-        "Comentários 2, 7 e 9: tranquilidade e acesso"
-      ]
-    },
-    "acomodacao_descanso": {
-      "nota": 6,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Três quartos climatizados e camas grandes acomodam seis com boas condições de descanso. Os dois restantes dependem de colchão extra na sala, com menor privacidade e necessidade de montagem cotidiana; o tamanho e qualidade desse colchão não estão confirmados. A climatização da sala atenua o calor, não elimina o improviso.",
-      "pontos_positivos": [
-        "Três quartos com split e TV",
-        "Camas grandes",
-        "Sala climatizada"
-      ],
-      "pontos_negativos": [
-        "Colchão extra na sala necessário para oito",
-        "Menor privacidade para dois"
-      ],
-      "evidencias": [
-        "Descrição: três quartos e colchão extra na sala para grupos de oito",
-        "Galeria: três quartos com camas grandes e cortinas, splits visíveis em parte",
-        "Comodidades: blackout e ar-condicionado"
-      ]
-    },
-    "infraestrutura_praticidade": {
-      "nota": 8.5,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "A cozinha parece organizada, com balcão longo, geladeira e recursos completos corroborados por hóspedes. Dois banheiros, lavanderia, chuveiro externo, casa térrea e cinco vagas permitem que a rotina de oito pessoas funcione sem grande esforço, embora horários de banho ainda precisem ser coordenados.",
-      "pontos_positivos": [
-        "Cozinha bem equipada",
-        "Dois banheiros completos",
-        "Lavanderia e chuveiro externo",
-        "Cinco vagas gratuitas e acesso térreo",
-        "Wi-Fi"
-      ],
-      "pontos_negativos": [
-        "Dois banheiros podem exigir revezamento nos horários de pico"
-      ],
-      "evidencias": [
-        "Galeria: cozinha com balcão comprido, dois banheiros, equipamentos de lavanderia",
-        "Comodidades: cinco vagas, fogão, forno, micro-ondas, lavadora, água quente",
-        "Comentários 1, 3 e 6: equipamento e espaço"
-      ]
-    },
-    "convivencia_lazer": {
-      "nota": 8.5,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "Piscina privativa cercada, churrasqueira com bancada, área coberta com redes e quintal murado dão opções reais de convivência e descanso. Sala climatizada com TV e mesa atende momentos internos, mas a necessidade de instalar colchão nela à noite reduz sua disponibilidade coletiva nesse período.",
-      "pontos_positivos": [
-        "Piscina privativa sem horário restritivo declarado",
-        "Churrasqueira com área independente",
-        "Redes em cobertura e espaço externo cercado",
-        "Sala climatizada e TV"
-      ],
-      "pontos_negativos": [
-        "Sala precisa liberar espaço para colchão à noite, restringindo convivência nesse horário"
-      ],
-      "evidencias": [
-        "Galeria: piscina com cerca, churrasqueira com bancada, varanda coberta com redes e sala integrada",
-        "Descrição: área externa e colchão na sala",
-        "Comentários 5 e 6: piscina e espaço de churrasqueira"
-      ]
-    },
-    "conservacao_limpeza": {
-      "nota": 9,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "Galeria mostra espaços organizados, piscina em bom aspecto e instalações visivelmente cuidadas. Vários hóspedes confirmam limpeza e organização em datas distintas; um relata manutenção da piscina durante a estadia, reforçando a qualidade do cuidado.",
-      "pontos_positivos": [
-        "Limpeza repetidamente corroborada",
-        "Piscina mantida durante estadia relatada",
-        "Boa apresentação visual"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Galeria: banheiros, quartos e piscina aparentemente conservados",
-        "Comentários 1, 3, 4, 6, 7 e 9: limpeza e organização",
-        "Comentário 6: limpezas da piscina durante a hospedagem"
-      ]
-    },
-    "confiabilidade_hospedagem": {
-      "nota": 9,
-      "confianca": "alto",
-      "provisorio": false,
-      "justificativa": "Há relatos recorrentes de cumprimento da descrição, atendimento rápido e auxílio, inclusive durante estadia mais longa. O anúncio explicita o colchão extra para oito e o acesso integral, sem promessa inadequada de quatro dormitórios. A descrição atual exclui toalhas apesar de registros de fornecimento anterior, devendo prevalecer para planejamento.",
-      "pontos_positivos": [
-        "Transparência sobre colchão e acesso integral",
-        "Histórico de atendimento e entrega consistente",
-        "Self check-in detalhado"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Comentários 1, 4, 6, 8 e 10: exatidão, atendimento prestativo e respostas",
-        "Descrição: colchão extra e ausência de toalhas",
-        "Texto complementar: cofre de chaves, pedido de reserva"
-      ]
-    }
-  },
-  "analise_visual": {
-    "galeria_analisada": true,
-    "ambientes_identificados": [
-      "Sala e mesa",
-      "Cozinha",
-      "Três quartos",
-      "Dois banheiros",
-      "Varanda coberta",
-      "Quintal",
-      "Piscina cercada",
-      "Churrasqueira",
-      "Área de lavanderia"
-    ],
-    "observacoes": [
-      "Piscina com área pavimentada e cercamento, churrasqueira com bancada separada.",
-      "Varanda com redes oferece descanso ao abrigo do sol e da chuva.",
-      "Sala com sofá, mesa e TV; cozinha com armários e bancada longa."
-    ],
-    "limitacoes": [
-      "Captura não mostra colchão extra montado nem dimensões dos assentos.",
-      "Ícones de Wi-Fi e streaming não comprovam desempenho dos serviços."
-    ]
+    "origem": "texto_complementar",
+    "provisorio": true
   },
   "parecer": {
-    "resumo": "Casa térrea climatizada com área externa privativa ampla e piscina, muito apropriada à permanência, com concessão no descanso de dois hóspedes.",
-    "experiencia_esperada": "O grupo pode alternar praia de carro, piscina, redes, churrasqueira e refeições na casa, com logística doméstica bem atendida. À noite, a sala precisa ser adaptada para o colchão extra.",
+    "resumo": "Casa inteira em Barra Velha com três quartos climatizados, piscina privativa e área externa equipada. A principal concessão para oito pessoas é o uso de colchão extra na sala; praia e preço têm evidências favoráveis na captura, mas a reserva e a composição final das taxas ainda requerem confirmação.",
+    "experiencia_esperada": "A estadia tende a funcionar bem para um grupo que pretende cozinhar e passar tempo na casa: há cozinha equipada, sala climatizada, piscina e área coberta com churrasqueira e redes. O grupo pode usar os carros para as praias próximas e serviços cotidianos. Seis hóspedes dormem nos quartos; os outros dois utilizam colchão extra na sala, com menor privacidade.",
     "principais_pontos_positivos": [
-      "Piscina privativa e churrasqueira",
-      "Climatização também na sala",
-      "Cinco vagas e boa cozinha",
-      "Limpeza e atendimento corroborados"
+      "Piscina privativa e área coberta com churrasqueira e redes.",
+      "Três quartos climatizados, cozinha equipada e dois banheiros.",
+      "Comentários favoráveis e consistentes sobre limpeza, exatidão e atendimento."
     ],
     "principais_pontos_negativos": [
-      "Dois hóspedes dependem de colchão na sala",
-      "Praia não imediatamente próxima",
-      "Não fornece toalhas segundo descrição"
+      "O anúncio prevê colchão extra na sala para acomodar os hóspedes além das seis camas nos quartos.",
+      "A Praia de Itajubá é indicada a 1,7 km, favorecendo deslocamento de carro para idas à praia."
     ],
     "diferenciais": [
-      "Área de lazer cercada com churrasqueira e redes",
-      "Estacionamento amplo"
+      "A combinação de piscina privativa cercada, churrasqueira coberta e redes cria opções de lazer e descanso dentro da propriedade.",
+      "Cinco vagas gratuitas anunciadas atendem aos dois carros do grupo."
     ],
     "divergencias": [
-      "Lista genérica de itens básicos e relato anterior mencionam toalhas, mas descrição atual exclui toalhas de rosto e banho."
+      "A lista estruturada de itens básicos menciona toalhas, enquanto a descrição explícita informa que toalhas de rosto e banho não são fornecidas; seguir a orientação explícita e levar toalhas."
     ],
     "pendencias": [
-      "Confirmar tamanho, espessura e roupa de cama do colchão extra.",
-      "Levar toalhas conforme declaração atual."
+      "Confirmar a composição final do total e eventuais taxas obrigatórias.",
+      "Confirmar a reserva com o anfitrião e, se a chegada prevista for após 20:00, esclarecer o procedimento de check-in."
     ]
   },
+  "fluxo_avaliacao": "provisorio",
   "metodologia_version": "carnaval-2027-1.0.0"
 }

@@ -1,0 +1,178 @@
+{
+  "airbnb_id": "1289119957904927136",
+  "titulo": "Casa próximo a praia",
+  "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Dois dormitórios, cada um com uma cama visível",
+      "Sala com sofá, poltrona e televisão",
+      "Cozinha com bancada, armários e eletrodomésticos",
+      "Área de refeições com mesa e cadeiras",
+      "Banheiro",
+      "Área coberta junto à casa e pequeno espaço externo com churrasqueira"
+    ],
+    "observacoes": [
+      "As fotos mostram ambientes domésticos mobiliados e utilizáveis; a sala oferece sofá e poltrona para descanso, separada visualmente da área de refeições.",
+      "A cozinha aparenta ter bancada de trabalho, armários, pia e fogão; há geladeira visível em uma das imagens, o que ajuda no preparo e armazenamento de refeições.",
+      "Os dois dormitórios mostram uma cama cada, cortinas e ventiladores visíveis. Não se observam outros lugares de dormir claramente preparados nas imagens.",
+      "A área externa aparenta ser simples, com churrasqueira, e há uma área coberta junto à casa que pode servir de abrigo; as fotos não permitem confirmar a capacidade do estacionamento."
+    ],
+    "limitacoes": [
+      "As fotos não esclarecem a distribuição completa dos lugares de dormir nem se o sofá é utilizável como cama.",
+      "A mesa de bilhar anunciada não foi identificada com clareza na galeria.",
+      "Não é possível confirmar a quantidade de assentos da mesa para refeições, a cobertura da área externa em condições de chuva ou o número de vagas."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [
+        "Texto do anúncio: imóvel em Barra Velha e cerca de 20 minutos a pé da Praia Central.",
+        "Texto complementar: também menciona a Praia de Barra Velha como a cerca de 20 minutos a pé.",
+        "Descrição integral: caracteriza a rua como sem saída."
+      ],
+      "pontos_positivos": [
+        "Praia alcançável a pé em tempo declarado de aproximadamente 20 minutos."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A caminhada declarada até a Praia Central permite considerar a praia acessível sem depender necessariamente dos carros em cada ida. A captura não traz distâncias a mercados ou outros serviços, nem detalhes do trajeto; assim, a conveniência geral é razoável, mas não há evidência para qualificá-la como especialmente favorável.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Dados estruturados e texto complementar: dois quartos, duas camas e capacidade anunciada de até 10 hóspedes; a consulta é para oito.",
+        "Imagens da galeria: uma cama visível em cada um dos dois dormitórios.",
+        "Imagens da galeria: ventiladores visíveis em um dormitório e na sala.",
+        "Comodidades anunciadas: ar-condicionado indisponível."
+      ],
+      "pontos_positivos": [
+        "Há dois dormitórios separados, com camas e cortinas, oferecendo alguma divisão entre os espaços de descanso."
+      ],
+      "pontos_negativos": [
+        "A galeria mostra apenas duas camas para oito hóspedes e não esclarece os demais lugares de dormir; a acomodação do grupo depende de arranjos não descritos."
+      ],
+      "justificativa": "A capacidade anunciada permite a ocupação por oito, mas os dados e as fotos só documentam duas camas, uma em cada quarto. Não há confirmação de camas adicionais ou de sofá-cama, de modo que a distribuição do descanso apresenta concessão relevante. Ventiladores são visíveis, embora não haja climatização por ar-condicionado anunciada.",
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Anúncio: cozinha completa, lavadora, Wi-Fi e estacionamento gratuito no local.",
+        "Imagens da galeria: cozinha com bancada, pia, armários e fogão; geladeira visível em uma das imagens.",
+        "Dados estruturados: um banheiro; água quente e itens básicos constam como indisponíveis.",
+        "Imagens da galeria: banheiro com vaso sanitário, pia e box de banho.",
+        "Dados estruturados e texto complementar: número de vagas de estacionamento não informado."
+      ],
+      "pontos_positivos": [
+        "A cozinha aparenta oferecer bancada e equipamentos úteis para preparar refeições.",
+        "Lavadora, Wi-Fi e estacionamento gratuito são recursos de apoio anunciados."
+      ],
+      "pontos_negativos": [
+        "Um único banheiro atende aos oito hóspedes e a água quente é anunciada como indisponível."
+      ],
+      "justificativa": "A cozinha parece funcional para o preparo de refeições, com bancada e equipamentos visíveis, e a lavadora favorece a rotina. Um banheiro para oito requer uso sucessivo, embora a estadia seja curta; a falta anunciada de água quente reduz o conforto do banho, especialmente após a praia. O estacionamento é gratuito, mas a quantidade de vagas não está confirmada.",
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Imagens da galeria: sala com sofá, poltrona e televisão.",
+        "Imagens da galeria: ambiente de refeições com mesa e cadeiras, integrado visualmente à circulação da casa.",
+        "Anúncio: churrasqueira e mesa de bilhar.",
+        "Imagens da galeria: área externa pequena com churrasqueira."
+      ],
+      "pontos_positivos": [
+        "A sala tem sofá e poltrona, oferecendo um local interno para conversar e descansar.",
+        "Há mesa para refeições e churrasqueira anunciada, com espaço externo associado."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A combinação de sala, área de refeições e churrasqueira oferece alternativas para a convivência cotidiana, além da permanência na praia. A galeria não permite confirmar assentos confortáveis para os oito simultaneamente, e a mesa de bilhar anunciada não aparece claramente nas imagens; por isso, não a considero um diferencial visualmente corroborado. A estrutura é útil, mas não demonstra uma área de lazer ampla ou excepcional.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Imagens da galeria: pisos, paredes, móveis e armários aparentam estar em uso e sem danos graves evidentes.",
+        "Comentário de hóspede: avaliação de cinco estrelas, com o texto “adoramos, recomendo!”, sem menção específica à limpeza."
+      ],
+      "pontos_positivos": [
+        "Não há sinais visuais evidentes de avarias importantes ou abandono nos ambientes fotografados."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "As fotos mostram uma casa de acabamento simples e decoração pessoal, mas sem problemas relevantes de conservação aparentes. O único comentário é positivo, porém genérico e não descreve limpeza; portanto, sustenta apenas de forma limitada a expectativa de cuidado, sem permitir afirmar um padrão de higiene bem corroborado.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "Texto do anúncio: capacidade descrita como até 10 pessoas; dados estruturados também indicam capacidade máxima de oito, suficiente para a consulta de oito hóspedes.",
+        "Texto complementar: avaliação de cinco estrelas de um hóspede, com recomendação geral.",
+        "Anúncio: informa indisponibilidade de água quente, ar-condicionado e itens básicos.",
+        "Texto complementar: anfitrião com dois anos de hospedagem e resposta em alguns dias ou mais.",
+        "Reserva: oferta exibida para 06/02/2027 a 09/02/2027, total apresentado de R$ 1.215."
+      ],
+      "pontos_positivos": [
+        "As principais limitações de comodidades estão explicitadas no anúncio.",
+        "Há um comentário favorável de um hóspede."
+      ],
+      "pontos_negativos": [
+        "O tempo de resposta informado é de alguns dias ou mais, o que pode dificultar a resolução de dúvidas urgentes antes da estadia."
+      ],
+      "justificativa": "A capacidade atende ao grupo nas fontes disponíveis, e limitações importantes como ausência de água quente e ar-condicionado são declaradas, sem divergência material comprovada entre anúncio e entrega. O comentário é favorável, mas há somente uma avaliação capturada; o tempo de resposta informado é relativamente lento. A base sustenta uma expectativa de consistência básica, mas não uma confiabilidade fortemente corroborada.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false
+    }
+  },
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "A oferta para as datas consultadas está exibida para oito hóspedes, e a capacidade anunciada é de até 10 pessoas no texto complementar; o campo estruturado informa oito, também suficiente.",
+      "O total apresentado para três noites é R$ 1.215, abaixo do teto de R$ 3.600, mas não há detalhamento que confirme se todas as taxas obrigatórias estão incluídas.",
+      "Check-in informado após 15:00 e checkout antes das 11:00; esses horários não demonstram incompatibilidade com o roteiro."
+    ],
+    "pendencias": [
+      "Confirmar se o total de R$ 1.215 inclui todas as taxas obrigatórias aplicáveis.",
+      "Confirmar quantas vagas de estacionamento estão disponíveis para os dois carros."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1215,
+    "por_pessoa_brl": 151.88,
+    "origem": "texto_complementar",
+    "provisorio": true
+  },
+  "parecer": {
+    "resumo": "Casa com capacidade anunciada suficiente para oito e acesso à Praia Central em cerca de 20 minutos a pé. A estrutura reúne cozinha, sala, mesa para refeições e churrasqueira, mas há limitações práticas para o grupo, sobretudo a configuração de apenas duas camas documentadas e um banheiro sem água quente anunciada.",
+    "experiencia_esperada": "A estadia tende a permitir cozinhar e conviver em ambientes domésticos separados entre sala, área de refeições e espaço externo. O descanso dos oito depende de uma distribuição de camas que não está esclarecida na captura; a rotina de banho será sucessiva e sem água quente anunciada. A praia é acessível a pé segundo o tempo informado, enquanto a logística dos dois carros depende da quantidade de vagas não especificada.",
+    "principais_pontos_positivos": [
+      "Praia Central a cerca de 20 minutos a pé, conforme o anúncio.",
+      "Cozinha com bancada e equipamentos visíveis, além de lavadora e Wi-Fi anunciados.",
+      "Sala com sofá e poltrona, área de refeições e churrasqueira."
+    ],
+    "principais_pontos_negativos": [
+      "Somente duas camas são documentadas para oito hóspedes, sem esclarecimento dos demais lugares de dormir.",
+      "Um banheiro para o grupo e ausência de água quente anunciada.",
+      "Anfitrião informado como respondendo em alguns dias ou mais."
+    ],
+    "diferenciais": [
+      "A combinação de cozinha, área de refeições, sala e churrasqueira oferece mais de um espaço para atividades cotidianas do grupo."
+    ],
+    "divergencias": [
+      "A capacidade aparece como até 10 hóspedes no texto complementar e como oito no campo estruturado; ambas as informações permitem a ocupação consultada."
+    ],
+    "pendencias": [
+      "Esclarecer a distribuição completa dos lugares de dormir.",
+      "Confirmar se o total exibido inclui todas as taxas obrigatórias.",
+      "Confirmar a quantidade de vagas e se acomodam os dois carros."
+    ]
+  },
+  "fluxo_avaliacao": "provisorio",
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

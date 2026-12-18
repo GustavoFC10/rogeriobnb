@@ -1,0 +1,173 @@
+{
+  "airbnb_id": "1832206687309971798",
+  "titulo": "Casa com piscina em balneário Barra do Sul",
+  "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Piscina e pátio externo",
+      "Sala com sofá e televisão",
+      "Cozinha",
+      "Banheiro",
+      "Dois dormitórios"
+    ],
+    "observacoes": [
+      "A piscina tem deck pavimentado e área externa; a churrasqueira é anunciada para o pátio, embora não esteja visível nas imagens.",
+      "A sala aparenta ser compacta, com sofá em L e televisão; não é possível confirmar assentos para os oito.",
+      "A cozinha mostra pia, bancada, armários e cooktop, mas não permite avaliar o conjunto de utensílios.",
+      "Uma imagem mostra cama de casal; no outro dormitório há armário e colchões ou partes de cama apoiados, sem arranjo de dormir claramente montado.",
+      "O banheiro tem box, vaso e lavatório."
+    ],
+    "limitacoes": [
+      "Galeria limitada a seis imagens, sem vistas completas de todos os cômodos ou detalhes dos colchões e roupas de cama.",
+      "A mesa de bilhar anunciada não aparece nas imagens; também não há imagens claras da mesa de refeições, dos assentos externos ou do estacionamento."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [
+        "Texto do anúncio: imóvel em Balneário Barra do Sul, localidade costeira de Santa Catarina.",
+        "Dados de localização não informam praia específica, distância, trajeto ou serviços próximos."
+      ],
+      "pontos_positivos": [
+        "A localidade é costeira, compatível com uma viagem voltada à praia."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A referência à cidade costeira é favorável ao roteiro, mas não permite estimar a conveniência de ir à praia ou acessar serviços no cotidiano. Não há base para concluir que os deslocamentos serão difíceis; a nota reflete apenas a evidência limitada sobre a localização específica.",
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Texto complementar e capacidade estruturada: 8 hóspedes, 2 quartos e 2 camas.",
+        "Imagem do anúncio: um dormitório tem cama de casal; no outro, colchões ou partes de cama aparecem apoiados, sem leito montado identificável.",
+        "Imagem do anúncio: há sofá na sala, mas não há indicação de que seja sofá-cama."
+      ],
+      "pontos_positivos": [
+        "O anúncio declara dois dormitórios para separar parte do grupo das áreas sociais."
+      ],
+      "pontos_negativos": [
+        "A configuração anunciada de duas camas para oito hóspedes não esclarece os lugares de dormir adicionais; as imagens não confirmam uma acomodação montada para todos."
+      ],
+      "justificativa": "Embora a capacidade anunciada seja de oito, a descrição informa apenas duas camas e as imagens não esclarecem onde os demais hóspedes dormirão nem se o sofá serve como leito. Essa lacuna afeta a avaliação do conforto e da privacidade, sem permitir afirmar que não existam outros colchões ou soluções não mostradas. A nota é provisória até que a distribuição de dormir esteja clara.",
+      "nota": 4.5,
+      "confianca": "baixo",
+      "provisorio": true
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Dados estruturados: 1 banheiro, cozinha, estacionamento gratuito no local e Wi-Fi.",
+        "Lista de comodidades capturada: água quente não consta entre as comodidades disponíveis.",
+        "Imagem do anúncio: cozinha com pia, bancada, armários e cooktop.",
+        "A quantidade de vagas de estacionamento não foi informada."
+      ],
+      "pontos_positivos": [
+        "A cozinha aparenta ter bancada, pia e cooktop para preparo de refeições.",
+        "O anúncio informa estacionamento gratuito no local e Wi-Fi."
+      ],
+      "pontos_negativos": [
+        "Há um único banheiro para oito hóspedes, o que exige organizar os horários de higiene.",
+        "Água quente não aparece como comodidade disponível no anúncio."
+      ],
+      "justificativa": "A cozinha aparenta oferecer uma base funcional para cozinhar, embora não seja possível verificar utensílios e equipamentos além do que aparece na imagem. Um banheiro para oito demanda coordenação, e a falta de água quente declarada entre as comodidades reduz o conforto do banho, ainda que seja verão. O estacionamento é anunciado como gratuito, mas a capacidade para os dois carros não está documentada.",
+      "nota": 4.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Texto do anúncio: piscina, pátio com churrasqueira e mesa de bilhar para lazer interno.",
+        "Imagem do anúncio: piscina comprida com deck pavimentado e sala com sofá em L e televisão.",
+        "A mesa de bilhar e os lugares para refeições coletivas não aparecem nas imagens recebidas."
+      ],
+      "pontos_positivos": [
+        "Piscina e churrasqueira anunciada oferecem opções de lazer e refeição no próprio imóvel.",
+        "A mesa de bilhar anunciada acrescenta uma atividade coberta.",
+        "A sala tem sofá e televisão para momentos de descanso."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A combinação de piscina, pátio com churrasqueira e bilhar anunciado oferece alternativas para passar tempo na casa, inclusive uma atividade interna. A sala aparenta ser compacta e as imagens não permitem confirmar assentos ou lugares à mesa para os oito; isso limita a certeza sobre refeições e encontros simultâneos, mas não demonstra por si só que o grupo ficará sem espaço adequado.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Imagens do anúncio: revestimentos, louças do banheiro, armários e móveis visíveis parecem íntegros, sem sinais evidentes de dano importante.",
+        "Não há comentários de hóspedes: o anúncio é novo e informa que ainda não tem avaliações."
+      ],
+      "pontos_positivos": [
+        "Nas imagens disponíveis, os ambientes e revestimentos aparentam estar em condição funcional, sem desgaste grave visível."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A inspeção visual limitada não revela danos relevantes ou sinais aparentes de umidade e deterioração. Como o anúncio não tem avaliações, não há relatos que corroborem a limpeza da hospedagem; isso limita a confiança, mas não constitui evidência de falta de higiene.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "Texto do anúncio: novo, ainda sem avaliações; anfitrião começou a hospedar em 2026.",
+        "Texto do anúncio: taxa de resposta de 100% e resposta em até 1 hora.",
+        "A reserva é apresentada como pedido para reservar, sujeito à confirmação do anfitrião em até 24 horas.",
+        "A oferta exibida corresponde às datas e a oito hóspedes; não há divergência comprovada entre texto e imagens."
+      ],
+      "pontos_positivos": [
+        "O anúncio informa taxa de resposta de 100% e prazo de resposta de até uma hora.",
+        "As características centrais anunciadas, como piscina e churrasqueira, são compatíveis com o material visual disponível."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "Há sinais favoráveis de comunicação e coerência entre o anúncio e as imagens, sem evidência de falha de entrega. Por ser um anúncio novo e sem avaliações, não há histórico de estadias para corroborar o cumprimento; além disso, a reserva depende da confirmação do anfitrião. A nota considera a consistência disponível sem tratar a falta de histórico como prova de problema.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true
+    }
+  },
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "A captura apresenta oferta para 06/02/2027 a 09/02/2027, para oito hóspedes, com total de R$ 1.220, abaixo do teto de R$ 3.600.",
+      "O anúncio declara capacidade para oito hóspedes e estacionamento gratuito no local.",
+      "A reserva é feita por pedido, com prazo de até 24 horas para confirmação do anfitrião."
+    ],
+    "pendencias": [
+      "Confirmar aceitação do pedido e disponibilidade efetiva para as datas.",
+      "Confirmar se o total exibido inclui todas as taxas obrigatórias; os valores e a inclusão de taxas não estão detalhados.",
+      "Confirmar como os oito hóspedes serão acomodados para dormir.",
+      "Confirmar se o estacionamento comporta os dois carros."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1220,
+    "por_pessoa_brl": 152.5,
+    "origem": "anuncio_capturado",
+    "provisorio": true
+  },
+  "parecer": {
+    "resumo": "Casa anunciada para oito pessoas em Balneário Barra do Sul, com piscina, churrasqueira e bilhar. A experiência tem recursos de lazer no imóvel, mas a disposição de dormir para oito e alguns aspectos da rotina precisam de confirmação.",
+    "experiencia_esperada": "O grupo teria opções de lazer na piscina, no pátio com churrasqueira e, conforme o anúncio, na mesa de bilhar. A sala parece compacta; a cozinha aparenta ser básica e há apenas um banheiro. A configuração dos lugares de dormir não está clara nas informações e imagens.",
+    "principais_pontos_positivos": [
+      "Piscina e churrasqueira anunciadas no imóvel.",
+      "Mesa de bilhar anunciada como opção de lazer coberta.",
+      "Cozinha com pia, bancada, armários e cooktop visíveis.",
+      "Wi-Fi e estacionamento gratuito anunciados."
+    ],
+    "principais_pontos_negativos": [
+      "A configuração de duas camas para oito hóspedes não esclarece os lugares de dormir adicionais.",
+      "Um banheiro para oito exige coordenação, e água quente não aparece como comodidade disponível.",
+      "Não há confirmação de distância ou trajeto até a praia, nem de capacidade do estacionamento para dois carros."
+    ],
+    "diferenciais": [
+      "Combinação de piscina externa, churrasqueira e mesa de bilhar anunciada, permitindo atividades variadas sem depender apenas de passeios."
+    ],
+    "divergencias": [],
+    "pendencias": [
+      "Confirmar a disposição completa dos lugares de dormir para oito pessoas.",
+      "Confirmar taxas obrigatórias incluídas no valor e a capacidade do estacionamento para dois carros.",
+      "A localização exata em relação à praia e a confirmação da reserva permanecem pendentes."
+    ]
+  },
+  "fluxo_avaliacao": "provisorio",
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

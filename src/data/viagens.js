@@ -1,5 +1,5 @@
 import { useOutletContext } from 'react-router';
-import { criteriaByWeight } from './catalogo';
+import { criteriaByWeight, tripBadgeLimits } from './catalogo';
 const shortDate = new Intl.DateTimeFormat('pt-BR', { day: '2-digit', month: 'short', timeZone: 'UTC' });
 const monthAndYear = new Intl.DateTimeFormat('pt-BR', { month: 'short', year: 'numeric', timeZone: 'UTC' });
 
@@ -19,6 +19,8 @@ function uniqueLabels(listings, key) {
 }
 
 export function makeTrip(id, definition, { metadata, listings }, isPrivate = false) {
+  const badgeLimits = tripBadgeLimits(listings, definition.parametrosClassificacao);
+  listings = listings.map(item => ({ ...item, badgeLimits }));
   const path = (section = '/') => section === '/' ? `/viagens/${id}` : `/viagens/${id}${section}`;
   const assetPath = (section, listingId, extension) => isPrivate
     ? `/api/viagem-privada?viagem=${id}&arquivo=${section}/${listingId}`

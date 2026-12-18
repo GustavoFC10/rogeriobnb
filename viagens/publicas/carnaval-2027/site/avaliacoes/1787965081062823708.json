@@ -1,0 +1,182 @@
+{
+  "airbnb_id": "1787965081062823708",
+  "titulo": "Casa grande praia",
+  "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Cozinha integrada à sala",
+      "Sala de estar",
+      "Área de jantar",
+      "Três quartos",
+      "Banheiro",
+      "Garagem coberta",
+      "Corredor externo coberto com churrasqueira"
+    ],
+    "observacoes": [
+      "A cozinha integrada tem bancada de trabalho, cooktop, forno e refrigerador visíveis, com circulação até a sala e a mesa de jantar.",
+      "A mesa aparenta ter seis cadeiras e a bancada tem quatro bancos; sofá e poltronas formam uma área de estar separada para conversas.",
+      "As fotos mostram quartos com camas queen, cortinas e ar-condicionado em ao menos um deles.",
+      "Há um banheiro fotografado, acabamentos de aparência uniforme e uma churrasqueira em área coberta.",
+      "A garagem coberta aparenta comportar os dois carros declarados."
+    ],
+    "limitacoes": [
+      "A galeria mostra apenas um dos banheiros, embora a descrição declare dois; não permite confirmar a configuração do segundo.",
+      "As imagens não esclarecem onde dormiriam os hóspedes além dos seis lugares correspondentes às três camas queen declaradas.",
+      "A cobertura do ar-condicionado nos quartos não pode ser determinada pelas fotos.",
+      "As imagens não confirmam limpeza entre estadias nem o funcionamento dos equipamentos."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [
+        "Descrição integral: a Praia de Piçarras fica a aproximadamente 2 km.",
+        "Texto complementar: a praia é indicada como cerca de 20 minutos a pé e a Praça da Paz como cerca de 5 minutos a pé."
+      ],
+      "pontos_positivos": [
+        "Praça próxima e praia alcançável a pé, sem depender necessariamente dos carros para cada ida."
+      ],
+      "pontos_negativos": [
+        "A praia fica a cerca de 20 minutos a pé, um deslocamento perceptível para retornos frequentes ao imóvel durante o dia."
+      ],
+      "justificativa": "A localização permite caminhar até a praia, mas o percurso informado de cerca de 20 minutos torna as idas e vindas menos convenientes do que uma proximidade imediata. A praça a cinco minutos é um ponto de apoio próximo; não há informação suficiente sobre outros serviços ou condições do trajeto.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Texto complementar: três quartos, cada um com uma cama queen.",
+        "Anúncio: acomoda até oito hóspedes; os campos estruturados também indicam oito como capacidade máxima.",
+        "Imagens: aparecem camas queen em quartos com portas e cortinas; em pelo menos um quarto há ar-condicionado e ventilador.",
+        "Comodidades anunciadas: cortinas blackout e cobertores e travesseiros extras."
+      ],
+      "pontos_positivos": [
+        "Três quartos separados, com camas queen, oferecem privacidade e lugares de dormir definidos para seis pessoas.",
+        "Cortinas blackout são declaradas e há climatização visível em ao menos um quarto."
+      ],
+      "pontos_negativos": [
+        "A capacidade anunciada para oito excede os seis lugares correspondentes às três camas queen declaradas, e não há informação clara sobre os outros dois lugares para dormir."
+      ],
+      "justificativa": "Os três quartos e as camas queen são uma base funcional para descanso, sem necessidade de transformar a sala para acomodar quem ocupa esses lugares. Contudo, o anúncio não esclarece como os oito hóspedes dormiriam: os lugares adicionais não estão identificados na distribuição de camas nem podem ser confirmados pela galeria. Essa lacuna é relevante para o conforto do grupo e impede uma avaliação mais favorável.",
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Descrição integral: cozinha completa integrada à sala, dois banheiros, garagem para dois carros ou mais e churrasqueira.",
+        "Imagens: cozinha com bancada, cooktop, forno, refrigerador e área de trabalho; um banheiro aparece com chuveiro e bancada.",
+        "Comodidades anunciadas: Wi-Fi, máquina de lavar, refrigerador e água quente.",
+        "Imagens: garagem coberta com espaço aparente para os dois carros mencionados na descrição."
+      ],
+      "pontos_positivos": [
+        "Cozinha com equipamentos e bancada visíveis, adequada para organizar o preparo de refeições para o grupo.",
+        "Dois banheiros são declarados, além de máquina de lavar, Wi-Fi e garagem para os dois carros."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A cozinha aparenta oferecer área de trabalho e equipamentos úteis para cozinhar, e a descrição declara dois banheiros, o que favorece a rotina de oito pessoas. A garagem também é declarada para dois carros e a imagem é compatível com essa informação. Há uma inconsistência no dado estruturado que registra zero banheiros, enquanto a descrição informa dois; a fotografia confirma somente um deles. Considerando a declaração explícita do anúncio, a infraestrutura é boa, embora a configuração do segundo banheiro mereça confirmação.",
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Imagens: cozinha, sala e área de jantar integradas, com mesa de seis cadeiras, quatro bancos na bancada e sofá na sala.",
+        "Descrição integral: casa privativa com churrasqueira.",
+        "Imagens: churrasqueira em corredor externo coberto e garagem coberta."
+      ],
+      "pontos_positivos": [
+        "A integração entre cozinha, bancada, jantar e sala facilita conversar enquanto parte do grupo prepara refeições.",
+        "A mesa, os bancos e o sofá oferecem diferentes lugares para refeições e convivência.",
+        "A churrasqueira coberta acrescenta uma opção de uso externo protegido."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A combinação de sala e cozinha integradas cria um espaço social funcional para o grupo, com assentos distribuídos entre mesa, bancada e sofá, sem depender de um único ambiente. A churrasqueira coberta amplia as possibilidades de permanência. As imagens não permitem confirmar que os lugares de jantar sejam usados simultaneamente por todos os oito, mas mostram alternativas de assento e não sustentam uma limitação concreta que justifique desconto.",
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Imagens: pisos, paredes, bancadas, armários e banheiro aparentam estar em bom estado, sem sinais visíveis de danos importantes.",
+        "Anúncio: não há avaliações nem relatos de hóspedes sobre limpeza ou manutenção."
+      ],
+      "pontos_positivos": [
+        "Os acabamentos e móveis visíveis apresentam aparência uniforme e bem conservada."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A galeria sugere conservação satisfatória, com superfícies e instalações sem danos evidentes. As imagens não comprovam a limpeza que será entregue na estadia, e não há relatos de hóspedes para corroborá-la; isso limita a confiança, mas não constitui evidência de problema.",
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "Texto complementar: o anfitrião hospeda há cerca de dois meses, com taxa de resposta de 10% e prazo de resposta de alguns dias ou mais.",
+        "Texto complementar: ainda não há avaliações de hóspedes.",
+        "Comodidades anunciadas: TV indicada como não oferecida; uma televisão aparece instalada nas imagens da sala.",
+        "Descrição integral declara dois banheiros, enquanto o campo estruturado registra zero; a galeria mostra um banheiro."
+      ],
+      "pontos_positivos": [
+        "A descrição informa explicitamente a capacidade, a distribuição dos quartos e itens importantes da casa."
+      ],
+      "pontos_negativos": [
+        "A taxa de resposta informada é de 10%, com respostas que podem levar alguns dias, o que pode dificultar a resolução de dúvidas de planejamento.",
+        "Há divergência entre a comodidade de TV marcada como indisponível e a televisão visível na sala."
+      ],
+      "justificativa": "A descrição oferece informações úteis sobre a casa, mas não há histórico de avaliações que corrobore a entrega. A taxa de resposta de 10% e o prazo informado são sinais concretos de possível dificuldade de comunicação, sem demonstrar falha de hospedagem. A divergência sobre a TV também reduz a clareza de uma comodidade, embora não permita concluir se o aparelho estará disponível para uso. O registro estruturado de zero banheiros parece conflitar com a declaração explícita de dois banheiros e pode ser falha de extração, não evidência atribuível ao anfitrião.",
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true
+    }
+  },
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "A captura apresenta oferta para 06/02/2027 a 09/02/2027, para oito hóspedes, com total de R$ 2.700, abaixo do teto de R$ 3.600.",
+      "O anúncio permite acomodar oito hóspedes, e a garagem é declarada para dois carros.",
+      "A reserva depende de confirmação do anfitrião, conforme a indicação de que ele tem 24 horas para confirmar.",
+      "O total exibido não vem acompanhado de detalhamento que confirme separadamente a inclusão de todas as taxas obrigatórias."
+    ],
+    "pendencias": [
+      "Confirmar o valor final com eventuais taxas obrigatórias e a inclusão delas no total exibido.",
+      "Confirmar a aceitação da reserva para as datas, pois a captura indica solicitação sujeita à confirmação.",
+      "Esclarecer os dois lugares para dormir além das três camas queen e confirmar a configuração dos dois banheiros declarados."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2700,
+    "por_pessoa_brl": 337.5,
+    "origem": "texto_complementar",
+    "provisorio": true
+  },
+  "parecer": {
+    "resumo": "Casa privativa com áreas sociais integradas, cozinha bem equipada nas imagens, churrasqueira coberta e garagem declarada para dois carros. A principal questão para o grupo é que a capacidade anunciada de oito não vem acompanhada de oito lugares de dormir identificados.",
+    "experiencia_esperada": "A casa oferece uma base confortável para cozinhar e passar tempo juntos, com sala, cozinha e jantar conectados e uma opção de churrasqueira coberta. A praia fica a cerca de 20 minutos a pé. O descanso dos oito depende de esclarecer os lugares de dormir que não correspondem às três camas queen descritas; também convém confirmar a reserva e a comunicação com o anfitrião.",
+    "principais_pontos_positivos": [
+      "Cozinha integrada com bancada e equipamentos visíveis, favorável ao preparo coletivo de refeições.",
+      "Áreas de sala, jantar e cozinha conectadas, com assentos distribuídos entre mesa, bancada e sofá.",
+      "Churrasqueira coberta e garagem declarada para dois carros."
+    ],
+    "principais_pontos_negativos": [
+      "O anúncio declara capacidade para oito, mas identifica apenas três camas queen, correspondentes a seis lugares de dormir.",
+      "A resposta do anfitrião é indicada como baixa e pode levar alguns dias."
+    ],
+    "diferenciais": [
+      "A integração visual entre cozinha, bancada, mesa de jantar e sala permite manter a convivência enquanto parte do grupo prepara as refeições.",
+      "A churrasqueira fica em área coberta."
+    ],
+    "divergencias": [
+      "O anúncio declara dois banheiros, mas o campo estruturado registra zero e a galeria mostra apenas um; a descrição explícita sustenta a existência de dois, sem revelar o segundo nas imagens.",
+      "A TV consta como indisponível na lista de comodidades, embora apareça instalada na sala."
+    ],
+    "pendencias": [
+      "Confirmar os dois lugares de dormir não identificados na distribuição de camas.",
+      "Confirmar a configuração do segundo banheiro e a disponibilidade de todas as taxas obrigatórias no total.",
+      "Confirmar a aceitação da reserva e esclarecer a divergência sobre a TV."
+    ]
+  },
+  "fluxo_avaliacao": "provisorio",
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

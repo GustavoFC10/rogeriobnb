@@ -2,184 +2,187 @@
   "airbnb_id": "1569162521760523187",
   "titulo": "Refúgio e Natureza – Casa de Campo na Barra do Sul",
   "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar e jantar integradas",
+      "Cozinha interna",
+      "Quartos e área superior tipo loft",
+      "Banheiros",
+      "Varanda coberta com redes",
+      "Cozinha externa coberta com churrasqueira e mesa",
+      "Quintal cercado com árvores e animais",
+      "Área de acesso e estacionamento"
+    ],
+    "observacoes": [
+      "A sala reúne sofá e mesa de jantar; a cozinha interna é compacta, com bancada, fogão e refrigerador.",
+      "A varanda coberta com redes se conecta a uma cozinha externa ampla, com churrasqueira, bancada e mesa, oferecendo espaço protegido para refeições e convivência.",
+      "O quintal tem árvores, áreas de sombra e aves; a casa e os ambientes fotografados parecem organizados e conservados.",
+      "As imagens mostram um quarto com cama de casal e uma área superior ampla com várias camas e divisões parciais, além de escada íngreme e teto inclinado."
+    ],
+    "limitacoes": [
+      "As imagens não permitem confirmar o número total de lugares para dormir, o grau de privacidade entre as áreas da parte superior nem a cobertura do ar-condicionado.",
+      "Não é possível confirmar o número de lugares à mesa para oito, a capacidade exata do estacionamento ou se há um terceiro banheiro."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [
+        "Descrição do anúncio: em Balneário Barra do Sul, com praias acessíveis de carro e ambiente próximo à lagoa.",
+        "Comentário de hóspede: a casa fica um pouco longe da praia principal, mas perto da lagoa.",
+        "Comentário de hóspede: passeios à lagoa e às praias foram feitos de carro.",
+        "Legenda de foto e descrição: quadra esportiva e parquinho gratuitos a cerca de 200 metros."
+      ],
+      "pontos_positivos": [
+        "A lagoa e uma área recreativa próxima oferecem alternativas de passeio.",
+        "O entorno campestre é descrito por hóspedes como tranquilo."
+      ],
+      "pontos_negativos": [
+        "A praia principal não é próxima a pé segundo relato de hóspede; a rotina de praia depende de carro."
+      ],
+      "justificativa": "A localização atende a um roteiro com passeios de carro e oferece a lagoa e uma área recreativa nas proximidades. Para ir às praias, porém, o grupo precisará usar os dois carros ou organizar deslocamentos motorizados; não há distâncias nem serviços cotidianos próximos especificados. A conveniência é razoável, mas não especialmente alta para visitas frequentes à praia.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Descrição do anúncio: capacidade para oito hóspedes em três quartos; anúncio indica quatro camas.",
+        "Fotos da galeria: um quarto mostra uma cama de casal; a área superior apresenta várias camas em espaços com divisões parciais.",
+        "Comodidades do anúncio: ar-condicionado split e ventiladores portáteis.",
+        "Comentários de hóspedes descrevem a casa como confortável e adequada para descansar."
+      ],
+      "pontos_positivos": [
+        "A capacidade anunciada contempla os oito hóspedes e há várias camas visíveis, sem depender de sofá-cama nas imagens.",
+        "Hóspedes relatam conforto e bom descanso."
+      ],
+      "pontos_negativos": [
+        "A área superior parece parcialmente aberta e dividida, oferecendo menos privacidade acústica e visual do que quartos fechados."
+      ],
+      "justificativa": "A acomodação anunciada para oito e os lugares de dormir visíveis sugerem que o grupo pode se distribuir sem transformar a sala em dormitório. A área superior ampla, contudo, parece ter divisões parciais e teto inclinado, o que reduz a privacidade entre algumas camas. O anúncio informa ar-condicionado e ventiladores, mas não esclarece a cobertura dos aparelhos. Os relatos favoráveis de conforto sustentam uma avaliação boa, embora a distribuição exata e a privacidade não estejam totalmente claras.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Descrição e comodidades do anúncio: cozinhas interna e externa, fogão, forno, refrigerador, freezer, micro-ondas, utensílios e churrasqueira.",
+        "Fotos da galeria: cozinha interna compacta com bancada e eletrodomésticos; cozinha externa coberta com bancada, pia e churrasqueira.",
+        "Descrição do anúncio declara três banheiros; cabeçalho renderizado informa dois banheiros e as fotos mostram dois.",
+        "Anúncio declara duas garagens e estacionamento gratuito; as imagens mostram área externa ampla, mas não confirmam vagas demarcadas ou cobertas.",
+        "Comodidades do anúncio: Wi-Fi, máquina de lavar e água quente."
+      ],
+      "pontos_positivos": [
+        "A cozinha externa coberta, combinada à cozinha interna e aos equipamentos anunciados, oferece alternativas práticas para preparar refeições para oito.",
+        "O anúncio informa estacionamento gratuito e duas garagens."
+      ],
+      "pontos_negativos": [
+        "O número de banheiros diverge entre a descrição, que informa três, e o cabeçalho, que informa dois."
+      ],
+      "justificativa": "A infraestrutura de preparo de refeições é um ponto forte: há equipamentos e utensílios anunciados e uma área externa coberta que permite cozinhar sem concentrar toda a atividade na cozinha interna. O estacionamento é anunciado para duas garagens e a área externa parece ampla, embora a capacidade efetiva não esteja confirmada pelas imagens. A divergência entre dois e três banheiros é material para a rotina de oito pessoas e impede concluir com segurança sobre a logística de banhos; por isso, a nota é provisória.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Fotos da galeria: sala com sofá e mesa de jantar; varanda coberta com redes.",
+        "Fotos e descrição do anúncio: cozinha externa coberta com churrasqueira, bancada, mesa e área de refeições.",
+        "Descrição do anúncio: quintal cercado com árvores frutíferas e animais.",
+        "Legenda de foto: quadra de vôlei, futebol e parquinho gratuitos a cerca de 200 metros.",
+        "As fotos da sala mostram quatro cadeiras na mesa interna; as fotos da área externa mostram mesa e assentos, mas não permitem confirmar oito lugares simultâneos."
+      ],
+      "pontos_positivos": [
+        "A combinação de varanda coberta, redes, cozinha externa e quintal sombreado favorece passar tempo juntos no imóvel.",
+        "A área externa coberta oferece uma alternativa de convivência e refeições em caso de chuva."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "O diferencial é a integração entre a varanda com redes e a cozinha externa coberta: o grupo pode conversar, descansar e acompanhar o preparo de refeições em um espaço protegido, além de usar a sala e o quintal arborizado. A área recreativa próxima amplia as opções sem exigir deslocamento longo. As imagens não confirmam oito lugares à mesa ao mesmo tempo, mas mostram alternativas de áreas sociais; essa incerteza não basta para concluir que a convivência ficará comprometida.",
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Fotos da galeria: pisos, paredes, cozinha, banheiros e mobiliário aparentam estar limpos e em estado funcional.",
+        "Comentários de hóspedes: relatos de casa muito limpa, cheirosa e bem cuidada.",
+        "Comentários de hóspedes: avaliação positiva da conservação geral e da correspondência da casa com o anúncio."
+      ],
+      "pontos_positivos": [
+        "As imagens mostram ambientes organizados e sem sinais evidentes de dano ou manutenção negligenciada.",
+        "Há relatos favoráveis e explícitos sobre limpeza."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "O interior tem acabamento simples, mas os ambientes fotografados parecem limpos e conservados, sem sinais visíveis de problemas relevantes. Comentários recentes reforçam a impressão de cuidado e limpeza. As fotos não garantem o estado na data da estadia, mas a combinação de evidência visual e relatos sustenta uma avaliação alta.",
+      "nota": 8.5,
+      "confianca": "alto",
+      "provisorio": false
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "Texto complementar: sete avaliações, todas com cinco estrelas, e nota geral exibida de 5,0.",
+        "Comentários de hóspedes: elogios à hospitalidade, à correspondência do anúncio com a casa e à qualidade do atendimento.",
+        "Dados do anfitrião: um ano hospedando, taxa de resposta de 20% e resposta em alguns dias ou mais.",
+        "Um comentário relata atendimento ágil; outro também elogia a rapidez da anfitriã.",
+        "Descrição integral informa três banheiros, enquanto o cabeçalho renderizado informa dois."
+      ],
+      "pontos_positivos": [
+        "Os comentários disponíveis são consistentemente favoráveis quanto à entrega e à correspondência entre anúncio e hospedagem.",
+        "Hóspedes destacam a cordialidade da anfitriã."
+      ],
+      "pontos_negativos": [
+        "A divergência sobre a quantidade de banheiros deixa uma característica prática do anúncio sem confirmação."
+      ],
+      "justificativa": "O histórico disponível, embora curto, é uniformemente positivo e contém relatos explícitos de que a casa corresponde ao anúncio e de atendimento acolhedor. A taxa de resposta de 20% e o prazo indicado de alguns dias recomendam atenção à coordenação da reserva, apesar de hóspedes relatarem respostas ágeis. A divergência sobre o número de banheiros é uma inconsistência concreta do anúncio, mas não há evidência de falha efetiva de entrega. A avaliação é favorável, com confiança limitada por essa discrepância e pelo histórico ainda breve.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true
+    }
+  },
   "elegibilidade": {
     "status": "potencialmente_elegivel",
     "motivos": [
-      "Total de R$ 1650.00 exibido na oferta de 06/02/2027 a 09/02/2027 para 8 hóspedes; botão Reservar habilitado. Não há taxa obrigatória adicional de valor identificado na captura.",
-      "Oito hóspedes permitidos. Duas garagens e estacionamento gratuito declarados. Check-in 14h–16h; checkout até 12h.",
-      "Pedido de reserva exige aprovação em até 24h; cancelamento gratuito antes de 05/02."
+      "A captura mostra oferta para 06/02/2027 a 09/02/2027, para oito hóspedes, com total exibido de R$ 1.650, abaixo do teto de R$ 3.600.",
+      "O valor por pessoa calculado sobre o total exibido é R$ 206,25.",
+      "A capacidade anunciada é de até oito hóspedes."
     ],
     "pendencias": [
-      "Aprovação do anfitrião e confirmação operacional da reserva, especialmente diante da taxa de resposta de 20%.",
-      "Detalhamento de taxas não exibido; confirmar total no fechamento."
+      "A reserva aparece como sujeita à confirmação da anfitriã; disponibilidade e aceitação ainda não estão garantidas.",
+      "A captura não esclarece se o total exibido inclui todas as taxas obrigatórias.",
+      "Confirmar o horário de chegada, pois o check-in informado é entre 14h e 16h.",
+      "Confirmar se a casa dispõe de dois ou três banheiros."
     ]
   },
   "preco_considerado": {
     "total_brl": 1650,
     "por_pessoa_brl": 206.25,
-    "origem": "anuncio_capturado",
-    "provisorio": false
-  },
-  "criterios": {
-    "localizacao_entorno": {
-      "nota": 6,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "A proximidade da lagoa e o sossego relatado favorecem descansos e passeios, mas a praia principal exige deslocamento mais planejado. Dois carros tornam o roteiro viável sem eliminar a dependência de transporte.",
-      "pontos_positivos": [
-        "Lagoa próxima",
-        "Entorno campestre tranquilo segundo hóspedes",
-        "Passeios e compra de pescado viáveis de carro"
-      ],
-      "pontos_negativos": [
-        "Praia principal relativamente afastada"
-      ],
-      "evidencias": [
-        "Destaques: praias acessíveis de carro e lagoa próxima.",
-        "Comentário de fevereiro/2026: um pouco longe da praia principal, perto da lagoa.",
-        "Comentário de janeiro/2026: realizou praias, lagoa e compra de pescado de carro."
-      ]
-    },
-    "acomodacao_descanso": {
-      "nota": 6,
-      "confianca": "baixo",
-      "provisorio": true,
-      "justificativa": "Três quartos permitem separar grupos menores, mas os dormitórios superiores têm teto inclinado e camas distribuídas em áreas de circulação relativamente estreitas. Quatro camas são anunciadas sem distribuição confirmada de oito lugares; a climatização existe, mas sua cobertura não é conhecida.",
-      "pontos_positivos": [
-        "Três ambientes de dormir",
-        "Ar-condicionado e ventiladores declarados",
-        "Relatos de descanso satisfatório"
-      ],
-      "pontos_negativos": [
-        "Teto inclinado e circulação limitada nos quartos superiores"
-      ],
-      "evidencias": [
-        "Galeria Quarto 1: cama de casal e cortinas; quartos 2 e 3: camas sob cobertura inclinada.",
-        "Cabeçalho: 3 quartos e 4 camas para 8.",
-        "Comodidades: split e ventiladores portáteis."
-      ]
-    },
-    "infraestrutura_praticidade": {
-      "nota": 8,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Duas cozinhas, utensílios abrangentes, lavanderia e dois espaços de garagem favorecem a rotina coletiva. A escada estreita demanda cuidado e a divergência entre dois e três banheiros afeta a avaliação de uso simultâneo.",
-      "pontos_positivos": [
-        "Cozinha interna e externa equipadas",
-        "Freezer, forno e utensílios",
-        "Lavadora, água quente e portão eletrônico",
-        "Duas garagens declaradas"
-      ],
-      "pontos_negativos": [
-        "Escada interna estreita"
-      ],
-      "evidencias": [
-        "Descrição: duas garagens, 3 banheiros, cozinhas interna e externa.",
-        "Cabeçalho e galeria: dois banheiros completos identificados.",
-        "Galeria: cozinha compacta junto à escada; área externa de preparo.",
-        "Comentário janeiro/2026: equipamentos suficientes para cozinhar."
-      ]
-    },
-    "convivencia_lazer": {
-      "nota": 8.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "O terreno arborizado, varanda coberta com redes, mesas e cozinha externa privativa permitem alternar refeições, relaxamento e churrasco ao longo do dia. A sala interna é menos ampla para reunir oito, mas a área coberta externa oferece uma alternativa muito útil.",
-      "pontos_positivos": [
-        "Quintal cercado arborizado",
-        "Varanda coberta com redes e mesas",
-        "Churrasqueira e fogão a lenha privativos",
-        "Contato com natureza e animais"
-      ],
-      "pontos_negativos": [
-        "Sala e mesa interna de capacidade aparente limitada para oito"
-      ],
-      "evidencias": [
-        "Galeria Pátio e Exterior: terraço coberto, mesas, redes e terreno amplo.",
-        "Descrição: costelódromo, árvores frutíferas e patos, galinhas e gansos.",
-        "Comodidades: varanda e churrasqueira privativas."
-      ]
-    },
-    "conservacao_limpeza": {
-      "nota": 7.5,
-      "confianca": "medio",
-      "provisorio": false,
-      "justificativa": "Os ambientes aparecem organizados e funcionalmente mantidos, incluindo áreas externas com características rústicas. Há elogio específico à limpeza e ao cheiro da casa, sem defeito importante documentado; as imagens não sustentam avaliar detalhes finos de manutenção.",
-      "pontos_positivos": [
-        "Ambientes internos organizados",
-        "Relato explícito de casa limpa e cheirosa"
-      ],
-      "pontos_negativos": [],
-      "evidencias": [
-        "Galeria: pisos, móveis, quartos e louças sanitárias sem dano importante discernível.",
-        "Comentário janeiro/2026: casa cheirosa e lugar super limpo."
-      ]
-    },
-    "confiabilidade_hospedagem": {
-      "nota": 6.5,
-      "confianca": "medio",
-      "provisorio": true,
-      "justificativa": "Os sete relatos são favoráveis ao cumprimento e à atenção, inclusive em reserva de última hora. Entretanto, a taxa atual de resposta de 20% e o prazo de dias contrastam com esse histórico, tornando o contato prévio menos previsível; há também divergência material sobre banheiros.",
-      "pontos_positivos": [
-        "Relatos de fidelidade ao anúncio e ajuda ágil",
-        "Histórico de sete experiências positivas"
-      ],
-      "pontos_negativos": [
-        "Taxa de resposta atual baixa e prazo de dias",
-        "Informação contraditória sobre número de banheiros"
-      ],
-      "evidencias": [
-        "Texto complementar: taxa de resposta 20%, responde em alguns dias ou mais; pedido depende de aprovação em 24 h.",
-        "Comentários janeiro/2026: casa fiel à descrição e respostas ágeis.",
-        "Descrição informa 3 banheiros; cabeçalho informa 2."
-      ]
-    }
-  },
-  "analise_visual": {
-    "galeria_analisada": true,
-    "ambientes_identificados": [
-      "Sala e jantar",
-      "Cozinha interna",
-      "Três quartos",
-      "Banheiros",
-      "Pátio coberto",
-      "Quintal e área de animais"
-    ],
-    "observacoes": [
-      "Casa com dormitórios em níveis diferentes, escada aberta e cobertura inclinada.",
-      "Varanda e área externa de preparo ampliam muito as possibilidades de convívio.",
-      "Terreno visivelmente arborizado, com áreas de brita e animais."
-    ],
-    "limitacoes": [
-      "Mosaico estreito de 293 px; detalhes de camas, instalações e quantidade total de banheiros não são verificáveis.",
-      "Não permite confirmar dimensões, qualidade dos colchões ou cobertura de climatização."
-    ]
+    "origem": "texto_complementar",
+    "provisorio": true
   },
   "parecer": {
-    "resumo": "Casa campestre voltada à permanência e refeições coletivas, com acesso à praia menos direto.",
-    "experiencia_esperada": "O grupo pode aproveitar bastante a área externa e a cozinha, intercalando idas de carro à praia e à lagoa.",
+    "resumo": "Casa de campo anunciada para oito hóspedes, com estrutura especialmente convidativa para cozinhar e conviver nas áreas externas. O acesso às praias depende de carro, e a quantidade de banheiros precisa ser esclarecida.",
+    "experiencia_esperada": "A estadia tende a combinar descanso em ambiente campestre, tempo no quintal e refeições na cozinha externa coberta, com passeios de carro à lagoa e às praias. A distribuição das camas parece atender ao grupo, embora algumas áreas de dormir ofereçam privacidade parcial. A cozinha é bem apoiada por equipamentos, mas a divergência sobre o número de banheiros afeta a previsibilidade da rotina.",
     "principais_pontos_positivos": [
-      "Terreno amplo e privativo",
-      "Estrutura de preparo e churrasco",
-      "Sossego relatado"
+      "Varanda coberta com redes e cozinha externa equipada, apropriadas para permanecer e cozinhar em grupo.",
+      "Quintal arborizado e cercado, com animais e área de recreação próxima.",
+      "Relatos positivos sobre conforto, limpeza e hospitalidade."
     ],
     "principais_pontos_negativos": [
-      "Dependência de carro para a praia principal",
-      "Escada e quartos superiores com teto baixo inclinado",
-      "Contato prévio pouco previsível"
+      "A praia principal fica distante a pé segundo relato; os deslocamentos de praia serão feitos de carro.",
+      "A quantidade de banheiros diverge entre as informações do anúncio."
     ],
     "diferenciais": [
-      "Animais, fogão a lenha, costelódromo e redes"
+      "A combinação de cozinha externa coberta, churrasqueira, redes e quintal sombreado cria opções variadas para convivência no próprio imóvel."
     ],
     "divergencias": [
-      "Dois banheiros no cabeçalho contra três na descrição.",
-      "Resposta atualmente lenta apesar dos relatos históricos de agilidade."
+      "A descrição integral informa três banheiros, mas o cabeçalho renderizado informa dois; as imagens mostram dois banheiros."
     ],
     "pendencias": [
-      "Confirmar distribuição das camas e climatização por quarto.",
-      "Confirmar terceiro banheiro e acomodação dos dois carros.",
-      "Confirmar reserva e regras integrais."
+      "Confirmar disponibilidade e aceitação da reserva para as datas.",
+      "Confirmar se o total exibido inclui todas as taxas obrigatórias.",
+      "Esclarecer a quantidade de banheiros e coordenar chegada dentro do horário de check-in informado."
     ]
   },
+  "fluxo_avaliacao": "provisorio",
   "metodologia_version": "carnaval-2027-1.0.0"
 }

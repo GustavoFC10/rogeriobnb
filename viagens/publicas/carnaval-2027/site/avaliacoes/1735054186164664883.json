@@ -1,0 +1,203 @@
+{
+  "airbnb_id": "1735054186164664883",
+  "titulo": "casa aconchego Santa Lídia",
+  "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala integrada à cozinha",
+      "Dois quartos",
+      "Banheiro",
+      "Área de churrasqueira coberta",
+      "Quintal e acesso frontal",
+      "Praia e áreas públicas da região"
+    ],
+    "observacoes": [
+      "A sala integrada à cozinha tem circulação livre, sofá e TV; a mesa de jantar aparece com quatro cadeiras, sem confirmação de oito lugares reunidos para refeição.",
+      "A cozinha é compacta, mas mostra fogão com forno, geladeira, micro-ondas e utensílios guardados; a bancada de trabalho é curta.",
+      "Os quartos mostram camas de casal e camas de solteiro, com cortinas nas janelas. Os comentários informam ar-condicionado nos quartos; a quantidade e a operação dos aparelhos não são verificáveis nas imagens.",
+      "O banheiro mostrado tem box, vaso e lavatório; a galeria confirma um único banheiro anunciado.",
+      "A churrasqueira fica em uma área coberta estreita, e o quintal frontal é privativo, pavimentado com pedras e aparentemente compacto.",
+      "As imagens externas da praia e do calçadão mostram atrações da região, não áreas pertencentes à casa."
+    ],
+    "limitacoes": [
+      "As imagens não permitem avaliar conforto dos colchões, desempenho da climatização, dimensões exatas dos cômodos ou capacidade efetiva do estacionamento para dois carros.",
+      "A distribuição de camas difere entre a descrição textual, os dados estruturados e o que é visível nas fotos; não fica claro onde estão as camas auxiliares nem se o sofá-cama é necessário para acomodar oito.",
+      "As fotos da região não confirmam o trajeto a pé nem a distância real da casa até a praia."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [
+        "Descrição integral: declara a casa a 1 km da praia do Gravatá e a 800 m de uma avenida com lanchonetes, bares e lojas.",
+        "Texto complementar: informa caminhada de cerca de 25 minutos até a praia e de 50 minutos até o Beto Carrero World; declara distância de 3 km ao parque.",
+        "Comentários capturados: hóspedes mencionam boa localização, fácil acesso e proximidade do parque, sem detalhar rotas para a praia.",
+        "Galeria: há fotos de praia, calçadão e espaços públicos costeiros, mas não do percurso entre a hospedagem e esses locais."
+      ],
+      "pontos_positivos": [
+        "Praia e comércio local são alcançáveis a pé segundo as distâncias e tempos declarados.",
+        "Os passeios ao Beto Carrero e a outros pontos podem ser feitos ocasionalmente com os dois carros, sem necessidade de carro para toda atividade de rotina."
+      ],
+      "pontos_negativos": [
+        "A praia não é imediata: o anúncio informa cerca de 25 minutos de caminhada, o que reduz a conveniência de idas e voltas frequentes com itens de praia."
+      ],
+      "justificativa": "A localização permite combinar praia e serviços próximos, e os carros atendem aos passeios esporádicos. A caminhada de 25 minutos declarada até a praia é uma concessão perceptível para um grupo que pretende aproveitar o litoral ao longo do dia. O anúncio também informa 1 km, distância que não permite confirmar o tempo ou o percurso exato; não há base para inferir condições de trânsito, segurança ou tranquilidade da rua.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Texto complementar e dados estruturados: capacidade anunciada para oito, dois quartos, camas de casal e solteiro e sofá-cama na sala.",
+        "Descrição integral: menciona camas auxiliares e afirma que o sofá acomoda duas pessoas, mas a distribuição não coincide claramente com os dados estruturados.",
+        "Imagens dos quartos: mostram em cada quarto uma cama de casal e uma de solteiro; as camas auxiliares descritas não são identificáveis com segurança.",
+        "Comentário de hóspede: relata ar-condicionado nos quartos; o anúncio também lista ar-condicionado split.",
+        "Anúncio: informa cortinas blackout; as fotos mostram cortinas, sem permitir confirmar o grau de escurecimento."
+      ],
+      "pontos_positivos": [
+        "Há dois quartos e as fotos mostram camas convencionais nos dois ambientes, sem depender necessariamente da sala para dormir.",
+        "A climatização dos quartos é mencionada por hóspede, vantagem relevante para o descanso no verão.",
+        "A ficha anuncia cortinas blackout e roupas de cama."
+      ],
+      "pontos_negativos": [
+        "A acomodação distribui até oito pessoas em apenas dois quartos, com compartilhamento intenso dos ambientes de dormir.",
+        "A quantidade e a localização das camas auxiliares não estão claras, e não é possível determinar se o sofá-cama precisa ser usado para completar a capacidade."
+      ],
+      "justificativa": "A capacidade anunciada e as camas convencionais visíveis permitem esperar acomodação funcional, com climatização dos quartos relatada por hóspedes. Ainda assim, oito pessoas divididas em dois dormitórios têm pouca privacidade individual. A descrição, a ficha estruturada e as fotos não esclarecem a composição exata das camas auxiliares; essa lacuna pode alterar o conforto e a necessidade de usar o sofá-cama, por isso a conclusão é provisória.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Anúncio: lista cozinha, geladeira, freezer, fogão a gás com forno, micro-ondas, itens básicos, pratos e talheres.",
+        "Imagens da cozinha: mostram fogão com forno, geladeira, micro-ondas, pequenos eletrodomésticos, utensílios e bancada compacta.",
+        "Anúncio: informa um banheiro com água quente; a imagem mostra box, vaso sanitário e lavatório.",
+        "Anúncio: lista estacionamento gratuito no local e estacionamento gratuito na rua, sem informar quantidade de vagas.",
+        "Imagem externa: mostra área frontal de pedras e cobertura parcial, sem evidência conclusiva de que caibam dois carros.",
+        "Anúncio: oferece Wi-Fi e casa térrea."
+      ],
+      "pontos_positivos": [
+        "A cozinha tem os equipamentos e utensílios básicos para preparar refeições para o grupo.",
+        "O banheiro tem chuveiro com água quente, e a casa térrea facilita a circulação.",
+        "Há estacionamento gratuito anunciado no local e na rua."
+      ],
+      "pontos_negativos": [
+        "Um único banheiro atende oito pessoas e pode exigir organização dos horários de banho e higiene.",
+        "A bancada de cozinha aparenta ser curta para o preparo simultâneo, embora os equipamentos disponíveis permitam dividir as tarefas."
+      ],
+      "justificativa": "A cozinha é equipada para refeições domésticas e não há evidência de falta de itens essenciais; o espaço de bancada é compacto, mas as tarefas podem ser organizadas em sequência. O ponto prático mais relevante é haver apenas um banheiro para oito, o que pede alguma coordenação nos horários, sem demonstrar por si só um impedimento. A listagem de estacionamento existe, mas as imagens não confirmam a capacidade para os dois carros; essa dúvida fica como pendência, não como dedução.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Imagens da sala: mostram um sofá, TV de 32 polegadas e integração visual com a cozinha.",
+        "Imagens da sala/cozinha: mostram mesa de jantar com quatro cadeiras; não há confirmação visual de lugares adicionais.",
+        "Anúncio: declara quintal privativo e churrasqueira; imagens mostram churrasqueira em espaço coberto estreito e quintal frontal compacto.",
+        "Comentário de hóspede: descreve a cozinha integrada à sala e o espaço da churrasqueira como agradável.",
+        "Anúncio: lista Wi-Fi e TV."
+      ],
+      "pontos_positivos": [
+        "Sala, cozinha e área de churrasqueira são privativas, oferecendo opções para conversar, cozinhar e permanecer no imóvel.",
+        "A integração entre cozinha e sala permite interação enquanto parte do grupo prepara refeições.",
+        "A churrasqueira coberta e o quintal acrescentam uma alternativa de convivência ao espaço interno."
+      ],
+      "pontos_negativos": [
+        "A sala mostra um sofá e a mesa de jantar aparece com quatro cadeiras, sem evidência de assentos confortáveis para os oito ao mesmo tempo.",
+        "A área de churrasqueira é estreita e o quintal parece compacto, limitando a versatilidade para permanência prolongada em grupo."
+      ],
+      "justificativa": "Há espaços privativos e alguma variedade entre sala, cozinha, quintal e churrasqueira, o que favorece a convivência normal. Porém, as imagens sugerem capacidade modesta de assentos: a mesa tem quatro cadeiras visíveis e o sofá não parece comportar todo o grupo. A churrasqueira coberta oferece uma alternativa útil, mas seu espaço estreito não compensa plenamente a limitação de assentos e de área social para oito pessoas.",
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Imagens internas: pisos, paredes, móveis, cozinha e banheiro aparentam estar limpos e em condição de uso, sem sinais evidentes de dano ou umidade.",
+        "Dez comentários capturados: vários descrevem a casa como limpa, organizada, cheirosa e bem cuidada.",
+        "Texto complementar: informa nota 5,0 em limpeza e 25 avaliações totais; a amostra capturada corresponde a 10 comentários recentes."
+      ],
+      "pontos_positivos": [
+        "As imagens mostram ambientes organizados e sem sinais visíveis de deterioração relevante.",
+        "Os comentários apresentam relatos repetidos e favoráveis sobre limpeza e organização."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A condição aparente das instalações é satisfatória e os relatos disponíveis corroboram a limpeza e a organização, inclusive com menções repetidas. As imagens não garantem o estado na data futura, mas não mostram problemas que justifiquem uma ressalva concreta.",
+      "nota": 8.5,
+      "confianca": "alto",
+      "provisorio": false
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "Texto complementar: apresenta nota média 5,0 em 25 avaliações e classifica a acomodação no top 10% dos anúncios elegíveis.",
+        "Dez comentários capturados são positivos; relatam correspondência com as fotos, limpeza, organização, facilidade de acesso e atendimento atencioso.",
+        "Dados do anfitrião: Superhost, hospedando há quatro meses, taxa de resposta de 100% e resposta em até uma hora.",
+        "Anúncio e imagens: mostram casa inteira, cozinha, quartos, banheiro, quintal e churrasqueira, sem contradição visual evidente sobre os ambientes anunciados.",
+        "Descrição textual, dados estruturados e fotos apresentam diferenças na quantidade e distribuição das camas."
+      ],
+      "pontos_positivos": [
+        "Os comentários disponíveis corroboram a limpeza, a correspondência com as fotos e a atenção do anfitrião.",
+        "A taxa de resposta informada é de 100%, com tempo de resposta de até uma hora.",
+        "O histórico geral informado é favorável, com 25 avaliações e nota 5,0."
+      ],
+      "pontos_negativos": [
+        "A distribuição de camas não está descrita de modo inteiramente consistente entre as fontes, embora não haja relato de falha de entrega."
+      ],
+      "justificativa": "O conjunto de avaliações, os relatos específicos de correspondência com as fotos e as informações de resposta do anfitrião sustentam uma expectativa favorável de entrega. A diferença entre as fontes sobre as camas merece esclarecimento por ser relevante para a acomodação de oito pessoas, mas não há evidência de que o anúncio tenha deixado de cumprir uma reserva. O histórico do anfitrião é recente, embora já existam 25 avaliações anunciadas.",
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": true
+    }
+  },
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "A captura exibe oferta para 06/02/2027 a 09/02/2027, para oito hóspedes, com total de R$ 1.445, abaixo do teto de R$ 3.600.",
+      "A capacidade máxima de oito hóspedes está informada no anúncio.",
+      "O anúncio informa cancelamento gratuito antes de 05/02/2027; após esse prazo, o reembolso antes do check-in é parcial."
+    ],
+    "pendencias": [
+      "A captura não detalha se todas as taxas obrigatórias e impostos estão incluídos no total de R$ 1.445; confirmar a composição antes de considerar o preço definitivo.",
+      "O estacionamento gratuito no local é anunciado, mas o número de vagas e a capacidade para os dois carros não estão informados."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1445,
+    "por_pessoa_brl": 180.63,
+    "origem": "texto_complementar",
+    "provisorio": true
+  },
+  "parecer": {
+    "resumo": "Casa inteira para oito hóspedes, com dois quartos, cozinha equipada, quintal e churrasqueira privativos. A experiência combina acesso possível a pé à praia e comércio com áreas sociais de capacidade aparentemente modesta para reunir todo o grupo.",
+    "experiencia_esperada": "O grupo pode cozinhar e alternar entre sala, quintal e churrasqueira, com climatização nos quartos relatada por hóspedes. A caminhada declarada até a praia é de cerca de 25 minutos. O compartilhamento de dois quartos e um banheiro exige organização, e a área de refeições e assentos não parece dimensionada para os oito simultaneamente.",
+    "principais_pontos_positivos": [
+      "Relatos consistentes de limpeza, organização e atendimento atencioso.",
+      "Cozinha com equipamentos e utensílios para preparar refeições.",
+      "Quintal e churrasqueira privativos, além de climatização nos quartos relatada por hóspede.",
+      "Praia e comércio local são alcançáveis a pé segundo o anúncio."
+    ],
+    "principais_pontos_negativos": [
+      "A acomodação de oito pessoas em dois quartos implica compartilhamento intenso dos dormitórios.",
+      "Um banheiro para oito pessoas demanda coordenação dos horários.",
+      "As fotos mostram assentos limitados para refeições e convivência simultânea dos oito.",
+      "A distribuição de camas e a capacidade do estacionamento para dois carros não estão esclarecidas."
+    ],
+    "diferenciais": [
+      "Área de churrasqueira coberta e quintal privativo para convivência ao ar livre.",
+      "Comentários favoráveis e repetidos sobre limpeza e rapidez do anfitrião."
+    ],
+    "divergencias": [
+      "A descrição textual, os dados estruturados e as imagens não esclarecem de forma coincidente a quantidade e a disposição das camas auxiliares; confirmar se os oito dormem nos quartos ou se é necessário usar o sofá-cama."
+    ],
+    "pendencias": [
+      "Confirmar a distribuição final das camas para oito hóspedes.",
+      "Confirmar se o total informado inclui todas as taxas obrigatórias.",
+      "Confirmar o número de vagas no local e se a área comporta os dois carros.",
+      "A distância é declarada como 1 km da praia, enquanto o texto complementar informa aproximadamente 25 minutos a pé; o trajeto exato não foi verificado."
+    ]
+  },
+  "fluxo_avaliacao": "provisorio",
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

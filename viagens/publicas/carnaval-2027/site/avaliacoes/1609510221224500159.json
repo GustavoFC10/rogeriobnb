@@ -1,0 +1,180 @@
+{
+  "airbnb_id": "1609510221224500159",
+  "titulo": "Casa pra aluguel",
+  "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Fachada e garagem coberta",
+      "Área interna de jantar e convivência",
+      "Três dormitórios",
+      "Dois banheiros",
+      "Área de serviço"
+    ],
+    "observacoes": [
+      "A casa térrea tem garagem coberta lateral e área frontal cercada.",
+      "A área interna de jantar mostra mesa, cadeiras e sofá, oferecendo alternativas para refeições e convivência, embora a capacidade total de assentos não fique clara.",
+      "Os dormitórios exibem camas, armários, cortinas e ventiladores de teto; aparelhos de ar-condicionado aparecem em alguns deles.",
+      "Os dois banheiros fotografados têm box de chuveiro. A área de serviço mostra tanque e máquina de lavar.",
+      "Os acabamentos e móveis parecem simples e usados, mas as imagens não evidenciam danos graves."
+    ],
+    "limitacoes": [
+      "A cozinha não aparece nas imagens, então não é possível avaliar bancada, utensílios ou equipamentos.",
+      "A churrasqueira é anunciada, mas não fica identificável nas fotos fornecidas.",
+      "As imagens não permitem confirmar a quantidade total de assentos nem a disposição exata das camas nos três quartos."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [
+        "Texto complementar e destaque do anúncio: Praia do Canto a cerca de 15 minutos a pé.",
+        "Texto complementar identifica o imóvel como casa em Itapema, Santa Catarina.",
+        "Não há endereço preciso, informações sobre serviços próximos ou descrição das condições do trajeto."
+      ],
+      "pontos_positivos": [
+        "Praia indicada a uma distância caminhável, favorecendo idas e voltas sem depender dos dois carros."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "O tempo declarado de cerca de 15 minutos a pé torna a praia acessível para a rotina prevista. A captura não oferece dados suficientes para avaliar a conveniência de mercados, restaurantes ou outros passeios, mas não há evidência concreta de deslocamentos problemáticos.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Dados estruturados: três quartos, quatro camas e capacidade máxima indicada de oito hóspedes.",
+        "Texto complementar apresenta também a informação “12 hóspedes”, em divergência com a capacidade estruturada de oito.",
+        "Imagens da galeria mostram camas em dormitórios, ventiladores de teto e aparelhos de ar-condicionado em alguns quartos.",
+        "Não há comentários de hóspedes sobre conforto dos colchões ou qualidade do sono."
+      ],
+      "pontos_positivos": [
+        "Há três quartos e quatro camas declaradas, sem indicação de que a sala precise ser convertida em dormitório.",
+        "Ventiladores e aparelhos de ar-condicionado visíveis oferecem recursos de conforto térmico em parte dos quartos."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A configuração anunciada é plausível para acomodar oito pessoas em três quartos e quatro camas, e as imagens mostram recursos de ventilação e climatização em alguns dormitórios. A distribuição exata dos leitos não está informada e há divergência entre o limite estruturado de oito hóspedes e o texto que menciona doze; por isso, a avaliação é provisória até esclarecer a ocupação permitida e a configuração efetiva.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Anúncio e texto complementar listam cozinha, Wi-Fi, estacionamento gratuito e máquina de lavar.",
+        "Dados estruturados indicam dois banheiros e três vagas de garagem; o texto do anúncio também declara garagem para três carros.",
+        "O anúncio lista água quente como indisponível.",
+        "Imagens mostram os dois banheiros com box e uma área de serviço com tanque e máquina de lavar.",
+        "A cozinha não foi fotografada e não há relação detalhada de equipamentos ou utensílios."
+      ],
+      "pontos_positivos": [
+        "Duas casas de banho e garagem declarada para três carros atendem aos aspectos básicos de logística do grupo e dos dois veículos.",
+        "Cozinha, Wi-Fi e máquina de lavar estão anunciados."
+      ],
+      "pontos_negativos": [
+        "A indisponibilidade de água quente limita o conforto do banho, ainda que a estadia seja no verão."
+      ],
+      "justificativa": "A estrutura declarada cobre cozinha, dois banheiros, estacionamento amplo para os dois carros e apoio de lavanderia. O uso sucessivo de dois banheiros parece administrável para três noites, sem evidência de um gargalo grave. A ausência anunciada de água quente é uma limitação concreta, enquanto a falta de imagens e detalhes da cozinha impede confirmar sua capacidade para preparar refeições para oito.",
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Imagens da galeria mostram uma sala de jantar com mesa, cadeiras e sofá.",
+        "O anúncio destaca churrasqueira ao ar livre, mas sua configuração não é identificável nas imagens.",
+        "A casa tem garagem coberta e área externa frontal, conforme as imagens."
+      ],
+      "pontos_positivos": [
+        "A sala combina mesa de refeições e sofá, permitindo usos distintos no mesmo espaço.",
+        "A churrasqueira anunciada oferece uma opção de atividade e refeição ao ar livre."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "Há um espaço interno que pode servir tanto para refeições quanto para conversas, e a churrasqueira anunciada acrescenta uma alternativa de lazer. A galeria não permite confirmar oito lugares simultâneos à mesa nem mostra claramente a área da churrasqueira; assim, a casa parece funcional para convivência cotidiana, mas não há evidência de espaços especialmente amplos ou versáteis para longos períodos em grupo.",
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Imagens da galeria mostram pisos, paredes, móveis, armários e instalações aparentemente em uso, sem danos graves evidentes.",
+        "Os banheiros têm revestimentos e boxes com aparência simples e sinais de uso.",
+        "Não há comentários de hóspedes nem relatos de limpeza."
+      ],
+      "pontos_positivos": [
+        "As imagens não revelam problemas evidentes de manutenção que comprometam o uso dos ambientes."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A casa apresenta mobiliário e acabamentos simples, com aparência de uso, mas sem sinais visuais claros de deterioração importante. Como não há relatos de hóspedes e as fotografias não comprovam a limpeza que será entregue, a nota se limita à conservação aparente.",
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "Texto complementar informa que o anfitrião hospeda há 10 meses e que o anúncio ainda não tem avaliações.",
+        "A captura apresenta total de R$ 2.950 para as datas e oito hóspedes, com oferta exibida e botão de reserva.",
+        "A descrição diz que, para aluguel de temporada, será necessário consultar os valores, apesar do total específico exibido.",
+        "Dados estruturados indicam capacidade máxima de oito hóspedes, enquanto o texto complementar também menciona 12 hóspedes."
+      ],
+      "pontos_positivos": [
+        "Há um total específico exibido para o período e a ocupação consultados, e a descrição informa de forma explícita que o valor sazonal deve ser confirmado."
+      ],
+      "pontos_negativos": [
+        "A capacidade anunciada diverge entre os dados estruturados e o texto complementar.",
+        "O valor exibido para a reserva não está plenamente conciliado com a orientação de consultar os valores para temporada."
+      ],
+      "justificativa": "Não há histórico de avaliações que permita corroborar a entrega ou o atendimento, o que limita a confiança sem demonstrar, por si só, falha. As divergências sobre capacidade e preço sazonal exigem confirmação antes da reserva e reduzem a clareza do anúncio para este grupo.",
+      "nota": 5,
+      "confianca": "baixo",
+      "provisorio": true
+    }
+  },
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "A captura mostra oferta para 06/02/2027 a 09/02/2027, para oito hóspedes, com total exibido de R$ 2.950, inferior ao teto de R$ 3.600.",
+      "A capacidade estruturada é de oito hóspedes, mas o texto complementar menciona 12; é necessária confirmação da capacidade e das condições aplicáveis a oito pessoas.",
+      "A página informa que o valor para aluguel de temporada deve ser consultado, apesar do total específico exibido. Não há detalhamento que confirme se todas as taxas obrigatórias estão incluídas.",
+      "A reserva está sujeita à confirmação do anfitrião em até 24 horas."
+    ],
+    "pendencias": [
+      "Confirmar que a capacidade permitida para a reserva é de pelo menos oito hóspedes e esclarecer a divergência entre oito e 12.",
+      "Confirmar que o total de R$ 2.950 vale para as datas e oito hóspedes e inclui todas as taxas obrigatórias.",
+      "Confirmar a disponibilidade final após a aprovação do pedido de reserva."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2950,
+    "por_pessoa_brl": 368.75,
+    "origem": "texto_complementar",
+    "provisorio": true
+  },
+  "parecer": {
+    "resumo": "Casa térrea com três quartos, quatro camas declaradas, dois banheiros e garagem anunciada para três carros. A proximidade caminhável da praia e os espaços básicos de convivência são favoráveis, mas a cozinha não pôde ser avaliada visualmente e há dúvidas materiais sobre capacidade e preço final.",
+    "experiencia_esperada": "A estadia tende a funcionar como base confortável para praia e permanência em casa, com quartos separados, ventilação e alguns aparelhos de ar-condicionado, além de sala com mesa e sofá. A falta anunciada de água quente afeta o conforto dos banhos; a configuração para oito e o valor efetivo ainda precisam ser confirmados.",
+    "principais_pontos_positivos": [
+      "Praia indicada a cerca de 15 minutos a pé.",
+      "Três quartos, quatro camas declaradas e recursos de ventilação ou climatização visíveis em alguns dormitórios.",
+      "Dois banheiros e garagem declarada para três carros.",
+      "Sala com mesa, cadeiras e sofá, além de churrasqueira anunciada."
+    ],
+    "principais_pontos_negativos": [
+      "Água quente indisponível segundo o anúncio.",
+      "Não há avaliações de hóspedes e o anúncio apresenta divergências sobre capacidade e valor para temporada."
+    ],
+    "diferenciais": [
+      "Garagem coberta anunciada para três carros, superior ao necessário para os dois veículos do grupo.",
+      "Praia alcançável a pé conforme o tempo informado no anúncio."
+    ],
+    "divergencias": [
+      "A capacidade estruturada indica oito hóspedes, enquanto o texto complementar menciona 12.",
+      "O total de R$ 2.950 aparece para as datas consultadas, mas a descrição também orienta consultar o valor para aluguel de temporada."
+    ],
+    "pendencias": [
+      "Confirmar capacidade para oito hóspedes e distribuição das camas.",
+      "Confirmar o total com taxas obrigatórias incluídas e a disponibilidade final.",
+      "Esclarecer quais ambientes têm ar-condicionado e quais equipamentos e utensílios estão disponíveis na cozinha."
+    ]
+  },
+  "fluxo_avaliacao": "provisorio",
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

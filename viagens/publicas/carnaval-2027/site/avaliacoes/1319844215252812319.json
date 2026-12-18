@@ -1,0 +1,200 @@
+{
+  "airbnb_id": "1319844215252812319",
+  "titulo": "Casa de Praia c/ Suíte e Varanda Arejada Itajuba",
+  "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Cozinha e área interna de refeições integradas à sala",
+      "Dois quartos",
+      "Banheiro",
+      "Varanda coberta com churrasqueira, rede e mesa",
+      "Quintal murado e espaço de estacionamento",
+      "Praia e entorno, mostrados em imagens externas"
+    ],
+    "observacoes": [
+      "A varanda coberta é ampla, conecta-se visualmente à área interna e tem churrasqueira, rede e mesa com cadeiras; oferece um espaço protegido para reunir o grupo.",
+      "A cozinha mostra fogão, geladeira, armários e bancada, integrada à sala, o que facilita conversar enquanto se prepara comida.",
+      "O quintal murado é amplo e aberto, com área livre para permanecer e espaço que aparenta comportar os dois carros; essa capacidade é uma inferência visual, não há número de vagas declarado.",
+      "As fotos dos quartos mostram camas queen e, em um deles, também cama de solteiro e beliche. Um dos quartos parece mais ocupado por móveis e camas.",
+      "As fotos da mesa mostram lugares para aproximadamente seis pessoas, sem confirmar a capacidade total de assentos para oito.",
+      "As imagens de praia e mapa referem-se ao entorno, não a uma vista ou instalação da propriedade."
+    ],
+    "limitacoes": [
+      "As fotografias não permitem confirmar o número total de assentos disponíveis nem se há cadeiras adicionais.",
+      "A galeria mostra um banheiro, enquanto a descrição menciona banheiro da suíte e banheiro social; a quantidade permanece contraditória.",
+      "A imagem do estacionamento não permite confirmar dimensões ou manobras com precisão, embora o pátio pareça amplo."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [
+        "Descrição integral: imóvel a 500 m da Praia do Grant; destaque do anúncio estima cerca de cinco minutos a pé até a Praia de Itajubá.",
+        "Texto complementar: lojas e restaurantes nas proximidades; hóspedes relatam proximidade da praia e de comércios.",
+        "Comentário de hóspede: a praia é acessível a pé e o bairro foi considerado tranquilo.",
+        "Galeria: imagens da praia mostram calçadão e ciclovia; são imagens do entorno, não da propriedade."
+      ],
+      "pontos_positivos": [
+        "Praia acessível a pé, favorecendo idas e voltas durante o dia sem depender dos carros.",
+        "Comércios e restaurantes são descritos como próximos, com deslocamentos de rotina aparentemente administráveis."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A distância declarada de 500 m e a estimativa de cinco minutos a pé tornam a praia conveniente para a rotina prevista. A proximidade de lojas e restaurantes também ajuda, enquanto os dois carros podem ficar principalmente para passeios ocasionais. Os relatos de tranquilidade são favoráveis, mas não permitem caracterizar de modo abrangente o entorno.",
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Texto do anúncio: dois quartos com ar-condicionado; um é descrito como suíte.",
+        "Distribuição informada: uma cama queen no quarto 1; no quarto 2, uma queen, uma cama de solteiro e um beliche; também consta um sofá na sala, sem capacidade para dormir especificada.",
+        "Galeria: imagens mostram duas camas queen e, no segundo quarto, cama de solteiro e beliche; há aparelhos de ar-condicionado nos quartos fotografados.",
+        "Comentário de hóspede de janeiro de 2026 relata um colchão velho, rasgado e manchado; não há confirmação explícita de reparo.",
+        "O anúncio aceita oito hóspedes, mas as camas identificadas acomodam sete pessoas se cada queen for compartilhada; não está explicado como se acomoda a oitava pessoa."
+      ],
+      "pontos_positivos": [
+        "Dois quartos com ar-condicionado, além de camas queen e beliche, oferecem alternativas de acomodação sem depender necessariamente da sala.",
+        "Há dois quartos separados, permitindo alguma privacidade para o grupo."
+      ],
+      "pontos_negativos": [
+        "A capacidade de dormir confortavelmente oito não fica demonstrada pela distribuição listada: as camas descritas somam lugares para sete, e o sofá não tem capacidade de dormir informada.",
+        "Um relato específico descreve um colchão danificado, sem confirmação de que tenha sido substituído ou reparado."
+      ],
+      "justificativa": "A variedade de camas e a climatização dos dois quartos ajudam, mas há uma lacuna concreta para o oitavo hóspede: a distribuição explícita soma sete lugares e o sofá não é apresentado como cama. Além disso, há relato específico de colchão danificado sem desfecho documentado. Isso torna a acomodação funcional, mas com concessões relevantes para o descanso do grupo.",
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Comodidades anunciadas: cozinha, geladeira, freezer, fogão a gás, forno, utensílios, pratos e talheres; há também cozinha ao ar livre e churrasqueira.",
+        "Galeria: cozinha com fogão, geladeira, armários e bancada; a varanda coberta abriga churrasqueira e mesa.",
+        "Descrição integral menciona banheiro privativo da suíte e banheiro social; texto estruturado informa um banheiro e a galeria mostra um banheiro.",
+        "O campo de comodidades indica água quente como indisponível, mas um hóspede relata experiência positiva com o chuveiro; o comentário não esclarece a disponibilidade de água quente.",
+        "Estacionamento gratuito no local é anunciado; a galeria mostra pátio murado amplo, aparentemente com espaço para dois carros.",
+        "Comentário de janeiro de 2026 relata defeitos em pias, ralos, chuveiro e geladeira; outro comentário posterior afirma que estava tudo funcionando perfeitamente."
+      ],
+      "pontos_positivos": [
+        "Equipamentos e utensílios anunciados, somados à cozinha externa e churrasqueira, apoiam o preparo de refeições para oito.",
+        "O pátio parece oferecer espaço para os dois carros, e o estacionamento no local é anunciado como gratuito."
+      ],
+      "pontos_negativos": [
+        "Há divergência material entre a descrição de dois banheiros e a informação estruturada de um, o que altera a expectativa de uso por oito pessoas.",
+        "Um hóspede relatou falhas em instalações e geladeira; embora outro relato posterior diga que tudo funcionava, não há confirmação específica da resolução de cada item."
+      ],
+      "justificativa": "A cozinha parece bem equipada para preparar refeições em etapas, e a área externa amplia as opções de uso. O pátio aparenta acomodar os dois carros. A avaliação da rotina de higiene é menos segura porque a quantidade de banheiros diverge entre fontes; há ainda relatos distintos sobre o funcionamento de equipamentos. A nota considera a infraestrutura anunciada, mas essas incertezas podem alterar a praticidade para oito.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Destaques e comodidades do anúncio: quintal murado, cozinha ao ar livre, área de jantar externa, rede e churrasqueira.",
+        "Galeria: varanda coberta e integrada à casa, com churrasqueira, rede e mesa; o quintal tem área aberta e árvores.",
+        "Galeria: sala com sofá e televisão, integrada visualmente à cozinha.",
+        "As fotos da mesa mostram cerca de seis cadeiras; não confirmam assentos adicionais para oito.",
+        "Comentário de hóspede relata uso frequente da churrasqueira e elogia o quintal; outro descreve o espaço externo como agradável."
+      ],
+      "pontos_positivos": [
+        "Varanda coberta com churrasqueira e rede oferece um espaço protegido e versátil para conversar e relaxar.",
+        "Quintal murado amplo permite permanecer ao ar livre, e a sala com cozinha integrada oferece alternativa interna."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A combinação da varanda coberta, churrasqueira, rede, quintal murado e área interna integrada torna a casa atraente para permanecer além das horas de praia. Há opções para sol e sombra e uma alternativa interna. As imagens não confirmam oito lugares à mesa, mas tampouco demonstram que o grupo ficará sem assentos; por isso, a dúvida não é tratada como prejuízo comprovado.",
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Galeria: áreas internas, cozinha, banheiro e varanda aparentam estar organizadas; não há sinal visual inequívoco de dano grave nas imagens fornecidas.",
+        "Comentário de março de 2026 relata casa limpa e tudo funcionando perfeitamente.",
+        "Comentário de janeiro de 2026 relata lençóis manchados, cabelos no sofá, mofo no escorredor, entulho e falhas de manutenção em itens da casa.",
+        "O anúncio descreve o banheiro social como recém-reformado."
+      ],
+      "pontos_positivos": [
+        "As imagens mostram ambientes visualmente organizados, e há relato favorável recente de limpeza e bom funcionamento."
+      ],
+      "pontos_negativos": [
+        "Há relato detalhado de problemas de limpeza e conservação, incluindo roupa de cama manchada e mofo em utensílio; não há confirmação explícita da correção."
+      ],
+      "justificativa": "As fotos mostram uma apresentação organizada e há uma avaliação favorável sobre limpeza e funcionamento. Em contrapartida, um hóspede relatou problemas específicos de higiene e manutenção, sem registro claro de resolução. A evidência é conflitante e não sustenta nem uma conclusão de abandono nem um padrão consistentemente excelente.",
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "Texto complementar: dez avaliações, nota geral 4,6; a maioria dos comentários disponíveis é favorável à casa e ao anfitrião.",
+        "Perfil do anfitrião: dois anos hospedando, taxa de resposta de 100% e resposta em até uma hora.",
+        "Hóspedes elogiam instruções, atenção e rapidez do anfitrião; há também comentário de check-in facilitado.",
+        "Um hóspede relatou falhas de manutenção e limpeza; a resposta do anfitrião foi extensa e defensiva, sem confirmar reparos concretos.",
+        "Divergência entre descrição, que menciona banheiro da suíte e banheiro social, e informação estruturada que registra um banheiro."
+      ],
+      "pontos_positivos": [
+        "A maioria dos comentários é favorável e há relatos de comunicação ágil, instruções claras e acolhimento.",
+        "A taxa de resposta e o tempo de resposta declarados indicam disponibilidade do anfitrião para contato."
+      ],
+      "pontos_negativos": [
+        "A quantidade de banheiros diverge entre fontes do próprio anúncio.",
+        "A resposta à reclamação detalhada de manutenção não esclarece quais problemas foram corrigidos."
+      ],
+      "justificativa": "O conjunto de avaliações e os relatos de comunicação sustentam uma expectativa razoavelmente favorável de atendimento. Contudo, a divergência sobre banheiros afeta a clareza do anúncio, e a resposta à reclamação concreta não documenta a solução das falhas apontadas. Esses elementos limitam a confiança sem demonstrar, por si, descumprimento inevitável da hospedagem.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true
+    }
+  },
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "A captura mostra oferta para 06/02/2027 a 09/02/2027, para oito hóspedes, com botão de reserva exibido.",
+      "O total capturado é R$ 1.480, abaixo do teto de R$ 3.600; a divisão simples por oito corresponde a R$ 185 por pessoa.",
+      "A capacidade máxima anunciada é de oito hóspedes e não há regra capturada que impeça a ocupação pretendida.",
+      "A casa anuncia estacionamento gratuito no local; o pátio parece amplo, mas o número de vagas não está especificado.",
+      "O check-in é depois das 14h e o checkout antes das 11h; os horários não indicam incompatibilidade evidente com o roteiro."
+    ],
+    "pendencias": [
+      "Não está confirmado se o total de R$ 1.480 inclui todas as taxas obrigatórias aplicáveis.",
+      "A quantidade de banheiros diverge: a descrição menciona suíte e banheiro social, enquanto o texto estruturado informa um banheiro.",
+      "A distribuição de camas explicitada não esclarece onde dorme a oitava pessoa; confirmar a acomodação efetiva para oito.",
+      "Confirmar a capacidade de estacionamento para os dois carros e se o relato de falhas de manutenção foi resolvido."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1480,
+    "por_pessoa_brl": 185,
+    "origem": "texto_complementar",
+    "provisorio": true
+  },
+  "parecer": {
+    "resumo": "Casa com acesso conveniente a pé à praia e áreas externas convidativas para passar tempo em grupo. A cozinha e a churrasqueira apoiam a rotina de refeições, mas há dúvidas materiais sobre a acomodação do oitavo hóspede e a quantidade de banheiros.",
+    "experiencia_esperada": "A estadia tende a combinar idas à praia sem depender dos carros com bastante convivência na varanda coberta e no quintal. A casa oferece cozinha, churrasqueira e sala integrada, mas o conforto do grupo depende de esclarecer o lugar para dormir do oitavo hóspede, a disponibilidade efetiva de banheiros e o estado atual dos itens mencionados em uma reclamação.",
+    "principais_pontos_positivos": [
+      "Praia a cerca de 500 m, com estimativa de cinco minutos a pé.",
+      "Varanda coberta com churrasqueira, rede e mesa, além de quintal murado amplo.",
+      "Cozinha com equipamentos anunciados e espaço externo para cozinhar.",
+      "Relatos majoritariamente favoráveis sobre localização, atendimento e convivência."
+    ],
+    "principais_pontos_negativos": [
+      "As camas listadas acomodam sete pessoas; o sofá não é descrito como lugar para dormir, deixando incerta a acomodação do oitavo hóspede.",
+      "A quantidade de banheiros diverge entre a descrição e os dados estruturados.",
+      "Há relatos conflitantes sobre limpeza e manutenção, sem confirmação específica da resolução dos problemas reportados."
+    ],
+    "diferenciais": [
+      "A combinação de varanda coberta, churrasqueira, rede e quintal murado oferece alternativas para refeições, descanso e convivência ao ar livre."
+    ],
+    "divergencias": [
+      "A descrição informa banheiro privativo na suíte e banheiro social; a informação estruturada indica um banheiro e a galeria mostra um banheiro.",
+      "O anúncio declara capacidade para oito, mas a distribuição identificada de camas não esclarece o local de dormir da oitava pessoa."
+    ],
+    "pendencias": [
+      "Confirmar acomodação de dormir para oito hóspedes.",
+      "Confirmar número e disponibilidade dos banheiros, incluindo água quente.",
+      "Confirmar se as taxas obrigatórias estão incluídas no total capturado.",
+      "Confirmar a capacidade do estacionamento e a resolução dos problemas de manutenção relatados."
+    ]
+  },
+  "fluxo_avaliacao": "provisorio",
+  "metodologia_version": "carnaval-2027-1.0.0"
+}
