@@ -44,9 +44,9 @@ async function groupInteractions(config, groupId) {
 
 async function profileNames(config, ids) {
   if (!ids.length) return new Map();
-  const params = new URLSearchParams({ select: 'id,name', id: `in.(${ids.join(',')})` });
+  const params = new URLSearchParams({ select: 'id,name,initials', id: `in.(${ids.join(',')})` });
   const people = await supabaseRequest(config, `people?${params}`);
-  return new Map(people.map(({ id, name }) => [id, name]));
+  return new Map(people.map(({ id, name, initials }) => [id, { id, name, initials }]));
 }
 
 export default async function handler(req, res, env = process.env) {
@@ -64,14 +64,14 @@ export default async function handler(req, res, env = process.env) {
       const all = await groupInteractions(config, group.id);
       const names = await profileNames(config, [...new Set(all.filter(({ favorite }) => favorite).map(({ person_id }) => person_id))]);
       const likeCounts = {};
-      const favoriteNames = {};
+      const favoriteProfiles = {};
       for (const row of all) {
         if (row.liked) likeCounts[row.listing_id] = (likeCounts[row.listing_id] ?? 0) + 1;
-        if (row.favorite) (favoriteNames[row.listing_id] ??= []).push(names.get(row.person_id) ?? row.person_id);
+        if (row.favorite) (favoriteProfiles[row.listing_id] ??= []).push(names.get(row.person_id) ?? { id: row.person_id, name: row.person_id, initials: '?' });
       }
       const interactions = all.filter(({ person_id }) => person_id === personId)
         .map(({ listing_id, liked, favorite }) => ({ listing_id, liked, favorite }));
-      return sendJson(res, { interactions, likeCounts, favoriteNames });
+      return sendJson(res, { interactions, likeCounts, favoriteProfiles });
     }
     if (req.method !== 'PUT') { res.statusCode = 405; return res.end(); }
     let body;

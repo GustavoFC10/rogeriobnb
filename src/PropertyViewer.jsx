@@ -12,6 +12,7 @@ import usePagedMotion from './usePagedMotion';
 import usePropertyReview from './usePropertyReview';
 import { useTripAccess } from './TripAccess';
 import useListingInteractions from './useListingInteractions';
+import FavoriteTag from './FavoriteTag';
 
 const shortCriteria = {
   estrutura_conforto: 'Conforto',
@@ -35,7 +36,7 @@ export default function PropertyViewer({ listings, initialIndex, previewPath, on
   const scroll = useRef(null);
   const closeButton = useRef(null);
   const scoreTrigger = useRef(null);
-  const { interactions, likeCounts, favoriteNames, toggle } = useListingInteractions(profile);
+  const { interactions, likeCounts, favoriteProfiles, toggle } = useListingInteractions(profile);
   const [selection, setSelection] = useState(null);
 
   useLayoutEffect(() => {
@@ -136,7 +137,7 @@ export default function PropertyViewer({ listings, initialIndex, previewPath, on
                   {listing.perPerson != null && <span>{brlExact(listing.perPerson)} por pessoa</span>}
                 </div>
                 <div className="explore-actions">
-                  {favoriteNames[String(listing.id)]?.length > 0 && <span className="favorite-tag" title={`Favoritado por: ${favoriteNames[String(listing.id)].join(', ')}`} aria-label={`Favoritado por: ${favoriteNames[String(listing.id)].join(', ')}`}><Star size={13} aria-hidden="true" /> Favoritado</span>}
+                  <FavoriteTag profiles={favoriteProfiles[String(listing.id)]} />
                   <button type="button" className="explore-icon explore-like" aria-label={`${interactions.get(String(listing.id))?.liked ? 'Descurtir' : 'Curtir'}; ${likeCounts[String(listing.id)] ?? 0} curtidas`} aria-pressed={Boolean(interactions.get(String(listing.id))?.liked)} onClick={() => toggle(listing.id, 'liked')}>
                     <Heart size={18} aria-hidden="true" /><span>{likeCounts[String(listing.id)] ?? 0}</span>
                   </button>

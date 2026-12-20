@@ -10,6 +10,7 @@ import PropertyPhotos from './PropertyPhotos';
 import usePropertyReview from './usePropertyReview';
 import { useTripAccess } from './TripAccess';
 import useListingInteractions from './useListingInteractions';
+import FavoriteTag from './FavoriteTag';
 
 function BookingSummary({ listing, summary }) {
   const { dates, nights, metadata } = useTrip();
@@ -163,7 +164,7 @@ function ListingDetail({ listing, from }) {
 export function ListingPresentation({ listing, from, review, failed, retry }) {
   const trip = useTrip();
   const { profile } = useTripAccess();
-  const { interactions, likeCounts, favoriteNames, toggle } = useListingInteractions(profile);
+  const { interactions, likeCounts, favoriteProfiles, toggle } = useListingInteractions(profile);
   const [analysisOpen, setAnalysisOpen] = useState(false);
   const sessionKey = chaveAjustesDaSessao(trip.id, listing.id);
   const [ajustes, setAjustes] = useState(() => lerAjustesDaSessao(sessionKey));
@@ -186,7 +187,7 @@ export function ListingPresentation({ listing, from, review, failed, retry }) {
   const location = [listing.city, listing.type].filter(Boolean).join(' · ');
   const fromViewer = new URLSearchParams(from?.split('?')[1]).has('imovel');
   const interaction = interactions.get(String(listing.id)) ?? { liked: false, favorite: false };
-  const listingFavoriteNames = favoriteNames[String(listing.id)] ?? [];
+  const listingFavoriteProfiles = favoriteProfiles[String(listing.id)] ?? [];
   return <>
     <div className="listing-backbar">
       <Link className="text-link back-link" to={from ?? trip.path('/imoveis')} state={from ? { returnToListing: listing.id } : undefined}>
@@ -197,7 +198,7 @@ export function ListingPresentation({ listing, from, review, failed, retry }) {
       <PageTitle title={listing.title} description={location ? <span className="detail-location"><MapPin size={18} aria-hidden="true" />{location}</span> : undefined} />
     </div>
     <div className="listing-social-actions">
-      {listingFavoriteNames.length > 0 && <span className="favorite-tag" title={`Favoritado por: ${listingFavoriteNames.join(', ')}`} aria-label={`Favoritado por: ${listingFavoriteNames.join(', ')}`}><Star size={14} aria-hidden="true" /> Favoritado</span>}
+      <FavoriteTag profiles={listingFavoriteProfiles} />
       <button type="button" className="listing-social-button listing-like" aria-pressed={interaction.liked}
         aria-label={`${interaction.liked ? 'Descurtir' : 'Curtir'}; ${likeCounts[String(listing.id)] ?? 0} curtidas`} onClick={() => toggle(listing.id, 'liked')}>
         <Heart size={18} aria-hidden="true" /><span>{likeCounts[String(listing.id)] ?? 0}</span>

@@ -3,13 +3,13 @@ import { useCallback, useEffect, useState } from 'react';
 export default function useListingInteractions(profile) {
   const [interactions, setInteractions] = useState(new Map());
   const [likeCounts, setLikeCounts] = useState({});
-  const [favoriteNames, setFavoriteNames] = useState({});
+  const [favoriteProfiles, setFavoriteProfiles] = useState({});
 
   const load = useCallback(async (signal) => {
     if (!profile?.id) {
       setInteractions(new Map());
       setLikeCounts({});
-      setFavoriteNames({});
+      setFavoriteProfiles({});
       return;
     }
     const params = new URLSearchParams({ pessoa: profile.id });
@@ -19,7 +19,7 @@ export default function useListingInteractions(profile) {
     if (signal?.aborted) return;
     setInteractions(new Map(data.interactions.map(({ listing_id, liked, favorite }) => [String(listing_id), { liked, favorite }])));
     setLikeCounts(data.likeCounts ?? {});
-    setFavoriteNames(data.favoriteNames ?? {});
+    setFavoriteProfiles(data.favoriteProfiles ?? {});
   }, [profile?.id]);
 
   useEffect(() => {
@@ -56,5 +56,5 @@ export default function useListingInteractions(profile) {
     }
   }, [interactions, load, profile?.id]);
 
-  return { interactions, likeCounts, favoriteNames, toggle };
+  return { interactions, likeCounts, favoriteProfiles, toggle };
 }
