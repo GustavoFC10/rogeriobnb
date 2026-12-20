@@ -315,8 +315,12 @@ a.city-row[aria-current="true"] { background: #e8f3e5; box-shadow: inset 0 0 0 1
 .listing-image { position: relative; }
 .photo-badges, .evaluation-badges { display: flex; gap: 5px; align-items: center; flex-wrap: wrap; }
 .photo-badges { position: absolute; top: 10px; left: 10px; z-index: 2; }
-.beta-badge.price-badge { background: var(--tier-bg); color: var(--tier-ink); border-color: var(--tier-border); box-shadow: 0 1px 4px #14211f40; }
-.beta-badge.price-badge:is(:hover, :focus-visible) { background: var(--tier-border); color: #16202a; }
+.beta-badge.price-badge { background: #e4f3d9; color: #315a27; border-color: #9fca8c; box-shadow: 0 1px 4px #14211f40; }
+.beta-badge.price-badge:is(:hover, :focus-visible) { background: #cde7bd; color: #24451d; }
+.photo-like { position: absolute; left: 10px; bottom: 10px; z-index: 3; display: inline-flex; align-items: center; gap: 5px; min-width: 42px; min-height: 38px; justify-content: center; padding: 0 10px; border: 1px solid #ffffffaa; border-radius: 999px; color: #fff; background: #18382bcc; box-shadow: 0 2px 8px #0005; cursor: pointer; }
+.photo-like[aria-pressed="true"] { color: #bce69c; background: #173c2ee8; }
+.photo-like[aria-pressed="true"] svg { fill: currentColor; }
+.listing-image:has(.favorite-tag:hover), .listing-image:has(.favorite-tag[aria-expanded="true"]) { overflow: visible; z-index: 4; }
 .beta-tooltip {
   position: fixed; inset: auto; margin: 0; width: min(272px, 100vw - 16px);
   padding: 11px 13px; border: 1px solid #d7e1d9; border-radius: 10px;

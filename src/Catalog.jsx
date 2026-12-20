@@ -5,6 +5,8 @@ import AmenityFilters, { amenitiesFromParams, filterKeys, matchingFilters } from
 import { ListingCard, PageTitle } from './components';
 import { costBenefitOf, sortByClassification, sortByCostBenefit } from './data/catalogo';
 import { useTrip } from './data/viagens';
+import { useTripAccess } from './TripAccess';
+import useListingInteractions from './useListingInteractions';
 
 const PAGE_SIZE = 12;
 const catalogKeys = ['ordem', 'direcao', 'pagina', 'busca', 'cidade', 'caso-especial', ...filterKeys];
@@ -85,6 +87,8 @@ function MobileSort({ order, ascending, options, otherOptions, onApply }) {
 
 export default function Catalog() {
   const { cities, listings, hasClassification, specialCaseLabels, criteria } = useTrip();
+  const { profile } = useTripAccess();
+  const { interactions, likeCounts, favoriteProfiles, toggle } = useListingInteractions(profile);
   const [params, setParams] = useSearchParams();
   const location = useLocation();
   const filters = amenitiesFromParams(params);
@@ -195,7 +199,7 @@ export default function Catalog() {
     </div>
 
     {filtered.length ? <div className="listing-grid catalog-feed">{filtered.map((item, index) => <ListingCard key={item.id}
-      listing={item} rating={rating} mobileOnly={Math.floor(index / PAGE_SIZE) + 1 !== page}
+      listing={item} rating={rating} interactions={interactions} likeCounts={likeCounts} favoriteProfiles={favoriteProfiles} onToggleInteraction={toggle} mobileOnly={Math.floor(index / PAGE_SIZE) + 1 !== page}
       priority={index === 0 || index === (page - 1) * PAGE_SIZE}
       from={`${location.pathname}${location.search}`} />)}</div> : <div className="surface empty-state"><Search size={26} aria-hidden="true" /><h2>Nenhum imóvel neste recorte</h2><p>Ajuste a busca, a cidade ou os filtros.</p></div>}
     {pages > 1 && <nav className="pagination catalog-pagination" aria-label="Paginação dos imóveis">
