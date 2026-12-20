@@ -432,6 +432,13 @@ details[open] > summary > svg { transform: rotate(180deg); }
 .listing-heading .page-heading { margin-bottom: 11px; }
 .listing-heading h1 { font-size: clamp(23px, 2.7vw, 33px); letter-spacing: -.045em; }
 .listing-heading .page-heading p { margin-top: 3px; font-size: 13px; }
+.listing-social-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 7px; margin: 0 0 10px; }
+.listing-social-button, .favorite-tag { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 36px; padding: 0 11px; border: 1px solid var(--line); border-radius: 999px; font-size: 13px; font-weight: 750; }
+.listing-social-button { color: var(--ink); background: var(--surface); cursor: pointer; }
+.listing-social-button:hover { border-color: currentColor; }
+.listing-social-button.listing-like[aria-pressed="true"] { color: #267d51; background: #e6f4eb; border-color: #9acbb0; }
+.listing-social-button.listing-favorite[aria-pressed="true"] { color: #7042a8; background: #f1e8fb; border-color: #c6a9e2; }
+.favorite-tag { color: #7042a8; background: #f1e8fb; border-color: #c6a9e2; white-space: nowrap; }
 .detail-grid { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(295px, 1fr); grid-template-areas: "photo booking" "notes notes"; gap: 9px; }
 .detail-photo { grid-area: photo; position: relative; overflow: hidden; min-height: clamp(230px, 36dvh, 330px); border-radius: var(--radius); background: #ebf1e8; }
 .property-photos { touch-action: pan-y pinch-zoom; }

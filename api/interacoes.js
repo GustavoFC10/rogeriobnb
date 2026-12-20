@@ -22,7 +22,7 @@ async function supabaseRequest(config, path, options = {}) {
     },
   });
   if (!response.ok) throw new Error(`Supabase returned ${response.status}`);
-  return options.method === 'POST' ? null : response.json();
+  return options.method ? null : response.json();
 }
 
 async function isMember(config, groupId, personId) {
@@ -30,6 +30,23 @@ async function isMember(config, groupId, personId) {
   const params = new URLSearchParams({ select: 'person_id', group_id: `eq.${groupId}`, person_id: `eq.${personId}`, limit: '1' });
   const rows = await supabaseRequest(config, `group_memberships?${params}`);
   return rows.length === 1;
+}
+
+async function groupInteractions(config, groupId) {
+  const rows = [];
+  for (let offset = 0; ; offset += 1000) {
+    const params = new URLSearchParams({ select: 'listing_id,person_id,liked,favorite', group_id: `eq.${groupId}`, order: 'listing_id,person_id' });
+    const page = await supabaseRequest(config, `listing_interactions?${params}`, { headers: { Range: `${offset}-${offset + 999}`, 'Range-Unit': 'items' } });
+    rows.push(...page);
+    if (page.length < 1000) return rows;
+  }
+}
+
+async function profileNames(config, ids) {
+  if (!ids.length) return new Map();
+  const params = new URLSearchParams({ select: 'id,name', id: `in.(${ids.join(',')})` });
+  const people = await supabaseRequest(config, `people?${params}`);
+  return new Map(people.map(({ id, name }) => [id, name]));
 }
 
 export default async function handler(req, res, env = process.env) {
@@ -44,8 +61,17 @@ export default async function handler(req, res, env = process.env) {
     if (req.method === 'GET') {
       const personId = new URL(req.url, 'http://localhost').searchParams.get('pessoa') ?? '';
       if (!await isMember(config, group.id, personId)) { res.statusCode = 403; return res.end(); }
-      const params = new URLSearchParams({ select: 'listing_id,liked,favorite', group_id: `eq.${group.id}`, person_id: `eq.${personId}` });
-      return sendJson(res, await supabaseRequest(config, `listing_interactions?${params}`));
+      const all = await groupInteractions(config, group.id);
+      const names = await profileNames(config, [...new Set(all.filter(({ favorite }) => favorite).map(({ person_id }) => person_id))]);
+      const likeCounts = {};
+      const favoriteNames = {};
+      for (const row of all) {
+        if (row.liked) likeCounts[row.listing_id] = (likeCounts[row.listing_id] ?? 0) + 1;
+        if (row.favorite) (favoriteNames[row.listing_id] ??= []).push(names.get(row.person_id) ?? row.person_id);
+      }
+      const interactions = all.filter(({ person_id }) => person_id === personId)
+        .map(({ listing_id, liked, favorite }) => ({ listing_id, liked, favorite }));
+      return sendJson(res, { interactions, likeCounts, favoriteNames });
     }
     if (req.method !== 'PUT') { res.statusCode = 405; return res.end(); }
     let body;
@@ -55,6 +81,13 @@ export default async function handler(req, res, env = process.env) {
     if (!/^\d{1,25}$/.test(body?.listingId ?? '') || typeof body.liked !== 'boolean' || typeof body.favorite !== 'boolean') {
       res.statusCode = 400;
       return res.end();
+    }
+    if (body.favorite) {
+      const clearParams = new URLSearchParams({ group_id: `eq.${group.id}`, person_id: `eq.${personId}`, favorite: 'eq.true' });
+      await supabaseRequest(config, `listing_interactions?${clearParams}`, {
+        method: 'PATCH',
+        body: JSON.stringify({ favorite: false, updated_at: new Date().toISOString() }),
+      });
     }
     const params = new URLSearchParams({ on_conflict: 'group_id,person_id,listing_id' });
     await supabaseRequest(config, `listing_interactions?${params}`, {

@@ -56,6 +56,7 @@ body:has(.explore-dialog[open]) { overflow: hidden; }
   color: #f6fbf7; background: #244236; font-size: 13px; font-weight: 750; cursor: pointer;
 }
 .explore-icon { width: 44px; padding: 0; }
+.explore-icon.explore-like { width: auto; min-width: 50px; padding-inline: 8px; }
 .explore-icon:hover, .explore-action:hover { background: #345847; }
 .explore-dialog :focus-visible { outline-color: #bce69c; }
 .explore-close:focus-visible { outline-width: 2px; outline-offset: -4px; }
@@ -156,10 +157,11 @@ body:has(.explore-dialog[open]) { overflow: hidden; }
 .explore-actions { display: flex; gap: 5px; }
 .explore-airbnb { color: #173526; background: #c8ee9c; border-color: #c8ee9c; }
 .explore-airbnb:hover { background: #daf4b8; }
-.explore-like[aria-pressed="true"] { color: #ffb9c7; }
+.explore-like[aria-pressed="true"] { color: #bce69c; }
 .explore-like[aria-pressed="true"] svg { fill: currentColor; }
-.explore-favorite[aria-pressed="true"] { color: #f4d36b; }
+.explore-favorite[aria-pressed="true"] { color: #c6a9e2; }
 .explore-favorite[aria-pressed="true"] svg { fill: currentColor; }
+.explore-dialog .favorite-tag { min-height: 34px; padding-inline: 9px; color: #e1c9ff; background: #4d356a; border-color: #8065a2; font-size: 11px; }
 
 .explore-evaluation {
   --evaluation-accent: color-mix(in srgb, var(--note-fill) 82%, white);
