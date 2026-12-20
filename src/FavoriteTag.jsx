@@ -1,9 +1,12 @@
+import { useState } from 'react';
 import { Star } from 'lucide-react';
 
 export default function FavoriteTag({ profiles = [] }) {
+  const [open, setOpen] = useState(false);
   if (!profiles.length) return null;
   const names = profiles.map(({ name }) => name).join(', ');
-  return <span className="favorite-tag" tabIndex={0} aria-label={`Favoritado por: ${names}`}>
+  return <button type="button" className="favorite-tag" aria-label={`Favoritado por: ${names}`} aria-expanded={open}
+    onClick={() => setOpen((value) => !value)} onBlur={() => setOpen(false)}>
     <Star size={14} aria-hidden="true" /> Favoritado
     <span className="favorite-popover" aria-hidden="true">
       {profiles.map(({ id, name, initials }) => <span className="favorite-person" key={id}>
@@ -11,5 +14,5 @@ export default function FavoriteTag({ profiles = [] }) {
         <span>{name}</span>
       </span>)}
     </span>
-  </span>;
+  </button>;
 }
