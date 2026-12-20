@@ -1,0 +1,178 @@
+{
+  "airbnb_id": "1814059278142757141",
+  "titulo": "Casa no centro",
+  "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Fachada e acesso coberto",
+      "Sala de estar e jantar",
+      "Varanda frontal",
+      "Área coberta com mesa",
+      "Dois quartos",
+      "Banheiro",
+      "Cozinha apenas parcialmente visível"
+    ],
+    "observacoes": [
+      "A sala e a área de jantar são contíguas; há sofá e poltronas na sala e mesa com cadeiras, permitindo usos próximos para conversa e refeição.",
+      "As varandas e áreas cobertas oferecem espaços abrigados, embora as mesas e cadeiras visíveis pareçam atender grupos menores por vez.",
+      "Os dois quartos fotografados têm cama de casal, janela com cortinas e aparência simples e organizada; há ar-condicionado visível em um deles.",
+      "Os revestimentos e instalações visíveis parecem funcionais, sem sinais evidentes de dano importante nas imagens."
+    ],
+    "limitacoes": [
+      "A descrição declara quatro quartos, mas a galeria mostra apenas dois; a cozinha não aparece em detalhe suficiente para avaliar bancada, fogão e utensílios.",
+      "As fotografias não esclarecem a capacidade de assentos total, o número de vagas para os dois carros nem quais ambientes além de um quarto têm ar-condicionado.",
+      "Uma imagem mostra a instalação portuária de turismo de Porto Belo, não uma estrutura da hospedagem."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [
+        "Destaque do anúncio: Praia de Porto Belo fica a cerca de cinco minutos a pé.",
+        "Descrição do anúncio situa a casa na área central e menciona acesso a praias e a passeios em Bombinhas, Itapema e Balneário Camboriú.",
+        "Texto complementar identifica a acomodação em Porto Belo, Santa Catarina."
+      ],
+      "pontos_positivos": [
+        "Praia próxima a pé, conveniente para retornos ao imóvel ao longo do dia.",
+        "Localização central declarada favorece o acesso a serviços e passeios, embora não haja lista ou distância específica."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A caminhada declarada de cerca de cinco minutos até a Praia de Porto Belo é uma vantagem concreta para a rotina de praia. A localização central e os destinos próximos também são pertinentes aos passeios esporádicos, mas não há dados precisos sobre serviços ou trajetos; por isso, a conveniência do entorno além da praia é menos bem determinada.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Descrição do anúncio declara quatro quartos; o texto complementar apresenta capacidade de dez hóspedes, enquanto o campo estruturado registra máximo de oito.",
+        "A seção de camas informa dois quartos: um com cama de casal e outro com cama de casal e colchão extra.",
+        "Imagens mostram dois quartos com camas de casal e janelas com cortinas; em um deles há ar-condicionado visível.",
+        "A lista de comodidades declara ar-condicionado, sem identificar quais ambientes são atendidos."
+      ],
+      "pontos_positivos": [
+        "Os dois quartos fotografados têm camas de casal e cortinas, oferecendo dormitórios separados e algum controle de luz.",
+        "Há ar-condicionado declarado e visível em um quarto."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "As imagens sustentam condições básicas plausíveis de descanso nos dois quartos mostrados, mas a informação de camas descreve somente dois dos quatro quartos declarados e não permite entender como os oito hóspedes serão acomodados. A capacidade anunciada comporta o grupo, porém a distribuição de camas e a cobertura da climatização permanecem incertas; essa lacuna limita a avaliação sem comprovar que haverá desconforto.",
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Anúncio lista cozinha, refrigerador, itens básicos de cozinha, cafeteira, água quente, máquina de lavar e estacionamento gratuito no local.",
+        "A acomodação declara dois banheiros.",
+        "Imagens mostram dois banheiros e uma área coberta com acesso de veículo; uma fotografia inclui um carro estacionado.",
+        "Não há número de vagas nem detalhamento dos equipamentos de cocção."
+      ],
+      "pontos_positivos": [
+        "Dois banheiros e água quente dão suporte à rotina do grupo.",
+        "Cozinha e refrigerador são declarados, e a máquina de lavar é útil durante uma estadia de praia.",
+        "Há estacionamento gratuito anunciado."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A estrutura declarada cobre o essencial para cozinhar e organizar a rotina, e dois banheiros permitem uso sucessivo sem evidência de um gargalo grave para três noites. A cozinha não foi fotografada em detalhe, e não se confirma se o espaço de estacionamento acomoda os dois carros; essas dúvidas afetam a confiança, mas não demonstram uma limitação concreta de uso.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Descrição do anúncio informa sala e varanda.",
+        "Imagens mostram sala de estar e jantar contíguas, com sofá, poltronas e mesa de jantar com cadeiras.",
+        "A galeria também mostra uma área coberta com mesa e cadeiras e uma varanda estreita com cobertura."
+      ],
+      "pontos_positivos": [
+        "Sala e jantar próximas permitem alternar entre conversa e refeição sem separar os ambientes.",
+        "Varandas e área coberta oferecem alternativas abrigadas para permanecer no imóvel."
+      ],
+      "pontos_negativos": [
+        "Os assentos visíveis parecem distribuídos entre espaços e mesas de capacidade modesta, sem confirmação de um conjunto confortável para os oito se reunirem ao mesmo tempo."
+      ],
+      "justificativa": "Há espaços funcionais para convívio normal, com sala, mesa de jantar e áreas cobertas que ampliam as opções de permanência. Nas imagens, porém, o mobiliário visível parece mais adequado a grupos menores por vez; como as fotos podem não mostrar todos os assentos disponíveis, a limitação é moderada e a capacidade total permanece incerta.",
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Imagens mostram pisos revestidos, paredes e mobiliário em estado aparentemente funcional nos ambientes fotografados.",
+        "Quartos e banheiros fotografados aparentam organização, sem sinais evidentes de infiltração, mofo ou dano importante.",
+        "O anúncio não tem avaliações próprias; a galeria não permite confirmar a limpeza na data da estadia."
+      ],
+      "pontos_positivos": [
+        "Conservação aparente satisfatória nos quartos, sala e banheiros mostrados."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "As imagens sugerem uma casa simples, mas funcional e aparentemente bem cuidada nos espaços visíveis. Não há relatos de hóspedes desta acomodação que corroborem a limpeza, portanto a nota se apoia na condição aparente e não equivale a garantia do estado na chegada.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "O anúncio é novo e não tem avaliações próprias.",
+        "O anfitrião informa cinco avaliações sobre outras acomodações, com média exibida de 2,8 de 5.",
+        "Texto complementar informa taxa de resposta de 100% e resposta em até uma hora.",
+        "As imagens e a descrição coincidem quanto à presença de sala, varanda e quartos, mas a galeria mostra apenas dois dos quatro quartos declarados."
+      ],
+      "pontos_positivos": [
+        "Resposta rápida e taxa de resposta declarada de 100%.",
+        "Os ambientes fotografados são compatíveis com os espaços descritos no anúncio."
+      ],
+      "pontos_negativos": [
+        "A média de 2,8 em cinco avaliações do anfitrião em outras acomodações é um sinal desfavorável, embora não haja conteúdo das avaliações para identificar causas."
+      ],
+      "justificativa": "A apresentação dos ambientes visíveis é compatível com a descrição e há informação favorável sobre a rapidez de resposta. Em contrapartida, o anúncio não possui histórico próprio e a média baixa nas cinco avaliações anteriores do anfitrião é uma ressalva concreta, sem evidência suficiente para atribuir falhas específicas a esta casa. A confiança na entrega é, portanto, limitada.",
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true
+    }
+  },
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "A captura mostra oferta para 06/02/2027 a 09/02/2027, para oito hóspedes, com botão de reserva habilitado.",
+      "O texto complementar anuncia capacidade para dez hóspedes e o campo estruturado informa máximo de oito; ambos permitem o grupo solicitado.",
+      "O total exibido é R$ 2.391, abaixo do teto de R$ 3.600; o valor por pessoa é R$ 298,88."
+    ],
+    "pendencias": [
+      "A captura não detalha se todas as taxas obrigatórias estão incluídas no total exibido; confirmar o total final antes da reserva.",
+      "Confirmar se o estacionamento gratuito acomoda os dois carros."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2391,
+    "por_pessoa_brl": 298.88,
+    "origem": "texto_complementar",
+    "provisorio": true
+  },
+  "parecer": {
+    "resumo": "Casa central em Porto Belo, com praia próxima a pé e estrutura básica para uma estadia de praia. A experiência parece funcional, mas a acomodação para oito e a capacidade de convívio simultâneo precisam ser melhor compreendidas.",
+    "experiencia_esperada": "O grupo tende a ter facilidade para ir à Praia de Porto Belo e dispõe de sala, jantar, varandas e áreas cobertas para permanecer na casa. Cozinha, dois banheiros e estacionamento são anunciados, mas faltam detalhes visuais e operacionais. A descrição informa quatro quartos, enquanto a distribuição de camas apresentada e as fotos cobrem apenas dois; isso deixa incerto como serão acomodadas as oito pessoas.",
+    "principais_pontos_positivos": [
+      "Praia de Porto Belo anunciada a cerca de cinco minutos a pé.",
+      "Sala e jantar contíguas, além de varanda e área coberta.",
+      "Cozinha, dois banheiros, máquina de lavar e estacionamento gratuito anunciados."
+    ],
+    "principais_pontos_negativos": [
+      "Distribuição de camas incompleta em relação aos quatro quartos declarados e à ocupação de oito pessoas.",
+      "Não está demonstrado que os assentos visíveis acomodem confortavelmente os oito ao mesmo tempo.",
+      "O anúncio não tem avaliações próprias e o anfitrião apresenta média de 2,8 em cinco avaliações de outras acomodações."
+    ],
+    "diferenciais": [
+      "Proximidade a pé da Praia de Porto Belo combinada com varanda e áreas cobertas para descanso."
+    ],
+    "divergencias": [
+      "A capacidade aparece como dez hóspedes no texto complementar e oito no campo estruturado; ambas as informações permitem a ocupação pretendida.",
+      "O anúncio declara quatro quartos, mas a distribuição de camas descreve dois e as imagens mostram dois."
+    ],
+    "pendencias": [
+      "Confirmar a distribuição de camas nos quatro quartos e quais ambientes têm ar-condicionado.",
+      "Confirmar a inclusão de taxas obrigatórias no total e a capacidade de estacionamento para dois carros."
+    ]
+  },
+  "fluxo_avaliacao": "provisorio",
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

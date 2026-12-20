@@ -18,13 +18,11 @@ function uniqueLabels(listings, key) {
   return [...new Set(listings.map((listing) => listing[key]).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'pt-BR'));
 }
 
-export function makeTrip(id, definition, { metadata, listings }, isPrivate = false) {
+export function makeTrip(id, definition, { metadata, listings }) {
   const badgeLimits = tripBadgeLimits(definition.parametrosClassificacao);
   listings = listings.map(item => ({ ...item, badgeLimits }));
   const path = (section = '/') => section === '/' ? `/viagens/${id}` : `/viagens/${id}${section}`;
-  const assetPath = (section, listingId, extension) => isPrivate
-    ? `/api/viagem-privada?viagem=${id}&arquivo=${section}/${listingId}`
-    : `/arquivos/viagens/${id}/${section}/${listingId}.${extension}`;
+  const assetPath = (section, listingId) => `/api/grupos?viagem=${id}&arquivo=${section}/${listingId}`;
   return {
     id,
     name: definition.nome,
@@ -49,12 +47,11 @@ export function makeTrip(id, definition, { metadata, listings }, isPrivate = fal
       const query = new URLSearchParams(params);
       return `${path('/imoveis')}${query.size ? `?${query}` : ''}`;
     },
-    reviewUrl: (listingId) => assetPath('avaliacoes', listingId, 'json'),
-    galleriesUrl: isPrivate ? `/api/viagem-privada?viagem=${id}&arquivo=galerias` : `/arquivos/viagens/${id}/galerias.json`,
-    screenshotUrl: (listingId) => assetPath('capturas', listingId, 'jpg'),
-    coverUrl: (listing) => listing.hasTripPhoto ? assetPath('fotos', listing.id, 'jpg') : `/fotos/${listing.id}.jpg`,
+    reviewUrl: (listingId) => assetPath('avaliacoes', listingId),
+    galleriesUrl: `/api/grupos?viagem=${id}&arquivo=galerias`,
+    screenshotUrl: (listingId) => assetPath('capturas', listingId),
+    coverUrl: (listing) => listing.hasTripPhoto ? assetPath('fotos', listing.id) : `/fotos/${listing.id}.jpg`,
   };
 }
 
-export const publicTrips = __VIAGENS_PUBLICAS__.map(({ id, definition, data }) => makeTrip(id, definition, data));
 export const useTrip = () => useOutletContext();

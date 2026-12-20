@@ -1,0 +1,157 @@
+{
+  "airbnb_id": "1690059509299951205",
+  "titulo": "Stay tuned",
+  "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Área externa com piscina e pátio",
+      "Sala de estar com sofá e televisão",
+      "Área integrada de cozinha e jantar",
+      "Três quartos identificados pelas legendas, incluindo um com beliches",
+      "Três banheiros",
+      "Área de lavanderia"
+    ],
+    "observacoes": [
+      "A área externa mostra piscina e espaço pavimentado ao redor, oferecendo uma opção de lazer e permanência no imóvel.",
+      "A sala aparenta ter espaço livre para circulação e um sofá; cozinha e jantar ficam em ambiente integrado.",
+      "As imagens da cozinha mostram bancada, fogão, geladeira, micro-ondas e chaleira. A mesa de jantar aparece com quatro cadeiras.",
+      "Um quarto mostra beliches e outro aparelho de ar-condicionado; também se vê um ventilador em uma imagem da sala. A cobertura da climatização nos demais ambientes não é confirmada.",
+      "Os três banheiros fotografados parecem acabados e equipados com vaso, pia e chuveiro."
+    ],
+    "limitacoes": [
+      "A captura textual do anúncio está indisponível e não fornece localização, descrição, regras, capacidade máxima, distribuição completa das camas, comodidades declaradas ou avaliações.",
+      "As fotos não permitem confirmar a capacidade autorizada para oito hóspedes, a quantidade total de lugares à mesa ou de assentos sociais, nem o estado de limpeza na data da estadia.",
+      "Não há imagem que permita avaliar a vaga ou a capacidade de estacionamento para os dois carros."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [
+        "Dados estruturados de localização: cidade, bairro, praia próxima e distâncias não capturados.",
+        "Galeria: mostra a propriedade, sem elementos identificáveis que permitam situá-la em relação à praia ou a serviços."
+      ],
+      "pontos_positivos": [],
+      "pontos_negativos": [],
+      "justificativa": "Não há evidência suficiente sobre endereço, acesso à praia, serviços ou deslocamentos para avaliar a conveniência do entorno sem especular.",
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Legendas da galeria identificam Quarto 1, Quarto 2 e Quarto 3; as imagens mostram camas e um quarto com beliches.",
+        "Imagem: há aparelho de ar-condicionado em um dos quartos e ventilador visível em uma imagem da sala.",
+        "Dados estruturados de capacidade e distribuição de camas: não capturados."
+      ],
+      "pontos_positivos": [
+        "As imagens indicam três quartos e lugares de dormir em quartos, incluindo beliches, sem evidência de que seja necessário converter a sala em dormitório.",
+        "Há aparelho de ar-condicionado visível em um quarto."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A configuração visual sugere uma acomodação com quartos separados e variedade de camas, potencialmente adequada ao grupo. Porém, a distribuição completa dos leitos e a capacidade autorizada não foram capturadas; também não se confirma a climatização dos demais quartos. A nota reflete o que as imagens sustentam, não uma confirmação de que os oito serão acomodados.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Galeria: três banheiros fotografados, cada um com vaso, pia e chuveiro.",
+        "Galeria: cozinha com bancada, fogão, geladeira, micro-ondas e chaleira.",
+        "Galeria: área de lavanderia com tanque e máquina de lavar.",
+        "Dados estruturados: vagas de estacionamento e recursos de abastecimento/água quente não capturados."
+      ],
+      "pontos_positivos": [
+        "Três banheiros oferecem boa capacidade para organizar os banhos de oito pessoas.",
+        "A cozinha tem equipamentos básicos visíveis e bancada para preparo de refeições.",
+        "Há área de lavanderia equipada."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "Os três banheiros e a cozinha visualmente equipada favorecem a rotina do grupo e parecem oferecer uma base funcional para cozinhar e organizar os banhos. Não há confirmação de utensílios, água quente ou capacidade de estacionamento para os dois carros; essas informações não são presumidas como ausências.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Galeria: piscina em área externa com espaço pavimentado ao redor.",
+        "Galeria: sala com sofá e televisão, além de cozinha e jantar em ambiente integrado.",
+        "Galeria: mesa de jantar aparece com quatro cadeiras; não há confirmação da quantidade total de assentos."
+      ],
+      "pontos_positivos": [
+        "A piscina e o pátio oferecem lazer no próprio imóvel.",
+        "A sala e a cozinha/jantar integradas permitem alternar entre conversa e preparo de refeições sem separar completamente o grupo."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A combinação de piscina, área externa e sala integrada à cozinha cria alternativas para passar tempo juntos, inclusive sem sair da hospedagem. A mesa aparece com quatro cadeiras e as imagens não confirmam oito lugares para refeições simultâneas; tampouco permitem determinar o total de assentos sociais. Essa incerteza limita a confiança, mas não permite concluir que haverá falta de lugares.",
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Galeria: pisos, paredes, bancadas, móveis e louças sanitárias aparentam estar em bom estado nas imagens disponíveis.",
+        "Comentários de hóspedes e informações de limpeza: não capturados."
+      ],
+      "pontos_positivos": [
+        "Não são visíveis danos ou sinais evidentes de manutenção inadequada nas áreas fotografadas."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "As superfícies e instalações mostradas aparentam conservação satisfatória, sem sinais visuais relevantes de desgaste ou dano. As fotografias não comprovam a limpeza na próxima estadia, e não há relatos de hóspedes para complementar essa impressão.",
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "A captura do anúncio está parcial, com erro de acesso e sem descrição integral, regras, informações do anfitrião ou avaliações.",
+        "As imagens mostram quartos, cozinha, banheiros, sala e piscina, mas não há texto capturado que permita conferir as condições anunciadas."
+      ],
+      "pontos_positivos": [],
+      "pontos_negativos": [],
+      "justificativa": "As imagens permitem reconhecer alguns ambientes, mas não há base suficiente para avaliar transparência, comunicação, histórico de entrega ou consistência entre anúncio e hospedagem. A falta de histórico, por si só, não é evidência de falha; por isso, não é possível atribuir uma nota fundamentada.",
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true
+    }
+  },
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "A consulta enviada é para oito hóspedes e três noites, mas a capacidade máxima permitida não foi capturada.",
+      "Não há preço total utilizável para o período de 06/02/2027 a 09/02/2027; não é possível verificar o teto de R$ 3.600.",
+      "A disponibilidade para as datas não foi verificada."
+    ],
+    "pendencias": [
+      "Confirmar capacidade permitida para oito hóspedes, disponibilidade nas datas e total da estadia com taxas obrigatórias.",
+      "Confirmar a solução de estacionamento para os dois carros; a galeria não permite avaliar vagas ou manobra."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": null,
+    "por_pessoa_brl": null,
+    "origem": "desconhecido",
+    "provisorio": true
+  },
+  "parecer": {
+    "resumo": "As imagens mostram uma casa com piscina, três quartos identificados, três banheiros e áreas sociais integradas, mas a captura não fornece dados suficientes para confirmar localização, capacidade, preço ou disponibilidade.",
+    "experiencia_esperada": "Se a capacidade e a reserva forem confirmadas, a configuração visual oferece opções para cozinhar, conviver e aproveitar a piscina no imóvel. A adequação do acesso à praia, do estacionamento e da acomodação efetiva dos oito permanece sem confirmação.",
+    "principais_pontos_positivos": [
+      "Piscina e pátio para lazer no próprio imóvel.",
+      "Três banheiros visíveis e cozinha com equipamentos básicos aparentes.",
+      "Três quartos identificados nas legendas, com camas e beliches visíveis."
+    ],
+    "principais_pontos_negativos": [],
+    "diferenciais": [
+      "A combinação de piscina, área externa e sala integrada à cozinha oferece alternativas de convivência dentro da hospedagem."
+    ],
+    "divergencias": [],
+    "pendencias": [
+      "Localização e distância da praia e de serviços não capturadas.",
+      "Confirmar capacidade máxima, distribuição completa das camas, disponibilidade e preço total para as datas.",
+      "Confirmar lugares para refeições e estacionamento para os dois carros."
+    ]
+  },
+  "fluxo_avaliacao": "provisorio",
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

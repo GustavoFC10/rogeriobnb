@@ -1,13 +1,12 @@
 # Rogério BNB
 
-Catálogo de hospedagens por viagem. A página inicial lista as viagens públicas. A busca filtra por nome ou localidade e libera viagens privadas na sessão ao receber o código exato, sem login.
+Catálogo de hospedagens separado por grupos. Todos os grupos usam um código de acesso e, depois, uma seleção de perfil sem senha. As viagens atuais pertencem a `rogeriozona` e `mateus`; `familia` e `amigos-do-joao` já estão preparados para receber viagens.
 
 ## Estrutura
 
 ```text
 viagens/
-  publicas/<id>/
-  privadas/<id>/
+  <grupo>/<id>/
     viagem.json
     busca.json
     links.txt ou coleta.json
@@ -18,13 +17,15 @@ viagens/
     site/
 ```
 
+`<grupo>` pode ser `rogeriozona`, `familia`, `amigos-do-joao` ou `mateus`.
+
 Cada viagem usa os mesmos arquivos. `viagem.json` define nome, local, datas, hóspedes, teto e, quando houver, pesos da classificação. `site/` contém o catálogo e os arquivos que o site usa. `banco/imoveis.sqlite` e `public/fotos/` guardam dados e fotos compartilháveis dos anúncios. Preços, capturas completas e pareceres de cada viagem ficam na sua própria pasta.
 
 ## Adicionar uma viagem
 
 ```powershell
-npm run viagem -- nova fim-de-semana publica "Fim de semana"
-npm run viagem -- nova feriado-grupo privada "Feriado do grupo"
+npm run viagem -- nova fim-de-semana rogeriozona "Fim de semana"
+npm run viagem -- nova feriado-grupo familia "Feriado do grupo"
 ```
 
 Preencha `viagem.json` e cole os links em `links.txt`, um por linha. Se você já tem um JSON com os anúncios e preços da busca, use-o como `coleta.json` e deixe o arquivo de links em branco. Ajuste o prompt ao perfil do grupo antes de pedir avaliações. A classificação pode ser ativada em `viagem.json` com `classificador: true`, hóspedes e teto preenchidos e pesos próprios, como nos exemplos existentes.
@@ -226,8 +227,18 @@ Acrescente `--executar` para iniciar as chamadas pagas dos 653 restantes. Repita
 
 ## Site e Vercel
 
-Com Node.js 22.13 ou posterior, rode `npm ci` e `npm run dev`. Cada viagem tem URL própria sob `/viagens/<id>`. Após adicionar ou atualizar uma viagem pública, reinicie o servidor de desenvolvimento ou rode `npm run build` para atualizar a seleção pública.
+Com Node.js 22.13 ou posterior, rode `npm ci`, copie `.env.example` para `.env.local` e preencha a URL e a chave de servidor do Supabase, além da chave pública de sessão. Para desenvolvimento local, configure também `supabase/functions/.env` com os códigos e a chave privada. Depois rode `npm run dev`. Cada viagem tem URL própria sob `/viagens/<id>`, mas a API só entrega seus dados e arquivos após validar uma sessão de grupo.
 
-O build copia apenas os arquivos de `site/` das viagens públicas para `dist`. A função `api/viagem-privada.js` serve os arquivos de `site/` das viagens privadas para as sessões que desbloquearam cada uma delas. Inclua os arquivos gerados de `site/` na publicação.
+As pessoas globais e as associações por grupo ficam nas tabelas `people` e `group_memberships`. A migração inicial cadastra os 14 perfis de Rogeriozona e reutiliza Pato, Gustavo, Mateus Carioca e Luis Henrique em Mateus, junto com José Lemos. As fotos opcionais ficam em `public/perfis/pessoas/<person_id>.jpg`; sem foto, a tela mostra as iniciais.
 
-Para cada viagem privada, configure `CODIGO_VIAGEM_<ID>` com o identificador em maiúsculas e hífens trocados por `_`. Exemplos: `CODIGO_VIAGEM_ANIVERSARIO_MATEUS` e `CODIGO_VIAGEM_FERIADO_GRUPO`. Use códigos distintos. Cada código libera sua viagem, e uma sessão pode acessar várias viagens desbloqueadas. `SEGREDO_SESSAO_VIAGEM` é compartilhado e deve ter pelo menos 32 caracteres. Use `.env.local` localmente e as variáveis do projeto na Vercel. [Variáveis de ambiente da Vercel](https://vercel.com/docs/environment-variables)
+Todos os grupos (`Rogeriozona`, `Família`, `Amigos do João` e `Mateus`) exigem um código antes da seleção de perfil. Os códigos são secrets da Edge Function `grupo-login` no Supabase. Configure `CODIGO_GRUPO_ROGERIOZONA`, `CODIGO_GRUPO_FAMILIA`, `CODIGO_GRUPO_AMIGOS_DO_JOAO` e `CODIGO_GRUPO_MATEUS` em `supabase/functions/.env` e envie-os com `supabase secrets set --env-file supabase/functions/.env`.
+
+Gere as chaves RSA com `npm run chaves:sessao`. Guarde `GROUP_SESSION_PRIVATE_KEY_B64` somente nas secrets do Supabase e configure `GROUP_SESSION_PUBLIC_KEY_B64` no ambiente local e na Vercel. A Vercel também precisa de `SUPABASE_URL` e `SUPABASE_SECRET_KEY` (`sb_secret_...`) para consultar os perfis e a tabela de interações. Mantenha essa chave apenas em ambientes de servidor, nunca no front-end. A Edge Function assina sessões de 12 horas; a Vercel valida a assinatura com a chave pública.
+
+Cada grupo pode ter `viagens/<grupo>/easter-egg.jpg`, exibida depois que o código é aceito. Mateus usa a imagem existente em `viagens/mateus/aniversario-mateus/site/revelacao.jpg`. Os outros três grupos estão prontos para receber imagens nesse caminho padrão.
+
+No Supabase, execute `banco/supabase/001_listing_interactions.sql` e depois `banco/supabase/002_person_interactions.sql` para criar pessoas e associações e migrar interações anteriores. Publique a Edge Function com `supabase functions deploy grupo-login`. O modelo para os valores de Vercel está em `.env.example`; o modelo local das secrets da função está em `supabase/functions/.env.example`. `SUPABASE_SECRET_KEY` é exclusiva do servidor e não deve usar o prefixo `VITE_`. Likes e favoritos são separados por grupo, pessoa e imóvel.
+
+`npm run backup:interacoes` exporta os registros do Supabase para um JSON com data em `banco/backups/` (pasta ignorada pelo Git). Rode o comando em um ambiente com as variáveis do Supabase configuradas e copie os arquivos de backup para armazenamento protegido. O projeto não agenda backups por conta própria.
+
+[Variáveis de ambiente da Vercel](https://vercel.com/docs/environment-variables)

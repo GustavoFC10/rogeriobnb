@@ -9,7 +9,9 @@
     "build": "vite build",
     "preview": "vite preview",
     "viagem": "node scripts/viagem.mjs",
-    "dados:atualizar": "node scripts/importar-dados.mjs"
+    "dados:atualizar": "node scripts/importar-dados.mjs",
+    "backup:interacoes": "node scripts/backup-interacoes.mjs",
+    "chaves:sessao": "node scripts/gerar-chaves-sessao.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "2.0.1",

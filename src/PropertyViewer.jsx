@@ -10,6 +10,7 @@ import ExploreEvaluation from './ExploreEvaluation';
 import PropertyPhotos from './PropertyPhotos';
 import usePagedMotion from './usePagedMotion';
 import usePropertyReview from './usePropertyReview';
+import { useTripAccess } from './TripAccess';
 
 const shortCriteria = {
   estrutura_conforto: 'Conforto',
@@ -28,12 +29,26 @@ const shortCriteria = {
 
 export default function PropertyViewer({ listings, initialIndex, previewPath, onActive, onClose }) {
   const trip = useTrip();
+  const { profile } = useTripAccess();
   const dialog = useRef(null);
   const scroll = useRef(null);
   const closeButton = useRef(null);
   const scoreTrigger = useRef(null);
-  const [liked, setLiked] = useState(() => new Set());
+  const [interactions, setInteractions] = useState(() => new Map());
   const [selection, setSelection] = useState(null);
+
+  useEffect(() => {
+    const controller = new AbortController();
+    const params = new URLSearchParams({ pessoa: profile?.id ?? '' });
+    fetch(`/api/interacoes?${params}`, { signal: controller.signal, credentials: 'same-origin' })
+      .then((response) => response.ok ? response.json() : [])
+      .then((rows) => {
+        if (controller.signal.aborted) return;
+        setInteractions(new Map(rows.map(({ listing_id, liked, favorite }) => [String(listing_id), { liked, favorite }])));
+      })
+      .catch(() => {});
+    return () => controller.abort();
+  }, [trip.id, profile?.id]);
 
   useLayoutEffect(() => {
     const modal = dialog.current;
@@ -68,13 +83,16 @@ export default function PropertyViewer({ listings, initialIndex, previewPath, on
     if (!event.repeat) move(movement);
   }
 
-  function toggleLike(id) {
-    setLiked((current) => {
-      const next = new Set(current);
-      if (next.has(id)) next.delete(id);
-      else next.add(id);
-      return next;
-    });
+  function toggleInteraction(id, key) {
+    const previous = interactions.get(String(id)) ?? { liked: false, favorite: false };
+    const next = { ...previous, [key]: !previous[key] };
+    setInteractions((current) => new Map(current).set(String(id), next));
+    fetch('/api/interacoes', {
+      method: 'PUT',
+      headers: { 'Content-Type': 'application/json' },
+      credentials: 'same-origin',
+      body: JSON.stringify({ listingId: String(id), personId: profile?.id ?? '', ...next }),
+    }).catch(() => {});
   }
 
   return <><dialog className="explore-dialog" ref={dialog} aria-labelledby="explore-title" onKeyDown={keyboard}
@@ -142,8 +160,11 @@ export default function PropertyViewer({ listings, initialIndex, previewPath, on
                   {listing.perPerson != null && <span>{brlExact(listing.perPerson)} por pessoa</span>}
                 </div>
                 <div className="explore-actions">
-                  <button type="button" className="explore-icon explore-like" aria-label="Curtir" aria-pressed={liked.has(listing.id)} onClick={() => toggleLike(listing.id)}>
+                  <button type="button" className="explore-icon explore-like" aria-label={interactions.get(String(listing.id))?.liked ? 'Descurtir' : 'Curtir'} aria-pressed={Boolean(interactions.get(String(listing.id))?.liked)} onClick={() => toggleInteraction(listing.id, 'liked')}>
                     <Heart size={20} aria-hidden="true" />
+                  </button>
+                  <button type="button" className="explore-icon explore-favorite" aria-label={interactions.get(String(listing.id))?.favorite ? 'Remover dos favoritos' : 'Adicionar aos favoritos'} aria-pressed={Boolean(interactions.get(String(listing.id))?.favorite)} onClick={() => toggleInteraction(listing.id, 'favorite')}>
+                    <Star size={20} aria-hidden="true" />
                   </button>
                   <Link className="explore-action" to={trip.path(`/imoveis/${listing.id}`)} state={{ from: previewPath(listing.id) }}><House size={17} aria-hidden="true" /> Detalhes</Link>
                   <a className="explore-action explore-airbnb" href={airbnbLink(listing.id, trip.metadata)} target="_blank" rel="noreferrer">Airbnb <ExternalLink size={15} aria-hidden="true" /></a>

@@ -158,6 +158,8 @@ body:has(.explore-dialog[open]) { overflow: hidden; }
 .explore-airbnb:hover { background: #daf4b8; }
 .explore-like[aria-pressed="true"] { color: #ffb9c7; }
 .explore-like[aria-pressed="true"] svg { fill: currentColor; }
+.explore-favorite[aria-pressed="true"] { color: #f4d36b; }
+.explore-favorite[aria-pressed="true"] svg { fill: currentColor; }
 
 .explore-evaluation {
   --evaluation-accent: color-mix(in srgb, var(--note-fill) 82%, white);

@@ -1,0 +1,163 @@
+{
+  "airbnb_id": "1080665871044807201",
+  "titulo": "Casa de praia",
+  "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Fachada e área externa frontal",
+      "Pátio coberto com mesa e rede",
+      "Churrasqueira com bancada e pia",
+      "Sala com sofá e poltronas",
+      "Acesso envidraçado para outro ambiente com televisão"
+    ],
+    "observacoes": [
+      "O pátio coberto reúne mesa, rede e churrasqueira com pia, oferecendo uma área protegida para refeições e convivência ao ar livre.",
+      "A sala mostra sofá e poltronas, criando alternativas para conversar e descansar em grupo, embora não seja possível confirmar assentos confortáveis para os oito simultaneamente.",
+      "A área frontal de brita e o acesso pavimentado parecem permitir acomodar carros; as imagens não confirmam a capacidade para os dois veículos."
+    ],
+    "limitacoes": [
+      "A galeria tem sete imagens e não mostra quartos, camas, cozinha interna ou banheiros; não foi possível avaliar visualmente a distribuição para dormir nem esses ambientes.",
+      "As fotos não permitem confirmar quantos lugares a mesa externa comporta, a capacidade total do estacionamento ou quais cômodos são atendidos pelo ar-condicionado."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [
+        "Texto do anúncio: cerca de cinco minutos a pé da Praia do Mariscal.",
+        "Texto do anúncio: Praia do Canto Grande também nas proximidades.",
+        "Localização declarada no texto complementar: Bombinhas, Santa Catarina."
+      ],
+      "pontos_positivos": [
+        "Proximidade declarada da Praia do Mariscal favorece idas e voltas a pé durante o dia.",
+        "A menção à Praia do Canto Grande oferece outra opção de praia nas proximidades."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A caminhada declarada de cerca de cinco minutos até Mariscal é conveniente para a rotina de praia, e a proximidade de Canto Grande amplia as opções. Não há dados suficientes sobre mercados, serviços ou condições dos trajetos para qualificar esses aspectos.",
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Texto do anúncio: capacidade para oito hóspedes, três quartos e quatro camas.",
+        "Comodidades anunciadas: ar-condicionado, sem indicação dos ambientes atendidos.",
+        "Galeria: não há imagens de quartos ou lugares de dormir."
+      ],
+      "pontos_positivos": [
+        "A capacidade anunciada corresponde aos oito hóspedes e há três quartos."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A casa anuncia capacidade para oito em três quartos e quatro camas, mas não informa a distribuição dos lugares de dormir nem permite avaliar colchões, privacidade ou ventilação dos dormitórios. O ar-condicionado é anunciado, sem cobertura especificada. Há base para reconhecer a capacidade declarada, mas não para concluir sobre a qualidade do descanso.",
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Texto do anúncio: cozinha completa e estacionamento gratuito no local.",
+        "Campos estruturados: dois banheiros, cozinha, máquina de lavar e chuveiro externo.",
+        "Comodidades estruturadas indicam água quente como não incluída.",
+        "Imagem da churrasqueira: área coberta com churrasqueira, bancada e pia."
+      ],
+      "pontos_positivos": [
+        "A cozinha completa declarada, a churrasqueira com pia e a máquina de lavar apoiam a rotina de estadia.",
+        "Dois banheiros estão declarados para o grupo."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A cozinha completa e a área de churrasqueira com bancada e pia são recursos úteis para preparar refeições; dois banheiros permitem uso sucessivo por oito pessoas, embora não seja possível avaliar equipamentos ou funcionamento. Água quente aparece como não incluída nas comodidades, mas, para uma estadia de verão, não há evidência de impacto concreto. O estacionamento é gratuito, mas a capacidade para os dois carros não está confirmada.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Imagem da área externa: pátio coberto com mesa e cadeiras, rede e acesso à área da casa.",
+        "Imagem da churrasqueira: espaço coberto com churrasqueira e pia.",
+        "Imagens da sala: sofá e poltronas.",
+        "Texto do anúncio: área de jantar ao ar livre e churrasqueira."
+      ],
+      "pontos_positivos": [
+        "A área coberta combina refeição, churrasqueira e descanso na rede, permitindo convivência protegida ao ar livre.",
+        "A sala oferece uma alternativa interna para conversar e descansar."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A combinação de pátio coberto, churrasqueira com pia, rede e sala torna a casa utilizável para passar tempo juntos, não apenas para dormir. As imagens mostram diferentes espaços, mas não permitem confirmar lugares para refeições dos oito nem assentos suficientes para todos se reunirem confortavelmente ao mesmo tempo.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Imagens da fachada, sala e área externa: superfícies e mobiliário aparentam estar em condição de uso.",
+        "O anúncio informa que ainda não tem avaliações e não há comentários de hóspedes capturados."
+      ],
+      "pontos_positivos": [
+        "Nas áreas mostradas, não se observam sinais evidentes de dano grave ou falta de manutenção."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "As áreas visíveis aparentam conservação funcional, sem sinais evidentes de problemas importantes. Como quartos, cozinha interna e banheiros não aparecem, e não há avaliações ou relatos de limpeza, a conclusão é limitada à aparência das imagens; isso não comprova as condições de higiene na estadia.",
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "Texto do anúncio: ainda não tem avaliações.",
+        "Texto complementar: anfitrião hospeda desde 2024, informa taxa de resposta de 9% e responde em alguns dias ou mais.",
+        "A oferta aparece para as datas e o botão de reserva está exibido, mas o anúncio informa que o anfitrião tem 24 horas para confirmar o pedido.",
+        "A descrição e as imagens são compatíveis quanto à churrasqueira, área externa e acomodação inteira."
+      ],
+      "pontos_positivos": [
+        "Os principais recursos destacados no texto, como churrasqueira e área externa, são visíveis na galeria."
+      ],
+      "pontos_negativos": [
+        "A taxa de resposta informada é de 9%, com prazo de resposta de alguns dias ou mais, o que pode dificultar a comunicação antes da confirmação."
+      ],
+      "justificativa": "Não há divergência aparente entre os recursos destacados e as imagens, mas o anúncio não tem avaliações para corroborar a entrega. A taxa de resposta de 9% e o prazo indicado de alguns dias ou mais constituem uma ressalva concreta para a comunicação; a reserva também depende de confirmação do anfitrião. A falta de histórico, isoladamente, não é tratada como falha de hospedagem.",
+      "nota": 5,
+      "confianca": "medio",
+      "provisorio": true
+    }
+  },
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "O anúncio indica capacidade para oito hóspedes e oferta para 06/02/2027 a 09/02/2027. O total exibido é R$ 2.026, abaixo do teto de R$ 3.600.",
+      "O anúncio informa que o anfitrião tem até 24 horas para confirmar o pedido de reserva."
+    ],
+    "pendencias": [
+      "Não está claro se o total exibido inclui todas as taxas obrigatórias; o preço permanece provisório até confirmar a composição.",
+      "A capacidade para estacionar os dois carros não está confirmada."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2026,
+    "por_pessoa_brl": 253.25,
+    "origem": "texto_complementar",
+    "provisorio": true
+  },
+  "parecer": {
+    "resumo": "Casa em Bombinhas com acesso a pé declarado à Praia do Mariscal e áreas externas que apoiam refeições e convivência. A configuração dos dormitórios e alguns detalhes práticos ainda não podem ser confirmados pelas informações e imagens recebidas.",
+    "experiencia_esperada": "O grupo pode aproveitar a proximidade declarada da praia e alternar entre a sala e o pátio coberto com churrasqueira, mesa e rede. A cozinha completa e dois banheiros declarados apoiam a rotina, mas a distribuição das camas e a adequação dos espaços para reunir os oito simultaneamente permanecem pouco documentadas.",
+    "principais_pontos_positivos": [
+      "Cerca de cinco minutos a pé da Praia do Mariscal, conforme o anúncio.",
+      "Pátio coberto com churrasqueira, pia, mesa e rede.",
+      "Cozinha completa, dois banheiros declarados e máquina de lavar."
+    ],
+    "principais_pontos_negativos": [
+      "Taxa de resposta anunciada de 9% e respostas que podem levar alguns dias ou mais."
+    ],
+    "diferenciais": [
+      "A combinação visual de área coberta para refeições, churrasqueira com pia e rede cria opções distintas de convivência ao ar livre."
+    ],
+    "divergencias": [],
+    "pendencias": [
+      "Confirmar a distribuição dos quatro lugares de dormir e quais ambientes são atendidos pelo ar-condicionado.",
+      "Confirmar se o preço inclui todas as taxas obrigatórias.",
+      "Confirmar a capacidade de estacionamento para os dois carros e a possibilidade de acomodar confortavelmente os oito na mesa."
+    ]
+  },
+  "fluxo_avaliacao": "provisorio",
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

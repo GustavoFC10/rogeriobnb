@@ -1,0 +1,188 @@
+{
+  "airbnb_id": "1550989493387673745",
+  "titulo": "Apartamento",
+  "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala com sofá e televisão",
+      "Área de jantar com mesa e cadeiras",
+      "Cozinha com bancada, armários, geladeira, micro-ondas e outros equipamentos",
+      "Lavanderia com máquina de lavar",
+      "Três dormitórios, incluindo quarto com ar-condicionado visível",
+      "Banheiros com box e chuveiro",
+      "Sacada estreita",
+      "Terraço amplo com churrasqueira e pia"
+    ],
+    "observacoes": [
+      "As fotos mostram ambientes internos claros e organizados; a sala tem sofá e TV, e a área de jantar aparece com seis cadeiras.",
+      "A cozinha tem bancadas de trabalho e armários, além de equipamentos visíveis que favorecem o preparo de refeições.",
+      "Os três quartos exibidos têm camas de casal; há um aparelho de ar-condicionado visível em um dormitório. Os dois colchões extras anunciados não aparecem nas imagens.",
+      "O terraço amplo e a churrasqueira criam uma área externa potencialmente agradável para convivência, embora não apareçam assentos ou mesa nesse espaço.",
+      "Os banheiros e revestimentos parecem conservados nas imagens, sem sinais evidentes de dano ou sujeira."
+    ],
+    "limitacoes": [
+      "As imagens não mostram claramente os colchões extras anunciados nem permitem avaliar seu conforto.",
+      "Não é possível confirmar pelas fotos a cobertura do ar-condicionado nos demais ambientes.",
+      "A capacidade total dos lugares para refeições e convivência não pode ser confirmada; a foto da mesa mostra seis cadeiras.",
+      "O terraço é mostrado sem mobiliário de convivência, e não há imagem que esclareça a capacidade da vaga de garagem."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [
+        "Descrição integral: cobertura duplex a 250 m da praia.",
+        "Texto complementar do anúncio: cerca de cinco minutos a pé da Praia de Itapema e da Meia Praia.",
+        "Texto complementar menciona o Parque das Capivaras nas proximidades, sem detalhar distância ou acesso a serviços cotidianos."
+      ],
+      "pontos_positivos": [
+        "A distância declarada permite ir à praia a pé, conveniente para retornos ao imóvel ao longo do dia."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A proximidade declarada da praia favorece diretamente a rotina prevista, sem depender dos dois carros para esse deslocamento. Há referência a um parque próximo, mas poucos dados sobre mercados, restaurantes e demais serviços; a avaliação da conveniência geral do entorno fica parcialmente limitada.",
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Texto do anúncio: três quartos, cada um com uma cama de casal, e dois colchões extras no primeiro quarto; capacidade anunciada para oito hóspedes.",
+        "Imagens da galeria mostram três camas de casal em dormitórios separados e um aparelho de ar-condicionado em um dos quartos.",
+        "A galeria mostra corredor com portas de acesso aos ambientes; não há relato específico sobre conforto dos colchões ou qualidade do sono."
+      ],
+      "pontos_positivos": [
+        "Os três dormitórios separados permitem acomodar a maior parte do grupo sem transformar a sala em dormitório.",
+        "Há ar-condicionado visível em um quarto e o anúncio declara a comodidade."
+      ],
+      "pontos_negativos": [
+        "Para completar a ocupação de oito, duas pessoas dependem dos colchões extras anunciados, cuja disposição e conforto não são demonstrados nas fotos."
+      ],
+      "justificativa": "A configuração anunciada acomoda oito em três quartos, com seis lugares em camas de casal e dois colchões extras no mesmo quarto. Isso evita improvisar camas na sala, mas os colchões extras representam uma concessão em relação às camas fotografadas. O anúncio e as imagens não esclarecem se o ar-condicionado atende outros quartos; não há evidência de desconforto térmico ou de sono.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Anúncio informa cozinha, máquina de lavar, Wi-Fi e três banheiros.",
+        "Imagens mostram cozinha com bancadas, armários, geladeira, micro-ondas, chaleira e equipamento de cocção.",
+        "Imagens mostram chuveiros nos banheiros; a lista de comodidades marca água quente como não incluída.",
+        "Descrição integral e campo de estacionamento informam uma vaga de garagem.",
+        "A viagem prevê dois carros."
+      ],
+      "pontos_positivos": [
+        "Três banheiros favorecem a organização dos banhos e da higiene para oito pessoas.",
+        "A cozinha aparenta ter bancada e equipamentos úteis para preparar refeições para o grupo.",
+        "Wi-Fi e máquina de lavar apoiam a rotina durante a estadia."
+      ],
+      "pontos_negativos": [
+        "Uma vaga anunciada não acomoda os dois carros do grupo; a solução para estacionar o segundo não está informada."
+      ],
+      "justificativa": "A cozinha aparenta ser funcional para preparar refeições, e três banheiros reduzem a dependência de uso sucessivo de uma única instalação. A limitação concreta é haver apenas uma vaga para dois carros. Além disso, a lista de comodidades indica água quente como não incluída, embora as fotos mostrem chuveiros; o tipo de aquecimento e a disponibilidade efetiva não ficam claros.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Imagens mostram sala com sofá e televisão e área de jantar com mesa e seis cadeiras visíveis.",
+        "Descrição integral anuncia terraço amplo; as imagens mostram espaço externo aberto com churrasqueira e pia.",
+        "O anúncio informa churrasqueira e TV."
+      ],
+      "pontos_positivos": [
+        "O terraço amplo com churrasqueira oferece uma alternativa externa para conversar e passar tempo juntos.",
+        "Sala com sofá e TV proporciona uma opção interna de descanso."
+      ],
+      "pontos_negativos": [
+        "A área de jantar aparece com seis cadeiras, sem confirmação visual de oito lugares à mesa.",
+        "O terraço não aparece equipado com assentos ou mesa, o que limita a evidência de conforto para permanência prolongada nesse espaço."
+      ],
+      "justificativa": "A combinação de sala interna e terraço com churrasqueira oferece opções de convivência e lazer, especialmente com tempo favorável. A mesa aparece com seis cadeiras e não é possível confirmar oito lugares; além disso, não há mobiliário externo visível para aproveitar plenamente o terraço. As imagens não comprovam capacidade total dos assentos, então a nota reflete o potencial dos espaços sem presumir que o grupo precisará se dividir.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Imagens da galeria mostram quartos, cozinha, banheiros e áreas de circulação com aparência organizada e sem danos evidentes.",
+        "Comentário de hóspede de fevereiro de 2026 relata que o apartamento estava em excelente condição e melhor do que nas fotos.",
+        "O mesmo comentário descreve uma recepção com café, cuca e bolo."
+      ],
+      "pontos_positivos": [
+        "A aparência geral nas fotos é de ambientes organizados e bem conservados.",
+        "O comentário disponível corrobora boa condição do apartamento durante uma estadia."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "As fotos mostram conservação aparente satisfatória em diferentes ambientes, e o único relato de uso recebido é explicitamente favorável quanto à condição do apartamento. A amostra é pequena, mas não há evidência concreta de desgaste relevante, problemas de higiene ou manutenção inadequada.",
+      "nota": 8.5,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "Descrição do anúncio apresenta o imóvel como cobertura duplex, com terraço amplo, churrasqueira e uma vaga; esses elementos são compatíveis com as imagens e os campos estruturados.",
+        "Um comentário de hóspede de fevereiro de 2026 relata boa condição do apartamento, recepção atenciosa e intenção de voltar.",
+        "Texto do anúncio informa um ano de hospedagem e há uma avaliação capturada.",
+        "A reserva aparece como oferta disponível, mas o texto informa que o anfitrião tem até 24 horas para confirmar."
+      ],
+      "pontos_positivos": [
+        "As características principais descritas são coerentes com o que aparece na galeria.",
+        "O comentário disponível relata experiência positiva e acolhimento do anfitrião."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "Não há divergência relevante identificada entre descrição, imagens e o relato disponível; o comentário é favorável quanto à entrega e ao atendimento. A avaliação é positiva, mas a base de comentários é curta e não permite concluir com a mesma segurança de um histórico mais amplo. A confirmação da reserva ainda depende do anfitrião.",
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false
+    }
+  },
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "O anúncio apresenta capacidade para oito hóspedes e oferta para 06/02/2027 a 09/02/2027.",
+      "O total exibido para as três noites é R$ 2.750, abaixo do teto de R$ 3.600; o valor por pessoa calculado é R$ 343,75.",
+      "A reserva exige confirmação do anfitrião, que dispõe de até 24 horas para responder.",
+      "O anúncio informa uma vaga de garagem, enquanto o grupo utilizará dois carros."
+    ],
+    "pendencias": [
+      "Não está esclarecido se o total exibido inclui todas as taxas obrigatórias; confirmar o valor final antes da reserva.",
+      "Confirmar onde poderá estacionar o segundo carro.",
+      "Check-in informado entre 14:00 e 18:00 e checkout antes das 09:00; considerar esses horários no roteiro."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 2750,
+    "por_pessoa_brl": 343.75,
+    "origem": "texto_complementar",
+    "provisorio": true
+  },
+  "parecer": {
+    "resumo": "Cobertura duplex próxima à praia, com três quartos, três banheiros, cozinha equipada e terraço amplo com churrasqueira. A configuração atende oito hóspedes, embora dependa de dois colchões extras e haja apenas uma vaga para os dois carros.",
+    "experiencia_esperada": "A proximidade declarada da praia favorece idas e voltas a pé, e a cozinha, os três banheiros e a lavanderia apoiam a rotina de permanência no imóvel. O terraço oferece potencial para convivência ao ar livre, mas as imagens não mostram mobiliário externo e a área de jantar aparece com seis cadeiras. O comentário disponível é bastante favorável quanto à condição do apartamento e à recepção.",
+    "principais_pontos_positivos": [
+      "Praia declarada a 250 m, cerca de cinco minutos a pé.",
+      "Três quartos e três banheiros para o grupo.",
+      "Cozinha com bancada e equipamentos visíveis, além de máquina de lavar.",
+      "Terraço amplo com churrasqueira.",
+      "Comentário de hóspede favorável à conservação e ao acolhimento."
+    ],
+    "principais_pontos_negativos": [
+      "Duas pessoas dependem dos colchões extras anunciados, cujo conforto não é demonstrado.",
+      "Há uma vaga de garagem para dois carros.",
+      "A capacidade para oito lugares à mesa e o mobiliário do terraço não são confirmados pelas imagens."
+    ],
+    "diferenciais": [
+      "A combinação de proximidade da praia com um terraço amplo e churrasqueira pode favorecer tanto passeios curtos quanto momentos de convivência no imóvel."
+    ],
+    "divergencias": [
+      "A lista de comodidades marca água quente como não incluída, enquanto as imagens mostram chuveiros sem esclarecer o sistema de aquecimento."
+    ],
+    "pendencias": [
+      "Confirmar taxas obrigatórias e total final da reserva.",
+      "Confirmar estacionamento para o segundo carro.",
+      "Confirmar a disponibilidade da água quente e a cobertura do ar-condicionado."
+    ]
+  },
+  "fluxo_avaliacao": "provisorio",
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

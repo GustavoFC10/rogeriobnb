@@ -1,0 +1,180 @@
+{
+  "airbnb_id": "1553948302312092049",
+  "titulo": "apartamento balneário Camboriú temporada",
+  "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala integrada à área de refeições",
+      "Cozinha",
+      "Quarto com cama visível",
+      "Banheiro"
+    ],
+    "observacoes": [
+      "As imagens mostram uma sala compacta com sofá e uma mesa junto à cozinha; a área parece permitir convivência cotidiana, embora não revele assentos para os oito reunidos.",
+      "A cozinha tem bancadas em mais de um trecho, armários e eletrodomésticos visíveis, oferecendo espaço de apoio para o preparo de refeições.",
+      "O quarto fotografado tem uma cama e armário; a imagem não permite identificar a distribuição de camas do segundo quarto.",
+      "O banheiro parece ter vaso, lavatório e box."
+    ],
+    "limitacoes": [
+      "As seis imagens não mostram claramente o segundo quarto, a capacidade completa dos espaços sociais, áreas externas ou estacionamento.",
+      "Não é possível confirmar pelas fotos a quantidade total e o tipo dos lugares de dormir, nem o estado de funcionamento dos equipamentos."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [
+        "Destaque do anúncio e texto complementar: Praça Waldemar Ari Alberto Weege a poucos passos.",
+        "Destaque do anúncio e texto complementar: Praia Central a cerca de 10 minutos a pé.",
+        "Texto complementar identifica a cidade como Balneário Camboriú, SC; o campo estruturado de bairro contém divergência e não informa bairro."
+      ],
+      "pontos_positivos": [
+        "Praia e praça próximas conforme declarado no anúncio, favorecendo passeios a pé."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A caminhada declarada de cerca de 10 minutos até a Praia Central e a praça próxima favorecem a rotina de praia sem depender de carro para cada ida. Não há dados suficientes sobre mercados, serviços, vias ou o entorno imediato; a divergência no campo do bairro limita a precisão, mas não invalida as distâncias declaradas.",
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Texto complementar e capacidade estruturada: acomodação anunciada para 8 hóspedes, com 2 quartos e 2 camas.",
+        "Imagem 4: mostra um quarto com uma cama e armário.",
+        "Anúncio: ar-condicionado informado, com destaque de que está disponível em todos os ambientes."
+      ],
+      "pontos_positivos": [
+        "Dois quartos são declarados, oferecendo alguma separação entre os espaços de dormir."
+      ],
+      "pontos_negativos": [
+        "A informação de apenas 2 camas para 8 hóspedes e a ausência de distribuição detalhada não permitem verificar como todos dormirão; somente uma cama é identificável nas imagens."
+      ],
+      "justificativa": "A capacidade para oito é anunciada, mas faltam dados sobre o tipo e a distribuição das duas camas e sobre outros lugares para dormir. Assim, não é possível confirmar que a acomodação proporcione descanso confortável ao grupo sem presumir arranjos não descritos. O ar-condicionado é um recurso favorável declarado, embora a cobertura seja conhecida apenas pela informação do anúncio.",
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Anúncio: cozinha, máquina de lavar e Wi-Fi disponíveis.",
+        "Imagens 3 e 5: cozinha com bancadas, armários e eletrodomésticos visíveis.",
+        "Texto complementar: 1 banheiro para 8 hóspedes.",
+        "Comodidades estruturadas: água quente indicada como não incluída.",
+        "Comentário de hóspede de fevereiro de 2026: geladeira vazava água e precisou ser seca repetidamente durante a estadia.",
+        "Não há informação estruturada sobre vagas de estacionamento."
+      ],
+      "pontos_positivos": [
+        "A cozinha aparenta ter bancadas e armários para apoiar o preparo e a organização de refeições.",
+        "Máquina de lavar e Wi-Fi atendem a necessidades práticas durante a estadia."
+      ],
+      "pontos_negativos": [
+        "Um único banheiro para oito exige organização dos horários de uso.",
+        "O comentário registra vazamento na geladeira, com necessidade de secar a água repetidamente.",
+        "Água quente não aparece entre as comodidades incluídas."
+      ],
+      "justificativa": "A cozinha parece utilizável para refeições do grupo e dispõe de bancadas de apoio, mas o relato de vazamento na geladeira aponta um problema prático concreto a considerar. Um banheiro para oito pode exigir coordenação na rotina, e a água quente não está listada como comodidade. A capacidade de estacionamento para os dois carros permanece desconhecida, sem evidência visual que permita avaliar impacto.",
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Imagens 1 e 2: mostram sala, sofá e mesa de refeições junto à cozinha.",
+        "Na imagem 1 aparecem duas cadeiras junto à mesa; a fotografia não permite confirmar a capacidade total de lugares.",
+        "Anúncio: TV disponível; não há lazer adicional descrito."
+      ],
+      "pontos_positivos": [
+        "A sala e a cozinha ficam próximas, permitindo interação enquanto refeições são preparadas."
+      ],
+      "pontos_negativos": [
+        "A sala aparenta ser compacta e as imagens não demonstram assentos ou espaço para reunir confortavelmente os oito ao mesmo tempo."
+      ],
+      "justificativa": "Há uma área social funcional para momentos cotidianos, com sofá, mesa e proximidade da cozinha. Contudo, o espaço mostrado é compacto e não há confirmação de lugares suficientes para refeições ou descanso coletivo dos oito; a contagem parcial de cadeiras não permite concluir a capacidade total. A falta de informação sobre outras áreas limita a avaliação, sem presumir que elas não existam.",
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Imagens 1 a 6: ambientes fotografados aparentam organização e acabamentos sem danos evidentes nas áreas visíveis.",
+        "Comentário de hóspede de fevereiro de 2026: banheiro não estava totalmente limpo.",
+        "O comentário disponível refere-se a uma estadia de uma noite; há uma avaliação capturada."
+      ],
+      "pontos_positivos": [
+        "Nas imagens, os ambientes visíveis aparentam estar organizados e sem sinais evidentes de deterioração relevante."
+      ],
+      "pontos_negativos": [
+        "O único comentário disponível relata que o banheiro não estava totalmente limpo."
+      ],
+      "justificativa": "As fotos sugerem conservação visual básica satisfatória, mas não comprovam a limpeza para uma estadia futura. O relato específico sobre o banheiro é uma ressalva concreta, embora isolada; não há base para tratá-la como problema recorrente. A nota reflete essa evidência sem extrapolá-la para os demais ambientes.",
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "Comentário de hóspede: o imóvel correspondia ao anunciado e o anfitrião possibilitou check-in e checkout flexíveis.",
+        "O mesmo comentário relata banheiro não totalmente limpo e geladeira com vazamento durante uma estadia de uma noite.",
+        "Texto complementar: anfitrião hospeda há 1 ano, responde em alguns dias ou mais e a reserva depende de confirmação em até 24 horas.",
+        "Há uma avaliação capturada; o anúncio informa que a pontuação média aparecerá após três avaliações."
+      ],
+      "pontos_positivos": [
+        "O comentário relata correspondência do imóvel com o anúncio e flexibilidade no check-in e checkout."
+      ],
+      "pontos_negativos": [
+        "O relato da estadia registra problemas de limpeza no banheiro e vazamento na geladeira.",
+        "O anúncio indica que o anfitrião pode levar alguns dias ou mais para responder."
+      ],
+      "justificativa": "Há evidência direta favorável de correspondência entre o imóvel e o anúncio e de flexibilidade do anfitrião. O mesmo relato aponta problemas concretos na entrega, sem indicar que tenham sido ocultados ou como foram resolvidos. O histórico disponível é curto, o que limita a confiança, mas não constitui por si só evidência de falha.",
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true
+    }
+  },
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "O anúncio informa capacidade para 8 hóspedes e apresenta oferta para 06/02/2027 a 09/02/2027.",
+      "Total exibido de R$ 1.738 para 3 noites, abaixo do teto de R$ 3.600; o valor por pessoa é R$ 217,25.",
+      "A reserva depende de confirmação do anfitrião em até 24 horas."
+    ],
+    "pendencias": [
+      "A captura não esclarece se o total exibido inclui todas as taxas obrigatórias; não há valores de taxas discriminados.",
+      "Não há informação sobre vagas ou capacidade de estacionamento para os dois carros."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1738,
+    "por_pessoa_brl": 217.25,
+    "origem": "texto_complementar",
+    "provisorio": true
+  },
+  "parecer": {
+    "resumo": "Apartamento anunciado para oito, com acesso a pé à Praia Central e estrutura doméstica básica. A principal incerteza para o grupo é a distribuição dos lugares de dormir; a sala também aparenta ser compacta para longos períodos de convivência coletiva.",
+    "experiencia_esperada": "A proximidade declarada da praia favorece uma rotina de idas a pé, enquanto cozinha, máquina de lavar e Wi-Fi apoiam a permanência no imóvel. Para oito pessoas, será importante esclarecer a disposição efetiva das camas e confirmar as condições da geladeira e da água quente. As imagens não permitem confirmar espaço de reunião para todos ou estacionamento para os dois carros.",
+    "principais_pontos_positivos": [
+      "Praia Central declarada a cerca de 10 minutos a pé e praça próxima.",
+      "Cozinha com bancadas e armários visíveis, além de máquina de lavar e Wi-Fi anunciados.",
+      "Relato favorável sobre correspondência do imóvel com o anúncio e flexibilidade no check-in e checkout."
+    ],
+    "principais_pontos_negativos": [
+      "A distribuição de apenas duas camas para oito hóspedes não está detalhada.",
+      "O comentário registra banheiro parcialmente limpo e vazamento na geladeira.",
+      "Um banheiro atende o grupo, e a água quente não aparece como comodidade incluída.",
+      "A área social mostrada aparenta ser compacta para reunir oito pessoas."
+    ],
+    "diferenciais": [
+      "A proximidade declarada da praia permite incluir caminhadas à praia na rotina sem depender necessariamente dos carros."
+    ],
+    "divergencias": [
+      "O campo estruturado de bairro registra informações incompatíveis e não permite identificar o bairro; o texto complementar identifica Balneário Camboriú, SC."
+    ],
+    "pendencias": [
+      "Confirmar a distribuição e o tipo dos lugares de dormir para os oito hóspedes.",
+      "Confirmar se o total inclui taxas obrigatórias e se há estacionamento adequado para dois carros.",
+      "As imagens não mostram claramente o segundo quarto nem permitem verificar a capacidade completa da sala e da mesa."
+    ]
+  },
+  "fluxo_avaliacao": "provisorio",
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

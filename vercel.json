@@ -4,7 +4,7 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "functions": {
-    "api/viagem-privada.js": { "includeFiles": "viagens/privadas/*/{viagem.json,site/**}" }
+    "api/grupos.js": { "includeFiles": ["viagens/*/*/{viagem.json,site/**}", "viagens/*/easter-egg.jpg"] }
   },
   "rewrites": [
     { "source": "/dados", "destination": "/index.html" },
@@ -14,6 +14,7 @@
     { "source": "/viagens/:tripId/dados", "destination": "/index.html" },
     { "source": "/viagens/:tripId/dados/metodologia", "destination": "/index.html" },
     { "source": "/viagens/:tripId/imoveis", "destination": "/index.html" },
-    { "source": "/viagens/:tripId/imoveis/:id", "destination": "/index.html" }
+    { "source": "/viagens/:tripId/imoveis/:id", "destination": "/index.html" },
+    { "source": "/viagens/:tripId/:section", "destination": "/index.html" }
   ]
 }

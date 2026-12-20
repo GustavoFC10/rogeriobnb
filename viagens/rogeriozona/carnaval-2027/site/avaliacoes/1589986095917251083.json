@@ -1,0 +1,192 @@
+{
+  "airbnb_id": "1589986095917251083",
+  "titulo": "Apartamento aluguel Meia praia Rua 295",
+  "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala integrada à área de jantar",
+      "Sacada com churrasqueira e balcão",
+      "Três dormitórios",
+      "Banheiro",
+      "Fachada do prédio e rua"
+    ],
+    "observacoes": [
+      "A sala tem sofá, televisão e mesa de jantar; a circulação parece integrada à sacada, que acrescenta uma área para refeições informais junto à churrasqueira.",
+      "As fotos dos dormitórios mostram três camas de casal, com ar-condicionado visível em pelo menos um quarto; não fica demonstrado como se completam os lugares de dormir anunciados para oito pessoas.",
+      "Os ambientes e acabamentos aparentam estar reformados e bem conservados. A sacada é estreita, com balcão e bancos, e não parece constituir uma grande área de permanência para o grupo.",
+      "A rua fotografada é urbana e ladeada por edifícios; a imagem não permite concluir sobre ruído ou movimento em outros horários."
+    ],
+    "limitacoes": [
+      "A cozinha interna não aparece claramente nas imagens; não é possível verificar equipamentos, utensílios ou espaço de bancada.",
+      "Não há imagem da garagem nem confirmação visual de como se acomodam dois carros; o anúncio declara uma vaga.",
+      "As fotos não esclarecem se existem outros lugares para dormir além das três camas mostradas, nem a capacidade da mesa para oito.",
+      "Apenas um dos banheiros aparece nas imagens; não é possível examinar o segundo."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [
+        "Descrição integral: aproximadamente 130 metros da praia, em quadra-mar.",
+        "Texto complementar: Meia Praia e Praia de Itapema a poucos passos; Parque das Capivaras a cerca de cinco minutos a pé.",
+        "Imagem da rua: via urbana com edifícios e carros estacionados; não documenta serviços próximos nem condições de trânsito."
+      ],
+      "pontos_positivos": [
+        "Proximidade declarada da praia favorece idas e voltas frequentes a pé.",
+        "Parque das Capivaras é indicado como passeio próximo a pé."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A localização declarada é especialmente conveniente para a rotina de praia e para um passeio próximo, sem necessidade de usar os carros em cada deslocamento à areia. A captura oferece pouca informação sobre mercados e outros serviços, mas não há evidência concreta de inconveniência nesses aspectos.",
+      "nota": 8,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Anúncio: três dormitórios, uma suíte, capacidade para oito hóspedes e ar-condicionado em todos os dormitórios.",
+        "Dados estruturados: três camas no total; não há distribuição detalhada dos lugares de dormir.",
+        "Imagens da galeria: três quartos com camas de casal visíveis; em pelo menos um quarto há ar-condicionado na parede.",
+        "Comentário de hóspede: menciona ar-condicionado muito bom e apartamento reformado.",
+        "Anúncio: não fornece roupa de cama nem toalhas."
+      ],
+      "pontos_positivos": [
+        "Três dormitórios separados e climatização declarada em todos favorecem a divisão do grupo e o descanso no verão.",
+        "As camas visíveis são de casal, oferecendo alternativa de acomodação sem depender de camas individuais."
+      ],
+      "pontos_negativos": [
+        "A distribuição anunciada de três camas não esclarece onde dormirão oito pessoas; as fotos mostram três camas de casal, mas não revelam outros leitos ou sofá-cama."
+      ],
+      "justificativa": "Os três quartos, as camas de casal visíveis e a climatização declarada são uma base favorável para o descanso, corroborada por comentário positivo sobre o ar-condicionado. Ainda assim, a configuração dos lugares para dormir não está explicada para oito hóspedes; essa lacuna pode alterar materialmente a avaliação do conforto, sem permitir concluir que a capacidade anunciada seja falsa.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Anúncio: cozinha completa, churrasqueira, máquina de lavar e Wi-Fi.",
+        "Dados estruturados: dois banheiros e uma vaga de garagem.",
+        "Anúncio: não fornece roupa de cama nem toalhas.",
+        "Comodidades capturadas: água quente consta como não incluída.",
+        "Texto complementar: check-in depois das 14h e checkout antes das 10h.",
+        "Imagens: churrasqueira e balcão estreito na sacada; um banheiro com box e lavatório é visível."
+      ],
+      "pontos_positivos": [
+        "Dois banheiros apoiam a rotina de oito pessoas, com possibilidade de uso sucessivo.",
+        "Cozinha completa declarada, churrasqueira e máquina de lavar oferecem recursos úteis para uma estadia com refeições no imóvel.",
+        "Wi-Fi e estacionamento gratuito são anunciados."
+      ],
+      "pontos_negativos": [
+        "Há uma vaga declarada para o grupo que chega em dois carros, portanto a solução para o segundo veículo não está coberta pelo estacionamento informado.",
+        "A ausência de roupa de cama e toalhas exige que o grupo leve esses itens.",
+        "Água quente aparece como comodidade não incluída na captura, condição relevante para confirmar antes da estadia."
+      ],
+      "justificativa": "A cozinha completa declarada, dois banheiros e máquina de lavar dão suporte razoável à rotina, e a disponibilidade de dois banheiros permite organizar os banhos sem evidência de gargalo grave. A captura não detalha os equipamentos da cozinha nem esclarece a água quente. Uma vaga atende apenas um dos dois carros, de modo que o segundo precisará de outra solução; fotos não permitem avaliar a garagem.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Imagens da sala: sofá, televisão e mesa de jantar com cadeiras; o ambiente se conecta visualmente à sacada.",
+        "Imagens da sacada: churrasqueira embutida, balcão e bancos, em espaço estreito.",
+        "Anúncio: churrasqueira e cozinha completa.",
+        "Não há piscina ou outro equipamento de lazer descrito nos dados recebidos."
+      ],
+      "pontos_positivos": [
+        "Sala com sofá e televisão e sacada com churrasqueira criam opções de convivência dentro do apartamento.",
+        "A conexão visual entre sala e sacada facilita acompanhar a preparação do churrasco enquanto se permanece na área social."
+      ],
+      "pontos_negativos": [
+        "As imagens mostram um conjunto de assentos limitado na sala e poucos bancos no balcão; não confirmam lugares confortáveis para os oito se reunirem ou fazerem uma refeição simultaneamente.",
+        "A sacada parece estreita, oferecendo espaço externo de convivência mais complementar do que amplo."
+      ],
+      "justificativa": "Há uma combinação funcional de sala, televisão, mesa e churrasqueira para momentos juntos, mas a área social aparenta ser relativamente compacta para oito pessoas permanecerem reunidas por longos períodos. A mesa e o número total de assentos não são plenamente verificáveis nas imagens, por isso a avaliação considera apenas a limitação aparente, sem presumir que alguém ficará sem lugar.",
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Descrição integral: apartamento em excelente estado; texto complementar destaca reforma recente.",
+        "Imagens: pisos, paredes, mobiliário, banheiro e churrasqueira aparentam estar em bom estado, sem sinais evidentes de dano importante.",
+        "Comentário de hóspede: relata apartamento reformado e aponta limpeza como único ponto de melhoria."
+      ],
+      "pontos_positivos": [
+        "A aparência dos acabamentos e mobiliário é coerente com a informação de reforma recente.",
+        "O comentário de hóspede também descreve o apartamento como reformado."
+      ],
+      "pontos_negativos": [
+        "Um comentário de hóspede aponta limpeza como aspecto a melhorar."
+      ],
+      "justificativa": "As imagens sustentam boa conservação aparente e o relato confirma a impressão de reforma, mas há uma ressalva concreta sobre limpeza. Trata-se de uma amostra de apenas um comentário, que não demonstra problema recorrente; ainda assim, impede uma conclusão de higiene consistentemente excelente.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "Anúncio informa três dormitórios, capacidade para oito, uma vaga, churrasqueira e ar-condicionado em todos os quartos; as fotos são em geral coerentes com os espaços mostrados.",
+        "Há uma avaliação de cinco estrelas; o hóspede confirma reforma e bom ar-condicionado, mas menciona limpeza a melhorar.",
+        "Texto complementar: anfitrião hospeda há 11 meses, taxa de resposta de 20% e resposta em alguns dias ou mais.",
+        "Anúncio informa taxa de limpeza de R$ 350; a captura não esclarece se ela já está incluída no total exibido."
+      ],
+      "pontos_positivos": [
+        "As características visíveis de reforma, churrasqueira e quartos climatizados são compatíveis com elementos descritos no anúncio.",
+        "O único comentário disponível confirma aspectos do anúncio, incluindo a qualidade do ar-condicionado."
+      ],
+      "pontos_negativos": [
+        "A taxa de resposta de 20% e o prazo informado de alguns dias ou mais indicam risco concreto de demora para esclarecer dúvidas ou coordenar a hospedagem."
+      ],
+      "justificativa": "Há coerência entre boa parte do anúncio, as imagens e o comentário disponível, sem divergência de entrega comprovada. A resposta lenta informada é uma ressalva prática para tratar previamente de dúvidas importantes, como a disposição dos leitos, a água quente e a taxa de limpeza. O histórico curto limita a confiança, mas não é, por si só, evidência de falha de hospedagem.",
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true
+    }
+  },
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "A página apresenta oferta para 06/02/2027 a 09/02/2027, para oito hóspedes, e total de R$ 1.830, abaixo do teto de R$ 3.600.",
+      "O anúncio declara capacidade para oito hóspedes. Há uma vaga de garagem para o grupo que utilizará dois carros; isso requer solução para o segundo veículo, sem constituir por si só impedimento confirmado."
+    ],
+    "pendencias": [
+      "Confirmar se a taxa de limpeza de R$ 350 já está incluída no total exibido; a captura não discrimina a composição. Mesmo somada ao valor mostrado, ficaria abaixo do teto, mas o total final não está detalhado.",
+      "Confirmar a disposição dos lugares de dormir para oito hóspedes, pois a descrição informa três camas e as imagens mostram três camas de casal, sem esclarecer leitos adicionais.",
+      "Confirmar se há água quente e como estacionar o segundo carro."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": 1830,
+    "por_pessoa_brl": 228.75,
+    "origem": "texto_complementar",
+    "provisorio": true
+  },
+  "parecer": {
+    "resumo": "Apartamento reformado em Meia Praia, muito próximo da praia, com três dormitórios, ar-condicionado declarado nos quartos, cozinha completa e churrasqueira. A experiência parece conveniente para praia e refeições no imóvel, mas a configuração dos leitos para oito e alguns detalhes operacionais ainda precisam ser esclarecidos.",
+    "experiencia_esperada": "O grupo pode fazer deslocamentos frequentes à praia a pé e aproveitar a sala e a churrasqueira para convivência. A estrutura geral é promissora, embora a área social pareça compacta para permanência prolongada dos oito e a distribuição de assentos e camas não esteja completamente demonstrada. Será necessário levar roupa de cama e toalhas.",
+    "principais_pontos_positivos": [
+      "Praia declarada a aproximadamente 130 metros.",
+      "Três quartos e ar-condicionado declarado em todos, com relato favorável sobre a climatização.",
+      "Cozinha completa, churrasqueira, dois banheiros, Wi-Fi e máquina de lavar anunciados.",
+      "Sinais visuais e relato de reforma recente."
+    ],
+    "principais_pontos_negativos": [
+      "A disposição dos lugares de dormir para oito não está explicada.",
+      "Uma vaga declarada para dois carros e taxa de resposta do anfitrião informada como 20%.",
+      "Relato isolado aponta limpeza como aspecto a melhorar.",
+      "Não fornece roupa de cama nem toalhas."
+    ],
+    "diferenciais": [
+      "Proximidade da praia combinada com churrasqueira na sacada e sala integrada, permitindo alternar entre praia e convivência no apartamento."
+    ],
+    "divergencias": [
+      "Não há divergência material confirmada entre descrição e imagens; a disposição das camas anunciadas para acomodar oito permanece sem esclarecimento."
+    ],
+    "pendencias": [
+      "Confirmar a distribuição dos lugares de dormir, a disponibilidade de água quente e a solução para o segundo carro.",
+      "Verificar se a taxa de limpeza de R$ 350 está incluída no total capturado."
+    ]
+  },
+  "fluxo_avaliacao": "provisorio",
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

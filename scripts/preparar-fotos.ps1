@@ -8,7 +8,10 @@ Add-Type -AssemblyName System.Drawing
 
 $root = Split-Path -Parent $PSScriptRoot
 if ($Viagem -notmatch '^[a-z0-9]+(?:-[a-z0-9]+)*$') { throw "Identificador invalido: $Viagem." }
-$folders = @('publicas', 'privadas' | ForEach-Object { Join-Path $root "viagens/$_/$Viagem" } | Where-Object { Test-Path -LiteralPath (Join-Path $_ 'viagem.json') -PathType Leaf })
+$folders = foreach ($groupName in @('rogeriozona', 'familia', 'amigos-do-joao', 'mateus')) {
+    $candidate = Join-Path $root "viagens/$groupName/$Viagem"
+    if (Test-Path -LiteralPath (Join-Path $candidate 'viagem.json') -PathType Leaf) { $candidate }
+}
 if ($folders.Count -ne 1) { throw "Viagem inexistente ou duplicada: $Viagem." }
 $folder = $folders[0]
 $source = Join-Path $folder 'capturas'

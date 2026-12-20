@@ -1,0 +1,175 @@
+{
+  "airbnb_id": "46599048",
+  "titulo": "apartamento na avenida central.",
+  "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala de estar com sofás e TV",
+      "Cozinha com geladeira, micro-ondas, pia e armários",
+      "Sala de jantar com mesa e cadeiras",
+      "Varanda estreita"
+    ],
+    "observacoes": [
+      "As fotos mostram uma sala mobiliada com sofás e TV, uma cozinha equipada com armários e eletrodomésticos visíveis e uma mesa de jantar.",
+      "A varanda aparenta ser estreita, com espaço para plantas e poucas cadeiras; não parece funcionar como área de convivência para o grupo inteiro.",
+      "Não há dormitório ou camas identificáveis nas imagens. A sala de jantar mostra vários lugares, mas a capacidade para oito não fica confirmada.",
+      "Os ambientes fotografados parecem organizados e sem danos evidentes; isso indica conservação aparente, não garante a limpeza na próxima estadia."
+    ],
+    "limitacoes": [
+      "A última imagem está parcialmente encoberta por elementos da interface do celular; a varanda ainda é reconhecível, mas a vista e parte do ambiente não podem ser avaliadas.",
+      "A galeria não mostra dormitório, banheiro ou estacionamento, limitando a avaliação visual desses espaços."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [
+        "Destaques do anúncio e texto complementar: Praça Bruno Nitz a cerca de 2 minutos a pé e Praia Central a cerca de 10 minutos a pé.",
+        "Texto complementar: o imóvel fica no Centro de Balneário Camboriú."
+      ],
+      "pontos_positivos": [
+        "Praça central e praia a distâncias caminháveis declaradas, favorecendo idas e voltas à praia sem depender dos carros.",
+        "A localização central tende a facilitar passeios e acesso a serviços, embora não haja detalhes específicos sobre estabelecimentos próximos."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A caminhada declarada de cerca de 10 minutos até a Praia Central é conveniente para a rotina de praia, e a praça a dois minutos reforça o acesso a um ponto central. A captura não detalha mercados, trajetos ou condições do entorno, então a nota se apoia principalmente nas proximidades declaradas, sem presumir conveniência adicional.",
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Texto complementar: acomodação para 8 hóspedes, descrita como estúdio, com 1 cama e 1 banheiro.",
+        "Dados estruturados: capacidade máxima de 8 hóspedes e 1 cama total; não há distribuição de camas informada.",
+        "Imagens da galeria: mostram sala, cozinha, jantar e varanda, mas não mostram camas ou dormitório.",
+        "Anúncio: declara ar-condicionado, sem informar em quais ambientes ou a cobertura."
+      ],
+      "pontos_positivos": [
+        "A capacidade anunciada inclui os oito hóspedes."
+      ],
+      "pontos_negativos": [
+        "A configuração de sono é pouco clara: o anúncio informa estúdio e uma cama para oito hóspedes, sem discriminar os demais lugares para dormir."
+      ],
+      "justificativa": "Embora o anúncio aceite oito hóspedes, a informação de estúdio e uma cama, sem distribuição dos demais lugares, não permite concluir que o descanso do grupo esteja bem resolvido. As fotos também não esclarecem onde todos dormiriam. Isso torna a acomodação uma limitação relevante, sem base para afirmar que haja camas improvisadas ou desconforto térmico; a cobertura do ar-condicionado permanece desconhecida.",
+      "nota": 4,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Anúncio e comodidades estruturadas: cozinha, máquina de lavar e estacionamento gratuito no local.",
+        "Imagem da cozinha: mostra geladeira, micro-ondas, pia, armários e utensílios sobre a bancada.",
+        "Dados estruturados: 1 banheiro; água quente aparece como não inclusa nas comodidades.",
+        "Dados estruturados: quantidade e capacidade das vagas de estacionamento não informadas."
+      ],
+      "pontos_positivos": [
+        "A cozinha dispõe de geladeira, micro-ondas, pia e armários visíveis, além de máquina de lavar anunciada.",
+        "Há estacionamento gratuito anunciado no local."
+      ],
+      "pontos_negativos": [
+        "Um único banheiro atende os oito hóspedes, concentrando os banhos e a higiene em um só ambiente.",
+        "A água quente consta como não inclusa nas comodidades anunciadas."
+      ],
+      "justificativa": "A cozinha aparenta oferecer recursos básicos para preparar refeições, e a máquina de lavar ajuda na rotina. Para oito pessoas, um único banheiro exige uso sucessivo; no verão, a falta de água quente anunciada tem impacto moderado, mas ainda é uma limitação prática. O anúncio informa estacionamento gratuito, porém não quantas vagas oferece, então não é possível confirmar se atende os dois carros.",
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Imagens da galeria: sala de estar com sofás e TV, mesa de jantar com cadeiras e varanda estreita.",
+        "Anúncio: TV e Wi-Fi disponíveis.",
+        "Imagem da varanda: mostra espaço estreito, plantas e poucas cadeiras."
+      ],
+      "pontos_positivos": [
+        "Há sala de estar com sofás e TV, além de mesa de jantar, oferecendo alternativas simples para ficar no imóvel."
+      ],
+      "pontos_negativos": [
+        "A varanda aparenta ter espaço limitado e não oferece uma área externa de convivência para os oito."
+      ],
+      "justificativa": "A sala e a mesa de jantar permitem convivência básica, com a TV como opção para períodos de descanso. A varanda é estreita e não amplia significativamente o espaço de reunião. As imagens não permitem confirmar que os lugares à mesa ou os assentos da sala acomodem os oito juntos com conforto; essa incerteza limita a conclusão, sem presumir que alguém ficará sem lugar.",
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Imagens da galeria: móveis, armários e revestimentos visíveis parecem íntegros e organizados, sem danos evidentes.",
+        "Anúncio: não há comentários de hóspedes; o texto complementar informa que o imóvel ainda não tem avaliações."
+      ],
+      "pontos_positivos": [
+        "Os ambientes fotografados aparentam estar organizados e sem sinais evidentes de desgaste grave."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "As imagens disponíveis sustentam uma impressão de conservação aparente satisfatória, sem sinais claros de danos ou manutenção inadequada. Como não há avaliações nem imagens do banheiro e dos espaços de dormir, a limpeza efetiva e as condições desses ambientes não podem ser corroboradas.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "Texto complementar: anúncio ainda sem avaliações.",
+        "Texto complementar: anfitrião hospeda há 6 anos, com taxa de resposta de 50% e resposta em até um dia.",
+        "Anúncio e imagens: cozinha, sala, TV, Wi-Fi e varanda mostrados ou declarados são compatíveis com as comodidades anunciadas.",
+        "Texto complementar e dados estruturados: reserva restrita a hóspedes experientes na captura; anúncio ainda não está disponível para todos os hóspedes.",
+        "Dados estruturados: anúncio aceita até 8 hóspedes, mas descreve estúdio e 1 cama, sem detalhar os demais lugares para dormir."
+      ],
+      "pontos_positivos": [
+        "Os ambientes e recursos visíveis são, em geral, coerentes com as comodidades descritas."
+      ],
+      "pontos_negativos": [
+        "A taxa de resposta informada é de 50%, embora o prazo indicado seja de até um dia.",
+        "A configuração de camas não está suficientemente detalhada para confrontar a capacidade anunciada de oito hóspedes."
+      ],
+      "justificativa": "Não há avaliações de hóspedes que corroborem a entrega, portanto a base histórica é limitada, mas isso por si só não demonstra falha. A apresentação dos ambientes é compatível com parte do anúncio; a principal ressalva de transparência é não explicar como se distribuem os lugares para dormir para oito pessoas. A taxa de resposta de 50% merece registro, sem evidência de uma falha concreta de comunicação.",
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true
+    }
+  },
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "A capacidade anunciada é de até 8 hóspedes e a consulta corresponde a 06/02/2027 a 09/02/2027, por 3 noites.",
+      "O preço total para as datas e os oito hóspedes não foi capturado; não é possível confirmar o limite de R$ 3.600.",
+      "A captura informa que a reserva é restrita a hóspedes experientes e que o anúncio ainda não está disponível para todos os hóspedes."
+    ],
+    "pendencias": [
+      "Confirmar disponibilidade e se a restrição de reserva permite a contratação pelo grupo.",
+      "Confirmar o total da estadia, incluindo taxas obrigatórias.",
+      "Confirmar quantas vagas de estacionamento estão disponíveis para os dois carros."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": null,
+    "por_pessoa_brl": null,
+    "origem": "desconhecido",
+    "provisorio": true
+  },
+  "parecer": {
+    "resumo": "Apartamento central com acesso caminhável declarado à Praia Central, mas com informações insuficientes sobre a acomodação para dormir e algumas limitações para a rotina coletiva de oito pessoas.",
+    "experiencia_esperada": "A proximidade da praia e da praça favorece os passeios a pé. No imóvel, há cozinha básica, sala com sofás e TV e mesa de jantar, mas a configuração de sono não está esclarecida e a convivência simultânea dos oito não fica demonstrada pelas imagens. Um banheiro atende todo o grupo, e a quantidade de vagas também precisa ser confirmada.",
+    "principais_pontos_positivos": [
+      "Praia Central declarada a cerca de 10 minutos a pé e Praça Bruno Nitz a cerca de 2 minutos.",
+      "Cozinha com equipamentos visíveis, máquina de lavar anunciada, Wi-Fi e estacionamento gratuito anunciado."
+    ],
+    "principais_pontos_negativos": [
+      "O anúncio informa estúdio e uma cama para oito hóspedes, sem explicar os demais lugares para dormir.",
+      "Há apenas um banheiro, e a água quente consta como não inclusa nas comodidades.",
+      "A varanda é estreita e a galeria não confirma assentos para os oito reunidos."
+    ],
+    "diferenciais": [
+      "Acesso caminhável declarado à praia e a um ponto central da cidade.",
+      "Máquina de lavar disponível para apoiar a rotina da estadia."
+    ],
+    "divergencias": [
+      "A capacidade anunciada de oito hóspedes não vem acompanhada de uma distribuição dos lugares para dormir; o anúncio informa estúdio e uma cama."
+    ],
+    "pendencias": [
+      "Confirmar disponibilidade e elegibilidade diante da restrição a hóspedes experientes.",
+      "Confirmar preço total com taxas, quantidade de vagas e configuração completa dos lugares para dormir."
+    ]
+  },
+  "fluxo_avaliacao": "provisorio",
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

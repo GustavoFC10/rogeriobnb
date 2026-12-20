@@ -2,18 +2,19 @@ import { copyFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from
 import { join } from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { parseEnv } from 'node:util';
-import { discoverTrips, validTripId } from './viagens.mjs';
+import { accessGroups, discoverTrips, validTripId } from './viagens.mjs';
 
 const [action, id, ...args] = process.argv.slice(2);
 const trips = discoverTrips();
 
 function createTrip() {
-  const [visibility, ...nameParts] = args;
+  const [groupId, ...nameParts] = args;
   const name = nameParts.join(' ').trim();
-  if (!validTripId(id) || !['publica', 'privada'].includes(visibility) || !name) {
-    throw new Error('Uso: npm run viagem -- nova <id> <publica|privada> "Nome da viagem"');
+  const group = accessGroups.find(({ id: key }) => key === groupId);
+  if (!validTripId(id) || !group || !name) {
+    throw new Error(`Uso: npm run viagem -- nova <id> <${accessGroups.map(({ id: key }) => key).join('|')}> "Nome da viagem"`);
   }
-  const folder = join('viagens', `${visibility}s`, id);
+  const folder = join('viagens', group.id, id);
   if (trips.has(id) || existsSync(folder)) throw new Error(`Viagem já existe: ${id}`);
   mkdirSync(folder, { recursive: true });
   const config = { nome: name, local: null, checkin: null, checkout: null, hospedes: null, teto_total_brl: null, metodologia: '1.0.0', classificador: false, requisitosPorFaixa: {}, casosEspeciais: {} };

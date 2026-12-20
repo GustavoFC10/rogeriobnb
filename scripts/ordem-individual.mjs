@@ -19,7 +19,7 @@ export function orderAnalysis(folder, listings, metadata) {
 
 // Atualização isolada, preservando integralmente os pareceres e notas publicados.
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const folder = fileURLToPath(new URL('../viagens/publicas/carnaval-2027/', import.meta.url));
+  const folder = fileURLToPath(new URL('../viagens/rogeriozona/carnaval-2027/', import.meta.url));
   const file = join(folder, 'site', 'catalogo.json');
   const data = JSON.parse(readFileSync(file, 'utf8'));
   const analysis = orderAnalysis(folder, data.listings, data.metadata);

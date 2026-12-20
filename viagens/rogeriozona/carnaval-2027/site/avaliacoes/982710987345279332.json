@@ -1,0 +1,141 @@
+{
+  "airbnb_id": "982710987345279332",
+  "titulo": "Stay tuned",
+  "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Cozinha",
+      "Pátio e área coberta de convivência",
+      "Área de jantar com churrasqueira",
+      "Fachada e espaço de estacionamento"
+    ],
+    "observacoes": [
+      "A cozinha mostra geladeira, micro-ondas, forno, fogão e bancada com pia, oferecendo recursos visíveis para preparar refeições; os utensílios e a capacidade de armazenamento não são verificáveis pelas imagens.",
+      "A área coberta de jantar parece integrar mesa, bancos e cadeiras a uma churrasqueira de alvenaria, permitindo refeições e convivência abrigadas.",
+      "O pátio tem área pavimentada coberta e setor de brita; há um carro visível e espaço aparente para estacionar, mas a capacidade para os dois carros não fica confirmada.",
+      "A fachada e os ambientes mostrados parecem organizados, sem danos evidentes nas superfícies visíveis."
+    ],
+    "limitacoes": [
+      "A galeria contém somente sete imagens, concentradas na cozinha, pátio, área de jantar e fachada; não mostra quartos, camas ou banheiros.",
+      "Não é possível confirmar por imagens a quantidade de lugares à mesa, a capacidade total da garagem, o estado de limpeza na chegada nem itens de cozinha não visíveis."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [],
+      "pontos_positivos": [],
+      "pontos_negativos": [],
+      "justificativa": "Não foram fornecidos cidade, bairro, distância da praia, serviços próximos ou condições de acesso. Sem base para avaliar a conveniência dos deslocamentos para o grupo.",
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true
+    },
+    "acomodacao_descanso": {
+      "evidencias": [],
+      "pontos_positivos": [],
+      "pontos_negativos": [],
+      "justificativa": "A capacidade permitida, os quartos, a distribuição das camas e as condições de ventilação e descanso não foram capturados. As imagens não mostram os dormitórios, portanto não há base mínima para julgar a acomodação dos oito hóspedes.",
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Imagens da galeria: cozinha com geladeira, micro-ondas, forno, fogão, pia e bancada.",
+        "Imagens da galeria: espaço externo de brita e área coberta onde há um carro; a capacidade para dois carros não está confirmada.",
+        "O JSON não informa quantidade de banheiros, chuveiros, utensílios de cozinha, internet ou regras de estacionamento."
+      ],
+      "pontos_positivos": [
+        "A cozinha apresenta os principais equipamentos visíveis para o preparo cotidiano de refeições.",
+        "O espaço externo aparenta oferecer estacionamento no imóvel."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A cozinha parece funcional para preparar refeições para oito, com eletrodomésticos básicos e bancada. O estacionamento aparenta ter espaço, mas não é possível confirmar que acomoda os dois carros. Banheiros e recursos de apoio não foram documentados; a nota se apoia na evidência visual parcial da cozinha, sem presumir falhas nos itens desconhecidos.",
+      "nota": 6,
+      "confianca": "baixo",
+      "provisorio": true
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Imagens da galeria: área de jantar coberta com mesa, banco e cadeiras, contígua à área com churrasqueira de alvenaria.",
+        "Imagens da galeria: pátio coberto com assento tipo banco/sofá e área externa de brita.",
+        "A capacidade total de assentos não é informada nem confirmável nas imagens."
+      ],
+      "pontos_positivos": [
+        "A área coberta reúne mesa de jantar e churrasqueira, favorecendo refeições e convivência protegidas do sol ou de chuva leve.",
+        "O pátio oferece um segundo espaço externo com assento, complementando a área de jantar."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "As áreas cobertas e a churrasqueira dão ao grupo opções concretas para permanecer e conversar no imóvel, além de uma área de jantar visualmente distinta do pátio. As imagens não permitem confirmar lugares confortáveis para os oito ao mesmo tempo nem mostram uma alternativa interna ampla para períodos de chuva; essas lacunas limitam a confiança, mas não demonstram prejuízo por si só.",
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Imagens da galeria: cozinha, revestimentos, armários, pátio e área de jantar aparentam estar organizados e sem danos evidentes nas partes visíveis.",
+        "Não foram fornecidos comentários de hóspedes sobre limpeza, manutenção ou roupa de cama."
+      ],
+      "pontos_positivos": [
+        "Os ambientes fotografados apresentam aspecto visualmente organizado e sem sinais evidentes de deterioração relevante."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "As superfícies e os móveis visíveis parecem em condição satisfatória, sem problemas aparentes que justifiquem ressalva de conservação. As fotos não permitem confirmar a limpeza na estadia nem avaliar os dormitórios e banheiros; a conclusão é restrita às áreas mostradas.",
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "O texto complementar informa indisponibilidade temporária do Airbnb, com erro 503; a captura também registra resposta HTTP 429 e status parcial.",
+        "O anúncio capturado contém apenas o título “Stay tuned”; descrição integral, regras, avaliações e informações do anfitrião não foram obtidas."
+      ],
+      "pontos_positivos": [],
+      "pontos_negativos": [],
+      "justificativa": "A indisponibilidade da página explica a captura incompleta e não demonstra falha do anfitrião ou divergência de entrega. Sem descrição, regras, avaliações ou dados de atendimento, não há base suficiente para avaliar a confiabilidade da hospedagem.",
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true
+    }
+  },
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "A captura não confirma disponibilidade para 06/02/2027 a 09/02/2027, capacidade permitida para oito hóspedes nem preço total e taxas; não há impedimento confirmado, mas as condições essenciais ainda não podem ser verificadas."
+    ],
+    "pendencias": [
+      "Confirmar disponibilidade e preço final para oito hóspedes e três noites, incluindo taxas obrigatórias, e verificar se o total não excede R$ 3.600.",
+      "Confirmar capacidade máxima, distribuição dos lugares para dormir e quantidade de banheiros.",
+      "Confirmar localização e distância da praia e de serviços.",
+      "Confirmar se há vagas para os dois carros e as condições de estacionamento."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": null,
+    "por_pessoa_brl": null,
+    "origem": "desconhecido",
+    "provisorio": true
+  },
+  "parecer": {
+    "resumo": "A captura parcial permite observar uma cozinha aparentemente equipada e áreas externas cobertas com espaço de jantar e churrasqueira, mas não fornece os dados essenciais para confirmar a adequação integral da estadia de oito pessoas.",
+    "experiencia_esperada": "Se os demais ambientes e condições corresponderem ao necessário, as áreas visíveis podem apoiar refeições e convivência no imóvel. A experiência de dormir, tomar banho, acessar a praia e estacionar os dois carros permanece sem confirmação.",
+    "principais_pontos_positivos": [
+      "Cozinha com os principais eletrodomésticos visíveis para preparar refeições.",
+      "Área coberta de jantar com churrasqueira e espaço externo complementar."
+    ],
+    "principais_pontos_negativos": [],
+    "diferenciais": [
+      "A combinação visual de área coberta para refeições e churrasqueira com um pátio separado oferece mais de um espaço externo de permanência."
+    ],
+    "divergencias": [
+      "A página estava indisponível durante a captura; não há divergência do anúncio confirmada."
+    ],
+    "pendencias": [
+      "Confirmar preço, disponibilidade e capacidade para as datas e o grupo.",
+      "Obter informações sobre quartos, camas, banheiros, localização, regras e estacionamento para dois carros."
+    ]
+  },
+  "fluxo_avaliacao": "provisorio",
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

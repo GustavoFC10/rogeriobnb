@@ -1,0 +1,167 @@
+{
+  "airbnb_id": "45887059",
+  "titulo": "Airbnb: aluguéis por temporada, cabanas, casas de praia, acomodações e experiências únicas",
+  "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Fachada, pátio e acesso da casa",
+      "Três quartos, incluindo dois identificados como demi-suíte",
+      "Banheiros",
+      "Sala de estar integrada à área de jantar",
+      "Cozinha",
+      "Lavanderia",
+      "Área externa coberta com churrasqueira e mesa",
+      "Mapa da região de Bombinhas"
+    ],
+    "observacoes": [
+      "As imagens mostram casa térrea com pátio e área de estacionamento junto ao acesso; o portão e a disposição do espaço não permitem confirmar quantos carros cabem simultaneamente.",
+      "Os quartos têm camas e mobiliário de apoio; um deles mostra beliche e camas adicionais. Há ar-condicionado visível em alguns quartos e cortinas nas janelas, mas não é possível confirmar a cobertura da climatização em todos os dormitórios.",
+      "A sala tem sofás e se conecta visualmente à área de jantar. A cozinha apresenta bancada, fogão e refrigerador; a área coberta externa reúne churrasqueira, pia e mesa, oferecendo alternativa protegida para refeições e convivência.",
+      "A mesa interna aparenta ter cerca de seis cadeiras; na área coberta externa também há assentos para refeições. As fotos não confirmam oito lugares à mesa em um único espaço.",
+      "O mapa exibido na galeria identifica Bombinhas e posiciona o imóvel a poucas quadras visuais da faixa costeira, sem fornecer distância ou tempo de caminhada."
+    ],
+    "limitacoes": [
+      "A galeria não informa dimensões dos ambientes, capacidade exata dos quartos ou distribuição completa das camas.",
+      "Não é possível confirmar pelas imagens a quantidade de vagas, se o estacionamento é coberto nem a manobra simultânea de dois carros.",
+      "A localização no mapa é uma indicação visual; não há endereço validado, distância declarada à praia ou informação sobre serviços próximos.",
+      "As fotos mostram aparência e arranjo, mas não comprovam a limpeza na data da estadia nem o funcionamento dos equipamentos."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [
+        "Imagem do mapa da galeria identifica Bombinhas-SC e mostra o ponto do imóvel próximo à faixa costeira, sem escala ou distância declarada.",
+        "Comodidades anunciadas incluem acesso compartilhado a uma praia próxima.",
+        "JSON não contém bairro verificado, distância/tempo até a praia, serviços próximos ou condições de acesso."
+      ],
+      "pontos_positivos": [
+        "Indicação visual de localização próxima ao litoral e acesso a uma praia próxima anunciado."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "O mapa e o acesso compartilhado anunciado favorecem a rotina de praia, e o uso de dois carros parece mais pertinente aos passeios do que necessariamente ao acesso costeiro. Sem distância, trajeto ou dados sobre mercados e serviços, a conveniência do conjunto não pode ser confirmada além dessa indicação visual.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Galeria: três quartos identificados; as imagens mostram camas em todos, com beliche e camas adicionais em um deles.",
+        "Galeria: cortinas nos quartos e ambiente de aparência simples, com camas e espaços de circulação visíveis.",
+        "Comodidades anunciadas incluem ar-condicionado, ventilador de teto e cortinas blackout; fotos mostram unidades de ar-condicionado em alguns quartos.",
+        "Capacidade máxima e distribuição declarada das camas não foram capturadas."
+      ],
+      "pontos_positivos": [
+        "Há vários quartos separados e camas visíveis, sem evidência de que a sala precise ser convertida em dormitório.",
+        "Cortinas e climatização anunciadas podem apoiar o descanso no verão."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A galeria sugere uma distribuição funcional em quartos separados, com camas e beliche, além de recursos de escurecimento e climatização. Não há base para confirmar que a capacidade e a configuração acomodam confortavelmente os oito, nem que todos os dormitórios dispõem de ar-condicionado; como não há evidência de desconforto, essas lacunas limitam a certeza, não demonstram um prejuízo concreto.",
+      "nota": 6.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Comodidades anunciadas: cozinha, refrigerador, micro-ondas, fogão a gás, forno, liquidificador, utensílios, pratos e talheres, mesa de jantar, água quente e máquina de lavar.",
+        "Galeria: cozinha com bancada, fogão e refrigerador; área de lavanderia com máquina de lavar.",
+        "Galeria: banheiros com chuveiro e vaso sanitário; a sequência identifica quartos demi-suíte e banheiro comum, embora a contagem total não esteja declarada.",
+        "Comodidades anunciadas incluem estacionamento gratuito no local e estacionamento gratuito na rua; número e capacidade de vagas não informados."
+      ],
+      "pontos_positivos": [
+        "A cozinha parece equipada para preparar refeições, com fogão, refrigerador, bancada e utensílios anunciados.",
+        "A água quente e os banheiros mostrados apoiam a rotina de higiene do grupo.",
+        "Há estacionamento no local anunciado e alternativa de estacionamento gratuito na rua."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "Os equipamentos declarados e a organização visível da cozinha dão suporte ao preparo de refeições para oito, e os banheiros aparentam oferecer estrutura usual para a rotina. O estacionamento tem alternativas anunciadas, mas não se conhece o número de vagas nem se o acesso acomoda os dois carros; isso permanece pendente, sem evidência visual suficiente para caracterizar impedimento.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Galeria: sala com sofás e área de jantar contígua, em ambiente visualmente integrado.",
+        "Galeria: área externa coberta com churrasqueira, pia e mesa com cadeiras.",
+        "Comodidades anunciadas incluem pátio/varanda privativa, quintal, rede, área de jantar externa, TV e jogos de tabuleiro.",
+        "A capacidade total de assentos para oito não está especificada; as fotos mostram mesas com menos de oito cadeiras aparentes."
+      ],
+      "pontos_positivos": [
+        "A sala e a área externa coberta oferecem espaços distintos para conversar e descansar.",
+        "Churrasqueira e pia na área coberta favorecem refeições e permanência em grupo mesmo sem depender do tempo aberto.",
+        "TV, jogos de tabuleiro e rede são alternativas de lazer anunciadas."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A combinação de sala com sofás e área coberta com churrasqueira cria alternativas úteis para passar tempo juntos, conversar e fazer refeições. A mesa mostrada não comprova oito lugares simultâneos, mas os espaços sociais se complementam e não há evidência de que essa incerteza impeça a convivência normal do grupo.",
+      "nota": 7.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Galeria: paredes, pisos, mobiliário, cozinha e banheiros aparentam estar em condição funcional e sem sinais evidentes de dano importante nas imagens recebidas.",
+        "Não há comentários de hóspedes nem resumo de avaliações capturados para corroborar limpeza ou manutenção."
+      ],
+      "pontos_positivos": [
+        "As imagens mostram ambientes organizados e sem sinais visuais evidentes de deterioração grave."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A aparência das superfícies, móveis e instalações é compatível com conservação satisfatória, embora simples. As imagens não permitem avaliar higiene entre estadias, e a ausência de comentários capturados não é evidência de problema; por isso, a conclusão se limita ao estado aparente.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "A galeria apresenta diferentes ambientes e mostra churrasqueira, cozinha, quartos e áreas externas coerentes com comodidades anunciadas.",
+        "O texto integral do anúncio, as regras completas, dados do anfitrião e comentários de hóspedes não foram capturados.",
+        "Não há evidência recebida sobre cumprimento de reservas, comunicação ou resolução de problemas."
+      ],
+      "pontos_positivos": [],
+      "pontos_negativos": [],
+      "justificativa": "As imagens são compatíveis com parte das comodidades listadas, mas faltam descrição integral, regras e relatos que permitam avaliar transparência, atendimento e histórico de entrega. A base é insuficiente para atribuir uma nota fundamentada; isso não constitui evidência de falha.",
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true
+    }
+  },
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "O anúncio foi consultado para oito hóspedes e três noites nas datas informadas, mas a captura não confirma disponibilidade nem capacidade máxima permitida.",
+      "Não há preço total capturado para 06/02/2027 a 09/02/2027; portanto, não é possível verificar o teto de R$ 3.600 nem incluir taxas obrigatórias."
+    ],
+    "pendencias": [
+      "Confirmar disponibilidade para as datas e ocupação de oito pessoas.",
+      "Confirmar o preço total com taxas obrigatórias para o período.",
+      "Confirmar a capacidade e as condições do estacionamento para dois carros."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": null,
+    "por_pessoa_brl": null,
+    "origem": "desconhecido",
+    "provisorio": true
+  },
+  "parecer": {
+    "resumo": "Casa térrea com três quartos, cozinha equipada e espaços de convivência internos e externos que parecem adequados para uma estadia com bastante permanência no imóvel. A proximidade costeira é sugerida pelo mapa e pelo acesso à praia anunciado, mas capacidade para oito, disponibilidade e preço não foram confirmados.",
+    "experiencia_esperada": "A galeria sugere uma estadia prática para cozinhar e alternar entre a sala e a área externa coberta com churrasqueira. Os quartos aparentam oferecer camas separadas da área social, com climatização anunciada, mas a configuração completa para oito não está documentada. O endereço indicado visualmente fica perto da costa, sem informação suficiente sobre deslocamentos a serviços.",
+    "principais_pontos_positivos": [
+      "Cozinha com equipamentos e utensílios anunciados para preparar refeições.",
+      "Sala e área externa coberta com churrasqueira oferecem alternativas para convivência.",
+      "Quartos separados e recursos de climatização e escurecimento anunciados."
+    ],
+    "principais_pontos_negativos": [],
+    "diferenciais": [
+      "Área externa coberta reúne churrasqueira, pia e mesa, ampliando as opções de permanência e refeições em grupo."
+    ],
+    "divergencias": [],
+    "pendencias": [
+      "Confirmar disponibilidade, capacidade permitida para oito hóspedes e preço total com taxas.",
+      "Confirmar distribuição das camas, cobertura da climatização e número de vagas para os dois carros.",
+      "A localização e a proximidade da praia se apoiam em mapa e comodidade anunciada, sem distância ou trajeto declarado."
+    ]
+  },
+  "fluxo_avaliacao": "provisorio",
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

@@ -23,7 +23,7 @@ function Brand({ to, mobile }) {
 export function Layout() {
   const { pathname, search, state } = useLocation();
   const { tripId, id } = useParams();
-  const { trips, loading } = useTripAccess();
+  const { trips, loading, profile } = useTripAccess();
   const trip = trips.find(({ id: key }) => key === tripId);
   const navigate = useNavigate();
   const navigationType = useNavigationType();
@@ -49,6 +49,7 @@ export function Layout() {
     window.scrollTo(0, 0);
   }, [id, navigationType, pathname, search, state?.from, state?.returnToListing]);
 
+  if (!profile) return <Navigate to="/" replace />;
   if (!trip) return loading ? <main className="main"><p role="status">Carregando viagens…</p></main> : <Navigate to="/" replace />;
 
   function switchTrip(event) {

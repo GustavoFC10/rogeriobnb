@@ -1,0 +1,141 @@
+{
+  "airbnb_id": "1818866217540241680",
+  "titulo": "Stay tuned",
+  "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Exterior e entrada",
+      "Cozinha",
+      "Áreas de jantar",
+      "Sala de estar",
+      "Banheiro",
+      "Área de churrasqueira"
+    ],
+    "observacoes": [
+      "A cozinha aparece com bancada ampla, geladeira, forno, micro-ondas e fogão, além de área de apoio; é visualmente apta a apoiar o preparo de refeições para o grupo.",
+      "Há imagens de uma sala com sofá e televisão, uma mesa de jantar com cadeiras e outra área coberta com mesa e bancos, oferecendo alternativas para refeições e convivência.",
+      "A área de churrasqueira parece protegida por cobertura. O banheiro mostrado tem box e louças completos.",
+      "Revestimentos, paredes e fachada aparentam estar bem conservados nas imagens."
+    ],
+    "limitacoes": [
+      "A captura do anúncio informa erro temporário e não fornece descrição, localização, capacidade, regras, preço, disponibilidade nem comentários.",
+      "Não foram mostrados dormitórios nem camas; as imagens não permitem confirmar a acomodação para oito pessoas.",
+      "As fotos não esclarecem o número total de banheiros, lugares de assento, vagas de estacionamento ou se as áreas exibidas são de uso exclusivo."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [],
+      "pontos_positivos": [],
+      "pontos_negativos": [],
+      "justificativa": "Não há cidade, bairro, distância da praia, serviços próximos ou informações de acesso. Sem evidência sobre o entorno, não é possível avaliar a conveniência para a rotina de praia e passeios.",
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Imagens da galeria mostram a sala com um sofá, mas não mostram dormitórios ou camas."
+      ],
+      "pontos_positivos": [],
+      "pontos_negativos": [],
+      "justificativa": "As imagens permitem identificar um sofá na sala, mas não informam se ele é usado para dormir nem mostram a distribuição de camas, a privacidade dos quartos ou a capacidade anunciada. Não há base para julgar o descanso dos oito hóspedes.",
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Imagens da galeria mostram cozinha com bancada de trabalho, geladeira, fogão, forno e micro-ondas.",
+        "Uma imagem da galeria mostra um banheiro completo, com box, vaso sanitário e pia."
+      ],
+      "pontos_positivos": [
+        "A cozinha aparenta oferecer equipamentos e superfície de apoio úteis para preparar refeições para o grupo."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "A cozinha parece bem equipada e tem bancada de trabalho, o que favorece o preparo de refeições. Um banheiro completo é visível, mas não há informação sobre a quantidade total, chuveiros, água quente ou abastecimento; também não há dados de estacionamento e internet. A nota considera o que é observável, sem presumir que o banheiro mostrado seja o único.",
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Imagens da galeria mostram sala com sofá e televisão.",
+        "Imagens da galeria mostram uma mesa de jantar com cadeiras e outra área coberta com mesa e bancos.",
+        "Uma imagem da galeria mostra churrasqueira em área aparentemente coberta."
+      ],
+      "pontos_positivos": [
+        "A presença de sala, mais de um espaço de refeições e churrasqueira oferece opções para permanecer e conviver no imóvel."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "As imagens sugerem uma combinação útil de sala, áreas de refeição e churrasqueira coberta, com alternativas para conversar e passar tempo no imóvel. Não é possível confirmar a capacidade dos assentos para oito nem as condições de uso ou exclusividade dos espaços; essa incerteza limita a avaliação, mas não demonstra insuficiência.",
+      "nota": 6.5,
+      "confianca": "baixo",
+      "provisorio": true
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Nas imagens da galeria, fachada, paredes, pisos e revestimentos aparentam estar íntegros.",
+        "Cozinha e banheiro aparecem visualmente organizados e sem sinais evidentes de dano ou sujeira nas áreas fotografadas."
+      ],
+      "pontos_positivos": [
+        "O estado aparente dos acabamentos e dos ambientes fotografados é satisfatório."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "As áreas mostradas parecem cuidadas, sem sinais visíveis de desgaste importante, infiltração ou falta de manutenção. As fotografias não comprovam a limpeza na estadia nem cobrem todos os ambientes, e não há comentários de hóspedes para corroborar higiene ou manutenção.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "A captura da página registra erro temporário e disponibiliza apenas o título e imagens da galeria.",
+        "Não foram capturados descrição integral, regras, avaliações, dados do anfitrião, disponibilidade ou preço."
+      ],
+      "pontos_positivos": [],
+      "pontos_negativos": [],
+      "justificativa": "As imagens permitem reconhecer alguns ambientes, mas a captura não oferece informações suficientes para avaliar transparência, atendimento ou cumprimento do anunciado. O erro registrado é uma limitação da coleta e não evidencia falha da hospedagem. Sem base mínima sobre a entrega e o anfitrião, a nota fica indeterminada.",
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true
+    }
+  },
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "A capacidade permitida para oito hóspedes, a disponibilidade entre 06/02/2027 e 09/02/2027 e o total para a estadia não foram verificados."
+    ],
+    "pendencias": [
+      "Confirmar capacidade para oito hóspedes e disponibilidade nas datas.",
+      "Confirmar preço total, incluindo taxas obrigatórias, e se fica dentro do teto de R$ 3.600.",
+      "Confirmar endereço ou região, condições de estacionamento para os dois carros, número de banheiros e distribuição dos lugares para dormir."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": null,
+    "por_pessoa_brl": null,
+    "origem": "desconhecido",
+    "provisorio": true
+  },
+  "parecer": {
+    "resumo": "A galeria mostra ambientes sociais e uma cozinha aparentemente bem equipada, mas a captura não contém dados essenciais para confirmar a adequação do imóvel ao grupo de oito pessoas.",
+    "experiencia_esperada": "Se os espaços e equipamentos forem representativos do imóvel ofertado, há potencial para cozinhar e permanecer no local com opções de sala, refeições e churrasqueira. Ainda não há base para antecipar o descanso, a logística de banhos, o acesso à praia ou a viabilidade da reserva.",
+    "principais_pontos_positivos": [
+      "Cozinha visualmente equipada e com bancada de apoio.",
+      "Sala, áreas de refeição e churrasqueira coberta visíveis na galeria.",
+      "Boa conservação aparente dos ambientes fotografados."
+    ],
+    "principais_pontos_negativos": [],
+    "diferenciais": [
+      "A galeria mostra áreas de refeição distintas e churrasqueira coberta, que podem diversificar a convivência no imóvel."
+    ],
+    "divergencias": [],
+    "pendencias": [
+      "Confirmar capacidade e acomodação para oito, localização, regras de uso, banheiros e estacionamento.",
+      "Confirmar preço total e disponibilidade para as datas solicitadas."
+    ]
+  },
+  "fluxo_avaliacao": "provisorio",
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

@@ -1,0 +1,155 @@
+{
+  "airbnb_id": "1609657710320999235",
+  "titulo": "Stay tuned",
+  "casos_especiais": [],
+  "analise_visual": {
+    "galeria_analisada": true,
+    "ambientes_identificados": [
+      "Sala integrada à área de jantar",
+      "Cozinha",
+      "Três quartos",
+      "Dois banheiros"
+    ],
+    "observacoes": [
+      "As fotos mostram sala e jantar no mesmo ambiente, com sofá e mesa de quatro cadeiras visíveis; o espaço parece permitir conversa e circulação entre as áreas, mas a quantidade total de assentos não é confirmada.",
+      "A cozinha mostra geladeira, micro-ondas e uma bancada com armários; outros equipamentos e utensílios não podem ser verificados nas imagens disponíveis.",
+      "Os quartos fotografados têm camas e armários; em um deles aparecem duas camas. A configuração completa e a capacidade de acomodação para oito não estão informadas.",
+      "As imagens mostram dois banheiros com chuveiro e box.",
+      "Os ambientes fotografados aparentam estar organizados e com acabamentos em bom estado."
+    ],
+    "limitacoes": [
+      "A galeria não informa localização, capacidade máxima, distribuição completa das camas, equipamentos integrais da cozinha ou número total de assentos.",
+      "A captura do anúncio foi parcial e não trouxe descrição, comodidades estruturadas, regras, avaliações, preço ou disponibilidade."
+    ]
+  },
+  "criterios": {
+    "localizacao_entorno": {
+      "evidencias": [],
+      "pontos_positivos": [],
+      "pontos_negativos": [],
+      "justificativa": "Não há cidade, bairro, distância da praia, serviços próximos ou informações de acesso. Sem dados sobre o entorno, não é possível avaliar a conveniência para a rotina de praia e passeios.",
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true
+    },
+    "acomodacao_descanso": {
+      "evidencias": [
+        "Imagens da galeria mostram três quartos, com camas fotografadas nos ambientes.",
+        "Em uma das imagens de quarto aparecem duas camas; as demais mostram uma cama cada.",
+        "Não há informação capturada sobre capacidade máxima ou distribuição completa dos lugares para dormir."
+      ],
+      "pontos_positivos": [
+        "Há quartos separados e camas visíveis, sem evidência de que a sala precise ser convertida em dormitório."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "As imagens sugerem dormitórios separados e pelo menos quatro camas visíveis, mas não permitem confirmar o tamanho delas nem se a configuração acomoda confortavelmente oito pessoas. A nota é provisória e de baixa confiança por faltar a informação central de capacidade e distribuição completa; a incerteza não é tratada como prova de inadequação.",
+      "nota": 5.5,
+      "confianca": "baixo",
+      "provisorio": true
+    },
+    "infraestrutura_praticidade": {
+      "evidencias": [
+        "Imagens da galeria mostram dois banheiros equipados com vaso, lavatório e chuveiro.",
+        "Imagem da cozinha mostra geladeira, micro-ondas, bancada e armários; o restante dos equipamentos e utensílios não está confirmado.",
+        "Não há informação capturada sobre estacionamento, água quente ou internet."
+      ],
+      "pontos_positivos": [
+        "Dois banheiros oferecem mais flexibilidade para a rotina de higiene de oito pessoas do que um único banheiro.",
+        "Geladeira, micro-ondas, bancada e armários visíveis fornecem uma base de apoio para refeições e armazenamento."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "Os dois banheiros visíveis favorecem o uso sucessivo do grupo, e a cozinha tem elementos básicos de armazenamento e apoio. Como não há descrição integral nem imagens suficientes para confirmar fogão, utensílios e demais recursos de preparo, a nota reflete apenas a infraestrutura observável, sem presumir que itens não fotografados estejam ausentes.",
+      "nota": 6,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "convivencia_lazer": {
+      "evidencias": [
+        "Imagens da galeria mostram sala e área de jantar integradas, com sofá e mesa cercada por quatro cadeiras visíveis.",
+        "Uma vista do ambiente mostra televisão instalada na parede e circulação entre sala, jantar e cozinha.",
+        "Não há imagens ou informações sobre áreas externas ou outras opções de lazer."
+      ],
+      "pontos_positivos": [
+        "A integração da sala com a área de jantar favorece a conversa e a circulação no espaço social.",
+        "Sofá e televisão oferecem uma alternativa de permanência e lazer dentro de casa."
+      ],
+      "pontos_negativos": [
+        "A mesa fotografada tem quatro cadeiras visíveis, portanto não há confirmação de lugares à mesa para os oito ao mesmo tempo."
+      ],
+      "justificativa": "A sala integrada oferece um espaço funcional para reunir parte do grupo, com sofá e televisão, mas a mesa visível tem quatro cadeiras e as imagens não permitem confirmar assentos adicionais ou uma área externa. A incerteza sobre a capacidade total limita a avaliação da convivência, sem permitir concluir que o grupo necessariamente precisará se dividir.",
+      "nota": 5.5,
+      "confianca": "medio",
+      "provisorio": true
+    },
+    "conservacao_limpeza": {
+      "evidencias": [
+        "Nas imagens da galeria, os ambientes aparecem organizados, com pisos, paredes, móveis e instalações sem sinais evidentes de dano relevante.",
+        "Os dois banheiros fotografados e a cozinha aparentam estar em condição de uso."
+      ],
+      "pontos_positivos": [
+        "Conservação aparente satisfatória nos quartos, espaços sociais, cozinha e banheiros fotografados."
+      ],
+      "pontos_negativos": [],
+      "justificativa": "As superfícies e os móveis visíveis parecem bem cuidados, sem indícios claros de dano, umidade ou manutenção inadequada. As fotografias não comprovam a limpeza na data da hospedagem, e não há comentários de hóspedes disponíveis, mas não há ressalvas visuais concretas que justifiquem reduzir a avaliação.",
+      "nota": 7,
+      "confianca": "medio",
+      "provisorio": false
+    },
+    "confiabilidade_hospedagem": {
+      "evidencias": [
+        "A captura do anúncio foi parcial, com status HTTP 429; o texto complementar informa indisponibilidade temporária do Airbnb.",
+        "O único conteúdo textual capturado é o título “Stay tuned”; não há descrição integral, regras, avaliações ou informações do anfitrião."
+      ],
+      "pontos_positivos": [],
+      "pontos_negativos": [],
+      "justificativa": "Não há base suficiente para avaliar transparência, histórico de cumprimento ou atendimento do anfitrião. A indisponibilidade registrada decorre da captura parcial do site e não demonstra falha da hospedagem. A nota fica sem avaliação até haver evidências sobre o anúncio e a entrega.",
+      "nota": null,
+      "confianca": "insuficiente",
+      "provisorio": true
+    }
+  },
+  "elegibilidade": {
+    "status": "potencialmente_elegivel",
+    "motivos": [
+      "A capacidade permitida para oito hóspedes não foi capturada.",
+      "Não há confirmação de disponibilidade para 06/02/2027 a 09/02/2027.",
+      "Não foi capturado preço total para as três noites; não é possível verificar o limite de R$ 3.600.",
+      "A solução de estacionamento para os dois carros não foi informada."
+    ],
+    "pendencias": [
+      "Confirmar capacidade e distribuição dos lugares para dormir para oito hóspedes.",
+      "Confirmar disponibilidade e preço total, incluindo taxas obrigatórias, para as datas solicitadas.",
+      "Confirmar se há estacionamento e sua capacidade para os dois carros."
+    ]
+  },
+  "preco_considerado": {
+    "total_brl": null,
+    "por_pessoa_brl": null,
+    "origem": "desconhecido",
+    "provisorio": true
+  },
+  "parecer": {
+    "resumo": "A galeria revela uma casa com três quartos, dois banheiros, cozinha básica visível e sala integrada à área de jantar. Há indícios de espaços utilizáveis para descanso e convivência, mas a captura não permite confirmar acomodação para oito, localização, regras ou condições da reserva.",
+    "experiencia_esperada": "Se a capacidade e a configuração dos quartos forem compatíveis com o grupo, o imóvel parece oferecer uma rotina doméstica funcional, com dois banheiros e espaço social integrado. A cozinha e os lugares para refeições coletivas precisam de confirmação, assim como o acesso à praia e o estacionamento.",
+    "principais_pontos_positivos": [
+      "Três quartos e dois banheiros aparecem nas imagens.",
+      "Sala e jantar integrados, com sofá e televisão visíveis.",
+      "Os ambientes fotografados aparentam estar organizados e conservados."
+    ],
+    "principais_pontos_negativos": [
+      "A mesa fotografada mostra quatro cadeiras, sem confirmação de assentos para os oito em uma refeição conjunta."
+    ],
+    "diferenciais": [
+      "Dois banheiros visíveis podem facilitar a organização dos horários do grupo."
+    ],
+    "divergencias": [],
+    "pendencias": [
+      "Confirmar capacidade para oito e distribuição completa das camas.",
+      "Verificar localização e deslocamento até a praia e serviços.",
+      "Confirmar equipamentos e utensílios da cozinha, assentos disponíveis e estacionamento.",
+      "Confirmar disponibilidade, preço total com taxas e regras da hospedagem para as datas."
+    ]
+  },
+  "fluxo_avaliacao": "provisorio",
+  "metodologia_version": "carnaval-2027-1.0.0"
+}

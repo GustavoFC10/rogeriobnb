@@ -12,9 +12,10 @@
 /viagens/*/*/capturas/
 /viagens/*/*/pacotes/
 /viagens/*/*/avaliacoes/
-/viagens/privadas/*/coleta.json
+/viagens/*/*/coleta.json
 /viagens/*/*/referencias/
 /banco/*.sqlite-*
+/banco/backups/
 
 # Cache do Python
 __pycache__/
