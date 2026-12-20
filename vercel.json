@@ -4,7 +4,7 @@
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
   "functions": {
-    "api/grupos.js": { "includeFiles": ["viagens/*/*/{viagem.json,site/**}", "viagens/*/easter-egg.jpg"] }
+    "api/grupos.js": { "includeFiles": "viagens/{*/*/viagem.json,*/*/site/**,*/easter-egg.jpg}" }
   },
   "rewrites": [
     { "source": "/dados", "destination": "/index.html" },
