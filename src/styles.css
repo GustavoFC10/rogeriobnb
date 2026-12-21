@@ -318,7 +318,8 @@ a.city-row[aria-current="true"] { background: #e8f3e5; box-shadow: inset 0 0 0 1
 .photo-badges { position: absolute; top: 10px; left: 10px; z-index: 2; }
 .beta-badge.price-badge { background: #e4f3d9; color: #315a27; border-color: #9fca8c; box-shadow: 0 1px 4px #14211f40; }
 .beta-badge.price-badge:is(:hover, :focus-visible) { background: #cde7bd; color: #24451d; }
-.photo-like { position: absolute; left: 10px; bottom: 10px; z-index: 3; display: inline-flex; align-items: center; gap: 5px; min-width: 42px; min-height: 38px; justify-content: center; padding: 0 10px; border: 1px solid #ffffffaa; border-radius: 999px; color: #fff; background: #18382bcc; box-shadow: 0 2px 8px #0005; cursor: pointer; }
+.photo-actions { position: absolute; left: 10px; bottom: 10px; z-index: 3; display: flex; align-items: center; gap: 6px; }
+.photo-like { display: inline-flex; align-items: center; gap: 5px; min-width: 42px; min-height: 38px; justify-content: center; padding: 0 10px; border: 1px solid #ffffffaa; border-radius: 999px; color: #fff; background: #18382bcc; box-shadow: 0 2px 8px #0005; cursor: pointer; }
 .photo-like[aria-pressed="true"] { color: #bce69c; background: #173c2ee8; }
 .photo-like[aria-pressed="true"] svg { fill: currentColor; }
 .detail-photo-actions { position: absolute; left: 10px; bottom: 10px; z-index: 3; display: flex; gap: 6px; }

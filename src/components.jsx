@@ -150,7 +150,10 @@ export function ListingCard({ listing, rating, from, mobileOnly, priority = fals
     <article id={from ? `imovel-${listing.id}` : undefined} className={`listing-card tier-${tier}${mobileOnly ? ' listing-mobile-only' : ''}`}>
       <div className="listing-image">
         <span className="photo-badges"><PriceBadge listing={listing} /><FavoriteTag profiles={favoriteProfiles?.[String(listing.id)]} profileId={profileId} /></span>
-        {((likeCounts?.[String(listing.id)] ?? 0) > 0 || zeroLikeVisible?.[String(listing.id)]) && <button type="button" className="photo-like" aria-pressed={Boolean(interactions?.get(String(listing.id))?.liked)} aria-label={`${interactions?.get(String(listing.id))?.liked ? 'Descurtir' : 'Curtir'}; ${likeCounts?.[String(listing.id)] ?? 0} curtidas`} onClick={() => onToggleInteraction?.(listing.id, 'liked')}><Heart size={17} aria-hidden="true" /><span>{likeCounts?.[String(listing.id)] ?? 0}</span></button>}
+        <span className="photo-actions">
+          {((likeCounts?.[String(listing.id)] ?? 0) > 0 || zeroLikeVisible?.[String(listing.id)]) && <button type="button" className="photo-like" aria-pressed={Boolean(interactions?.get(String(listing.id))?.liked)} aria-label={`${interactions?.get(String(listing.id))?.liked ? 'Descurtir' : 'Curtir'}; ${likeCounts?.[String(listing.id)] ?? 0} curtidas`} onClick={() => onToggleInteraction?.(listing.id, 'liked')}><Heart size={17} aria-hidden="true" /><span>{likeCounts?.[String(listing.id)] ?? 0}</span></button>}
+          <button type="button" className="photo-favorite" aria-pressed={Boolean(interactions?.get(String(listing.id))?.favorite)} aria-label={interactions?.get(String(listing.id))?.favorite ? 'Remover dos favoritos' : 'Adicionar aos favoritos'} onClick={() => onToggleInteraction?.(listing.id, 'favorite')}><Star size={17} aria-hidden="true" /></button>
+        </span>
         {listing.hasPhoto ? <img src={trip.coverUrl(listing)} alt="" width="556" height="530" loading={priority ? 'eager' : 'lazy'} fetchPriority={priority ? 'high' : undefined} /> : <div className="missing-photo"><ImageOff size={25} aria-hidden="true" /> Foto indisponível</div>}
       </div>
       <div className="listing-body">
