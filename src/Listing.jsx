@@ -197,19 +197,16 @@ export function ListingPresentation({ listing, from, review, failed, retry }) {
     <div className="listing-heading">
       <PageTitle title={listing.title} description={location ? <span className="detail-location"><MapPin size={18} aria-hidden="true" />{location}</span> : undefined} />
     </div>
-    <div className="listing-social-actions">
-      <FavoriteTag profiles={listingFavoriteProfiles} />
-      <button type="button" className="listing-social-button listing-like" aria-pressed={interaction.liked}
-        aria-label={`${interaction.liked ? 'Descurtir' : 'Curtir'}; ${likeCounts[String(listing.id)] ?? 0} curtidas`} onClick={() => toggle(listing.id, 'liked')}>
-        <Heart size={18} aria-hidden="true" /><span>{likeCounts[String(listing.id)] ?? 0}</span>
-      </button>
-      <button type="button" className="listing-social-button listing-favorite" aria-pressed={interaction.favorite}
-        aria-label={interaction.favorite ? 'Remover dos favoritos' : 'Adicionar aos favoritos'} onClick={() => toggle(listing.id, 'favorite')}>
-        <Star size={18} aria-hidden="true" /><span>{interaction.favorite ? 'Favoritado por você' : 'Favoritar'}</span>
-      </button>
-    </div>
     <div className="detail-grid">
-      <PropertyPhotos listing={listing} className="detail-photo" priority expandable />
+      <PropertyPhotos listing={listing} className="detail-photo" priority expandable>
+        <span className="photo-badges"><PriceBadge listing={listing} /><FavoriteTag profiles={listingFavoriteProfiles} profileId={profile?.id} /></span>
+        <span className="detail-photo-actions">
+          <button type="button" className="photo-like" aria-pressed={interaction.liked} aria-label={`${interaction.liked ? 'Descurtir' : 'Curtir'}; ${likeCounts[String(listing.id)] ?? 0} curtidas`} onClick={() => toggle(listing.id, 'liked')}>
+            <Heart size={17} aria-hidden="true" />{(likeCounts[String(listing.id)] ?? 0) > 0 && <span>{likeCounts[String(listing.id)]}</span>}
+          </button>
+          <button type="button" className="photo-favorite" aria-pressed={interaction.favorite} aria-label={interaction.favorite ? 'Remover dos favoritos' : 'Adicionar aos favoritos'} onClick={() => toggle(listing.id, 'favorite')}><Star size={17} aria-hidden="true" /></button>
+        </span>
+      </PropertyPhotos>
       {listing.evaluation && <CriterionDetails review={session.review} originalReview={review}
         scores={listing.evaluation.scores} provisional={listing.evaluation.provisional} onEdit={editCriterion} />}
       <BookingSummary listing={listing} summary={opinion?.resumo ?? listing.evaluation?.summary} />

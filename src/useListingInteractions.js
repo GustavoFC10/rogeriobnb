@@ -4,12 +4,14 @@ export default function useListingInteractions(profile) {
   const [interactions, setInteractions] = useState(new Map());
   const [likeCounts, setLikeCounts] = useState({});
   const [favoriteProfiles, setFavoriteProfiles] = useState({});
+  const [zeroLikeVisible, setZeroLikeVisible] = useState({});
 
   const load = useCallback(async (signal) => {
     if (!profile?.id) {
       setInteractions(new Map());
       setLikeCounts({});
       setFavoriteProfiles({});
+      setZeroLikeVisible({});
       return;
     }
     const params = new URLSearchParams({ pessoa: profile.id });
@@ -20,6 +22,7 @@ export default function useListingInteractions(profile) {
     setInteractions(new Map(data.interactions.map(({ listing_id, liked, favorite }) => [String(listing_id), { liked, favorite }])));
     setLikeCounts(data.likeCounts ?? {});
     setFavoriteProfiles(data.favoriteProfiles ?? {});
+    setZeroLikeVisible({});
   }, [profile?.id]);
 
   useEffect(() => {
@@ -40,7 +43,12 @@ export default function useListingInteractions(profile) {
       updated.set(id, next);
       return updated;
     });
-    if (key === 'liked') setLikeCounts((current) => ({ ...current, [id]: Math.max(0, (current[id] ?? 0) + (next.liked ? 1 : -1)) }));
+    if (key === 'liked') {
+      const beforeCount = likeCounts[id] ?? 0;
+      const afterCount = Math.max(0, beforeCount + (next.liked ? 1 : -1));
+      setLikeCounts((current) => ({ ...current, [id]: afterCount }));
+      setZeroLikeVisible((current) => ({ ...current, [id]: beforeCount === 1 && !next.liked }));
+    }
 
     try {
       const response = await fetch('/api/interacoes', {
@@ -50,11 +58,11 @@ export default function useListingInteractions(profile) {
         body: JSON.stringify({ listingId: id, personId: profile?.id ?? '', ...next }),
       });
       if (!response.ok) throw new Error('Não foi possível salvar a interação.');
-      await load();
+      if (key === 'favorite') await load();
     } catch {
       await load().catch(() => {});
     }
-  }, [interactions, load, profile?.id]);
+  }, [interactions, likeCounts, load, profile?.id]);
 
-  return { interactions, likeCounts, favoriteProfiles, toggle };
+  return { interactions, likeCounts, favoriteProfiles, zeroLikeVisible, toggle };
 }
