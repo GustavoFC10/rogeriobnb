@@ -11,6 +11,9 @@
 .home-intro .page-heading { margin-bottom: 10px; }
 .home-intro .page-heading h1 { font-size: clamp(30px, 4.5vw, 52px); }
 .home-intro-photo { grid-area: 1 / 2; width: 100%; height: 100%; min-height: 0; object-fit: cover; }
+@media (min-width: 751px) {
+  .home-intro:has(.home-intro-photo) { grid-template-rows: minmax(0, clamp(240px, 28vw, 340px)); }
+}
 .home-trip-facts { display: flex; flex-wrap: wrap; gap: 6px 14px; color: var(--green); font-size: 13px; font-weight: 650; }
 .home-trip-facts span { display: inline-flex; align-items: center; gap: 5px; }
 .home-trip-description { max-width: 54ch; margin-top: 12px; color: var(--muted); font-size: 14px; line-height: 1.45; }
