@@ -31,6 +31,7 @@ function TripIndex() {
 
 const tripPages = <>
   <Route index element={<TripIndex />} />
+  <Route path="visao-geral" element={<Dashboard />} />
   <Route path="dados" element={<Analysis />} />
   <Route path="metodologia/ordenador" element={<Suspense fallback={<p role="status">Carregando análise…</p>}><OrderAnalysis /></Suspense>} />
   <Route path="dados/metodologia" element={<LegacyMethodology to="../metodologia" />} />

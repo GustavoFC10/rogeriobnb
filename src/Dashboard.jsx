@@ -11,24 +11,24 @@ import './discovery.css';
 export default function Dashboard() {
   const trip = useTrip();
   const [params] = useSearchParams();
-  const { state } = useLocation();
+  const { state, pathname } = useLocation();
   const navigate = useNavigate();
   const listings = useMemo(() => trip.hasClassification
     ? [...trip.listings].sort(sortByClassification) : trip.listings, [trip.hasClassification, trip.listings]);
   const photoListing = trip.byId.get(trip.heroListingId) ?? listings.find(({ hasPhoto }) => hasPhoto);
   const photo = trip.photo ?? (photoListing?.hasPhoto ? trip.coverUrl(photoListing) : null);
-  const previewPath = (id) => `${trip.path()}?${new URLSearchParams({ imovel: id })}`;
+  const previewPath = (id) => `${pathname}?${new URLSearchParams({ imovel: id })}`;
   const initialIndex = listings.findIndex(({ id }) => id === params.get('imovel'));
 
   function closeViewer() {
     if (state?.exploreFromHome) navigate(-1);
-    else navigate(trip.path(), { replace: true });
+    else navigate(pathname, { replace: true });
   }
 
   function updateViewerLocation(id) {
-    const { pathname, search } = window.location;
+    const { pathname: currentPathname, search } = window.location;
     const current = new URLSearchParams(search).get('imovel');
-    if (pathname.replace(/\/$/, '') === trip.path() && current && id !== current) {
+    if (currentPathname === pathname && current && id !== current) {
       navigate(previewPath(id), { replace: true, state, preventScrollReset: true });
     }
   }

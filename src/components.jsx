@@ -8,7 +8,7 @@ import { useTripAccess } from './TripAccess';
 import FavoriteTag from './FavoriteTag';
 
 const navigation = [
-  { to: '/', label: 'Visão geral', shortLabel: 'Início', icon: House, mobileOnly: true },
+  { to: '/visao-geral', label: 'Visão geral', shortLabel: 'Início', icon: House },
   { to: '/imoveis', label: 'Imóveis', shortLabel: 'Imóveis', icon: List },
   { to: '/dados', label: 'Análise de dados', shortLabel: 'Análise', icon: ChartNoAxesColumn },
   { to: '/metodologia', label: 'Metodologia', shortLabel: 'Método', icon: BookOpen },
