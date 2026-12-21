@@ -1,4 +1,4 @@
-import { ArrowLeft, ArrowRight, BedDouble, BookOpen, CalendarDays, ChartNoAxesColumn, ChevronRight, House, ImageOff, MapPin, Star, Tag, Users, Waves } from 'lucide-react';
+import { ArrowLeft, ArrowRight, BedDouble, BookOpen, CalendarDays, ChartNoAxesColumn, ChevronRight, House, ImageOff, List, MapPin, Star, Tag, Users, Waves } from 'lucide-react';
 import { Link, NavLink, Navigate, Outlet, useLocation, useNavigate, useNavigationType, useParams } from 'react-router';
 import { useEffect, useRef } from 'react';
 import BetaBadge, { PriceBadge } from './BetaBadge';
@@ -9,7 +9,7 @@ import FavoriteTag from './FavoriteTag';
 
 const navigation = [
   { to: '/', label: 'Visão geral', shortLabel: 'Início', icon: House, mobileOnly: true },
-  { to: '/imoveis', label: 'Imóveis', shortLabel: 'Imóveis', icon: House },
+  { to: '/imoveis', label: 'Imóveis', shortLabel: 'Imóveis', icon: List },
   { to: '/dados', label: 'Análise de dados', shortLabel: 'Análise', icon: ChartNoAxesColumn },
   { to: '/metodologia', label: 'Metodologia', shortLabel: 'Método', icon: BookOpen },
 ];
