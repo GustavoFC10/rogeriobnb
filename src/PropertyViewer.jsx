@@ -98,7 +98,7 @@ export default function PropertyViewer({ listings, initialIndex, previewPath, on
         return <article className="explore-page" key={listing.id} data-index={index} aria-label={listing.title}>
           <div className="explore-property" inert={index !== active}>
             <PropertyPhotos listing={listing} className="explore-photo" priority={index === active} eager={Math.abs(index - active) < 2}>
-              <span className="photo-badges"><EvaluationBadges listing={listing} /></span>
+              <span className="photo-badges"><EvaluationBadges listing={listing} /><FavoriteTag profiles={favoriteProfiles[String(listing.id)]} profileId={profile?.id} /></span>
             </PropertyPhotos>
             <div className="explore-info">
               <div className="explore-main-info">
@@ -137,7 +137,6 @@ export default function PropertyViewer({ listings, initialIndex, previewPath, on
                   {listing.perPerson != null && <span>{brlExact(listing.perPerson)} por pessoa</span>}
                 </div>
                 <div className="explore-actions">
-                  <FavoriteTag profiles={favoriteProfiles[String(listing.id)]} />
                   <button type="button" className="explore-icon explore-like" aria-label={`${interactions.get(String(listing.id))?.liked ? 'Descurtir' : 'Curtir'}; ${likeCounts[String(listing.id)] ?? 0} curtidas`} aria-pressed={Boolean(interactions.get(String(listing.id))?.liked)} onClick={() => toggle(listing.id, 'liked')}>
                     <Heart size={18} aria-hidden="true" /><span>{likeCounts[String(listing.id)] ?? 0}</span>
                   </button>
