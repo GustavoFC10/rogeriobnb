@@ -161,8 +161,6 @@ body:has(.explore-dialog[open]) { overflow: hidden; }
 .explore-like[aria-pressed="true"] svg { fill: currentColor; }
 .explore-favorite[aria-pressed="true"] { color: #c6a9e2; }
 .explore-favorite[aria-pressed="true"] svg { fill: currentColor; }
-.explore-dialog .favorite-popover { top: auto; bottom: calc(100% + 6px); }
-.explore-property:has(.favorite-tag:hover), .explore-property:has(.favorite-tag:focus) { overflow: visible; }
 
 .explore-evaluation {
   --evaluation-accent: color-mix(in srgb, var(--note-fill) 82%, white);

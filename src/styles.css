@@ -325,7 +325,6 @@ a.city-row[aria-current="true"] { background: #e8f3e5; box-shadow: inset 0 0 0 1
 .photo-favorite { display: grid; place-items: center; width: 38px; height: 38px; border: 1px solid #ffffffaa; border-radius: 50%; color: #fff; background: #18382bcc; box-shadow: 0 2px 8px #0005; cursor: pointer; }
 .photo-favorite[aria-pressed="true"] { color: #e1c9ff; background: #4d356ae8; }
 .photo-favorite[aria-pressed="true"] svg { fill: currentColor; }
-.listing-image:has(.favorite-tag:hover), .listing-image:has(.favorite-tag[aria-expanded="true"]), .detail-photo:has(.favorite-tag:hover), .detail-photo:has(.favorite-tag[aria-expanded="true"]) { overflow: visible; z-index: 4; }
 .beta-tooltip {
   position: fixed; inset: auto; margin: 0; width: min(272px, 100vw - 16px);
   padding: 11px 13px; border: 1px solid #d7e1d9; border-radius: 10px;
@@ -452,8 +451,8 @@ details[open] > summary > svg { transform: rotate(180deg); }
 .favorite-tag-own { color: #fff; background: #7141a3; border-color: #59317f; }
 .favorite-tag-other:is(:hover, :focus-visible) { background: #e2d2ef; }
 .favorite-tag-own:is(:hover, :focus-visible) { background: #5d3289; }
-.favorite-popover { display: none; position: absolute; top: calc(100% + 6px); left: 0; z-index: 20; min-width: 190px; max-width: min(280px, 80vw); padding: 8px; border: 1px solid #c6a9e2; border-radius: 11px; color: #30223d; background: #fff; box-shadow: 0 8px 28px #20132a35; }
-.favorite-tag:hover .favorite-popover, .favorite-tag:focus-visible .favorite-popover, .favorite-tag[aria-expanded="true"] .favorite-popover { display: grid; gap: 6px; }
+.favorite-popover { position: fixed; inset: auto; z-index: 1000; width: min(240px, calc(100vw - 16px)); margin: 0; padding: 8px; border: 1px solid #c6a9e2; border-radius: 11px; color: #30223d; background: #fff; box-shadow: 0 8px 28px #20132a35; }
+.favorite-popover:popover-open { display: grid; gap: 6px; }
 .favorite-person { display: flex; align-items: center; gap: 8px; min-width: 0; font-size: 13px; font-weight: 650; }
 .favorite-person-avatar { position: relative; display: grid; place-items: center; flex: 0 0 30px; width: 30px; height: 30px; overflow: hidden; border-radius: 50%; color: #7042a8; background: #f1e8fb; font-size: 10px; font-weight: 800; }
 .favorite-person-avatar img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
