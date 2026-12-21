@@ -45,7 +45,7 @@ export default function FavoriteTag({ profiles = [], profileId }) {
       onPointerLeave={(event) => { if (event.pointerType === 'mouse') scheduleHide(); }}
       onFocus={(event) => { if (event.currentTarget.matches(':focus-visible')) show(); }}
       onBlur={scheduleHide}>
-      <Star size={13} aria-hidden="true" /> FAVORITADO{ownFavorite && <Star className="favorite-own-star" size={13} fill="currentColor" aria-hidden="true" />}
+      FAVORITADO{ownFavorite && <Star className="favorite-own-star" size={13} fill="currentColor" aria-hidden="true" />}
     </button>
     <span className="favorite-popover" ref={popover} popover="manual" aria-hidden="true"
       onPointerEnter={() => clearTimeout(hideTimer.current)} onPointerLeave={scheduleHide}>

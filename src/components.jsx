@@ -1,4 +1,4 @@
-import { ArrowLeft, ArrowRight, BedDouble, BookOpen, CalendarDays, ChartNoAxesColumn, ChevronRight, Heart, House, ImageOff, List, MapPin, Star, Tag, Users, Waves } from 'lucide-react';
+import { ArrowLeft, ArrowRight, BedDouble, BookOpen, CalendarDays, ChartNoAxesColumn, ChevronRight, Heart, House, ImageOff, MapPin, Star, Tag, Users, Waves } from 'lucide-react';
 import { Link, NavLink, Navigate, Outlet, useLocation, useNavigate, useNavigationType, useParams } from 'react-router';
 import { useEffect, useRef } from 'react';
 import BetaBadge, { PriceBadge } from './BetaBadge';
@@ -8,8 +8,8 @@ import { useTripAccess } from './TripAccess';
 import FavoriteTag from './FavoriteTag';
 
 const navigation = [
-  { to: '/', label: 'Visão geral', shortLabel: 'Início', icon: House },
-  { to: '/imoveis', label: 'Imóveis', shortLabel: 'Imóveis', icon: List },
+  { to: '/', label: 'Visão geral', shortLabel: 'Início', icon: House, mobileOnly: true },
+  { to: '/imoveis', label: 'Imóveis', shortLabel: 'Imóveis', icon: House },
   { to: '/dados', label: 'Análise de dados', shortLabel: 'Análise', icon: ChartNoAxesColumn },
   { to: '/metodologia', label: 'Metodologia', shortLabel: 'Método', icon: BookOpen },
 ];
@@ -67,8 +67,8 @@ export function Layout() {
         <Brand to={trip.path()} />
         <nav className="side-nav" aria-label="Principal">
           <span className="nav-label">Navegação</span>
-          {navigation.map(({ to, label, shortLabel, icon: Icon }) => (
-            <NavLink key={to} to={trip.path(to)} end={to === '/'}>
+          {navigation.map(({ to, label, shortLabel, icon: Icon, mobileOnly }) => (
+            <NavLink key={to} className={mobileOnly ? 'nav-mobile-only' : undefined} to={trip.path(to)} end={to === '/'}>
               <Icon size={19} aria-hidden="true" /><span className="nav-desktop-label">{label}</span><span className="nav-mobile-label">{shortLabel}</span><ChevronRight className="nav-arrow" size={15} aria-hidden="true" />
             </NavLink>
           ))}

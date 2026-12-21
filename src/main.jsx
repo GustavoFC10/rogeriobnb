@@ -1,4 +1,4 @@
-import { StrictMode, Suspense, lazy } from 'react';
+import { StrictMode, Suspense, lazy, useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import { Analytics } from '@vercel/analytics/react';
 import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router';
@@ -18,8 +18,19 @@ function LegacyMethodology({ to }) {
   return <Navigate replace to={{ pathname: to, search, hash }} />;
 }
 
+function TripIndex() {
+  const [mobile, setMobile] = useState(() => window.matchMedia('(max-width: 650px)').matches);
+  useEffect(() => {
+    const media = window.matchMedia('(max-width: 650px)');
+    const update = () => setMobile(media.matches);
+    media.addEventListener('change', update);
+    return () => media.removeEventListener('change', update);
+  }, []);
+  return mobile ? <Dashboard /> : <Navigate to="imoveis" replace />;
+}
+
 const tripPages = <>
-  <Route index element={<Dashboard />} />
+  <Route index element={<TripIndex />} />
   <Route path="dados" element={<Analysis />} />
   <Route path="metodologia/ordenador" element={<Suspense fallback={<p role="status">Carregando análise…</p>}><OrderAnalysis /></Suspense>} />
   <Route path="dados/metodologia" element={<LegacyMethodology to="../metodologia" />} />
