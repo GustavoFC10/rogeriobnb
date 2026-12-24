@@ -60,7 +60,7 @@ export default async function handler(req, res, env = process.env) {
       const group = signedGroup(`rogeriobnb_grupo=${token}`, publicKey);
       if (!group) return end(503);
       const payload = await groupPayload(group, env);
-      setGroupCookie(res, token, req, env);
+      setGroupCookie(res, token, group.sessionExpiresAt, req, env);
       return sendJson(res, { group: payload });
     }
     if (req.method === 'DELETE') {

@@ -3,18 +3,23 @@ import { ArrowRight, CalendarDays, ChevronRight, ImageOff, MapPin, Users } from 
 import { Link, useLocation, useNavigate, useSearchParams } from 'react-router';
 import { PageTitle, Price, SectionTitle } from './components';
 import { EvaluationBadges } from './BetaBadge';
-import { costBenefitOf, number, sortByClassification, tierOf } from './data/catalogo';
+import { costBenefitOf, number, sortByDefault, tierOf } from './data/catalogo';
 import { useTrip } from './data/viagens';
 import PropertyViewer from './PropertyViewer';
+import { useTripAccess } from './TripAccess';
+import useListingInteractions from './useListingInteractions';
 import './discovery.css';
 
 export default function Dashboard() {
   const trip = useTrip();
+  const { profile } = useTripAccess();
+  const listingInteractions = useListingInteractions(profile);
+  const { favoriteProfiles, likeCounts } = listingInteractions;
   const [params] = useSearchParams();
   const { state, pathname } = useLocation();
   const navigate = useNavigate();
-  const listings = useMemo(() => trip.hasClassification
-    ? [...trip.listings].sort(sortByClassification) : trip.listings, [trip.hasClassification, trip.listings]);
+  const listings = useMemo(() => [...trip.listings].sort((a, b) => sortByDefault(a, b, favoriteProfiles, likeCounts)),
+    [trip.listings, favoriteProfiles, likeCounts]);
   const photoListing = trip.byId.get(trip.heroListingId) ?? listings.find(({ hasPhoto }) => hasPhoto);
   const photo = trip.photo ?? (photoListing?.hasPhoto ? trip.coverUrl(photoListing) : null);
   const previewPath = (id) => `${pathname}?${new URLSearchParams({ imovel: id })}`;
@@ -76,6 +81,7 @@ export default function Dashboard() {
         })}
       </ul> : <div className="surface empty-state"><SectionTitle title="Ainda não há imóveis nesta viagem" /></div>}
     </section>
-    {initialIndex >= 0 && <PropertyViewer key={trip.id} listings={listings} initialIndex={initialIndex} previewPath={previewPath} onActive={updateViewerLocation} onClose={closeViewer} />}
+    {initialIndex >= 0 && <PropertyViewer key={trip.id} listings={listings} initialIndex={initialIndex}
+      listingInteractions={listingInteractions} profileId={profile?.id} previewPath={previewPath} onActive={updateViewerLocation} onClose={closeViewer} />}
   </div>;
 }

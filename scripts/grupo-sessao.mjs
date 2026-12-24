@@ -21,15 +21,16 @@ export function signedGroup(cookieHeader = '', publicKeyB64) {
     verifier.update(`${match[1]}.${match[2]}`);
     verifier.end();
     const publicKey = createPublicKey({ key: Buffer.from(publicKeyB64, 'base64'), format: 'der', type: 'spki' });
-    return verifier.verify(publicKey, Buffer.from(match[3], 'base64url')) ? { ...group, profileId } : null;
+    return verifier.verify(publicKey, Buffer.from(match[3], 'base64url')) ? { ...group, profileId, sessionExpiresAt: claims.exp } : null;
   } catch {
     return null;
   }
 }
 
-export function setGroupCookie(res, token, req, env) {
+export function setGroupCookie(res, token, sessionExpiresAt, req, env) {
   const secure = env.VERCEL || req.socket?.encrypted;
-  res.setHeader('Set-Cookie', `${cookieName}=${token}; Path=/; Max-Age=43200; HttpOnly; SameSite=Strict${secure ? '; Secure' : ''}`);
+  const maxAge = Math.max(0, sessionExpiresAt - Math.floor(Date.now() / 1000));
+  res.setHeader('Set-Cookie', `${cookieName}=${token}; Path=/; Max-Age=${maxAge}; HttpOnly; SameSite=Strict${secure ? '; Secure' : ''}`);
 }
 
 export function clearGroupCookie(res, req, env) {

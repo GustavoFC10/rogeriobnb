@@ -10,8 +10,6 @@ import ExploreEvaluation from './ExploreEvaluation';
 import PropertyPhotos from './PropertyPhotos';
 import usePagedMotion from './usePagedMotion';
 import usePropertyReview from './usePropertyReview';
-import { useTripAccess } from './TripAccess';
-import useListingInteractions from './useListingInteractions';
 import FavoriteTag from './FavoriteTag';
 
 const shortCriteria = {
@@ -29,15 +27,15 @@ const shortCriteria = {
   confiabilidade_hospedagem: 'Confiança',
 };
 
-export default function PropertyViewer({ listings, initialIndex, previewPath, onActive, onClose }) {
+export default function PropertyViewer({ listings, initialIndex, listingInteractions, profileId, previewPath, onActive, onClose }) {
   const trip = useTrip();
-  const { profile } = useTripAccess();
   const dialog = useRef(null);
   const scroll = useRef(null);
   const closeButton = useRef(null);
   const scoreTrigger = useRef(null);
-  const { interactions, likeCounts, favoriteProfiles, toggle } = useListingInteractions(profile);
+  const { interactions, likeCounts, favoriteProfiles, toggle } = listingInteractions;
   const [selection, setSelection] = useState(null);
+  const [previousListings, setPreviousListings] = useState(listings);
 
   useLayoutEffect(() => {
     const modal = dialog.current;
@@ -46,7 +44,14 @@ export default function PropertyViewer({ listings, initialIndex, previewPath, on
     return () => modal.close();
   }, []);
 
-  const { page: active, move, dragHandlers } = usePagedMotion(scroll, { axis: 'y', initial: initialIndex, count: listings.length });
+  const { page, goTo, move, dragHandlers } = usePagedMotion(scroll, { axis: 'y', initial: initialIndex, count: listings.length });
+  const reordered = previousListings !== listings;
+  const active = reordered ? Math.max(0, listings.findIndex(({ id }) => id === previousListings[page]?.id)) : page;
+  useLayoutEffect(() => {
+    if (!reordered) return;
+    goTo(active, false);
+    setPreviousListings(listings);
+  }, [active, goTo, listings, reordered]);
   const activeListing = listings[active];
   const sessionKey = chaveAjustesDaSessao(trip.id, activeListing.id);
   const adjustments = useMemo(() => lerAjustesDaSessao(sessionKey), [sessionKey]);
@@ -98,7 +103,7 @@ export default function PropertyViewer({ listings, initialIndex, previewPath, on
         return <article className="explore-page" key={listing.id} data-index={index} aria-label={listing.title}>
           <div className="explore-property" inert={index !== active}>
             <PropertyPhotos listing={listing} className="explore-photo" priority={index === active} eager={Math.abs(index - active) < 2}>
-              <span className="photo-badges"><EvaluationBadges listing={listing} /><FavoriteTag profiles={favoriteProfiles[String(listing.id)]} profileId={profile?.id} /></span>
+              <span className="photo-badges"><EvaluationBadges listing={listing} /><FavoriteTag profiles={favoriteProfiles[String(listing.id)]} profileId={profileId} /></span>
             </PropertyPhotos>
             <div className="explore-info">
               <div className="explore-main-info">

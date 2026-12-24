@@ -3,7 +3,7 @@ import { ArrowDown, ArrowDownWideNarrow, ArrowUp, ChevronLeft, ChevronRight, Sea
 import { useLocation, useSearchParams } from 'react-router';
 import AmenityFilters, { amenitiesFromParams, filterKeys, matchingFilters } from './AmenityFilters';
 import { ListingCard, PageTitle } from './components';
-import { costBenefitOf, sortByClassification, sortByCostBenefit } from './data/catalogo';
+import { costBenefitOf, sortByClassification, sortByCostBenefit, sortByDefault } from './data/catalogo';
 import { useTrip } from './data/viagens';
 import { useTripAccess } from './TripAccess';
 import useListingInteractions from './useListingInteractions';
@@ -12,6 +12,7 @@ const PAGE_SIZE = 12;
 const catalogKeys = ['ordem', 'direcao', 'pagina', 'busca', 'cidade', 'caso-especial', ...filterKeys];
 const normalize = (text) => text.toLocaleLowerCase('pt-BR').normalize('NFD').replace(/\p{Diacritic}/gu, '');
 
+const defaultOrder = { id: 'padrao', label: 'Padrão' };
 const overallOrder = { id: 'nota-geral', label: 'Nota Final', value: costBenefitOf };
 const priceOrder = { id: 'preco', label: 'Preço total', value: (item) => item.price };
 
@@ -37,6 +38,7 @@ function MobileSort({ order, ascending, options, otherOptions, onApply }) {
   const content = useRef(null);
   const [draftOrder, setDraftOrder] = useState(order);
   const [draftAscending, setDraftAscending] = useState(ascending);
+  const canChangeDirection = options.some(({ id, value }) => id === draftOrder && value);
 
   function open() {
     setDraftOrder(order);
@@ -48,7 +50,7 @@ function MobileSort({ order, ascending, options, otherOptions, onApply }) {
   function apply(event) {
     event.preventDefault();
     dialog.current.close();
-    onApply(draftOrder, options.some(({ id }) => id === draftOrder) && draftAscending);
+    onApply(draftOrder, canChangeDirection && draftAscending);
   }
 
   return <>
@@ -71,7 +73,7 @@ function MobileSort({ order, ascending, options, otherOptions, onApply }) {
               {label}
             </label>)}
           </fieldset>
-          {options.some(({ id }) => id === draftOrder) && <fieldset className="mobile-sort-direction">
+          {canChangeDirection && <fieldset className="mobile-sort-direction">
             <legend>Direção</legend>
             <label><input type="radio" name="mobile-direction" checked={!draftAscending} onChange={() => setDraftAscending(false)} /> Maior primeiro</label>
             <label><input type="radio" name="mobile-direction" checked={draftAscending} onChange={() => setDraftAscending(true)} /> Menor primeiro</label>
@@ -88,7 +90,7 @@ function MobileSort({ order, ascending, options, otherOptions, onApply }) {
 export default function Catalog() {
   const { cities, listings, hasClassification, specialCaseLabels, criteria } = useTrip();
   const { profile } = useTripAccess();
-  const { favoriteProfiles } = useListingInteractions(profile);
+  const { favoriteProfiles, likeCounts } = useListingInteractions(profile);
   const [params, setParams] = useSearchParams();
   const location = useLocation();
   const filters = amenitiesFromParams(params);
@@ -106,23 +108,26 @@ export default function Catalog() {
   const requestedOrder = params.get('ordem');
   const legacyPrice = requestedOrder === 'barato' || requestedOrder === 'caro';
   const orderId = legacyPrice ? 'preco' : requestedOrder;
-  const defaultOrder = hasClassification ? overallOrder.id : criteria[0].id;
   const criterionOrders = criteria.map(({ id, label }) => ({
     id, label, isCriterion: true, value: (item) => item.evaluation?.scores[id],
   }));
-  const orderOptions = [...(hasClassification ? [overallOrder] : []), priceOrder, ...criterionOrders];
+  const orderOptions = [defaultOrder, ...(hasClassification ? [overallOrder] : []), priceOrder, ...criterionOrders];
   const otherOptions = hasClassification ? extraOrders : extraOrders.slice(1);
-  const order = [...orderOptions, ...otherOptions].some(({ id }) => id === orderId) ? orderId : defaultOrder;
+  const order = [...orderOptions, ...otherOptions].some(({ id }) => id === orderId) ? orderId : defaultOrder.id;
   const activeOrder = orderOptions.find(({ id }) => id === order);
+  const isDefault = activeOrder === defaultOrder;
   const orderLabel = activeOrder?.label ?? otherOptions.find(({ id }) => id === order)?.label;
-  const rating = order === 'preco' ? undefined : activeOrder;
-  const ascending = requestedOrder === 'barato' || (requestedOrder !== 'caro' && params.get('direcao') === 'asc');
+  const scoreOrder = isDefault ? (hasClassification ? overallOrder : criterionOrders[0]) : activeOrder;
+  const rating = scoreOrder === priceOrder ? undefined : scoreOrder;
+  const ascending = activeOrder?.value && (requestedOrder === 'barato' || (requestedOrder !== 'caro' && params.get('direcao') === 'asc'));
   const DirectionIcon = ascending ? ArrowUp : ArrowDown;
 
-  const compare = activeOrder
-    ? (a, b) => compareValues(activeOrder.value(a), activeOrder.value(b), ascending) ||
-        (activeOrder === overallOrder ? sortByCostBenefit(a, b) : compareValues(a.price, b.price, true))
-    : otherSorting[order];
+  const compare = isDefault
+    ? (a, b) => sortByDefault(a, b, favoriteProfiles, likeCounts)
+    : activeOrder
+      ? (a, b) => compareValues(activeOrder.value(a), activeOrder.value(b), ascending) ||
+          (activeOrder === overallOrder ? sortByCostBenefit(a, b) : compareValues(a.price, b.price, true))
+      : otherSorting[order];
   const filtered = matchingFilters(available, filters, activeCase).sort(compare);
   const pages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
   const requestedPage = Number.parseInt(params.get('pagina'), 10) || 1;
@@ -141,6 +146,10 @@ export default function Catalog() {
 
   function returnToCatalogTop() {
     if (window.matchMedia('(max-width: 650px)').matches) window.scrollTo(0, 0);
+  }
+
+  function applyOrder(id, asc) {
+    update({ ordem: id === defaultOrder.id ? null : id, direcao: asc ? 'asc' : null });
   }
 
   function changeSearch(event) {
@@ -170,11 +179,11 @@ export default function Catalog() {
         <ArrowDownWideNarrow size={19} aria-hidden="true" /><h2 id="catalog-order-title">Ordenar imóveis</h2><span id="catalog-order-help">Selecione o mesmo critério para inverter a ordem.</span>
       </div>
       <div className="order-options" role="group" aria-labelledby="catalog-order-title" aria-describedby="catalog-order-help">
-        {orderOptions.map(({ id, label }) => <button key={id} type="button" aria-pressed={order === id} aria-describedby={order === id ? 'catalog-order-direction' : undefined} onClick={() => update({ ordem: id, direcao: order === id && !ascending ? 'asc' : null })}>
-          {label}{order === id && <DirectionIcon size={14} aria-hidden="true" />}
+        {orderOptions.map(({ id, label, value }) => <button key={id} type="button" aria-pressed={order === id} aria-describedby={order === id && value ? 'catalog-order-direction' : undefined} onClick={() => applyOrder(id, value && order === id && !ascending)}>
+          {label}{order === id && value && <DirectionIcon size={14} aria-hidden="true" />}
         </button>)}
       </div>
-      <span className="visually-hidden" id="catalog-order-direction" role="status">{activeOrder && (ascending ? 'Do menor para o maior' : 'Do maior para o menor')}</span>
+      <span className="visually-hidden" id="catalog-order-direction" role="status">{activeOrder?.value && (ascending ? 'Do menor para o maior' : 'Do maior para o menor')}</span>
     </section>
 
     <div className="catalog-toolbar">
@@ -184,7 +193,7 @@ export default function Catalog() {
         {cities.map((name) => <option key={name}>{name}</option>)}
       </select>
       <MobileSort order={order} ascending={ascending} options={orderOptions} otherOptions={otherOptions} onApply={(id, asc) => {
-        update({ ordem: id, direcao: asc ? 'asc' : null });
+        applyOrder(id, asc);
         returnToCatalogTop();
       }} />
       <AmenityFilters listings={searchMatches} cities={cities} city={city} filters={filters} caseOptions={caseOptions} activeCase={activeCase} onApply={applyFilters} />
@@ -192,7 +201,7 @@ export default function Catalog() {
 
     <div className="results-heading" id="resultados">
       <p aria-live="polite"><strong>{filtered.length}</strong> {filtered.length === 1 ? 'imóvel encontrado' : 'imóveis encontrados'}{city && <span className="mobile-result-city"> · {city}</span>}</p>
-      <span className="mobile-results-sort">{activeOrder && <DirectionIcon size={13} aria-hidden="true" />}{orderLabel}</span>
+      <span className="mobile-results-sort">{activeOrder?.value && <DirectionIcon size={13} aria-hidden="true" />}{orderLabel}</span>
       <label className="sort-select"><ArrowDownWideNarrow size={17} aria-hidden="true" /><select aria-label="Outras ordenações" value={activeOrder ? '' : order} onChange={(event) => update({ ordem: event.target.value, direcao: null })}>
         <option value="" disabled>Outras ordenações</option>{otherOptions.map(({ id, label }) => <option key={id} value={id}>{label}</option>)}
       </select></label>

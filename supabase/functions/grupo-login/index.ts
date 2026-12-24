@@ -1,3 +1,5 @@
+const sessionLifetimeSeconds = 30 * 24 * 60 * 60;
+
 const groups = [
   { id: 'rogeriozona', env: 'CODIGO_GRUPO_ROGERIOZONA' },
   { id: 'familia', env: 'CODIGO_GRUPO_FAMILIA' },
@@ -27,7 +29,7 @@ async function signSession(groupId: string, profileId: string | null, privateKey
   const key = await crypto.subtle.importKey('pkcs8', keyBytes, { name: 'RSASSA-PKCS1-v1_5', hash: 'SHA-256' }, false, ['sign']);
   const now = Math.floor(Date.now() / 1000);
   const header = encode(JSON.stringify({ alg: 'RS256', typ: 'JWT' }));
-  const payload = encode(JSON.stringify({ iss: 'rogeriobnb-grupo', sub: profileId ?? groupId, group: groupId, profile: profileId, iat: now, exp: now + 12 * 60 * 60 }));
+  const payload = encode(JSON.stringify({ iss: 'rogeriobnb-grupo', sub: profileId ?? groupId, group: groupId, profile: profileId, iat: now, exp: now + sessionLifetimeSeconds }));
   const input = `${header}.${payload}`;
   const signature = await crypto.subtle.sign('RSASSA-PKCS1-v1_5', key, new TextEncoder().encode(input));
   return `${input}.${encode(new Uint8Array(signature))}`;

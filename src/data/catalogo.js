@@ -111,15 +111,29 @@ export function isEconomical({ price, badgeLimits }) {
     && Math.round(price * 100) <= Math.round(reference * 100) * (1 - savingsThreshold);
 }
 
+function compareFinalScores(left, right) {
+  return (costBenefitOf(right) ?? -1) - (costBenefitOf(left) ?? -1);
+}
+
 export function sortByCostBenefit(left, right) {
-  return (costBenefitOf(right) ?? -1) - (costBenefitOf(left) ?? -1)
+  return compareFinalScores(left, right)
     || (absoluteScoreOf(right) ?? -1) - (absoluteScoreOf(left) ?? -1)
     || (left.price ?? Infinity) - (right.price ?? Infinity);
 }
 
+function compareRanks(left, right) {
+  return RANKS.indexOf(tierOf(right)) - RANKS.indexOf(tierOf(left));
+}
+
 export function sortByClassification(left, right) {
-  return RANKS.indexOf(tierOf(right)) - RANKS.indexOf(tierOf(left))
-    || sortByCostBenefit(left, right);
+  return compareRanks(left, right) || sortByCostBenefit(left, right);
+}
+
+export function sortByDefault(left, right, favoriteProfiles, likeCounts) {
+  return (favoriteProfiles[right.id]?.length ?? 0) - (favoriteProfiles[left.id]?.length ?? 0)
+    || compareRanks(left, right)
+    || (likeCounts[right.id] ?? 0) - (likeCounts[left.id] ?? 0)
+    || compareFinalScores(left, right);
 }
 
 export function readableCriterionNames(text) {
